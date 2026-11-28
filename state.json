@@ -1,10 +1,5 @@
 {
 "seen": {
-"3ee47cde15c2": 1795650348.8949816,
-"058124d5d2f7": 1795650348.8949828,
-"2776b7354987": 1795650348.894983,
-"7fab82e8851c": 1795650348.8949835,
-"656b72763029": 1795650348.8949842,
 "8c9b85a2f954": 1795651245.5341318,
 "f32e1c2335df": 1795651245.5341334,
 "9e8c0aeb3580": 1795651245.5341344,
@@ -2733,12 +2728,21 @@
 "e8ce91e8bc7b": 1795908645.770619,
 "ce4135ceb3c1": 1795908646.3885236,
 "8351fa66170a": 1795908646.3885252,
-"cc5484afd4de": 1795908646.3885257
+"cc5484afd4de": 1795908646.3885257,
+"1299cfc1e4f4": 1795909546.172506,
+"8191a7916953": 1795909546.1725078,
+"5e39a2162c42": 1795909546.1725087,
+"823956b5b872": 1795909546.17251,
+"8de40e3d4565": 1795909546.1725109,
+"d35e1972c1d2": 1795909546.1725116,
+"d85d2a46a653": 1795909546.821778,
+"84cf79f5611f": 1795909546.8217795,
+"285e02aa5568": 1795909546.8217797,
+"7e311f54d318": 1795909546.8217804
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"HMS Tyne the Royal Navy’s busiest ship in UK waters after 30 call-outs to shadow Russian warships",
 "Russia says it downed hundreds of drones as Ukraine reports first laser interception of a jet drone",
 "Israeli gunfire kills Palestinian child in Gaza's Khan Younis",
 "Iran's flogging of singer was warning from anxious hardliners, insiders say",
@@ -2797,13 +2801,14 @@
 "Eisenkot and Netanyahu to hold coalition talks Sunday",
 "Netanyahu reshuffles the political deck, but the ball remains in Eisenkot’s court",
 "Saudi Arabia intercepts missiles as Houthis claim attacks",
-"Police chief heads to INTERPOL conference abroad, defying Ben Gvir’s objections"
+"Police chief heads to INTERPOL conference abroad, defying Ben Gvir’s objections",
+"Iran used Starlink in attacks on US forces, Washington Post reports"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 85
+"gemini-3.5-flash-lite": 87
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2831,17 +2836,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "b9532f6ce936",
-"source": "NOSI",
-"fa_title": "ناو اچ‌ام‌اس تاین پرکارترین شناور نیروی دریایی سلطنتی بریتانیا در سال جاری",
-"paras": [
-"فرمانده ناو اچ‌ام‌اس تاین در گزارشی از فعالیت‌های عملیاتی این شناور در سال جاری میلادی، از ثبت رکورد جدیدی در ماموریت‌های این ناو خبر داد. این شناور به عنوان پرکارترین واحد نیروی دریایی سلطنتی بریتانیا در آب‌های این کشور شناخته شده است.",
-"طبق اعلام فرماندهی این ناو، بخش عمده‌ای از ۱۸۲ روز عملیاتی این شناور در سال جاری صرف پایش و رهگیری کشتی‌های جنگی روسیه در نزدیکی سواحل بریتانیا شده است. این ناو در مجموع ۳۰ ماموریت اختصاصی برای اسکورت و نظارت بر تحرکات ناوهای روسی انجام داده است.",
-"این فعالیت‌ها نشان‌دهنده افزایش حساسیت‌های امنیتی در آب‌های پیرامونی بریتانیا و تمرکز نیروی دریایی این کشور بر حفظ آمادگی عملیاتی برای مقابله با حضور شناورهای نظامی روسیه در مناطق تحت نظارت خود است."
-],
-"fingerprint": "f44dcce7e2cf2fd0e035d7856bf15e728e4efcd461dbfc82f5245291eb2d9795"
-},
 {
 "id": "b75e5d566d07",
 "source": "Euronews",
@@ -3464,6 +3458,16 @@
 "بن‌گفیر پیش از این اعلام کرده بود که حضور دانی لوی در جلسه کابینه روز یکشنبه ضروری است و گزارش شده که وی از برگزارکنندگان این همایش در هنگ‌کنگ خواسته است از ورود او جلوگیری کنند."
 ],
 "fingerprint": "de6d50ca226a0f1ba2804a6afeb498b0ac3e51979c713ddf684ef9843e30258a"
+},
+{
+"id": "d85d2a46a653",
+"source": "Arab News",
+"fa_title": "استفاده ایران از اینترنت استارلینک در حملات به نیروهای آمریکایی",
+"paras": [
+"بر اساس گزارش واشنگتن پست به نقل از منابع آگاه، ایران پس از حملات نظامی ایالات متحده و اسرائیل، از خدمات اینترنت ماهواره‌ای استارلینک متعلق به شرکت اسپیس‌اکس در حملات علیه نیروهای آمریکایی استفاده کرده است.",
+"این در حالی است که استارلینک مجوز رسمی فعالیت در ایران را ندارد، اما ایلان ماسک پیش‌تر فعال بودن این سرویس در ایران را تایید کرده بود. شرکت اسپیس‌اکس و وزارت دفاع آمریکا تاکنون به درخواست‌های رویترز برای اظهار نظر در این باره پاسخ نداده‌اند."
+],
+"fingerprint": "b31c1d78d0809b96bc9f98ec519eea76517cc866709afea8bf649e1c3cc700c4"
 }
 ],
 "uncertain": [
@@ -3714,6 +3718,8 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1795909548.1948323
+],
 "selection_fallbacks": 0
 }
