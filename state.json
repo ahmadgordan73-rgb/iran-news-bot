@@ -1,22 +1,5 @@
 {
 "seen": {
-"7556ad847fcd": 1795647645.7996113,
-"d6ecc065757e": 1795647645.7996147,
-"e8ce91e8bc7b": 1795647645.7997792,
-"7759c31f2325": 1795647645.7999048,
-"b65f511205da": 1795647645.8006575,
-"13916331a2d0": 1795647646.9951534,
-"03f0b37973c4": 1795647646.9951544,
-"a2035610287f": 1795647646.9951546,
-"a1f90b45470b": 1795647646.9951549,
-"9756dbf2f8d7": 1795647646.995155,
-"b4e3d3e77b9b": 1795647646.9951556,
-"f9c9455fd6c6": 1795647646.995156,
-"96230eaeac62": 1795647646.9951568,
-"5635a7748e02": 1795647646.995157,
-"c441601fb93a": 1795648545.3165429,
-"e43e1aedd285": 1795648545.3165448,
-"d51267480166": 1795648545.3165956,
 "52d1b0864703": 1795648551.307427,
 "54b23dcf611b": 1795648551.3074281,
 "54e0227ee587": 1795648551.3074284,
@@ -2752,12 +2735,20 @@
 "a509670ef4e2": 1795906839.8923185,
 "9b9727fe99e2": 1795906840.6559684,
 "e0e39b81c012": 1795906840.65597,
-"9b3adba7f116": 1795906840.655971
+"9b3adba7f116": 1795906840.655971,
+"31cd8cd78e9b": 1795907741.1143992,
+"224b04b8ea2a": 1795907741.1146445,
+"e851e33dbc0c": 1795907741.1146483,
+"d53d77fca24e": 1795907741.857089,
+"36509c49040d": 1795907741.8570907,
+"2af483763271": 1795907741.8570917,
+"d4930d9a87d2": 1795907741.857092,
+"82cbcb9db47e": 1795907741.8570924,
+"a432cc3b549e": 1795907741.8570929
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Lebanon fears Israel may impose maritime buffer zone in southern waters",
 "HMS Tyne the Royal Navy’s busiest ship in UK waters after 30 call-outs to shadow Russian warships",
 "Russia says it downed hundreds of drones as Ukraine reports first laser interception of a jet drone",
 "Israeli gunfire kills Palestinian child in Gaza's Khan Younis",
@@ -2816,13 +2807,14 @@
 "IDF officer wounded in West Bank weapon-snatching attempt; Palestinian suspect reported killed",
 "Eisenkot and Netanyahu to hold coalition talks Sunday",
 "Netanyahu reshuffles the political deck, but the ball remains in Eisenkot’s court",
-"Saudi Arabia intercepts missiles as Houthis claim attacks"
+"Saudi Arabia intercepts missiles as Houthis claim attacks",
+"Police chief heads to INTERPOL conference abroad, defying Ben Gvir’s objections"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 82
+"gemini-3.5-flash-lite": 84
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2850,16 +2842,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ab52e4a88ec9",
-"source": "Arab News",
-"fa_title": "نگرانی لبنان از ایجاد منطقه حائل دریایی توسط اسرائیل",
-"paras": [
-"هشدارهای ارتش اسرائیل به صیادان لبنانی، نگرانی‌هایی را در لبنان ایجاد کرده که هدف از آن ممکن است ایجاد یک منطقه حائل دریایی در آب‌های سرزمینی لبنان، مشابه خط زرد زمینی باشد.",
-"مقام‌های اسرائیلی حزب‌الله را به استفاده از قایق‌های صیادی برای شناسایی متهم کرده‌اند. کارشناسان بر این باورند که اسرائیل ممکن است این موضوع را در مذاکرات آتی مطرح کند و دسترسی به نوار دریایی تا عمق حدود سه کیلومتری از مواضع نظامی ساحلی خود را ممنوع سازد."
-],
-"fingerprint": "14e2bd0e1a809050927fcbd8fc03c4b10520fbf1f72daeba85369a4dd14296ac"
-},
 {
 "id": "b9532f6ce936",
 "source": "NOSI",
@@ -3483,6 +3465,16 @@
 "انصارالله یمن مسئولیت حمله به فرودگاه بین‌المللی ملک خالد ریاض، پالایشگاه آرامکو در جازان، دو نیروگاه برق و تاسیسات گازی حویه را بر عهده گرفت. مقام‌های سعودی تایید کردند که اصابت پرتابه به پالایشگاه جازان در روز پنجشنبه باعث کشته شدن یک کارگر نپالی و خسارات شد."
 ],
 "fingerprint": "b95af92d54117189aa082c0ab70fff2ab53144a34a049c5f170e9a67f25d2eaa"
+},
+{
+"id": "a432cc3b549e",
+"source": "Times of Israel",
+"fa_title": "سفر رئیس پلیس رژیم صهیونیستی به هنگ‌کنگ علیرغم مخالفت بن‌گفیر",
+"paras": [
+"فرمانده کل پلیس رژیم صهیونیستی بدون توجه به مخالفت‌های ایتامار بن‌گفیر، وزیر امنیت داخلی این رژیم، برای شرکت در کنفرانس اینترپل عازم خارج از کشور شد.",
+"بن‌گفیر پیش از این اعلام کرده بود که حضور دانی لوی در جلسه کابینه روز یکشنبه ضروری است و گزارش شده که وی از برگزارکنندگان این همایش در هنگ‌کنگ خواسته است از ورود او جلوگیری کنند."
+],
+"fingerprint": "de6d50ca226a0f1ba2804a6afeb498b0ac3e51979c713ddf684ef9843e30258a"
 }
 ],
 "uncertain": [
@@ -3734,7 +3726,7 @@
 }
 ],
 "sent_times": [
-1795906842.1171305
+1795907743.4644754
 ],
 "selection_fallbacks": 0
 }
