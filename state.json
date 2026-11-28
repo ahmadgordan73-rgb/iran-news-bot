@@ -1,6 +1,5 @@
 {
 "seen": {
-"efd0933aaadb": 1795631443.0743213,
 "08c6483ca119": 1795631465.5529583,
 "e61aabe325b3": 1795631465.552959,
 "6f83cbc8bd41": 1795631465.5529597,
@@ -2835,12 +2834,24 @@
 "5f1256b02d12": 1795889743.932116,
 "20b66bc4d451": 1795889743.932116,
 "db8135626be6": 1795889743.9321167,
-"85d6d2d93ea2": 1795889743.9321172
+"85d6d2d93ea2": 1795889743.9321172,
+"25f1b6a17345": 1795890650.655603,
+"e5d5938b865f": 1795890650.6558287,
+"0a9843ba32b0": 1795890650.6559315,
+"eaf15107b7c3": 1795890650.656186,
+"32a7c509798d": 1795890650.656187,
+"1e6ece936eb6": 1795890650.6561995,
+"245172ac3223": 1795890652.6498768,
+"7ef85f5e3ab4": 1795890652.6498778,
+"f25774a0b413": 1795890652.6498783,
+"80bffa93f207": 1795890652.6498785,
+"5f0b0180fb82": 1795890652.6498795,
+"4332f341f942": 1795890652.6498804,
+"cea92fbd1c12": 1795890652.6498806
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"U.S. Marine Troop Carrier Prepares To Defend Against Drone Attacks",
 "Israel kills two MSF staff in targeted strike on Gaza clinic",
 "Israeli defence minister rejects army chief's call to detain violent settlers, report says",
 "Men accused of orchestrating Iran-linked antisemitic attacks in Sydney and Melbourne named and sanctioned",
@@ -2899,13 +2910,14 @@
 "At Least 10 Reported Killed Across Ukraine as Russia Downs Near-Record Number of Drones",
 "Gunmen shoot dead Sunni cleric in southeast Iran",
 "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
-"Former Amnesty UK official says group sidelined Iran abuse issues due to anti-Israel fixation"
+"Former Amnesty UK official says group sidelined Iran abuse issues due to anti-Israel fixation",
+"Ukraine restricts reporting on impact of Russian strikes"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 51
+"gemini-3.5-flash-lite": 53
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2933,16 +2945,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "f4791220b265",
-"source": "Forbes",
-"fa_title": "آمادگی ناوگان انتقال تفنگداران دریایی آمریکا برای مقابله با پهپادها",
-"paras": [
-"ناو یواس‌اس کیرسارج نیروی دریایی ایالات متحده تمرینات جنگی فشرده‌ای شامل رزمایش‌های آتش واقعی را انجام داد.",
-"به گفته نیروی دریایی آمریکا، این تمرینات برای آماده‌سازی این ناو جهت استقرار در یک موج رزمی طراحی شده است."
-],
-"fingerprint": "29510cf9c426e69c09a98609ee79eb412112aa45df66eb924944fdaf116956a8"
-},
 {
 "id": "a89cfc699210",
 "source": "Al Jazeera",
@@ -3567,6 +3569,16 @@
 "هماهنگ‌کننده سابق امور ایران در این سازمان اظهار داشت که فعالیت‌های عفو بین‌الملل سیاسی شده و مواردی که علیه ترامپ یا اسرائیل باشد پذیرفته می‌شود، اما انتقاد از حکومت ایران با استقبال آن‌ها روبه‌رو نمی‌شود."
 ],
 "fingerprint": "4974f0cdf3cdb13595a89dccc4d2fe9b8429964c618601762cb8af6e4917e9c2"
+},
+{
+"id": "f25774a0b413",
+"source": "France 24",
+"fa_title": "محدودیت جدید اوکراین بر انتشار اخبار حملات روسیه",
+"paras": [
+"اوکراین روز شنبه اعلام کرد که رسانه‌ها را از انتشار جزئیات مربوط به تأثیر حملات روسیه بر زیرساخت‌های حیاتی این کشور منع می‌کند.",
+"این اقدام با هدف دشوار کردن ارزیابی میزان موفقیت حملات برای مسکو در آستانه فصل سرما اتخاذ شده است."
+],
+"fingerprint": "c74b0c95526e42359c73e7c7de1d5524fb6debf465ffe56af03b35efc8f688dc"
 }
 ],
 "uncertain": [
@@ -3818,7 +3830,7 @@
 }
 ],
 "sent_times": [
-1795889745.5068796
+1795890656.2963603
 ],
 "selection_fallbacks": 0
 }
