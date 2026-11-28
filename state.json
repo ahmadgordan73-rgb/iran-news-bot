@@ -1,23 +1,5 @@
 {
 "seen": {
-"a7f2955702ab": 1795625143.0328596,
-"05a7e0d1d320": 1795625143.0330315,
-"52ad70f1cd4e": 1795625145.1325119,
-"e01afb440bcc": 1795625145.1325128,
-"8e8489876268": 1795625145.1325135,
-"397250ac213c": 1795625145.1325138,
-"2ad08dfc87d9": 1795625145.132515,
-"655c70e3a498": 1795625145.1325157,
-"e3f49b0f54d2": 1795625145.1325166,
-"0e6d223405be": 1795625145.1325169,
-"f9b81566c005": 1795625145.1325176,
-"50e0a2ba3c33": 1795625145.1325183,
-"2fdebe58e642": 1795625145.1325192,
-"69f4c44e2aa1": 1795625145.13252,
-"f4d89a9ba152": 1795625145.1325202,
-"d53d800ed0c6": 1795625145.132521,
-"d708fb6de197": 1795625145.1325212,
-"a11604053a65": 1795625145.1325216,
 "aaed15fe8e8f": 1795626044.019638,
 "139b58bfa553": 1795626046.0431015,
 "4d2ba3ab8d5e": 1795626046.0431023,
@@ -2888,7 +2870,16 @@
 "38bd11c111c7": 1795883444.575315,
 "9776c39d3145": 1795883444.5753155,
 "1982eddaed64": 1795883444.575316,
-"eaf2b3f4b6bb": 1795883444.5753162
+"eaf2b3f4b6bb": 1795883444.5753162,
+"916d93e81600": 1795884352.0720062,
+"4ca796e8c4ad": 1795884352.0720377,
+"9252737f2ab3": 1795884352.6605678,
+"f47380723d7d": 1795884352.6605687,
+"b3e71c716383": 1795884352.6605697,
+"738661a9b826": 1795884352.66057,
+"eb432021d86e": 1795884352.6605701,
+"b711f2069408": 1795884352.6605706,
+"05e00f026b0d": 1795884352.6605709
 },
 "pending": [],
 "ready": [
@@ -2917,7 +2908,6 @@
 }
 ],
 "posted_titles": [
-"France seeks to preserve UNIFIL’s role in Lebanon as withdrawal looms",
 "IDF says Gaza strike killed two terrorists working for Doctors Without Borders",
 "Mecca Alliance meet stresses need for continuing joint efforts, Saudi minister says",
 "US military fires on ship attempting to breach Iran blockade",
@@ -2976,18 +2966,20 @@
 "Iranian army official: 'Enemy has neither the capability nor the desire to launch a ground war'",
 "Nine arrested after Jewish rioters attack utility workers; Eisenkot vows to end ‘anarchy’",
 "UN rapporteur heads to Mexico after being barred from Costa Rica",
-"Netanyahu agrees to let Eisenkot serve first as prime minister in proposed rotation deal"
+"Netanyahu agrees to let Eisenkot serve first as prime minister in proposed rotation deal",
+"Iran says it shot down reconnaissance drone over Strait of Hormuz"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 39
+"gemini-3.5-flash-lite": 41
 },
 "exhausted": {
 "gemini-3.6-flash": true,
 "gemini-3.5-flash": true,
-"gemini-3.7-flash": true
+"gemini-3.7-flash": true,
+"gemini-3.8-flash": true
 },
 "models": {
 "day": "2026-11-28",
@@ -3009,17 +3001,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "d752273c3f34",
-"source": "ynet",
-"fa_title": "تلاش فرانسه برای حفظ نقش یونیفل در جنوب لبنان",
-"paras": [
-"نخست‌وزیر لبنان اعلام کرد که فرانسه پیش‌نویس قطعنامه‌ای را در شورای امنیت سازمان ملل تهیه می‌کند که به نیروی موقت سازمان ملل در لبنان (یونیفل) اجازه می‌دهد پس از پایان مأموریتش به فعالیت خود ادامه دهد.",
-"این اقدام با هدف خرید زمان برای توافق بر سر ساختار جدید امنیتی در جنوب لبنان صورت می‌گیرد، در حالی که اسرائیل و ایالات متحده با تداوم فعالیت این نیروها مخالفت کرده و آن را مانعی در برابر تضعیف حزب‌الله می‌دانند.",
-"بر اساس تصمیمات قبلی، حدود ۷۵۰۰ نیروی یونیفل قرار است پس از پایان مأموریت در پایان سال ۲۰۲۶ به تدریج خارج شوند، اما فرانسه به دنبال کند کردن روند خروج و حفظ برخی مأموریت‌ها برای جلوگیری از خلاء قدرت است."
-],
-"fingerprint": "52f194eaab068f7b9cbecde6d596075d8da832c1a61f0212680916deff6d4eb6"
-},
 {
 "id": "2154847b2f84",
 "source": "Times of Israel",
@@ -3645,6 +3626,16 @@
 "نتانیاهو همچنین در سخنان خود به تحولات دادگاه خود و احتمال صدور احکام اشاره کرد و از رویکرد احزاب عربی در کنست انتقاد نمود. او مدعی شد که عناصر سیاسی حامی تروریسم به دنبال تضعیف امنیت اسرائیل از درون هستند."
 ],
 "fingerprint": "53cefe0555f0ebc42874d4ec1ac5b023810d2138a60e06680a54d9e10fa8789d"
+},
+{
+"id": "9252737f2ab3",
+"source": "Middle East Eye",
+"fa_title": "سرنگونی پهپاد شناسایی متخاصم در تنگه هرمز",
+"paras": [
+"ارتش جمهوری اسلامی ایران اعلام کرد که یک فروند پهپاد شناسایی متخاصم را بر فراز تنگه هرمز سرنگون کرده است. این خبر را خبرگزاری تسنیم به نقل از بیانیه ارتش منتشر کرده است.",
+"بر اساس این بیانیه، پهپاد مذکور پیش از انهدام توسط سامانه‌های پدافند هوایی، در مناطق پیرامونی خلیج فارس شناسایی شده بود."
+],
+"fingerprint": "d0749402c0c7fd7ac9e07551c9a9cb82847a5db72e22c6a17d8640b455717df3"
 }
 ],
 "uncertain": [
@@ -3896,9 +3887,8 @@
 }
 ],
 "sent_times": [
-1795883451.9586306,
-1795883454.3244376,
-1795883456.6779668
+1795883456.6779668,
+1795884354.1351786
 ],
 "selection_fallbacks": 0
 }
