@@ -1,14 +1,5 @@
 {
 "seen": {
-"31cd8cd78e9b": 1795646750.7383246,
-"224b04b8ea2a": 1795646750.7386658,
-"e851e33dbc0c": 1795646750.7386692,
-"7536870b72ac": 1795646757.9357574,
-"db5067802d08": 1795646757.9357584,
-"0d620ed4e2f1": 1795646757.9357588,
-"db992b0f3e30": 1795646757.935759,
-"91efe8703e57": 1795646757.9357598,
-"3294efd7f0d4": 1795646757.93576,
 "7556ad847fcd": 1795647645.7996113,
 "d6ecc065757e": 1795647645.7996147,
 "e8ce91e8bc7b": 1795647645.7997792,
@@ -2757,12 +2748,15 @@
 "d7bed104392b": 1795905045.9800017,
 "fcea3327e1ec": 1795905045.9800022,
 "5540829c990f": 1795905045.9800024,
-"ce45def334fb": 1795905943.4587038
+"ce45def334fb": 1795905943.4587038,
+"a509670ef4e2": 1795906839.8923185,
+"9b9727fe99e2": 1795906840.6559684,
+"e0e39b81c012": 1795906840.65597,
+"9b3adba7f116": 1795906840.655971
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israeli jets carry out air raid on Lebanese town in Nabatieh, NNA reports",
 "Lebanon fears Israel may impose maritime buffer zone in southern waters",
 "HMS Tyne the Royal Navy’s busiest ship in UK waters after 30 call-outs to shadow Russian warships",
 "Russia says it downed hundreds of drones as Ukraine reports first laser interception of a jet drone",
@@ -2821,13 +2815,14 @@
 "Trump calls flooded DC golf course an ‘Act of God’ in push for makeover",
 "IDF officer wounded in West Bank weapon-snatching attempt; Palestinian suspect reported killed",
 "Eisenkot and Netanyahu to hold coalition talks Sunday",
-"Netanyahu reshuffles the political deck, but the ball remains in Eisenkot’s court"
+"Netanyahu reshuffles the political deck, but the ball remains in Eisenkot’s court",
+"Saudi Arabia intercepts missiles as Houthis claim attacks"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 80
+"gemini-3.5-flash-lite": 82
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2855,17 +2850,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "a5ae0c7c36b6",
-"source": "Middle East Eye",
-"fa_title": "حملات هوایی جنگنده‌های اسرائیل به جنوب لبنان",
-"paras": [
-"خبرگزاری رسمی لبنان اعلام کرد که جنگنده‌های اسرائیل در دو موج، شهر کفار تبنیت در منطقه نبطیه واقع در جنوب لبنان را هدف حملات هوایی قرار دادند.",
-"همچنین شامگاه جمعه، نیروهای ارتش اسرائیل انفجارهای مهیبی را در شهر قنطره ایجاد کردند که خسارات و نگرانی‌هایی را به دنبال داشت.",
-"بر اساس این گزارش، فعالیت شدید پهپادهای اسرائیل بر فراز بیروت و نیز حملات توپخانه‌ای در امتداد خط ساحلی منصوری در جنوب صور نیز گزارش شده است."
-],
-"fingerprint": "261908cf80745f0c0df3b94a7e03f5b0525257056652403bc538d2fd0a688cec"
-},
 {
 "id": "ab52e4a88ec9",
 "source": "Arab News",
@@ -3489,6 +3473,16 @@
 "گادی آیزنکوت در واکنش اعلام کرد مسائل کلیدی سیاست‌گذاری باید در مرکز مذاکرات قرار گیرد و قرار است نشستی میان او و نتانیاهو برای بررسی این پیشنهاد برگزار شود."
 ],
 "fingerprint": "2fa2ad6cab3866bfd933040cb4f5e7e4c955e39c042fae01502391f332215841"
+},
+{
+"id": "9b3adba7f116",
+"source": "The New Arab",
+"fa_title": "رهگیری موشک‌های انصارالله یمن توسط پدافند عربستان",
+"paras": [
+"پدافند هوایی عربستان سعودی روز شنبه چندین پرتابه از جمله یک موشک کروز به سمت ریاض و حملاتی را به جنوب این کشور رهگیری و منهدم کرد. ائتلاف تحت رهبری عربستان اعلام کرد که عملیات نظامی را برای نابودی منابع حیاتی پشتیبان عملیات انصارالله یمن انجام داده است.",
+"انصارالله یمن مسئولیت حمله به فرودگاه بین‌المللی ملک خالد ریاض، پالایشگاه آرامکو در جازان، دو نیروگاه برق و تاسیسات گازی حویه را بر عهده گرفت. مقام‌های سعودی تایید کردند که اصابت پرتابه به پالایشگاه جازان در روز پنجشنبه باعث کشته شدن یک کارگر نپالی و خسارات شد."
+],
+"fingerprint": "b95af92d54117189aa082c0ab70fff2ab53144a34a049c5f170e9a67f25d2eaa"
 }
 ],
 "uncertain": [
@@ -3739,6 +3733,8 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1795906842.1171305
+],
 "selection_fallbacks": 0
 }
