@@ -1,8 +1,5 @@
 {
 "seen": {
-"1e56188c39ab": 1795637743.2237425,
-"c1718cb7c323": 1795637743.223846,
-"892dd4be5e63": 1795637743.2238476,
 "41619afcccf8": 1795637826.7492507,
 "ad60ea82c34c": 1795637826.7492518,
 "2ec053f403b7": 1795637826.7492523,
@@ -2810,40 +2807,24 @@
 "38114b4e858a": 1795896040.8835907,
 "fe7b13ca1736": 1795896040.8835912,
 "f3b61f4a642c": 1795896040.8835914,
-"fa853b2c08fd": 1795896040.883592
+"fa853b2c08fd": 1795896040.883592,
+"852ad08acd89": 1795896941.193975,
+"c33f90708a5e": 1795896941.1939926,
+"ca4b0e024c62": 1795896941.1940238,
+"879bffb0d001": 1795896941.1942527,
+"d1b28ae03f7b": 1795896941.1942668,
+"5e1015ce0367": 1795896941.9952002,
+"a0961d53bdab": 1795896941.995201,
+"4beb13e76b60": 1795896941.9952018,
+"76bfd6b1f084": 1795896941.995202,
+"2befe5a7d5ba": 1795896941.995203,
+"ce8a6cac762f": 1795896941.9952035,
+"60e69ea1e46b": 1795896941.9952042,
+"8c6005fc1ffe": 1795896941.9952044
 },
-"pending": [
-{
-"id": "599673925aef",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-attacked-riyadh-airport-jazan-refinery-and-two-power",
-"title": "Houthis say they attacked Riyadh airport, Jazan refinery and two power stations in Saudi Arabia",
-"summary": "Houthis say they attacked Riyadh airport, Jazan refinery and two power stations in Saudi Arabia Yemen's Houthis said on Saturday they had attacked Riyadh's King Khalid International Airport, the Jazan oil refinery and two power stations in southern Saudi Arabia over the past 48 hours. The latest claims mark a further escalation in the Houthis' attacks on Saudi infrastructure, particularly energy facilities, amid renewed hostilities between the Iran-aligned group and Saudi Arabia.",
-"ts": 1795895546,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-08/Vessels%20in%20the%20Strait%20of%20Hormuz%20are%20visible%20near%20the%20beach%20of%20Bandar%20Abbas%20Iran%2028%20august%202026%20retuers.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1795896040.8835819,
-"rank": 0,
-"priority": "normal",
-"update_of": "edbfb76ec720",
-"previous_post": {
-"id": "edbfb76ec720",
-"fa_title": "رهگیری موشک‌های انصارالله یمن در آسمان عربستان سعودی",
-"paras": [
-"سخنگوی ائتلاف از رهگیری و انهدام یک فروند موشک بالستیک شلیک‌شده توسط نیروهای انصارالله یمن به سمت مناطق جنوبی عربستان سعودی خبر داد. همچنین پدافند هوایی عربستان ساعاتی پیش از آن، یک موشک کروز را که به سمت منطقه ریاض هدف‌گیری شده بود، منهدم کرد.",
-"در پی این حملات، دفاع مدنی عربستان هشدار زیست‌محیطی و خطر را در استان خمیس مشیط و جازان فعال کرد اما کمی بعد آن را لغو نمود. این حملات بخشی از موج جدید حملات موشکی و پهپادی به موضع مختلف عربستان است."
-]
-},
-"limited_access": false,
-"format_retries": 1
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"US military cloud platform reportedly hacked as Pentagon insists systems are secure",
-"Russia charges air force deputy chief with taking large bribe",
 "البحرية الأميركية تتعاقد مع “HII” على 82 مسيرة من طراز “Lionfish” لتعزيز قدراتها تحت الماء",
 "Iran's navy commander says country's maritime ports 'fully operational'",
 "US military repelled drones at UK airbase this month, FT reports",
@@ -2901,13 +2882,15 @@
 "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
 "Mansour Abbas declares Hamas a terrorist organization for first time amid coalition talks",
 "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
-"Eisenkot invites Netanyahu to immediate coalition talks after rotating PM offer"
+"Eisenkot invites Netanyahu to immediate coalition talks after rotating PM offer",
+"Eisenkot invites Netanyahu to Israel coalition talks after rotating PM offer",
+"Trump calls flooded DC golf course an ‘Act of God’ in push for makeover"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 65
+"gemini-3.5-flash-lite": 67
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2935,27 +2918,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "38468b355c85",
-"source": "France 24",
-"fa_title": "هک ادعایی پلتفرم ابری ارتش آمریکا",
-"paras": [
-"پلتفرم ابری کلاد وان نیروی هوایی ایالات متحده اواخر روز جمعه هدف نفوذ هکری قرار گرفت که این امر می‌تواند به افشای داده‌های حساس نظامی منجر شود.",
-"پنتاگون دسترسی به این سیستم را به طور مشخص رد نکرد، اما تأکید کرد که شبکه‌های نظامی آن همچنان امن باقی مانده‌اند."
-],
-"fingerprint": "9e939340172db32719a5cf6411f6cb03de428c0b14ff100e3f763f0c2e0d8eb9"
-},
-{
-"id": "80552e26d4e2",
-"source": "Euronews",
-"fa_title": "بازداشت معاون فرمانده نیروی هوافضای روسیه به اتهام ارشا",
-"paras": [
-"یوری گروخوف، معاون ۶۴ ساله فرمانده نیروی هوافضای روسیه، به اتهام دریافت رشوه کلان بازداشت شد. وی مسئولیت تدارکات هواپیما، موشک و سامانه‌های پدافند هوایی را بر عهده داشت و از سال ۲۰۲۲ در فهرست تحریم‌های اتحادیه اروپا قرار دارد.",
-"این بازداشت در ادامه موج پرونده‌های فساد علیه مقام‌های ارشد دفاعی روسیه پس از تغییر وزیر دفاع در سال ۲۰۲۴ انجام شده است. برخلاف بیشتر مقام‌های بازداشت‌شده اخیر، گروخوف همچنان یک افسر در حال خدمت است.",
-"اتهام دریافت رشوه کلان در قوانین روسیه می‌تواند تا ۱۵ سال زندان در پی داشته باشد. از زمان انتصاب آندری بلوسوف به عنوان وزیر دفاع، دستکم یک دوجین از مقام‌های ارشد و ژنرال‌های وزارت دفاع روسیه بازداشت یا تحت تعقیب قرار گرفته‌اند."
-],
-"fingerprint": "5ce8d0e73ab9efd37de8f41b89f75089b9d462cbb42948d93eb83e71b3eb908c"
-},
 {
 "id": "586d590033ed",
 "source": "SdArabia",
@@ -3570,6 +3532,27 @@
 "آیزنکوت اعلام کرد که ظرف ۲۴ ساعت آینده میزان جدی بودن این پیشنهاد را بررسی خواهد کرد، در حالی که این طرح با واکنش‌های متفاوتی از سوی رهبران سیاسی مواجه شده است."
 ],
 "fingerprint": "1d01dc3f81f22e8862c7cad38210497524cb67f3da5a2748faca6a990441884a"
+},
+{
+"id": "2befe5a7d5ba",
+"source": "Arab News",
+"fa_title": "دعوت آیزنکوت از نتانیاهو برای مذاکره ائتلافی",
+"paras": [
+"گادی آیزنکوت، رهبر اپوزیسیون اسرائیل، پس از پیشنهاد بنیامین نتانیاهو برای نخست‌وزیری دوره‌ای در دولت وحدت ملی، او را به مذاکرات ائتلافی دعوت کرد.",
+"این تصمیم در پاسخ به تهدیدات موجود علیه اسرائیل اتخاذ شده است."
+],
+"fingerprint": "bd62fc92e261eb90c5dc4be43bb47903a798571f5ed6f1a1c341064b725c1698"
+},
+{
+"id": "a0961d53bdab",
+"source": "New York Post",
+"fa_title": "واکنش ترامپ به آب‌گرفتگی زمین گلف در واشنگتن",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، آب‌گرفتگی ناشی از طوفان شدید در زمین گلف شهرداری واشنگتن را «معجزه الهی» خواند و از آن برای پیشبرد طرح بازسازی این مجموعه استفاده کرد.",
+"تصاویر منتشرشده نشان می‌دهد که بخش زیادی از این زمین گلف در امتداد رودخانه پوتوماک زیر آب رفته است. این در حالی است که یک قاضی فدرال دستور موقتی برای باز نگه داشتن این زمین تا ۱۲ دسامبر صادر کرده است.",
+"کمیسیون ملی برنامه‌ریزی پایتخت قرار است جلسه‌ای را برای بررسی این پروژه برگزار کند، پیش از آنکه دموکرات‌ها کنترل کنگره را به دست گیرند."
+],
+"fingerprint": "fd04b9ac65cb4a13223db7a2c8b5021b0edc6f0adff466126d2a216092a416ee"
 }
 ],
 "uncertain": [
@@ -3821,8 +3804,8 @@
 }
 ],
 "sent_times": [
-1795895145.0910912,
-1795896042.2241137
+1795896944.4915786,
+1795896946.8729544
 ],
 "selection_fallbacks": 0
 }
