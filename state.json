@@ -1,10 +1,5 @@
 {
 "seen": {
-"46ac3b65de55": 1795632356.7575712,
-"299500c06e3f": 1795632356.7575731,
-"43da6615136a": 1795632356.757574,
-"de6e9c0a7c75": 1795632356.7575746,
-"54af3035ceda": 1795632356.7575753,
 "4d6050ec81d5": 1795633262.8954966,
 "90a7b7150e67": 1795633262.8954976,
 "7c24d1d301a1": 1795633262.895498,
@@ -2836,31 +2831,21 @@
 "e06fe6357ffb": 1795891542.42792,
 "468acaed34c7": 1795891542.4279203,
 "effb880704bd": 1795891542.4279213,
-"6b0cc64c5692": 1795891542.4279218
+"6b0cc64c5692": 1795891542.4279218,
+"e6eafb2e4129": 1795892443.8043666,
+"9f3c068b5d47": 1795892443.8049352,
+"476d47d46368": 1795892443.8050117,
+"b42bfc34f3d5": 1795892443.8050191,
+"e61aabe325b3": 1795892443.805027,
+"d452ef6a2327": 1795892444.5960672,
+"e911f328555c": 1795892444.596069,
+"a73b8d525d12": 1795892444.59607,
+"46c8b1ae743b": 1795892444.5960703,
+"b409cd9f577f": 1795892444.596071
 },
-"pending": [
-{
-"id": "e06fe6357ffb",
-"url": "https://www.ynetnews.com/article/hkuvsqdj7l",
-"title": "Eisenkot invites Netanyahu to unity talks tonight following premiership rotation offer",
-"summary": "Responding to Netanyahu’s offer to let him serve first as prime minister, Eisenkot invited him to immediate talks in Herzliya, saying an earlier confidential proposal remains unanswered; he stressed that policy must take precedence over rotation and vowed to swear in a government within days",
-"ts": 1795890644,
-"date_verified": true,
-"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/23/rkYXJTbymx/rkYXJTbymx_0_0_850_479_0_large.jpg",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1795891542.4279149,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"Men accused of orchestrating Iran-linked antisemitic attacks in Sydney and Melbourne named and sanctioned",
-"Saudi military industries chief wraps up UK visit focused on defense tech transfer, investment",
 "Saudi air defences destroy Houthi cruise missile over Riyadh",
 "Israeli strike kills two Doctors Without Borders staff in Gaza",
 "Eight killed in Peruvian military helicopter crash",
@@ -2918,13 +2903,15 @@
 "Former Amnesty UK official says group sidelined Iran abuse issues due to anti-Israel fixation",
 "Ukraine restricts reporting on impact of Russian strikes",
 "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
-"In reported first, Somali pirates hijack UAE ship from Yemen, security officials say"
+"In reported first, Somali pirates hijack UAE ship from Yemen, security officials say",
+"UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
+"Eisenkot invites Netanyahu to unity talks tonight following premiership rotation offer"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 55
+"gemini-3.5-flash-lite": 57
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2952,26 +2939,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "157834bff1c5",
-"source": "The Guardian",
-"fa_title": "تحریم دو فرد متهم به دست داشتن در حملات مرتبط با ایران در استرالیا",
-"paras": [
-"دولت استرالیا دو نفر به نام‌های زهیر حسیب و کاظم حمد را به اتهام طراحی حملات یهودستیزی و آتش‌سوزی در سیدنی و ملبورن به نمایندگی از سپاه پاسداران انقلاب اسلامی تحریم کرد.",
-"پنی وانگ، وزیر امور خارجه استرالیا، اعلام کرد که این افراد پشت حملات سال ۲۰۲۴ به جامعه یهودیان استرالیا بوده‌اند. پیش‌تر نیز استرالیا سفیر و سه دیپلمات ایرانی را در همین ارتباط اخراج کرده بود."
-],
-"fingerprint": "5f8a9fd6f4299f290d0ebb51852721f0ee3fddf4f2f6eed3f09d6a82cbc79a41"
-},
-{
-"id": "6b5bfee4fd15",
-"source": "Arab News",
-"fa_title": "پایان سفر رئیس صنایع نظامی عربستان به بریتانیا",
-"paras": [
-"بندر الخریف، سرپرست اداره کل صنایع نظامی عربستان سعودی، سفر رسمی خود به بریتانیا را با تمرکز بر گسترش همکاری‌های دفاعی-صنعتی و جذب سرمایه‌گذاری به پایان رساند.",
-"در جریان این دیدارها، مذاکرات طرفین بر انتقال فناوری و تقویت بنیه دفاعی ملی متمرکز بود که در راستای اهداف چشم‌انداز ۲۰۳۰ عربستان برای بومی‌سازی بیش از ۵۰ درصد از هزینه‌های نظامی انجام گرفت."
-],
-"fingerprint": "488935ac2e011da904691c2dea7f2d17f7f306a931df7bb48cbd22b421ff36d6"
-},
 {
 "id": "bbb655f3f2f5",
 "source": "Middle East Eye",
@@ -3585,6 +3552,28 @@
 "بر اساس این گزارش، خدمه این کشتی سالم هستند و یک مقام سومالی هرگونه ارتباط میان این حادثه و انصارالله یمن را رد کرد."
 ],
 "fingerprint": "73ccc43a418916e2c9e8809ee91dfeae45e71cb1f1954a3f3ec1bf5fb58ac8b2"
+},
+{
+"id": "b409cd9f577f",
+"source": "Al-Monitor",
+"fa_title": "ورود فرانچسکا آلبانزه به مکزیک پس از ممانعت کاستاریکا از ورود او",
+"paras": [
+"فرانچسکا آلبانزه، گزارشگر ویژه سازمان ملل در امور فلسطین، پس از آنکه دولت کاستاریکا به بهانه مسائل امنیتی ورود او را مسدود کرد، روز شنبه وارد مکزیکوسیتی شد.",
+"آلبانزه که برای دریافت دکترای افتخاری به کاستاریکا سفر کرده بود و دو شب در فرودگاه سن خوزه نگه داشته شد، این اتهامات را رد کرد و با استقبال حامیان فلسطین در فرودگاه مکزیک روبرو شد.",
+"ولکر تورک، کمیسر عالی حقوق بشر سازمان ملل، نسبت به اقدام کاستاریکا ابراز نگرانی عمیق کرد، در حالی که ایالات متحده که پیش‌تر آلبانزه را تحریم کرده بود، از این اقدام تمجید نمود."
+],
+"fingerprint": "7e8f605ef3d58225e85baecf21b2370001f2fd04fe38bfc33bb940e81a5c0474"
+},
+{
+"id": "e06fe6357ffb",
+"source": "ynet",
+"fa_title": "دعوت آیزنکوت از نتانیاهو برای مذاکرات وحدت ملی در هرتزیالیا",
+"paras": [
+"به دنبال اعلام آمادگی بنیامین نتانیاهو برای پذیرش نخست‌وزیری در دور دوم توافق چرخشی، گادی آیزنکوت، رئیس حزب یشار، از او دعوت کرد تا برای آزمایش جدی‌بودن این پیشنهاد در مذاکرات وحدت ملی شرکت کند.",
+"آیزنکوت نتانیاهو را به هتل دان اکادیا در هرتزیالیا دعوت کرد تا بر اساس پیشنهاد تفصیلی ارائه‌شده در یکشنبه گذشته مذاکره کنند، در حالی که لیکود هنوز پاسخی به این پیشنهاد نداده است.",
+"منابع سیاسی گزارش دادند که آیزنکوت تحت فشار است تا به رئیس‌جمهور اسرائیل اطلاع دهد که در تشکیل دولت موفق بوده و قصد دارد دولت جدید را در روزهای آینده سوگند دهد."
+],
+"fingerprint": "3a482a809937022083ca7e08e981d59e34e9a63dee1088825aca027c6e700861"
 }
 ],
 "uncertain": [
@@ -3836,9 +3825,8 @@
 }
 ],
 "sent_times": [
-1795890656.2963603,
-1795891545.3185337,
-1795891547.684336
+1795892447.2110426,
+1795892449.7288535
 ],
 "selection_fallbacks": 0
 }
