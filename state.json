@@ -1,23 +1,5 @@
 {
 "seen": {
-"08c6483ca119": 1795631465.5529583,
-"e61aabe325b3": 1795631465.552959,
-"6f83cbc8bd41": 1795631465.5529597,
-"ebb34cc51fbe": 1795631465.55296,
-"6c112aa20fb1": 1795631465.5529602,
-"f3539279a427": 1795631465.5529604,
-"11d60a4c3d9d": 1795631465.5529616,
-"9ab0ea82399d": 1795631465.552962,
-"9f3c068b5d47": 1795631465.5529623,
-"7f91358f4535": 1795631465.552963,
-"d85aece893d6": 1795631465.5529633,
-"b42bfc34f3d5": 1795631465.5529635,
-"25bebad9ce27": 1795631465.552965,
-"7052b203ceba": 1795631465.5529654,
-"7cd4ff25e7d0": 1795631465.5529659,
-"e6eafb2e4129": 1795632341.272871,
-"82324a5075b3": 1795632341.273359,
-"476d47d46368": 1795632341.2734206,
 "46ac3b65de55": 1795632356.7575712,
 "299500c06e3f": 1795632356.7575731,
 "43da6615136a": 1795632356.757574,
@@ -2847,13 +2829,36 @@
 "80bffa93f207": 1795890652.6498785,
 "5f0b0180fb82": 1795890652.6498795,
 "4332f341f942": 1795890652.6498804,
-"cea92fbd1c12": 1795890652.6498806
+"cea92fbd1c12": 1795890652.6498806,
+"d517414e833f": 1795891542.4279184,
+"edd71e7fb9d8": 1795891542.4279191,
+"c71a7b5ce923": 1795891542.4279196,
+"e06fe6357ffb": 1795891542.42792,
+"468acaed34c7": 1795891542.4279203,
+"effb880704bd": 1795891542.4279213,
+"6b0cc64c5692": 1795891542.4279218
 },
-"pending": [],
+"pending": [
+{
+"id": "e06fe6357ffb",
+"url": "https://www.ynetnews.com/article/hkuvsqdj7l",
+"title": "Eisenkot invites Netanyahu to unity talks tonight following premiership rotation offer",
+"summary": "Responding to Netanyahu’s offer to let him serve first as prime minister, Eisenkot invited him to immediate talks in Herzliya, saying an earlier confidential proposal remains unanswered; he stressed that policy must take precedence over rotation and vowed to swear in a government within days",
+"ts": 1795890644,
+"date_verified": true,
+"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/23/rkYXJTbymx/rkYXJTbymx_0_0_850_479_0_large.jpg",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1795891542.4279149,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [],
 "posted_titles": [
-"Israel kills two MSF staff in targeted strike on Gaza clinic",
-"Israeli defence minister rejects army chief's call to detain violent settlers, report says",
 "Men accused of orchestrating Iran-linked antisemitic attacks in Sydney and Melbourne named and sanctioned",
 "Saudi military industries chief wraps up UK visit focused on defense tech transfer, investment",
 "Saudi air defences destroy Houthi cruise missile over Riyadh",
@@ -2911,13 +2916,15 @@
 "Gunmen shoot dead Sunni cleric in southeast Iran",
 "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
 "Former Amnesty UK official says group sidelined Iran abuse issues due to anti-Israel fixation",
-"Ukraine restricts reporting on impact of Russian strikes"
+"Ukraine restricts reporting on impact of Russian strikes",
+"Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
+"In reported first, Somali pirates hijack UAE ship from Yemen, security officials say"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 53
+"gemini-3.5-flash-lite": 55
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2945,28 +2952,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "a89cfc699210",
-"source": "Al Jazeera",
-"fa_title": "شهادت دو تن از کارکنان پزشکان بدون مرز در حمله اسرائیل به غزه",
-"paras": [
-"سازمان پزشکان بدون مرز اعلام کرد که در پی حمله اسرائیل به یک کلینیک این سازمان در نوار غزه، دو تن از کارکنان نگهبان آن جان خود را از دست دادند و شمار کل تلفات کارکنان این سازمان به ۱۷ نفر رسید.",
-"این سازمان با توصیف این حادثه به عنوان یک اصابت مستقیم، اعلام کرد که علامت‌های شناسایی کلینیک مشخص بوده و مختصات آن پیش‌تر به ارتش اسرائیل اعلام شده بود.",
-"در مقابل، ارتش اسرائیل مدعی شد که این دو فرد از نیروهای حماس بوده‌اند."
-],
-"fingerprint": "958969ec865a9111e7d24d297aeabbd3c1926e6b6eac533530026fdf81e6cba0"
-},
-{
-"id": "438ded83d4cf",
-"source": "Middle East Eye",
-"fa_title": "مخالفت وزیر جنگ اسرائیل با بازداشت اداری شهرک‌نشینان متخلف",
-"paras": [
-"به گزارش رسانه‌های اسرائیل، اسرائیل کاتز، وزیر جنگ این رژیم، درخواست ایال زامیر، رئیس ستاد ارتش، برای صدور احکام بازداشت اداری علیه شهرک‌نشینان اسرائیلی مهاجم به فلسطینیان در کرانه باختری را رد کرد.",
-"زامیر در یک نشست امنیتی خواستار اقداماتی از جمله بازداشت اداری و احکام منع تردد برای عاملان خشونت‌ها شده بود. بازداشت اداری به شکاکی اجازه می‌دهد بدون محاکمه زندانی شود و کاتز استفاده از آن را برای یهودیان متوقف کرده است.",
-"بر اساس گزارش‌ها، با وجود بازداشت ۷۰ مظنون در هفته‌های گذشته توسط دادگاه‌های اسرائیل، همه آن‌ها آزاد شدند. همچنین رئیس شاباک با اعمال محدودیت‌های حرکتی برای شهرک‌نشینان مخالفت کرده است."
-],
-"fingerprint": "26ad773091b2b14e8168e3995a72e35c69f4d0a07b640f7f27310f747fb15670"
-},
 {
 "id": "157834bff1c5",
 "source": "The Guardian",
@@ -3579,6 +3564,27 @@
 "این اقدام با هدف دشوار کردن ارزیابی میزان موفقیت حملات برای مسکو در آستانه فصل سرما اتخاذ شده است."
 ],
 "fingerprint": "c74b0c95526e42359c73e7c7de1d5524fb6debf465ffe56af03b35efc8f688dc"
+},
+{
+"id": "edd71e7fb9d8",
+"source": "The War Zone",
+"fa_title": "تلاش روسیه برای ردیابی کشتی مادر اوکراینی پس از حملات پهپادی در بنغازی",
+"paras": [
+"روسیه پس از حملات پهپادی اخیر به بنغازی در لیبی که به غرق شدن یک ناو روسی و آسیب دیدن یک فروند کشتی باری انجامید، تلاش‌های خود را برای یافتن کشتی مادر اوکراینی افزایش داده است.",
+"منابع اطلاعاتی اعلام کردند مسکو قصد دارد برای ردیابی این کشتی و شناسایی تحرکات دریایی، هواپیمای گشت دریایی ایلیوشین ایل-۳۸ را مستقر کند و رادارهای نظارت دریایی مونولیت-بی را به نیروهای ژنرال خلیفه حفتر تحویل دهد.",
+"این حملات چالش‌های جدیدی را برای حضور نظامی و لجستیکی روسیه در لیبی ایجاد کرده است؛ منطقه‌ای که پس از کاهش حضور مسکو در پایگاه‌های سوریه، به مرکز پشتیبانی عملیات آن در مدیترانه و آفریقا تبدیل شده است."
+],
+"fingerprint": "21010dc82ea40c89ae045a2e269120820039cf1f154579b6a5e47297723fa4b5"
+},
+{
+"id": "468acaed34c7",
+"source": "Times of Israel",
+"fa_title": "ربایش یک فروند کشتی اماراتی توسط دزدان دریایی سومالی در رویدادی بی‌سابقه",
+"paras": [
+"مقام‌های امنیتی اعلام کردند که برای نخستین بار، شش مهاجم منتسب به دزدان دریایی سومالی موفق شدند یک فروند کشتی اماراتی را در آب‌های یمن ربوده و سپس آن را ترک کنند.",
+"بر اساس این گزارش، خدمه این کشتی سالم هستند و یک مقام سومالی هرگونه ارتباط میان این حادثه و انصارالله یمن را رد کرد."
+],
+"fingerprint": "73ccc43a418916e2c9e8809ee91dfeae45e71cb1f1954a3f3ec1bf5fb58ac8b2"
 }
 ],
 "uncertain": [
@@ -3830,7 +3836,9 @@
 }
 ],
 "sent_times": [
-1795890656.2963603
+1795890656.2963603,
+1795891545.3185337,
+1795891547.684336
 ],
 "selection_fallbacks": 0
 }
