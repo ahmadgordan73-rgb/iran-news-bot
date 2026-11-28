@@ -2879,36 +2879,18 @@
 "738661a9b826": 1795884352.66057,
 "eb432021d86e": 1795884352.6605701,
 "b711f2069408": 1795884352.6605706,
-"05e00f026b0d": 1795884352.6605709
+"05e00f026b0d": 1795884352.6605709,
+"a7f2955702ab": 1795885240.8870287,
+"e01afb440bcc": 1795885240.8870876,
+"8e8489876268": 1795885240.8870885,
+"81ae964b0462": 1795885241.489244,
+"dd797ad832d9": 1795885241.489245,
+"993c82de58c2": 1795885241.4892454,
+"d8f50147c717": 1795885241.4892457
 },
 "pending": [],
-"ready": [
-{
-"id": "48bfafd4a51d",
-"url": "https://www.arabnews.com/middle-east/yemeni-army-reports-779-operations-against-houthis-claims-87-fighters-killed-3014398",
-"title": "Yemeni army reports 779 operations against Houthis, claims 87 fighters killed",
-"summary": "ADEN: Yemen’s armed forces say they have carried out 779 operations against Houthi forces across several fronts, claiming that 87 of the group’s commanders and fighters were killed. In a statement, the military spokesperson said the operations were conducted as part of the “Dawn of Yemen” campaign, targeting Houthi positions, gatherings, reinforcements, vehicles, mortar sites and weapons depots. The operations included 24 airstrikes, 727 artillery strikes and 28 drone attacks, according to th",
-"ts": 1795882246.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1795882542.7314587,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "عملیات ارتش یمن علیه انصارالله و ادعای کشته شدن ۸۷ نفر",
-"paras": [
-"نیروهای مسلح یمن اعلام کردند که در جریان عملیات موسوم به فجر یمن، ۷۷۹ عملیات را علیه مواضع انصارالله یمن در جبهه‌های مختلف انجام داده‌اند.",
-"سخنگوی نظامی این نیروها مدعی شد که در این درگیری‌ها ۸۷ نفر از فرماندهان و جنگجویان انصارالله کشته شده‌اند و این حملات شامل حملات هوایی، توپخانه‌ای و پهپادی بوده است."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"IDF says Gaza strike killed two terrorists working for Doctors Without Borders",
 "Mecca Alliance meet stresses need for continuing joint efforts, Saudi minister says",
 "US military fires on ship attempting to breach Iran blockade",
 "IDF eliminates two Hamas terrorists working for Doctors Without Borders in Gaza, military says",
@@ -2967,13 +2949,14 @@
 "Nine arrested after Jewish rioters attack utility workers; Eisenkot vows to end ‘anarchy’",
 "UN rapporteur heads to Mexico after being barred from Costa Rica",
 "Netanyahu agrees to let Eisenkot serve first as prime minister in proposed rotation deal",
-"Iran says it shot down reconnaissance drone over Strait of Hormuz"
+"Iran says it shot down reconnaissance drone over Strait of Hormuz",
+"Yemeni army reports 779 operations against Houthis, claims 87 fighters killed"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 41
+"gemini-3.5-flash-lite": 42
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3001,15 +2984,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2154847b2f84",
-"source": "Times of Israel",
-"fa_title": "ارتش اسرائیل از کشته شدن دو عضو مقاومت خبر داد",
-"paras": [
-"ارتش اسرائیل اعلام کرد که در حمله به غزه، دو فرد مرتبط با سازمان پزشکان بدون مرز کشته شده‌اند که به گفته ارتش از اعضای گروه‌های مسلح بوده‌اند."
-],
-"fingerprint": "0400750b6df9bae5147cf2d57c0a328a3a68eaec614b154805d08205c7be834f"
-},
 {
 "id": "145830a42986",
 "source": "Middle East Eye",
@@ -3636,6 +3610,16 @@
 "بر اساس این بیانیه، پهپاد مذکور پیش از انهدام توسط سامانه‌های پدافند هوایی، در مناطق پیرامونی خلیج فارس شناسایی شده بود."
 ],
 "fingerprint": "d0749402c0c7fd7ac9e07551c9a9cb82847a5db72e22c6a17d8640b455717df3"
+},
+{
+"id": "48bfafd4a51d",
+"source": "Arab News",
+"fa_title": "عملیات ارتش یمن علیه انصارالله و ادعای کشته شدن ۸۷ نفر",
+"paras": [
+"نیروهای مسلح یمن اعلام کردند که در جریان عملیات موسوم به فجر یمن، ۷۷۹ عملیات را علیه مواضع انصارالله یمن در جبهه‌های مختلف انجام داده‌اند.",
+"سخنگوی نظامی این نیروها مدعی شد که در این درگیری‌ها ۸۷ نفر از فرماندهان و جنگجویان انصارالله کشته شده‌اند و این حملات شامل حملات هوایی، توپخانه‌ای و پهپادی بوده است."
+],
+"fingerprint": "c0d9ef9c80d0a43352c94899c964e6be5a3fd6e2a15a911b6cad748fd493902c"
 }
 ],
 "uncertain": [
@@ -3887,8 +3871,8 @@
 }
 ],
 "sent_times": [
-1795883456.6779668,
-1795884354.1351786
+1795884354.1351786,
+1795885241.977528
 ],
 "selection_fallbacks": 0
 }
