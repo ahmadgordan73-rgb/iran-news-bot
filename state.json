@@ -1,7 +1,5 @@
 {
 "seen": {
-"a4a5e6e4c5df": 1795635942.7428608,
-"facb2a6beb61": 1795635942.742865,
 "fd93608cfaa2": 1795635947.171137,
 "088a0fb6f242": 1795635947.1711378,
 "94dabeedc39a": 1795635947.1711383,
@@ -2817,9 +2815,21 @@
 "73d034aa9356": 1795894244.4029222,
 "24ee98841662": 1795894244.4029224,
 "3241e25288cd": 1795894244.4029229,
-"4184aec67958": 1795894244.402923
+"4184aec67958": 1795894244.402923,
+"7dfc14d9a26e": 1795895141.4022334,
+"cbd856718bb0": 1795895141.402236,
+"32f01a2b1d27": 1795895141.4027174,
+"00be2f5ff162": 1795895142.4645228,
+"631448bc3c31": 1795895142.464524,
+"5543ddefb78e": 1795895142.4645245,
+"939d597d67b8": 1795895142.464525,
+"2c894a053269": 1795895142.4645255,
+"25cf2e73b560": 1795895142.4645264,
+"4f1af24c55c1": 1795895142.4645271,
+"d3a861df6867": 1795895142.4645274
 },
-"pending": [
+"pending": [],
+"ready": [
 {
 "id": "8bd23475bf02",
 "url": "https://www.al-monitor.com/originals/2026/11/eisenkot-invites-netanyahu-immediate-coalition-talks-after-rotating-pm-offer",
@@ -2835,12 +2845,18 @@
 "rank": 1,
 "priority": "normal",
 "limited_access": false,
-"format_retries": 1
+"format_retries": 1,
+"fa_title": "دعوت آیزنکوت از نتانیاهو برای مذاکرات فوری ائتلافی",
+"paras": [
+"گادی آیزنکوت، مأمور تشکیل دولت در اسرائیل، از بنیامین نتانیاهو و حزب لیکود دعوت کرد تا برای انجام مذاکرات فوری و جدی جهت تشکیل دولت وحدت ملی حضور یابند.",
+"این دعوت پس از آن صورت گرفت که نتانیاهو پیشنهاد تشکیل دولت وحدت ملی با طرح چرخش مقام نخست‌وزیری را مطرح کرد و پیشنهاد داد آیزنکوت ابتدا به عنوان نخست‌وزیر فعالیت کند.",
+"آیزنکوت اعلام کرد که ظرف ۲۴ ساعت آینده میزان جدی بودن این پیشنهاد را بررسی خواهد کرد، در حالی که این طرح با واکنش‌های متفاوتی از سوی رهبران سیاسی مواجه شده است."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
-"ready": [],
 "posted_titles": [
-"‘Last local militant’: India declares victory but Kashmir’s rebels adapt",
 "Centcom rejects Iran's claims on warship attack, Hormuz shipping charges",
 "US military cloud platform reportedly hacked as Pentagon insists systems are secure",
 "Russia charges air force deputy chief with taking large bribe",
@@ -2899,13 +2915,14 @@
 "Eisenkot invites Netanyahu to unity talks tonight following premiership rotation offer",
 "UAL leader Mansour Abbas calls Hamas terror group, meeting Eisenkot's demand",
 "Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
-"Mansour Abbas declares Hamas a terrorist organization for first time amid coalition talks"
+"Mansour Abbas declares Hamas a terrorist organization for first time amid coalition talks",
+"Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 61
+"gemini-3.5-flash-lite": 63
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2933,17 +2950,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "d4f62329faa8",
-"source": "Al Jazeera",
-"fa_title": "ادعای هند درباره پایان شبه‌نظامیان محلی در کشمیر",
-"paras": [
-"نیروهای امنیتی هند پس از یک عملیات هفت روزه، محمد لطیف بات، از فرماندهان گروه لشکر طیبه را در روستایی در ضلع کولگام واقع در کشمیر تحت کنترل هند طی درگیری کشتند. وزیر کشور هند ادعا کرد با کشته شدن این فرد، هیچ جوان کشمیری دیگری در فعالیت‌های تروریستی در دره کشمیر حضور ندارد.",
-"پلیس جمو و کشمیر نیز مدعی شد که از زمان آغاز شورش مسلحانه علیه حکومت هند در سال ۱۹۸۹، این نخستین بار است که گروه لشکر طیبه هیچ جنگجوی محلی ندارد. با این حال، تحلیلگران و مقام‌های امنیتی پیشین هشدار دادند که درگیری‌های مسلحانه تنها تغییر شکل داده‌اند.",
-"به گفته کارشناسان، گروه‌های مسلح با تغییر تاکتیک به استفاده از شبه‌نظامیان پنهان یا تغییر نام گروه‌ها به جبهه مقاومت و جبهه ضد فاشیست خلق روی آورده‌اند و تهدیدات امنیتی همچنان به قوت خود باقی است."
-],
-"fingerprint": "30d680a40843071a8275d5acf8c8ac21a4b141b86139d0df924e490d9527f566"
-},
 {
 "id": "33b14a2daabe",
 "source": "Middle East Eye",
@@ -3568,6 +3574,17 @@
 "عباس با اشاره به پیچیدگی‌های این موضع‌گیری برای جامعه عرب اسرائیل و روابط با فلسطینیان، ابراز نگرانی کرد که این اقدام ممکن است توانایی او را به عنوان پلی میان جوامع تضعیف کند و حتی خطراتی برای خانواده‌اش به همراه داشته باشد."
 ],
 "fingerprint": "d20db169432c1ba759f6e3620d4802a338734fd736442c1fbda195eb43ae22ba"
+},
+{
+"id": "5543ddefb78e",
+"source": "Middle East Eye",
+"fa_title": "سقوط ارزش ریال ایران به آستانه سه میلیون در برابر دلار",
+"paras": [
+"ارزش پول ملی ایران در پی تشدید تحریم‌های آمریکا و افزایش تورم، به پایین‌ترین حد خود رسید و در بازار آزاد به آستانه سه میلیون ریال در برابر دلار آمریکا نزدیک شد.",
+"بر اساس آمارهای وب‌سایت‌های رصد بازار آزاد، نرخ دلار در بازار به حدود ۲.۹۹ میلیون ریال افزایش یافت، در حالی که کشور با موج کم‌سابقه‌ای از تورم و افزایش قیمت مواد غذایی روبروست.",
+"عبدالناصر همتی، رئیس کل بانک مرکزی ایران، اعلام کرد که کشور ارز کافی برای تامین کالاهای اساسی و دارو در ماه‌های آینده در اختیار دارد، اما بازار ارز تحت تأثیر عوامل روانی نیز قرار گرفته است."
+],
+"fingerprint": "ecb585c3a2ea31e75cf5b261499598fe133da95c3de25795c7f1301e2ec57433"
 }
 ],
 "uncertain": [
@@ -3820,7 +3837,8 @@
 ],
 "sent_times": [
 1795894247.389907,
-1795894249.899058
+1795894249.899058,
+1795895145.0910912
 ],
 "selection_fallbacks": 0
 }
