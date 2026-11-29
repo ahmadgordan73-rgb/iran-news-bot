@@ -1,13 +1,5 @@
 {
 "seen": {
-"2fbfcc2430d7": 1795688146.5273132,
-"1cbae6e400bf": 1795688146.5273173,
-"205055bdae25": 1795688146.5277195,
-"1a78d96357f7": 1795688149.2290914,
-"06c6a7d1e922": 1795688149.2290928,
-"8c9e3c49e146": 1795688149.2290933,
-"b8a83286a272": 1795688149.2290938,
-"b547900f2ca7": 1795688149.229094,
 "b26abfe9b5c4": 1795689050.608242,
 "142f85284bcf": 1795689051.352354,
 "d96c0dcfe4a6": 1795689051.3523555,
@@ -2647,13 +2639,52 @@
 "3d2b1c436eab": 1795946451.246101,
 "e225c2d04883": 1795946451.246102,
 "01d5cb9e2d4a": 1795946451.2461035,
-"137efffea462": 1795946451.246104
+"137efffea462": 1795946451.246104,
+"dfdb54bf7d35": 1795947340.119857,
+"e85528e80830": 1795947340.119957,
+"8b9db3325d1e": 1795947340.1199687,
+"4eb2ad0dc107": 1795947345.3701715,
+"593deca5ee47": 1795947345.3701725,
+"4e01b800f9aa": 1795947345.3701732,
+"d39118a232cd": 1795947345.370174,
+"afd92e1d2aa5": 1795947345.3701744,
+"8cbf32937782": 1795947345.370175,
+"2a0bebf27b16": 1795947345.3701751,
+"2a98d5ffb368": 1795947345.3701766,
+"6952b9515497": 1795947345.370177,
+"96b82410dde4": 1795947345.3701775,
+"533dfd583daf": 1795947345.3701777,
+"538b867fcb1f": 1795947345.3701782,
+"9feeb96f582f": 1795947345.3701787
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "afd92e1d2aa5",
+"url": "https://www.military.com/nato-40b-counter-drone-push-has-a-coordination-gap-retired-general-warns",
+"title": "NATO's $40B Counter-Drone Push Has a Coordination Gap, Retired General Warns",
+"summary": "NATO is investing more than $40 billion in counter-drone defenses over five years, but a retired general warns that purchasing sophisticated technology will accomplish little if the agencies responsible for protecting the skies lack the infrastructure, training and coordination to use it effectively.",
+"ts": 1795946415,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026-04/ApNewsroom_Russia_Ukraine_War_17356.jpg",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1795947345.3701687,
+"rank": 3,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "هشدار درباره چالش‌های ناتو در طرح ۴۰ میلیارد دلاری پدافند پهپادی",
+"paras": [
+"یک ژنرال بازنشسته اسرائیلی هشدار داد سرمایه‌گذاری ۴۰ میلیارد دلاری ناتو در حوزه پدافند ضدپهپادی، در صورت عدم وجود زیرساخت‌ها، آموزش و هماهنگی لازم میان دستگاه‌های مربوطه، کارایی مطلوبی نخواهد داشت.",
+"یارون روزن، فرمانده سابق سامانه سایبری ارتش اسرائیل، تاکید کرد نفوذ گسترده و ارزان پهپادها شکاف بزرگ هماهنگی میان تجهیزات مختلف شناسایی و مقابله را نمایان کرده است.",
+"به گفته این کارشناس نظامی، تجهیزات و سامانه‌های دفاعی متعددی توسط کشورهای عضو خریداری شده، اما نبود یک سیستم یکپارچه برای مدیریت حریم هوایی، ایجاد تصاویر جامع از تهدیدات را با چالش مواجه می‌کند."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"Gunmen shoot dead Sunni cleric in southeast Iran",
-"Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
 "Former Amnesty UK official says group sidelined Iran abuse issues due to anti-Israel fixation",
 "Ukraine restricts reporting on impact of Russian strikes",
 "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
@@ -2711,13 +2742,15 @@
 "Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities",
 "IDF ignored soldier's warning before settlers demolished Palestinian homes",
 "Saudi-led coalition strikes Houthi targets in Yemen",
-"Eisenkot bloc prepares for potential government vote, lawmakers told to remain in Israel"
+"Eisenkot bloc prepares for potential government vote, lawmakers told to remain in Israel",
+"Iran says two tankers hit naval mines in Strait of Hormuz",
+"More US Strikes Could Push Iran Toward the Bomb, Israeli Nuclear Expert Warns"
 ],
 "usage": {
 "day": "2026-11-29",
-"gemini-3.1-flash-lite": 3,
+"gemini-3.1-flash-lite": 4,
 "gemini-3.5-flash-lite": 6,
-"gemini-3.5-flash": 5
+"gemini-3.5-flash": 6
 },
 "exhausted": {},
 "models": {
@@ -2740,25 +2773,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "ec925d3bae71",
-"source": "Arab News",
-"fa_title": "ترور یک مولوی اهل سنت در جنوب شرق ایران",
-"paras": [
-"یک مولوی اهل سنت در استان سیستان و بلوچستان در جنوب شرق ایران توسط افراد مسلح ناشناس به ضرب گلوله کشته شد.",
-"بر اساس گزارش رسانه‌های محلی، مهاجمان پس از این حمله از محل متواری شده‌اند و هویت آن‌ها همچنان نامشخص است."
-],
-"fingerprint": "1d734fd8b6cb4ecee5bb4cc406c4f4cfa221f6ee37328f2333b61293153a7ca1"
-},
-{
-"id": "84d78fea1c57",
-"source": "Arab News",
-"fa_title": "سقوط ارزش ریال ایران به آستانه سه میلیون در برابر دلار",
-"paras": [
-"ارزش پول ملی ایران در پی فشارهای ناشی از تحریم‌های ایالات متحده و تحریم‌های اقتصادی، به پایین‌ترین حد خود رسید و در برابر دلار آمریکا به آستانه سه میلیون ریال نزدیک شد."
-],
-"fingerprint": "2cb06e4fc0b27143a7ecee22079302b7fda41121324652a0bacb58699f6e4829"
-},
 {
 "id": "db8135626be6",
 "source": "Times of Israel",
@@ -3369,6 +3383,28 @@
 "نتانیاهو اعلام کرده حاضر است به عنوان نخست‌وزیر تناوبی دوم در دولت وحدت حضور یابد، اما شرط کرده که اجرای این چرخش به پس از مدیریت یک «رویداد امنیتی حساس» موکول شود؛ شرطی که حزب یشار آن را رد کرده است. علاوه بر اختلافات بر سر تشکیل کمیته تحقیق وقایع هفتم اکتبر و اصلاحات قضایی، اجرای این پیشنهاد نیازمند قانون‌گذاری جدید برای احیای سمت نخست‌وزیر جایگزین است."
 ],
 "fingerprint": "9217fe4c7f1a05f3e95c82c87c21b8bb427ce72c9d508d7ba8cebf5f8f5e0d0c"
+},
+{
+"id": "593deca5ee47",
+"source": "Middle East Eye",
+"fa_title": "حمله مینی به ۲ نفتکش در تنگه هرمز به روایت نیروی دریایی سپاه",
+"paras": [
+"نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد روز یکشنبه ۲ فروند نفتکش در آب‌های تنگه هرمز با مین‌های دریایی برخورد کرده‌اند.",
+"به گزارش خبرگزاری تسنیم، یکی از این نفتکش‌ها حامل بیش از ۲ میلیون بشکه نفت خام بوده که در شمال بندر خصاب عمان دچار حادثه شده است.",
+"نفتکش دوم نیز هنگام خروج از این آبراه بین‌المللی در بخش شرقی تنگه هرمز با مین برخورد کرده است."
+],
+"fingerprint": "6c8dcba7d002bfb0a8b76add2118b8f0acc13c5eacf13e1880652c8b90d46f7b"
+},
+{
+"id": "8cbf32937782",
+"source": "Military.com",
+"fa_title": "هشدار کارشناس اسرائیلی درباره پیامد حملات مجدد آمریکا به ایران",
+"paras": [
+"یک کارشناس دفاع هسته‌ای و سرهنگ ذخیره ارتش اسرائیل هشدار داد حملات نظامی متوالی آمریکا و اسرائیل به تاسیسات هسته‌ای ایران، ممکن است به جای نابودی تهدید، عزم تهران را برای دستیابی به تسلیحات هسته‌ای تقویت کند.",
+"دکتر اوری نسیم لوی با اشاره به حملات قبلی از جمله عملیات آمریکا در ژوئن ۲۰۲۵ و حملات مشترک در فوریه ۲۰۲۶ گفت این حملات اگرچه ۷۰ تا ۹۰ درصد زیرساخت‌های هسته‌ای ایران را تخریب کرده، اما دانش، نیروی انسانی و مواد هسته‌ای لازم برای بازسازی برنامه را از بین نبرده است.",
+"این کارشناس تاکید کرد که دستیابی به دانش هسته‌ای به عنوان یک بیمه‌نامه در برابر مداخله نظامی خارجی عمل می‌کند و اقدام نظامی صرف نمی‌تواند راه‌حلی دائمی برای متوقف کردن برنامه هسته‌ای ایران باشد."
+],
+"fingerprint": "f453965e9895f96a3a997e9abd7234d2333e87cc2f39ea11c46260b717614358"
 }
 ],
 "uncertain": [
@@ -3620,7 +3656,9 @@
 }
 ],
 "sent_times": [
-1795946467.8340812
+1795946467.8340812,
+1795947352.320448,
+1795947354.7384722
 ],
 "selection_fallbacks": 0
 }
