@@ -2677,7 +2677,13 @@
 "15b2b8366b7c": 1795937444.2518854,
 "53a053ca4c2f": 1795937444.2518861,
 "fff2fd75fb9a": 1795937444.2518873,
-"6da9060e8a77": 1795938348.2212377
+"6da9060e8a77": 1795938348.2212377,
+"d8ac4c7b3025": 1795939247.123238,
+"ab6dbd1f580f": 1795939247.1232398,
+"803bf16ebd7f": 1795939252.1607733,
+"63e4354f30e4": 1795939252.1607752,
+"fee9f0b90a7f": 1795939252.1607764,
+"cd29166647c8": 1795939252.1607773
 },
 "pending": [],
 "ready": [],
@@ -2744,19 +2750,12 @@
 "Britain is working to restrict the flow of weapons to the Houthis – UK official"
 ],
 "usage": {
-"day": "2026-11-28",
-"gemini-3.1-flash-lite": 49,
-"gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 98
+"day": "2026-11-29",
+"gemini-3.1-flash-lite": 1
 },
-"exhausted": {
-"gemini-3.6-flash": true,
-"gemini-3.5-flash": true,
-"gemini-3.7-flash": true,
-"gemini-3.8-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-11-28",
+"day": "2026-11-29",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
@@ -3656,8 +3655,6 @@
 "short_format": false
 }
 ],
-"sent_times": [
-1795938352.092756
-],
+"sent_times": [],
 "selection_fallbacks": 0
 }
