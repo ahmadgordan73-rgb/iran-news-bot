@@ -2632,12 +2632,21 @@
 "1b3eb1f6dbba": 1795955442.180847,
 "699349e80a0e": 1795955442.1808474,
 "6a00b51e8149": 1795955442.1808476,
-"4408b6a6faee": 1795955442.1808486
+"4408b6a6faee": 1795955442.1808486,
+"cddc94310cc7": 1795956343.9576528,
+"1126ccf79a47": 1795956343.9586673,
+"72f20c7a8373": 1795956343.9586685,
+"51dbc7f28727": 1795956344.708805,
+"4fca3b66a276": 1795956344.7088072,
+"e4ecbcb516db": 1795956344.708808,
+"17df0bdcfb06": 1795956344.7088082,
+"13c97be9f602": 1795956344.708809,
+"47cda07781ce": 1795956344.7088094,
+"c4c66b92ca14": 1795956344.70881
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Netanyahu reshuffles the political deck, but the ball remains in Eisenkot’s court",
 "Saudi Arabia intercepts missiles as Houthis claim attacks",
 "Police chief heads to INTERPOL conference abroad, defying Ben Gvir’s objections",
 "Iran used Starlink in attacks on US forces, Washington Post reports",
@@ -2696,14 +2705,15 @@
 "AG agrees to Herzog-hosted talks on Netanyahu's trial pending review of judges' comments",
 "Iran bill allows non-clerics to be intelligence minister",
 "Iran warns ships against using 'unauthorised' routes in the Strait of Hormuz",
-"Unity talks between Netanyahu and Eisenkot end without agreement"
+"Unity talks between Netanyahu and Eisenkot end without agreement",
+"Eisenkot ends talks with Netanyahu, says he can join once a government is formed"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 11,
-"gemini-3.5-flash-lite": 8,
+"gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
-"gemini-3.6-flash": 1
+"gemini-3.6-flash": 2
 },
 "exhausted": {},
 "models": {
@@ -2726,17 +2736,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "8bfbc0563564",
-"source": "ynet",
-"fa_title": "پیشنهاد نتانیاهو برای دولت وحدت ملی و نخست‌وزیری آیزنکوت",
-"paras": [
-"بنیامین نتانیاهو اعلام کرد حاضر است برای تشکیل دولت وحدت ملی، مقام نخست‌وزیری را به صورت چرخشی و موقت به گادی آیزنکوت واگذار کند و خود به عنوان نخست‌وزیر جایگزین فعالیت کند.",
-"این پیشنهاد سیاسی تنش‌های زیادی ایجاد کرده و باعث بروز اختلاف میان احزاب مختلف از جمله یهدود هتوراه و ائتلاف‌های سیاسی اسرائیل شده است.",
-"گادی آیزنکوت در واکنش اعلام کرد مسائل کلیدی سیاست‌گذاری باید در مرکز مذاکرات قرار گیرد و قرار است نشستی میان او و نتانیاهو برای بررسی این پیشنهاد برگزار شود."
-],
-"fingerprint": "2fa2ad6cab3866bfd933040cb4f5e7e4c955e39c042fae01502391f332215841"
-},
 {
 "id": "9b3adba7f116",
 "source": "The New Arab",
@@ -3359,6 +3358,16 @@
 "هم‌زمان با تلاش ائتلاف مخالفان برای آماده‌سازی جهت معرفی کابینه جدید به کنست، اختلافات داخلی میان رهبران این جناح، از جمله آویگدور لیبرمان و نفتالی بنت، درباره نحوه تعامل با نتانیاهو بر ملا شده است."
 ],
 "fingerprint": "9d71396fbe6fdd8bcbbaa106f3b15cc332347505550d7c5ed1c383ea904c296d"
+},
+{
+"id": "17df0bdcfb06",
+"source": "Haaretz",
+"fa_title": "پایان گفتگوی آیزنکوت با نتانیاهو درباره پیشنهاد نخست‌وزیری چرخشی",
+"paras": [
+"گادی آیزنکوت به گفتگوهای خود با بنیامین نتانیاهو در مقر نظامی اسرائیل پایان داد. این دیدار پس از آن صورت گرفت که نتانیاهو به آیزنکوت پیشنهاد داد در قالب یک توافق چرخشی، اولین دوره نخست‌وزیری را بر عهده بگیرد.",
+"با این حال، آیزنکوت اعلام کرده است که تنها پس از تشکیل کامل کابینه امکان پیوستن او به حکومت وجود خواهد داشت."
+],
+"fingerprint": "552f5a765c97cd5f34b01de409661222f74eec101da73c8806e90bc1967f7de0"
 }
 ],
 "uncertain": [
@@ -3611,7 +3620,8 @@
 ],
 "sent_times": [
 1795955752.1770911,
-1795955754.4974544
+1795955754.4974544,
+1795956347.2894416
 ],
 "selection_fallbacks": 0
 }
