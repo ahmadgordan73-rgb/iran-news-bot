@@ -1,11 +1,5 @@
 {
 "seen": {
-"9b130480f6fb": 1795690845.150249,
-"10ae99a77a19": 1795690845.1502504,
-"910ac7dbc039": 1795690845.150251,
-"bd0c1d3040e0": 1795690845.1502519,
-"91c74fd1443a": 1795690845.150252,
-"8cbf500a8e24": 1795690845.1502523,
 "18a03e15611b": 1795691742.5382762,
 "c7966b5f0d41": 1795691743.6146612,
 "0cc4bf7b688e": 1795691743.6146622,
@@ -2656,12 +2650,45 @@
 "bd624ae9be5e": 1795949147.6487782,
 "3719d8e29c3f": 1795949147.648779,
 "cda35a0ef58a": 1795949147.6487792,
-"1af6f54f6508": 1795949147.6487799
+"1af6f54f6508": 1795949147.6487799,
+"14bd63228780": 1795950041.230472,
+"892db402a481": 1795950046.3088703,
+"950fda976416": 1795950046.3088715,
+"4727ab49ff2c": 1795950046.3088722,
+"1bf937490d16": 1795950046.3088727,
+"478b6f093126": 1795950046.3088734,
+"3c49d5f25bb8": 1795950046.3088741,
+"34a21ace8023": 1795950046.3088748,
+"5c173977e7c6": 1795950046.308875
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "950fda976416",
+"url": "https://defence-blog.com/poland-would-send-troops-to-baltics-before-article-5-report/",
+"title": "Poland would send troops to Baltics before Article 5: report",
+"summary": "Poland would send troops to a Baltic ally under Russian attack right away, without waiting for NATO to formally invoke its collective defense clause, two ministers in Prime Minister Donald Tusk’s government told the Polish news site Onet. “In the event of a Russian provocation, Poland will immediately send armed forces to help the attacked […]",
+"ts": 1795949253,
+"date_verified": true,
+"img": "https://defence-blog.com/wp-content/uploads/2026/11/DB_image_196.jpg",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1795950046.3088691,
+"rank": 2,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "لهستان بدون انتظار برای ماده ۵ ناتو به کشورهای حوزه بالتیک نیرو می‌فرستد",
+"paras": [
+"دو وزیر در دولت لهستان در گفتگو با رسانه اونت اعلام کردند در صورت بروز هرگونه شیطنت یا تحریک نظامی محدود از سوی روسیه در کشورهای حوزه بالتیک، ورشو بدون منتظر ماندن برای فعال‌سازی رسمی ماده ۵ پیمان ناتو، بلافاصله نیروهای نظامی خود را به کمک این کشورها ارسال خواهد کرد.",
+"بر اساس این گزارش، با توجه به محدودیت‌های فعلی و روند اصلاحات در ارتش لهستان، این کشور به جای اعزام یگان‌های زرهی، نیروهای ویژه خود را به منطقه اعزام می‌کند. هدف اصلی ورشو از این اقدام ورود سریع به بحران برای جلوگیری از فروپاشی اتحاد ناتو و فشار بر سایر اعضا جهت اقدام متقابل عنوان شده است.",
+"این اظهارات در حالی مطرح می‌شود که پیش‌تر حوادث مرزی از جمله سقوط موشک‌های کروز در خاک لهستان گزارش شده بود. با این حال برخی کارشناسان امنیتی منطقه بالتیک معتقدند احتمال حمله گسترده روسیه حداقل تا سال ۲۰۳۰ بعید است."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"In reported first, Somali pirates hijack UAE ship from Yemen, security officials say",
 "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
 "Eisenkot invites Netanyahu to unity talks tonight following premiership rotation offer",
 "UAL leader Mansour Abbas calls Hamas terror group, meeting Eisenkot's demand",
@@ -2720,13 +2747,14 @@
 "More US Strikes Could Push Iran Toward the Bomb, Israeli Nuclear Expert Warns",
 "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
 "Israeli West Bank settler industries are strangling the Palestinian economy",
-"NATO's $40B Counter-Drone Push Has a Coordination Gap, Retired General Warns"
+"NATO's $40B Counter-Drone Push Has a Coordination Gap, Retired General Warns",
+"Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says"
 ],
 "usage": {
 "day": "2026-11-29",
-"gemini-3.1-flash-lite": 6,
+"gemini-3.1-flash-lite": 7,
 "gemini-3.5-flash-lite": 6,
-"gemini-3.5-flash": 8
+"gemini-3.5-flash": 9
 },
 "exhausted": {},
 "models": {
@@ -2749,16 +2777,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "468acaed34c7",
-"source": "Times of Israel",
-"fa_title": "ربایش یک فروند کشتی اماراتی توسط دزدان دریایی سومالی در رویدادی بی‌سابقه",
-"paras": [
-"مقام‌های امنیتی اعلام کردند که برای نخستین بار، شش مهاجم منتسب به دزدان دریایی سومالی موفق شدند یک فروند کشتی اماراتی را در آب‌های یمن ربوده و سپس آن را ترک کنند.",
-"بر اساس این گزارش، خدمه این کشتی سالم هستند و یک مقام سومالی هرگونه ارتباط میان این حادثه و انصارالله یمن را رد کرد."
-],
-"fingerprint": "73ccc43a418916e2c9e8809ee91dfeae45e71cb1f1954a3f3ec1bf5fb58ac8b2"
-},
 {
 "id": "b409cd9f577f",
 "source": "Al-Monitor",
@@ -3382,6 +3400,17 @@
 "به گفته این کارشناس نظامی، تجهیزات و سامانه‌های دفاعی متعددی توسط کشورهای عضو خریداری شده، اما نبود یک سیستم یکپارچه برای مدیریت حریم هوایی، ایجاد تصاویر جامع از تهدیدات را با چالش مواجه می‌کند."
 ],
 "fingerprint": "9a7a396c33cedfd28527a73262ba43d5731a44c8f45c37458fc25ca8b6f72133"
+},
+{
+"id": "1bf937490d16",
+"source": "Al-Monitor",
+"fa_title": "ائتلاف سعودی: در صورت توافق انصارالله جنگ یمن فردا پایان می‌یابد",
+"paras": [
+"ترکی المالکی، سخنگوی ائتلاف تحت رهبری عربستان در گفتگو با خبرگزاری رويترز اعلام کرد در صورت موافقت انصارالله یمن با طرح صلح سازمان ملل، جنگ یمن می‌تواند فردا به پایان برسد. با این حال، وی تأکید کرد که ائتلاف تا زمان کشاندن انصارالله به پای میز مذاکره، فشارهای نظامی خود را ادامه خواهد داد.",
+"المالکی با اشاره به پیشروی نیروهای انصارالله تا فاصله ۶۰ کیلومتری عدن، اعلام کرد که ریاض خط قرمزی حول این شهر ایجاد کرده و برای محافظت از آن هر اقدام لازم را انجام خواهد داد. وی همچنین حملات پهپادی و موشکی به زیرساخت‌ها و شهرهای عربستان را تهدیدی برای امنیت و برنامه‌های اقتصادی این کشور دانست.",
+"سخنگوی ائتلاف اعزام نیروهای زمینی عربستان به داخل خاک یمن را رد کرد و افزود نیروهای دولتی یمن توان لازم را دارند. وی همچنین اتمام ذخایر موشک‌های پدافند هوایی عربستان را تکذیب و تأکید کرد ریاض توانایی کامل برای دفاع از کشور خود را دارد."
+],
+"fingerprint": "cb3c5251bf22f6f2a89e9c1e75f640983e927ccefb9bc2f58d183a2ff0a36608"
 }
 ],
 "uncertain": [
@@ -3634,7 +3663,8 @@
 ],
 "sent_times": [
 1795949165.2264476,
-1795949167.6319826
+1795949167.6319826,
+1795950051.7971017
 ],
 "selection_fallbacks": 0
 }
