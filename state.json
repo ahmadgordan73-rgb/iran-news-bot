@@ -1,18 +1,5 @@
 {
 "seen": {
-"142f85284bcf": 1795689051.352354,
-"d96c0dcfe4a6": 1795689051.3523555,
-"0ac5224c355d": 1795689051.3523562,
-"078cab4f34b3": 1795689944.1332235,
-"4a35ae62a525": 1795689944.1332254,
-"670c3d494be5": 1795689944.1332266,
-"7adfde17c209": 1795689945.2730575,
-"e813efe389be": 1795689945.2730596,
-"b2fda38031e8": 1795689945.27306,
-"864fb771cfdb": 1795689945.2730603,
-"dd9d7811d80e": 1795689945.2730603,
-"a09d216bba8d": 1795689945.2730608,
-"1c9a3da20bea": 1795689945.273061,
 "9b130480f6fb": 1795690845.150249,
 "10ae99a77a19": 1795690845.1502504,
 "910ac7dbc039": 1795690845.150251,
@@ -2660,38 +2647,20 @@
 "03d9a7320169": 1795948245.4976876,
 "7da30ccdda05": 1795948245.4976888,
 "2eee70df738a": 1795948245.4976904,
-"7288d00cb277": 1795948245.497691
+"7288d00cb277": 1795948245.497691,
+"66fa31110a0d": 1795949139.9519641,
+"c6c855fcf6bc": 1795949139.9519713,
+"1848c76282d5": 1795949139.9519727,
+"01d6a18d87e3": 1795949139.9521263,
+"2b803b8b38d7": 1795949147.6487772,
+"bd624ae9be5e": 1795949147.6487782,
+"3719d8e29c3f": 1795949147.648779,
+"cda35a0ef58a": 1795949147.6487792,
+"1af6f54f6508": 1795949147.6487799
 },
 "pending": [],
-"ready": [
-{
-"id": "afd92e1d2aa5",
-"url": "https://www.military.com/nato-40b-counter-drone-push-has-a-coordination-gap-retired-general-warns",
-"title": "NATO's $40B Counter-Drone Push Has a Coordination Gap, Retired General Warns",
-"summary": "NATO is investing more than $40 billion in counter-drone defenses over five years, but a retired general warns that purchasing sophisticated technology will accomplish little if the agencies responsible for protecting the skies lack the infrastructure, training and coordination to use it effectively.",
-"ts": 1795946415,
-"date_verified": true,
-"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026-04/ApNewsroom_Russia_Ukraine_War_17356.jpg",
-"source": "Military.com",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1795947345.3701687,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "هشدار درباره چالش‌های ناتو در طرح ۴۰ میلیارد دلاری پدافند پهپادی",
-"paras": [
-"یک ژنرال بازنشسته اسرائیلی هشدار داد سرمایه‌گذاری ۴۰ میلیارد دلاری ناتو در حوزه پدافند ضدپهپادی، در صورت عدم وجود زیرساخت‌ها، آموزش و هماهنگی لازم میان دستگاه‌های مربوطه، کارایی مطلوبی نخواهد داشت.",
-"یارون روزن، فرمانده سابق سامانه سایبری ارتش اسرائیل، تاکید کرد نفوذ گسترده و ارزان پهپادها شکاف بزرگ هماهنگی میان تجهیزات مختلف شناسایی و مقابله را نمایان کرده است.",
-"به گفته این کارشناس نظامی، تجهیزات و سامانه‌های دفاعی متعددی توسط کشورهای عضو خریداری شده، اما نبود یک سیستم یکپارچه برای مدیریت حریم هوایی، ایجاد تصاویر جامع از تهدیدات را با چالش مواجه می‌کند."
-],
-"format_version": 3,
-"short_format": false
-}
-],
+"ready": [],
 "posted_titles": [
-"Ukraine restricts reporting on impact of Russian strikes",
-"Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
 "In reported first, Somali pirates hijack UAE ship from Yemen, security officials say",
 "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
 "Eisenkot invites Netanyahu to unity talks tonight following premiership rotation offer",
@@ -2749,13 +2718,15 @@
 "Eisenkot bloc prepares for potential government vote, lawmakers told to remain in Israel",
 "Iran says two tankers hit naval mines in Strait of Hormuz",
 "More US Strikes Could Push Iran Toward the Bomb, Israeli Nuclear Expert Warns",
-"Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports"
+"Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports",
+"Israeli West Bank settler industries are strangling the Palestinian economy",
+"NATO's $40B Counter-Drone Push Has a Coordination Gap, Retired General Warns"
 ],
 "usage": {
 "day": "2026-11-29",
-"gemini-3.1-flash-lite": 5,
+"gemini-3.1-flash-lite": 6,
 "gemini-3.5-flash-lite": 6,
-"gemini-3.5-flash": 7
+"gemini-3.5-flash": 8
 },
 "exhausted": {},
 "models": {
@@ -2778,27 +2749,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "f25774a0b413",
-"source": "France 24",
-"fa_title": "محدودیت جدید اوکراین بر انتشار اخبار حملات روسیه",
-"paras": [
-"اوکراین روز شنبه اعلام کرد که رسانه‌ها را از انتشار جزئیات مربوط به تأثیر حملات روسیه بر زیرساخت‌های حیاتی این کشور منع می‌کند.",
-"این اقدام با هدف دشوار کردن ارزیابی میزان موفقیت حملات برای مسکو در آستانه فصل سرما اتخاذ شده است."
-],
-"fingerprint": "c74b0c95526e42359c73e7c7de1d5524fb6debf465ffe56af03b35efc8f688dc"
-},
-{
-"id": "edd71e7fb9d8",
-"source": "The War Zone",
-"fa_title": "تلاش روسیه برای ردیابی کشتی مادر اوکراینی پس از حملات پهپادی در بنغازی",
-"paras": [
-"روسیه پس از حملات پهپادی اخیر به بنغازی در لیبی که به غرق شدن یک ناو روسی و آسیب دیدن یک فروند کشتی باری انجامید، تلاش‌های خود را برای یافتن کشتی مادر اوکراینی افزایش داده است.",
-"منابع اطلاعاتی اعلام کردند مسکو قصد دارد برای ردیابی این کشتی و شناسایی تحرکات دریایی، هواپیمای گشت دریایی ایلیوشین ایل-۳۸ را مستقر کند و رادارهای نظارت دریایی مونولیت-بی را به نیروهای ژنرال خلیفه حفتر تحویل دهد.",
-"این حملات چالش‌های جدیدی را برای حضور نظامی و لجستیکی روسیه در لیبی ایجاد کرده است؛ منطقه‌ای که پس از کاهش حضور مسکو در پایگاه‌های سوریه، به مرکز پشتیبانی عملیات آن در مدیترانه و آفریقا تبدیل شده است."
-],
-"fingerprint": "21010dc82ea40c89ae045a2e269120820039cf1f154579b6a5e47297723fa4b5"
-},
 {
 "id": "468acaed34c7",
 "source": "Times of Israel",
@@ -3410,6 +3360,28 @@
 "انصارالله یمن اعلام کرده است که این تهدیدات در پاسخ به حمله ادعایی ریاض به یکی از بنادر تحت کنترل این جنبش صورت می‌گیرد."
 ],
 "fingerprint": "3e5abfa12513b4bb3c846950b52fda64dbc4af952b8e359dd82b8980724f8fc1"
+},
+{
+"id": "3719d8e29c3f",
+"source": "Al Jazeera",
+"fa_title": "مصادره گسترده اراضی کرانه باختری برای احداث شهرک‌های صنعتی اسرائیل",
+"paras": [
+"مقامات رژیم صهیونیستی با ابلاغ اخطاریه‌ای قصد دارند ۱۵۰۰ دونم از اراضی روستای ام صفا در شمال رام‌الله را برای ساخت یک شهرک صنعتی جدید مصادره کنند. این اقدام در راستای استراتژی گسترده‌تر تل‌آویو برای شکننده کردن اقتصاد فلسطین و اتصال شهرک‌های صهیونیست‌نشین کرانه باختری به یکدیگر صورت می‌گیرد.",
+"به گفته منابع محلی و کارشناسان، ساخت این شهرک‌های صنعتی باعث زمین‌گیر شدن کشاورزی، قطع دسترسی مردم به زمین‌هایشان و محاصره کامل روستاهای فلسطینی شده است. تاکنون ۴۷۰۰ دونم از مجموع ۴۸۰۰ دونم اراضی ام صفا مصادره شده و تنها حدود ۱۰۰ دونم برای سکونت ۷۵۰ نفر از اهالی باقی مانده است.",
+"طبق گزارش کمیسیون مقاومت در برابر دیوار و شهرک‌سازی، اسرائیل هم‌اکنون ۲۸ منطقه صنعتی غیرقانونی را در کرانه باختری و قدس شرقی اداره می‌کند. این طرح‌ها با گسترش زیرساخت‌های جاده‌ای و محدود کردن تردد فلسطینی‌ها از طریق صدها ایست بازرسی، به دنبال ادغام کامل اقتصاد کرانه باختری در چرخه تولید رژیم صهیونیستی هستند."
+],
+"fingerprint": "f214db56691710b82d22f0c9cf53115388a19b734efe96ee04b601c798051d84"
+},
+{
+"id": "afd92e1d2aa5",
+"source": "Military.com",
+"fa_title": "هشدار درباره چالش‌های ناتو در طرح ۴۰ میلیارد دلاری پدافند پهپادی",
+"paras": [
+"یک ژنرال بازنشسته اسرائیلی هشدار داد سرمایه‌گذاری ۴۰ میلیارد دلاری ناتو در حوزه پدافند ضدپهپادی، در صورت عدم وجود زیرساخت‌ها، آموزش و هماهنگی لازم میان دستگاه‌های مربوطه، کارایی مطلوبی نخواهد داشت.",
+"یارون روزن، فرمانده سابق سامانه سایبری ارتش اسرائیل، تاکید کرد نفوذ گسترده و ارزان پهپادها شکاف بزرگ هماهنگی میان تجهیزات مختلف شناسایی و مقابله را نمایان کرده است.",
+"به گفته این کارشناس نظامی، تجهیزات و سامانه‌های دفاعی متعددی توسط کشورهای عضو خریداری شده، اما نبود یک سیستم یکپارچه برای مدیریت حریم هوایی، ایجاد تصاویر جامع از تهدیدات را با چالش مواجه می‌کند."
+],
+"fingerprint": "9a7a396c33cedfd28527a73262ba43d5731a44c8f45c37458fc25ca8b6f72133"
 }
 ],
 "uncertain": [
@@ -3661,9 +3633,8 @@
 }
 ],
 "sent_times": [
-1795947352.320448,
-1795947354.7384722,
-1795948248.747754
+1795949165.2264476,
+1795949167.6319826
 ],
 "selection_fallbacks": 0
 }
