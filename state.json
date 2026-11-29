@@ -1,11 +1,5 @@
 {
 "seen": {
-"acb51e1aaa17": 1795732248.9166572,
-"eb144b892cd2": 1795732248.9166584,
-"eec81d4c9b01": 1795732248.9166586,
-"042c7d98dddd": 1795732248.9166594,
-"0a9e6adb1ce4": 1795732248.9166596,
-"7618f92a87ea": 1795733143.014709,
 "7e177b1ba1d2": 1795733148.474657,
 "8e8dfeaedeb9": 1795733148.4746583,
 "d46973871329": 1795733148.474659,
@@ -2556,12 +2550,19 @@
 "bbc5789c6ab5": 1795991443.4825945,
 "9e74972e7adf": 1795991443.4825964,
 "a46b7306ad2c": 1795991443.4825969,
-"7310dcab1307": 1795991443.4825976
+"7310dcab1307": 1795991443.4825976,
+"3e6144a65d12": 1795992342.2172236,
+"e9cc8f36cec3": 1795992342.2177742,
+"18c2a5cab413": 1795992342.2177954,
+"c74de7982e44": 1795992343.068472,
+"e1fb55e40ac1": 1795992343.068473,
+"baa0e6f244c3": 1795992343.0684738,
+"2447e164bc61": 1795992343.0684743,
+"c3d945b9a67d": 1795992343.0684757
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Saudi-led coalition strikes Houthi targets in Yemen",
 "Eisenkot bloc prepares for potential government vote, lawmakers told to remain in Israel",
 "Iran says two tankers hit naval mines in Strait of Hormuz",
 "More US Strikes Could Push Iran Toward the Bomb, Israeli Nuclear Expert Warns",
@@ -2620,12 +2621,13 @@
 "Houthis say they targeted Saudi gas facilities and port of Jeddah",
 "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
 "Israeli drone strikes injure five Palestinians in Gaza",
-"Bennett flew to UAE to consult with Emirati leadership on potential unity government — sources"
+"Bennett flew to UAE to consult with Emirati leadership on potential unity government — sources",
+"Under pressure from U.S., Israel approves Gaza peace force deployment"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 17,
-"gemini-3.5-flash-lite": 65,
+"gemini-3.5-flash-lite": 67,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -2655,16 +2657,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "bec6f8e9c293",
-"source": "Al Jazeera",
-"fa_title": "حملات هوایی ائتلاف سعودی به مراکز تولید موشک و پهپاد انصارالله یمن",
-"paras": [
-"ائتلاف تحت رهبری عربستان سعودی ویدیویی از حملات هوایی جدید خود در یمن منتشر کرد که طبق اعلام این ائتلاف، «منابع حیاتی» ساخت موشک و پهپاد انصارالله یمن را هدف قرار داده است.",
-"این حملات در پی رهگیری موشک‌های بالستیک شلیک‌شده به سمت ریاض طی شب گذشته توسط مقامات سعودی صورت گرفته است."
-],
-"fingerprint": "ca15b28371bf3fef43381fed8b6008c4e619e63d10c1ee734569fdf5abd52b21"
-},
 {
 "id": "6c6141f959be",
 "source": "ynet",
@@ -3290,6 +3282,16 @@
 "اگرچه رهبر امارات از بیان نظری قطعی خودداری کرد، اما بنت با این برداشت که ابوظبی از ائتلاف با نتانیاهو حمایت می‌کند، امارات را ترک کرد. دفتر بنت اعلام کرد که او درباره سیاست داخلی با رهبران خارجی گفتگو نمی‌کند."
 ],
 "fingerprint": "1b81545456928af7f13ce48ea5f97eb981692d5ad5d5a7ad7108e571680172dd"
+},
+{
+"id": "baa0e6f244c3",
+"source": "Axios",
+"fa_title": "تصویب مجدد استقرار نیروی بین‌المللی در غزه توسط کابینه اسرائیل",
+"paras": [
+"دفتر نخست‌وزیری اسرائیل اعلام کرد که کابینه امنیتی این رژیم تحت فشار ایالات متحده و شورای صلح دونالد ترامپ، با استقرار اولیه نیروی تثبیت بین‌المللی در غزه موافقت کرده است. این تصمیم در حالی اتخاذ شده که نتانیاهو همچنان نسبت به خلع سلاح حماس تردید جدی دارد.",
+"این نیروی چندملیتی که توسط یک ژنرال ارتش آمریکا فرماندهی می‌شود، ماموریت دارد با دولت تکنوکرات جدید فلسطین برای خلع سلاح گروه‌های مسلح و برچیدن زیرساخت‌های نظامی همکاری کند. در همین حال، نیکلای ملادونو، نماینده ارشد شورای صلح، از این اقدام استقبال کرده است."
+],
+"fingerprint": "25db0c20de2e53e4170115d7db2a24a1b9dce69f7bcb3b247383fcb3190c42a9"
 }
 ],
 "uncertain": [
@@ -3540,6 +3542,8 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1795992344.9243574
+],
 "selection_fallbacks": 0
 }
