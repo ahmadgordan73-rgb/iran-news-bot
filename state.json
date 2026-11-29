@@ -1,16 +1,5 @@
 {
 "seen": {
-"15402d0ec907": 1795679146.3677824,
-"72778645b325": 1795679146.3677843,
-"a2e6fdd2beca": 1795679146.367785,
-"45ee6919c5e0": 1795679146.3677852,
-"dfbc91ef9666": 1795679146.3677857,
-"4804166966d9": 1795679146.3677864,
-"ce21a8c48246": 1795679146.3677871,
-"afed9f7a882b": 1795679146.3677876,
-"4085531e193d": 1795679146.3677878,
-"b988217ed882": 1795679146.367788,
-"6776d706ed18": 1795679146.3677883,
 "bdfa8f27655a": 1795680057.1779964,
 "c59d497d8ec2": 1795680057.1779976,
 "c3e20a1de6ff": 1795680057.1779983,
@@ -2687,12 +2676,12 @@
 "0545fb1303a3": 1795937444.2518847,
 "15b2b8366b7c": 1795937444.2518854,
 "53a053ca4c2f": 1795937444.2518861,
-"fff2fd75fb9a": 1795937444.2518873
+"fff2fd75fb9a": 1795937444.2518873,
+"6da9060e8a77": 1795938348.2212377
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Makkah Alliance — from strategic vision to collective defense",
 "Iranian army official: 'Enemy has neither the capability nor the desire to launch a ground war'",
 "Nine arrested after Jewish rioters attack utility workers; Eisenkot vows to end ‘anarchy’",
 "UN rapporteur heads to Mexico after being barred from Costa Rica",
@@ -2751,11 +2740,12 @@
 "Pakistan army holds send-off ceremony for troops deploying to Saudi Arabia",
 "Hezbollah rejects internationalizing the ‘framework agreement’ between Lebanon and Israel",
 "Pakistan to deploy troops to Saudi Arabia following Houthi attacks",
-"Palestinian killed, three others wounded in Israeli attacks on Gaza"
+"Palestinian killed, three others wounded in Israeli attacks on Gaza",
+"Britain is working to restrict the flow of weapons to the Houthis – UK official"
 ],
 "usage": {
 "day": "2026-11-28",
-"gemini-3.1-flash-lite": 47,
+"gemini-3.1-flash-lite": 49,
 "gemini-3.6-flash": 14,
 "gemini-3.5-flash-lite": 98
 },
@@ -2785,16 +2775,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "3984373eba61",
-"source": "Arab News",
-"fa_title": "نشست کمیته راهبردی ائتلاف مکه در اسلام‌آباد",
-"paras": [
-"نشست کمیته سیاسی و دفاعی راهبردی ائتلاف مکه در اسلام‌آباد در حالی برگزار شد که ضرورت دفاع جمعی با توجه به ادامه تحولات منطقه‌ای و تهدید امنیت دریایی در خلیج فارس و دریای سرخ افزایش یافته است.",
-"این نشست گامی مهم در جهت اجرایی کردن توافق مکه و توسعه سازوکارهای حقوقی و نهادی برای مقابله با چالش‌های امنیتی منطقه محسوب می‌شود."
-],
-"fingerprint": "ff21c7a25913ec0472f5096b2eb4f3a7e428427d2ba6aa88445aaa76cdc7b77a"
-},
 {
 "id": "4217fca237d0",
 "source": "Middle East Eye",
@@ -3416,6 +3396,16 @@
 "در حادثه‌ای جداگانه، شبکه خبری قدس اعلام کرد که یک کودک فلسطینی نیز در نزدیکی شهر حمد در شمال خان‌یونس هدف تیراندازی نیروهای نظامی اسرائیل قرار گرفته و زخمی شده است."
 ],
 "fingerprint": "44cb09315754bca72ca83decad06ce929c83223ad968b937bd90ec7f9e1f9540"
+},
+{
+"id": "6da9060e8a77",
+"source": "Arab News",
+"fa_title": "تلاش لندن برای محدودسازی ارسال تسلیحات به انصارالله یمن",
+"paras": [
+"دولت بریتانیا اعلام کرد که از طریق شورای امنیت سازمان ملل متحد در حال پیگیری اقداماتی برای محدود کردن جریان ارسال تسلیحات به نیروهای انصارالله یمن است. مقامات لندن ضمن محکوم کردن حملات اخیر این گروه، بر ضرورت دستیابی به یک راهکار سیاسی برای پایان دادن به درگیری‌ها تأکید کردند.",
+"جاسلین والر، سخنگوی بریتانیا در امور خاورمیانه، حملات اخیر انصارالله را غیرقابل‌قبول خواند. وی همچنین تصریح کرد که بریتانیا ضمن تأکید بر تعهد خود به حفظ امنیت کشورهای حوزه خلیج فارس، به ارائه کمک‌های بشردوستانه به یمن ادامه می‌دهد."
+],
+"fingerprint": "981bfb40e9ed2ed0ad9ea780ed5409dac0bc622194c7f99679706f4127f934af"
 }
 ],
 "uncertain": [
@@ -3667,9 +3657,7 @@
 }
 ],
 "sent_times": [
-1795936591.7140598,
-1795937447.11042,
-1795937449.5071785
+1795938352.092756
 ],
 "selection_fallbacks": 0
 }
