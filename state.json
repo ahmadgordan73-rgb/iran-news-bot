@@ -1,20 +1,5 @@
 {
 "seen": {
-"28fb1e929b99": 1795692644.5158865,
-"60a9dc373c98": 1795692644.5161185,
-"9a1e3c929f3d": 1795692644.516121,
-"bc078c1fbd57": 1795692644.5161226,
-"522641d17572": 1795692644.516124,
-"2dbae0c00b20": 1795692644.516125,
-"9565cbdd8b8a": 1795692644.5162032,
-"1a9669d7ce37": 1795692645.3994784,
-"595f1f61b2d6": 1795692645.3994808,
-"8181042eafdb": 1795692645.3994813,
-"c0e038b37c46": 1795692645.399482,
-"955fb0b60203": 1795692645.399483,
-"3a30f67fb9ba": 1795692645.3994832,
-"84cea86851e7": 1795692645.3994834,
-"3a219c624932": 1795692645.399484,
 "a0a29aae0339": 1795693544.6579711,
 "b9e3998d422a": 1795693545.3631604,
 "d79706ee0466": 1795693545.363162,
@@ -2652,14 +2637,41 @@
 "791e1c8c145b": 1795950941.1032548,
 "d9592ea990c6": 1795950941.103255,
 "a3c392dc14da": 1795950941.103256,
-"da4ea8399cff": 1795950941.1032562
+"da4ea8399cff": 1795950941.1032562,
+"277780eb5a68": 1795951842.1503987,
+"9396dd92d44f": 1795951842.1505852,
+"3ff123320b76": 1795951915.276964,
+"b2edd530078c": 1795951915.276965,
+"93a67714eb99": 1795951915.2769656,
+"ec1e584e669e": 1795951915.276966
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "93a67714eb99",
+"url": "https://www.newarab.com/news/eight-dead-after-drone-hits-vehicle-sudan",
+"title": "Eight dead after drone hits vehicle in Sudan",
+"summary": "A drone strike killed eight people travelling to a market on Sunday in Sudan's West Kordofan state, largely controlled by the paramilitary Rapid Support Forces (RSF), two witnesses and an RSF source told AFP . The RSF has been battling Sudan's army since April 2023 in a war that has killed tens of thousands of people and uprooted millions more. Witnesses said the vehicle, carrying villagers and goods for sale, was travelling from the village of Fakouki in Wad Banda locality to the market in Ghubeish when it was hit. \"The vehicle was completely burned,\" one witness told AFP in a text message. \"We pulled eight bodies from the vehicle and buried them at the same location,\" another witness said. An RSF source blamed the attack on Sudan's army, an allegation the military denied. \"We do not target civilians under any circumstances. On the contrary, we seek to protect them from the RSF militia,\" a military source told AFP . AFP could not independently verify the circumstances of the attack. The wider Kordofan region, which includes North, South and West Kordofan, has become a major front in Sudan's war, with both sides battling for control of strategic roads linking central Sudan to RSF-held Darfur , as well as key oil-producing areas. In recent weeks, the army and allied forces have advanced across parts of West Kordofan, capturing Al-Khuway, about 100 kilometres (62 miles) northeast of Al-Nuhud, a key gateway to Darfur and one of the RSF's most important logistical hubs. Both sides have increasingly relied on drones to strike distant targets without risking their fighters. Last week, a drone strike on a truck carrying passengers and goods in the RSF-held town of Ghubeish killed 11 people and wounded nine, a local medical source said. Drone strikes killed more than 1,100 civilians across Sudan in the first half of the year, according to the UN.",
+"ts": 1795949650.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1795951915.2769625,
+"rank": 3,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "کشته شدن ۸ غیرنظامی در حمله پهپادی به خودروی حامل روستاییان در سودان",
+"paras": [
+"بر اثر حمله پهپادی به یک خودروی مسافربری در استان کردفان غربی سودان، دست‌کم هشت نفر جان خود را از دست دادند. شاهدان عینی اعلام کردند این خودرو حامل روستاییان و کالاهایی به مقصد بازار بود که به طور کامل در آتش سوخت.",
+"منابع وابسته به نیروهای پشتیبانی سریع (RSF) ارتش سودان را مسئول این حمله دانستند، اما ارتش با رد این اتهام تاکید کرد که غیرنظامیان را هدف قرار نمی‌دهد. منطقه کردفان به دلیل خطوط مواصلاتی استراتژیک و منابع نفتی، به یکی از محورهای اصلی درگیری میان دو طرف تبدیل شده است."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"UAL leader Mansour Abbas calls Hamas terror group, meeting Eisenkot's demand",
-"Israel’s Eisenkot offers immediate talks with Netanyahu to test seriousness",
-"Mansour Abbas declares Hamas a terrorist organization for first time amid coalition talks",
 "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
 "Eisenkot invites Netanyahu to immediate coalition talks after rotating PM offer",
 "Eisenkot invites Netanyahu to Israel coalition talks after rotating PM offer",
@@ -2716,13 +2728,16 @@
 "NATO's $40B Counter-Drone Push Has a Coordination Gap, Retired General Warns",
 "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
 "Iran parliament passes bill allowing non-clerics to be intelligence minister",
-"Poland would send troops to Baltics before Article 5: report"
+"Poland would send troops to Baltics before Article 5: report",
+"Netanyahu and Eisenkot hold talks on unity government as both keep Arab parties out",
+"Russian strikes on Ukraine kill three as Moscow claims to capture village",
+"Saab to supply Ukraine with Giraffe 1X radars in $493M deal"
 ],
 "usage": {
 "day": "2026-11-29",
-"gemini-3.1-flash-lite": 8,
+"gemini-3.1-flash-lite": 9,
 "gemini-3.5-flash-lite": 6,
-"gemini-3.5-flash": 10
+"gemini-3.5-flash": 11
 },
 "exhausted": {},
 "models": {
@@ -2745,38 +2760,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "5297a84f2a70",
-"source": "Haaretz",
-"fa_title": "منصور عباس حماس را سازمان تروریستی دانست",
-"paras": [
-"منصور عباس، رهبر فهرست متحد عربی، در مصاحبه‌ای با کانال ۱۲ تلویزیون اسرائیل اعلام کرد که حماس یک سازمان تروریستی است.",
-"این موضع‌گیری در راستای برآورده کردن یکی از شرط‌های گادی آیزنکوت، رهبر حزب یشار، برای پیوستن به دولت احتمالی او مطرح شده است."
-],
-"fingerprint": "67599790c594fa7cbcde2e0b4737766cec0d4106df6b616beae2d7150b5163f3"
-},
-{
-"id": "7113b9cc2632",
-"source": "Al Jazeera",
-"fa_title": "پیشنهاد آیزنکوت به نتانیاهو برای برگزاری مذاکرات فوری وحدت",
-"paras": [
-"گادی آیزنکوت، رهبر حزب یشار، از بنیامین نتانیاهو خواست برای سنجش میزان جدی بودن پیشنهاد دولت وحدت ملی، امشب در نشستی فوری شرکت کند.",
-"پیش‌تر نتانیاهو پیشنهاد داده بود که نخست‌وزیری چرخشی اجرا شود و آیزنکوت به عنوان نخست‌وزیر اول در راس کار قرار گیرد.",
-"آیزنکوت متعهد شده که دولت جدید اسرائیل را تا مهلت قانونی ششم دسامبر معرفی کند، در حالی که یائیر گولان و یوسف جبارین با این پیشنهاد مخالفت کرده‌اند."
-],
-"fingerprint": "e3d0ea7ce31f8dea801eca14d8b991c51a8c0d433fc3b11caf4adcfc31fc8aca"
-},
-{
-"id": "4184aec67958",
-"source": "ynet",
-"fa_title": "منصور عباس حماس را سازمان تروریستی خواند",
-"paras": [
-"منصور عباس، رئیس حزب فهرست عربی متحد (رعم)، در مصاحبه‌ای با شبکه ۱۲ تلویزیون اسرائیل برای نخستین بار حماس را به صراحت یک سازمان تروریستی توصیف کرد. وی گفت که اقدامات این جنبش را تروریستی می‌داند و این موضع‌گیری به دلیل شرایط سیاسی کنونی اتخاذ نشده است.",
-"این اظهارات در حالی مطرح می‌شود که حزب رعم در حال مذاکره برای ورود به ائتلاف دولتی آینده به رهبری گادی آیزنکوت است. عباس پیش‌تر از ابراز صریح این موضع خودداری کرده بود، اما اذعان کرد که نمایندگان عرب اخیراً از طرح قانونی تشکیل کمیته تحقیق حمایت کرده‌اند که در آن به اقدامات حماس اشاره شده است.",
-"عباس با اشاره به پیچیدگی‌های این موضع‌گیری برای جامعه عرب اسرائیل و روابط با فلسطینیان، ابراز نگرانی کرد که این اقدام ممکن است توانایی او را به عنوان پلی میان جوامع تضعیف کند و حتی خطراتی برای خانواده‌اش به همراه داشته باشد."
-],
-"fingerprint": "d20db169432c1ba759f6e3620d4802a338734fd736442c1fbda195eb43ae22ba"
-},
 {
 "id": "5543ddefb78e",
 "source": "Middle East Eye",
@@ -3378,6 +3361,39 @@
 "این اظهارات در حالی مطرح می‌شود که پیش‌تر حوادث مرزی از جمله سقوط موشک‌های کروز در خاک لهستان گزارش شده بود. با این حال برخی کارشناسان امنیتی منطقه بالتیک معتقدند احتمال حمله گسترده روسیه حداقل تا سال ۲۰۳۰ بعید است."
 ],
 "fingerprint": "644e44de4555c950b13b202e33fadd549f26ff007013d0dc9d690a069b1de960"
+},
+{
+"id": "b2edd530078c",
+"source": "Middle East Eye",
+"fa_title": "آغاز رایزنی‌های نتانیاهو و آیزنکوت برای تشکیل دولت ائتلافی بدون احزاب عربی",
+"paras": [
+"بنیامین نتانیاهو و گادی آیزنکوت، رهبران جناح‌های رقیب در اسرائیل، مذاکرات خود را برای بررسی احتمال تشکیل یک دولت ائتلاف ملی در تل‌آویو آغاز کردند. این رایزنی‌ها پس از آن صورت می‌گیرد که نتانیاهو پیشنهاد داد آیزنکوت در یک توافق چرخشی، ابتدا به عنوان نخست‌وزیر خدمت کند و نتانیاهو به عنوان جانشین او فعالیت داشته باشد.",
+"آیزنکوت که تا ۶ دسامبر برای تشکیل دولت مهلت دارد، اعلام کرده که آمادگی حزب لیکود برای ائتلاف واقعی را طی ۲۴ ساعت ارزیابی می‌کند. با این حال، او حزب لیکود را به تعلل در پاسخگویی به طرح پیشنهادی قبلی خود متهم کرده و تاکید دارد که مذاکرات باید بر اساس طرح سیاست‌گذاری ارائه شده باشد، نه فقط بیانیه‌های عمومی.",
+"در همین حال، هر دو جریان اصلی سیاسی اسرائیل از تکیه بر احزاب عربی برای بستر‌سازی اکثریت پارلمانی خودداری کرده‌اند. در حال حاضر، احزاب به ۶۱ کرسی برای تصدی اکثریت در کنست ۱۲۰ نفره نیاز دارند اما به دلیل بن‌بست‌های ائتلافی، هنوز هیچ یک به این رقم دست نیافته‌اند."
+],
+"fingerprint": "99acfcf80baa812df3586a3abd1df86ae4f9a2834449a6dad370f0eb957191c0"
+},
+{
+"id": "ec1e584e669e",
+"source": "Al Jazeera",
+"fa_title": "تداوم حملات متقابل هوایی میان روسیه و اوکراین و ادعای پیشروی در دنیپروپتروفسک",
+"paras": [
+"حملات سنگین پهپادی و موشکی میان روسیه و اوکراین شبانه ادامه یافت؛ مقامات اوکراینی از کشته شدن حداقل سه نفر در مناطقی از جمله اودسا، زاپروژیا و پولتاوا خبر دادند. در مقابل، وزارت دفاع روسیه اعلام کرد که ظرف یک شب بیش از ۱۰۰۰ پهپاد اوکراینی را در مناطق مختلف رهگیری و سرنگون کرده است.",
+"وزارت دفاع روسیه همچنین مدعی شد که نیروهای این کشور روستای کولومیتسی در منطقه دنیپروپتروفسک اوکراین را به تصرف خود درآورده و زیرساخت‌های انرژی و فرودگاه‌های نظامی اوکراین را هدف حملات دقیق قرار داده‌اند.",
+"شدت گرفتن حملات هوایی در حالی رخ می‌دهد که تلاش‌های دیپلماتیک با میانجی‌گری آمریکا برای پایان دادن به جنگ ادامه دارد. ولودیمیر زلنسکی، رئیس‌جمهور اوکراین اعلام کرده که کشورش برای آتش‌بس در خطوط مقدم آماده است، اما الحاق رسمی سرزمین‌های اشغالی به روسیه را نخواهد پذیرفت."
+],
+"fingerprint": "c8b8b20d4678c04c5f21f90bb7418e98f20a7fd5ef6694f4d680699d6e62472b"
+},
+{
+"id": "3ff123320b76",
+"source": "Defence Blog",
+"fa_title": "قرارداد ۴۹۳ میلیون دلاری اوکراین با شرکت ساب برای خرید رادارهای ژراف",
+"paras": [
+"اوکراین قراردادی به ارزش ۴۵۰ میلیون یورو (۴۹۳ میلیون دلار) با شرکت سوئدی ساب برای تحویل رادارهای پدافندی Giraffe 1X امضا کرد. این رادارهای فشرده سه بعدی قادر به شناسایی، رهگیری و طبقه‌بندی پهپادها، موشک‌های کروز، هواپیماها و پرتابه‌های توپخانه و خمپاره هستند.",
+"طبق اعلام وزارت دفاع اوکراین و شرکت ساب، تحویل این سامانه‌ها در سال ۲۰۲۷ انجام خواهد شد. این رادارها در پیکربندی ماژولار فشرده خریداری شده‌اند که قابلیت نصب بر روی خودروهای سبک را دارا بوده و پوشش پدافند هوایی بسیار برد کوتاه را تقویت می‌کنند.",
+"این توافق در حالی صورت می‌گیرد که سوئد تجهیزات نظامی دیگری از جمله هواپیمای هشدار زودهنگام ASC 890 و جنگنده‌های گریفین را نیز برای تحویل به اوکراین در برنامه‌های حمایتی خود قرار داده است."
+],
+"fingerprint": "04bc9b3136a4ff1524b960a880e89c3acb2294f23699b5f3be4fbbdbb1408ea4"
 }
 ],
 "uncertain": [
@@ -3629,8 +3645,9 @@
 }
 ],
 "sent_times": [
-1795950980.1059802,
-1795950982.4928186
+1795951925.4560032,
+1795951928.0113256,
+1795951930.5474327
 ],
 "selection_fallbacks": 0
 }
