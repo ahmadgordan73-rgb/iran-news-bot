@@ -1,9 +1,5 @@
 {
 "seen": {
-"7fbf5928b171": 1795671043.2282963,
-"22d06ad88369": 1795671044.7950776,
-"db17caf736b3": 1795671044.7950792,
-"6cd000eb5d49": 1795671044.7950797,
 "a0def61fe487": 1795671942.388378,
 "aae33c1cefef": 1795671942.3883786,
 "64295f87145a": 1795671942.388379,
@@ -2718,12 +2714,13 @@
 "daa1b0777daf": 1795928443.974179,
 "875a3e4ec6a3": 1795928443.9741805,
 "3700f7d3daf3": 1795929343.4864933,
-"105fb4fbe2e7": 1795929343.4864957
+"105fb4fbe2e7": 1795929343.4864957,
+"5f52c046defd": 1795930248.9906244,
+"0ee2df73dd53": 1795930248.9906266
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Keep Russia-Ukraine war out of the Mediterranean, Italy tells Zelenskyy",
 "Putin raises flag on Russia’s first Zircon-armed submarine",
 "Russian flotilla bound for Libya turns back after warship sinks",
 "Norse Atlantic ends flights: How Iran war continues to batter aviation",
@@ -2782,11 +2779,12 @@
 "US forces respond to suspected Iranian drone activity at UK air base",
 "UN chief calls for end to 'creeping spectre of annexation in West Bank'",
 "UN chief condemns Israeli killing of two Doctors Without Borders staff",
-"Israeli settlers assault Spanish journalist covering violence against Palestinians"
+"Israeli settlers assault Spanish journalist covering violence against Palestinians",
+"Several Palestinians injured, properties damaged in West Bank settler violence"
 ],
 "usage": {
 "day": "2026-11-28",
-"gemini-3.1-flash-lite": 32,
+"gemini-3.1-flash-lite": 34,
 "gemini-3.6-flash": 14,
 "gemini-3.5-flash-lite": 97
 },
@@ -2816,16 +2814,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "cca153a43c30",
-"source": "Sky News",
-"fa_title": "هشدار ایتالیا به زلنسکی درباره کشیده شدن جنگ به مدیترانه",
-"paras": [
-"رئیس‌جمهور ایتالیا به ولودیمیر زلنسکی هشدار داد که اجازه ندهد درگیری و جنگ میان روسیه و اوکراین به پهنه دریای مدیترانه کشیده شود.",
-"این موضع‌گیری و هشدار رم پس از آن صورت گرفت که نیروهای اوکراینی دو فروند شناور نظامی روسیه را در سواحل لیبی هدف حمله قرار دادند."
-],
-"fingerprint": "80cc96966d59c0da6eee5109c40a4b26f368e1f189796a3ba155403778286071"
-},
 {
 "id": "487c2fefe16c",
 "source": "Defence Blog",
@@ -3445,6 +3433,17 @@
 "این حادثه در حالی رخ می‌دهد که تنش‌ها و درگیری‌ها در مناطق اشغالی کرانه باختری همچنان ادامه دارد و گزارش‌های متعددی از اقدامات خشونت‌آمیز شهرک‌نشینان علیه غیرنظامیان و اصحاب رسانه مخابره می‌شود."
 ],
 "fingerprint": "2c47031b2d29dc968c67e47f723d6387897a7074c83444c1701f2212fea728ec"
+},
+{
+"id": "5f52c046defd",
+"source": "Middle East Eye",
+"fa_title": "تشدید حملات شهرک‌نشینان صهیونیست به مناطق مختلف کرانه باختری",
+"paras": [
+"دور جدیدی از حملات سازمان‌یافته شهرک‌نشینان صهیونیست به مناطق مختلف کرانه باختری آغاز شده است. بر اساس گزارش‌های میدانی، شهرک‌نشینان با حمایت و تحت حفاظت نیروهای نظامی اسرائیل، به منازل، خودروها و مزارع فلسطینیان در شهرهای الخلیل، رام‌الله، نابلس و بیت‌لحم یورش برده‌اند.",
+"در جریان این یورش‌ها که از روز شنبه شدت گرفته است، شهرک‌نشینان مسلح در روستای التوانی واقع در جنوب الخلیل به سمت یک خانواده فلسطینی تیراندازی کردند که منجر به مجروحیت شدید دو نفر شد. همچنین در روستای خربثا بنی‌حارث، در پی درگیری میان ساکنان و مهاجمان، نیروهای نظامی اسرائیل با استفاده از گلوله‌های جنگی و گاز اشک‌آور به مداخله پرداختند که به مجروحیت چندین فلسطینی انجامید.",
+"علاوه بر خشونت‌های فیزیکی و تیراندازی، گزارش‌ها حاکی از آتش زدن خودروها در شهرک سوریف، تخریب محصولات کشاورزی و تصرف منازل فلسطینیان در نزدیکی بیت‌لحم توسط شهرک‌نشینان است. این اقدامات در حالی صورت می‌گیرد که نیروهای امنیتی اسرائیل نه تنها مانع این حملات نمی‌شوند، بلکه در بسیاری از موارد با ایجاد پوشش نظامی، راه را برای پیشروی مهاجمان هموار می‌کنند."
+],
+"fingerprint": "5ddf81436969c69886838a59bc0ad7025e6a6d1ab227de188ebb42aab595b30c"
 }
 ],
 "uncertain": [
@@ -3695,6 +3694,8 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1795930251.4390128
+],
 "selection_fallbacks": 0
 }
