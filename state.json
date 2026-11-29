@@ -1,24 +1,5 @@
 {
 "seen": {
-"da17ed0fd15c": 1795683648.050914,
-"cf984be132bf": 1795683648.050915,
-"70f1b5087889": 1795683648.050916,
-"f1579280990b": 1795683648.050917,
-"bb8aa1804739": 1795683648.0509174,
-"0ccd7bbfb493": 1795683648.050918,
-"c8e6501b260a": 1795683648.0509186,
-"44fd79eff393": 1795683648.050919,
-"ac8c749c4602": 1795683648.0509202,
-"d8ecb36fc493": 1795684543.1960394,
-"c59cf5f096bd": 1795684543.8121166,
-"f869585e4547": 1795684543.8121183,
-"89f9eb3a30ab": 1795684543.8121192,
-"9842831d0604": 1795684543.8121195,
-"c4f0fd42153e": 1795684543.8121207,
-"7d3e89dae13b": 1795684543.8121214,
-"2ea08c1c096c": 1795684543.8121216,
-"0c24a3e00be0": 1795684543.812122,
-"d884ab18e27f": 1795684543.8121223,
 "aa005fb33d97": 1795685442.3299046,
 "028185b6b4fe": 1795685442.3299437,
 "105a40be3cb5": 1795685474.1948469,
@@ -2667,12 +2648,21 @@
 "9e48738a439a": 1795942844.1756952,
 "def98c2813cb": 1795942844.1756966,
 "ebe76a294e1b": 1795942844.1756978,
-"ee32b316eefa": 1795942844.1756985
+"ee32b316eefa": 1795942844.1756985,
+"b478381ff73d": 1795943741.4484704,
+"bcfd6d9e2350": 1795943741.4485223,
+"aa96a035f4c9": 1795943741.448524,
+"095935d12d15": 1795943741.448526,
+"df5331aa0304": 1795943748.4625337,
+"44426eb3694b": 1795943748.4625351,
+"eeb72c3dba26": 1795943748.4625359,
+"ed7d5a599c7f": 1795943748.4625363,
+"2681342c5d53": 1795943748.4625373,
+"1d5cc63f9b6d": 1795943748.4625378
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Netanyahu agrees to let Eisenkot serve first as prime minister in proposed rotation deal",
 "Iran says it shot down reconnaissance drone over Strait of Hormuz",
 "Yemeni army reports 779 operations against Houthis, claims 87 fighters killed",
 "At Least 10 Reported Killed Across Ukraine as Russia Downs Near-Record Number of Drones",
@@ -2731,13 +2721,14 @@
 "Britain is working to restrict the flow of weapons to the Houthis – UK official",
 "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
 "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
-"Herzog invites Netanyahu, prosecution for talks on potential deal to end trial"
+"Herzog invites Netanyahu, prosecution for talks on potential deal to end trial",
+"Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities"
 ],
 "usage": {
 "day": "2026-11-29",
-"gemini-3.1-flash-lite": 1,
+"gemini-3.1-flash-lite": 2,
 "gemini-3.5-flash-lite": 4,
-"gemini-3.5-flash": 1
+"gemini-3.5-flash": 2
 },
 "exhausted": {},
 "models": {
@@ -2756,21 +2747,10 @@
 },
 "last_alert": 1795792603.851685,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "2ee576ee68d5",
-"source": "ynet",
-"fa_title": "موافقت نتانیاهو با نخست‌وزیری دوره‌ای آیزنکوت در طرح دولت وحدت ملی",
-"paras": [
-"بنیامین نتانیاهو، نخست‌وزیر اسرائیل، آمادگی خود را برای تشکیل دولت وحدت ملی با طرح چرخش مقام نخست‌وزیری اعلام کرد. بر اساس این پیشنهاد، گادی آیزنکوت، رئیس حزب یشار، ابتدا به عنوان نخست‌وزیر فعالیت خواهد کرد و نتانیاهو به عنوان نخست‌وزیر جایگزین در آغاز دوره حضور خواهد داشت.",
-"نتانیاهو خواستار آغاز فوری مذاکرات جدی برای مقابله با تهدیدات موجود و حفظ امنیت اسرائیل شد. این پیشنهاد با واکنش‌های متفاوتی روبرو شد؛ یائیر گولان آن را بازی سیاسی خواند و یائیر لاپید نیز آن را فریبی دیگر توصیف کرد.",
-"نتانیاهو همچنین در سخنان خود به تحولات دادگاه خود و احتمال صدور احکام اشاره کرد و از رویکرد احزاب عربی در کنست انتقاد نمود. او مدعی شد که عناصر سیاسی حامی تروریسم به دنبال تضعیف امنیت اسرائیل از درون هستند."
-],
-"fingerprint": "53cefe0555f0ebc42874d4ec1ac5b023810d2138a60e06680a54d9e10fa8789d"
-},
 {
 "id": "9252737f2ab3",
 "source": "Middle East Eye",
@@ -3390,6 +3370,16 @@
 "وکلای نخست‌وزیر اسرائیل با پذیرش این دعوت اعلام کردند تردیدی نیست که پرونده محاکمه فساد مالی نتانیاهو باید بسته شود."
 ],
 "fingerprint": "fdd86f0761648427210177e650b16d6699e87bcc04fcbe652bf793955bf969fb"
+},
+{
+"id": "df5331aa0304",
+"source": "Arab News",
+"fa_title": "هشدار ائتلاف به غیرنظامیان برای تخلیه بندر رأس عیسی در یمن",
+"paras": [
+"ائتلاف به رهبری عربستان سعودی روز یکشنبه از غیرنظامیان خواست بندر رأس عیسی در ساحل دریای سرخ در غرب یمن را به منظور حفظ امنیت خود تخلیه کنند. سرتیپ ترکی المالکی، سخنگوی ائتلاف، با انتشار نقشه‌ای از موقعیت این بندر، این درخواست را مطرح کرد.",
+"این هشدار در پی ادامه عملیات نظامی نیروهای ائتلاف جهت انهدام تأسیسات متعلق به انصارالله یمن صادر شده است."
+],
+"fingerprint": "56756bfcae9f68757079949998129e6d9d27dac8ea98ed4a3514e76b933a70d3"
 }
 ],
 "uncertain": [
@@ -3641,9 +3631,7 @@
 }
 ],
 "sent_times": [
-1795942247.056051,
-1795942249.5478268,
-1795942252.0351229
+1795943763.1411157
 ],
 "selection_fallbacks": 0
 }
