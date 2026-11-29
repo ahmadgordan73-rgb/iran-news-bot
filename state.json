@@ -1,9 +1,5 @@
 {
 "seen": {
-"baba30bac9e7": 1795668342.8449366,
-"ed80357e7168": 1795668342.84494,
-"4efdeffb048e": 1795668343.67465,
-"f01d7265ba6a": 1795668343.674652,
 "412d0a0f6f10": 1795669249.420262,
 "0ce71b0f71e7": 1795669249.4202635,
 "9a503d217a30": 1795670142.8010983,
@@ -2700,12 +2696,16 @@
 "31f06a128df5": 1795926658.0869625,
 "3a8b954eddfa": 1795926658.0869627,
 "db1445c93e65": 1795926658.086964,
-"759cdc8df55f": 1795926658.0869648
+"759cdc8df55f": 1795926658.0869648,
+"dac9510dabf2": 1795927538.1875749,
+"bc6b8c5861d1": 1795927538.1875765,
+"b7a259fd67f8": 1795927538.1875782,
+"9b287393d3dc": 1795927542.748009,
+"681b52d05fde": 1795927542.7480102
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Hamas chief’s son survives Israeli assassination attempt in Gaza",
 "Keep Russia-Ukraine war out of the Mediterranean, Italy tells Zelenskyy",
 "Putin raises flag on Russia’s first Zircon-armed submarine",
 "Russian flotilla bound for Libya turns back after warship sinks",
@@ -2764,11 +2764,12 @@
 "Eight countries urge Palestinian Authority to hold elections early 2027",
 "US forces respond to suspected Iranian drone activity at UK air base",
 "UN chief calls for end to 'creeping spectre of annexation in West Bank'",
-"UN chief condemns Israeli killing of two Doctors Without Borders staff"
+"UN chief condemns Israeli killing of two Doctors Without Borders staff",
+"Israeli settlers assault Spanish journalist covering violence against Palestinians"
 ],
 "usage": {
 "day": "2026-11-28",
-"gemini-3.1-flash-lite": 28,
+"gemini-3.1-flash-lite": 30,
 "gemini-3.6-flash": 14,
 "gemini-3.5-flash-lite": 97
 },
@@ -2798,16 +2799,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "9ffd12e0c849",
-"source": "The New Arab",
-"fa_title": "نجات فرزند رهبر حماس از ترور ناموفق اسرائیل در غزه",
-"paras": [
-"عزالدین الحیه، آخرین فرزند زنده خلیل الحیه از رهبران حماس، از حمله هوایی اسرائیل به منزل خانوادگی‌اش در محله الرمال شهر غزه جان سالم به در برد.",
-"باسم نعیم، از مقامات حماس، نجات فرزند و خانواده الحیه را از این ترور تأکید کرد و حماس نیز در بیانیه‌ای اسرائیل را مسئول تبعات ادامه تجاوزات و سوءاستفاده از آتش‌بس دانست."
-],
-"fingerprint": "09e876db9ec3230304783ccb425b52e5662b5985d0be5d555fa94cc26e0d96ee"
-},
 {
 "id": "cca153a43c30",
 "source": "Sky News",
@@ -3426,6 +3417,17 @@
 "ارتش اسرائیل مدعی شده است که این افراد عضو حماس بوده‌اند، اما این حمله که در میانه برقراری آتش‌بس صورت گرفته، با انتقادات گسترده بین‌المللی مواجه شده است."
 ],
 "fingerprint": "19b7e3ddaf6de6382b1ac4f53644f5d2e14fa764561a5399770303798552da98"
+},
+{
+"id": "9b287393d3dc",
+"source": "Middle East Eye",
+"fa_title": "حمله شهرک‌نشینان اسرائیلی به خبرنگار اسپانیایی در کرانه باختری",
+"paras": [
+"گروهی از شهرک‌نشینان اسرائیلی به لورا دِ چیکلانا، خبرنگار اسپانیایی، در حین تهیه گزارش از وضعیت خشونت‌ها علیه فلسطینیان در کرانه باختری اشغالی حمله کردند.",
+"ویدئوی این حمله توسط شبکه تلویزیونی تله‌سینکو اسپانیا در شبکه اجتماعی ایکس منتشر شده است که نشان می‌دهد این خبرنگار در حین انجام وظیفه حرفه‌ای خود هدف تعرض قرار گرفته است.",
+"این حادثه در حالی رخ می‌دهد که تنش‌ها و درگیری‌ها در مناطق اشغالی کرانه باختری همچنان ادامه دارد و گزارش‌های متعددی از اقدامات خشونت‌آمیز شهرک‌نشینان علیه غیرنظامیان و اصحاب رسانه مخابره می‌شود."
+],
+"fingerprint": "2c47031b2d29dc968c67e47f723d6387897a7074c83444c1701f2212fea728ec"
 }
 ],
 "uncertain": [
@@ -3677,7 +3679,8 @@
 }
 ],
 "sent_times": [
-1795926659.8198736
+1795926659.8198736,
+1795927545.5516288
 ],
 "selection_fallbacks": 0
 }
