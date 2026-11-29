@@ -1,6 +1,5 @@
 {
 "seen": {
-"b26abfe9b5c4": 1795689050.608242,
 "142f85284bcf": 1795689051.352354,
 "d96c0dcfe4a6": 1795689051.3523555,
 "0ac5224c355d": 1795689051.3523562,
@@ -2655,7 +2654,13 @@
 "96b82410dde4": 1795947345.3701775,
 "533dfd583daf": 1795947345.3701777,
 "538b867fcb1f": 1795947345.3701782,
-"9feeb96f582f": 1795947345.3701787
+"9feeb96f582f": 1795947345.3701787,
+"2fbfcc2430d7": 1795948239.4063616,
+"1cbae6e400bf": 1795948239.4063678,
+"03d9a7320169": 1795948245.4976876,
+"7da30ccdda05": 1795948245.4976888,
+"2eee70df738a": 1795948245.4976904,
+"7288d00cb277": 1795948245.497691
 },
 "pending": [],
 "ready": [
@@ -2685,7 +2690,6 @@
 }
 ],
 "posted_titles": [
-"Former Amnesty UK official says group sidelined Iran abuse issues due to anti-Israel fixation",
 "Ukraine restricts reporting on impact of Russian strikes",
 "Ukrainian Mothership That Launched Benghazi Sea Drone Attacks Hunted By Russia: Report",
 "In reported first, Somali pirates hijack UAE ship from Yemen, security officials say",
@@ -2744,13 +2748,14 @@
 "Saudi-led coalition strikes Houthi targets in Yemen",
 "Eisenkot bloc prepares for potential government vote, lawmakers told to remain in Israel",
 "Iran says two tankers hit naval mines in Strait of Hormuz",
-"More US Strikes Could Push Iran Toward the Bomb, Israeli Nuclear Expert Warns"
+"More US Strikes Could Push Iran Toward the Bomb, Israeli Nuclear Expert Warns",
+"Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea ports"
 ],
 "usage": {
 "day": "2026-11-29",
-"gemini-3.1-flash-lite": 4,
+"gemini-3.1-flash-lite": 5,
 "gemini-3.5-flash-lite": 6,
-"gemini-3.5-flash": 6
+"gemini-3.5-flash": 7
 },
 "exhausted": {},
 "models": {
@@ -2773,16 +2778,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "db8135626be6",
-"source": "Times of Israel",
-"fa_title": "انتقاد مقام سابق عفو بین‌الملل از بی‌توجهی به نقض حقوق بشر در ایران",
-"paras": [
-"یک مقام سابق عفو بین‌الملل در شعبه بریتانیا فاش کرد که این نهاد حقوق بشری به دلیل تمرکز و تعصب بیش از حد ضد اسرائیلی، مسائل مربوط به نقض حقوق بشر در ایران را به حاشیه رانده است.",
-"هماهنگ‌کننده سابق امور ایران در این سازمان اظهار داشت که فعالیت‌های عفو بین‌الملل سیاسی شده و مواردی که علیه ترامپ یا اسرائیل باشد پذیرفته می‌شود، اما انتقاد از حکومت ایران با استقبال آن‌ها روبه‌رو نمی‌شود."
-],
-"fingerprint": "4974f0cdf3cdb13595a89dccc4d2fe9b8429964c618601762cb8af6e4917e9c2"
-},
 {
 "id": "f25774a0b413",
 "source": "France 24",
@@ -3405,6 +3400,16 @@
 "این کارشناس تاکید کرد که دستیابی به دانش هسته‌ای به عنوان یک بیمه‌نامه در برابر مداخله نظامی خارجی عمل می‌کند و اقدام نظامی صرف نمی‌تواند راه‌حلی دائمی برای متوقف کردن برنامه هسته‌ای ایران باشد."
 ],
 "fingerprint": "f453965e9895f96a3a997e9abd7234d2333e87cc2f39ea11c46260b717614358"
+},
+{
+"id": "03d9a7320169",
+"source": "France 24",
+"fa_title": "اعزام نیروهای پاکستان به عربستان در پی تهدید بنادر Red Sea توسط انصارالله یمن",
+"paras": [
+"ارتش پاکستان از اعزام گروهی از نیروهای خود به عربستان سعودی در روز شنبه خبر داد. این اقدام هم‌زمان با تهدید جنبش انصارالله یمن مبنی بر هدف قرار دادن بنادر دریای سرخ صورت گرفته است.",
+"انصارالله یمن اعلام کرده است که این تهدیدات در پاسخ به حمله ادعایی ریاض به یکی از بنادر تحت کنترل این جنبش صورت می‌گیرد."
+],
+"fingerprint": "3e5abfa12513b4bb3c846950b52fda64dbc4af952b8e359dd82b8980724f8fc1"
 }
 ],
 "uncertain": [
@@ -3656,9 +3661,9 @@
 }
 ],
 "sent_times": [
-1795946467.8340812,
 1795947352.320448,
-1795947354.7384722
+1795947354.7384722,
+1795948248.747754
 ],
 "selection_fallbacks": 0
 }
