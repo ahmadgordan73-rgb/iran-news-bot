@@ -1,7 +1,5 @@
 {
 "seen": {
-"aa005fb33d97": 1795685442.3299046,
-"028185b6b4fe": 1795685442.3299437,
 "105a40be3cb5": 1795685474.1948469,
 "aadb7f39487b": 1795685474.194848,
 "2c09a5369f6b": 1795685474.194849,
@@ -2658,13 +2656,17 @@
 "eeb72c3dba26": 1795943748.4625359,
 "ed7d5a599c7f": 1795943748.4625363,
 "2681342c5d53": 1795943748.4625373,
-"1d5cc63f9b6d": 1795943748.4625378
+"1d5cc63f9b6d": 1795943748.4625378,
+"d8ecb36fc493": 1795944643.1899483,
+"f1579280990b": 1795944643.1900163,
+"0ccd7bbfb493": 1795944643.190079,
+"13b852acc3ec": 1795944646.1380725,
+"3de2a6056851": 1795944646.138074,
+"bec6f8e9c293": 1795944646.138075
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran says it shot down reconnaissance drone over Strait of Hormuz",
-"Yemeni army reports 779 operations against Houthis, claims 87 fighters killed",
 "At Least 10 Reported Killed Across Ukraine as Russia Downs Near-Record Number of Drones",
 "Gunmen shoot dead Sunni cleric in southeast Iran",
 "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
@@ -2722,13 +2724,15 @@
 "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
 "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
 "Herzog invites Netanyahu, prosecution for talks on potential deal to end trial",
-"Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities"
+"Coalition urges civilians to evacuate Ras Isa port amid operations against Houthi facilities",
+"IDF ignored soldier's warning before settlers demolished Palestinian homes",
+"Saudi-led coalition strikes Houthi targets in Yemen"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 2,
-"gemini-3.5-flash-lite": 4,
-"gemini-3.5-flash": 2
+"gemini-3.5-flash-lite": 5,
+"gemini-3.5-flash": 3
 },
 "exhausted": {},
 "models": {
@@ -2747,30 +2751,10 @@
 },
 "last_alert": 1795792603.851685,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "9252737f2ab3",
-"source": "Middle East Eye",
-"fa_title": "سرنگونی پهپاد شناسایی متخاصم در تنگه هرمز",
-"paras": [
-"ارتش جمهوری اسلامی ایران اعلام کرد که یک فروند پهپاد شناسایی متخاصم را بر فراز تنگه هرمز سرنگون کرده است. این خبر را خبرگزاری تسنیم به نقل از بیانیه ارتش منتشر کرده است.",
-"بر اساس این بیانیه، پهپاد مذکور پیش از انهدام توسط سامانه‌های پدافند هوایی، در مناطق پیرامونی خلیج فارس شناسایی شده بود."
-],
-"fingerprint": "d0749402c0c7fd7ac9e07551c9a9cb82847a5db72e22c6a17d8640b455717df3"
-},
-{
-"id": "48bfafd4a51d",
-"source": "Arab News",
-"fa_title": "عملیات ارتش یمن علیه انصارالله و ادعای کشته شدن ۸۷ نفر",
-"paras": [
-"نیروهای مسلح یمن اعلام کردند که در جریان عملیات موسوم به فجر یمن، ۷۷۹ عملیات را علیه مواضع انصارالله یمن در جبهه‌های مختلف انجام داده‌اند.",
-"سخنگوی نظامی این نیروها مدعی شد که در این درگیری‌ها ۸۷ نفر از فرماندهان و جنگجویان انصارالله کشته شده‌اند و این حملات شامل حملات هوایی، توپخانه‌ای و پهپادی بوده است."
-],
-"fingerprint": "c0d9ef9c80d0a43352c94899c964e6be5a3fd6e2a15a911b6cad748fd493902c"
-},
 {
 "id": "6e94994d7369",
 "source": "Military.com",
@@ -3380,6 +3364,26 @@
 "این هشدار در پی ادامه عملیات نظامی نیروهای ائتلاف جهت انهدام تأسیسات متعلق به انصارالله یمن صادر شده است."
 ],
 "fingerprint": "56756bfcae9f68757079949998129e6d9d27dac8ea98ed4a3514e76b933a70d3"
+},
+{
+"id": "3de2a6056851",
+"source": "Haaretz",
+"fa_title": "بی‌توجهی فرماندهان ارتش اسرائیل به هشدار درباره تخریب منازل فلسطینیان",
+"paras": [
+"روزنامه هاآرتص گزارش داد یک سرباز ارتش اسرائیل پیش از تخریب منازل یک خانواده فلسطینی در نزدیک روستای جالود در کرانه باختری توسط شهرک‌نشینان، حرکت یک بولدوزر در منطقه را به فرماندهان خود اطلاع داده بود، اما آنان این هشدار را نادیده گرفتند.",
+"به گفته این سرباز، فرماندهان وی با ادعای این‌که این بولدوزر احتمالاً برای تخریب یک پاسگاه غیرقانونی در حرکت است، گزارش او را رد کردند و ساعات بعد شهرک‌نشینان از همان بولدوزر برای تخریب خانه خانواده طوباسی استفاده کردند."
+],
+"fingerprint": "1bc4a9d9d57d3ebe3963c0592416644e2064d2b7cd2c2ff9221ed37b7e42c294"
+},
+{
+"id": "bec6f8e9c293",
+"source": "Al Jazeera",
+"fa_title": "حملات هوایی ائتلاف سعودی به مراکز تولید موشک و پهپاد انصارالله یمن",
+"paras": [
+"ائتلاف تحت رهبری عربستان سعودی ویدیویی از حملات هوایی جدید خود در یمن منتشر کرد که طبق اعلام این ائتلاف، «منابع حیاتی» ساخت موشک و پهپاد انصارالله یمن را هدف قرار داده است.",
+"این حملات در پی رهگیری موشک‌های بالستیک شلیک‌شده به سمت ریاض طی شب گذشته توسط مقامات سعودی صورت گرفته است."
+],
+"fingerprint": "ca15b28371bf3fef43381fed8b6008c4e619e63d10c1ee734569fdf5abd52b21"
 }
 ],
 "uncertain": [
@@ -3631,7 +3635,8 @@
 }
 ],
 "sent_times": [
-1795943763.1411157
+1795944659.8538873,
+1795944662.354358
 ],
 "selection_fallbacks": 0
 }
