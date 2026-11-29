@@ -1,16 +1,5 @@
 {
 "seen": {
-"d6c7070cfa06": 1795723241.6072156,
-"a2822e4d8e59": 1795723241.6073973,
-"3e74bd428ac3": 1795723241.6080496,
-"c0db8d36a981": 1795723241.6083124,
-"64f0596eb306": 1795723242.3089197,
-"062a7387bf47": 1795723242.3089213,
-"ef8270e5dae2": 1795723242.3089223,
-"3fc51ec545a2": 1795723242.3089225,
-"daed29aa6ebe": 1795723242.3089232,
-"13955d77ee06": 1795723242.3089235,
-"5753ae1ffffe": 1795723242.308924,
 "ac0c7587fa57": 1795724143.4187074,
 "3f18993f1432": 1795724143.4187999,
 "8af4dd13ce95": 1795724143.4188309,
@@ -2574,12 +2563,21 @@
 "438c038db04c": 1795981544.980814,
 "682421056fc0": 1795981544.9808147,
 "302b8752f5c2": 1795981544.980815,
-"10929f43b82d": 1795981544.9808154
+"10929f43b82d": 1795981544.9808154,
+"38712eef4ada": 1795982440.1117744,
+"2d7b041b404c": 1795982440.7221212,
+"b366501c3c31": 1795982440.7221222,
+"692823844f67": 1795982440.7221231,
+"c9a3a16e3ffd": 1795982440.7221236,
+"6494eedaacc9": 1795982440.722124,
+"8f34ca054ccc": 1795982440.722125,
+"a4ebcc035eac": 1795982440.7221255,
+"f615475af58d": 1795982440.7221255,
+"a3fb99b76295": 1795982440.7221258
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Palestinian killed, three others wounded in Israeli attacks on Gaza",
 "Britain is working to restrict the flow of weapons to the Houthis – UK official",
 "Russian Navy Commissions First Tsirkon-Capable Yasen-M Submarine Perm",
 "Israel leadership rivals Netanyahu and Eisenkot meet for coalition talks",
@@ -2638,12 +2636,13 @@
 "IDF chief orders soldiers suspended over West Bank settler violence",
 "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port",
 "Pakistan Will Send Troops to Saudi Arabia to Strengthen Defenses After Houthi Attacks",
-"IDF chief: Settler attacks a ‘breakdown in state governance’; soldiers involved to be discharged"
+"IDF chief: Settler attacks a ‘breakdown in state governance’; soldiers involved to be discharged",
+"Coalition says it hit 19 Houthi targets in response to attempted attacks on civilians"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 17,
-"gemini-3.5-flash-lite": 51,
+"gemini-3.5-flash-lite": 53,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -2673,17 +2672,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "d4e3e7c2d09d",
-"source": "Middle East Eye",
-"fa_title": "شهادت یک فلسطینی در پی حملات هوایی اسرائیل به خان‌یونس",
-"paras": [
-"منابع خبری گزارش دادند که یک فلسطینی بر اثر جراحات وارده ناشی از حمله هوایی ارتش اسرائیل به منطقه المواصی در خان‌یونس جان خود را از دست داده است. این خبر به نقل از مجتمع پزشکی ناصر منتشر شده است.",
-"همزمان، گزارش‌ها حاکی از آن است که دو فلسطینی دیگر نیز بر اثر تیراندازی نیروهای اسرائیلی در خارج از مناطق تحت کنترل نظامی در دیرالبلح واقع در مرکز نوار غزه مجروح شده‌اند. این مجروحان به بیمارستان شهدای الاقصی منتقل شده‌اند.",
-"در حادثه‌ای جداگانه، شبکه خبری قدس اعلام کرد که یک کودک فلسطینی نیز در نزدیکی شهر حمد در شمال خان‌یونس هدف تیراندازی نیروهای نظامی اسرائیل قرار گرفته و زخمی شده است."
-],
-"fingerprint": "44cb09315754bca72ca83decad06ce929c83223ad968b937bd90ec7f9e1f9540"
-},
 {
 "id": "6da9060e8a77",
 "source": "Arab News",
@@ -3305,6 +3293,16 @@
 "همچنین دادگاه این کشور مدت بازداشت ۹ مظنون را که در حمله به کارکنان بخش برق دست داشتند، تمدید کرد."
 ],
 "fingerprint": "d2c716674fc3ffc9e78cb527b12b50492ddbff8335afc646b4cc5ccbf2fd1a49"
+},
+{
+"id": "c9a3a16e3ffd",
+"source": "Arab News",
+"fa_title": "حمله ائتلاف سعودی به ۱۹ موضع انصارالله یمن",
+"paras": [
+"ائتلاف عربی اعلام کرد در پاسخ به تلاش‌های انصارالله یمن برای حمله به غیرنظامیان و زیرساخت‌ها، عملیات نظامی گسترده‌ای را انجام داده است.",
+"سرتیپ ترکی المالکی، سخنگوی این ائتلاف، گفت در جریان این حملات ۱۹ هدف از جمله محل پرتاب موشک‌های بالستیک و پهپادها و همچنین ۵ هدف در بندر رأس عیسی منهدم شدند."
+],
+"fingerprint": "c0e650d04b61a8c94695a18855434590414f91e0b7cd49bf4c8f501f524bfea6"
 }
 ],
 "uncertain": [
@@ -3556,9 +3554,8 @@
 }
 ],
 "sent_times": [
-1795980650.5280507,
-1795980652.8512282,
-1795981546.5013316
+1795981546.5013316,
+1795982442.301309
 ],
 "selection_fallbacks": 0
 }
