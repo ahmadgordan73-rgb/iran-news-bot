@@ -1,11 +1,5 @@
 {
 "seen": {
-"f7470e4bb2a6": 1795672844.5552168,
-"c0ade1d3810e": 1795672844.555218,
-"15dfe593d62f": 1795672844.5552185,
-"9950813daa3f": 1795672844.555219,
-"2a5ee30456fd": 1795672844.55522,
-"ce2cc4c0c5fe": 1795672844.5552201,
 "391e3715d181": 1795673744.9761267,
 "884d48fa27ab": 1795673744.976128,
 "916493f6586e": 1795673744.9761288,
@@ -2713,12 +2707,14 @@
 "0ee2df73dd53": 1795930248.9906266,
 "7fbf5928b171": 1795931141.328682,
 "ae013b08e4a9": 1795931144.2758288,
-"0e899937bb7d": 1795931144.2758296
+"0e899937bb7d": 1795931144.2758296,
+"aae33c1cefef": 1795932039.4693255,
+"cf1eaff10b66": 1795932041.8483446,
+"f4822fd3208a": 1795932041.848346
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Norse Atlantic ends flights: How Iran war continues to batter aviation",
 "Israeli army figures reveal sharp rise in Jewish terrorism across occupied West Bank",
 "Iran’s supreme leader advisor warns Iraq not to become ‘tool of Trump’",
 "Iran points to Europe’s war role after Italians killed in Kuwait strike",
@@ -2777,11 +2773,12 @@
 "Israeli settlers assault Spanish journalist covering violence against Palestinians",
 "Several Palestinians injured, properties damaged in West Bank settler violence",
 "From West Bank raids to a possible return to Lebanon: IDF’s Nahal Brigade prepares for war",
-"Iran says US drone struck fishing boat in Hormuz: state media"
+"Iran says US drone struck fishing boat in Hormuz: state media",
+"Iranian army says 'hostile' drone strikes fishing boat in Sirik, owner missing"
 ],
 "usage": {
 "day": "2026-11-28",
-"gemini-3.1-flash-lite": 36,
+"gemini-3.1-flash-lite": 38,
 "gemini-3.6-flash": 14,
 "gemini-3.5-flash-lite": 97
 },
@@ -2811,17 +2808,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "636a2b52035d",
-"source": "Al Jazeera",
-"fa_title": "اعلام افلاس شرکت هواپیمایی نورس اتلانتیک در پی بحران سوخت ناشی از جنگ ایران",
-"paras": [
-"شرکت هواپیمایی نروژی «نورس اتلانتیک» پس از ناتوانی در تأمین مالی کوتاه‌مدت و افزایش شدید قیمت سوخت جت در پی جنگ آمریکا و اسرائیل علیه ایران، درخواست ورشکستگی واحد اصلی عملیاتی خود را ثبت کرد. این شرکت اعلام کرد تمامی پروازها متوقف شده و فروش بلیت نیز به حالت تعلیق درآمده است.",
-"مدیرعامل این شرکت تأکید کرد هزینه‌های سنگین سوخت عامل اصلی سقوط این هواپیمایی بوده، چرا که این مجموعه بر خلاف سایر رقبا، خریدهای سوخت خود را در برابر نوسانات قیمت بیمه نکرده بود. در همین حال، اجاره‌دهندگان هواپیماهای بوئینگ ۷۸۷ این شرکت نیز قراردادهای خود را لغو کرده‌اند که امکان ادامه فعالیت آن را بسیار کاهش داده است.",
-"توقف فعالیت نورس اتلانتیک در ادامه موج ورشکستگی و تعدیل نیرو در صنعت هوانوردی بین‌المللی رخ می‌دهد؛ پیش از این نیز شرکت‌هایی مانند اسپیریت ایرلاینز آمریکا و ایربالتیک لتونی به دلیل اختلال در عبور و مرور نفت از تنگه هرمز و جهش قیمت سوخت، مجبور به تعطیلی یا تجدید ساختار شده بودند."
-],
-"fingerprint": "e3bbc5b84610d39ad05a80a86d7af7f57d3b1bdb27fdf84ddf9e59cb24d91d5b"
-},
 {
 "id": "89a64d704d5e",
 "source": "Middle East Eye",
@@ -3441,6 +3427,16 @@
 "طبق گزارش‌های منتشر شده، عملیات جست‌وجو برای یافتن مالک این قایق ماهیگیری توسط نیروهای امدادی آغاز شده است. این رویداد جدیدترین مورد از تنش‌های دریایی در این منطقه حساس محسوب می‌شود."
 ],
 "fingerprint": "c09075215994c63bc0a592aeb1b03e0ce5b981a48f008b360fdb89e8dc84f4f1"
+},
+{
+"id": "cf1eaff10b66",
+"source": "Middle East Eye",
+"fa_title": "حمله پهپادی به قایق صیادی در سیریک و مفقود شدن مالک آن",
+"paras": [
+"ارتش جمهوری اسلامی ایران اعلام کرد که صبح یکشنبه یک فروند پهپاد متخاصم به یک قایق صیادی در شهرستان سیریک واقع در استان هرمزگان حمله کرده است.",
+"این قایق حامل سه سرنشین بوده و طبق گزارش‌های دریافتی، عملیات جست‌وجو برای یافتن مالک این شناور که پس از حادثه مفقود شده، در جریان است."
+],
+"fingerprint": "e7f7289f431eb733104a343ce058d4baad4207f2b0a445554cc2723a4e01d94e"
 }
 ],
 "uncertain": [
@@ -3693,7 +3689,8 @@
 ],
 "sent_times": [
 1795931185.053549,
-1795931187.4626803
+1795931187.4626803,
+1795932043.5019243
 ],
 "selection_fallbacks": 0
 }
