@@ -1,10 +1,5 @@
 {
 "seen": {
-"e9f0e6d467a6": 1795661146.6396506,
-"4624d64cc782": 1795661146.6396525,
-"51655bb2dd87": 1795661146.639653,
-"fdc4d154f98c": 1795661146.6396532,
-"43ba4a5cca22": 1795661146.6396534,
 "12881cd90ce4": 1795662050.9195783,
 "759f56e127cb": 1795662051.6464972,
 "a549c9408edf": 1795662051.6464982,
@@ -2722,12 +2717,13 @@
 "27f4c79af3fa": 1795919457.3737676,
 "9ab2b3e64cd6": 1795919457.373769,
 "7c47116d1f85": 1795919457.3737702,
-"44e178e2495b": 1795919457.373771
+"44e178e2495b": 1795919457.373771,
+"aa02474d0c08": 1795920348.2270172,
+"0eec5dc5fd0c": 1795920355.319513
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Air defenses intercept Houthi ballistic missile targeting Saudi Arabia’s southern region",
 "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
 "Why is Trump backing Iraq’s anti-smuggling campaign?",
 "Rifles, drugs and balloons: Israeli forces foil major border smuggling operation",
@@ -2786,11 +2782,12 @@
 "'Like calling Hitler a friend': Zelensky stunned by Trump; Israeli satellite tech helps Ukraine strike Russian targets",
 "Iran reportedly used Elon Musk’s Starlink system in attacks on US forces",
 "NATO Allies Train With Fighter Jets To Take Down Drones In The Baltics",
-"'Deprived Palestinian public of its right to vote': 8 Western countries protest PA's Mahmoud Abbas"
+"'Deprived Palestinian public of its right to vote': 8 Western countries protest PA's Mahmoud Abbas",
+"Lebanese minister says Israel is clearing rubble to erase war crimes evidence"
 ],
 "usage": {
 "day": "2026-11-28",
-"gemini-3.1-flash-lite": 13,
+"gemini-3.1-flash-lite": 15,
 "gemini-3.6-flash": 14,
 "gemini-3.5-flash-lite": 97
 },
@@ -2820,16 +2817,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "edbfb76ec720",
-"source": "Arab News",
-"fa_title": "رهگیری موشک‌های انصارالله یمن در آسمان عربستان سعودی",
-"paras": [
-"سخنگوی ائتلاف از رهگیری و انهدام یک فروند موشک بالستیک شلیک‌شده توسط نیروهای انصارالله یمن به سمت مناطق جنوبی عربستان سعودی خبر داد. همچنین پدافند هوایی عربستان ساعاتی پیش از آن، یک موشک کروز را که به سمت منطقه ریاض هدف‌گیری شده بود، منهدم کرد.",
-"در پی این حملات، دفاع مدنی عربستان هشدار زیست‌محیطی و خطر را در استان خمیس مشیط و جازان فعال کرد اما کمی بعد آن را لغو نمود. این حملات بخشی از موج جدید حملات موشکی و پهپادی به موضع مختلف عربستان است."
-],
-"fingerprint": "5a43f3564cd5b0b71a02556b3a633112520d2f190dcf78a2ee2f14dcf1f1d64e"
-},
 {
 "id": "8310d666859d",
 "source": "BBC News",
@@ -3449,6 +3436,17 @@
 "این ائتلاف از تشکیلات خودگردان خواست تا به تعهدات خود در چارچوب «اعلامیه نیویورک» پایبند بوده و انتخابات را در سه ماهه نخست سال ۲۰۲۷ برگزار کند. کشورهای مذکور همچنین اعلام کردند که تداوم حمایت آن‌ها از تشکیلات خودگردان و تقویت نهادهای آن، به تحقق وعده‌های اصلاحات و نوسازی دموکراتیک مشروط است و آمادگی خود را برای کمک به برگزاری این انتخابات اعلام کردند."
 ],
 "fingerprint": "478e801983dee7c611174212e658291c0242e178f102f803fd7b253f7b9e5118"
+},
+{
+"id": "0eec5dc5fd0c",
+"source": "Middle East Eye",
+"fa_title": "هشدار وزیر محیط‌زیست لبنان درباره پاکسازی آثار جنایات جنگی اسرائیل در جنوب",
+"paras": [
+"تامارا الزین، وزیر محیط‌زیست لبنان، با انتشار سندی رسمی هشدار داد که ارتش اسرائیل با پاکسازی آوار و ویرانه‌های ناشی از حملات هوایی و توپخانه‌ای در روستاهای جنوب لبنان، در پی محو شواهد جنایات جنگی است. به گفته وی، این اقدام مانع از مستندسازی دقیق خسارات برای پیگیری‌های حقوقی و دریافت غرامت از سوی دولت لبنان خواهد شد.",
+"این سند که با عنوان «مستندسازی علمی و پاسخگویی زیست‌محیطی» منتشر شده، به همراه داده‌های جمع‌آوری‌شده به طارق متری، معاون نخست‌وزیر لبنان، ارائه شده است. قرار است این اطلاعات در پرونده حقوق بشری لبنان که چهارشنبه آینده در شورای حقوق بشر سازمان ملل در ژنو مطرح می‌شود، گنجانده شود.",
+"وزیر محیط‌زیست لبنان همچنین با اشاره به تخریب گسترده زیرساخت‌ها، اماکن مذهبی و تغییر جغرافیای مناطق مسکونی از اکتبر ۲۰۲۳، آسیب‌های وارده به جنگل‌ها، منابع آب و خاک را «نسل‌کشی زیست‌محیطی» خواند. او تأکید کرد که این تخریب‌ها پیامدهای جبران‌ناپذیری برای امنیت غذایی، سلامت عمومی و حقوق نسل‌های آینده لبنان به همراه دارد."
+],
+"fingerprint": "293bb8d9899b1dbb1c9fbd3053f5dfd868aa4dc386793b168c557cdbbb66caba"
 }
 ],
 "uncertain": [
@@ -3700,7 +3698,8 @@
 }
 ],
 "sent_times": [
-1795919460.1718705
+1795919460.1718705,
+1795920357.9040027
 ],
 "selection_fallbacks": 0
 }
