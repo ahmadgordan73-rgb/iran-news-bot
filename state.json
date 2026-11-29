@@ -1,10 +1,5 @@
 {
 "seen": {
-"c83672e476cd": 1795654841.3243976,
-"693299cc75ec": 1795654841.3243995,
-"a4ecb49c6266": 1795654841.3244,
-"cd517fa77b2f": 1795654841.3244002,
-"e94d7b6a3b40": 1795654841.3244004,
 "873d35bb929d": 1795655742.7879207,
 "1d3483a120be": 1795655751.1739357,
 "395d115866d7": 1795655751.1739366,
@@ -2727,12 +2722,42 @@
 "30daeeef4f0d": 1795913146.3080125,
 "af7de6864952": 1795913146.308013,
 "ae4752f4334d": 1795913146.308014,
-"ee891860953a": 1795913146.3080142
+"ee891860953a": 1795913146.3080142,
+"d5053e7c71f9": 1795914044.051267,
+"e598cdefd904": 1795914044.7888324,
+"2b084fc5b238": 1795914044.7888334,
+"9df55c9531dc": 1795914044.7888594
 },
-"pending": [],
+"pending": [
+{
+"id": "9df55c9531dc",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-ballistic-missile-fired-towards-riyadh",
+"title": "Saudi-led coalition says ballistic missile fired towards Riyadh destroyed",
+"summary": "Saudi-led coalition says ballistic missile fired towards Riyadh destroyed Colonel Turki Al-Maliki, spokesman for the Saudi-led coalition forces, said on Sunday that air defences intercepted and destroyed a ballistic missile launched by the Houthis towards Riyadh. His statement on X came minutes after Saudi Civil Defence issued a danger alert for the capital, followed by an an all-clear.",
+"ts": 1795913173,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-11/Children%20wave%20Palestinian%20and%20Vatican%20flags%20near%20the%20Church%20of%20Nativity%20on%20the%20day%20of%20the%20ceremonial%20launch%20of%20the%20beginning%20of%20the%20Christmas%20season%20in%20Bethlehem%2C%20in%20the%20Israeli-occupied%20West%20Bank%2C%20November%2028%2C%202026%20%28Reuters%29.JPG",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1795914044.7888293,
+"rank": 1,
+"priority": "normal",
+"update_of": "9b3adba7f116",
+"previous_post": {
+"id": "9b3adba7f116",
+"fa_title": "رهگیری موشک‌های انصارالله یمن توسط پدافند عربستان",
+"paras": [
+"پدافند هوایی عربستان سعودی روز شنبه چندین پرتابه از جمله یک موشک کروز به سمت ریاض و حملاتی را به جنوب این کشور رهگیری و منهدم کرد. ائتلاف تحت رهبری عربستان اعلام کرد که عملیات نظامی را برای نابودی منابع حیاتی پشتیبان عملیات انصارالله یمن انجام داده است.",
+"انصارالله یمن مسئولیت حمله به فرودگاه بین‌المللی ملک خالد ریاض، پالایشگاه آرامکو در جازان، دو نیروگاه برق و تاسیسات گازی حویه را بر عهده گرفت. مقام‌های سعودی تایید کردند که اصابت پرتابه به پالایشگاه جازان در روز پنجشنبه باعث کشته شدن یک کارگر نپالی و خسارات شد."
+]
+},
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [],
 "posted_titles": [
-"تعاون هندي إسرائيلي لتحديث منظومة الدفاع الصاروخي “باراك”",
 "Bandwidth as a Service For Naval Forces",
 "80,000 Tons of Liberté",
 "IDF says Gaza strike killed two terror operatives working for Doctors Without Borders",
@@ -2791,13 +2816,14 @@
 "Coalition says Houthi missiles downed over Eastern Province, Yemen platform hit",
 "Israeli troops kill Palestinian in West Bank raid",
 "Saudi civil defence authorities say danger passes in Riyadh",
-"Saudi civil defence gives all-clear in two Eastern Province areas"
+"Saudi civil defence gives all-clear in two Eastern Province areas",
+"Iran used Starlink in attacks on US forces, Washington Post reports"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 94
+"gemini-3.5-flash-lite": 96
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2825,17 +2851,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "098230ef61b0",
-"source": "SdArabia",
-"fa_title": "قرارداد ۲۱۱ میلیون دلاری هند و اسرائیل برای ارتقای سامانه موشکی باراک",
-"paras": [
-"وزارت دفاع هند قراردادی به ارزش ۲۱۱.۴۸ میلیون دلار با شرکت صنایع هوافضای اسرائیل (IAI) برای به روزرسانی و ارتقای سامانه دفاع موشکی «باراک» منصوب بر شناورهای نیروی دریایی هند امضا کرد. این اتفاق شامل ارتقای سخت‌افزاری، نرم‌افزاری و مدیریت فرسودگی فناوری این سامانه است.",
-"هدف از این قرارداد که در نیودهلی امضا شد، بهبود ویژگی‌ها و افزایش توانمندی‌های دفاع جوی نقطه پایانی برای حفاظت از شناورهای رزمی هند در برابر تهدیدات هوایی نزدیک و موشک‌های ضدکشتی اعلام شده است.",
-"سامانه «باراک-۱» از سال ۲۰۰۰ وارد خدمت در نیروی دریایی هند شده و بر روی برخی ناوشکن‌ها از جمله کلاس «دلهی» نصب گردیده است. جزئیات مربوط به تعداد دقیق سامانه‌ها و شناورهای مشمول این ارتقای جدید هنوز اعلام نشده است."
-],
-"fingerprint": "1e90785c4fd76c546070579c00a8fe3af84453c370557c7cd25b773c6a2c9b02"
-},
 {
 "id": "c7138087ce8c",
 "source": "NOSI",
@@ -3456,6 +3471,17 @@
 "این اطلاعیه پس از آن صادر شد که سامانه‌های دفاع مدنی این مناطق هشدار‌هایی را درباره تهدیدات احتمالی صادر کرده بودند."
 ],
 "fingerprint": "1771f3ba9b80c46f973a3e332f3debf234246d9116ffa15b409810e0b0f45619"
+},
+{
+"id": "2b084fc5b238",
+"source": "Al-Monitor",
+"fa_title": "واکنش ایلان ماسک به استفاده غیرمجاز از استارلینک در حملات علیه نیروهای آمریکایی",
+"paras": [
+"بر اساس گزارش واشنگتن پست، ایران پس از حملات ایالات متحده و اسرائیل، از خدمات اینترنت ماهواره‌ای استارلینک در حملات علیه نیروهای آمریکایی استفاده کرده است.",
+"منابع آگاه اعلام کردند که ایلان ماسک، مدیرعامل اسپیس‌اکس، پس از آگاهی از دو مورد استفاده غیرمجاز از استارلینک مرتبط با اقدامات ایران علیه نیروهای آمریکایی، به شدت خشمگین شده است.",
+"همچنین گزارشی طبه‌بندی‌شده به پیت هگست، وزیر دفاع آمریکا، درباره استفاده نظامی ایران از استارلینک ارائه شده است، در حالی که وزارت دفاع آمریکا اعلام کرد از این گزارش بی‌اطلاع است."
+],
+"fingerprint": "687a22469353a44b29b03448759bcac1510bef42ad1ec85008a23b569fc1aa82"
 }
 ],
 "uncertain": [
@@ -3707,9 +3733,7 @@
 }
 ],
 "sent_times": [
-1795912253.4054053,
-1795912255.7088935,
-1795913147.8749578
+1795914046.8765912
 ],
 "selection_fallbacks": 0
 }
