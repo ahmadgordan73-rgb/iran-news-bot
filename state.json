@@ -1,18 +1,5 @@
 {
 "seen": {
-"d5053e7c71f9": 1795653940.4779284,
-"775d27b357e3": 1795653940.4780726,
-"e985cff163de": 1795653940.4781017,
-"2a19056c4789": 1795653940.4781039,
-"b65ad1816786": 1795653940.4781046,
-"0ebcfcefdabc": 1795653941.4580464,
-"18f7881ff12e": 1795653941.458048,
-"d278f649d28c": 1795653941.4580483,
-"f173cde591e3": 1795653941.4580488,
-"f55d55e52a9e": 1795653941.4580495,
-"a3d6d0398ac4": 1795653941.4580498,
-"41f7e3a0fbc8": 1795653941.4580505,
-"b13fbd076131": 1795653941.458051,
 "c83672e476cd": 1795654841.3243976,
 "693299cc75ec": 1795654841.3243995,
 "a4ecb49c6266": 1795654841.3244,
@@ -2730,12 +2717,21 @@
 "8b4fe2d03886": 1795912248.6103985,
 "331937baeaeb": 1795912248.6103992,
 "3f5e0640d9a2": 1795912248.6103997,
-"8387dcd656ac": 1795912248.6104
+"8387dcd656ac": 1795912248.6104,
+"5a79da7630ca": 1795913145.6257985,
+"9661410ba4fc": 1795913145.6258538,
+"b99117fb1e4e": 1795913145.625855,
+"427fc6d4fa67": 1795913145.6258562,
+"f8a256bb7575": 1795913145.62593,
+"23b81d5f56c1": 1795913145.625965,
+"30daeeef4f0d": 1795913146.3080125,
+"af7de6864952": 1795913146.308013,
+"ae4752f4334d": 1795913146.308014,
+"ee891860953a": 1795913146.3080142
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Armed group boards cargo ship off Yemen and takes control, UKMTO says",
 "تعاون هندي إسرائيلي لتحديث منظومة الدفاع الصاروخي “باراك”",
 "Bandwidth as a Service For Naval Forces",
 "80,000 Tons of Liberté",
@@ -2794,13 +2790,14 @@
 "Elon Musk furious after SpaceX discovers Iran used Starlink in attacks on US troops: report",
 "Coalition says Houthi missiles downed over Eastern Province, Yemen platform hit",
 "Israeli troops kill Palestinian in West Bank raid",
-"Saudi civil defence authorities say danger passes in Riyadh"
+"Saudi civil defence authorities say danger passes in Riyadh",
+"Saudi civil defence gives all-clear in two Eastern Province areas"
 ],
 "usage": {
 "day": "2026-11-28",
 "gemini-3.1-flash-lite": 5,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 92
+"gemini-3.5-flash-lite": 94
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2828,16 +2825,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "96cbc74605d6",
-"source": "Arab News",
-"fa_title": "تسلط گروه مسلخ بر یک کشتی باری در نزدیکی سواحل یمن",
-"paras": [
-"سازمان عملیات تجارت دریایی بریتانیا (UKMTO) اعلام کرد یک گروه مسلح با ورود به یک کشتی باری در جنوب غربی سواحل یمن، کنترل آن را به دست گرفته‌اند.",
-"بر اساس این گزارش، مقام‌های مربوطه در جریان این حادثه قرار گرفته‌اند و به سایر شناورهای عبوری در منطقه توصیه شده است که احتیاط لازم را رعایت کنند."
-],
-"fingerprint": "168edf298e87d3f3d5e2689b87f3deb97b89db15a5953956802bbcd8d43c27ff"
-},
 {
 "id": "098230ef61b0",
 "source": "SdArabia",
@@ -3459,6 +3446,16 @@
 "مقامات سعودی جزئیات بیشتری درباره خسارات احتمالی این حملات یا ماهیت تهدید یادشده منتشر نکرده‌اند و وضعیت در پایتخت به حالت عادی بازگشته است."
 ],
 "fingerprint": "e18eaaf440aca196acf6a42c8a3d8fd9bb966c5165cb1ccf2d00c21039ed1fff"
+},
+{
+"id": "af7de6864952",
+"source": "Middle East Eye",
+"fa_title": "رفع وضعیت هشدار در استان شرقی عربستان",
+"paras": [
+"اداره کل دفاع مدنی عربستان سعودی اعلام کرد که خطر در دو منطقه الاحساء و بقیق واقع در استان شرقی این کشور رفع شده و وضعیت به حالت عادی بازگشته است.",
+"این اطلاعیه پس از آن صادر شد که سامانه‌های دفاع مدنی این مناطق هشدار‌هایی را درباره تهدیدات احتمالی صادر کرده بودند."
+],
+"fingerprint": "1771f3ba9b80c46f973a3e332f3debf234246d9116ffa15b409810e0b0f45619"
 }
 ],
 "uncertain": [
@@ -3711,7 +3708,8 @@
 ],
 "sent_times": [
 1795912253.4054053,
-1795912255.7088935
+1795912255.7088935,
+1795913147.8749578
 ],
 "selection_fallbacks": 0
 }
