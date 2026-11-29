@@ -2569,9 +2569,48 @@
 "ee8ff8cfb3ec": 1795978842.274331,
 "c524de074dd4": 1795978842.274332,
 "5b77016fe001": 1795978842.2743328,
-"3801c8fbb9c1": 1795978842.274333
+"3801c8fbb9c1": 1795978842.274333,
+"f68b889df516": 1795979741.5821857,
+"5652f862d1d9": 1795979741.582213,
+"7cf55239b11b": 1795979741.5822742,
+"1f8d590fffa1": 1795979741.5822902,
+"0a8193e97b5a": 1795979741.582346,
+"4b63dec2ab4f": 1795979741.582413,
+"7625c2f33006": 1795979741.5824354,
+"1d3e52ac6757": 1795979742.4864616,
+"53e1e8930e3d": 1795979742.4864633,
+"17aaaf26801b": 1795979742.4864638,
+"2d6d7ae1c649": 1795979742.4864645
 },
-"pending": [],
+"pending": [
+{
+"id": "1d3e52ac6757",
+"url": "https://www.military.com/pakistan-will-send-troops-to-saudi-arabia-to-strengthen-defenses-after-houthi-attacks",
+"title": "Pakistan Will Send Troops to Saudi Arabia to Strengthen Defenses After Houthi Attacks",
+"summary": "ISLAMABAD (AP) — Pakistan's military announced Sunday that it will send troops to help strengthen Saudi Arabia’s defenses against relentless attacks by Yemen’s Iran-backed Houthi rebels.",
+"ts": 1795979392,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/09/ap26253314185952.jpg",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1795979742.4864552,
+"rank": 0,
+"priority": "normal",
+"update_of": "bc7d4f40efbd",
+"previous_post": {
+"id": "bc7d4f40efbd",
+"fa_title": "اعزام نیروهای نظامی پاکستان به عربستان در چارچوب توافق دفاعی مشترک",
+"paras": [
+"ارتش پاکستان در راستای تقویت توان دفاعی عربستان سعودی در برابر حملات انصارالله یمن، گروهی از نیروهای خود را به این کشور اعزام کرد. این اقدام در پی تأکید مجدد پاکستان، عربستان و ترکیه بر تعهدات خود نسبت به «توافق دفاعی مشترک مکه» صورت گرفته است.",
+"طبق بیانیه ارتش پاکستان، این نیروها در چارچوب توافقات همکاری دفاعی موجود، برای مقابله با نگرانی‌های امنیتی نوظهور در خاک عربستان مستقر خواهند شد. مراسم بدرقه این نیروها با حضور خواجه محمد آصف، وزیر دفاع پاکستان و سفیر عربستان در اسلام‌آباد برگزار شد.",
+"این اعزام در حالی انجام می‌شود که سه کشور پاکستان، عربستان و ترکیه در نشست ۲۷ نوامبر در اسلام‌آباد، ضمن محکوم کردن حملات انصارالله یمن به زیرساخت‌ها و غیرنظامیان سعودی، بر اجرای مفاد توافق دفاعی مکه که بر دفاع جمعی و همکاری‌های نظامی تأکید دارد، پافشاری کردند."
+]
+},
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [],
 "posted_titles": [
 "Pakistan army holds send-off ceremony for troops deploying to Saudi Arabia",
@@ -2638,7 +2677,7 @@
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 17,
-"gemini-3.5-flash-lite": 45,
+"gemini-3.5-flash-lite": 47,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -3550,8 +3589,6 @@
 "short_format": false
 }
 ],
-"sent_times": [
-1795978844.0198593
-],
+"sent_times": [],
 "selection_fallbacks": 0
 }
