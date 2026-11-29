@@ -1,17 +1,5 @@
 {
 "seen": {
-"8f71966d3aa9": 1795707047.9262218,
-"7d0360e0b559": 1795707047.9262228,
-"797013c4f133": 1795707047.9262235,
-"0ed1a6975c98": 1795707047.9262242,
-"da4cf6fe1d51": 1795707047.9262245,
-"cce49d81b625": 1795707047.9262247,
-"3fbeae8834ca": 1795707047.926225,
-"3898689a5bc8": 1795707047.9262252,
-"4135bb6f0fc9": 1795707047.926226,
-"7a297b76128c": 1795707047.9262266,
-"c0273f3a7819": 1795707047.9262269,
-"bf8483222133": 1795707047.926227,
 "ff8f999ae443": 1795707942.0526927,
 "cb4a62a43062": 1795707942.0526958,
 "277c4b4be965": 1795707944.0422816,
@@ -2587,12 +2575,21 @@
 "e16ca717d796": 1795965341.7008889,
 "b83ef62b044f": 1795965341.7008898,
 "1ab161c83c60": 1795965341.70089,
-"2ce5269a45b3": 1795965341.7008908
+"2ce5269a45b3": 1795965341.7008908,
+"eda2470930b5": 1795966239.7418811,
+"0c0439b61d36": 1795966240.4747553,
+"b936b09d4413": 1795966240.474756,
+"4079a0e3c416": 1795966240.4747572,
+"e6b5182cff21": 1795966240.4747577,
+"dbb577ea59dc": 1795966240.4747584,
+"9e8af9e526ac": 1795966240.4747584,
+"b42a5c6c6eed": 1795966240.4747589,
+"16fed17824c9": 1795966240.474759,
+"158474effa87": 1795966240.474759
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran reportedly used Elon Musk’s Starlink system in attacks on US forces",
 "NATO Allies Train With Fighter Jets To Take Down Drones In The Baltics",
 "'Deprived Palestinian public of its right to vote': 8 Western countries protest PA's Mahmoud Abbas",
 "Lebanese minister says Israel is clearing rubble to erase war crimes evidence",
@@ -2651,12 +2648,13 @@
 "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
 "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
 "Netanyahu-Eisenkot unity talks said to collapse, no further meetings planned",
-"Iran presses for border security as Iraqi security official visits Tehran"
+"Iran presses for border security as Iraqi security official visits Tehran",
+"Netanyahu proposes alternating years as prime minister; Eisenkot demands three consecutive years"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 17,
-"gemini-3.5-flash-lite": 18,
+"gemini-3.5-flash-lite": 20,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -2684,15 +2682,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "a2cb0c4e19e4",
-"source": "Times of Israel",
-"fa_title": "گزارش‌ها از استفاده ایران از سامانه استارلینک در حملات علیه نیروهای آمریکایی",
-"paras": [
-"برخی گزارش‌ها حاکی از آن است که ایران در جریان حملات علیه نیروهای نظامی ایالات متحده، از سامانه اینترنت ماهواره‌ای استارلینک متعلق به ایلان ماسک استفاده کرده است."
-],
-"fingerprint": "ea3ef6d52e88e712cf4f6d5003262f268a8af30d1be2d078947d7e6081095152"
-},
 {
 "id": "dabc1795ead9",
 "source": "Forbes",
@@ -3317,6 +3306,17 @@
 "این دیدار در حالی انجام شد که نیروهای مرزبانی عراق اخیراً گذرگاه باشماق در منطقه اقلیم کردستان را بسته‌اند و بغداد در تلاش است گذرگاه‌های تحت اداره اقلیم را تحت کنترل فدرال درآورد."
 ],
 "fingerprint": "311e5f299813d7117900f435b94e9796b655c7707292d0935977348000a0b299"
+},
+{
+"id": "16fed17824c9",
+"source": "ynet",
+"fa_title": "جزئیات جدید از مذاکرات نتانیاهو و آیزنکوت بر سر چرخش نخست‌وزیری",
+"paras": [
+"بنیامین نتانیاهو و گادی آیزنکوت در جریان مذاکرات برای تشکیل دولت ائتلافی، پیشنهادهای متفاوتی درباره نحوه چرخش در پست نخست‌وزیری مطرح کردند. نتانیاهو پیشنهاد کرد دوره‌های یک‌ساله جایگزینی میان آن دو برقرار شود، در حالی که آیزنکوت خواستار سه سال نخست‌وزیری متوالی خود و سپس یک سال برای نتانیاهو شد.",
+"نشست اخیر این دو در مقر ارتش اسرائیل در تل‌آویو برگزار شد و نتانیاهو بر تمایل خود برای ادامه کار در جریان یک رویداد امنیتی پیش‌بینی‌شده تأکید کرد. با این حال، حزب لیکود این موضوع را که او خواستار ماندن فوری در قدرت بوده رد کرد و نتانیاهو همچنین از کنار گذاشتن ایتامار بن‌گویر خودداری کرد.",
+"همزمان، آیزنکوت در حال رایزنی برای تشکیل دولت جایگزین با احزاب مخالف نتانیاهو از جمله حزب یهودیت تورات متحد و نفتالی بنت است و قصد دارد طی هفته جاری تشکیل دولت را به رئیس‌جمهور اسرائیل اعلام کند."
+],
+"fingerprint": "ce59dbb71642c90baaa8ab2a6201606fc634845638aa06d9dca5cac86cfc85a2"
 }
 ],
 "uncertain": [
@@ -3568,8 +3568,7 @@
 }
 ],
 "sent_times": [
-1795964621.349039,
-1795964623.9162323
+1795966376.6765854
 ],
 "selection_fallbacks": 0
 }
