@@ -1,18 +1,5 @@
 {
 "seen": {
-"873d35bb929d": 1795655742.7879207,
-"1d3483a120be": 1795655751.1739357,
-"395d115866d7": 1795655751.1739366,
-"66326824d0e5": 1795655751.173937,
-"dbf1f5ff4074": 1795655751.1739373,
-"529d4b5a6507": 1795655751.1739376,
-"fb92b962a2dd": 1795655751.173938,
-"b11dd2eb30e1": 1795655751.1739385,
-"6dbd4a408b7c": 1795655751.173939,
-"a88ddcf01a54": 1795655751.1739392,
-"7aca862b6295": 1795655751.1739397,
-"ba3664869a69": 1795655751.173941,
-"f4b2e4965e7a": 1795655751.1739411,
 "7993e8c0c2e8": 1795656641.424046,
 "56423aec954c": 1795656641.4241176,
 "551f68c83839": 1795656641.4241297,
@@ -2726,41 +2713,18 @@
 "d5053e7c71f9": 1795914044.051267,
 "e598cdefd904": 1795914044.7888324,
 "2b084fc5b238": 1795914044.7888334,
-"9df55c9531dc": 1795914044.7888594
+"9df55c9531dc": 1795914044.7888594,
+"d506ac93cef7": 1795914942.532347,
+"c06fc52607a2": 1795914942.5323477,
+"4855a7a9762e": 1795914942.5323489,
+"dabc1795ead9": 1795914942.5323496,
+"d98165ce9587": 1795914942.5323772,
+"a2cb0c4e19e4": 1795914942.5323775,
+"b522d21a5a85": 1795914942.5323782
 },
-"pending": [
-{
-"id": "9df55c9531dc",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-ballistic-missile-fired-towards-riyadh",
-"title": "Saudi-led coalition says ballistic missile fired towards Riyadh destroyed",
-"summary": "Saudi-led coalition says ballistic missile fired towards Riyadh destroyed Colonel Turki Al-Maliki, spokesman for the Saudi-led coalition forces, said on Sunday that air defences intercepted and destroyed a ballistic missile launched by the Houthis towards Riyadh. His statement on X came minutes after Saudi Civil Defence issued a danger alert for the capital, followed by an an all-clear.",
-"ts": 1795913173,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-11/Children%20wave%20Palestinian%20and%20Vatican%20flags%20near%20the%20Church%20of%20Nativity%20on%20the%20day%20of%20the%20ceremonial%20launch%20of%20the%20beginning%20of%20the%20Christmas%20season%20in%20Bethlehem%2C%20in%20the%20Israeli-occupied%20West%20Bank%2C%20November%2028%2C%202026%20%28Reuters%29.JPG",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1795914044.7888293,
-"rank": 1,
-"priority": "normal",
-"update_of": "9b3adba7f116",
-"previous_post": {
-"id": "9b3adba7f116",
-"fa_title": "رهگیری موشک‌های انصارالله یمن توسط پدافند عربستان",
-"paras": [
-"پدافند هوایی عربستان سعودی روز شنبه چندین پرتابه از جمله یک موشک کروز به سمت ریاض و حملاتی را به جنوب این کشور رهگیری و منهدم کرد. ائتلاف تحت رهبری عربستان اعلام کرد که عملیات نظامی را برای نابودی منابع حیاتی پشتیبان عملیات انصارالله یمن انجام داده است.",
-"انصارالله یمن مسئولیت حمله به فرودگاه بین‌المللی ملک خالد ریاض، پالایشگاه آرامکو در جازان، دو نیروگاه برق و تاسیسات گازی حویه را بر عهده گرفت. مقام‌های سعودی تایید کردند که اصابت پرتابه به پالایشگاه جازان در روز پنجشنبه باعث کشته شدن یک کارگر نپالی و خسارات شد."
-]
-},
-"limited_access": false,
-"format_retries": 1
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"Bandwidth as a Service For Naval Forces",
-"80,000 Tons of Liberté",
-"IDF says Gaza strike killed two terror operatives working for Doctors Without Borders",
 "U.S. Navy evaluates robot pallet for moving cargo on ships",
 "Air defenses intercept Houthi ballistic missile targeting Saudi Arabia’s southern region",
 "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -2817,13 +2781,16 @@
 "Israeli troops kill Palestinian in West Bank raid",
 "Saudi civil defence authorities say danger passes in Riyadh",
 "Saudi civil defence gives all-clear in two Eastern Province areas",
-"Iran used Starlink in attacks on US forces, Washington Post reports"
+"Iran used Starlink in attacks on US forces, Washington Post reports",
+"'Like calling Hitler a friend': Zelensky stunned by Trump; Israeli satellite tech helps Ukraine strike Russian targets",
+"Iran reportedly used Elon Musk’s Starlink system in attacks on US forces",
+"NATO Allies Train With Fighter Jets To Take Down Drones In The Baltics"
 ],
 "usage": {
 "day": "2026-11-28",
-"gemini-3.1-flash-lite": 5,
+"gemini-3.1-flash-lite": 6,
 "gemini-3.6-flash": 14,
-"gemini-3.5-flash-lite": 96
+"gemini-3.5-flash-lite": 97
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -2847,41 +2814,10 @@
 },
 "last_alert": 1795792603.851685,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "c7138087ce8c",
-"source": "NOSI",
-"fa_title": "تاثیر سرویس‌های پهنای باند بر تحول در فرماندهی و کنترل نیروی دریایی",
-"paras": [
-"تحلیل‌های جدید در حوزه عملیات دریایی نشان می‌دهد که مفهوم «پهنای باند به عنوان یک سرویس» اگرچه فناوری‌های پایه برای فرماندهی و کنترل (C2) در دریا را متحول نمی‌کند، اما پتانسیل تغییر بنیادین در نحوه به‌کارگیری منابع فرماندهی توسط یگان‌های دریایی را دارد.",
-"این رویکرد می‌تواند انعطاف‌پذیری عملیاتی ناوگان‌ها را افزایش داده و مدیریت داده‌های نظامی را در محیط‌های پیچیده دریایی بهینه‌سازی کند.",
-"کارشناسان معتقدند بهره‌گیری از این مدل‌های خدماتی در آینده نزدیک، نحوه تعامل و تبادل اطلاعات میان شناورها و مراکز فرماندهی را دستخوش تغییرات راهبردی خواهد کرد."
-],
-"fingerprint": "387186905a4f903ce14dc6209d5ff0a296e65977cd14c9ec6bd25fa9d79f4bfd"
-},
-{
-"id": "ca4a20063002",
-"source": "NOSI",
-"fa_title": "نگاهی به بزرگترین ناو جنگی فرانسه در جهان ناپایدار کنونی",
-"paras": [
-"بزرگترین ناو جنگی فرانسه با ظرفیت ۸۰ هزار تن، با هدف پاسخگویی به چالش‌های امنیتی در دنیای ناپایدار کنونی طراحی و عملیاتی شده است.",
-"این شناور به عنوان بخشی از توان بازدارندگی و قدرت دریایی فرانسه، برای ایفای نقش در محیط‌های عملیاتی پیچیده و متغیر امروزی توسعه یافته است."
-],
-"fingerprint": "5537f77dcf8eaecc2460c72cc7852340c591157fdd4665674f991b3285c8eaa7"
-},
-{
-"id": "a7a1f1bafa5b",
-"source": "Times of Israel",
-"fa_title": "ادعای ارتش اسرائیل درباره هدف قرار دادن دو نیروی عملیاتی در کلینیک پزشکان بدون مرز",
-"paras": [
-"ارتش اسرائیل اعلام کرد در حمله هوایی به کلینیک سازمان پزشکان بدون مرز در نزدیکی بیمارستان الشفا در غزه، دو تن از نیروهای عملیاتی گروه‌های مسطح که به عنوان نگهبان در این مجموعه کار می‌کردند را کشته است.",
-"در مقابل، سازمان پزشکان بدون مرز با ابراز خشم و صدمه شدید از کشته شدن دو نگهبان این مرکز درمانی، ادعاهای مطرح شده را رد کرده و خواستار پاسخگویی شد."
-],
-"fingerprint": "6d430e6b62b90360b0011e46130b048b6e41af6cc9aaaa8be4da7ab03a3ee509"
-},
 {
 "id": "756fea52ad9b",
 "source": "Defence Blog",
@@ -3482,6 +3418,35 @@
 "همچنین گزارشی طبه‌بندی‌شده به پیت هگست، وزیر دفاع آمریکا، درباره استفاده نظامی ایران از استارلینک ارائه شده است، در حالی که وزارت دفاع آمریکا اعلام کرد از این گزارش بی‌اطلاع است."
 ],
 "fingerprint": "687a22469353a44b29b03448759bcac1510bef42ad1ec85008a23b569fc1aa82"
+},
+{
+"id": "d98165ce9587",
+"source": "ynet",
+"fa_title": "تشدید حملات پهپادی اوکراین به عمق خاک روسیه و زیرساخت‌های انرژی",
+"paras": [
+"وزارت دفاع روسیه اعلام کرد که سامانه‌های پدافند هوایی این کشور در شبانه‌روز گذشته ۱۲۴۶ پهپاد اوکراینی را رهگیری کرده‌اند. این آمار نزدیک به رکورد ۱۴۴۱ پهپاد در یک حمله است که هفته گذشته ثبت شده بود. در همین حال، روسیه حملات گسترده‌ای را به زیرساخت‌های انرژی کی‌یف از جمله پست‌های برق و نیروگاه‌های حرارتی انجام داده است.",
+"اوکراین در روزهای اخیر حملات خود به عمق خاک روسیه را افزایش داده است. مقامات نظامی اوکراین مدعی شدند که برای دومین بار در پنج روز گذشته به یک پالایشگاه نفت در منطقه روستوف حمله کرده‌اند. همچنین گزارش‌هایی از هدف قرار گرفتن تاسیسات نفتی در منطقه سامارا در ۷۰۰ کیلومتری مرز و حملات پهپادی به منطقه بریانسک مخابره شده است.",
+"در حالی که خطوط مقدم نبرد در اوکراین با بن‌بست مواجه است، کی‌یف حملات به اهداف راهبردی روسیه را به عنوان پاسخی مشروع به حملات روزانه مسکو توصیف می‌کند. در مقابل، مقامات روسی گزارش دادند که ۱۲۳ پهپاد در نزدیکی مسکو رهگیری شده‌اند و در حملات متقابل روسیه به مناطق چرنیهیو و بیلا تسرکوا، چندین غیرنظامی کشته و زخمی شده‌اند."
+],
+"fingerprint": "9e23a412e96ae64954dcb6134a9a8481008a53c8a8380e96c981f856e1a58673"
+},
+{
+"id": "a2cb0c4e19e4",
+"source": "Times of Israel",
+"fa_title": "گزارش‌ها از استفاده ایران از سامانه استارلینک در حملات علیه نیروهای آمریکایی",
+"paras": [
+"برخی گزارش‌ها حاکی از آن است که ایران در جریان حملات علیه نیروهای نظامی ایالات متحده، از سامانه اینترنت ماهواره‌ای استارلینک متعلق به ایلان ماسک استفاده کرده است."
+],
+"fingerprint": "ea3ef6d52e88e712cf4f6d5003262f268a8af30d1be2d078947d7e6081095152"
+},
+{
+"id": "dabc1795ead9",
+"source": "Forbes",
+"fa_title": "تمرین نظامی ناتو برای مقابله با پهپادها در منطقه بالتیک",
+"paras": [
+"کشورهای عضو ناتو با هدف ایجاد یک پاسخ متحد و موثر در برابر حملات احتمالی پهپادی و هوایی به حریم هوایی این ائتلاف، تمرینات نظامی مشترکی را با استفاده از جنگنده‌ها در منطقه بالتیک آغاز کردند."
+],
+"fingerprint": "46615006ed6cd4cc5ca353e4fa17bbe38f8afa4a27bd552b288fb3022cca8f49"
 }
 ],
 "uncertain": [
@@ -3733,7 +3698,9 @@
 }
 ],
 "sent_times": [
-1795914046.8765912
+1795914948.238196,
+1795914950.5757084,
+1795914952.9143186
 ],
 "selection_fallbacks": 0
 }
