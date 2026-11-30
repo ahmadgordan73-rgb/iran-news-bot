@@ -2555,10 +2555,41 @@
 "95dbc29f0011": 1795997742.6907475,
 "ad687322de58": 1795997742.6907482,
 "4619478bf3f1": 1795997742.6907485,
-"6fb354eb78d7": 1795997742.6907492
+"6fb354eb78d7": 1795997742.6907492,
+"c37e19e9d736": 1795998638.980036,
+"30c231e439ce": 1795998638.9800758,
+"8e86d80e47c9": 1795998639.9614813,
+"19b37f80f25d": 1795998639.9614825,
+"a0583df35399": 1795998639.9614832,
+"8ba652b2408c": 1795998639.961484,
+"d5a73ebaaf1c": 1795998639.9614844
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "d5a73ebaaf1c",
+"url": "https://www.timesofisrael.com/liveblog-november-30-2026/",
+"title": "Sa’ar: Ties with Spain poised for boon following left-wing PM Sanchez’s election loss",
+"summary": "Incumbent, who has been harsh critic of Israel, concedes election defeat to conservative, far-right parties * Trump: Sanchez’s defeat is ‘great news’ * First direct El Al flight from Tel Aviv to Buenos Aires set to take off",
+"ts": 1795996870.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1795998639.9614797,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "امیدواری مقامات اسرائیل به بهبود روابط با اسپانیا پس از شکست سانچز",
+"paras": [
+"گیدعون سعر، از مقامات سیاسی اسرائیل، شکست انتخاباتی پدرو سانچز، نخست‌وزیر چپ‌گرای اسپانیا را فرصتی برای بهبود روابط دوجانبه دانست. سانچز در دوران مسئولیت خود از منتقدان جدی سیاست‌های اسرائیل به شمار می‌رفت و اکنون با پیروزی احزاب محافظه‌کار و راست‌گرا، تل‌آویو امیدوار به تغییر رویکرد مادرید است.",
+"در همین حال، دونالد ترامپ نیز شکست سانچز را خبری عالی توصیف کرد. در تحولی دیگر، منابع خبری از انجام نخستین پرواز مستقیم شرکت هواپیمایی ال‌عال از تل‌آویو به بوئنوس‌آیرس خبر دادند."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
 "Yemen war can end 'tomorrow' if Houthis come to the table, Saudi-led coalition official says",
 "Iran parliament passes bill allowing non-clerics to be intelligence minister",
@@ -2623,8 +2654,8 @@
 ],
 "usage": {
 "day": "2026-11-29",
-"gemini-3.1-flash-lite": 17,
-"gemini-3.5-flash-lite": 77,
+"gemini-3.1-flash-lite": 18,
+"gemini-3.5-flash-lite": 79,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -2650,7 +2681,7 @@
 },
 "last_alert": 1795792603.851685,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
