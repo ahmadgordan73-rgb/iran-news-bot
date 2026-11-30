@@ -1,10 +1,5 @@
 {
 "seen": {
-"f8faffb018b7": 1795758342.0354376,
-"23381d0c96a9": 1795758342.0354388,
-"2e044772c337": 1795758342.035439,
-"385770ce776f": 1795758342.03544,
-"1c6bdaf97f0d": 1795758342.0354404,
 "28bbe234ded1": 1795759245.0685706,
 "c4897decbfde": 1795759245.0685716,
 "5502ec64e70f": 1795759245.0685718,
@@ -2567,12 +2562,13 @@
 "bf74d22ed02f": 1796016641.2049556,
 "70a9f53f9967": 1796016644.6430793,
 "ec735894d041": 1796016644.6430812,
-"d4362b92a149": 1796016644.6430821
+"d4362b92a149": 1796016644.6430821,
+"7b790456bfe2": 1796017548.9740458,
+"25a3c4a6602e": 1796017548.9740467
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran says UN nuclear watchdog must condemn strikes before inspections, state media",
 "‘They’re panicking’: Iran’s currency hits historic low as US blockade deepens economic crisis",
 "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
 "Israeli developers pull back from gov't plan to rebuild sites struck by Iranian missiles",
@@ -2631,12 +2627,13 @@
 "US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz",
 "Eisenkot races to form government within a week as Bennett and ultra-Orthodox parties set demands",
 "Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
-"War-weary Iranians face cuts in electricity, heating gas and even bread"
+"War-weary Iranians face cuts in electricity, heating gas and even bread",
+"Israel probes alleged attacks on foreign journalists in West Bank"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 37,
-"gemini-3.5-flash-lite": 93,
+"gemini-3.5-flash-lite": 95,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -2666,17 +2663,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ecc769e8b2fa",
-"source": "Middle East Eye",
-"fa_title": "اسلامی: آژانس پیش از درخواست بازرسی باید حملات به تاسیسات هسته‌ای را محکوم کند",
-"paras": [
-"محمد اسلامی، رئیس سازمان انرژی اتمی ایران، اعلام کرد آژانس بین‌المللی انرژی اتمی نمی‌تواند در حالی که از محکوم کردن حملات نظامی به تاسیسات هسته‌ای ایران خودداری می‌کند، تحت تهدید یا حمله خواستار بازرسی از این مراکز باشد.",
-"اسلامی با اشاره به اینکه تمامی تاسیسات هسته‌ای ایران تحت نظارت آژانس بین‌المللی انرژی اتمی قرار داشته‌اند، تاکید کرد که احداث سایت‌های زیرزمینی به دلیل تهدیدات مداوم و احتمال حملات نظامی از سوی ایالات متحده و اسرائیل صورت گرفته است.",
-"این سخنان رئیس سازمان انرژی اتمی ایران در واکنش به فشارهای بین‌المللی برای ادامه نظارت‌ها و بازرسی‌ها از مراکز هسته‌ای کشور مطرح شده است."
-],
-"fingerprint": "8b4436a95d6a393563b3447014599932eb1e3fed120b0ab49db34bd45089847f"
-},
 {
 "id": "2d3189870a09",
 "source": "ynet",
@@ -3297,6 +3283,16 @@
 "ارزش پول ملی ایران به شدت کاهش یافته و این وضعیت نگرانی‌هایی را درباره احتمال شکل‌گیری اعتراضات جدید برانگیخته است."
 ],
 "fingerprint": "6f97b4835ddb69fb56cf11f5539687e60a5b6599bc47412e4bc09fd7076f3508"
+},
+{
+"id": "7b790456bfe2",
+"source": "Arab News",
+"fa_title": "تحقیق پلیس اسرائیل درباره حمله شهرک‌نشینان به خبرنگاران خارجی",
+"paras": [
+"پلیس اسرائیل از آغاز تحقیقات درباره حملات شهرک‌نشینان به سه خبرنگار خارجی در کرانه باختری اشغالی خبر داد. این پرونده‌ها شامل حمله به روزنامه‌نگاران رسانه‌های آلمانی و اسپانیایی در منطقه دره اردن و حوالی اریدو می‌شود.",
+"انجمن مطبوعات خارجی ضمن محکومیت این خشونت‌ها اعلام کرد که روزنامه‌نگاران آلمانی از جمله خبرنگار اشپیگل و هانډلزبلات هدف ضرب‌وشتم قرار گرفته و تجهیزاتشان به سرقت رفته است. همچنین یک خبرنگار اسپانیایی نیز مورد هجوم قرار گرفته است."
+],
+"fingerprint": "07bcd5ff0521151a1e67b5538b0a2870040879cf57446bb0c0d3fb0a211ad7da"
 }
 ],
 "uncertain": [
@@ -3548,7 +3544,7 @@
 }
 ],
 "sent_times": [
-1796016650.8070912
+1796017550.5967
 ],
 "selection_fallbacks": 0
 }
