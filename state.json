@@ -1,12 +1,5 @@
 {
 "seen": {
-"b44672b57cfb": 1795751147.6316092,
-"741078cd9f12": 1795751147.6316109,
-"e7576df73a4c": 1795752042.9781044,
-"17c4524e951a": 1795752042.9781053,
-"b0c093316b5d": 1795752042.9781063,
-"0d8794b2c662": 1795752042.978107,
-"fa68dcac011e": 1795752042.9781075,
 "23866afbe738": 1795752947.3501847,
 "ad6485b6c0bd": 1795753843.054276,
 "16ab8cc80905": 1795753843.0542772,
@@ -2553,12 +2546,14 @@
 "1c578a66162c": 1796009445.7007658,
 "21e42d66467f": 1796010300.580273,
 "20e6ca1cf186": 1796010300.5802772,
-"e4681c11094d": 1796010301.3470576
+"e4681c11094d": 1796010301.3470576,
+"3e2ca0009f54": 1796011241.654962,
+"5c4354f0dab2": 1796011242.3868747,
+"86701f5a6a27": 1796011242.386876
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Unity talks between Netanyahu and Eisenkot end without agreement",
 "Eisenkot ends talks with Netanyahu, says he can join once a government is formed",
 "Iran's supreme leader orders intelligence ministry overhaul",
 "Iran says UN nuclear watchdog must condemn strikes before inspections, state media",
@@ -2617,12 +2612,13 @@
 "International Criminal Court meets under cloud of US sanctions",
 "Trump says 'it's possible' Iran had access to Starlink services despite denials from SpaceX, Pentagon",
 "Israel approves limited International Stabilization Force mission to enter Gaza",
-"US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz"
+"US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz",
+"Eisenkot races to form government within a week as Bennett and ultra-Orthodox parties set demands"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 37,
-"gemini-3.5-flash-lite": 82,
+"gemini-3.5-flash-lite": 84,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -2652,17 +2648,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "9c80dcf0b8fe",
-"source": "ynet",
-"fa_title": "بنیان‌بست در مذاکرات تشکیل کابینه ائتلافی میان نتانیاهو و آیزنکوت",
-"paras": [
-"مذاکرات میان بنیامین نتانیاهو و گادی آیزنکوت برای تشکیل کابینه وحدت در مقر وزارت دفاع اسرائیل، پس از دو ساعت گفتگو بدون دستیابی به توافق به پایان رسید و برگزاری دیدارهای بعدی بعید اعلام شده است.",
-"آیزنکوت شرط نتانیاهو مبنی بر به‌تأخیر انداختن آغاز چرخشی نخست‌وزیری به بعد از یک رویداد امنیتی را رد کرده و بر پایبندی خود به ائتلاف مخالفان نتانیاهو تأکید کرده است.",
-"هم‌زمان با تلاش ائتلاف مخالفان برای آماده‌سازی جهت معرفی کابینه جدید به کنست، اختلافات داخلی میان رهبران این جناح، از جمله آویگدور لیبرمان و نفتالی بنت، درباره نحوه تعامل با نتانیاهو بر ملا شده است."
-],
-"fingerprint": "9d71396fbe6fdd8bcbbaa106f3b15cc332347505550d7c5ed1c383ea904c296d"
-},
 {
 "id": "17df0bdcfb06",
 "source": "Haaretz",
@@ -3283,6 +3268,17 @@
 "آمریکا مدعی است که این عملیات پس از رصد اقدام نیروی دریایی سپاه پاسداران در به آب انداختن این شناور صورت گرفته است. واشنگتن هدف از این اقدام را تلاش برای حفظ امنیت و باز بودن مسیرهای کشتیرانی در بحبوحه تنش‌های منطقه‌ای عنوان کرده است."
 ],
 "fingerprint": "b326c236bed0f8295ed2878a8258de6d9ae1d704781bfed2f5fb0da331f8691b"
+},
+{
+"id": "5c4354f0dab2",
+"source": "ynet",
+"fa_title": "تلاش آیزونکت برای تشکیل دولت جدید اسرائیل و رایزنی‌های فشرده",
+"paras": [
+"گادی آیزونکت، رهبر حزب یشار، پس از شکست نشست با بنیامین نتانیاهو، تلاش‌های خود را برای تشکیل دولت جدید با بلوک جایگزین نتانیاهو، احزاب حریدی و حمایت حزب عربی رعم متمرکز کرده است. نمایندگان او مذاکرات فشرده‌ای را با یهودات هتورات و نفتالی بنت آغاز کرده‌اند.",
+"احزاب حریدی خواستار تصویب قوانین معافیت سربازی طلاب بدون ضمانت‌های اجرایی و تحریم هستند و رهبران آن‌ها خوش‌بینی متحدان آیزونکت را تعدیل کرده‌اند. همچنین حزب یهودات هتورات پست ریاست کنست را برای تضمین تصویب معافیت‌های خدمت نظامی مطالبه کرده است.",
+"نفتالی بنت، رهبر حزب بی‌یحاد، که نامزد تصدی وزارت دارایی است، اختیارات گسترده، تشکیل کمیته وزارتی برای رزروویست‌ها و تصدی وزارت راهور توسط یکی از اعضای حزبش را مطالبه کرده است. آیزونکت قصد دارد توافق‌ها را نهایی کرده و دولت جدید را سوگند دهد."
+],
+"fingerprint": "4d65d5cce9cc90af3f02fdaec648e669680f1683a1205d5a5bbac9e48a725a3a"
 }
 ],
 "uncertain": [
@@ -3533,6 +3529,8 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796011244.8830738
+],
 "selection_fallbacks": 0
 }
