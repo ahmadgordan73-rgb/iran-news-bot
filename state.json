@@ -1,18 +1,5 @@
 {
 "seen": {
-"364108d82b16": 1795822249.1712868,
-"f7efb3b45d34": 1795822249.171302,
-"e31ac592497f": 1795822249.1713805,
-"a8d2c435e88d": 1795822260.7827635,
-"d715cd2097da": 1795822260.7827654,
-"df758e44a4d2": 1795822260.782766,
-"8a92e3f96264": 1795822260.7827663,
-"d0f1193933c8": 1795822260.7827666,
-"e6d6c4d37f1d": 1795823141.830448,
-"23f31512cc30": 1795823141.8305721,
-"3447e4d77f90": 1795823142.5175848,
-"87859a238f08": 1795823142.517587,
-"fd3eb85ec775": 1795823142.5175872,
 "a0a5109438c2": 1795824040.3264954,
 "32b5810bd948": 1795824040.3264964,
 "a704c4ead174": 1795824950.0591166,
@@ -2803,12 +2790,23 @@
 "ceb284e48bbb": 1796081444.351413,
 "d9ce275af25f": 1796081444.3514135,
 "cdb0ada44885": 1796081444.351414,
-"c6716ab2a4c1": 1796081444.3514147
+"c6716ab2a4c1": 1796081444.3514147,
+"aef6ca0c0d45": 1796082348.709385,
+"4ae87ddcdce0": 1796082348.7093866,
+"d840ad7173ed": 1796082348.709387,
+"0ed57557e9f0": 1796082348.7093875,
+"480e87f3138e": 1796082348.7093878,
+"ef24fef3867c": 1796082348.709388,
+"9838ddd5592e": 1796082348.7093887,
+"d3346bbe5ccf": 1796082348.7093892,
+"f3dbe763982e": 1796082348.7093897,
+"3fb44c53d556": 1796082348.7093902,
+"ba4b48737ada": 1796082348.7093904,
+"2327fffb29db": 1796082348.7093906
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iranian Media Reveals Three New Military Drones",
 "U.S. commandos practice ship seizure in Mediterranean",
 "Lebanon arrests Syria ex-general wanted by France: security official to AFP",
 "Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches Greece",
@@ -2867,11 +2865,12 @@
 "Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building",
 "Iranian woman blogger sentenced to death over missile strike photo",
 "Bessent says Iran’s Bank Sepah has collapsed in the UK",
-"US treasury blames Iran’s IRGC and politicians for rial’s record low"
+"US treasury blames Iran’s IRGC and politicians for rial’s record low",
+"Iran prepared to ‘break US blockade’, says top security official"
 ],
 "usage": {
 "day": "2026-11-30",
-"gemini-3.5-flash-lite": 73,
+"gemini-3.5-flash-lite": 75,
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
@@ -2903,16 +2902,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "55acd22b1223",
-"source": "Forbes",
-"fa_title": "رونمایی رسانه‌های ایران از سه پهپاد جدید نظامی",
-"paras": [
-"رسانه‌های ایران اخیراً از سه فروند پهپاد نظامی جدید رونمایی کردند که شامل یک پهپاد رهگیر و دو سامانه تهاجمی خودمختار می‌شود.",
-"این رونمایی نشان‌دهنده نیازهای در حال تغییر جنگ‌های پهپادی مدرن است."
-],
-"fingerprint": "68baf713aa09f37c754cb8c7de5476d8cad9e1e3723ff04094e19a414fae354c"
-},
 {
 "id": "9ba9a64c729b",
 "source": "Defence Blog",
@@ -3544,6 +3533,17 @@
 "بر اساس آمارهای اعلام شده، نرخ برابری دلار در برابر ریال در سال گذشته حدود ۱.۱۵ میلیون ریال و در هفته گذشته حدود ۲.۶ میلیون ریال بوده است."
 ],
 "fingerprint": "2b4df15a56bbd659ac5796b17648b24babbc85b3460508146263eb43f58a5678"
+},
+{
+"id": "4ae87ddcdce0",
+"source": "Middle East Eye",
+"fa_title": "آمادگی ایران برای شکستن تحریم و محاصره دریایی آمریکا",
+"paras": [
+"دبیر شورای عالی امنیت ملی ایران اعلام کرد که این کشور خود را برای شکستن محاصره دریایی آمریکا که اقتصاد ایران را هدف قرار داده، آماده کرده است.",
+"محسن رضایی در گفتگو با شبکه خبری سی‌ان‌ان تأکید کرد که تهران هم‌زمان با تلاش برای خنثی‌سازی محاصره، اجرای روش‌هایی را برای عبور از آن آغاز کرده است.",
+"وی همچنین به مخاطبان آمریکایی درباره پیامدهای جنگ مداوم هشدار داد و گفت هیچ خانواده‌ای در آمریکا وجود نخواهد داشت که سرمایه و ثروتش تحت تأثیر قرار نگیرد."
+],
+"fingerprint": "04e4c135925d6f0817f5dcedcc39d11939049c54a80ca8df1f12d1a95ce6fee1"
 }
 ],
 "uncertain": [
@@ -3795,8 +3795,7 @@
 }
 ],
 "sent_times": [
-1796080550.7266996,
-1796080553.037138
+1796082350.5753372
 ],
 "selection_fallbacks": 0
 }
