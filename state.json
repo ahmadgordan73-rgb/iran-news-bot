@@ -1,17 +1,5 @@
 {
 "seen": {
-"9cbb110834b2": 1795800643.786069,
-"56585ce07c51": 1795800651.3657413,
-"bf1f4b76ac60": 1795800651.3657434,
-"34088f155d58": 1795800651.365744,
-"7e83e8237a87": 1795800651.3657446,
-"4bfd4d5c03a5": 1795800651.3657458,
-"3927e8735c3b": 1795800651.365746,
-"d2cc1cfaaed7": 1795800651.3657463,
-"54b5a7df0a77": 1795800651.3657465,
-"d247045e2e0b": 1795800651.3657467,
-"4f350440cb77": 1795800651.3657472,
-"0818c89b7ca3": 1795800651.3657477,
 "14da4dcb6df8": 1795801541.6739564,
 "ff2bfd5c1dfa": 1795801541.673959,
 "2c40ae5ca15b": 1795801541.6741276,
@@ -2702,13 +2690,56 @@
 "dc06e5d095e8": 1796058947.8345435,
 "266f1d3b9223": 1796058947.834544,
 "b1f3e81e0f6e": 1796058947.8345442,
-"d0db4dfc1733": 1796058947.8345444
+"d0db4dfc1733": 1796058947.8345444,
+"90f57efb1a89": 1796059849.754866,
+"8cff1b39cf07": 1796059849.755469,
+"00807775d240": 1796059849.7562685,
+"f485642563f2": 1796059851.4719641,
+"a2ade8c22c84": 1796059851.471965,
+"6d20831c0515": 1796059851.471966,
+"c1dbff76c95f": 1796059851.4719667,
+"666ea267bc58": 1796059851.4719672,
+"0c382b35d30e": 1796059851.471968,
+"d26cdf4e7d82": 1796059851.4719684,
+"8337565ef2e7": 1796059851.4719687,
+"b13a817f6108": 1796059851.4719694,
+"2651e4546e31": 1796059851.4719696,
+"3d323e88da77": 1796059851.4719698,
+"51a7b8638c1f": 1796059851.47197,
+"d2380a6a9499": 1796059851.4719703,
+"ab582e261152": 1796059851.4719706,
+"8c1c641eb51f": 1796059851.4719708,
+"477d9e7a4c67": 1796059851.471971,
+"1472bbca40e2": 1796059851.471972,
+"4aa615e5662c": 1796059851.471973
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "477d9e7a4c67",
+"url": "https://www.newarab.com/news/malaysia-pm-warns-surge-mossad-activity-southeast-asia",
+"title": "Malaysia PM warns of surge in Mossad activity in Southeast Asia",
+"summary": "Israel's Mossad intelligence agency has increased its activities in Southeast Asia by \"three or four times\" in recent years, Malaysian Prime Minister Anwar Ibrahim warned on Sunday, urging Malaysians to remain vigilant against potential threats. \"I have asked the MKN to inform the public that Mossad’s activities from bases in neighboring countries are very strong. They have increased by three or four times in the past three or four years,\" he said, referring to Malaysia's National Security Council (MKN). Malaysia , which has no formal diplomatic relations with Israel, does not permit visitors travelling on Israeli passports to enter the country. However, Mossad has previously been accused of carrying out operations on Malaysian soil, including the assassination of Palestinian engineer Fadi al-Batsh in Kuala Lumpur in 2018 and the kidnapping of a Palestinian man in the capital in 2022. In his speech on Sunday, Anwar linked his warning to recent land acquisitions by Israeli-linked entities in neighbouring Thailand , including in Bangkok, Phuket and the country's predominantly Malay Muslim southern provinces. In September, Thailand's Deputy Interior Minister Phonphir Suwannachawi announced an investigation into land purchases in the southern border provinces of Pattani, Yala and Narathiwat to establish the ownership of the properties and their intended use. Israeli -linked firms and their activities had come under scrutiny from Thai authorities following an investigation into a Chabad Jewish worship centre in Phuket, where unauthorised building alterations were discovered. Two companies investigated as part of the probe were found to hold combined assets worth 261.58 million baht ($7.7 million). Anwar stressed on Sunday that Malaysia must maintain \"good ties with neighbouring countries so we can address this matter together, while remaining vigilant to ensure our own strength is intact\". He added that strong diplomatic relations were essential to navigating global developments. \"Malaysia needs to take a balanced diplomatic approach based on its strategic interests, including in its relations with the United States and China,\" he said.",
+"ts": 1796058862.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796059851.471963,
+"rank": 3,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "هشدار نخست‌وزیر مالزی درباره افزایش فعالیت موساد",
+"paras": [
+"نخست‌وزیر مالزی هشدار داد که فعالیت‌های سازمان جاسوسی اسرائیل در آسیای جنوب شرقی طی سال‌های اخیر چندین برابر افزایش یافته است.",
+"انور ابراهیم از شهروندان این کشور خواست هوشیاری خود را حفظ کنند و به تحرکات نهادهای وابسته به اسرائیل در کشورهای همسایه اشاره کرد."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"New regional alliances are forming, and how the GCC can expand its local industry",
-"Saudi coalition, Houthis trade strikes after evacuation warnings",
 "International Criminal Court meets under cloud of US sanctions",
 "Trump says 'it's possible' Iran had access to Starlink services despite denials from SpaceX, Pentagon",
 "Israel approves limited International Stabilization Force mission to enter Gaza",
@@ -2766,11 +2797,13 @@
 "Gaza's Palestinians wary of Trump's int'l peacekeeping force",
 "Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes",
 "UAE’s EDGE Group unveils Shaheen drone interceptor",
-"Trump to meet Board of Peace officials on Gaza plan, says source"
+"Trump to meet Board of Peace officials on Gaza plan, says source",
+"Iranian strikes rendered US military bases ‘unusable’, IRGC says",
+"Three Palestinians killed in Israeli attacks on Gaza, including a mother and child"
 ],
 "usage": {
 "day": "2026-11-30",
-"gemini-3.5-flash-lite": 48,
+"gemini-3.5-flash-lite": 50,
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
@@ -2801,27 +2834,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "d876914899eb",
-"source": "Breaking Defense",
-"fa_title": "بررسی تحولات امنیتی منطقه و راهکارهای توسعه صنایع دفاعی شورای همکاری خلیج فارس",
-"paras": [
-"گزارش‌های جدید امنیتی به بررسی تصمیم ترکیه برای خروج از عراق و همچنین تمایل سوریه به «پیمان مکه» و بهبود روابط با عربستان سعودی پرداخته‌اند. این تحولات نشان‌دهنده شکل‌گیری ائتلاف‌های منطقه‌ای جدید در غرب آسیا است.",
-"در بخش دیگری از این تحلیل‌ها، گزارش موسسه مشاوره‌ای هوروات آلمان به بررسی راهکارهای عملیاتی برای دولت‌های عضو شورای همکاری خلیج فارس جهت گسترش و تقویت دستورکارهای صنعتی و دفاعی بومی اختصاص یافته است.",
-"این تحلیل‌ها بر اهمیت استراتژیک بازنگری در سیاست‌های دفاعی و صنعتی کشورهای حوزه خلیج فارس در سایه تغییرات ژئوپلیتیک اخیر منطقه تاکید دارد."
-],
-"fingerprint": "4aaf3a2381aa65f8ad0769ed48f36054f6b85b80012d54dbba3500b22c4c6b7f"
-},
-{
-"id": "a3d0badac4fb",
-"source": "The New Arab",
-"fa_title": "تبادل حملات هوایی و موشکی میان ائتلاف سعودی و انصارالله یمن",
-"paras": [
-"در پی هشدارهای ائتلاف سعودی برای تخلیه بندر حدیده یمن، درگیری‌ها میان طرفین تشدید شد. یحیی سریع، سخنگوی نظامی انصارالله یمن، اعلام کرد که نیروهای این جنبش در پاسخ به حملات ائتلاف، با انجام پنج عملیات نظامی، تأسیسات گازی در الاحساء و استان شرقی، گردان گارد ملی در ریاض، رادار خمیس مشیط و بندر جده را هدف قرار دادند.",
-"در مقابل، ائتلاف سعودی مدعی شد که ۱۹ هدف مرتبط با عملیات‌های پهپادی و موشکی انصارالله و همچنین بندر رأس عیسی در یمن را هدف قرار داده است. سخنگوی ائتلاف همچنین از رهگیری سه موشک کروز و یک پهپاد انصارالله که به سمت مناطق غربی عربستان شلیک شده بود، خبر داد."
-],
-"fingerprint": "6c822ba0d9a1a81f75cf27507cd0cb12adfab7a7ee874beaafb4eebe94617a58"
-},
 {
 "id": "9962f4df17b3",
 "source": "Al-Monitor",
@@ -3441,6 +3453,28 @@
 "در همین حال، با وجود ادامه درگیری‌ها و تلفات انسانی در غزه، مقام‌های امنیتی اعلام کرده‌اند که صلح‌بانان خارجیِ مورد حمایت دولت آمریکا ممکن است از ماه ژانویه پس از تایید اسرائیل وارد غزه شوند."
 ],
 "fingerprint": "8d55e9cded14960887976f87d8c1df64a66e965e06778ce4ac9650ca46a994a2"
+},
+{
+"id": "3d323e88da77",
+"source": "Middle East Eye",
+"fa_title": "پایگاه‌های آمریکایی در منطقه غیرقابل استفاده شده‌اند",
+"paras": [
+"سخنگوی سپاه پاسداران انقلاب اسلامی اعلام کرد که حملات قاطع ایران، پایگاه‌های نظامی ایالات متحده در منطقه را غیرقابل استفاده کرده است.",
+"به گفته حسین محبی، نیروهای آمریکایی ناچار به جابجایی به پایگاه‌های دورتر شده‌اند و شمار آن‌ها در منطقه به پایین‌ترین سطح رسیده است.",
+"وی افزود دشمن در اهداف خود برای تغییر نظام و تجزیه ایران شکست خورده و با فشارهای شدید اقتصادی و کاهش ذخایر روبه‌رو است."
+],
+"fingerprint": "f8c19309dcd23ce8e5d3c963fad2104dce50eb5352e474971bfa2cca7900063d"
+},
+{
+"id": "6d20831c0515",
+"source": "Middle East Eye",
+"fa_title": "شهادت سه فلسطینی در حملات اسرائیل به غزه",
+"paras": [
+"منابع پزشکی در بیمارستان شهدای الاقصی و مجتمع پزشکی ناصر اعلام کردند که در حملات رژیم صهیونیستی به شرق خان یونس، یک مادر و فرزندش به همراه یک زن دیگر به شهادت رسیدند.",
+"این حملات همچنین دست‌کم ۱۷ زخمی برجای گذاشته است که حال برخی از آن‌ها وخیم گزارش شده است.",
+"در رویدادی دیگر، حمله پهپادی اسرائیل به منطقه الزوایده در مرکز غزه نیز منجر به شهادت یک نفر و مصدومیت شماری دیگر شد."
+],
+"fingerprint": "b5939f3285f06a32dc609bbd8c940f881a588b12dcb29ba6de219ef5dd35d3e3"
 }
 ],
 "uncertain": [
@@ -3692,9 +3726,8 @@
 }
 ],
 "sent_times": [
-1796058952.9346554,
-1796058955.276614,
-1796058957.6549096
+1796059856.5917158,
+1796059859.3697164
 ],
 "selection_fallbacks": 0
 }
