@@ -1,6 +1,5 @@
 {
 "seen": {
-"23866afbe738": 1795752947.3501847,
 "ad6485b6c0bd": 1795753843.054276,
 "16ab8cc80905": 1795753843.0542772,
 "a9ff246020db": 1795753843.0542781,
@@ -2549,12 +2548,23 @@
 "e4681c11094d": 1796010301.3470576,
 "3e2ca0009f54": 1796011241.654962,
 "5c4354f0dab2": 1796011242.3868747,
-"86701f5a6a27": 1796011242.386876
+"86701f5a6a27": 1796011242.386876,
+"48fdb1158f20": 1796012145.83253,
+"415e5faa8d7c": 1796012145.832531,
+"bfd8271e1c3e": 1796012145.8325315,
+"d827b9d316f7": 1796012145.8325322,
+"4ec4f57a9fe0": 1796012145.8325324,
+"184a5bf434ec": 1796012145.8325326,
+"198761b888c3": 1796012145.8325336,
+"de383fbf0598": 1796012145.8325346,
+"c6cadb6d5776": 1796012145.832535,
+"635e6c37c17d": 1796012145.8325353,
+"aaaa11738072": 1796012145.8325357,
+"8612831ed834": 1796012145.832536
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Eisenkot ends talks with Netanyahu, says he can join once a government is formed",
 "Iran's supreme leader orders intelligence ministry overhaul",
 "Iran says UN nuclear watchdog must condemn strikes before inspections, state media",
 "‘They’re panicking’: Iran’s currency hits historic low as US blockade deepens economic crisis",
@@ -2613,12 +2623,13 @@
 "Trump says 'it's possible' Iran had access to Starlink services despite denials from SpaceX, Pentagon",
 "Israel approves limited International Stabilization Force mission to enter Gaza",
 "US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz",
-"Eisenkot races to form government within a week as Bennett and ultra-Orthodox parties set demands"
+"Eisenkot races to form government within a week as Bennett and ultra-Orthodox parties set demands",
+"Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 37,
-"gemini-3.5-flash-lite": 84,
+"gemini-3.5-flash-lite": 86,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -2648,16 +2659,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "17df0bdcfb06",
-"source": "Haaretz",
-"fa_title": "پایان گفتگوی آیزنکوت با نتانیاهو درباره پیشنهاد نخست‌وزیری چرخشی",
-"paras": [
-"گادی آیزنکوت به گفتگوهای خود با بنیامین نتانیاهو در مقر نظامی اسرائیل پایان داد. این دیدار پس از آن صورت گرفت که نتانیاهو به آیزنکوت پیشنهاد داد در قالب یک توافق چرخشی، اولین دوره نخست‌وزیری را بر عهده بگیرد.",
-"با این حال، آیزنکوت اعلام کرده است که تنها پس از تشکیل کامل کابینه امکان پیوستن او به حکومت وجود خواهد داشت."
-],
-"fingerprint": "552f5a765c97cd5f34b01de409661222f74eec101da73c8806e90bc1967f7de0"
-},
 {
 "id": "f5cf6c23b724",
 "source": "Al-Monitor",
@@ -3279,6 +3280,17 @@
 "نفتالی بنت، رهبر حزب بی‌یحاد، که نامزد تصدی وزارت دارایی است، اختیارات گسترده، تشکیل کمیته وزارتی برای رزروویست‌ها و تصدی وزارت راهور توسط یکی از اعضای حزبش را مطالبه کرده است. آیزونکت قصد دارد توافق‌ها را نهایی کرده و دولت جدید را سوگند دهد."
 ],
 "fingerprint": "4d65d5cce9cc90af3f02fdaec648e669680f1683a1205d5a5bbac9e48a725a3a"
+},
+{
+"id": "c6cadb6d5776",
+"source": "Al Jazeera",
+"fa_title": "طرح بازگشایی تنگه هرمز روی میز است",
+"paras": [
+"وزیر امور خارجه ایران اعلام کرد پیشنهاد بازگشایی دو روزه تنگه هرمز در صورت پذیرش خواسته‌های تهران از سوی ایالات متحده همچنان روی میز قرار دارد و این پیشنهاد منطقی و متوازن است.",
+"همزمان، روابط عمومی نیروی دریایی سپاه پاسداران از انفجار سه فروند نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز خبر داد و اعلام کرد که این کشتی‌ها از مسیرهای غیرمجاز و با اتکا به تضمین‌های گمراهکننده فرماندهی مرکزی ایالات متحده تردد می‌کرده‌اند.",
+"رئیس‌جمهور ایران نیز تأکید کرد که کشورش تلاش می‌کند از مسیر مذاکرات و منطق به جلو حرکت کند، اما در برابر زورگویی و تجاوز تسلیم تحقیر نخواهد شد و ایستادگی خواهد کرد."
+],
+"fingerprint": "bf09edea0f081ae9a6c807f569ff62d76a2b72e90f6fa4c15718da78e6ad8670"
 }
 ],
 "uncertain": [
@@ -3530,7 +3542,7 @@
 }
 ],
 "sent_times": [
-1796011244.8830738
+1796012147.8429842
 ],
 "selection_fallbacks": 0
 }
