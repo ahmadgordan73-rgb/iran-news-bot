@@ -1,9 +1,5 @@
 {
 "seen": {
-"5624a39b4a78": 1795820441.5224552,
-"b07353053fba": 1795820441.5224574,
-"e9307bebc681": 1795820441.522511,
-"dc08dd3a9d54": 1795820441.5228112,
 "fa318bc6e439": 1795820446.2973542,
 "452e7abbb9f9": 1795820446.2973552,
 "df1c0dd1a6db": 1795820446.2973554,
@@ -2787,7 +2783,22 @@
 "a3d79ed29b8f": 1796078744.446719,
 "49c9a727250c": 1796078744.44672,
 "07affb468356": 1796078744.4467204,
-"5342f4386e6e": 1796078744.4467206
+"5342f4386e6e": 1796078744.4467206,
+"b84f9fbe9aa5": 1796079639.9229176,
+"d989cbe2eb91": 1796079639.923187,
+"81b11c5f11cd": 1796079639.9233072,
+"ee3fbf697d32": 1796079640.568376,
+"647c3026acde": 1796079640.5683773,
+"0c96c08a7d6e": 1796079640.5683775,
+"1620d01b37db": 1796079640.5683784,
+"c26fedcaf36f": 1796079640.5683787,
+"ac28fe101bdb": 1796079640.568379,
+"10bd0a3a310e": 1796079640.5683796,
+"a1f74a448717": 1796079640.5683799,
+"d2acbbdbfd34": 1796079640.5683799,
+"482a188aa8df": 1796079640.5683808,
+"0aaf76d0f3a7": 1796079640.568381,
+"a2d05dadba71": 1796079640.5683815
 },
 "pending": [],
 "ready": [
@@ -2841,7 +2852,6 @@
 }
 ],
 "posted_titles": [
-"Armenia tells Russia it doesn’t need its base in Gyumri",
 "France defies Israel with push to retain UNIFIL in Lebanon",
 "Six arrested and mosque closed in counter-terror operation in northern Switzerland",
 "Iranian Media Reveals Three New Military Drones",
@@ -2900,11 +2910,12 @@
 "Israel probes West Bank attacks on foreign journalists, moves to strip another reporter of citizenship",
 "Houthis claim responsibility for attack on gas facility in Saudi Arabia",
 "US blows up Iranian drone in struggle against magnetic mines",
-"Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building"
+"Pentagon Needs Billions For Munitions Storage Bunkers For All The New Weapons It’s Building",
+"Iranian woman blogger sentenced to death over missile strike photo"
 ],
 "usage": {
 "day": "2026-11-30",
-"gemini-3.5-flash-lite": 69,
+"gemini-3.5-flash-lite": 71,
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
@@ -2936,17 +2947,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "da9c1489590c",
-"source": "Defence Blog",
-"fa_title": "پاشینیان: نیازی به حضور پایگاه نظامی روسیه در گیومری نداریم",
-"paras": [
-"نیکل پاشینیان، نخست‌وزیر ارمنستان، اعلام کرد این کشور نیازی به ادامه حضور پایگاه نظامی ۱۰۲ روسیه در گیومری ندارد، اما آماده است این موضوع را با موسکو به بحث بگذارد. این سخنان در آستانه دیدار وی با ولادیمیر پوتین مطرح می‌شود.",
-"پاشینیان تأکید کرد که ارمنستان خواهان خروج نیست اما اگر روسیه خود موضوع را مطرح کرده، ایروان لزومی برای بقای این پایگاه ۳ هزار نفره نمی‌بیند. او ناکارآمدی این پایگاه و پیمان امنیت دسته‌جمعی در درگیری‌های ۲۰۲۲ با آذربایجان را علت اصلی این موضع دانست.",
-"ارمنستان در ماه‌های اخیر خرید‌های تسلیحاتی خود را از روسیه به سمت هند و فرانسه تغییر داده و مشارکت خود در پیمان امنیت دسته‌جمعی را نیز به حالت تعلیق درآورده است."
-],
-"fingerprint": "9ba75a1e4c7f687d85d180d49f20863b698d7f39f87b6a9098fec222e88da1a3"
-},
 {
 "id": "a949b8fd222b",
 "source": "The New Arab",
@@ -3577,6 +3577,16 @@
 "بخش عمده‌ای از بیش از ۲۵ هزار انبار موجود متعلق به دوران جنگ جهانی دوم بوده و برای تسلیحات مدرن و استانداردهای ایمنی جدید ناکافی و فرسوده تشخیص داده شده‌اند."
 ],
 "fingerprint": "73bd163b73f35ca8a53b0a4266c9195eedc929924e9c6bb8690aa9d1ac73ba99"
+},
+{
+"id": "10bd0a3a310e",
+"source": "France 24",
+"fa_title": "دیوان عالی ایران حکم اعدام یک وبلاگ‌نویس را تایید کرد",
+"paras": [
+"دیوان عالی ایران حکم اعدام سودا ابراهیمی، وبلاگ‌نویس ۳۲ ساله را به اتهام اشتراک‌گذاری تصویر یک منطقه اصابت موشک با رسانه‌های خارج از کشور تایید کرد.",
+"این بلاگر که پیش‌تر مشکلات اقتصادی را در ویدیوهای خود مستند می‌کرد، در ماه سپتامبر به اتهام «اففساد فی‌الأرض» محكوم شده بود و اکنون با خطر اجرای قریب‌الوقوع حکم مواجه است."
+],
+"fingerprint": "1b2db88ad9bd61013f6f54752e2c1d5f258f5de76eebe7407d60a87fd1b20d8c"
 }
 ],
 "uncertain": [
@@ -3829,7 +3839,8 @@
 ],
 "sent_times": [
 1796078748.62814,
-1796078751.072437
+1796078751.072437,
+1796079642.1108987
 ],
 "selection_fallbacks": 0
 }
