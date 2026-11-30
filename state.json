@@ -1,22 +1,5 @@
 {
 "seen": {
-"381d29711607": 1795770052.589464,
-"baa1cbcdcdcc": 1795770052.589465,
-"3b8167f43bae": 1795770052.5894651,
-"96a661f064c5": 1795770052.5894656,
-"e0cd91e64a4b": 1795770052.5894659,
-"f48d0ef81606": 1795770052.589466,
-"e6f8f58e5c19": 1795770052.5894663,
-"06e6d8baf883": 1795770052.5894668,
-"cc30fe6ac4fe": 1795770052.5894673,
-"3daec6876d45": 1795770941.4033935,
-"ddb975769c24": 1795770942.076392,
-"33cc3c17fbfb": 1795770942.076393,
-"53b1d6252503": 1795770942.0763948,
-"605b6ca45064": 1795770942.0763953,
-"3c204d1b09f3": 1795770942.0763958,
-"d7d22cfdb2cb": 1795770942.0763962,
-"0d3aa66da511": 1795770942.0763965,
 "895d7ed3708e": 1795771844.3244996,
 "6b79a1276c2b": 1795771844.3245072,
 "fee7061432e3": 1795771845.0426617,
@@ -2576,12 +2559,25 @@
 "74584101c0a7": 1796029247.0436597,
 "665562d63bc7": 1796029247.04366,
 "46d3b2b5720c": 1796029247.0436604,
-"7e83d6af31e9": 1796029247.0436606
+"7e83d6af31e9": 1796029247.0436606,
+"f258cd69e56f": 1796030142.980082,
+"66fe12a9f206": 1796030143.8511748,
+"414597b712bb": 1796030143.8511763,
+"3b4a3469fe54": 1796030143.8511765,
+"1a9bcea3c6b2": 1796030143.8511772,
+"6d8114bc7280": 1796030143.8511777,
+"dc1385b92132": 1796030143.8511786,
+"f3f54079f928": 1796030143.8511791,
+"31931ef40e3e": 1796030143.8511794,
+"5ed121aa7d8d": 1796030143.8511796,
+"9bb9527cf538": 1796030143.8511803,
+"839f1bd8bd5f": 1796030143.851181,
+"ee7fa5de1613": 1796030143.8511817,
+"fc808574de56": 1796030143.8511827
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Netanyahu-Eisenkot unity talks said to collapse, no further meetings planned",
 "Iran presses for border security as Iraqi security official visits Tehran",
 "Netanyahu proposes alternating years as prime minister; Eisenkot demands three consecutive years",
 "Israel says it will seek first death penalty against Palestinian",
@@ -2640,12 +2636,14 @@
 "Oil heads for first monthly loss in five on Middle East exports",
 "Iran warns US of 'biggest economic loss' if it resumes war",
 "Behind closed doors: how Eisenkot and the ultra-Orthodox are trying to hammer out a coalition deal",
-"The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security"
+"The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security",
+"Iran calls seized Starlink equipment ‘lawful spoils’, does not address reported military use"
 ],
 "usage": {
 "day": "2026-11-30",
-"gemini-3.5-flash-lite": 5,
-"gemini-3.6-flash": 3
+"gemini-3.5-flash-lite": 6,
+"gemini-3.6-flash": 3,
+"gemini-3.8-flash": 1
 },
 "exhausted": {},
 "models": {
@@ -2665,19 +2663,9 @@
 "last_alert": 1795792603.851685,
 "preferred_models": {
 "lite": "gemini-3.5-flash-lite",
-"flash": "gemini-3.6-flash"
+"flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "1608bc3cbef3",
-"source": "Times of Israel",
-"fa_title": "شکست مذاکرات نتانیاهو و آیزنکوت و اختلاف بر سر خدمت سربازی حریدی‌ها",
-"paras": [
-"مذاکرات میان بنیامین نتانیاهو و گادی آیزنکوت برای تشکیل کابینه ائتلافی پس از برگزاری نشستی با بن‌بست کامل مواجه شد و مقامات ارشد حزب لیکود به تندترین وجهی به آیزنکوت حمله کردند.",
-"گزارش‌ها حاکی از آن است که مسئله خدمت نظام‌وظیفه یهودیان ارتدکس افراطی یا همان حریدی‌ها، نقطه اختلاف و مانع اصلی در این مذاکرات بوده است."
-],
-"fingerprint": "665bef4da5cabb582b4840f526e75283f5214844fcfc916b16f3f0b5da880b6a"
-},
 {
 "id": "4f5d675213c1",
 "source": "Al-Monitor",
@@ -3299,6 +3287,16 @@
 "تجربه تاریخی خطاهای دوره جنگ سرد نشان می‌دهد که پیچیدگی سیستم‌های نظامی می‌تواند پیامدهای غیرمنتظره‌ای ایجاد کند. رهبران پنتاگون و کنگره می‌توانند با الزام راستی‌آزمایی مدل‌های هوش مصنوعی، آموزش اپراتورها و حفظ فرآیندهای تحلیل انسانی، از بروز خطاهای فاجعه‌بار در سناریوهای آینده جلوگیری کنند."
 ],
 "fingerprint": "b7be39d395121d4a7e84ec575acdaf1269aab68944d6bd7b147fb23281fc742d"
+},
+{
+"id": "3b4a3469fe54",
+"source": "Arab News",
+"fa_title": "ایران تجهیزات توقیف‌شده استارلینک را «غنیمت قانونی» نامید",
+"paras": [
+"ایران اعلام کرده است که تجهیزات استارلینک توقیف‌شده از واشنگتن، «غنیمت قانونی» محسوب می‌شود و استفاده نظامی از آن‌ها را تأیید نکرده است.",
+"وزارت امور خارجه ایران در عین حال به ادعاهای مطرح‌شده درباره استفاده از تجهیزات استارلینک برای پشتیبانی از عملیات‌های پهپادی علیه پایگاه‌های آمریکا پاسخی نداد."
+],
+"fingerprint": "6d45adb0279dadc0942fc7ee6ffe44ac501a12ac554c959e7606b34a6917b48a"
 }
 ],
 "uncertain": [
@@ -3550,7 +3548,7 @@
 }
 ],
 "sent_times": [
-1796028356.4381998
+1796030205.2746902
 ],
 "selection_fallbacks": 0
 }
