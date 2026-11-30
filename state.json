@@ -1,11 +1,5 @@
 {
 "seen": {
-"1f701babee54": 1795745751.2573516,
-"4c0234246b8e": 1795745751.2573538,
-"0b1923e12567": 1795745751.2573543,
-"ca7938bdfccf": 1795746647.9369974,
-"f41c28c65a89": 1795746647.9369988,
-"165ff52beaea": 1795746647.9369993,
 "4c4bd54d58d6": 1795747543.2107315,
 "f1f5d0dd1d41": 1795747543.2107615,
 "683db5928a89": 1795747549.8773022,
@@ -2558,12 +2552,17 @@
 "5e9aea3a7ed3": 1796004947.9099488,
 "97b2978c75e1": 1796004947.9099495,
 "01031565a335": 1796004947.90995,
-"c9a9b951a31c": 1796004947.9099503
+"c9a9b951a31c": 1796004947.9099503,
+"fb38f3064d3a": 1796005844.950278,
+"2cbd4a358bdd": 1796005844.9504669,
+"6cc28b9e0ad8": 1796005844.9504757,
+"eb5acd0fb6ed": 1796005850.2463818,
+"cbab9c1becb1": 1796005850.246384,
+"cdffc6b6da3c": 1796005850.2463849
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"AG agrees to Herzog-hosted talks on Netanyahu's trial pending review of judges' comments",
 "Iran bill allows non-clerics to be intelligence minister",
 "Iran warns ships against using 'unauthorised' routes in the Strait of Hormuz",
 "Unity talks between Netanyahu and Eisenkot end without agreement",
@@ -2622,11 +2621,12 @@
 "German Drone Intelligence Center Will Link Efforts With Global Allies",
 "New regional alliances are forming, and how the GCC can expand its local industry",
 "Saudi coalition, Houthis trade strikes after evacuation warnings",
-"International Criminal Court meets under cloud of US sanctions"
+"International Criminal Court meets under cloud of US sanctions",
+"Trump says 'it's possible' Iran had access to Starlink services despite denials from SpaceX, Pentagon"
 ],
 "usage": {
 "day": "2026-11-29",
-"gemini-3.1-flash-lite": 30,
+"gemini-3.1-flash-lite": 32,
 "gemini-3.5-flash-lite": 79,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
@@ -2657,16 +2657,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "bdd34158f0b3",
-"source": "Haaretz",
-"fa_title": "موافقت دادستان کل اسرائیل با مذاکره درباره محاکمه نتانیاهو",
-"paras": [
-"گالی بهاراو-میارا، دادستان کل اسرائیل، روز یکشنبه اعلام کرد که دفتر او پس از بررسی اظهارات هفته گذشته قضات درباره تردید در ابعاد اصلی پرونده، آماده گفتگو با وکلای بنیامین نتانیاهو درباره دادگاه محاکمه فساد مالی او است.",
-"این اقدام دادستان کل در پاسخ به پیشنهاد اسحاق هرتزوگ، رئیس اسرائیل، برای میزبانی مذاکرات جهت پایان دادن به محاکمه نخست‌وزیر انجام شده است. همچنین قضات با درخواست دادستانی برای تعلیق یک‌هفته‌ای جلسات دادگاه موافقت کردند."
-],
-"fingerprint": "32c3835a55942b4acebf4a5fec93032938e76ac46e855a6b8da35c6f7262e120"
-},
 {
 "id": "f671b292f1b9",
 "source": "The New Arab",
@@ -3287,6 +3277,17 @@
 "واشنگتن که خود عضو دیوان نیست، همواره با صلاحیت این نهاد برای پیگرد اتباع کشورهای غیرعضو مخالف بوده است. تنش‌ها میان آمریکا و دیوان پس از صدور حکم بازداشت بنیامین نتانیاهو، نخست‌وزیر اسرائیل، به اتهام جنایات جنگی در غزه تشدید شده است. علاوه بر نتانیاهو، ولادیمیر پوتین، رئیس‌جمهور روسیه نیز از جمله سران تحت تعقیب این دیوان به اتهام جنایات جنگی در اوکراین است."
 ],
 "fingerprint": "c33b8c41e71d694985773ee3bfae1ee98fcc677cc61352d21ff1f876a87365c0"
+},
+{
+"id": "cdffc6b6da3c",
+"source": "Middle East Eye",
+"fa_title": "ترامپ احتمال استفاده ایران از استارلینک را رد نکرد",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، در پاسخ به پرسش خبرنگاران درباره گزارش واشنگتن‌پست مبنی بر استفاده نیروهای ایرانی از اینترنت ماهواره‌ای استارلینک، اظهار داشت که چنین احتمالی وجود دارد. او در حاشیه حضور در کاخ سفید، تلویحاً این موضوع را ممکن دانست.",
+"این در حالی است که شرکت اسپیس‌اکس با تکذیب قاطع این ادعا، اعلام کرد هیچ مدرکی مبنی بر استفاده نیروهای ایرانی از خدمات استارلینک در اختیار ندارد و این اتفاق هرگز رخ نداده است. این شرکت گزارش واشنگتن‌پست را نادرست خواند.",
+"شان پارنل، سخنگوی ارشد پنتاگون نیز با رد این گزارش، تأکید کرد که هیچ سندی در وزارت دفاع آمریکا مبنی بر ارسال گزارشی از سوی فرماندهی مرکزی آمریکا به دفتر وزیر دفاع در خصوص استفاده ادعایی ایران از استارلینک وجود ندارد."
+],
+"fingerprint": "649442db67bdbb7b16abe1e726e28f46f7f84256c9f5dabe461c0eef611074cc"
 }
 ],
 "uncertain": [
@@ -3537,6 +3538,8 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796005852.4947119
+],
 "selection_fallbacks": 0
 }
