@@ -1,13 +1,5 @@
 {
 "seen": {
-"6c9c1d7e383b": 1795788042.4802115,
-"84277bbd864e": 1795788042.480213,
-"c888624f1f4e": 1795788042.480214,
-"61c7cc9de670": 1795788042.4802144,
-"291d7573b615": 1795788042.4802146,
-"7f9245e45112": 1795788042.4802148,
-"42c94f799b48": 1795788042.4802155,
-"9119870f8b9e": 1795788042.4802163,
 "6cb762cea862": 1795788940.2696466,
 "1a8676e43c4a": 1795788940.2696478,
 "3f3e056d6bfb": 1795788940.2696486,
@@ -2659,13 +2651,25 @@
 "b83cbd9915d8": 1796046352.859331,
 "d26dda9bc002": 1796046352.8593314,
 "479f8d8d5e48": 1796046352.8593318,
-"e47f1d935ed0": 1796046352.859332
+"e47f1d935ed0": 1796046352.859332,
+"fa7c54016836": 1796047243.3074257,
+"5a4442daf095": 1796047243.3074265,
+"03c618483931": 1796047243.307427,
+"cefa66a1d46c": 1796047243.307428,
+"dedd6c50c22f": 1796047243.3074288,
+"9ba9a64c729b": 1796047243.3074296,
+"aaa171540bb9": 1796047243.30743,
+"55acd22b1223": 1796047243.3074307,
+"1358d033fc05": 1796047243.3074312,
+"2b80a39f732e": 1796047243.3074322,
+"4befaad0c98f": 1796047243.3074327,
+"5a3bd614501b": 1796047243.3074334,
+"2d1c6dc36545": 1796047243.307434,
+"b7f811a136e3": 1796047243.3074343
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israeli settler terrorists torch 30 cars in Palestinian village",
-"IDF chief orders soldiers suspended over West Bank settler violence",
 "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port",
 "Pakistan Will Send Troops to Saudi Arabia to Strengthen Defenses After Houthi Attacks",
 "IDF chief: Settler attacks a ‘breakdown in state governance’; soldiers involved to be discharged",
@@ -2723,17 +2727,22 @@
 "Houthis say ‘peace’ proposal sent to Oman for mediation with Saudis",
 "Armenia tells Russia it doesn’t need its base in Gyumri",
 "France defies Israel with push to retain UNIFIL in Lebanon",
-"Six arrested and mosque closed in counter-terror operation in northern Switzerland"
+"Six arrested and mosque closed in counter-terror operation in northern Switzerland",
+"Iranian Media Reveals Three New Military Drones",
+"U.S. commandos practice ship seizure in Mediterranean"
 ],
 "usage": {
 "day": "2026-11-30",
-"gemini-3.5-flash-lite": 25,
+"gemini-3.5-flash-lite": 27,
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 2
 },
-"exhausted": {},
+"exhausted": {
+"gemini-3.5-flash": true,
+"gemini-3.6-flash": true
+},
 "models": {
 "day": "2026-11-30",
 "flash": [
@@ -2754,26 +2763,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "8f262cb1e0eb",
-"source": "The New Arab",
-"fa_title": "به آتش کشیده شدن ۳۰ خودرو در روستای صوریف",
-"paras": [
-"شهرک‌نشینان اسرائیلی دست‌کم ۳۰ خودروی فلسطینی را در روستای صوریف واقع در کرانه باختری به آتش کشیدند و درختان زیتون و اموال عمومی را نیز هدف تخریب و سرقت قرار دادند.",
-"شهردار صوریف این حمله را تایید کرد و گزارش داد که مقام‌های فلسطینی از افزایش چشمگیر حملات شهرک‌نشینان در مناطق مختلف کرانه باختری خبر داده‌اند."
-],
-"fingerprint": "e31fd9a13b259d2b9b31bea5916e212324ee11735eecdff44ab1a5d9a7c6be55"
-},
-{
-"id": "5b77016fe001",
-"source": "Haaretz",
-"fa_title": "دستور رئیس ارتش اسرائیل برای تعلیق نظامیان متخلف در کرانه باختری",
-"paras": [
-"ایال ضمیر، رئیس ارتش اسرائیل، خشونت شهرک‌نشینان در کرانه باختری را دارای ویژگی‌های از دست رفتن حاکمیت دولتی توصیف کرد و دستور داد نظامیانی که در این خشونت‌ها دست دارند، تعلیق شوند.",
-"وی هشدار داد که این خشونت‌ها جان انسان‌ها را به خطر می‌اندازد، عملیات امنیتی در کرانه باختری را تضعیف می‌کند و مشروعیت بین‌المللی اسرائیل و ارتش آن را خدشه‌دار می‌سازد."
-],
-"fingerprint": "c3b8f059a3f2aa890659aae0f5b8827a968620b127dc4126629c11fc35a207c9"
-},
 {
 "id": "46e92c588ef1",
 "source": "Middle East Eye",
@@ -3388,6 +3377,27 @@
 "این عملیات که شامل ۱۹ مورد بازرسی در نزدیکی مسجد مذکور بوده، بخشی از تلاش‌های نهادهای امنیتی سوئیس برای مقابله با گسترش افراط‌گرایی و فعالیت‌های تبلیغاتی گروه‌های تروریستی در این کشور محسوب می‌شود."
 ],
 "fingerprint": "c4ddea0545305a3ed040b80e3348efecd6a28f53c0f0a26d155dc33cb859d538"
+},
+{
+"id": "55acd22b1223",
+"source": "Forbes",
+"fa_title": "رونمایی رسانه‌های ایران از سه پهپاد جدید نظامی",
+"paras": [
+"رسانه‌های ایران اخیراً از سه فروند پهپاد نظامی جدید رونمایی کردند که شامل یک پهپاد رهگیر و دو سامانه تهاجمی خودمختار می‌شود.",
+"این رونمایی نشان‌دهنده نیازهای در حال تغییر جنگ‌های پهپادی مدرن است."
+],
+"fingerprint": "68baf713aa09f37c754cb8c7de5476d8cad9e1e3723ff04094e19a414fae354c"
+},
+{
+"id": "9ba9a64c729b",
+"source": "Defence Blog",
+"fa_title": "تمرین عملیات توقیف کشتی توسط نیروهای ویژه آمریکا در مدیترانه",
+"paras": [
+"نیروهای عملیات ویژه ایالات متحده در جریان یک رزمایش دریایی در دریای مدیترانه، از هلیکوپترهای نیروی دریایی آمریکا به روی عرشه کشتی تدارکاتی مدگار ایورز فرود آمدند تا توقیف کشتی در دریا را تمرین کنند.",
+"این تمرین نظامی با پشتیبانی ناوشکن اسکار آستین و هلیکوپترهای هاوک صورت گرفت و هدف آن ارتقای توانایی برای بازرسی و توقیف شناورهای مشکوک اعلام شد.",
+"نیروی دریایی آمریکا اعلام کرد که این تمرین نشان‌دهنده افزایش هماهنگی میان ناوگان ششم و نیروهای عملیات ویژه است و این گونه رزمایش‌ها به صورت معمول برای آمادگی در برابر خطرات انجام می‌شود."
+],
+"fingerprint": "0dbf3a969160deeb355ced44191600307dea39bd54e90881465acd35990e0b22"
 }
 ],
 "uncertain": [
@@ -3638,6 +3648,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796047443.5660763,
+1796047446.1550555
+],
 "selection_fallbacks": 0
 }
