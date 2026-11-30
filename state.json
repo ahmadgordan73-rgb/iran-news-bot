@@ -1,8 +1,5 @@
 {
 "seen": {
-"a5c523b3a523": 1795757448.8150458,
-"17be7f7cc34c": 1795757448.8150477,
-"c371a00524c5": 1795757448.8150482,
 "f8faffb018b7": 1795758342.0354376,
 "23381d0c96a9": 1795758342.0354388,
 "2e044772c337": 1795758342.035439,
@@ -2566,12 +2563,15 @@
 "ab2d7d062ee6": 1796015741.5641978,
 "d6c352dbb6bc": 1796015741.5641985,
 "b11e3588cd37": 1796015741.5641992,
-"5e1c35f820a3": 1796015741.5642
+"5e1c35f820a3": 1796015741.5642,
+"bf74d22ed02f": 1796016641.2049556,
+"70a9f53f9967": 1796016644.6430793,
+"ec735894d041": 1796016644.6430812,
+"d4362b92a149": 1796016644.6430821
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran's supreme leader orders intelligence ministry overhaul",
 "Iran says UN nuclear watchdog must condemn strikes before inspections, state media",
 "‘They’re panicking’: Iran’s currency hits historic low as US blockade deepens economic crisis",
 "Bosnia and Herzegovina expels four Iran nationals over suspected espionage",
@@ -2630,12 +2630,13 @@
 "Israel approves limited International Stabilization Force mission to enter Gaza",
 "US says it destroyed Iranian sea drone attempting to lay mines in Strait of Hormuz",
 "Eisenkot races to form government within a week as Bennett and ultra-Orthodox parties set demands",
-"Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says"
+"Iran’s ‘two-day proposal’ to open Strait of Hormuz on table, Araghchi says",
+"War-weary Iranians face cuts in electricity, heating gas and even bread"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 37,
-"gemini-3.5-flash-lite": 91,
+"gemini-3.5-flash-lite": 93,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -2665,17 +2666,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "f5cf6c23b724",
-"source": "Al-Monitor",
-"fa_title": "دستور رهبر انقلاب برای اصلاح ساختار وزارت اطلاعات و تصویب کلیات آن در مجلس",
-"paras": [
-"محمدباقر قاليباف، رئیس مجلس شورای اسلامی، اعلام کرد که در پی بروز رخنه و خلأهای امنیتی در سال‌های اخیر، دستور بازنگری و اصلاح ساختار امنیتی و وزارت اطلاعات صادر شده است. کلیات این طرح روز یکشنبه به تصویب نمایندگان مجلس رسید.",
-"بر اساس این طرح، شرایط تصدی پست وزیری اطلاعات گسترش یافته و علاوه بر مجتهدان، افراد غیرروحانی دارای مدرک کارشناسی ارشد، تخصص در امور اطلاعاتی و حداقل ۱۰ سابقه مدیریت مدیریتی نیز می‌توانند عهده‌دار این سمت شوند.",
-"قاليباف همچنین تاکید کرد که پس از تایید این قانون توسط شورای نگهبان، دولت نباید در معرفی و انتصاب وزیر اطلاعات جدید تاخیر کند. اسماعیل خطیب، وزیر اطلاعات پیشین ایران، در جریان حملات ۱۸ مارس جان خود را از دست داده بود."
-],
-"fingerprint": "fca211a786f52658dc75c299a1fd4675de25b328f57188e9099c8f7ccbb61b32"
-},
 {
 "id": "ecc769e8b2fa",
 "source": "Middle East Eye",
@@ -3297,6 +3287,16 @@
 "رئیس‌جمهور ایران نیز تأکید کرد که کشورش تلاش می‌کند از مسیر مذاکرات و منطق به جلو حرکت کند، اما در برابر زورگویی و تجاوز تسلیم تحقیر نخواهد شد و ایستادگی خواهد کرد."
 ],
 "fingerprint": "bf09edea0f081ae9a6c807f569ff62d76a2b72e90f6fa4c15718da78e6ad8670"
+},
+{
+"id": "ec735894d041",
+"source": "Arab News",
+"fa_title": "بحران اقتصادی و قطعی برق، گاز و نان در ایران",
+"paras": [
+"مردم ایران در میان فشارهای اقتصادی ناشی از تنش با ایالات متحده، با قطعی برق و کمبودهای احتمالی در زمینه گاز گرمایشی و نان مواجه شده‌اند.",
+"ارزش پول ملی ایران به شدت کاهش یافته و این وضعیت نگرانی‌هایی را درباره احتمال شکل‌گیری اعتراضات جدید برانگیخته است."
+],
+"fingerprint": "6f97b4835ddb69fb56cf11f5539687e60a5b6599bc47412e4bc09fd7076f3508"
 }
 ],
 "uncertain": [
@@ -3547,6 +3547,8 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796016650.8070912
+],
 "selection_fallbacks": 0
 }
