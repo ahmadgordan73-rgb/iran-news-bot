@@ -1,15 +1,5 @@
 {
 "seen": {
-"c3499de9c0b4": 1795793444.3947072,
-"e8de20b63ee2": 1795793444.394708,
-"0d030bafe1c0": 1795793444.394709,
-"4c50e16d25b5": 1795793444.3947096,
-"0d2bbf44c378": 1795793444.3947098,
-"8dcdf59731dd": 1795793444.39471,
-"a187b80a8fcc": 1795793444.3947103,
-"4d345bd13c7e": 1795793444.3947108,
-"49533df507a9": 1795793444.394711,
-"1f94e70701a9": 1795793444.3947115,
 "79bed9046316": 1795794342.1510193,
 "58cd79c0bb42": 1795794342.1514206,
 "b682960a4091": 1795794342.937946,
@@ -2694,9 +2684,39 @@
 "c84a8cfaed84": 1796051744.4290607,
 "f3d40339ae1a": 1796051744.4290607,
 "587ce2a4f5ec": 1796051744.4290612,
-"1bf034f90971": 1796051744.4290614
+"1bf034f90971": 1796051744.4290614,
+"80c235b1ea05": 1796052641.2386076,
+"935a7286b288": 1796052642.2963703,
+"2f1c749db3df": 1796052642.2963715,
+"311d9935ce17": 1796052642.296372,
+"e69394ba8a75": 1796052642.2963724,
+"f3414f6e136d": 1796052642.2963738,
+"34e5ded331e0": 1796052642.296374,
+"ba007627ec3f": 1796052642.2963743,
+"5a02db00ee23": 1796052642.296375,
+"a2ac10215ff8": 1796052642.2963755,
+"915381bb5da8": 1796052642.2963758,
+"942987062bc6": 1796052642.2963762
 },
-"pending": [],
+"pending": [
+{
+"id": "a2ac10215ff8",
+"url": "https://nypost.com/2026/11/30/us-news/spacex-denies-report-claiming-iran-used-starlink-in-attacks-against-us/",
+"title": "SpaceX denies ‘grossly inaccurate’ report claiming Iran used Starlink in attacks against US",
+"summary": "\"Washington Post should get a fiction award,\" SpaceX founder Elon Musk wrote on X, labelling the paper's Sunday report \"fake news.\"",
+"ts": 1796051817,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F11%2Felon-musk-photographed-space-x-148114005_bf6ef1.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796052642.2963686,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [
 {
 "id": "ce30f31867c7",
@@ -2724,7 +2744,6 @@
 }
 ],
 "posted_titles": [
-"Houthis say they targeted Saudi gas facilities and port of Jeddah",
 "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
 "Israeli drone strikes injure five Palestinians in Gaza",
 "Bennett flew to UAE to consult with Emirati leadership on potential unity government — sources",
@@ -2783,11 +2802,12 @@
 "Trump gloats and Israel hails Spain's right-wing election win",
 "Iran says Turkey bars some airlines as US sanctions bite: What to know",
 "Lieberman says unity gov't with Netanyahu 'impossible'; Eiesenkot urges Bennett to reach deal",
-"Ukrainian veterans build Mockingbird to fake enemy radar signals"
+"Ukrainian veterans build Mockingbird to fake enemy radar signals",
+"Eisenkot says Israel unity talks with Netanyahu break down"
 ],
 "usage": {
 "day": "2026-11-30",
-"gemini-3.5-flash-lite": 34,
+"gemini-3.5-flash-lite": 36,
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
@@ -2818,17 +2838,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b9b99290b5a0",
-"source": "BBC News",
-"fa_title": "حملات انصارالله یمن به تاسیسات گازی و بندر جده عربستان",
-"paras": [
-"جنوب انصارالله یمن اعلام کرد که بندر جده، تاسیسات گازی و اهداف دیگری را در عربستان سعودی مورد هدف قرار داده است. یحیی سریع، سخنگوی نظامی انصارالله، این حملات را پاسخ به تجاوزات ائتلاف سعودی عنوان کرد.",
-"از سوی دیگر، ائتلاف به رهبری عربستان اعلام کرد که اهدافی را در بندر راس‌العیسی و مواضع مربوط به پهپادها و موشک‌های انصارالله بمباران کرده و سه فروند موشک کروز را رهگیری و منهدم کرده است.",
-"این تنش‌ها در حالی است که درگیری‌ها در یمن و اطراف باب‌المندب تشدید شده و سازمان ملل متحد از آوارگی نزدیک به ۳۳۰ هزار نفر در پی این درگیری‌ها خبر داده است."
-],
-"fingerprint": "eef6d9b8b19c465c731edf611778fb3ef0e135f5d0ff77f9537f06ad0630f420"
-},
 {
 "id": "901b9101d9dc",
 "source": "Al Jazeera",
@@ -3452,6 +3461,17 @@
 "به گفته سازندگان، این سامانه قابلیت ضبط خودکار سیگنال‌ها در برد تا ۱۰۰ کیلومتر را دارد و تاکنون در خطوط مقدم جنگ اوکراین نیز به‌کار گرفته شده است."
 ],
 "fingerprint": "6ccab83aa502f0b9a6438aab51aad475e93d6b2753ab6a51492b2b16ddc2b9c9"
+},
+{
+"id": "935a7286b288",
+"source": "Al-Monitor",
+"fa_title": "بن‌بست در مذاکرات دولت وحدت ملی اسرائیل",
+"paras": [
+"گادی آیزنکوت، از چهره‌های سیاسی اسرائیل، اعلام کرد که مذاکرات برای تشکیل دولت وحدت ملی با بنیامین نتانیاهو به بن‌بست رسیده است. وی تأکید کرد که حزب لیکود هفته گذشته پیشنهاد مذاکرات ماراتن درباره مسائل اساسی را رد کرده است.",
+"آیزنکوت با این حال متعهد شد که توافق‌های دیپلماتیک امضاشده توسط نتانیاهو را محترم بش어د و اهداف جنگ، از جمله نابودی توانمندی‌های نظامی و حکومتی حماس در غزه را محقق سازد. نتانیاهو روز یکشنبه در دیدار با آیزنکوت پیشنهاد چرخش نخست‌وزیری را مطرح کرده بود که پذیرفته نشد.",
+"آیزنکوت ایران را جدی‌ترین تهدید پیش روی اسرائیل توصیف کرد، اما گفت تا پیش از تشکیل دولت جدید، دلیلی برای حمله فوری به جمهوری اسلامی نمی‌بیند. حزب یشار تحت رهبری وی از درخواست دونالد ترامپ برای اجماع ملی پیش از آغاز جنگ استقبال کرد."
+],
+"fingerprint": "5c68edf02be3a8c21ca386f5dea7239d6d85752c30a1b47ca76b58ceb4a6bd10"
 }
 ],
 "uncertain": [
@@ -3704,7 +3724,8 @@
 ],
 "sent_times": [
 1796051770.6866982,
-1796051773.308685
+1796051773.308685,
+1796052651.132778
 ],
 "selection_fallbacks": 0
 }
