@@ -2560,12 +2560,20 @@
 "d1651be9505b": 1796022041.948104,
 "2738aa6d2edc": 1796022041.9481056,
 "802d454a770c": 1796022041.948106,
-"e52c8d89507c": 1796022041.9481065
+"e52c8d89507c": 1796022041.9481065,
+"763eb615754c": 1796022939.0218549,
+"9861aa0c29c5": 1796022939.021859,
+"a5bcb73dcd45": 1796022939.0218608,
+"ab05b480ad0b": 1796022939.748853,
+"73981a0a9b93": 1796022939.748854,
+"5e37942375cb": 1796022939.7488549,
+"c15813b02127": 1796022939.7488556,
+"14aa52911293": 1796022939.7488558,
+"a6722352881f": 1796022939.748856
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israel says Iran is developing chemical weapons. How real is the threat?",
 "Israel leadership rivals find deep divide at coalition talks",
 "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pact",
 "Iran’s currency hits grim new milestone of 3 million rials to the dollar",
@@ -2624,12 +2632,13 @@
 "Israel probes alleged attacks on foreign journalists in West Bank",
 "South Korea receives its first C-390 Millennium aircraft",
 "Yemen president to continue military operations ‘until Houthis defeated’",
-"Iran's winter of discontent: blackouts, soaring prices and fears of renewed unrest"
+"Iran's winter of discontent: blackouts, soaring prices and fears of renewed unrest",
+"Oil heads for first monthly loss in five on Middle East exports"
 ],
 "usage": {
 "day": "2026-11-29",
 "gemini-3.1-flash-lite": 37,
-"gemini-3.5-flash-lite": 102,
+"gemini-3.5-flash-lite": 104,
 "gemini-3.5-flash": 13,
 "gemini-3.6-flash": 4
 },
@@ -2659,16 +2668,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "884055d898dd",
-"source": "Haaretz",
-"fa_title": "ادعای وزیر دفاع اسرائیل درباره تلاش ایران برای توسعه تسلیحات شیمیایی",
-"paras": [
-"یسرائیل کاتس، وزیر دفاع اسرائیل اعلام کرده است که ایران توسعه تسلیحات شیمیایی را آغاز کرده است؛ با این حال گزارش‌ها نشان می‌دهند این برنامه قدمتی چند دهه‌ای دارد و تهدید کمی ایجاد می‌کند.",
-"یک منبع امنیتی هشدار داده است که مطرح شدن این ادعاها ممکن است به اعتماد ایالات متحده به اسرائیل آسیب بیشتری وارد کند، به‌ویژه آنکه استفاده از چنین موادی کارایی بالستیک موثر ندارد و تبعات سنگین دیپلماتیک برای تهران خواهد داشت."
-],
-"fingerprint": "92abe9deb9928b94b054234cb7eaf0423bc4696c0a4ebfc2325c70358e4bb2c1"
-},
 {
 "id": "1845caaa1ce1",
 "source": "Al-Monitor",
@@ -3291,6 +3290,16 @@
 "مقام‌های امنیتی و نظامی از جمله سخنگوی سپاه پاسداران ادعا کرده‌اند که ایالات متحده به دنبال دامن زدن به ناآرامی‌ها همزمان با سالگرد اعتراضات گذشته است. با این حال، مسعود پزشکیان در دیدار با رهبران اتحادیه‌های صنفی بر تلاش دولت برای رفع موانع در جنگ اقتصادی تاکید کرده است."
 ],
 "fingerprint": "29582a2d1c1697ae421592979d666268c5c05194bdec3dd9e76c0b06a3bbb35d"
+},
+{
+"id": "a6722352881f",
+"source": "Arab News",
+"fa_title": "افت ماهانه قیمت نفت همزمان با استمرار صادرات خاورمیانه",
+"paras": [
+"بهای نفت در معاملات آسیایی روز دوشنبه با افزایش روبه‌رو شد، اما با توجه به استمرار صادرات نفت خام از سوی تولیدکنندگان خاورمیانه، در مسیر ثبت نخستین کاهش ماهانه طی پنج ماه گذشته قرار گرفت. این روند نزولی در حالی رخ می‌دهد که پیش‌تر حملاتی به نفتکش‌ها در تنگه هرمز و تأسیسات انرژی و بنادر عربستان سعودی صورت گرفته بود.",
+"هر بشکه معاملات آتی نفت برنت با ۷۶ سنت افزایش، معادل ۰.۸۰ درصد رشد، به ۹۶ دلار و ۲۰ سنت رسید. این در حالی است که قرارداد تحویل ماه ژانویه در روز دوشنبه منقضی می‌شود و قرارداد فعال‌تر ماه فوریه در حال پیگیری است."
+],
+"fingerprint": "feaee9725fced24b268b5ecc55c93587714d18ce6e365c502838c1d462a3d97c"
 }
 ],
 "uncertain": [
@@ -3542,7 +3551,8 @@
 }
 ],
 "sent_times": [
-1796022044.248161
+1796022044.248161,
+1796022941.4930964
 ],
 "selection_fallbacks": 0
 }
