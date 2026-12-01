@@ -1,21 +1,5 @@
 {
 "seen": {
-"b0d2abba2a68": 1795860951.8471785,
-"ffbf778222ce": 1795860951.8471804,
-"6c21645f977c": 1795860951.8471813,
-"d2ffb58577d7": 1795860951.8471818,
-"2336c2f1b5ac": 1795860951.8471823,
-"1bfeb1a1f19e": 1795860951.8471828,
-"06161b3ca874": 1795860951.847183,
-"5e34a7a9f855": 1795861845.369344,
-"c070e61c4fa3": 1795861845.3693593,
-"77a5f15eebf9": 1795861845.3694277,
-"ace489d1ee32": 1795861845.3694286,
-"5e7b583accc3": 1795861845.3694298,
-"159b087faa6b": 1795861845.3695424,
-"a7161e835424": 1795861849.2750533,
-"72af7eb8a03d": 1795861849.2750545,
-"8310d666859d": 1795861849.2750556,
 "0c66e6827e0c": 1795862747.370421,
 "a4e60e98770c": 1795862747.3707635,
 "946e3f062cff": 1795862747.3707943,
@@ -2913,7 +2897,22 @@
 "31995441950b": 1796120144.3201733,
 "7e308b1a1d37": 1796120144.3201735,
 "a96d0474f484": 1796120144.3201737,
-"d67d084145c1": 1796120144.3201742
+"d67d084145c1": 1796120144.3201742,
+"0ed8579b87e6": 1796121042.50257,
+"a19291cce365": 1796121042.5025728,
+"7940cd058b9e": 1796121042.502639,
+"fb6969c522f3": 1796121042.5032756,
+"cd775c3fd3e2": 1796121045.8894892,
+"77d03243b980": 1796121045.8894901,
+"78c6c6b2a26a": 1796121045.8894906,
+"462393affac1": 1796121045.8894908,
+"3aba9d88c3a7": 1796121045.8894916,
+"0e4e2b372202": 1796121045.8894918,
+"a2b004251b73": 1796121045.889492,
+"f3a96f317b18": 1796121045.8894925,
+"872f9be19948": 1796121045.8894935,
+"e26997c9b0d2": 1796121045.889494,
+"e98ed3334e83": 1796121045.8894942
 },
 "pending": [
 {
@@ -3170,81 +3169,34 @@
 "added": 1796120144.3201663,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "0e4e2b372202",
+"url": "https://www.arabnews.com/middle-east/netanyahu-backed-off-from-striking-iran-this-week-after-failing-to-get-us-support-officials-say-3014729",
+"title": "Netanyahu backed off from striking Iran this week after failing to get US support, officials say",
+"summary": "Israel’s plan to strike Iran was halted after the US advised against it. Officials suggest waiting for the formation of a new Israeli government.",
+"ts": 1796120018.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796121045.8894827,
+"rank": 0,
+"priority": "normal",
+"update_of": "fda5802244b9",
+"previous_post": {
+"id": "fda5802244b9",
+"fa_title": "رایزنی آیزنکوت با ترامپ در بحبوحه تلاش نتانیاهو برای بقا",
+"paras": [
+"گادی آیزنکوت، که در آستانه تشکیل دولت جدید اسرائیل قرار دارد، از گفتگوی تلفنی دوستانه خود با دونالد ترامپ خبر داد. آیزنکوت در این تماس ضمن قدردانی از حمایت‌های رئیس‌جمهور آمریکا، بر تمایل خود برای تقویت همکاری‌های استراتژیک دوجانبه تأکید کرد.",
+"این تحولات در حالی رخ می‌دهد که بنیامین نتانیاهو با برگزاری تجمعات اعتراضی، آخرین تلاش‌های خود را برای حفظ قدرت به کار بسته است. آیزنکوت برخلاف نتانیاهو، با حمله فوری مجدد به ایران مخالفت کرده و بر لزوم تمرکز بر مسائل داخلی و ترمیم شکاف‌های عمیق سیاسی تأکید دارد.",
+"تنش در روابط نتانیاهو و ترامپ نیز علنی شده است؛ گزارش‌ها حاکی از آن است که ترامپ از حمایت از حمله جدید نتانیاهو به ایران خودداری کرده و هشدار داده است که در صورت اقدام نظامی بدون هماهنگی، دوستی آن‌ها پایان خواهد یافت."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "6ec23e3e06cc",
-"url": "https://www.ynetnews.com/article/b1qwzg21qg",
-"title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
-"summary": "UN human rights office says there are 'reasonable grounds to believe' Israel committed war crimes and crimes against humanity in Lebanon since March; nonbinding report also cites indiscriminate and targeted Hezbollah attacks on northern Israel",
-"ts": 1796117092,
-"date_verified": true,
-"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/09/15/B1VUK9PUtMe/B1VUK9PUtMe_1_73_1601_901_0_large.jpg",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796117547.5875676,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "سازمان ملل: اسرائیل احتمالاً در لبنان مرتکب جنایت علیه بشریت شده است",
-"paras": [
-"دفتر حقوق بشر سازمان ملل متحد اعلام کرد که دلایل منطقی وجود دارد که نشان می‌دهد اسرائیل در جریان جنگ در لبنان مرتکب جنایات جنگی و جنایت علیه بشریت شده است.",
-"یافته‌های این گزارش جدید همچنین به حملات هدفمند و بی‌دلیل گروه حزب‌الله در شمال اسرائیل اشاره می‌کند.",
-"این گزارش اگرچه الزام‌آور قانونی ندارد، اما می‌تواند توسط دادستان‌های بین‌المللی در تحقیقات یا محاکمات جاری و آتی مورد بررسی قرار گیرد."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "72c35351fb06",
-"url": "https://defence-blog.com/ukraine-clears-new-canadian-armored-vehicles-local-maker-protests/",
-"title": "Ukraine clears new Canadian armored vehicles, local maker protests",
-"summary": "Ukraine’s Ministry of Defense has cleared four foreign-made armored vehicles for its forces, and one of the country’s biggest arms makers says the move makes no sense when Ukrainian plants have capacity to spare. The ministry announced on Sunday that it had codified the Geebor MRAP, the Sentry, the Sentry-Pickup and the Hudson and approved […]",
-"ts": 1796115277,
-"date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3820.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1796115652.5019748,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "اعتراض تولیدکنندگان اوکراینی به تایید خودروهای زرهی کانادایی",
-"paras": [
-"وزارت دفاع اوکراین چهار مدل خودروی زرهی ساخت شرکت کانادایی «اینکاس» از جمله «گیبور» و «هادسون» را برای استفاده در نیروهای مسلح این کشور تایید و کدگذاری کرد. این فرآیند به نیروها اجازه می‌دهد تا این تجهیزات را دریافت و در عملیات‌های نظامی به کار گیرند.",
-"این اقدام با انتقاد شدید «ولادیسلاو بلباس»، مدیر شرکت «اوکراینین آرمور» مواجه شد. وی با اشاره به ظرفیت مازاد تولیدکنندگان داخلی، پرسید چرا در حالی که صنایع بومی توان تولید خودروهای زرهی را دارند، وزارت دفاع به دنبال تایید و خرید مدل‌های خارجی است.",
-"به گفته بلباس، فرآیند کدگذاری تجهیزات داخلی حدود شش ماه طول می‌کشد و این تاخیر ناشی از اولویت دادن به تجهیزات خارجی است. وزارت دفاع اوکراین هنوز جزئیاتی از تعداد و نحوه تامین مالی این خودروهای کانادایی ارائه نکرده است، اما برخی از این مدل‌ها پیش‌تر از طریق کمک‌های مردمی به خط مقدم جبهه ارسال شده بودند."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "04a3827d2073",
-"url": "https://defence-blog.com/u-s-navy-opens-4-billion-pool-to-rebuild-two-nuclear-fleet-shipyards/",
-"title": "U.S. Navy opens $4 billion pool to rebuild two nuclear-fleet shipyards",
-"summary": "The U.S. Navy has picked nine construction companies to share up to $4 billion in work at Portsmouth Naval Shipyard in Maine and Norfolk Naval Shipyard in Virginia, as part of its multidecade effort to rebuild the public yards that maintain its nuclear submarines and aircraft carriers. Each firm won an indefinite-delivery/indefinite-quantity contract for “new […]",
-"ts": 1796118200,
-"date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3825.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1796118344.3715048,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "قرارداد ۴ میلیارد دلاری نیروی دریایی آمریکا برای بازسازی کارخانجات کشتی‌سازی",
-"paras": [
-"نیروی دریایی آمریکا قرارداد مشترکی به ارزش حداکثر ۴ میلیارد دلار با ۹ شرکت ساختمانی برای بازسازی و نوسازی کارخانجات کشتی‌سازی پورتسموث در مین و نورفولک در ویرجینیا امضا کرد.",
-"این پروژه‌ها که تا نوامبر ۲۰۳۱ ادامه خواهد داشت، بخشی از برنامه جامع بهینه‌سازی زیرساخت‌های کشتی‌سازی برای نگهداری ناوگان زیردریایی‌های هسته‌ای و ناوهای هواپیمابر است.",
-"شرکت MACC Atlantic نخستین سفارش کار را به ارزش ۲۹.۱ میلیون دلار برای احداث تأسیسات تولیدی در پورتسموث تا سپتامبر ۲۰۲۸ دریافت کرده است."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "8cceb8c5fd9d",
 "url": "https://defence-blog.com/australias-ghost-bat-fighter-drone-tests-ground-attack/",
@@ -3295,9 +3247,6 @@
 }
 ],
 "posted_titles": [
-"Bessent says Iran’s Bank Sepah has collapsed in the UK",
-"US treasury blames Iran’s IRGC and politicians for rial’s record low",
-"Iran prepared to ‘break US blockade’, says top security official",
 "Palestinian lawyer arrested at military court after Ben-Gvir claimed she threatened him",
 "‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
 "YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay",
@@ -3354,13 +3303,16 @@
 "‘Chinese group’ likely behind Greek ministries hacking: official",
 "Houthi strike kills 60 Yemeni soldiers across Saudi border: Yemeni military sources to AFP",
 "UN says it believes Israel may have committed crimes against humanity in Lebanon",
-"Israeli settlers set fire to churches and priest's vehicle in occupied West Bank"
+"Israeli settlers set fire to churches and priest's vehicle in occupied West Bank",
+"Ukraine clears new Canadian armored vehicles, local maker protests",
+"UN says it believes Israel may have committed crimes against humanity in Lebanon",
+"U.S. Navy opens $4 billion pool to rebuild two nuclear-fleet shipyards"
 ],
 "usage": {
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 8,
 "gemini-3.5-flash": 1,
-"gemini-3.5-flash-lite": 4
+"gemini-3.5-flash-lite": 5
 },
 "exhausted": {},
 "models": {
@@ -3383,39 +3335,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "681ae78330ca",
-"source": "Middle East Eye",
-"fa_title": "شکست و فروپاشی شعبه بانک سپه ایران در بریتانیا",
-"paras": [
-"اسکات بسنت، وزیر خزانه‌داری ایالات متحده، روز دوشنبه اعلام کرد که شعبه بریتانیایی بانک سپه ایران در پی تحریم‌های بریتانیا و سازمان ملل متحد دچار فروپاشی شده است.",
-"مقام‌های بریتانیایی پیش‌تر اعلام کرده بودند که این بانک به دلیل شرایط نامساعد و عدم توانایی در بازگشت به وضعیت عادی، درخواست فوری برای ورود به مرحله اداره قانونی را به دادگاه ارائه خواهد کرد.",
-"وزیر خزانه‌داری آمریکا ضمن تمجید از اقدام لندن تأکید کرد که فشار حداکثری بر ایران و نهادهای وابسته به نیروهای مسلح آن با اقدامات مشابه در هفته‌های آینده ادامه خواهد یافت."
-],
-"fingerprint": "fe6b231f101f9546361ac259afc3fbdb2c147b8f98526b1d930cbc48239652e5"
-},
-{
-"id": "eb1b515c6f03",
-"source": "Middle East Eye",
-"fa_title": "واکنش خزانه داری آمریکا به سقوط ارزش ریال ایران",
-"paras": [
-"اسکات بسنت، وزیر خزانه‌داری ایالات متحده، سپاه پاسداران و سیاست‌گذاران ایرانی را مسئول سقوط شدید ارزش پول ملی ایران و رسیدن نرخ دلار به بیش از سه میلیون ریال دانست.",
-"وزیر خزانه‌داری آمریکا در شبکه اجتماعی ایکس با کنایه این رکوردشکنی را به فرماندهان سپاه و سیاست‌گذاران ایرانی تبریک گفت.",
-"بر اساس آمارهای اعلام شده، نرخ برابری دلار در برابر ریال در سال گذشته حدود ۱.۱۵ میلیون ریال و در هفته گذشته حدود ۲.۶ میلیون ریال بوده است."
-],
-"fingerprint": "2b4df15a56bbd659ac5796b17648b24babbc85b3460508146263eb43f58a5678"
-},
-{
-"id": "4ae87ddcdce0",
-"source": "Middle East Eye",
-"fa_title": "آمادگی ایران برای شکستن تحریم و محاصره دریایی آمریکا",
-"paras": [
-"دبیر شورای عالی امنیت ملی ایران اعلام کرد که این کشور خود را برای شکستن محاصره دریایی آمریکا که اقتصاد ایران را هدف قرار داده، آماده کرده است.",
-"محسن رضایی در گفتگو با شبکه خبری سی‌ان‌ان تأکید کرد که تهران هم‌زمان با تلاش برای خنثی‌سازی محاصره، اجرای روش‌هایی را برای عبور از آن آغاز کرده است.",
-"وی همچنین به مخاطبان آمریکایی درباره پیامدهای جنگ مداوم هشدار داد و گفت هیچ خانواده‌ای در آمریکا وجود نخواهد داشت که سرمایه و ثروتش تحت تأثیر قرار نگیرد."
-],
-"fingerprint": "04e4c135925d6f0817f5dcedcc39d11939049c54a80ca8df1f12d1a95ce6fee1"
-},
 {
 "id": "adb893376883",
 "source": "Haaretz",
@@ -4022,6 +3941,39 @@
 "این حمله چند روز پس از اعمال تحریم‌های بریتانیا و استرالیا علیه شرکت‌های مرتبط با شهرک‌سازان رخ داد و مقامات مختلف از جمله سفرای آمریکا این اقدامات را به شدت محکوم کردند."
 ],
 "fingerprint": "0a537a99f4ebb67d9f5b04470a939efbeab45f1c8fa80d7b9e019049d01fa2be"
+},
+{
+"id": "72c35351fb06",
+"source": "Defence Blog",
+"fa_title": "اعتراض تولیدکنندگان اوکراینی به تایید خودروهای زرهی کانادایی",
+"paras": [
+"وزارت دفاع اوکراین چهار مدل خودروی زرهی ساخت شرکت کانادایی «اینکاس» از جمله «گیبور» و «هادسون» را برای استفاده در نیروهای مسلح این کشور تایید و کدگذاری کرد. این فرآیند به نیروها اجازه می‌دهد تا این تجهیزات را دریافت و در عملیات‌های نظامی به کار گیرند.",
+"این اقدام با انتقاد شدید «ولادیسلاو بلباس»، مدیر شرکت «اوکراینین آرمور» مواجه شد. وی با اشاره به ظرفیت مازاد تولیدکنندگان داخلی، پرسید چرا در حالی که صنایع بومی توان تولید خودروهای زرهی را دارند، وزارت دفاع به دنبال تایید و خرید مدل‌های خارجی است.",
+"به گفته بلباس، فرآیند کدگذاری تجهیزات داخلی حدود شش ماه طول می‌کشد و این تاخیر ناشی از اولویت دادن به تجهیزات خارجی است. وزارت دفاع اوکراین هنوز جزئیاتی از تعداد و نحوه تامین مالی این خودروهای کانادایی ارائه نکرده است، اما برخی از این مدل‌ها پیش‌تر از طریق کمک‌های مردمی به خط مقدم جبهه ارسال شده بودند."
+],
+"fingerprint": "129d6d2c06b43894f4b2d3a60129b446528bb097f795424dd53bccf42c25e363"
+},
+{
+"id": "6ec23e3e06cc",
+"source": "ynet",
+"fa_title": "سازمان ملل: اسرائیل احتمالاً در لبنان مرتکب جنایت علیه بشریت شده است",
+"paras": [
+"دفتر حقوق بشر سازمان ملل متحد اعلام کرد که دلایل منطقی وجود دارد که نشان می‌دهد اسرائیل در جریان جنگ در لبنان مرتکب جنایات جنگی و جنایت علیه بشریت شده است.",
+"یافته‌های این گزارش جدید همچنین به حملات هدفمند و بی‌دلیل گروه حزب‌الله در شمال اسرائیل اشاره می‌کند.",
+"این گزارش اگرچه الزام‌آور قانونی ندارد، اما می‌تواند توسط دادستان‌های بین‌المللی در تحقیقات یا محاکمات جاری و آتی مورد بررسی قرار گیرد."
+],
+"fingerprint": "d7f1d6eb5f4bcc485e3c992fb13193641ab011b38a8a8970a89a5f5153419546"
+},
+{
+"id": "04a3827d2073",
+"source": "Defence Blog",
+"fa_title": "قرارداد ۴ میلیارد دلاری نیروی دریایی آمریکا برای بازسازی کارخانجات کشتی‌سازی",
+"paras": [
+"نیروی دریایی آمریکا قرارداد مشترکی به ارزش حداکثر ۴ میلیارد دلار با ۹ شرکت ساختمانی برای بازسازی و نوسازی کارخانجات کشتی‌سازی پورتسموث در مین و نورفولک در ویرجینیا امضا کرد.",
+"این پروژه‌ها که تا نوامبر ۲۰۳۱ ادامه خواهد داشت، بخشی از برنامه جامع بهینه‌سازی زیرساخت‌های کشتی‌سازی برای نگهداری ناوگان زیردریایی‌های هسته‌ای و ناوهای هواپیمابر است.",
+"شرکت MACC Atlantic نخستین سفارش کار را به ارزش ۲۹.۱ میلیون دلار برای احداث تأسیسات تولیدی در پورتسموث تا سپتامبر ۲۰۲۸ دریافت کرده است."
+],
+"fingerprint": "f3483c9cb0a737cfe4dbb2d8fb81e4fae2d048ba342a601aea088aac373a96c9"
 }
 ],
 "uncertain": [
@@ -4273,9 +4225,9 @@
 }
 ],
 "sent_times": [
-1796119257.2164202,
-1796119259.788022,
-1796119262.5658226
+1796121046.4044394,
+1796121048.903667,
+1796121052.521311
 ],
 "selection_fallbacks": 0
 }
