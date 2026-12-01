@@ -1,9 +1,5 @@
 {
 "seen": {
-"59daec70caac": 1795847441.6074727,
-"b5a03b540f48": 1795847441.607678,
-"da331e4e1a00": 1795847442.1825564,
-"316bd06ce955": 1795847442.1825588,
 "098aab3c3945": 1795848342.7922244,
 "43b2792bd877": 1795849240.599682,
 "a5ae0c7c36b6": 1795849240.5996833,
@@ -2841,7 +2837,19 @@
 "a98b277ba6f9": 1796105749.4359148,
 "5f5eda3312db": 1796105749.435915,
 "f3a9aa450dd2": 1796105749.435916,
-"96d1016b3393": 1796105749.4359162
+"96d1016b3393": 1796105749.4359162,
+"586d590033ed": 1796106641.7525594,
+"e5ddbeb40402": 1796106641.7531986,
+"6f1743f171ce": 1796106651.9028862,
+"7df13c842b8e": 1796106651.9028869,
+"f0bb891100f7": 1796106651.9028873,
+"dbf13a544659": 1796106651.9028876,
+"90b6c078df33": 1796106651.9028883,
+"cf79c09f0d06": 1796106651.9028888,
+"c0990cd8db99": 1796106651.902889,
+"f43e3d5c293e": 1796106651.9028893,
+"cf14880fb4fd": 1796106651.9028895,
+"25c13d026234": 1796106651.90289
 },
 "pending": [
 {
@@ -2857,6 +2865,46 @@
 "lang": "انگلیسی",
 "added": 1796105749.4359083,
 "rank": 8,
+"priority": "normal"
+},
+{
+"id": "c0990cd8db99",
+"url": "https://www.ynetnews.com/article/hyhxhj2jqe",
+"title": "Eisenkot holds first talks with Trump: ‘Looking forward to working with you’",
+"summary": "Is the White House preparing for a change of leadership in Israel? After opposing new strikes on Iran before a stable government is formed, Trump spoke with Eisenkot about the Iranian threat, disarming Hamas and expanding the Abraham Accords",
+"ts": 1796105870,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796106651.9028766,
+"rank": 0,
+"priority": "normal",
+"update_of": "b3aef0178a32",
+"previous_post": {
+"id": "b3aef0178a32",
+"fa_title": "بحران اعتماد در اردوگاه مخالفان نتانیاهو؛ اختلاف آیزنکوت و بنت بر سر تشکیل دولت",
+"paras": [
+"تلاش‌های گادی آیزنکوت برای تشکیل دولت جدید اسرائیل با مانع جدی مواجه شده است. مقامات ارشد در اردوگاه مخالفان نتانیاهو از بروز بحران اعتماد میان آیزنکوت و نفتالی بنت خبر می‌دهند. بنت با اصرار بر تعیین تکلیف قانون سربازی پیش از امضای توافق ائتلافی، عملاً روند تشکیل دولت را کند کرده است.",
+"آیزنکوت در واکنش به این وضعیت، ضمن رد پیشنهاد تشکیل دولت وحدت با نتانیاهو، تأکید کرد که پیشنهاد لیکود عملاً به معنای تسلیم شدن در برابر خواسته‌های جریان‌های افراطی و رها کردن اصلاحات قضایی است. او از شرکای سیاسی خود خواست تا با مسئولیت‌پذیری از بازی‌های سیاسی دست بردارند.",
+"در حالی که بنت مدعی توافق ۹۰ درصدی با حزب یشار است، آیزنکوت تأکید دارد که پیشنهادهای فعلی برای حل بحران سربازی، نه یک لایحه قانونی، بلکه صرفاً یک چارچوب پیشنهادی برای مذاکره با احزاب ارتدوکس است که هنوز نهایی نشده است."
+]
+}
+},
+{
+"id": "25c13d026234",
+"url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
+"title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
+"summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
+"ts": 1796105540,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18fb/live/36cfa290-ece1-11f1-bea7-dbdff43ac2cf.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796106651.9028838,
+"rank": 1,
 "priority": "normal"
 }
 ],
@@ -3045,7 +3093,7 @@
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 43
+"gemini-3.1-flash-lite": 44
 },
 "exhausted": {
 "gemini-3.5-flash": true,
