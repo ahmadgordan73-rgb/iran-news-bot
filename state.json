@@ -1,22 +1,5 @@
 {
 "seen": {
-"aaed15fe8e8f": 1795887045.8198075,
-"c6dfbde58554": 1795887045.8198109,
-"6d51535eae97": 1795887045.8198118,
-"ed9a88b56e30": 1795887045.8198597,
-"b75bf7e83d80": 1795887045.8204396,
-"614a9c861199": 1795887045.8204725,
-"88636b06228d": 1795887045.8205404,
-"bc849a7caf9e": 1795887046.372104,
-"2c8f475869fe": 1795887046.372105,
-"e510cdc0c0c0": 1795887046.3721054,
-"98ae7f44f6fc": 1795887046.3721063,
-"2d9ebf163d39": 1795887046.3721066,
-"84d78fea1c57": 1795887046.372107,
-"d4b0525db7f8": 1795887046.372107,
-"c7684f54f692": 1795887046.3721075,
-"a4749c51801b": 1795887046.3721077,
-"2156ceea8d77": 1795887046.3721082,
 "2c861dfd0968": 1795887940.1752093,
 "215914abac6f": 1795887940.1753483,
 "0318f10dbbb4": 1795887940.1753535,
@@ -3160,7 +3143,18 @@
 "6f2acb1357c9": 1796145370.9906323,
 "e7d6552baa49": 1796145370.9906323,
 "62a35094d888": 1796145370.990633,
-"68ddfc87fdbf": 1796145370.9906332
+"68ddfc87fdbf": 1796145370.9906332,
+"4c8014648e0d": 1796146245.3339212,
+"f6e95524e5d4": 1796146252.5971036,
+"267db522ef8c": 1796146252.5971048,
+"22c349a50ddd": 1796146252.5971055,
+"51e71c8f2421": 1796146252.5971057,
+"3a1a48f0638b": 1796146252.597106,
+"de59a2470cb9": 1796146252.597107,
+"56891d595490": 1796146252.5971072,
+"138307b40169": 1796146252.5971076,
+"5e8e8c4e483c": 1796146252.597108,
+"eaf56d5e00f8": 1796146252.5971081
 },
 "pending": [
 {
@@ -3176,6 +3170,21 @@
 "lang": "انگلیسی",
 "added": 1796145370.9906192,
 "rank": 7,
+"priority": "normal"
+},
+{
+"id": "267db522ef8c",
+"url": "https://www.defensenews.com/industry/2026/12/01/production-delays-snag-the-us-armys-new-120mm-tank-shell/",
+"title": "Production delays snag the US Army’s new 120mm tank shell",
+"summary": "The U.S. Army’s plans for a next-generation 120mm cannon shell have stumbled. Production has fallen years behind schedule, and the Army won’t have enough rounds for combat and training, according to a Department of Defense Inspector General report . At issue is the M1147 Advanced Multi-Purpose shell for the 120mm cannon on the M1 Abrams . Intended to replace four types of legacy shells that are no longer manufactured, the M1147 AMP features a novel programmable fuze designed to neutralize anti-tank missile teams at long range and breach double-reinforced concrete walls. But the M1147’s manufacturing trajectory has not been smooth. In 2015, the Army awarded a $16 million low-rate initial production contract to Alliant Techsystems, which became a part of Northrop Grumman in 2018. In 2025 came approval for full-rate production , and in 2026, Northrop Grumman was awarded a five-year contract for additional shells. The first M1147 rounds were scheduled for delivery in 2021, but they didn’t arrive until 2024. As of July 28, 2026, “the contractor has delivered only 180 of 11,947 rounds (1.5 percent) they were scheduled to deliver to the government,” the IG report said. While the IG report is heavily redacted, there are also references to technical problems, including a redacted section titled “The Programmable Fuze Did Not Meet Reliability Requirements.” A non-redacted paragraph cited leaking primer in some rounds, though not those delivered to the government. An Army official told IG investigators that “the rounds would still fire; however, the leaking primer could potentially lead to additional maintenance costs for the tank.” The report included a color-coded chart that rated contractor performance in six categories from January 2017 to January 2026. For about half that period, contractor performance was rated as “unsatisfactory” in quality and scheduling, while cost control fared almost as poorly. In a statement to Defense News, Northrop Grumman said, “The M1147 AMP is a critical capability for our warfighters and we remain committed to the program’s success. We will continue to support the U.S. Army as we work together to deliver this important capability.” After the M1147 fuze failed acceptance testing in December 2018, U.S. Army Contracting Command considered looking for a second manufacturing source. But the command decided that it would be too expensive and delay production. Nonetheless, IG investigators appeared puzzled that the Army awarded new contracts to expand the total order to 21,947 rounds. Only 180 rounds had been delivered as of July 2026, “yet the Army awarded a second contract to the same company,” the report states. Munitions shortages — especially 155mm howitzer shells — have become major worries in armies around the world, including the United States. In 2022, the Pentagon issued a congressionally mandated plan to modernize and expand manufacturing of Army ammunition, including a $25 million supplement in 2024 for the M1147. But the report contains another heavily redacted paragraph titled “The DOD May Not Reach Its Total Munition Requirement for 120mm Tank Ammunition,” which includes war reserve stockpiles, as well as munitions for training and testing. The IG recommended the Army devise a plan to examine when production of critical munitions should be left to a single manufacturer, versus additional sources. The IG also recommended that the Army “conduct a comprehensive analysis of additional costs resulting from schedule delays and poor contract performance, determine whether funds should be recovered from the contractor and, if so, pursue available means to recoup those funds.”",
+"ts": 1796146017,
+"date_verified": true,
+"img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/original.jpg",
+"source": "Defense News",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796146252.5970998,
+"rank": 0,
 "priority": "normal"
 }
 ],
@@ -3362,7 +3371,7 @@
 ],
 "usage": {
 "day": "2026-12-01",
-"gemini-3.1-flash-lite": 11,
+"gemini-3.1-flash-lite": 12,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 43
 },
