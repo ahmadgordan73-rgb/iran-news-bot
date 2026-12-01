@@ -1,17 +1,5 @@
 {
 "seen": {
-"52b867026bfc": 1795850142.4103718,
-"8e5d3db34286": 1795850142.4103775,
-"f2402dd7285d": 1795850143.0685863,
-"74ef2346366d": 1795850143.0685878,
-"d07577bbb57c": 1795850143.0685887,
-"5c8672a886ea": 1795850143.06859,
-"29c9c2268a71": 1795850143.0685904,
-"d39ed3d4eadb": 1795850143.0685914,
-"0b50b1090c46": 1795850143.0685918,
-"552518c02dfa": 1795850143.0685925,
-"51639c04dd7d": 1795850143.0685933,
-"6d554ea20072": 1795850143.0685937,
 "9fefec0bc8cb": 1795851044.332479,
 "848779752f65": 1795851044.3327322,
 "94d8fb02b9bd": 1795851044.332734,
@@ -2851,9 +2839,29 @@
 "cf6873b25f4a": 1796108445.137676,
 "8f1b1377b3a3": 1796108445.1376774,
 "7be5922448e1": 1796108445.137678,
-"b08535c5f7a4": 1796108445.137678
+"b08535c5f7a4": 1796108445.137678,
+"7de072033ec7": 1796109343.3473673,
+"a4e517e81bad": 1796109343.3473685,
+"c64e7208b276": 1796109343.3473687,
+"57358bc2de34": 1796109343.3473697
 },
-"pending": [],
+"pending": [
+{
+"id": "57358bc2de34",
+"url": "https://www.aljazeera.com/opinions/2026/12/1/an-iran-us-deal-is-still-possible?traffic_source=rss",
+"title": "An Iran-US deal is still possible",
+"summary": "But it needs concerted international effort and persuasion to materialise.",
+"ts": 1796107471,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796109343.347364,
+"rank": 0,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "25c13d026234",
@@ -3020,7 +3028,7 @@
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 47
+"gemini-3.1-flash-lite": 48
 },
 "exhausted": {
 "gemini-3.5-flash": true,
