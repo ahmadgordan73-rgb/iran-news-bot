@@ -1,24 +1,5 @@
 {
 "seen": {
-"65c5f3399657": 1795874445.5520332,
-"32d9d927c05d": 1795874445.5520349,
-"e54ed436aed5": 1795874445.5520377,
-"1f12185783fd": 1795874445.5520384,
-"094668acdb59": 1795874445.5520396,
-"0c4b2f7bb8e3": 1795874445.5521572,
-"4abbf759f440": 1795874445.552319,
-"c817796b76f8": 1795874445.5524333,
-"49e41405c1e0": 1795874446.4381642,
-"f8e7154cccb5": 1795874446.4381654,
-"9516499df9c6": 1795874446.4381666,
-"64de115d1485": 1795874446.438167,
-"28fdc0a7a792": 1795874446.4381676,
-"59f217dabd92": 1795874446.4381683,
-"69977768ad15": 1795874446.438169,
-"5d060785a169": 1795874446.4381697,
-"8f7d69725838": 1795874446.438171,
-"a4afd8dc2544": 1795874446.4381716,
-"033446cfb178": 1795874446.4381719,
 "06f3769b36a5": 1795875351.6891255,
 "65b349d51de4": 1795875352.4690247,
 "2af99048773e": 1795875352.4690259,
@@ -3024,70 +3005,34 @@
 "b0ad2f24687b": 1796132740.859278,
 "98f2eba5f3ff": 1796132740.8592784,
 "06e9fc3a1363": 1796132740.8592794,
-"35f0ee5aa38a": 1796132740.8592796
+"35f0ee5aa38a": 1796132740.8592796,
+"c604b933622d": 1796133644.473172,
+"b48783062a8e": 1796133644.4731991,
+"942b219e92b3": 1796133645.3302155,
+"9e9d3aa9cd5a": 1796133645.3302171,
+"443cf385b7c0": 1796133645.330218,
+"681ac04f50c0": 1796133645.3302188,
+"5625d2589b03": 1796133645.3302193,
+"3158d8642b4b": 1796133645.3302205,
+"cfbb1f48425c": 1796133645.330221,
+"8265e61776c8": 1796133645.3302217,
+"c71086bc7423": 1796133645.3302221,
+"8cdae54e99c1": 1796133645.3302226,
+"a7b67f12c3f2": 1796133645.3302233,
+"f35d34bd54f2": 1796133645.3302236,
+"fef361171e9b": 1796133645.3302238,
+"2b53ad0bf8e8": 1796133645.3302248,
+"2186be5ad8e5": 1796133645.3302252,
+"bc9c417d36dc": 1796133645.3302257,
+"bb415fa0dd2f": 1796133645.3302262,
+"cb6b9873ace4": 1796133645.3302264,
+"181d085c150e": 1796133645.3302271,
+"f2f092e16fa9": 1796133645.3302274,
+"20a16abdf4f4": 1796133645.3302283
 },
 "pending": [],
-"ready": [
-{
-"id": "77fc46edd132",
-"url": "https://www.arabnews.com/world/turkiye-eyes-end-to-f-35-spat-as-defense-chief-visits-us-3014761",
-"title": "Turkiye eyes end to F-35 spat as defense chief visits US",
-"summary": "Turkiye and the US are making progress toward resolving their dispute over the F-35 fighter jet program, with Turkiye’s defense minister expressing hope for a resolution by year-end.",
-"ts": 1796132009.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796132740.8592649,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "ابراز امیدواری ترکیه برای حل اختلاف برنامه‌ اف-۳۵ با آمریکا",
-"paras": [
-"ترکیه و ایالات متحده در مسیر حل‌وفصل اختلافات خود پیرامون برنامه جنگنده‌های پیشرفته اف-۳۵ به پیشرفت‌هایی دست یافته‌اند.",
-"وزیر دفاع ترکیه نسبت به دستیابی به راه‌حلی نهایی برای این مناقشه تا پایان سال جاری میلادی ابراز امیدواری کرده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "5a2daedd0535",
-"url": "https://www.euronews.com/2026/12/01/nvidias-jensen-huang-to-face-questions-on-capitol-hill-over-national-security-risks",
-"title": "Nvidia's Jensen Huang to face questions on Capitol Hill over national security risks",
-"summary": "Nvidia's reinstated chief executive Jensen Huang is expected on Capitol Hill on Tuesday for the first of two appearances this week as lawmakers probe the potential national security risks of his affair with a woman US officials suspect was spying for China.",
-"ts": 1796116890,
-"date_verified": true,
-"img": "",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796117547.5875878,
-"rank": 6,
-"priority": "normal",
-"update_of": "280ddbd911ef",
-"previous_post": {
-"id": "280ddbd911ef",
-"fa_title": "احضار مدیرعامل انویدیا به کنگره برای پاسخگویی درباره مسائل امنیتی",
-"paras": [
-"جنسن هوانگ، مدیرعامل شرکت انویدیا، برای پاسخگویی به سوالات نمایندگان کنگره درباره ارتباط با یک جاسوس احتمالی چین و احتمال به خطر افتادن امنیت ملی آمریکا، به ساختمان کنگره می‌رود. این جلسه پشت درهای بسته برگزار خواهد شد و بر چگونگی دسترسی چین به تراشه‌های پیشرفته این شرکت تمرکز دارد.",
-"این رسوایی به چالشی سیاسی برای دونالد ترامپ تبدیل شده است که شخصاً از بازگشت هوانگ به مدیریت انویدیا حمایت کرده بود. نمایندگان کنگره، از هر دو حزب دموکرات و جمهوری‌خواه، قصد دارند درباره احتمال قاچاق گسترده محصولات انویدیا به چین و استفاده از آن‌ها در صنایع نظامی این کشور تحقیق کنند.",
-"در حالی که ترامپ با دفاع از هوانگ، او را یک نابغه توصیف کرده، قانون‌گذاران بر این باورند که تحقیقات داخلی انویدیا تهدیدات امنیتی موجود را برطرف نمی‌کند. این جلسات استماع می‌تواند به بستری برای حمله مخالفان سیاسی به سیاست‌های دولت ترامپ در زمینه کنترل صادرات فناوری‌های حساس تبدیل شود."
-]
-},
-"limited_access": true,
-"fa_title": "حضور مدیرعامل انویدیا در کنگره آمریکا برای پاسخگویی امنیتی",
-"paras": [
-"جنسن هوانگ، مدیرعامل انویدیا، در جریان نشست‌های این هفته در کنگره آمریکا برای پاسخگویی درباره خطرات احتمالی امنیتی ملی حاضر شد.",
-"این جلسات پس از آن برگزار می‌شود که مقام‌های آمریکایی درباره ارتباط او با زنی که مشکوک به جاسوسی برای چین است، ابراز نگرانی کرده بودند."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Trump confident Israel will implement his Gaza plan, regardless of who’s in charge",
-"Iran's Baqaei slams US Treasury Secretary’s sanctions campaign as 'shameful'",
 "Israel’s Netanyahu calls for rally as unity talks break down",
 "'Concrete' security guarantees for Ukraine discussed with top NATO commander, Zelenskyy says",
 "The Return Of A Jihadist Icon: Fort Hood Shooter Nidal Hasan, Facing Execution, Renewed as a Symbol of Jihad in the West",
@@ -3145,13 +3090,15 @@
 "Eisenkot, Bennett parties sign agreement in major step toward forming government",
 "Israeli army evicts seven Palestinian families in Jordan Valley",
 "Israel pledges funds for one of three West Bank holy sites hit in settler attack",
-"Delivery of Patriot missiles to Ukraine ‘depends solely’ on Hegseth, Zelenskyy says"
+"Delivery of Patriot missiles to Ukraine ‘depends solely’ on Hegseth, Zelenskyy says",
+"Turkiye eyes end to F-35 spat as defense chief visits US",
+"Nvidia's Jensen Huang to face questions on Capitol Hill over national security risks"
 ],
 "usage": {
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 8,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 21
+"gemini-3.5-flash-lite": 22
 },
 "exhausted": {},
 "models": {
@@ -3174,27 +3121,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "a98b277ba6f9",
-"source": "Times of Israel",
-"fa_title": "اطمینان ترامپ از اجرای طرح غزه توسط اسرائیل",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، ابراز اطمینان کرده است که اسرائیل طرح او برای غزه را فارغ از اینکه چه کسی در قدرت باشد، اجرا خواهد کرد.",
-"مقامات مسئول در روند صلح که ترامپ را در جریان تلاش‌ها برای آتش‌بس قرار داده‌اند، اعلام کردند که استقرار نیروهای امنیتی اسرائیل تنها گامی بود که نیاز به تأیید کابینه امنیتی داشت و درخواست‌های آتی با سهولت بیشتری پیش خواهد رفت."
-],
-"fingerprint": "902ddd4354ad07522bca68943e21752caa0504b1ac753d7e2580419f11f4d1c3"
-},
-{
-"id": "879d01c52b8f",
-"source": "Middle East Eye",
-"fa_title": "واکنش تند وزارت خارجه ایران به اظهارات وزیر خزانه‌داری آمریکا",
-"paras": [
-"اسماعیل بقایی، سخنگوی وزارت امور خارجه ایران، با انتقاد شدید از کمپین تحریمی اسکات بسنت، وزیر خزانه‌داری آمریکا، اظهارات او را نشانه «ورشکستگی اخلاقی» دانست. بقایی تأکید کرد که بسنت با افتخار به رنج اقتصادی مردم ایران می‌نگرد و آن را پیروزی سیاسی قلمداد می‌کند.",
-"این واکنش در پی اعلام خبر فروپاشی شعبه بریتانیایی بانک سپه ایران در اثر تحریم‌های سازمان ملل و بریتانیا توسط بسنت صورت گرفت. سخنگوی وزارت خارجه ایران این اقدامات را مصداق تروریسم اقتصادی و جنایت جنگی توصیف کرد.",
-"بقایی در شبکه اجتماعی ایکس نوشت که تاریخ همواره مقاومت ملت‌ها در برابر ظلم را با افتخار به یاد می‌آورد و کسانی را که با سوءاستفاده از قدرت، رنج دیگران را جشن می‌گیرند، با تحقیر می‌نگرد."
-],
-"fingerprint": "7fadbc0f4e9391f2fcf63131c05f4d7bef24a0c925dca226e1cb0bb1b2af3354"
-},
 {
 "id": "dda48445876f",
 "source": "Arab News",
@@ -3812,6 +3738,26 @@
 "پنتاگون تاکنون از اظهارنظر درباره این تأخیرها خودداری کرده و مدعی شده تغییری در سیاست حمایتی این کشور ایجاد نشده است، اما مقام‌های اوکراینی بر ضرورت فوری دریافت این تسلیحات تأکید می‌کنند."
 ],
 "fingerprint": "69b1654beb427be4b977c8f09103b6c34c4d27ae0482bd7670a182312c230378"
+},
+{
+"id": "77fc46edd132",
+"source": "Arab News",
+"fa_title": "ابراز امیدواری ترکیه برای حل اختلاف برنامه‌ اف-۳۵ با آمریکا",
+"paras": [
+"ترکیه و ایالات متحده در مسیر حل‌وفصل اختلافات خود پیرامون برنامه جنگنده‌های پیشرفته اف-۳۵ به پیشرفت‌هایی دست یافته‌اند.",
+"وزیر دفاع ترکیه نسبت به دستیابی به راه‌حلی نهایی برای این مناقشه تا پایان سال جاری میلادی ابراز امیدواری کرده است."
+],
+"fingerprint": "90b1006d7abee549288c505d9ac82a53f88b3c7f85a7b0e995e080a93dfe279b"
+},
+{
+"id": "5a2daedd0535",
+"source": "Euronews",
+"fa_title": "حضور مدیرعامل انویدیا در کنگره آمریکا برای پاسخگویی امنیتی",
+"paras": [
+"جنسن هوانگ، مدیرعامل انویدیا، در جریان نشست‌های این هفته در کنگره آمریکا برای پاسخگویی درباره خطرات احتمالی امنیتی ملی حاضر شد.",
+"این جلسات پس از آن برگزار می‌شود که مقام‌های آمریکایی درباره ارتباط او با زنی که مشکوک به جاسوسی برای چین است، ابراز نگرانی کرده بودند."
+],
+"fingerprint": "881ab6f3b2f3b43ffab605246d3add70c11e0dbfa30a1f5b39364f35ea7afd10"
 }
 ],
 "uncertain": [
@@ -4063,9 +4009,8 @@
 }
 ],
 "sent_times": [
-1796132017.935094,
-1796132020.41693,
-1796132022.8911002
+1796133645.8422537,
+1796133648.3660147
 ],
 "selection_fallbacks": 0
 }
