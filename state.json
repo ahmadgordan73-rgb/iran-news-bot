@@ -1,8 +1,5 @@
 {
 "seen": {
-"3941eb83ee81": 1795827646.31754,
-"4384e7f1a8ca": 1795827646.3175406,
-"145830a42986": 1795827646.3175411,
 "1ba177527419": 1795828539.4958792,
 "9e8df9a4f0c4": 1795828539.495964,
 "e248a02fd38c": 1795828539.4959688,
@@ -2807,12 +2804,16 @@
 "abaedf761839": 1796085044.6031628,
 "412787d01dd3": 1796085944.869761,
 "6ba4ca80222f": 1796085944.869762,
-"8c9400746028": 1796085944.8697627
+"8c9400746028": 1796085944.8697627,
+"1aa1120b154f": 1796086844.4064877,
+"4fa321f11758": 1796086844.4065537,
+"f0a4da2c5875": 1796086845.4351869,
+"b0edc24a223d": 1796086845.4351883,
+"b462f57284cc": 1796086845.4351885
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Lebanon arrests Syria ex-general wanted by France: security official to AFP",
 "Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches Greece",
 "Trump gloats and Israel hails Spain's right-wing election win",
 "Iran says Turkey bars some airlines as US sanctions bite: What to know",
@@ -2871,11 +2872,12 @@
 "Bessent says Iran’s Bank Sepah has collapsed in the UK",
 "US treasury blames Iran’s IRGC and politicians for rial’s record low",
 "Iran prepared to ‘break US blockade’, says top security official",
-"Palestinian lawyer arrested at military court after Ben-Gvir claimed she threatened him"
+"Palestinian lawyer arrested at military court after Ben-Gvir claimed she threatened him",
+"‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill"
 ],
 "usage": {
 "day": "2026-11-30",
-"gemini-3.5-flash-lite": 80,
+"gemini-3.5-flash-lite": 82,
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
@@ -2907,16 +2909,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "9588c44e0cd9",
-"source": "Arab News",
-"fa_title": "بازداشت ژنرال سابق سوری در لبنان به اتهام دست داشتن در حملات شیمیایی",
-"paras": [
-"مقامات امنیتی لبنان از بازداشت «بسام الحسن»، ژنرال سابق ارتش سوریه خبر دادند. این بازداشت بر اساس حکم جلب بین‌المللی صادر شده از سوی دستگاه قضایی فرانسه و از طریق اینترپل صورت گرفته است.",
-"اتهام این مقام سابق که در گذشته مشاور عالی بشار اسد بوده، مشارکت در حملات شیمیایی سال ۲۰۱۳ در جریان جنگ داخلی سوریه عنوان شده است."
-],
-"fingerprint": "83b01b438c0c4ad8a12eb2a3564ccdd8814ef4149f1a8027edb0782ea7e23c63"
-},
 {
 "id": "a5a176b09760",
 "source": "Naval News",
@@ -3548,6 +3540,17 @@
 "بن‌گویر برای حضور در نخستین محاکمه قتل در کرانه باختری که مشمول مجازات اعدام اجباری است به دادگاه نظامی آمده بود. در پی این اقدام، وکلای فلسطینی قصد دارند در اعتراض به این موضوع دست به اعتصاب بزنند."
 ],
 "fingerprint": "173df140829676e749f8e52b055719bb546a9909f26952baf11a19f3e5fcd5e0"
+},
+{
+"id": "b0edc24a223d",
+"source": "Defense News",
+"fa_title": "اصابت موشک‌های روسیه به لهستان همزمان با رزمایش ائتلاف حامی اوکراین",
+"paras": [
+"نخستین رزمایش نظامی بزرگ متحدان اوکراین موسوم به ائتلاف اراده در حالی پایان یافت که همزمان با حضور وزرای اروپایی، موشک‌های کروز روسیه وارد حریم هوایی لهستان شدند. مقامات لهستانی این اقدام را عمدی و برنامه‌ریزی‌شده توصیف کردند.",
+"این رزمایش با حضور ۲۸۰۰ پرسنل از ۱۱ کشور و تحت فرماندهی مشترک فرانسه و بریتانیا از ۹ تا ۲۲ نوامبر برگزار شد. هدف از این تمرین نظامی، ارزیابی آمادگی ائتلاف برای استقرار و پشتیبانی از نیروها پس از پایان مخاصمات اعلام شده بود.",
+"پیش از آغاز رویداد نمایشی این رزمایش، سه موشک کروز روسیه از نوع خا-۱۰۱ وارد حریم هوایی لهستان شدند که منجر به به پرواز درآمدن جنگنده‌های اف-۱۶ لهستان و گریپن سوئد و فعال‌سازی سامانه‌های پدافندی پاتریوت گردید."
+],
+"fingerprint": "d07b50f6861fc5214a3dd50f079d86aae0404e223209c1450d5c387a0708c394"
 }
 ],
 "uncertain": [
@@ -3798,6 +3801,8 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796086847.582891
+],
 "selection_fallbacks": 0
 }
