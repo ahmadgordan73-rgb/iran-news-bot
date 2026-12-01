@@ -1,15 +1,5 @@
 {
 "seen": {
-"7f7ec8b70767": 1795886140.7976322,
-"6e94994d7369": 1795886140.797633,
-"ec925d3bae71": 1795886140.7976341,
-"dcea4e56f861": 1795886140.7976346,
-"c4ee4c3b7192": 1795886140.7976348,
-"550f38cc966a": 1795886140.797635,
-"402d22f12608": 1795886140.7976353,
-"eb80e41ae7bc": 1795886140.7976356,
-"bf4858713455": 1795886140.7976358,
-"4c8014648e0d": 1795886140.797636,
 "aaed15fe8e8f": 1795887045.8198075,
 "c6dfbde58554": 1795887045.8198109,
 "6d51535eae97": 1795887045.8198118,
@@ -3143,9 +3133,76 @@
 "ce304f525b62": 1796144442.7606742,
 "153860dbc4c1": 1796144442.7606747,
 "5242722524cf": 1796144442.7606754,
-"9b27fdf9cde4": 1796144442.7606757
+"9b27fdf9cde4": 1796144442.7606757,
+"a7f2955702ab": 1796145357.3480341,
+"e01afb440bcc": 1796145357.3484647,
+"8e8489876268": 1796145357.3484666,
+"d64e70d780f9": 1796145370.9906204,
+"0f5d7b8fd885": 1796145370.990622,
+"6e0a778312d8": 1796145370.9906232,
+"0ff1e8ab37a5": 1796145370.9906237,
+"1fa221922b12": 1796145370.9906244,
+"4d29c821de65": 1796145370.9906244,
+"27566ae6803a": 1796145370.9906251,
+"99b13f7cfdfc": 1796145370.9906259,
+"e2a44cc72d61": 1796145370.9906263,
+"a35f5abd1662": 1796145370.9906268,
+"0358809c79b5": 1796145370.9906273,
+"ccde8f5da223": 1796145370.9906275,
+"808cf134e6eb": 1796145370.9906278,
+"95f7e025bb54": 1796145370.990628,
+"9400219914b7": 1796145370.990629,
+"dd6acea949b5": 1796145370.9906292,
+"37f7d2402da4": 1796145370.9906297,
+"278657e2a92e": 1796145370.9906304,
+"14fa76231210": 1796145370.990631,
+"f8bbeba10745": 1796145370.9906318,
+"6f2acb1357c9": 1796145370.9906323,
+"e7d6552baa49": 1796145370.9906323,
+"62a35094d888": 1796145370.990633,
+"68ddfc87fdbf": 1796145370.9906332
 },
 "pending": [
+{
+"id": "f8bbeba10745",
+"url": "https://www.aljazeera.com/economy/2026/12/1/uk-unveils-new-strategy-to-boost-private-investment-in-defence?traffic_source=rss",
+"title": "UK unveils new strategy to boost private investment in defence",
+"summary": "Measures include making it easier for defence and dual-use companies to take out loans.",
+"ts": 1796144103,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796145370.9906192,
+"rank": 7,
+"priority": "normal"
+}
+],
+"ready": [
+{
+"id": "e2a44cc72d61",
+"url": "https://www.arabnews.com/middle-east/bahrain-and-jordan-strengthen-ties-amid-regional-tensions-3014791",
+"title": "Bahrain and Jordan strengthen ties amid regional tensions",
+"summary": "Bahraini Foreign Minister Abdullatif Al-Zayani met with his Jordanian counterpart Ayman Safadi in Manama to discuss enhancing cooperation and addressing regional security issues, particularly the repercussions of Iranian attacks on Gulf Cooperation Council states and Jordan. They emphasized the need for peace and freedom of navigation in key waterways while reaffirming that Arab states are not involved in the US-led actions against Iran.",
+"ts": 1796144637.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796145370.990613,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "رایزنی بحرین و اردن برای تقویت همکاری‌های امنیتی منطقه‌ای",
+"paras": [
+"عبداللطیف الزیانی، وزیر خارجه بحرین و ایمن الصفدی، همتای اردنی او در منامه دیدار و درباره تقویت همکاری‌های دوجانبه و مسائل امنیتی منطقه گفتگو کردند. محور اصلی این نشست، بررسی پیامدهای حملات ایران به کشورهای عضو شورای همکاری خلیج فارس و اردن بود.",
+"طرفین بر لزوم برقراری صلح و آزادی کشتیرانی در آبراه‌های حیاتی تأکید کردند. همچنین در این دیدار تصریح شد که کشورهای عربی در اقدامات تحت رهبری آمریکا علیه ایران مشارکتی ندارند."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "e69f00904f72",
 "url": "https://www.al-monitor.com/originals/2026/12/lebanese-government-refers-explosives-smuggling-case-judicial-council-state-news",
@@ -3161,10 +3218,16 @@
 "rank": 3,
 "priority": "normal",
 "limited_access": false,
-"format_retries": 1
-}
+"format_retries": 1,
+"fa_title": "ارجاع پرونده قاچاق مواد منفجره حزب‌الله به شورای قضایی لبنان",
+"paras": [
+"دولت لبنان در اقدامی کم‌سابقه، پرونده ۱۳ متهم به قاچاق مواد منفجره برای حزب‌الله را به شورای قضایی ارجاع داد. این شورا مسئولیت رسیدگی به پرونده‌های امنیت ملی را بر عهده دارد و احکام آن غیرقابل تجدیدنظر است.",
+"این تصمیم در حالی اتخاذ شد که حامیان حزب‌الله در واکنش به این اقدام، اقدام به مسدود کردن برخی جاده‌های اصلی در بیروت کردند. منابع امنیتی گزارش دادند که در جریان این اعتراضات، آتش‌سوزی‌هایی در معابر عمومی ایجاد شده است.",
+"حزب‌الله پیش‌تر مدعی شده بود که مواد منفجره کشف‌شده در ماه اکتبر، برای استفاده علیه اسرائیل در جریان درگیری‌های اخیر در جنوب لبنان در نظر گرفته شده بود. این اقدام دولت لبنان می‌تواند تنش‌های داخلی پیرامون خلع سلاح این گروه را تشدید کند."
 ],
-"ready": [
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "ce304f525b62",
 "url": "https://www.arabnews.com/world/spain-judge-seeks-icc-review-of-maersk-over-israel-bound-military-shipments-3014790",
@@ -3186,12 +3249,56 @@
 ],
 "format_version": 3,
 "short_format": true
+},
+{
+"id": "27566ae6803a",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-military-aircraft-and-drone-related-exports-uae-soared-after-start",
+"title": "UK military aircraft and drone-related exports to UAE soared after start of Sudan war",
+"summary": "UK military aircraft and drone-related exports to UAE soared after start of Sudan war The sale of UK military aircraft, drones, aircraft engines and other related equipment to the United Arab Emirates shot up by over 1,000 percent after the start of the war in Sudan. In 2023, the year the war began in April, the authorised value of military exports categorised as ML10 to the UAE was £4.6m ($6m), according to UK Department of Business and Trade figures analysed by Middle East Eye. But in 2024, as evidence that the UAE was backing the paramilitary Rapid Support Forces (RSF) continued to mount up, that figure soared to at least £84.5m ($111m), while in 2025 it was at least £75.3m ($98m). These figures do not include unvalued open licences, which can range in value from a few thousand pounds to hundreds of millions. Included in the ML10 category are military aircraft, helicopters, drones, aircraft engines, associated equipment and specially designed components. The category covers goods designed or modified for military use. While there is no clear evidence that the exported weaponry has been used by Emirati proxies in Libya and Yemen or by the RSF, which has been found by UN experts to have committed genocide in Darfur, British military equipment has been discovered on the battlefield in Sudan. Read more: UK military aircraft and drone-related exports to UAE soared after start of Sudan war A Sudanese man stands in the rubble of a building in Khartoum following a drone strike on 22 November 2026 (AFP)",
+"ts": 1796144841,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-11/lebanon-israel.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796145370.9906173,
+"rank": 5,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "افزایش هزار درصدی صادرات تجهیزات نظامی انگلیس به امارات پس از جنگ سودان",
+"paras": [
+"بر اساس تحلیل داده‌های وزارت تجارت بریتانیا، ارزش مجوزهای صادرات تجهیزات نظامی شامل هواپیماهای نظامی، پهپاد و موتورهای هوایی به امارات متحده عربی، پس از آغاز جنگ سودان در سال ۲۰۲۳، جهشی بیش از ۱۰۰۰ درصدی داشته است.",
+"ارزش این صادرات که در سال ۲۰۲۳ حدود ۴.۶ میلیون پوند بود، در سال ۲۰۲۴ به حداقل ۸۴.۵ میلیون پوند و در سال ۲۰۲۵ به ۷۵.۳ میلیون پوند رسیده است. این افزایش همزمان با گزارش‌هایی مبنی بر حمایت امارات از نیروهای پشتیبانی سریع (RSF) در سودان رخ داده است.",
+"اگرچه شواهد مستقیمی از استفاده از این تسلیحات توسط نیروهای نیابتی امارات در لیبی و یمن وجود ندارد، اما تجهیزات نظامی بریتانیایی در میدان‌های نبرد سودان کشف شده است. این آمار شامل مجوزهای صادراتی با ارزش نامشخص نمی‌شود."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "62a35094d888",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chuck-schumer-to-return-as-senate-majority-leader-now-what?traffic_source=rss",
+"title": "Chuck Schumer to return as Senate majority leader, now what?",
+"summary": "Al Jazeera’s Emma Withrow explains what Schumer's win means for the US and Israel.",
+"ts": 1796143949,
+"date_verified": true,
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796143943.jpg?resize=1920%2C1080&quality=80",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796145370.9906182,
+"rank": 6,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "ابقای چاک شومر در مقام رهبر اکثریت سنا و چالش‌های پیش رو",
+"paras": [
+"چاک شومر بار دیگر به عنوان رهبر اکثریت دموکرات‌ها در سنا انتخاب شد. این در حالی است که در جریان تلاش‌ها برای مسدود کردن فروش تسلیحات آمریکایی به اسرائیل، شکافی میان شومر و بخش بزرگی از فراکسیون دموکرات‌ها به رهبری کریس ون‌هولن ایجاد شد.",
+"تحلیلگران سیاسی معتقدند این شکاف داخلی در حزب دموکرات، مسیر پیش روی شومر در مدیریت سیاست‌های مرتبط با اسرائیل و خاورمیانه را در دوره جدید با پیچیدگی‌های بیشتری مواجه خواهد کرد."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
 "posted_titles": [
-"Trump 'committed' to Gaza peace plan after Board of Peace talks",
-"AUKUS: Australian Maintainers Complete First Virginia-class Submarine Maintenance",
-"Moment \"closed\" sign goes up as Estonia shuts border with Russia",
 "Fears of an Ethiopian-Eritrean clash after renewed border tensions",
 "The Mechanism of Cognitive Warfare: Exhaustion, Thresholds, and the Damage No One Counts",
 "Jewish extremists torch two West Bank churches, drawing fierce condemnation from US ambassador",
@@ -3248,11 +3355,14 @@
 "DoD Creates Innovation Cell Focused On Long-Range Kill Chain Solutions",
 "UN chief calls US attack on Iran 'miscalculation,' sees deal possible",
 "Oil prices surge after IRGC says three tankers hit mines in Hormuz",
-"UN chief says he hopes for peace talks with new Israeli government"
+"UN chief says he hopes for peace talks with new Israeli government",
+"Trump says he, Eisenkot and Netanyahu are aligned on Iran war after call with Yashar head",
+"Security Council condemns death of UN rights worker in Houthi jail, demands release of all detainees",
+"'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears"
 ],
 "usage": {
 "day": "2026-12-01",
-"gemini-3.1-flash-lite": 9,
+"gemini-3.1-flash-lite": 11,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 43
 },
@@ -3281,39 +3391,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "eba2dbfe7abc",
-"source": "Euronews",
-"fa_title": "تاکید ترامپ بر اجرای طرح صلح غزه و تشکیل نیروهای بین‌المللی تثبیت استقرار",
-"paras": [
-"کاخ سفید پس از دیدار دونالد ترامپ با اعضای ارشد «شورای صلح» اعلام کرد رئیس‌جمهور آمریکا همچنان متعهد به تحقق کامل طرح صلح در غزه، شامل خلع سلاح حماس و تشکیل نیروهای بین‌المللی تثبیت استقرار (ISF) است. این نشست پس از تأیید اولیه استقرار نیروها توسط دولت اسرائیل برگزار شد.",
-"به گفته وزیر امور خارجه اسرائیل، نخستین یگان‌های این نیروهای چندملتی متشکل از سربازان مراکشی و اوگاندایی خواهند بود. همچنین توافقاتی با مراکش، کوزوو و آلبانی امضا شده و مذاکرات با کشورهایی چون قزاقستان، اوگندا و بوروندی برای پیوستن به این طرح ادامه دارد.",
-"شورای صلح اعلام کرد یک پایگاه موقت برای این نیروها در رفح ساخته می‌شود و وظایف اولیه آن‌ها تامین امنیت نقاط ثابت، جاده‌ها و آماده‌سازی زیرساخت‌های خلع سلاح است. در همین حال، حماس با نقشه راه خلع سلاح موافقت کرده، اما اسرائیل عقب‌نشینی نیروهایش را منوط به خلع سلاح کامل کرده است."
-],
-"fingerprint": "18206bd521dc579d7e239bdf1a333d21d2ab2f726b6021d12c61f73a85beede0"
-},
-{
-"id": "67cd28d78fc9",
-"source": "Naval News",
-"fa_title": "تکمیل نخستین تعمیرات زیردریایی هسته‌ای کلاس ویرجینیا آمریکا در استرالیا",
-"paras": [
-"زیردریایی هجومی سریع هسته‌ای «یواس‌اس کلرادو» متعلق به نیروی دریایی آمریکا پس از گذراندن یک دوره تعمیر و نگهداری ۳۷ روزه در پایگاه «استیرلینگ» در استرالیای غربی، این پایگاه را ترک کرد. این عملیات نشان‌دهنده یک گام صنعتی مهم در چارچوب ستون اول پیمان آکوس (AUKUS) است.",
-"در جریان این عملیات، بیش از ۳۰ تکنسین غیرنظامی استرالیایی برای نخستین بار خدمات تعمیر و نگهداری دوره‌ای، بازرسی لوله‌ها، تعمیر شیرآلات و سیستم‌های حیاتی یک زیردریایی کلاس ویرجینیا را در خاک استرالیا و در کنار نیروهای آمریکایی و بریتانیایی انجام دادند.",
-"این اقدام همچنین ارتقای زیرساخت‌های پشتیبانی هسته‌ای پایگاه استیرلینگ را به تایید رساند. این عملیات زمینه‌ساز مانور اصلی سال ۲۰۲۷ برای صدور گواهی پایگاه‌های محلی جهت چرخش زیردریایی‌های هسته‌ای آمریکا و بریتانیا در استرالیا خواهد بود."
-],
-"fingerprint": "859f6958d06560b7806fc9d76c62c4b866ee7e7ee1c62f96ba2d59310fc20ec5"
-},
-{
-"id": "3646df60792f",
-"source": "Euronews",
-"fa_title": "مسدود شدن کامل گذرگاه‌های مرزی استونی با روسیه به دلایل امنیتی",
-"paras": [
-"دولت استونی در پی وقوع اقداماتی که آن‌ها را خرابکاری علیه صنایع دفاعی خود و وابسته به سرویس‌های اطلاعاتی روسیه می‌داند، تمامی پنج گذرگاه مرزی خود با روسیه را به‌صورت نامحدود مسدود کرد. تابلوهای تعطیلی مرز در این پایگاه‌ها نصب شده است.",
-"از جمله دلایل اصلی این تصمیم، تلاش ناکام برای آتش‌سوزی عمدی در یک کارخانه تولید پهپاد در نزدیکی تالین در ماه نوامبر اعلام شده است. مقامات استونی هدف از این اقدام را جلوگیری از حملات بیشتر عنوان کرده‌اند.",
-"با بسته شدن پل دوستی میان ناروا و ایوانگورود، مسافران آخرین عبورهای خود را انجام دادند و برخی ساکنان از جدایی از خانواده‌های خود ابراز نگرانی کردند. مسکو اتهامات مطرح‌شده مبنی بر دست داشتن در این خرابکاری‌ها را رد کرده است."
-],
-"fingerprint": "99df8d296d387b64bcb333b4d422353bea4360f9f0967313054154985e4259d1"
-},
 {
 "id": "9be06a7a4195",
 "source": "Arab News",
@@ -3922,6 +3999,36 @@
 "این اظهارات در حالی مطرح می‌شود که جامعه جهانی نسبت به سیاست‌های توسعه‌طلبانه در اراضی اشغالی حساسیت بالایی دارد و سازمان ملل همواره بر ضرورت توقف اقدامات یک‌جانبه در کرانه باختری تأکید کرده است."
 ],
 "fingerprint": "35acc1e274a1c441b3a9f62810d49625e13594c223c2233ad5373d66088ff973"
+},
+{
+"id": "278657e2a92e",
+"source": "Haaretz",
+"fa_title": "توافق ترامپ، آیزنکوت و نتانیاهو بر سر ضرورت مقابله با توان هسته‌ای ایران",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، پس از نخستین گفتگوی تلفنی خود با گادی آیزنکوت، رهبر حزب یشار، اعلام کرد که او و بنیامین نتانیاهو در خصوص ضرورت جلوگیری از دستیابی ایران به سلاح هسته‌ای هم‌نظر هستند.",
+"این اظهارات در حالی مطرح می‌شود که ترامپ یک روز پیش از آن، از اسرائیل خواسته بود تا زمان تشکیل دولتی باثبات، از انجام هرگونه حمله جدید خودداری کند. این هماهنگی نشان‌دهنده همسویی مواضع میان این سه چهره سیاسی در قبال پرونده هسته‌ای ایران است."
+],
+"fingerprint": "301bc1312bcaec2870266ed8e2379d2d3b92a6fe43b7a8fbec537f0bb4303c1e"
+},
+{
+"id": "0f5d7b8fd885",
+"source": "Arab News",
+"fa_title": "شورای امنیت سازمان ملل خواستار آزادی فوری بازداشت‌شدگان توسط انصارالله یمن شد",
+"paras": [
+"شورای امنیت سازمان ملل با صدور بیانیه‌ای، ضمن محکوم کردن شدید مرگ یکی از کارکنان حقوق بشری این سازمان در بازداشت انصارالله یمن، خواستار آزادی فوری و بدون قید و شرط تمامی بازداشت‌شدگان توسط این گروه شد.",
+"محمد الشامی، شهروند یمنی و کارمند دفتر کمیساریای عالی حقوق بشر سازمان ملل، که در ژوئن ۲۰۲۴ بازداشت شده بود، دومین کارمند سازمان ملل است که در کمتر از دو سال گذشته در بازداشت این گروه جان خود را از دست می‌دهد."
+],
+"fingerprint": "9b9b11487d7f45ca5f50b9cff797bb0718aa42a71b6a5ed76b60355c45cdc9db"
+},
+{
+"id": "14fa76231210",
+"source": "France 24",
+"fa_title": "استونی مرزهای خود با روسیه را به دلیل تهدیدات خرابکارانه بست",
+"paras": [
+"کشور استونی در پی وقوع اقدامات خرابکارانه علیه بخش دفاعی این کشور، مرزهای خود با روسیه را بست. سرویس اطلاعات داخلی استونی، مسکو را مسئول این اقدامات دانسته و آن را بخشی از یک کارزار گسترده‌تر روسیه در سراسر اروپا توصیف کرده است.",
+"مقامات استونی این اقدام امنیتی را به دیوار برلین تشبیه کرده‌اند تا بر جدیت وضعیت در مرزهای شرقی خود تأکید کنند."
+],
+"fingerprint": "0abd80ac8248e336a6d815784b4419dc21f1ac53c514ad0409c8920a2c1116c1"
 }
 ],
 "uncertain": [
@@ -4173,9 +4280,9 @@
 }
 ],
 "sent_times": [
-1796144501.7586298,
-1796144504.1674013,
-1796144506.6765308
+1796145407.9406743,
+1796145410.5622857,
+1796145413.1997788
 ],
 "selection_fallbacks": 0
 }
