@@ -1,9 +1,5 @@
 {
 "seen": {
-"3fb0ffe7c0ae": 1795852878.2449334,
-"676c117128b8": 1795852878.2449348,
-"45fe6b54aae5": 1795852878.2449355,
-"7d4f64d68238": 1795852878.244936,
 "a0cd30ec14ec": 1795853745.2491941,
 "9d2701104d04": 1795853745.249262,
 "9d81a27a015e": 1795853745.2492635,
@@ -2852,9 +2848,36 @@
 "4cae656e7a51": 1796111184.143111,
 "fde5a1e0c11c": 1796111184.1431112,
 "280ddbd911ef": 1796111184.1431117,
-"ffa4a2a63b73": 1796111184.1431122
+"ffa4a2a63b73": 1796111184.1431122,
+"c7138087ce8c": 1796112040.1145804,
+"b9532f6ce936": 1796112040.1145818,
+"ca4a20063002": 1796112040.1145833,
+"b53c60adda5b": 1796112040.1148372,
+"1358b13c8c98": 1796112040.1148384,
+"d9ea55a48e85": 1796112109.8547893,
+"67cd28d78fc9": 1796112109.8547907,
+"df8a32988d97": 1796112109.8547914,
+"9415d9dc1776": 1796112109.8547919,
+"ae0dafe5fb1f": 1796112109.8547924,
+"c25cb4c35762": 1796112109.8547926
 },
-"pending": [],
+"pending": [
+{
+"id": "67cd28d78fc9",
+"url": "https://www.navalnews.com/naval-news/2026/12/aukus-first-australian-virginia-class-submarine-maintenance/",
+"title": "AUKUS: Australian Maintainers Complete First Virginia-class Submarine Maintenance",
+"summary": "USS Colorado (SSN 788) departed HMAS Stirling on December 1, 2026, concluding a 37-day scheduled maintenance period that marked a key industrial milestone for AUKUS Pillar I. The U.S. Navy Virginia-class fast-attack submarine USS Colorado (SSN 788) departed HMAS Stirling in Western Australia on December 1, 2026, following the completion of a scheduled submarine maintenance period (SMP) . During the 37-day availability, more than 30 trained and certified Australian civilian technicians from ASC Pty Ltd. performed routine maintenance on a Virginia-class submarine in Australia for the first time . Working alongside expeditionary teams from Pearl Harbor Naval Shipyard and Intermediate Maintenance Facility (PHNSY & IMF), Royal Australian Navy (RAN) Fleet Support Unit personnel, and RAN and Royal Navy divers, the trilateral workforce executed inspections, routine repairs, and emergent maintenance . Specific tasks included pipe insulation inspection and replacement, valve inspections and repairs, anchor light replacement, ice cap repairs, and emergent work on essential systems . The availability also validated nuclear-powered submarine support infrastructure upgrades on HMAS Stirling’s Diamantina Pier, including a pure water plant, high-pressure air compressor, and advanced dehumidification systems. According to AUKUS Integration & Acquisition, the deployment was the fourth SMP in Western Australia since the trilateral partnership was established (and the third within a 12-month period) as well as the sixth nuclear-powered attack submarine visit since the September 2023 AUKUS Optimal Pathway announcement. The maintenance period serves as the final major repair exercise prior to a full-scale maintenance demonstration in 2027 intended to certify local facilities and personnel for Submarine Rotational Force – West (SRF-West) . Beginning in 2027, SRF-West will rotate up to four U.S. Navy and one Royal Navy nuclear-powered attack submarines through HMAS Stirling . On October 26, 2026, U.S. Secretary of War Pete Hegseth and his Australian and U.K. counterparts named Colorado as the first U.S. submarine scheduled to rotate out of HMAS Stirling under SRF-West in late 2027 . “The U.S. 2026 SMP demonstrated that our concept of operations for nuclear-powered submarine maintenance is sound and executable, and that we remain on track to rotate USS Colorado as the first U.S. submarine to Australia in late 2027,” Rear Adm. Chris Cavanaugh, commander of Submarine Force, U.S. Pacific Fleet To build the sovereign workforce required for these operations, ASC Pty Ltd. has sent more than 230 maintainers to PHNSY & IMF for formal training and certification since July 2024 . “The Submarine Maintenance Period was an important test of the ability of the Australian industrial base to support Virginia-class maintenance,” said Vice Adm. Rob Gaucher, Director of Submarine Programs. “Armed with lessons learned and some work to do on making it easier for Australian vendors, we look forward to increasing AUKUS partner participation in our Virginia-class maintenance period next year.” The post AUKUS: Australian Maintainers Complete First Virginia-class Submarine Maintenance appeared first on Naval News .",
+"ts": 1796111582,
+"date_verified": true,
+"img": "",
+"source": "Naval News",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796112109.8547864,
+"rank": 0,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "57358bc2de34",
@@ -3015,21 +3038,12 @@
 "Lebanon is seeking a functional extension for UNIFIL without amending its mandate"
 ],
 "usage": {
-"day": "2026-11-30",
-"gemini-3.5-flash-lite": 89,
-"gemini-3.6-flash": 6,
-"gemini-3.8-flash": 1,
-"gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 51
+"day": "2026-12-01",
+"gemini-3.1-flash-lite": 1
 },
-"exhausted": {
-"gemini-3.5-flash": true,
-"gemini-3.6-flash": true,
-"gemini-3.7-flash": true,
-"gemini-3.8-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-11-30",
+"day": "2026-12-01",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
