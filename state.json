@@ -1,14 +1,5 @@
 {
 "seen": {
-"31cd8cd78e9b": 1795907741.1143992,
-"224b04b8ea2a": 1795907741.1146445,
-"e851e33dbc0c": 1795907741.1146483,
-"d53d77fca24e": 1795907741.857089,
-"36509c49040d": 1795907741.8570907,
-"2af483763271": 1795907741.8570917,
-"d4930d9a87d2": 1795907741.857092,
-"82cbcb9db47e": 1795907741.8570924,
-"a432cc3b549e": 1795907741.8570929,
 "c441601fb93a": 1795908645.7705414,
 "e43e1aedd285": 1795908645.7705433,
 "7556ad847fcd": 1795908645.7705443,
@@ -3366,12 +3357,23 @@
 "e94c63e324d2": 1796166045.110281,
 "e24c0130ea1a": 1796166045.1102817,
 "54f3668019ce": 1796166045.110282,
-"1172500c8cb0": 1796166045.1102824
+"1172500c8cb0": 1796166045.1102824,
+"83d7ef62de1e": 1796166942.9237564,
+"fc2a426ade5b": 1796166943.8030574,
+"0f52297ce2b8": 1796166943.8030586,
+"32180b4d0b9d": 1796166943.8030598,
+"ec9ec351e7ae": 1796166943.8030603,
+"09bc4c26d5c5": 1796166943.8030605,
+"c947db00bc1e": 1796166943.8030608,
+"b5f926fe0831": 1796166943.8030615,
+"e3ebb5cb5a4e": 1796166943.8030617,
+"4cfec5e63fc3": 1796166943.803062,
+"079c1302baac": 1796166943.8030624,
+"5b02610b21b5": 1796166943.8030624
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
 "Netanyahu backed off from striking Iran this week after US objected, officials say",
 "Iran’s IRGC says third tanker hit a mine in Strait of Hormuz",
 "Eisenkot, Bennett parties sign agreement in major step toward forming government",
@@ -3430,13 +3432,14 @@
 "Jewish rioters open fire on fellow Israelis mistaken for Arabs as US warns of West Bank instability",
 "US senators expect vote soon on bid to block Saudi nuclear pact",
 "Hezbollah says Lebanese government decision on explosives case amounts to 'high treason'",
-"South Africa approved deal with Israeli oil firm that bankrolls army charity"
+"South Africa approved deal with Israeli oil firm that bankrolls army charity",
+"Hezbollah warns of national unrest after Lebanese Cabinet refers explosives case to top court"
 ],
 "usage": {
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 20,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 66
+"gemini-3.5-flash-lite": 68
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3464,17 +3467,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "e6f0577874fe",
-"source": "Al Jazeera",
-"fa_title": "توافق ائتلافی حزب آیزنکوت با نفتالی بنت و یائیر لاپید",
-"paras": [
-"حزب یاشار به رهبری گادی آیزنکوت، رئیس سابق ستاد کل ارتش اسرائیل، از دست‌یابی به توافق ائتلافی با رهبران اپوزیسیون شامل نفتالی بنت و یائیر لاپید خبر داد.",
-"این توافق در پی انتخابات سراسری ماه اکتبر امضا شده و بخش اصلی آن با حزب مرکز-راست بی‌یخد به رهبری نفتالی بنت صورت گرفته است.",
-"آیزنکوت تاکنون با سه حزب سیاسی دیگر توافق‌نامه ائتلافی امضا کرده، اما هنوز به اکثریت لازم پارلمانی برای تشکیل کابینه دست نیافته است."
-],
-"fingerprint": ""
-},
 {
 "id": "4cc1c14013ea",
 "source": "Times of Israel",
@@ -4102,6 +4094,16 @@
 "فعالان حقوق بشری هشدار داده‌اند که این تصمیم می‌تواند آفریقای جنوبی را در اتهامات مربوط به جنایات جنگی در غزه شریک سازد، در حالی که این کشور پرونده‌ای را علیه اسرائیل در دیوان بین‌المللی دادگستری مطرح کرده است."
 ],
 "fingerprint": "971502ff8425b20acd98ba87799ff0f1db5a03d09d6a8f7e126aefdb6cb2a832"
+},
+{
+"id": "0f52297ce2b8",
+"source": "Arab News",
+"fa_title": "هشدار حزب‌الله لبنان درباره تنش داخلی پس از ارجاع پرونده مواد منفجره به دادگاه عالی",
+"paras": [
+"حزب‌الله لبنان روز سه‌شنبه هشدار داد که کشور در پی اقدام دولت در ارجاع پرونده مواد منفجره ضهر البیدر به شورای قضایی، عالی‌ترین دادگاه امنیت ملی، به آستانه تنش داخلی کشیده می‌شود.",
+"این تصمیم کابینه که به اعتراضاتی در سراسر بیروت منجر شد، با واکنش تند حزب‌الله مواجه گشت. این گروه با صدور بیانیه‌ای دولت را به تسلیم شدن در برابر فشارهای خارجی متهم کرد و این تصمیم را ناعادلانه و ظالمانه خواند."
+],
+"fingerprint": "e5bf3d6e9a00f0da21e7168582cf2a21ae9a658a101c520097fbb36c5aaa3446"
 }
 ],
 "uncertain": [
@@ -4375,6 +4377,8 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796166945.3341224
+],
 "selection_fallbacks": 0
 }
