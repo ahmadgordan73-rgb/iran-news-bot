@@ -1,13 +1,5 @@
 {
 "seen": {
-"a704c4ead174": 1795824950.0591166,
-"6db2a3cba6b5": 1795824950.0591173,
-"f36291da18ff": 1795824950.0591178,
-"6a83289ac2bd": 1795824950.059118,
-"9a758510e7b9": 1795824950.0591187,
-"4fa51bd9b763": 1795824950.05912,
-"592576d67e72": 1795824950.0591204,
-"276e911c487e": 1795824950.059121,
 "ce86c37fca2d": 1795825845.026134,
 "1aa1120b154f": 1795825845.026434,
 "4fa321f11758": 1795825845.0264964,
@@ -2811,12 +2803,17 @@
 "360145e4f3ea": 1796083243.575156,
 "a13b0dfd1fca": 1796083243.5751562,
 "335bd74d2410": 1796083243.5751565,
-"2fefafaf1050": 1796083243.575157
+"2fefafaf1050": 1796083243.575157,
+"cd21b652112a": 1796084146.65723,
+"49e07e82f5bc": 1796084146.6572309,
+"dae4e2414af3": 1796084146.6572318,
+"adb893376883": 1796084146.6572325,
+"3a10fa60b0fe": 1796084146.6572335,
+"c48954d107d4": 1796084146.6572337
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"U.S. commandos practice ship seizure in Mediterranean",
 "Lebanon arrests Syria ex-general wanted by France: security official to AFP",
 "Hellenic Navy’s Second FDI HN Frigate HS Nearchos Reaches Greece",
 "Trump gloats and Israel hails Spain's right-wing election win",
@@ -2875,11 +2872,12 @@
 "Iranian woman blogger sentenced to death over missile strike photo",
 "Bessent says Iran’s Bank Sepah has collapsed in the UK",
 "US treasury blames Iran’s IRGC and politicians for rial’s record low",
-"Iran prepared to ‘break US blockade’, says top security official"
+"Iran prepared to ‘break US blockade’, says top security official",
+"Palestinian lawyer arrested at military court after Ben-Gvir claimed she threatened him"
 ],
 "usage": {
 "day": "2026-11-30",
-"gemini-3.5-flash-lite": 76,
+"gemini-3.5-flash-lite": 78,
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
@@ -2911,17 +2909,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "9ba9a64c729b",
-"source": "Defence Blog",
-"fa_title": "تمرین عملیات توقیف کشتی توسط نیروهای ویژه آمریکا در مدیترانه",
-"paras": [
-"نیروهای عملیات ویژه ایالات متحده در جریان یک رزمایش دریایی در دریای مدیترانه، از هلیکوپترهای نیروی دریایی آمریکا به روی عرشه کشتی تدارکاتی مدگار ایورز فرود آمدند تا توقیف کشتی در دریا را تمرین کنند.",
-"این تمرین نظامی با پشتیبانی ناوشکن اسکار آستین و هلیکوپترهای هاوک صورت گرفت و هدف آن ارتقای توانایی برای بازرسی و توقیف شناورهای مشکوک اعلام شد.",
-"نیروی دریایی آمریکا اعلام کرد که این تمرین نشان‌دهنده افزایش هماهنگی میان ناوگان ششم و نیروهای عملیات ویژه است و این گونه رزمایش‌ها به صورت معمول برای آمادگی در برابر خطرات انجام می‌شود."
-],
-"fingerprint": "0dbf3a969160deeb355ced44191600307dea39bd54e90881465acd35990e0b22"
-},
 {
 "id": "9588c44e0cd9",
 "source": "Arab News",
@@ -3553,6 +3540,16 @@
 "وی همچنین به مخاطبان آمریکایی درباره پیامدهای جنگ مداوم هشدار داد و گفت هیچ خانواده‌ای در آمریکا وجود نخواهد داشت که سرمایه و ثروتش تحت تأثیر قرار نگیرد."
 ],
 "fingerprint": "04e4c135925d6f0817f5dcedcc39d11939049c54a80ca8df1f12d1a95ce6fee1"
+},
+{
+"id": "adb893376883",
+"source": "Haaretz",
+"fa_title": "بازداشت و آزادی یک وکیل فلسطینی پس از ادعای بن‌گویر",
+"paras": [
+"یک وکیل فلسطینی پس از آنکه ایتامار بن‌گویر، وزیر راست افراطی اسرائیل، مدعی شد توسط او تهدید شده است، در دادگاه نظامی بازداشت و ساعت‌ها بعد آزاد شد. این وکیل اتهام تهدید وزیر را رد کرده است.",
+"بن‌گویر برای حضور در نخستین محاکمه قتل در کرانه باختری که مشمول مجازات اعدام اجباری است به دادگاه نظامی آمده بود. در پی این اقدام، وکلای فلسطینی قصد دارند در اعتراض به این موضوع دست به اعتصاب بزنند."
+],
+"fingerprint": "173df140829676e749f8e52b055719bb546a9909f26952baf11a19f3e5fcd5e0"
 }
 ],
 "uncertain": [
@@ -3804,7 +3801,7 @@
 }
 ],
 "sent_times": [
-1796082350.5753372
+1796084148.365879
 ],
 "selection_fallbacks": 0
 }
