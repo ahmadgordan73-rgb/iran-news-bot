@@ -1,8 +1,5 @@
 {
 "seen": {
-"50e52ce090e6": 1795905045.1487699,
-"de3c9b844d24": 1795905045.1488197,
-"51facc900328": 1795905045.1488988,
 "0be9e79657fe": 1795905045.98,
 "11a2d27cd65a": 1795905045.9800012,
 "d7bed104392b": 1795905045.9800017,
@@ -3355,37 +3352,20 @@
 "1edbf248f9fd": 1796163343.6697128,
 "ef4bc4857618": 1796163343.6697137,
 "afe5f982175c": 1796163343.6697142,
-"92a4ae158198": 1796163343.6697145
+"92a4ae158198": 1796163343.6697145,
+"a83d7ce04cbd": 1796164242.4730628,
+"94b4bc3d38ed": 1796164242.473086,
+"aca844d74732": 1796164242.4731016,
+"607d35342c8a": 1796164242.4731238,
+"f571ce06c6b9": 1796164243.3394125,
+"475d8ce5d826": 1796164243.3394141,
+"06382e58e226": 1796164243.3394148,
+"7a11a9714cdf": 1796164243.339415,
+"43bc5a9eaa39": 1796164243.3394156
 },
 "pending": [],
-"ready": [
-{
-"id": "f0bd7e5a0217",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/south-africa-approved-deal-israeli-oil-firm-bankrolls-army-charity",
-"title": "South Africa approved deal with Israeli oil firm that bankrolls army charity",
-"summary": "South Africa approved deal with Israeli oil firm that bankrolls army charity An Israeli oil and gas company cleared by South Africa to take over offshore exploration near the Namibian maritime border donated over $145,000 in 2024 to the nonprofit arm of an Israeli infantry brigade accused of war crimes in Gaza. The discovery of Navitas Petroleum’s donation to the Givati Brigade Association, an official nonprofit funded primarily by Israel’s Ministry of Defence, comes as activists renew their push for Pretoria to reconsider its decision to allow the Israeli company to explore for oil and gas off South Africa’s west coast. Activists say the decision to award Navitas exploration rights places South Africa at risk of being complicit in Israel's war crimes in Gaza - for which Pretoria has taken Israel to the International Court of Justice (ICJ) with the charge of genocide - and categorically undermines Pretoria's climate policies. The United Nations' Independent International Commission report, released in June 2025, accused the Givati Brigade - an infantry formation under the Israeli army’s Southern Command - of destroying civilian infrastructure, including a girls' school in Beit Hanoun located in northern Gaza in November 2023. The same commission, led by South African jurist Navi Pillay, found that Givati's Rotem Battalion also intentionally set fire to Mahdia al-Shawa boys' secondary school in Beit Hanoun, which had been sheltering civilians in November 2024. Read more: South Africa approved deal with Israeli oil firm that bankrolls army charity Givati Brigade soldiers participate in a simulation training exercise (Givati Brigade website)",
-"ts": 1796160297,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261201__D97M2TJ__v1__HighRes__UsTrumpAzerbaijan.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796160642.227153,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تاکید بر تداوم قرارداد آفریقای جنوبی با شرکت نفتی اسرائیل",
-"paras": [
-"دولت آفریقای جنوبی با وجود انتقاد فعالان، توافق با شرکت نفت و گاز نابیتاس پترولیوم برای اکتشاف فراساحلی در نزدیکی مرز دریایی نامیبیا را تایید کرد.",
-"این شرکت صهیونیستی در سال ۲۰۲۴ مبلغی بیش از ۱۴۵ هزار دلار به بخش غیرانتفاعی تیپ گیوات ارتش اسرائیل کمک مالی کرده است.",
-"فعالان حقوق بشری هشدار داده‌اند که این تصمیم می‌تواند آفریقای جنوبی را در اتهامات مربوط به جنایات جنگی در غزه شریک سازد، در حالی که این کشور پرونده‌ای را علیه اسرائیل در دیوان بین‌المللی دادگستری مطرح کرده است."
-],
-"format_version": 3,
-"short_format": false
-}
-],
+"ready": [],
 "posted_titles": [
-"Netanyahu backed off from striking Iran this week after failing to get U.S. support, officials say",
 "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
 "Netanyahu backed off from striking Iran this week after US objected, officials say",
 "Iran’s IRGC says third tanker hit a mine in Strait of Hormuz",
@@ -3444,13 +3424,14 @@
 "Just Three U.S. Navy Aircraft Carriers Are Currently Deployed Globally",
 "Jewish rioters open fire on fellow Israelis mistaken for Arabs as US warns of West Bank instability",
 "US senators expect vote soon on bid to block Saudi nuclear pact",
-"Hezbollah says Lebanese government decision on explosives case amounts to 'high treason'"
+"Hezbollah says Lebanese government decision on explosives case amounts to 'high treason'",
+"South Africa approved deal with Israeli oil firm that bankrolls army charity"
 ],
 "usage": {
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 20,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 62
+"gemini-3.5-flash-lite": 63
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3478,16 +3459,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "ea29f7248fd1",
-"source": "Haaretz",
-"fa_title": "عقب‌نشینی نتانیاهو از حمله به ایران به دلیل مخالفت آمریکا",
-"paras": [
-"مقامات دو کشور خاورمیانه اعلام کردند بنیامین نتانیاهو، نخست‌وزیر اسرائیل، در هفته جاری قصد حمله به ایران را داشته، اما با مخالفت دولت ترامپ از انجام این اقدام منصرف شده است.",
-"به گفته این منابع، نتانیاهو مایل به اجرای مستقل این حمله بود اما خواستار پشتیبانی ایالات متحده برای دفاع از اسرائیل در برابر پاسخ تلافی‌جویانه ایران شده بود که با مخالفت طرف آمریکایی مواجه شد."
-],
-"fingerprint": "b552af7281df58b3f4ce443b3e0a80ecac044a55b06196e6d9a5c233ccbd602a"
-},
 {
 "id": "e6f0577874fe",
 "source": "Al Jazeera",
@@ -4115,6 +4086,17 @@
 "این گروه در بیانیه‌ای در روز سه‌شنبه اعلام کرد که تصمیم دولت نشان‌دهنده دشمنی با مردم خود و تمایل به کشاندن کشور به سوی پرتگاه برای رضایت اربابانش است. در پی این تحولات، حامیان حزب‌الله دست به اعتراض زده و جاده‌های بیروت را مسدود کردند."
 ],
 "fingerprint": "0648f16a3e69e120a235a2733b3273af915cc716c93b27038934760ab12b0f7a"
+},
+{
+"id": "f0bd7e5a0217",
+"source": "Middle East Eye",
+"fa_title": "تاکید بر تداوم قرارداد آفریقای جنوبی با شرکت نفتی اسرائیل",
+"paras": [
+"دولت آفریقای جنوبی با وجود انتقاد فعالان، توافق با شرکت نفت و گاز نابیتاس پترولیوم برای اکتشاف فراساحلی در نزدیکی مرز دریایی نامیبیا را تایید کرد.",
+"این شرکت صهیونیستی در سال ۲۰۲۴ مبلغی بیش از ۱۴۵ هزار دلار به بخش غیرانتفاعی تیپ گیوات ارتش اسرائیل کمک مالی کرده است.",
+"فعالان حقوق بشری هشدار داده‌اند که این تصمیم می‌تواند آفریقای جنوبی را در اتهامات مربوط به جنایات جنگی در غزه شریک سازد، در حالی که این کشور پرونده‌ای را علیه اسرائیل در دیوان بین‌المللی دادگستری مطرح کرده است."
+],
+"fingerprint": "971502ff8425b20acd98ba87799ff0f1db5a03d09d6a8f7e126aefdb6cb2a832"
 }
 ],
 "uncertain": [
@@ -4389,9 +4371,7 @@
 }
 ],
 "sent_times": [
-1796162508.7327023,
-1796162511.3028111,
-1796162513.8481455
+1796164243.7823524
 ],
 "selection_fallbacks": 0
 }
