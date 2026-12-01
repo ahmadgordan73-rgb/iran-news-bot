@@ -1,11 +1,5 @@
 {
 "seen": {
-"9caecbf42e69": 1795868142.2321706,
-"4f109e7e3a17": 1795868142.2321723,
-"487c2fefe16c": 1795868142.2321727,
-"773799227e0f": 1795868142.232173,
-"aeefd59bcb7d": 1795868142.2321744,
-"83723fd30aef": 1795868142.232175,
 "599ff1ff415c": 1795869046.5450108,
 "00dd2c6c85f9": 1795869047.4711955,
 "a8c3c4006097": 1795869047.4711971,
@@ -2965,7 +2959,21 @@
 "debd833a31a1": 1796126448.1290846,
 "acd12cb2f08c": 1796126448.1290853,
 "dd60faf78501": 1796126448.1290855,
-"8f775e0a9d7a": 1796126448.129086
+"8f775e0a9d7a": 1796126448.129086,
+"22ef796abc2e": 1796127345.9671602,
+"7459bd223508": 1796127346.8125205,
+"bf6f6c843db4": 1796127346.8125217,
+"8c5b591a5821": 1796127346.8125224,
+"effaf5853c8a": 1796127346.8125226,
+"ea29f7248fd1": 1796127346.8125231,
+"939b08481e95": 1796127346.8125234,
+"9e03c2bb1c67": 1796127346.8125238,
+"a3babd97022d": 1796127346.8125243,
+"43f74b5eac91": 1796127346.8125246,
+"ec438a1f5e7b": 1796127346.8125248,
+"43551efd9ebb": 1796127346.812525,
+"d7368f31d112": 1796127346.8125253,
+"08f1a079eee8": 1796127346.8125257
 },
 "pending": [
 {
@@ -3132,6 +3140,21 @@
 "added": 1796126448.129076,
 "rank": 2,
 "priority": "normal"
+},
+{
+"id": "ea29f7248fd1",
+"url": "https://www.haaretz.com/middle-east-news/iran/2026-12-01/ty-article/sources-trump-halted-netanyahu-plan-to-strike-iran-this-week/000001a2-315e-d763-a5aa-79fe1efb0000",
+"title": "Netanyahu backed off from striking Iran this week after failing to get U.S. support, officials say",
+"summary": "A source said Netanyahu wanted to strike Iran alone but requested U.S. defend Israel from an Iranian counterattack. The U.S. reportedly pushed back, questioning the wisdom of striking Iran before a new Israeli government is formed",
+"ts": 1796126736,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-316f-d763-a5aa-79ffb4fb0000/03/68/1f35bd4346519d296261c4c37332/342656.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796127346.8125167,
+"rank": 0,
+"priority": "urgent"
 }
 ],
 "ready": [
@@ -3292,7 +3315,7 @@
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 8,
 "gemini-3.5-flash": 3,
-"gemini-3.5-flash-lite": 12
+"gemini-3.5-flash-lite": 13
 },
 "exhausted": {},
 "models": {
