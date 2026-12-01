@@ -1,13 +1,5 @@
 {
 "seen": {
-"c441601fb93a": 1795908645.7705414,
-"e43e1aedd285": 1795908645.7705433,
-"7556ad847fcd": 1795908645.7705443,
-"d6ecc065757e": 1795908645.7705452,
-"e8ce91e8bc7b": 1795908645.770619,
-"ce4135ceb3c1": 1795908646.3885236,
-"8351fa66170a": 1795908646.3885252,
-"cc5484afd4de": 1795908646.3885257,
 "1299cfc1e4f4": 1795909546.172506,
 "8191a7916953": 1795909546.1725078,
 "5e39a2162c42": 1795909546.1725087,
@@ -3369,12 +3361,24 @@
 "e3ebb5cb5a4e": 1796166943.8030617,
 "4cfec5e63fc3": 1796166943.803062,
 "079c1302baac": 1796166943.8030624,
-"5b02610b21b5": 1796166943.8030624
+"5b02610b21b5": 1796166943.8030624,
+"224b04b8ea2a": 1796167851.2907102,
+"9942baf5299b": 1796167857.5899787,
+"471096b0f41e": 1796167857.58998,
+"493fc7811b5f": 1796167857.5899806,
+"560f75cf53a7": 1796167857.5899818,
+"808fc6f90ff0": 1796167857.589982,
+"16e9ba466347": 1796167857.5899827,
+"2aa97d4c1d6e": 1796167857.5899835,
+"b1392cca81cd": 1796167857.5899837,
+"4944fbe25df0": 1796167857.5899842,
+"d77b820be9d6": 1796167857.5899851,
+"1f0c00a35e4f": 1796167857.5899854,
+"6f455dd8ee56": 1796167857.5899856
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Netanyahu backed off from striking Iran this week after US objected, officials say",
 "Iran’s IRGC says third tanker hit a mine in Strait of Hormuz",
 "Eisenkot, Bennett parties sign agreement in major step toward forming government",
 "Israeli army evicts seven Palestinian families in Jordan Valley",
@@ -3433,11 +3437,12 @@
 "US senators expect vote soon on bid to block Saudi nuclear pact",
 "Hezbollah says Lebanese government decision on explosives case amounts to 'high treason'",
 "South Africa approved deal with Israeli oil firm that bankrolls army charity",
-"Hezbollah warns of national unrest after Lebanese Cabinet refers explosives case to top court"
+"Hezbollah warns of national unrest after Lebanese Cabinet refers explosives case to top court",
+"Trump supports Iraqi PM’s disarmament"
 ],
 "usage": {
 "day": "2026-12-01",
-"gemini-3.1-flash-lite": 20,
+"gemini-3.1-flash-lite": 22,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 68
 },
@@ -3463,20 +3468,10 @@
 },
 "last_alert": 1796152562.9635963,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "4cc1c14013ea",
-"source": "Times of Israel",
-"fa_title": "توقف طرح حمله اسرائیل به ایران پس از مخالفت واشنگتن",
-"paras": [
-"یک منبع امنیتی منطقه‌ای اعلام کرد اسرائیل در آستانه حمله به ایران قرار داشت، اما در پی مخالفت ایالات متحده از اجرای آن عقب‌نشینی کرد.",
-"منابع خبری همچنین از تلاش‌های بین‌المللی شبانه‌روزی برای جلوگیری از این حمله به دلیل نگرانی از جهش قیمت انرژی خبر داده‌اند."
-],
-"fingerprint": "6eb1f89fd73500dfe8b0d57cfca2beefe2d731d18073573535309fba63926ddf"
-},
 {
 "id": "c9cb6007200d",
 "source": "Middle East Eye",
@@ -4104,6 +4099,17 @@
 "این تصمیم کابینه که به اعتراضاتی در سراسر بیروت منجر شد، با واکنش تند حزب‌الله مواجه گشت. این گروه با صدور بیانیه‌ای دولت را به تسلیم شدن در برابر فشارهای خارجی متهم کرد و این تصمیم را ناعادلانه و ظالمانه خواند."
 ],
 "fingerprint": "e5bf3d6e9a00f0da21e7168582cf2a21ae9a658a101c520097fbb36c5aaa3446"
+},
+{
+"id": "560f75cf53a7",
+"source": "Middle East Eye",
+"fa_title": "حمایت ترامپ از طرح نخست‌وزیر عراق برای خلع سلاح گروه‌های غیردولتی",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، در پیامی در شبکه اجتماعی «تروث سوشال» حمایت خود را از تلاش‌های علی الزیدی، نخست‌وزیر عراق، برای اعمال حاکمیت دولت بر سراسر این کشور اعلام کرد.",
+"ترامپ با اشاره به برنامه‌های دولت عراق، تأکید کرد که واشنگتن از اقدامات الزیدی برای پایان دادن به فساد، مقابله با قاچاق نفت عراق و همچنین قرار دادن تمامی تسلیحات تحت کنترل انحصاری دولت حمایت می‌کند.",
+"رئیس‌جمهور آمریکا در بخش دیگری از اظهارات خود، ضمن تأکید بر لزوم ایجاد عراقی متحد و قدرتمند که تصمیمات سیاسی خود را مستقل اتخاذ کند، از تلاش‌های نخست‌وزیر عراق برای آنچه «عظمت دوباره عراق» خواند، استقبال کرد."
+],
+"fingerprint": "1b90ab8f99b2915e1f9a2ff53a14bb4d8044a03a9d29a40e362cf2158e13a924"
 }
 ],
 "uncertain": [
@@ -4378,7 +4384,7 @@
 }
 ],
 "sent_times": [
-1796166945.3341224
+1796167859.5245469
 ],
 "selection_fallbacks": 0
 }
