@@ -1,12 +1,5 @@
 {
 "seen": {
-"0e9ab4691437": 1795899646.9269161,
-"61528c2055df": 1795899646.9270644,
-"8d203d15eb11": 1795899646.927152,
-"a8b01bc4ee4c": 1795899646.9271677,
-"b68e24c507ad": 1795899647.7385504,
-"3f4d160a3ddc": 1795899647.7385519,
-"079283ee3434": 1795899647.7385523,
 "22ca7fd6a538": 1795900542.334589,
 "9f11a74f9436": 1795900542.3345902,
 "ab08ad334b6e": 1795900542.3345907,
@@ -3245,12 +3238,22 @@
 "fba35c9c9fe6": 1796157942.275874,
 "e00528371c73": 1796157942.2758746,
 "61367e79c7ed": 1796157942.275875,
-"c7def298ebf8": 1796157942.2758756
+"c7def298ebf8": 1796157942.2758756,
+"41619afcccf8": 1796158844.8471942,
+"198dd8c8b711": 1796158844.848073,
+"86c304477610": 1796158844.8481984,
+"a7d4fe711070": 1796158845.6303096,
+"d941238f950d": 1796158845.6303113,
+"266e528c35bf": 1796158845.630312,
+"797209b3e6cc": 1796158845.6303124,
+"b0bfa7ab77cd": 1796158845.6303127,
+"5938fcdb7634": 1796158845.630313,
+"b2d1545e0d72": 1796158845.6303136,
+"beea9dd61f8e": 1796158845.6303139
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israel kills two Palestinians in Khan Younis",
 "UN believes Israel may have committed crimes against humanity in Lebanon",
 "Israel draws a new line in Gaza: IDF unveils completed defensive barrier",
 "Israeli extremists set fire to churches in West Bank, drawing outrage",
@@ -3309,13 +3312,14 @@
 "Russia welcomes Meloni's openness to Ukraine peace talks",
 "UK warns Israel of further sanctions unless aid restrictions on Gaza are lifted",
 "Lebanon PM condemns Beirut protests violence",
-"Saudi Arabia and Qatar sign defense cooperation agreement"
+"Saudi Arabia and Qatar sign defense cooperation agreement",
+"Emirates Global Aluminum says operations mostly restored after Iranian attack on refinery"
 ],
 "usage": {
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 20,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 52
+"gemini-3.5-flash-lite": 54
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3343,15 +3347,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b37da20ad174",
-"source": "Middle East Eye",
-"fa_title": "شهادت ۲ فلسطینی در حمله نیروهای اسرائیلی به خان‌یونس",
-"paras": [
-"منابع پزشکی به شبکه الجزیره اعلام کردند که در پی تیراندازی نیروهای نظامی اسرائیل در شهر خان‌یونس واقع در جنوب نوار غزه، حداقل دو فلسطینی به شهادت رسیدند."
-],
-"fingerprint": "b888573fbae10576f078c9db3d95cc53e723263dbbcf9f48a8d2e08f3e56fd96"
-},
 {
 "id": "0cd1260a4f38",
 "source": "Politico Europe",
@@ -3979,6 +3974,17 @@
 "وزیر دفاع عربستان سعودی در دیدار با معاون نخست‌وزیر و وزیر مشاور در امور دفاعی قطر، ابعاد روابط نظامی و چشم‌اندازهای همکاری مشترک را بررسی کرد."
 ],
 "fingerprint": "83901b9e490d667891afcd6676f39e97db7cfac4038554061cd4c64711a6f860"
+},
+{
+"id": "a7d4fe711070",
+"source": "Middle East Eye",
+"fa_title": "بازگردانی ۷۵ درصد فعالیت پالایشگاه آلومینیا امارات پس از حمله",
+"paras": [
+"شرکت صنایع آلومینیوم امارات، بزرگ‌ترین تولیدکننده آلوم خاورمیانه، اعلام کرد که ۷۵ درصد از فعالیت‌های پالایشگاه آلومینای الطویله را پس از تعطیلی در اواخر مارس در پی یک حمله، دوباره راه‌اندازی کرده است.",
+"این حمله توسط ایران به پالایشگاه انجام شده بود که منجر به تعطیلی این تأسیسات شده بود و اکنون بخش عمده‌ای از عملیات آن از سر گرفته شده است.",
+"بر اساس اعلام خبرگزاری دولتی امارات، این شرکت انتظار دارد که ظرفیت کامل عملیاتی این تأسیسات را در سه ماه نخست سال ۲۰۲۷ میلادی به طور کامل بازیابی کند."
+],
+"fingerprint": "f2697a255e1a3abf29268627eb7daf81befcea5f9e2163161b4452d72c4db2cd"
 }
 ],
 "uncertain": [
@@ -4253,9 +4259,8 @@
 }
 ],
 "sent_times": [
-1796157944.8118412,
-1796157947.5105689,
-1796157949.965833
+1796157949.965833,
+1796158847.6257505
 ],
 "selection_fallbacks": 0
 }
