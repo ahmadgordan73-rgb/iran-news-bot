@@ -1,13 +1,5 @@
 {
 "seen": {
-"06f3769b36a5": 1795875351.6891255,
-"65b349d51de4": 1795875352.4690247,
-"2af99048773e": 1795875352.4690259,
-"ec4509759642": 1795875352.4690268,
-"ff98cc406b16": 1795875352.4690273,
-"e60e72d7bd31": 1795875352.4690275,
-"a4f7c2ca415e": 1795875352.469028,
-"2ec7b89be3ed": 1795875352.469029,
 "65775c708c12": 1795876238.8258984,
 "77a447c3dee9": 1795876239.4356616,
 "b1320ee9a6c7": 1795876239.435663,
@@ -3028,12 +3020,33 @@
 "cb6b9873ace4": 1796133645.3302264,
 "181d085c150e": 1796133645.3302271,
 "f2f092e16fa9": 1796133645.3302274,
-"20a16abdf4f4": 1796133645.3302283
+"20a16abdf4f4": 1796133645.3302283,
+"8f7d69725838": 1796134556.428531,
+"a4afd8dc2544": 1796134556.428533,
+"0c4b2f7bb8e3": 1796134556.4286444,
+"4abbf759f440": 1796134556.4291024,
+"f8e7154cccb5": 1796134556.4293017,
+"6a36530143cf": 1796134557.1183665,
+"801c97e0b7bf": 1796134557.1183672,
+"a10b9114a93a": 1796134557.1183674,
+"9f087b11d2d8": 1796134557.1183681,
+"f30e133b56e9": 1796134557.1183686,
+"b874ee51211b": 1796134557.118369,
+"67a7f4ebd71a": 1796134557.1183693,
+"cea861b0c95a": 1796134557.1183698,
+"de98b3cd5e31": 1796134557.11837,
+"232de2ca7ac8": 1796134557.1183708,
+"5e77a7539a95": 1796134557.118371,
+"c5f74777e8ce": 1796134557.1183717,
+"77fe5c0bdd81": 1796134557.1183724,
+"28648d0843c8": 1796134557.1183727,
+"05b1d6c8c258": 1796134557.118373,
+"4da2b6d29b48": 1796134557.1183739,
+"5dc304bf8018": 1796134557.118374
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israel’s Netanyahu calls for rally as unity talks break down",
 "'Concrete' security guarantees for Ukraine discussed with top NATO commander, Zelenskyy says",
 "The Return Of A Jihadist Icon: Fort Hood Shooter Nidal Hasan, Facing Execution, Renewed as a Symbol of Jihad in the West",
 "Australia upgrades Wedgetail AEW&C aircraft",
@@ -3092,15 +3105,18 @@
 "Israel pledges funds for one of three West Bank holy sites hit in settler attack",
 "Delivery of Patriot missiles to Ukraine ‘depends solely’ on Hegseth, Zelenskyy says",
 "Turkiye eyes end to F-35 spat as defense chief visits US",
-"Nvidia's Jensen Huang to face questions on Capitol Hill over national security risks"
+"Nvidia's Jensen Huang to face questions on Capitol Hill over national security risks",
+"Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot"
 ],
 "usage": {
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 8,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 22
+"gemini-3.5-flash-lite": 24
 },
-"exhausted": {},
+"exhausted": {
+"gemini-3.6-flash": true
+},
 "models": {
 "day": "2026-12-01",
 "flash": [
@@ -3121,15 +3137,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "dda48445876f",
-"source": "Arab News",
-"fa_title": "فراخوان نتانیاهو برای برگزاری تجمع پس از شکست مذاکرات وحدت",
-"paras": [
-"بنیامین نتانیاهو، نخست‌وزیر اسرائیل، در پی شکست مذاکرات برای تشکیل دولت وحدت، خواستار برگزاری تجمع شد. این تلاش‌ها برای تشکیل ائتلاف جهت جایگزینی او پس از انتخابات بی‌نتیجه اکتبر صورت گرفته بود."
-],
-"fingerprint": "1825dfc49a3c461e5cefc5eac3e28b5a8f27c031674d40b28f99750a65ed0a8a"
-},
 {
 "id": "815e0dad982a",
 "source": "Euronews",
@@ -3758,6 +3765,16 @@
 "این جلسات پس از آن برگزار می‌شود که مقام‌های آمریکایی درباره ارتباط او با زنی که مشکوک به جاسوسی برای چین است، ابراز نگرانی کرده بودند."
 ],
 "fingerprint": "881ab6f3b2f3b43ffab605246d3add70c11e0dbfa30a1f5b39364f35ea7afd10"
+},
+{
+"id": "232de2ca7ac8",
+"source": "Axios",
+"fa_title": "مکالمه تلفنی ترامپ با گادی آیزنکوت رقیب بنیامین نتانیاهو",
+"paras": [
+"دونالد ترامپ در گفت‌وگو با آکسیوس اعلام کرد که روز دوشنبه مکالمه تلفنی بسیار خوبی با گادی آیزنکوت، رهبر حزب یشار اسرائیل و از مخالفان اصلی بنیامین نتانیاهو داشته است. این نخستین تماس تلفنی میان ترامپ و آیزنکوت در حالی انجام شد که مذاکرات برای تشکیل دولت جدید در اسرائیل در جریان است.",
+"آیزنکوت اعلام کرد که در این گفتگو درباره مقابله با تهدید ایران، خلع سلاح حماس، غیرنظامی کردن غزه و گسترش توافق‌های ابراهیم تبادل نظر کرده‌اند. به گفته یک منبع اسرائیلی، این تماس با کمک جرد کوشنر سازماندهی شده و ترامپ پیش از آن با نتانیاهو نیز گفتگو کرده بود."
+],
+"fingerprint": "1e65e8ecc060deb3a4d4eb7e7554afadd100ec7b1b1ff7042c1f12689c31903a"
 }
 ],
 "uncertain": [
@@ -4009,8 +4026,7 @@
 }
 ],
 "sent_times": [
-1796133645.8422537,
-1796133648.3660147
+1796134696.0648954
 ],
 "selection_fallbacks": 0
 }
