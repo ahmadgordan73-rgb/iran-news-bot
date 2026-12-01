@@ -1,18 +1,5 @@
 {
 "seen": {
-"25f1b6a17345": 1795890650.655603,
-"e5d5938b865f": 1795890650.6558287,
-"0a9843ba32b0": 1795890650.6559315,
-"eaf15107b7c3": 1795890650.656186,
-"32a7c509798d": 1795890650.656187,
-"1e6ece936eb6": 1795890650.6561995,
-"245172ac3223": 1795890652.6498768,
-"7ef85f5e3ab4": 1795890652.6498778,
-"f25774a0b413": 1795890652.6498783,
-"80bffa93f207": 1795890652.6498785,
-"5f0b0180fb82": 1795890652.6498795,
-"4332f341f942": 1795890652.6498804,
-"cea92fbd1c12": 1795890652.6498806,
 "d517414e833f": 1795891542.4279184,
 "edd71e7fb9d8": 1795891542.4279191,
 "c71a7b5ce923": 1795891542.4279196,
@@ -3179,7 +3166,32 @@
 "1297d7499de0": 1796148947.0263195,
 "b93dc86b1182": 1796148947.02632,
 "8dabf3d44b46": 1796148947.0263202,
-"9b173f5cef19": 1796148947.026321
+"9b173f5cef19": 1796148947.026321,
+"22e7b1ff2a08": 1796149842.0655177,
+"5655aa62924e": 1796149842.0679488,
+"ca409fc696c1": 1796149852.0043738,
+"22449ba42f27": 1796149852.004375,
+"a0e76cc8fdcf": 1796149852.0043755,
+"777f8f0da66c": 1796149852.0043762,
+"d07fdcd5fa32": 1796149852.0043764,
+"a2ea456bca0a": 1796149852.0043766,
+"0936a7ead7c7": 1796149852.004377,
+"963cb63e19c7": 1796149852.0043771,
+"56cfe8c41cd7": 1796149852.0043774,
+"fc53863fec36": 1796149852.0043776,
+"8ea3ab3cb5aa": 1796149852.004378,
+"f0efe9fd8b85": 1796149852.0043783,
+"504da7e233e2": 1796149852.0043788,
+"81ae6d83af8d": 1796149852.0043795,
+"df00dd72c5dd": 1796149852.0043797,
+"f56cb015b32e": 1796149852.00438,
+"b31a8af08ebd": 1796149852.0043802,
+"703c2f1fb98a": 1796149852.0043807,
+"3f640de2003c": 1796149852.0044084,
+"45759fd013ef": 1796149852.004409,
+"2faf497d06d8": 1796149852.0044096,
+"1b647405729c": 1796149852.0044098,
+"a45f54576d83": 1796149852.0044103
 },
 "pending": [
 {
@@ -3445,22 +3457,35 @@
 "added": 1796148947.0263102,
 "rank": 5,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "f250635dd4e3",
-"url": "https://www.al-monitor.com/originals/2026/12/roads-blocked-beirut-protest-government-refers-hezbollah-explosives-case-court",
-"title": "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
-"summary": "By Ahmed al Kerdi and Laila Bassam BEIRUT, Dec 1 (Reuters) - The Lebanese government on Tuesday referred to court the case of 13 people accused of smuggling explosives for Hezbollah, prompting supporters of the Iran-backed group to block roads across Beirut in a significant escalation of political tensions.",
-"ts": 1796143634,
+"id": "22449ba42f27",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-not-looking-deal-iran",
+"title": "Trump says US ‘not looking’ for a deal with Iran",
+"summary": "Trump says US ‘not looking’ for a deal with Iran US President Donald Trump said on Tuesday that Washington is not currently seeking a deal with Tehran. He added that if a change in Iranian leadership took place, it would be “fine”, saying the current leadership “haven’t lived up to what they were supposed to do”.",
+"ts": 1796149643,
 "date_verified": true,
-"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-01T163047Z_1_LYNXMPEMB03R6_RTROPTP_3_LEBANON-SECURITY-CABINET-HEZBOLLAH.JPG?h=c9f93661&itok=MSNylUie",
-"source": "Al-Monitor",
-"country": "آمریکا",
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
 "lang": "انگلیسی",
-"added": 1796148049.6506085,
-"rank": 2,
+"added": 1796149852.0043535,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "f0efe9fd8b85",
+"url": "https://www.ynetnews.com/article/rj5yqy3jxl",
+"title": "Beirut in turmoil: Hezbollah supporters riot as Lebanon escalates explosives smuggling case",
+"summary": "Lebanon’s government referred the Hezbollah explosives smuggling case to the country’s Judicial Council despite the terrorist group’s opposition; two ministers walked out in protest as Hezbollah supporters blocked roads, burned tires and threatened further escalation",
+"ts": 1796148918,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796149852.0043588,
+"rank": 1,
 "priority": "normal",
 "update_of": "e69f00904f72",
 "previous_post": {
@@ -3471,63 +3496,150 @@
 "این تصمیم در حالی اتخاذ شد که حامیان حزب‌الله در واکنش به این اقدام، اقدام به مسدود کردن برخی جاده‌های اصلی در بیروت کردند. منابع امنیتی گزارش دادند که در جریان این اعتراضات، آتش‌سوزی‌هایی در معابر عمومی ایجاد شده است.",
 "حزب‌الله پیش‌تر مدعی شده بود که مواد منفجره کشف‌شده در ماه اکتبر، برای استفاده علیه اسرائیل در جریان درگیری‌های اخیر در جنوب لبنان در نظر گرفته شده بود. این اقدام دولت لبنان می‌تواند تنش‌های داخلی پیرامون خلع سلاح این گروه را تشدید کند."
 ]
-},
-"limited_access": false,
-"fa_title": "ارجاع پرونده قاچاق مواد منفجره حزب‌الله به شورای قضایی لبنان",
-"paras": [
-"دولت لبنان در اقدامی بی‌سابقه، پرونده ۱۳ متهم به قاچاق مواد منفجره برای حزب‌الله را به شورای قضایی ارجاع داد. این شورا مسئول رسیدگی به پرونده‌های امنیت ملی است و احکام آن غیرقابل تجدیدنظر است. در پی این تصمیم، حامیان حزب‌الله با مسدود کردن جاده‌های اصلی بیروت، از جمله مسیر فرودگاه، دست به اعتراضات گسترده زدند.",
-"حزب‌الله پیش‌تر اعلام کرده بود که این محموله مواد منفجره که در ماه اکتبر کشف شد، برای استفاده در درگیری‌ها علیه اسرائیل بوده است. این اقدام دولت، تنش‌های سیاسی میان حزب‌الله و کابینه نجیب میقاتی را به شدت افزایش داده است. دو وزیر وابسته به حزب‌الله نیز در اعتراض به این تصمیم، جلسه کابینه را ترک کردند.",
-"این تحولات در حالی رخ می‌دهد که مخالفان حزب‌الله در لبنان، پس از تضعیف این گروه در جنگ سال ۲۰۲۴، تلاش‌های خود را برای خلع سلاح آن افزایش داده‌اند. ارتش لبنان با استقرار در ورودی ضاحیه جنوبی بیروت، تلاش کرد مانع از گسترش اعتراضات شود، اما معترضان با سردادن شعار، این اقدام دولت را مشارکت در تجاوز علیه مقاومت خواندند."
-],
-"format_version": 3,
-"short_format": false
+}
 },
 {
-"id": "15670acb01b7",
-"url": "https://www.defensenews.com/industry/techwatch/2026/12/01/air-force-executes-live-fire-test-with-general-atomics-yfq-42a/",
-"title": "YFQ-42A Vengeance becomes first CCA to fire air-to-air munition from internal weapons bay",
-"summary": "The U.S. Air Force announced the completion of another successful live-fire test conducted by the service’s unmanned, semiautonomous aircraft known as its “loyal wingmen.” The YFQ-42A Vengeance Collaborative Combat Aircraft, manufactured by General Atomics , fired an air-to-air munition this month from its internal weapons bay, according to a Monday company release . During the live-fire test, completed at the Naval Air Weapons Station China Lake range in California, the YFQ-42A fired an advanced medium-range air-to-air missile, the AIM-120, at a digital target in secluded airspace over the Mojave Desert, the Air Force confirmed in a separate Monday statement . The test was completed under supervision from the Air Dominance Combined Test Force at Edwards Air Force Base, California, and the Air Combat Command’s Experimental Operations Unit. The Air Force released footage this week of General Atomics Aeronautical Systems’ YFQ-42A launching an AMRAAM from its internal weapons bay. “Each successful live fire builds momentum across the Collaborative Combat Aircraft program,” Air Force Chief of Staff Gen. Ken Wilsbach said in the announcement. “With every test, we execute, debrief and move closer toward putting cutting-edge, operational capability into the hands of our warfighters.” This development in the CCA program comes roughly four months after Anduril’s YFQ-44A Fury executed an end-to-end, beyond-line-of-sight strike against a simulated target during a live-fire test in a first for the Air Force. Like the YFQ-42A, the YFQ-44A also used an AIM-120 to open fire on a digital target. But the most recent Vengeance live-fire test differs from the Fury’s because the latter used the aircraft’s internal weapons bay, while the former used an external weapon, with the company calling the complex shot a “key development milestone” for the aircraft and broader program. “Using an internal weapons bay for munitions provides our customer with major advantages in stealth, aerodynamics, and structural protection of the aircraft,” General Atomics Aeronautical Systems President David R. Alexander said in the announcement. This month, both Vengeance and Fury are slated to participate in an Emerald Flag exercise, a multi-domain test exercise hosted at Eglin Air Force Base, Florida, the service’s release reads. The recent General Atomics live-fire is not the only development among CCAs this week. Boeing announced Tuesday that the company’s autonomous MQ-28 Ghost Bat successfully executed an air-to-ground weapon engagement, releasing a GBU-39/B Small Diameter Bomb, or SDB-I, a low-cost precision weapon. Last month, Shield’s Hivemind, the autonomy software that “runs” Collaborative Combat Aircraft flights, helped multiple CCAs fly in a “multi-ship” formation and execute beyond-visual-range counter-air tactics. Before the formation and air combat maneuvers demonstration, a F-22 Raptor completed airborne tactical command and in-flight control of a YFQ-44A, operating as an airborne “quarterback” and giving high-level directives to the Anduril-made CCA. The slew of milestones follows the Air Force’s announcement of its intention to have 500 combat-ready, semi-autonomous systems by 2032, with an overall fleet size of 1,000. For the CCA program, the service’s fiscal 2027 budget request included $996.5 million in procurement funding, $150 million in advanced procurement for the following fiscal year and $1.37 billion in continued research and development, for a total program request of $2.37 billion.",
-"ts": 1796147617,
-"date_verified": true,
-"img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/261130-F-F3227-8514.jpg",
-"source": "Defense News",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796148049.6506128,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "شلیک موفق موشک از محفظه داخلی پهپاد رزمی YFQ-42A",
-"paras": [
-"نیروی هوایی آمریکا از انجام موفقیت‌آمیز یک آزمایش شلیک زنده توسط پهپاد خودمختار «YFQ-42A Vengeance» خبر داد. در این آزمایش که در کالیفرنیا انجام شد، این پهپاد یک موشک هوا‌به‌هوای میان‌برد AIM-120 را از محفظه داخلی تسلیحات خود به سمت یک هدف دیجیتال شلیک کرد.",
-"استفاده از محفظه داخلی تسلیحات، یک گام کلیدی در توسعه این پهپادها محسوب می‌شود که مزایای قابل‌توجهی در حفظ ویژگی‌های پنهان‌کاری، آیرودینامیک و حفاظت ساختاری از مهمات فراهم می‌کند. این آزمایش تحت نظارت نیروهای عملیاتی نیروی هوایی آمریکا انجام شد.",
-"این موفقیت در حالی است که نیروی هوایی آمریکا قصد دارد تا سال ۲۰۳۲ ناوگانی متشکل از ۵۰۰ سامانه رزمی نیمه‌خودمختار و در نهایت ۱۰۰۰ پهپاد را عملیاتی کند. در بودجه سال ۲۰۲۷، بیش از ۲.۳ میلیارد دلار برای تحقیق، توسعه و تدارکات برنامه پهپادهای رزمی (CCA) درخواست شده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "ce304f525b62",
-"url": "https://www.arabnews.com/world/spain-judge-seeks-icc-review-of-maersk-over-israel-bound-military-shipments-3014790",
-"title": "Spain judge seeks ICC review of Maersk over Israel-bound military shipments",
-"summary": "A Spanish judge has requested the ICC to consider action against Maersk regarding military shipments headed to Israel, citing potential crimes against humanity.",
-"ts": 1796143442.0,
+"id": "0936a7ead7c7",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-say-576-operations-carried-out-against-houthis",
+"title": "Yemeni government forces say 576 operations carried out against Houthis",
+"summary": "Yemeni government forces say 576 operations carried out against Houthis Yemen's Saudi-backed government forces said on Tuesday that they lanuched 576 operations against the Houthis in recent hours, including 19 air strikes and 37 drone attacks. The spokesperson added that 78 Houthi fighters were “neutralised” and forces are continuing to push them back on several fronts, including in Taiz, Marib and Lahij.",
+"ts": 1796149217,
 "date_verified": true,
 "img": "",
-"source": "Arab News",
-"country": "عربستان",
+"source": "Middle East Eye",
+"country": "بریتانیا",
 "lang": "انگلیسی",
-"added": 1796144442.760665,
-"rank": 4,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "درخواست قاضی اسپانیایی برای بررسی قضایی شرکت مرسک به دلیل ارسال سلاح به اسرائیل",
-"paras": [
-"یک قاضی اسپانیایی از دیوان کیفری بین‌المللی درخواست کرده است تا اقدامات شرکت کشتیرانی مرسک را در رابطه با حمل محموله‌های نظامی به مقصد اسرائیل بررسی کند. این قاضی احتمال داده است که این فعالیت‌ها مصداق جنایت علیه بشریت باشد."
-],
-"format_version": 3,
-"short_format": true
+"added": 1796149852.0043635,
+"rank": 2,
+"priority": "normal"
 },
+{
+"id": "703c2f1fb98a",
+"url": "https://www.newarab.com/news/trump-and-rubio-face-icc-filing-over-complicity-gaza-genocide",
+"title": "Trump and Rubio face ICC filing over complicity in Gaza genocide",
+"summary": "US rights organisation Democracy in the Arab World Now (DAWN) has called on the International Criminal Court (ICC) to investigate and prosecute US President Donald Trump and Secretary of State Marco Rubio over their complicity in Israeli crimes against Palestinians in Gaza and efforts to obstruct international justice. At a press conference in The Hague on Tuesday, DAWN announced it had filed two submissions with the ICC, one concerning the Trump administration's support for Israel's crimes in Gaza and another over US sanctions against the court, which the organisation argues violate the Rome Statute. The organisation also urged European governments to resist Washington's efforts to undermine the court ahead of the sanctions coming into full effect in April. \"The ICC Prosecutor should investigate and prosecute Trump and Rubio for aiding and abetting Israel's well-documented crimes as well as obstructing justice, which are textbook criminal offences under the Rome Statute\", Omar Shakir, executive director of DAWN, said in a press release accompanying the conference. The organisation also called on the ICC to investigate US Secretary of Defence Pete Hegseth and Treasury Secretary Scott Bessent \"for their actions to facilitate arms transfers to Israel and/or to threaten or sanction the ICC.\" Sara Segneri, vice chair of the International Bar Association's War Crimes Committee and special counsel at DAWN, explained that the submission seeking the prosecution of Trump and Rubio over their support for Israel was filed under Article 15 of the Rome Statute. DAWN invoked the same article in a submission to the ICC in January 2025, calling for the prosecution of former President Joe Biden, Secretary of State Antony Blinken and Secretary of Defence Lloyd Austin over their support for Israel's devastating war on Gaza. However, DAWN's latest submission also invokes Article 25 of the Rome Statute, which Segneri said covers \"intentional contributions to crimes by a group acting with a common purpose, with knowledge of its criminal intention.\" Segneri outlined three categories of crimes in which US officials may be complicit: those underpinning the ICC arrest warrants against Israeli Prime Minister Benjamin Netanyahu and former Defence Minister Yoav Gallant; additional crimes against humanity, including deportation, forcible transfer and extermination; and genocide. In November 2024, the ICC issued arrest warrants for Netanyahu and Gallant over alleged war crimes and crimes against humanity committed in Gaza. DAWN also called on the court to investigate several other US officials, including Michael Waltz over his tenure as national security adviser, and Trump's special envoys Steve Witkoff and Jared Kushner. The second submission was filed under Article 70 of the Rome Statute, which criminalises offences against the administration of justice. These include interfering with witnesses and evidence collection, intimidating or corruptly influencing court officials in the performance of their duties, and retaliating against court officials for carrying out their work. While Trump and Rubio are the primary subjects of the submissions, DAWN also called for investigations into Bessent, former Attorney General Pam Bondi and her successor Todd Blanche. Calls on Europe to defend the court The submissions follow US sanctions against the ICC announced in October, which drew condemnation from several of Washington's allies, including the UK , Canada, Germany, France and the Netherlands, where the court is based. The 180-day grace period before the sanctions come into full effect is set to expire in April. \"We're staring down the barrel of a gun of April, in terms of these sanctions taking effect,\" Shakir told the press conference. Shakir noted that DAWN was only able to submit its filings following a US federal court injunction on 23 November that prevented the Trump administration from penalising US citizens for submitting evidence to the ICC. \"The fact that it took a lawsuit and an injunction from a federal court to even allow us to make these submissions and be here today should highlight exactly what's at stake today,\" Shakir said. Explaining the significance of the submission under Article 70, Segneri warned that Washington's efforts to shield Israel from accountability threatened the very foundations of international criminal justice. \"If powerful states can dictate which cases the court pursues, punish judges for their decisions, and silence those providing evidence, international criminal justice will exist on paper, but not in practice,\" she said. \"The true test of international justice is whether it can hold the powerful and the powerless to the same legal standards. No one should be beyond the reach of the law, and no one should be permitted to destroy the institutions charged with enforcing it,\" she added. Several other panellists echoed calls to protect the ICC, including UN Special Rapporteur on the occupied Palestinian ter",
+"ts": 1796147940.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796149852.0043647,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "ca409fc696c1",
+"url": "https://www.twz.com/air/boeings-mq-28-ghost-bat-drops-its-first-air-to-ground-weapon",
+"title": "Boeing’s MQ-28 Ghost Bat Drops Its First Air-To-Ground Weapon",
+"summary": "Boeing’s MQ-28 Ghost Bat has conducted its first air-to-ground weapons release, marking another major milestone for the collaborative combat aircraft-like drone (CCA) as it moves toward a more operationally relevant capability. The test saw the MQ-28 employ a GBU-39/B Small Diameter Bomb I (SDB I) against a ground target at the U.S. Navy’s Point Mugu test range in California. The aircraft conducted the mission autonomously, flying to a suitable weapons-release position while seeking to reduce its exposure to simulated threats. A Boeing operator at a ground control station subsequently authorized the engagement, after which the MQ-28 released its weapon and completed an autonomous landing. The MQ-28 taxis out with the SBD I mounted on an external pylon. Boeing/screencap The SDB I was mounted externally on a pylon attached below the fuselage; the same hardpoint was previously used to launch an AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM) in a test at the Woomera Range Complex (WRC) in southern Australia that was announced this time last year . The MQ-28 takes off from Point Mugu with the SBD visible on the external pylon. Boeing/screencap The latest demonstration adds an air-to-ground strike capability to the MQ-28’s growing portfolio of test achievements, following that earlier air-to-air weapons milestone. However, the date of the latest weapons test has not been disclosed. “This exercise marks another breakthrough milestone for the program, validating MQ-28’s potential to provide operational value across a broader mission set,” Boeing Defense Australia Managing Director Amy List said. “Successfully executing this air-to-ground mission affirms MQ-28’s evolution towards a flexible autonomous combat system ready to support multiple missions.” Another major milestone for the MQ-28 Ghost Bat. Our Collaborative Combat Aircraft has completed an autonomous air-to-ground weapon engagement, showing growing capability and mission flexibility. Less than a year after its air-to-air missile demo, proof MQ-28 can adapt quickly. pic.twitter.com/w2AuWi8gXJ — Boeing Australia (@BoeingAustralia) December 1, 2026 The use of the SDB I demonstrates the Ghost Bat’s ability to employ precision-guided air-to-ground munitions in addition to its developing air-to-air capability. Boeing has not disclosed further details about the engagement, including the target type or the weapon’s specific release conditions. The company-released video shows an inert GBU-39/B being loaded onto the aircraft, rather than a fully operational munition with a live warhead. The footage also confirms that the MQ-28 is one of the examples that features an infrared search and track (IRST) sensor on its nose. Technicians prepare the inert SDB I for loading on the MQ-28. Boeing/screencap The aircraft is also seen accompanied by an F/A-18E/F Super Hornet acting as a safety chase aircraft during its departure from Point Mugu. The mission also highlights the approach Boeing is taking to autonomous combat operations, with the aircraft handling much of the flight and mission execution while a human operator retains authority over the weapons release. “It’s another proof point that autonomous collaborative combat aircraft can rapidly adapt to new missions while keeping humans firmly in control,” Phantom Works Vice President and General Manager Colin Miller said. “By creating an environment where we can quickly and seamlessly integrate new payloads and mission autonomy, we ensure the MQ-28 stays ahead of changing threat environments and evolves alongside our customers’ needs.” Phantom Works is Boeing Defense, Space & Security’s advanced research, development and rapid prototyping division. The SDB I is released from the MQ-28. Boeing/screencap The air-to-ground test comes amid a busy period for the Ghost Bat program. The aircraft recently participated in Exercise Valiant Shield , becoming the first collaborative combat aircraft to take part in a multinational joint exercise. It has also completed three international flight tests at U.S. Naval Station Point Mugu, reflecting the program’s expanding involvement with American forces and test infrastructure. The Point Mugu testing is part of a broader push to demonstrate the Ghost Bat’s ability to operate from allied facilities outside Australia. The California-based facility offers direct access to an expansive offshore Pacific test range used for aircraft development, weapons testing, and uncrewed systems operations, while also providing an opportunity for Boeing to showcase the platform to potential international customers. The U.S. Navy has also expressed interest in the MQ-28 as it explores its own future CCA capabilities , although the extent of any potential involvement in the Ghost Bat program remains unclear. The latest demonstration was conducted through a collaboration involving Boeing, the Royal Australian Air Force, the U.S. Navy and industry partners. Australia has contracted for 18 MQ-28s, com",
+"ts": 1796149765,
+"date_verified": true,
+"img": "https://www.twz.com/wp-content/uploads/2026/12/MQ28-ghost-bat-release.jpg?quality=85",
+"source": "The War Zone",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796149852.004366,
+"rank": 4,
+"priority": "normal"
+},
+{
+"id": "f56cb015b32e",
+"url": "https://www.aljazeera.com/news/2026/12/1/israeli-attacks-kill-five-in-gaza-as-uk-urges-entry-of-more-aid?traffic_source=rss",
+"title": "Israeli attacks kill four in Gaza as UK urges entry of more aid",
+"summary": "UK foreign secretary urges Israel to lift aid restrictions, citing 'avoidable' humanitarian crisis in Gaza.",
+"ts": 1796148464,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796149852.004367,
+"rank": 5,
+"priority": "normal"
+},
+{
+"id": "b31a8af08ebd",
+"url": "https://www.newarab.com/news/sumud-flotilla-launches-campaing-defend-icc-us-sanctions",
+"title": "Sumud Flotilla launches campaing to defend ICC from US sanctions",
+"summary": "The Global Sumud Flotilla (GSF) , which has previously organised a succession of maritime and land convoys to Gaza, has launched a week-long campaign in The Hague, calling on European governments and International Criminal Court (ICC) member states to protect the court from sweeping US sanctions . Launched on Monday to coincide with the opening of the 25th session of the Assembly of States Parties (ASP), the ICC's management and oversight body, the campaign will run until 7 December and feature a series of peaceful protests. It will culminate in a human chain and mass protest outside the ICC building on 6 December, followed by a march through The Hague. The mobilisation comes in response to US sanctions imposed on the ICC on 9 October. The ASP session will also include elections to renew one-third of the court’s judges and appoint a new president of the Assembly. The ICC moved the 25th session of the ASP from the UN headquarters in New York to The Hague amid the US sanctions. GSF has warned that the sanctions \"threaten to dismantle the ICC brick by brick\", arguing that restrictions on critical operational infrastructure, including IT systems, insurance coverage and essential European banking services such as ABN AMRO, could undermine the court’s ability to function. The group has also warned that the sanctions could intensify pressure on the ICC to abandon investigations into Israel's genocide in Gaza and alleged US war crimes in Afghanistan. \"The United States and Israel have launched a direct attack on international law to shield Israel from accountability for its genocide in Gaza and insulate Washington from scrutiny over its past and future crimes,\" the activist group said in a statement. \"If the European Union and ICC member states crumble under US pressure, they replace international law with the law of the mightiest.\" It added: \"We demand that the EU immediately enforce the EU Blocking Statute to nullify US sanctions across Europe.\" The group also warned of the potential consequences for Palestinian rights, arguing that the ICC's work was crucial to holding individuals accountable for international crimes and reinforcing pressure on states to meet their obligations under international law. Allowing \"external sanctions to paralyze the Court would strip away vital legal leverage and deal a severe blow to global justice\", it said. The Global Sumud Flotilla, whose convoys previously attempted breaking Israel's blockade of Gaza and deliver humanitarian aid, will also organise daily vigils outside the ASP summit throughout the week. Sanctions 'undermining the very foundation' of international law The US sanctions not only target the ICC but also individuals and entities supporting or providing services to it. They are due to take effect on 7 April 2027. The court has described the measures as an \"assault ... ​on the very foundations of the international legal order\". Following the sanctions, Canadian ICC judge Kimberly Prost said her funds had been frozen in the UK, leaving her unable to use Google Maps or transfer money while visiting London. Speaking at a press briefing in The Hague last week, Prost said she believed her assets had been frozen by a bank because of what she described as corporate “overcompliance”. Prost said she had been sanctioned because of her role in a 2020 ruling authorising an ICC investigation into alleged US war crimes in Afghanistan. “If you are implementing these sanctions when you are not obligated by law to do so, you are complicit in threatening judges and the International Criminal Court,” she said. “It’s overcompliance, but they feel they’re compelled… to freeze the funds. I dispute that, but the government’s position is: it’s just a decision of private industry. I have said this to the UK authorities: ‘I don’t understand. The sovereign state of the United Kingdom can do nothing about it?’” Under the Rome Statute, the ICC's founding treaty adopted in 1998, the court has jurisdiction over genocide, crimes against humanity and war crimes committed on the territory of a member state, or by nationals of a member state, subject to the treaty's provisions. The court may also exercise jurisdiction in certain circumstances following a referral by the UN Security Council. The US is not a member of the ICC and has challenged the court's jurisdiction over nationals of non-member states. US President Donald Trump has described the ICC as a \"rogue institution\" and urged its member states to withdraw. The EU Blocking Statute, which GSF is urging European governments to invoke, is designed to protect EU operators from the effects of certain foreign sanctions and to prevent them from complying with specified extraterritorial measures. Its application to the latest US sanctions against the ICC, however, would require clarification from EU institutions. The Trump administration has also imposed sanctions on UN Special Rapporteur on the occupied Palestinian territories Francesca Albanese , wh",
+"ts": 1796148023.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796149852.0043678,
+"rank": 6,
+"priority": "normal"
+},
+{
+"id": "81ae6d83af8d",
+"url": "https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss",
+"title": "FAA chief tells US lawmakers ground stop caused by bad installation",
+"summary": "Aviation agency's head says funding is needed for upgrades that are 'an urgent national security priority'.",
+"ts": 1796148721,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796149852.0043685,
+"rank": 7,
+"priority": "normal"
+},
+{
+"id": "8ea3ab3cb5aa",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/pastors-defiant-message-after-israeli-settlers-attack-his-church?traffic_source=rss",
+"title": "Pastor’s defiant message after Israeli settlers attack his church",
+"summary": "Israeli settler group ‘Hilltop Youth’ set fire to a Palestinian church. The pastor spoke to Al Jazeera about the attack.",
+"ts": 1796148979,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796149852.0043697,
+"rank": 8,
+"priority": "normal",
+"update_of": "373c5a48c4ec",
+"previous_post": {
+"id": "373c5a48c4ec",
+"fa_title": "جزئیات تازه از حملات آتش‌سوزی شهرک‌نشینان به کلیساهای کرانه باختری",
+"paras": [
+"شهرک‌نشینان افراطی به دو کلیسای فلسطینیان در کرانه باختری حمله کرده و دیوارنویسی‌هایی با مضامین «انتقام» و «جنگ مذهبی» بر جای گذاشتند. شهردار شهرک الطیبه اعلام کرد مهاجمان با استفاده از بمب‌های بنزینی و چهار لاستیک شعله‌ور آسیب شدید به داخل کلیسای کاتولیک وارد کردند.",
+"در رویدادی دیگر در روستای عابود، کشیش کلیسای کاتولیک لاتین اعلام کرد که پس از مواجهه با سه فرد نقابدار مسلح به بمب بنزینی، مهاجمان متواری شدند اما خودروی وی در حیاط کلیسا به آتش کشیده شد. ساکنان منطقه می‌گویند طی سه سال گذشته به طور مداوم تحت آزار و حملات شهرک‌نشینان قرار داشته‌اند.",
+"واکنش‌های سیاسی گسترده‌ای به این حملات صورت گرفته است؛ بنیامین نتانیاهو و گادی آیزنکوت این اقدامات را محکوم کردند. آیزنکوت متعهد شده که بازداشت اداری مهاجمان را مجدداً برقرار کند. تشکیلات خودگردان فلسطینی و پاتریارک لاتین اورشلیم نیز این اقدامات را حملات تروریستی خواندند."
+]
+}
+},
+{
+"id": "504da7e233e2",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-01/ty-article/.premium/bennett-couldnt-count-on-his-own-party-so-he-struck-a-deal-with-eisenkot/000001a2-326d-d41a-abaf-327d8cf70000",
+"title": "Bennett struck a deal with Eisenkot, but only after losing his own party's backing",
+"summary": "Senior figures in Eisenkot's bloc estimated that at least two of Bennett's lawmakers would have backed an Eisenkot-led government against his wishes. Even after the deal, they suspect he may still try to bring Netanyahu into the coalition",
+"ts": 1796148881,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-326d-d41a-abaf-327d8e610000/04/de/35f178fc4ad3973938cfaaa9200a/343423-2.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796149852.0043716,
+"rank": 9,
+"priority": "normal",
+"update_of": "e6f0577874fe",
+"previous_post": {
+"id": "e6f0577874fe",
+"fa_title": "توافق ائتلافی حزب آیزنکوت با نفتالی بنت و یائیر لاپید",
+"paras": [
+"حزب یاشار به رهبری گادی آیزنکوت، رئیس سابق ستاد کل ارتش اسرائیل، از دست‌یابی به توافق ائتلافی با رهبران اپوزیسیون شامل نفتالی بنت و یائیر لاپید خبر داد.",
+"این توافق در پی انتخابات سراسری ماه اکتبر امضا شده و بخش اصلی آن با حزب مرکز-راست بی‌یخد به رهبری نفتالی بنت صورت گرفته است.",
+"آیزنکوت تاکنون با سه حزب سیاسی دیگر توافق‌نامه ائتلافی امضا کرده، اما هنوز به اکثریت لازم پارلمانی برای تشکیل کابینه دست نیافته است."
+]
+}
+}
+],
+"ready": [
 {
 "id": "62a35094d888",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chuck-schumer-to-return-as-senate-majority-leader-now-what?traffic_source=rss",
@@ -3553,9 +3665,6 @@
 }
 ],
 "posted_titles": [
-"The remaining 10%: Eisenkot nears coalition deal with Bennett as ultra-Orthodox draft exemption talks hit snag",
-"‘Chinese group’ likely behind Greek ministries hacking: official",
-"Houthi strike kills 60 Yemeni soldiers across Saudi border: Yemeni military sources to AFP",
 "UN says it believes Israel may have committed crimes against humanity in Lebanon",
 "Israeli settlers set fire to churches and priest's vehicle in occupied West Bank",
 "Ukraine clears new Canadian armored vehicles, local maker protests",
@@ -3612,11 +3721,14 @@
 "UK military aircraft and drone-related exports to UAE soared after start of Sudan war",
 "'If we don’t export oil, no ⁠one ​else can,' Iran's chief negotiator says",
 "Trump says US will sell F-35s to Turkey after Ankara agrees to give up Russian S-400 systems",
-"Production delays snag the US Army’s new 120mm tank shell"
+"Production delays snag the US Army’s new 120mm tank shell",
+"Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
+"Spain judge seeks ICC review of Maersk over Israel-bound military shipments",
+"YFQ-42A Vengeance becomes first CCA to fire air-to-air munition from internal weapons bay"
 ],
 "usage": {
 "day": "2026-12-01",
-"gemini-3.1-flash-lite": 16,
+"gemini-3.1-flash-lite": 17,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 43
 },
@@ -3645,38 +3757,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "7f7c63bb77b1",
-"source": "ynet",
-"fa_title": "بن‌بست در مذاکرات ائتلافی اسرائیل بر سر معافیت سربازی حریدی‌ها",
-"paras": [
-"مذاکرات گادی آیزنکوت و نفتالی بنت برای تشکیل دولت جدید با پیشرفت‌هایی همراه بوده، اما مسئله معافیت طلاب مدارس مذهبی (حریدی‌ها) از خدمت سربازی به مانع اصلی تبدیل شده است. حزب «یهودیت توراتی» اعلام کرده که بدون تضمین قانونی برای معافیت حریدی‌ها، از دولت جدید حمایت نخواهد کرد.",
-"آیزنکوت و تیم مذاکره‌کننده او تأکید دارند که با توجه به نیاز مبرم ارتش به نیروی انسانی پس از حملات هفتم اکتبر، هرگونه قانون معافیت باید با تایید دیوان عالی همراه باشد. آن‌ها به دنبال فرمولی هستند که ضمن حفظ معافیت برای طلاب تمام‌وقت، حریدی‌های غیرشاغل را به خدمت تشویق کند.",
-"در همین حال، روزنامه «یاتد نئمان» وابسته به جریان حریدی، در سرمقاله‌ای تند، حزب لیکود و صهیونیسم مذهبی را عامل فروپاشی بلوک راست‌گرا دانست. این نشریه تأکید کرد که برای جریان حریدی، حفظ مدارس مذهبی اولویت دارد و آن‌ها دیگر به وعده‌های نتانیاهو در دولت‌های پیشین اعتماد ندارند."
-],
-"fingerprint": "751b3381c1d7c639e0a19745718915afcc57c29a93bd4cb240a6aebaa7891119"
-},
-{
-"id": "de3e80a590ae",
-"source": "Arab News",
-"fa_title": "احتمال دست داشتن یک گروه چینی در حملات سایبری به وزارتخانه‌های یونان",
-"paras": [
-"یک مقام ارشد امنیت سایبری یونان اعلام کرد که حملات اخیر به فایل‌های وزارتخانه‌های امور خارجه و دادگستری این کشور احتمالاً توسط یک گروه هکری شناخته‌شده چینی صورت گرفته است.",
-"طبق اظهارات این مقام مسئول، شدت این حملات سایبری در دوره اخیر افزایش یافته و تحقیقات برای شناسایی دقیق عاملان و ابعاد این نفوذ ادامه دارد."
-],
-"fingerprint": "c42622d8d2fe0fdb7758b0c14cedc887ecb4fd71b9912f9fe07df1647dcde781"
-},
-{
-"id": "940fb2de30f6",
-"source": "Al-Monitor",
-"fa_title": "حمله موشکی انصارالله یمن به مرز عربستان با ۶۰ کشته",
-"paras": [
-"منابع نظامی یمن به خبرگزاری فرانسه اعلام کردند که انصارالله یمن در پی حمله موشکی شبانه به نظامیان یمنی مستقر در مرز عربستان سعودی، تلفات سنگینی به این نیروها وارد کرده است.",
-"در این حمله که سه موشک یک یگان نظامی را در روستای «الثویله» در جنوب عربستان هدف قرار دادند، ۶۰ نظامی کشته و بیش از ۱۵۰ تن دیگر زخمی شدند.",
-"به گفته این منابع، نظامیان هدف‌گرفته‌شده اخیراً از منطقه باب‌المندب به عدن منتقل شده و سپس تحت فرمان مستقیم عربستان به خاک این کشور اعزام شده بودند."
-],
-"fingerprint": "dc081f232563a34e1f9a835f44ab67ed43c0a046c7de9f3bab1df99fe71fe5b3"
-},
 {
 "id": "469430c016a6",
 "source": "Haaretz",
@@ -4284,6 +4364,37 @@
 "بازرس کل وزارت دفاع ضمن انتقاد از عملکرد پیمانکار (نورثروپ گرومن)، از ارتش خواسته است تا ضمن بررسی هزینه‌های اضافی ناشی از تأخیرها، امکان بازپس‌گیری وجوه پرداختی و استفاده از منابع تولیدی جایگزین را ارزیابی کند."
 ],
 "fingerprint": "f30b015c9165152ff4af1f1a8e1ae700123e34fe2455ef18b0e9a42e2ccd2833"
+},
+{
+"id": "f250635dd4e3",
+"source": "Al-Monitor",
+"fa_title": "ارجاع پرونده قاچاق مواد منفجره حزب‌الله به شورای قضایی لبنان",
+"paras": [
+"دولت لبنان در اقدامی بی‌سابقه، پرونده ۱۳ متهم به قاچاق مواد منفجره برای حزب‌الله را به شورای قضایی ارجاع داد. این شورا مسئول رسیدگی به پرونده‌های امنیت ملی است و احکام آن غیرقابل تجدیدنظر است. در پی این تصمیم، حامیان حزب‌الله با مسدود کردن جاده‌های اصلی بیروت، از جمله مسیر فرودگاه، دست به اعتراضات گسترده زدند.",
+"حزب‌الله پیش‌تر اعلام کرده بود که این محموله مواد منفجره که در ماه اکتبر کشف شد، برای استفاده در درگیری‌ها علیه اسرائیل بوده است. این اقدام دولت، تنش‌های سیاسی میان حزب‌الله و کابینه نجیب میقاتی را به شدت افزایش داده است. دو وزیر وابسته به حزب‌الله نیز در اعتراض به این تصمیم، جلسه کابینه را ترک کردند.",
+"این تحولات در حالی رخ می‌دهد که مخالفان حزب‌الله در لبنان، پس از تضعیف این گروه در جنگ سال ۲۰۲۴، تلاش‌های خود را برای خلع سلاح آن افزایش داده‌اند. ارتش لبنان با استقرار در ورودی ضاحیه جنوبی بیروت، تلاش کرد مانع از گسترش اعتراضات شود، اما معترضان با سردادن شعار، این اقدام دولت را مشارکت در تجاوز علیه مقاومت خواندند."
+],
+"fingerprint": "b9ab94d305ab8e140e308090dbfa0d8faa2f668838bf757b293084359d8f588d"
+},
+{
+"id": "ce304f525b62",
+"source": "Arab News",
+"fa_title": "درخواست قاضی اسپانیایی برای بررسی قضایی شرکت مرسک به دلیل ارسال سلاح به اسرائیل",
+"paras": [
+"یک قاضی اسپانیایی از دیوان کیفری بین‌المللی درخواست کرده است تا اقدامات شرکت کشتیرانی مرسک را در رابطه با حمل محموله‌های نظامی به مقصد اسرائیل بررسی کند. این قاضی احتمال داده است که این فعالیت‌ها مصداق جنایت علیه بشریت باشد."
+],
+"fingerprint": "103f79b0fba417c49bf8124ec0973f9a20ddfb509a8e6c13fb39230fb8d59727"
+},
+{
+"id": "15670acb01b7",
+"source": "Defense News",
+"fa_title": "شلیک موفق موشک از محفظه داخلی پهپاد رزمی YFQ-42A",
+"paras": [
+"نیروی هوایی آمریکا از انجام موفقیت‌آمیز یک آزمایش شلیک زنده توسط پهپاد خودمختار «YFQ-42A Vengeance» خبر داد. در این آزمایش که در کالیفرنیا انجام شد، این پهپاد یک موشک هوا‌به‌هوای میان‌برد AIM-120 را از محفظه داخلی تسلیحات خود به سمت یک هدف دیجیتال شلیک کرد.",
+"استفاده از محفظه داخلی تسلیحات، یک گام کلیدی در توسعه این پهپادها محسوب می‌شود که مزایای قابل‌توجهی در حفظ ویژگی‌های پنهان‌کاری، آیرودینامیک و حفاظت ساختاری از مهمات فراهم می‌کند. این آزمایش تحت نظارت نیروهای عملیاتی نیروی هوایی آمریکا انجام شد.",
+"این موفقیت در حالی است که نیروی هوایی آمریکا قصد دارد تا سال ۲۰۳۲ ناوگانی متشکل از ۵۰۰ سامانه رزمی نیمه‌خودمختار و در نهایت ۱۰۰۰ پهپاد را عملیاتی کند. در بودجه سال ۲۰۲۷، بیش از ۲.۳ میلیارد دلار برای تحقیق، توسعه و تدارکات برنامه پهپادهای رزمی (CCA) درخواست شده است."
+],
+"fingerprint": "20f3a109e2e3194ce15a2eb00f5c7f711fa9cd2a730ce82b4c926266e8a33dee"
 }
 ],
 "uncertain": [
@@ -4535,9 +4646,9 @@
 }
 ],
 "sent_times": [
-1796148058.9697862,
-1796148061.6227026,
-1796148065.1334672
+1796149852.5971045,
+1796149855.3108892,
+1796149857.8782554
 ],
 "selection_fallbacks": 0
 }
