@@ -1,14 +1,5 @@
 {
 "seen": {
-"0f58eb512444": 1795867242.2384124,
-"abcd6ee2adfd": 1795867242.2385988,
-"2de01608fb6d": 1795867243.088289,
-"ac8b36317227": 1795867243.088291,
-"d7a8cd88d188": 1795867243.0882914,
-"9ffd12e0c849": 1795867243.0882916,
-"f1e9652cac0d": 1795867243.0882924,
-"bc614e5c54bd": 1795867243.0882926,
-"008c57c56c4b": 1795867243.0882933,
 "9caecbf42e69": 1795868142.2321706,
 "4f109e7e3a17": 1795868142.2321723,
 "487c2fefe16c": 1795868142.2321727,
@@ -2954,7 +2945,27 @@
 "d07770cd1e09": 1796125543.0709372,
 "2b8cbd1c7a45": 1796125543.0709374,
 "4d5fa4864ef6": 1796125543.0709374,
-"549e9c68d751": 1796125543.0709379
+"549e9c68d751": 1796125543.0709379,
+"657396552f79": 1796126444.613797,
+"2f35c0c948fb": 1796126448.1290777,
+"02fcd3eefb03": 1796126448.129079,
+"198d1d08a202": 1796126448.1290796,
+"8904209db8f9": 1796126448.1290798,
+"22a4a6990899": 1796126448.1290803,
+"6ab6bf3b7d6f": 1796126448.1290808,
+"a37c0cb294af": 1796126448.129081,
+"548fb6ec2218": 1796126448.1290815,
+"c9cb6007200d": 1796126448.129082,
+"58988b82db86": 1796126448.1290824,
+"1ca105033621": 1796126448.1290827,
+"13a78c9ccf41": 1796126448.129083,
+"f9108823460c": 1796126448.1290832,
+"98d0dbf6296f": 1796126448.1290834,
+"89ef8d5c5bf1": 1796126448.1290836,
+"debd833a31a1": 1796126448.1290846,
+"acd12cb2f08c": 1796126448.1290853,
+"dd60faf78501": 1796126448.1290855,
+"8f775e0a9d7a": 1796126448.129086
 },
 "pending": [
 {
@@ -3066,90 +3077,64 @@
 "added": 1796116550.6135232,
 "rank": 8,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "b37da20ad174",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-two-palestinians-khan-younis",
-"title": "Israel kills two Palestinians in Khan Younis",
-"summary": "Israel kills two Palestinians in Khan Younis Medical sources told Al Jazeera that Israeli forces opened fire in the southern Gaza city of Khan Younis, killing at least at least two Palestinians.",
-"ts": 1796125149,
+"id": "c9cb6007200d",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-irgc-says-third-tanker-hit-mine-strait-hormuz",
+"title": "Iran’s IRGC says third tanker hit a mine in Strait of Hormuz",
+"summary": "Iran’s IRGC says third tanker hit a mine in Strait of Hormuz Iran’s Islamic Revolutionary Guard Corps (IRGC) navy says an explosion struck a third tanker “after hitting a naval mine in the waters north of Musandam and in the southern part of the Strait of Hormuz”, according to the Fars News Agency. Fars quoted the IRGC as saying: “The waters of the Strait of Hormuz once again became the scene of the consequences of passing through unauthorised routes – a waterway whose dangers cannot be ignored by passing secretly and ignoring maritime warnings.” The IRGC navy had previously reported that two tankers struck mines off Oman. It said the ships took an “unauthorised route” while “relying on support and air cover of the aggressor US military”.",
+"ts": 1796125714,
 "date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/Vessels%20in%20the%20Strait%20of%20Hormuz%20near%20the%20beach%20of%20Bandar%20Abbas%20iran%2030%20nov%202026%20reuters.jpg",
+"img": "",
 "source": "Middle East Eye",
 "country": "بریتانیا",
 "lang": "انگلیسی",
-"added": 1796125543.0709176,
+"added": 1796126448.129067,
 "rank": 0,
 "priority": "normal",
-"limited_access": true,
-"fa_title": "شهادت ۲ فلسطینی در حمله نیروهای اسرائیلی به خان‌یونس",
-"paras": [
-"منابع پزشکی به شبکه الجزیره اعلام کردند که در پی تیراندازی نیروهای نظامی اسرائیل در شهر خان‌یونس واقع در جنوب نوار غزه، حداقل دو فلسطینی به شهادت رسیدند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "0a8891eb301d",
-"url": "https://www.ynetnews.com/article/syyjkm31xg",
-"title": "Israel draws a new line in Gaza: IDF unveils completed defensive barrier",
-"summary": "Gaza Division completes construction of a defensive barrier consisting of a trench and an earthen embankment; Israeli aircraft struck Khan Younis overnight after troops operating near the Yellow Line came under fire",
-"ts": 1796123000,
-"date_verified": true,
-"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/rkWwa12y7e/rkWwa12y7e_2_0_2047_1152_0_large.jpg",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796123745.3152409,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1,
-"fa_title": "تکمیل ساخت موانع دفاعی ارتش اسرائیل در طول «خط زرد» نوار غزه",
-"paras": [
-"ارتش اسرائیل اعلام کرد که ساخت موانع دفاعی جدیدی در طول «خط زرد» در جنوب نوار غزه را به پایان رسانده است. این خط تعیین‌کننده مرزهای تحت کنترل اسرائیل بر اساس توافق آتش‌بس است و ساخت‌وسازهای آن شامل خاکریز و کانال‌های حفرشده توسط یگان مهندسی لشکر ۱۴۳ غزه می‌باشد.",
-"نیروهای اسرائیلی در طول این خط موانع، حفاری‌های آزمایشی را به منظور شناسایی و کشف تونل‌های زیرزمینی انجام داده‌اند. ارتش اعلام کرده است که عملیات مهندسی جهت تخریب زیرساخت‌های حماس و تونل‌های فعال در منطقه خط زرد و همچنین در شمال غزه همچنان ادامه دارد.",
-"علاوه بر این، ارتش اسرائیل گزارش داد که نیروهایش در نزدیکی این خط هدف تیراندازی قرار گرفتند که تلفاتی نداشت، اما در پاسخ به آنچه «نقض توافق آتش‌بس» خوانده شده، حملاتی را در منطقه خان‌یونس برای برطرف کردن تهدیدات فوری انجام داده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "0cd1260a4f38",
-"url": "https://www.politico.eu/article/un-finds-likely-israel-war-crimes-against-humanity-lebanon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-"title": "UN believes Israel may have committed crimes against humanity in Lebanon",
-"summary": "The United Nations human rights office said Tuesday there are “reasonable grounds to believe” Israel committed crimes against humanity in Lebanon this year — and that some of its conduct amounted to war crimes. In a report covering March 2 to June 15, the Office of the High Commissioner for Human Rights found that Israeli forces systematically destroyed villages in southern Lebanon and deliberately killed identifiable journalists and paramedics — “amounting to war crimes directed against medical units, transport and personnel.” Israeli attacks killed at least 3,798 people in Lebanon during that period, according to Lebanese hospital data , which does not distinguish between civilians and fighters. The report said that the forcible displacement of civilians, unlawful killings, and the persecution of the Shia population in Lebanon were “part of a widespread and systematic attack.” In addition, the commission concluded that Lebanese militant group and political party Hezbollah had committed war crimes by firing hundreds of rockets specifically targeting civilian areas in northern Israel, and that its fighters operated from villages and built tunnels beneath them, which constituted a violation of international law. “The people of Lebanon — and in northern Israel — have suffered unbearably,” U.N. human rights chief Volker Türk said in a statement . Israel’s ambassador to the U.N. in Geneva, Jonathan Peled, called the report “nothing more than an Ode to Hezbollah,” and accused the OHCHR of trying “to sabotage U.S.-led negotiations between Israel and Lebanon.” Israel has said its strikes targeted Hezbollah and that its evacuation orders were meant to protect civilians.",
-"ts": 1796125032,
-"date_verified": true,
-"img": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/01/GettyImages-2286323106-scaled.jpg",
-"source": "Politico Europe",
-"country": "بلژیک",
-"lang": "انگلیسی",
-"added": 1796125543.0709221,
-"rank": 1,
-"priority": "normal",
-"update_of": "6ec23e3e06cc",
+"update_of": "0f83c431e804",
 "previous_post": {
-"id": "6ec23e3e06cc",
-"fa_title": "سازمان ملل: اسرائیل احتمالاً در لبنان مرتکب جنایت علیه بشریت شده است",
+"id": "0f83c431e804",
+"fa_title": "نیروی دریایی سپاه: دو نفتکش در نزدیکی تنگه هرمز با مین دریایی برخورد کردند",
 "paras": [
-"دفتر حقوق بشر سازمان ملل متحد اعلام کرد که دلایل منطقی وجود دارد که نشان می‌دهد اسرائیل در جریان جنگ در لبنان مرتکب جنایات جنگی و جنایت علیه بشریت شده است.",
-"یافته‌های این گزارش جدید همچنین به حملات هدفمند و بی‌دلیل گروه حزب‌الله در شمال اسرائیل اشاره می‌کند.",
-"این گزارش اگرچه الزام‌آور قانونی ندارد، اما می‌تواند توسط دادستان‌های بین‌المللی در تحقیقات یا محاکمات جاری و آتی مورد بررسی قرار گیرد."
+"نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد که دو نفتکش متخلف در نزدیکی سواحل مسندم عمان و شمال بندر خصب، با مین‌های دریایی برخورد کرده‌اند که منجر به انفجارهای شدید شده است.",
+"بنا بر بیانیه سپاه، این نفتکش‌ها با تکیه بر پشتیبانی و پوشش هوایی ارتش ایالات متحده قصد داشتند به صورت مخفیانه و از مسیرهای غیرمجاز جنوبی از تنگه هرمز عبور کنند که در حین این تردد با مین‌های دریایی مواجه شدند.",
+"سپاه پاسداران ضمن هشدار مجدد نسبت به تردد در این آبراه، تأکید کرد شناورهایی که با اعتماد به وعده‌های مقامات آمریکایی، مسیرهای غیرمجاز و جعلی مورد نظر آمریکا و رژیم صهیونیستی در جنوب تنگه هرمز را انتخاب کنند، خود را در معرض خطر جدی برخورد با مین‌های دریایی قرار می‌دهند."
 ]
+}
 },
-"limited_access": false,
-"fa_title": "گزارش جدید سازمان ملل از تخریب سیستماتیک روستاها و کشف جرایم اسرائیل در لبنان",
-"paras": [
-"دفتر حقوق بشر سازمان ملل متحد اعلام کرد دلایل معقولی وجود دارد که نشان می‌دهد اسرائیل در سال جاری در لبنان مرتکب جنایات علیه بشریت شده و برخی رفتارهای آن مصداق جنایت جنگی است.",
-"گزارش جدید این سازمان که بازه زمانی ۲ مارس تا ۱۵ ژوئن را پوشش می‌دهد نشان می‌دهد نیروهای اسرائیلی به طور سیستماتیک روستاهای جنوب لبنان را تخریب کرده و به صورت عمدی خبرنگاران و امدادگران شناسایی‌شده را به شهادت رسانده‌اند.",
-"بر اساس داده‌های بیمارستانی لبنان، در این بازه زمانی دست‌کم ۳,۷۹۸ نفر در اثر حملات اسرائیل در لبنان کشته شده‌اند."
+{
+"id": "22a4a6990899",
+"url": "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/",
+"title": "Nvidia Shares Jump 4% After Report Says Trump Is Weighing Government Stake In Chipmaker",
+"summary": "The report comes hours before Nvidia CEO Jensen Huang is set to face questioning from House lawmakers over his alleged affair with a suspected Chinese spy.",
+"ts": 1796126095,
+"date_verified": true,
+"img": "https://imageio.forbes.com/specials-images/imageserve/6b03d5bc2787099491db2e18/0x0.jpg?width=960&precrop=4364%2C2453%2Cx0%2Cy118",
+"source": "Forbes",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796126448.1290739,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "02fcd3eefb03",
+"url": "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/",
+"title": "Delivery of Patriot missiles to Ukraine ‘depends solely’ on Hegseth, Zelenskyy says",
+"summary": "KYIV, Ukraine — Ukraine’s push to secure more air defense interceptors from its partners has produced results that are “not enough,” President Volodymyr Zelenskyy said Monday, nearly a week after reports that U.S. Defense Secretary Pete Hegseth had not yet approved the transfer of dozens of Patriot missiles already paid for by Kyiv’s allies. Zelenskyy said in late October that Ukraine had been waiting nearly a month for Hegseth to sign off on the delivery of missiles for its Patriot and NASAMS systems. Last week, the Financial Times first reported that roughly 60 already-allocated Patriot interceptors due for Ukraine were still awaiting Hegseth’s signature for shipment. “It depends solely on him,” Zelenskyy said in response, during a trip to the Zakarpattia borderlands for the first visit to Ukraine by Hungarian Prime Minister Péter Magyar since he took office. At the same briefing, Zelenskyy said he would not “lie about 60” but confirmed a single agreement for 48 missiles. “Unfortunately, Hegseth has not signed it yet,” he said . The Pentagon has so far denied any change in course, telling the newspaper there has been “no change” in its policy on support for Ukraine, and declined to comment further. Ukrainian officials consider the Patriot their most reliable defense against ballistic missiles, but the U.S.-Israeli war with Iran has drained an estimated two-thirds of America’s prewar PAC-3 interceptor stock as Russia fires larger and more frequent missile and drone barrages at Ukrainian cities and energy infrastructure. “The intensity of strikes with ballistic and cruise missiles is increasing,” Defense Minister Yevhenii Khmara told NATO representatives in Berlin on Nov. 23. He asked partners to provide 300 interceptors from their own stockpiles now, and take newer missiles from Kyiv’s Patriot contracts later, to meet Ukraine’s current dire need. Washington had already agreed to supply the interceptors, a mix of PAC-3s and older PAC-2s paid for by Kyiv’s allies, some of them held in European arsenals, the newspaper reported, citing people familiar with the matter. Because the missiles are U.S.-made, they cannot move without Washington’s approval to export or re-export them. The PAC-3s were scheduled in four monthly batches of eight, 10, 10 and 12 missiles from September through December, but none had been approved for transfer as of Nov. 24, the Financial Times reported, citing two Ukrainian officials and a third person familiar with the matter. Roughly 20 older PAC-2s allocated to Ukraine are also awaiting approval, one Ukrainian official told the newspaper. Other avenues requiring American support have also hit hurdles in recent months. Kyiv has signed contracts for roughly 1,000 Patriot missiles , but most will not ship for years, and a license for Ukraine to build its own Patriot missiles, which U.S. President Donald Trump pledged in July, has also slowed in talks with Lockheed Martin and Raytheon . Zelenskyy has raised the delays repeatedly over the past week, saying on Nov. 22 that “it is very important that America allows the transfer of missiles to the ‘Patriots’, which are already paid for by partners under the PURL,” the NATO-coordinated program through which allies buy American weapons for Kyiv and which he called Ukraine’s “main source of anti-ballistic missiles.” The next day, he said the delay in U.S. deliveries of PAC-2 and PAC-3 interceptors had to be overcome, and on Nov. 24 he told Bloomberg that “the American side does not sign the supply of anti-ballistic missiles.” In response, the Pentagon said it “has pursued multiple parallel lines of effort to accelerate transatlantic industrial co-operation on the Patriot air and missile defence system with European partners and Ukraine,” according to Reuters . Zelenskyy said on Sunday that some partners have fulfilled their air defense agreements, while others have yet to deliver.",
+"ts": 1796126400,
+"date_verified": true,
+"img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/2026-11-06T110108Z_816645926_RC2W89AZ3AZT_RTRMADP_3_USA-ELECTION-CONGRESS-UKRAINE.jpg",
+"source": "Defense News",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796126448.129076,
+"rank": 2,
+"priority": "normal"
+}
 ],
-"format_version": 3,
-"short_format": false
-},
+"ready": [
 {
 "id": "373c5a48c4ec",
 "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
@@ -3242,9 +3227,6 @@
 }
 ],
 "posted_titles": [
-"Trump Has Written Netanyahu Off. Bennett Is Buying Him Time",
-"UTJ said to seek nixing of 100,000 Haredi draft dodgers’ criminal status in coalition talks",
-"From drones to helium balloons: Israel’s escalating cat-and-mouse battle with cross-border weapons smugglers",
 "U.S. Air Force Uses Drone To Fire Supersonic Missile At Digital Target",
 "Gaza parents take desperate steps to save diabetic children",
 "US judge pauses scheduled firing-squad execution of Fort Hood shooter",
@@ -3301,13 +3283,16 @@
 "U.S. Army orders more M88A2 Hercules after scrapping M88A3 upgrade",
 "UN slams likely Israeli 'war crimes' in Lebanon",
 "'Noise, smells and bleeding casualties': how the Iran war is reshaping the IDF's search and rescue forces",
-"China \"eroding\" U.S. military subsea advantage"
+"China \"eroding\" U.S. military subsea advantage",
+"Israel kills two Palestinians in Khan Younis",
+"UN believes Israel may have committed crimes against humanity in Lebanon",
+"Israel draws a new line in Gaza: IDF unveils completed defensive barrier"
 ],
 "usage": {
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 8,
 "gemini-3.5-flash": 3,
-"gemini-3.5-flash-lite": 11
+"gemini-3.5-flash-lite": 12
 },
 "exhausted": {},
 "models": {
@@ -3330,37 +3315,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "048e181ae083",
-"source": "Haaretz",
-"fa_title": "ترامپ: نتانیاهو باید تکلیف دولت خود را مشخص کند",
-"paras": [
-"دونالد ترامپ در اظهاراتی صریح خطاب به بنیامین نتانیاهو اعلام کرد که پیش از هرگونه تصمیم‌گیری برای اقدام نظامی علیه ایران، باید وضعیت دولت خود را تعیین تکلیف کند. این موضع‌گیری در حالی مطرح می‌شود که نتانیاهو همچنان در تلاش است تا با تحریک ایران، شرایط را به سمت یک رویارویی نظامی سوق دهد.",
-"این اظهارات ترامپ عملاً تلاش‌های نتانیاهو برای جلب حمایت واشنگتن جهت عملیات علیه تهران را با چالش جدی مواجه کرده و نشان‌دهنده فاصله گرفتن رئیس‌جمهور آمریکا از نخست‌وزیر اسرائیل در این مقطع زمانی است."
-],
-"fingerprint": "8cb24e3712e54acbc8c1eb9f12de46de7729459a59401495612077fc903f1dc7"
-},
-{
-"id": "c3a136d067dd",
-"source": "Times of Israel",
-"fa_title": "تلاش حزب یهودیت توراتی برای لغو وضعیت کیفری ۱۰۰ هزار سرباز گریز حریدی",
-"paras": [
-"در جریان مذاکرات ائتلافی، حزب یهودیت توراتی (UTJ) خواستار لغو وضعیت کیفری برای ۱۰۰ هزار نفر از یهودیان حریدی شده است که از خدمت سربازی امتناع کرده‌اند. این درخواست به عنوان یکی از چالش‌های اصلی در مسیر تشکیل دولت مطرح شده است.",
-"در حالی که گادی آیزنکوت بر لزوم دستیابی به یک مصالحه در خصوص قانون سربازی تأکید دارد، گزارش‌های متناقضی درباره آمادگی احزاب حریدی برای همراهی با دولت منتشر شده است. موانع حقوقی همچنان یکی از سدهای اصلی در برابر توافق نهایی بر سر این قانون جنجالی محسوب می‌شود."
-],
-"fingerprint": "4d7f3224714e38291e16cddc555d3acd99019f5f473c891e12181b9924282da6"
-},
-{
-"id": "e8475ff1d6a9",
-"source": "ynet",
-"fa_title": "چالش جدید ارتش اسرائیل در مقابله با قاچاق سلاح با بالون‌های هلیومی",
-"paras": [
-"ارتش اسرائیل با تغییر روش شبکه‌های قاچاق از پهپاد به بالون‌های هلیومی برای انتقال سلاح و مواد مخدر مواجه شده است. این تغییر تاکتیک پس از آن صورت گرفت که نیروهای امنیتی اسرائیل موفق شدند با ارتقای سامانه‌های رهگیری، آمار قاچاق پهپادی را به میزان قابل توجهی کاهش دهند. فرود تصادفی یک بالون حامل محموله قاچاق در پایگاه هوایی رامون، زنگ خطر را برای نهادهای دفاعی این رژیم به صدا درآورده است.",
-"اران دورون، رئیس شورای منطقه‌ای رامات نگو، این وضعیت را بازی موش و گربه توصیف کرد و تأکید داشت که روش‌های ساده و کم‌هزینه قاچاق، مقابله با آن را دشوار کرده است. به گفته او، ارتش باید به جای تمرکز صرف بر ابزارهای انتقال، به دنبال شناسایی خریداران و ریشه‌کن کردن شبکه‌های سازمان‌یافته‌ای باشد که از جوامع محلی برای انتقال تجهیزات نظامی و مواد مخدر بهره می‌برند.",
-"در همین راستا، ارتش اسرائیل از خنثی‌سازی یک عملیات قاچاق سلاح با استفاده از بالون در نزدیکی دریای مرده خبر داد که منجر به کشف چندین قبضه سلاح گرم و مهمات شد. با توجه به پیچیدگی روزافزون این شبکه‌ها و استفاده از تجهیزات نظارتی، ارتش اسرائیل اخیراً یک تیم ویژه برای مقابله با قاچاق بالونی تشکیل داده و نیروهای بیشتری را در امتداد مرز ۴۷۵ کیلومتری با اردن مستقر کرده است."
-],
-"fingerprint": "702e214f1aaa3cd3aa5da512571f58e3cf30034d62ea64d9ea9738efe72a085b"
-},
 {
 "id": "916c8b583a01",
 "source": "Forbes",
@@ -3970,6 +3924,37 @@
 "این گزارش تاکید می‌کند که پیشرفت چین در حوزه زیرسطحی و افزایش گشت‌زنی زیردریایی‌های آن در اقیانوس هند، محاسبات امنیتی آمریکا و متحدان منطقه‌ای‌اش را در حوزه هند-آرام با چالش‌های جدی مواجه می‌کند."
 ],
 "fingerprint": "6b0de00291a4e9609ffc73c946d581e4e94cfe661305d7d84de7f2e68369c1fa"
+},
+{
+"id": "b37da20ad174",
+"source": "Middle East Eye",
+"fa_title": "شهادت ۲ فلسطینی در حمله نیروهای اسرائیلی به خان‌یونس",
+"paras": [
+"منابع پزشکی به شبکه الجزیره اعلام کردند که در پی تیراندازی نیروهای نظامی اسرائیل در شهر خان‌یونس واقع در جنوب نوار غزه، حداقل دو فلسطینی به شهادت رسیدند."
+],
+"fingerprint": "b888573fbae10576f078c9db3d95cc53e723263dbbcf9f48a8d2e08f3e56fd96"
+},
+{
+"id": "0cd1260a4f38",
+"source": "Politico Europe",
+"fa_title": "گزارش جدید سازمان ملل از تخریب سیستماتیک روستاها و کشف جرایم اسرائیل در لبنان",
+"paras": [
+"دفتر حقوق بشر سازمان ملل متحد اعلام کرد دلایل معقولی وجود دارد که نشان می‌دهد اسرائیل در سال جاری در لبنان مرتکب جنایات علیه بشریت شده و برخی رفتارهای آن مصداق جنایت جنگی است.",
+"گزارش جدید این سازمان که بازه زمانی ۲ مارس تا ۱۵ ژوئن را پوشش می‌دهد نشان می‌دهد نیروهای اسرائیلی به طور سیستماتیک روستاهای جنوب لبنان را تخریب کرده و به صورت عمدی خبرنگاران و امدادگران شناسایی‌شده را به شهادت رسانده‌اند.",
+"بر اساس داده‌های بیمارستانی لبنان، در این بازه زمانی دست‌کم ۳,۷۹۸ نفر در اثر حملات اسرائیل در لبنان کشته شده‌اند."
+],
+"fingerprint": "6cc276054f0f7baa34d52ec442410e3568e9b7e4ef9170f6dcd515b12bbeebc3"
+},
+{
+"id": "0a8891eb301d",
+"source": "ynet",
+"fa_title": "تکمیل ساخت موانع دفاعی ارتش اسرائیل در طول «خط زرد» نوار غزه",
+"paras": [
+"ارتش اسرائیل اعلام کرد که ساخت موانع دفاعی جدیدی در طول «خط زرد» در جنوب نوار غزه را به پایان رسانده است. این خط تعیین‌کننده مرزهای تحت کنترل اسرائیل بر اساس توافق آتش‌بس است و ساخت‌وسازهای آن شامل خاکریز و کانال‌های حفرشده توسط یگان مهندسی لشکر ۱۴۳ غزه می‌باشد.",
+"نیروهای اسرائیلی در طول این خط موانع، حفاری‌های آزمایشی را به منظور شناسایی و کشف تونل‌های زیرزمینی انجام داده‌اند. ارتش اعلام کرده است که عملیات مهندسی جهت تخریب زیرساخت‌های حماس و تونل‌های فعال در منطقه خط زرد و همچنین در شمال غزه همچنان ادامه دارد.",
+"علاوه بر این، ارتش اسرائیل گزارش داد که نیروهایش در نزدیکی این خط هدف تیراندازی قرار گرفتند که تلفاتی نداشت، اما در پاسخ به آنچه «نقض توافق آتش‌بس» خوانده شده، حملاتی را در منطقه خان‌یونس برای برطرف کردن تهدیدات فوری انجام داده است."
+],
+"fingerprint": "893179116159883f0ee840b77be5fcab9a9011fe7870214ac8a61a58046c3309"
 }
 ],
 "uncertain": [
@@ -4221,9 +4206,9 @@
 }
 ],
 "sent_times": [
-1796124658.2206628,
-1796124660.7377105,
-1796124663.2585666
+1796126448.5935419,
+1796126450.9943664,
+1796126453.3990676
 ],
 "selection_fallbacks": 0
 }
