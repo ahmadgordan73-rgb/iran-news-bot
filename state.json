@@ -1,12 +1,5 @@
 {
 "seen": {
-"a7f2955702ab": 1795885240.8870287,
-"e01afb440bcc": 1795885240.8870876,
-"8e8489876268": 1795885240.8870885,
-"81ae964b0462": 1795885241.489244,
-"dd797ad832d9": 1795885241.489245,
-"993c82de58c2": 1795885241.4892454,
-"d8f50147c717": 1795885241.4892457,
 "7f7ec8b70767": 1795886140.7976322,
 "6e94994d7369": 1795886140.797633,
 "ec925d3bae71": 1795886140.7976341,
@@ -3124,14 +3117,78 @@
 "d1b290713efb": 1796143555.3496244,
 "39e7cd909eb3": 1796143555.3496249,
 "e9c6094a56d2": 1796143555.349625,
-"f9f924bde64e": 1796143555.3496256
+"f9f924bde64e": 1796143555.3496256,
+"916d93e81600": 1796144441.4918585,
+"4ca796e8c4ad": 1796144441.4918838,
+"fe769cd69688": 1796144441.492618,
+"53d5c22daca0": 1796144442.7606664,
+"6cb65d420912": 1796144442.7606668,
+"55a38ab68de4": 1796144442.760667,
+"4542182a5ad7": 1796144442.7606673,
+"7986ae4fd27b": 1796144442.7606683,
+"55f9e78e38ea": 1796144442.7606685,
+"53e66be764b7": 1796144442.7606688,
+"8ea4db7ef168": 1796144442.760669,
+"9e327dedbfe0": 1796144442.7606692,
+"651d8bc098f1": 1796144442.7606695,
+"05d658e38987": 1796144442.7606697,
+"eff92316437f": 1796144442.7606702,
+"2426d2f1c8c9": 1796144442.7606704,
+"7fb048552c0c": 1796144442.7606711,
+"5a14a88758a8": 1796144442.760672,
+"1286d38244c7": 1796144442.760672,
+"e69f00904f72": 1796144442.7606728,
+"f250abffed59": 1796144442.7606728,
+"8adf3dc5de19": 1796144442.7606735,
+"ce304f525b62": 1796144442.7606742,
+"153860dbc4c1": 1796144442.7606747,
+"5242722524cf": 1796144442.7606754,
+"9b27fdf9cde4": 1796144442.7606757
 },
-"pending": [],
-"ready": [],
+"pending": [
+{
+"id": "e69f00904f72",
+"url": "https://www.al-monitor.com/originals/2026/12/lebanese-government-refers-explosives-smuggling-case-judicial-council-state-news",
+"title": "Lebanese government refers explosives smuggling case to judicial council, state news agency says",
+"summary": "Dec 1 (Reuters) - The Lebanese government on Tuesday referred to court the case of 13 people accused of smuggling explosives for Hezbollah, the Lebanese state news agency reported, an unprecedented move likely to deepen tensions as authorities seek its disarmament. The referral came as supporters of the Iran-backed group blocked main roads in the capital Beirut on Tuesday evening, security sources said. Hezbollah's al-Manar TV broadcast footage of a fire lit in one road and a bus blocking another.",
+"ts": 1796143634,
+"date_verified": true,
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-01T163640Z_2_LYNXMPEMB03R9_RTROPTP_3_LEBANON-SECURITY-CABINET-HEZBOLLAH.JPG?h=c9f93661&itok=kgn2L360",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796144442.7606642,
+"rank": 3,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+}
+],
+"ready": [
+{
+"id": "ce304f525b62",
+"url": "https://www.arabnews.com/world/spain-judge-seeks-icc-review-of-maersk-over-israel-bound-military-shipments-3014790",
+"title": "Spain judge seeks ICC review of Maersk over Israel-bound military shipments",
+"summary": "A Spanish judge has requested the ICC to consider action against Maersk regarding military shipments headed to Israel, citing potential crimes against humanity.",
+"ts": 1796143442.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796144442.760665,
+"rank": 4,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "درخواست قاضی اسپانیایی برای بررسی قضایی شرکت مرسک به دلیل ارسال سلاح به اسرائیل",
+"paras": [
+"یک قاضی اسپانیایی از دیوان کیفری بین‌المللی درخواست کرده است تا اقدامات شرکت کشتیرانی مرسک را در رابطه با حمل محموله‌های نظامی به مقصد اسرائیل بررسی کند. این قاضی احتمال داده است که این فعالیت‌ها مصداق جنایت علیه بشریت باشد."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"Nvidia's Huang faces national security questions from Congress over alleged China spy",
-"Oil gains over $1 as Mideast disruptions counter supply glut concern",
-"Zelensky warns of possible Russian missile attacks on Tuesday",
 "Trump 'committed' to Gaza peace plan after Board of Peace talks",
 "AUKUS: Australian Maintainers Complete First Virginia-class Submarine Maintenance",
 "Moment \"closed\" sign goes up as Estonia shuts border with Russia",
@@ -3188,13 +3245,16 @@
 "Wales to withhold public funding from firms sending arms to Israel",
 "’We are more powerful than you,’ NATO chief tells Russia",
 "Germany charges 2 over alleged Russian plot to kill drone supplier to Ukraine",
-"DoD Creates Innovation Cell Focused On Long-Range Kill Chain Solutions"
+"DoD Creates Innovation Cell Focused On Long-Range Kill Chain Solutions",
+"UN chief calls US attack on Iran 'miscalculation,' sees deal possible",
+"Oil prices surge after IRGC says three tankers hit mines in Hormuz",
+"UN chief says he hopes for peace talks with new Israeli government"
 ],
 "usage": {
 "day": "2026-12-01",
-"gemini-3.1-flash-lite": 8,
+"gemini-3.1-flash-lite": 9,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 42
+"gemini-3.5-flash-lite": 43
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3217,41 +3277,10 @@
 },
 "last_alert": 1795792603.851685,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "280ddbd911ef",
-"source": "BBC News",
-"fa_title": "احضار مدیرعامل انویدیا به کنگره برای پاسخگویی درباره مسائل امنیتی",
-"paras": [
-"جنسن هوانگ، مدیرعامل شرکت انویدیا، برای پاسخگویی به سوالات نمایندگان کنگره درباره ارتباط با یک جاسوس احتمالی چین و احتمال به خطر افتادن امنیت ملی آمریکا، به ساختمان کنگره می‌رود. این جلسه پشت درهای بسته برگزار خواهد شد و بر چگونگی دسترسی چین به تراشه‌های پیشرفته این شرکت تمرکز دارد.",
-"این رسوایی به چالشی سیاسی برای دونالد ترامپ تبدیل شده است که شخصاً از بازگشت هوانگ به مدیریت انویدیا حمایت کرده بود. نمایندگان کنگره، از هر دو حزب دموکرات و جمهوری‌خواه، قصد دارند درباره احتمال قاچاق گسترده محصولات انویدیا به چین و استفاده از آن‌ها در صنایع نظامی این کشور تحقیق کنند.",
-"در حالی که ترامپ با دفاع از هوانگ، او را یک نابغه توصیف کرده، قانون‌گذاران بر این باورند که تحقیقات داخلی انویدیا تهدیدات امنیتی موجود را برطرف نمی‌کند. این جلسات استماع می‌تواند به بستری برای حمله مخالفان سیاسی به سیاست‌های دولت ترامپ در زمینه کنترل صادرات فناوری‌های حساس تبدیل شود."
-],
-"fingerprint": "37db9d0a3a33be3af7ea63dc49b85bfeb3d3a274d5c949fa1b84171efb3b2fca"
-},
-{
-"id": "8b2e85c6f916",
-"source": "Arab News",
-"fa_title": "افزایش قیمت نفت در پی ناامنی‌های تنگه هرمز",
-"paras": [
-"قیمت جهانی نفت در پی حملات به کشتی‌رانی در تنگه هرمز و گزارش‌ها از برخورد دو نفتکش با مین‌های دریایی، با رشدی بیش از یک دلار همراه شد. این افزایش قیمت در حالی رخ می‌دهد که نگرانی‌ها از کمبود عرضه به دلیل تداوم تنش‌ها در منطقه افزایش یافته است.",
-"علاوه بر حوادث تنگه هرمز، حملات پهپادی و موشکی انصارالله یمن به زیرساخت‌های انرژی عربستان نیز بر فشار بر بازار نفت افزوده است. گزارش‌ها حاکی از کاهش ۴۰ درصدی ظرفیت نفتکش‌های خالی در خلیج فارس از اواخر اوت است که این موضوع ریسک‌های لجستیکی را تشدید کرده است."
-],
-"fingerprint": "c0efd7593e1f1d5f320951a60914134ab3e6493dce092db436949be69c408eb1"
-},
-{
-"id": "cc14f93f82dc",
-"source": "Arab News",
-"fa_title": "هشدار زلنسکی درباره حملات موشکی جدید روسیه به کی‌یف",
-"paras": [
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، با صدور درخواستی عمومی نسبت به احتمال وقوع حملات موشکی جدید روسیه به کی‌یف و سایر شهرهای این کشور در روز سه‌شنبه هشدار داد.",
-"هم‌زمان با هشدار زلنسکی، گزارش‌ها از وقوع انفجارها در کی‌یف در پی تداوم حملات پهپادی نشان می‌دهد که تحرکات هوایی جدیدی در پایتخت اوکراین جریان دارد."
-],
-"fingerprint": "68edb9385c37bb386959497bd9a044fad8e179f9f47986f799c458485099cb83"
-},
 {
 "id": "eba2dbfe7abc",
 "source": "Euronews",
@@ -3860,6 +3889,39 @@
 "وزارت دفاع در این اقدام از برنامه نیروی فناوری دفتر مدیریت پرسنل بهره خواهد برد؛ برنامه‌ای که در دسامبر ۲۰۲۵ برای جذب مهندسان برتر نرم‌افزار در راستای حمایت از ماموریت‌های امنیت ملی راه‌اندازی شده بود."
 ],
 "fingerprint": "ebbaa3c394848971720bf3e22c7a67f0ca381754b03b8676e3a61505f3a2216e"
+},
+{
+"id": "2426d2f1c8c9",
+"source": "Al-Monitor",
+"fa_title": "دبیرکل سازمان ملل حمله آمریکا به ایران را یک اشتباه محاسباتی خواند",
+"paras": [
+"آنتونیو گوترش، دبیرکل سازمان ملل متحد، در اظهاراتی حمله دولت آمریکا به ایران در ماه فوریه را یک اشتباه محاسباتی آشکار توصیف کرد. وی با این حال ابراز امیدواری کرد که امکان دستیابی به توافقی میان واشنگتن و تهران برای پایان دادن به این وضعیت وجود دارد.",
+"گوترش در کنفرانس رویترز نکست پیشنهاد داد که می‌توان با توافقی شامل محدودیت غنی‌سازی اورانیوم برای ایران و تضمین آزادی کشتیرانی در تنگه هرمز، به بحران پایان داد. او تأکید کرد که دستیابی به چنین توافقی همچنان ممکن و قابل دستیابی است.",
+"دبیرکل سازمان ملل همچنین هشدار داد در صورتی که شورای امنیت تا پایان ماه جاری میلادی جانشین او را انتخاب نکند، در سمت خود باقی نخواهد ماند؛ موضوعی که می‌تواند سازمان ملل را برای دومین بار در تاریخ خود بدون رهبر بگذارد."
+],
+"fingerprint": "3110327e555e9f7d162b832131ecf856d8d5a78c08697c5e5de5a25b095bfd25"
+},
+{
+"id": "53d5c22daca0",
+"source": "Middle East Eye",
+"fa_title": "افزایش قیمت نفت پس از گزارش سپاه پاسداران از برخورد سه نفتکش با مین در هرمز",
+"paras": [
+"قیمت جهانی نفت روز سه‌شنبه در پی اعلام سپاه پاسداران انقلاب اسلامی مبنی بر برخورد سه نفتکش با مین در تنگه هرمز، با افزایش مواجه شد. در پی این خبر، بهای نفت برنت با رشدی حدود ۴ درصدی به ۹۳ دلار و نفت وست تگزاس اینترمدیت با افزایش ۲.۶ درصدی به ۸۴.۵۰ دلار رسید.",
+"سپاه پاسداران با هشدار به کشتی‌ها اعلام کرد که این نفتکش‌ها از مسیرهای غیرمجاز مورد حمایت آمریکا استفاده می‌کردند و حضور نیروهای آمریکایی امنیت آن‌ها را تضمین نخواهد کرد. این تنش‌ها همزمان با افزایش حملات انصارالله یمن به تأسیسات انرژی عربستان، نگرانی‌ها را از اختلال در عرضه جهانی نفت تشدید کرده است.",
+"علی محمدی، معاون سیاسی نیروی دریایی سپاه، تأکید کرد که ایران در برابر تلاش آمریکا برای ایجاد محاصره دریایی سکوت نخواهد کرد. وی هشدار داد که جمهوری اسلامی ممکن است با اقدامات نظامی مستقیم یا غیرمستقیم، منافع آمریکا را در سراسر منطقه هدف قرار دهد."
+],
+"fingerprint": "9ca1f6bcf9508fdfbe313188e89c2ded00cd89ed998ad28809ebb62b3f6ceab9"
+},
+{
+"id": "05d658e38987",
+"source": "Al-Monitor",
+"fa_title": "امیدواری دبیرکل سازمان ملل به آغاز مذاکرات صلح با دولت جدید اسرائیل",
+"paras": [
+"آنتونیو گوترش، دبیرکل سازمان ملل متحد، در کنفرانس رویترز نکست اعلام کرد که با وجود نیت بخشی از دولت اسرائیل برای الحاق کرانه باختری، به تشکیل دولت جدید در این کشور و امکان ازسرگیری جدی مذاکرات صلح امیدوار است.",
+"گوترش با اشاره به رویکرد دولت فعلی اسرائیل گفت: مشخص است که دست‌کم بخشی از دولت اسرائیل قصد دارد به سمت الحاق کرانه باختری حرکت کند. با این حال، وی افزود که با روی کار آمدن دولت جدید، فرصتی برای پیگیری جدی صلح ایجاد خواهد شد.",
+"این اظهارات در حالی مطرح می‌شود که جامعه جهانی نسبت به سیاست‌های توسعه‌طلبانه در اراضی اشغالی حساسیت بالایی دارد و سازمان ملل همواره بر ضرورت توقف اقدامات یک‌جانبه در کرانه باختری تأکید کرده است."
+],
+"fingerprint": "35acc1e274a1c441b3a9f62810d49625e13594c223c2233ad5373d66088ff973"
 }
 ],
 "uncertain": [
@@ -4111,7 +4173,9 @@
 }
 ],
 "sent_times": [
-1796143569.0445929
+1796144501.7586298,
+1796144504.1674013,
+1796144506.6765308
 ],
 "selection_fallbacks": 0
 }
