@@ -1,8 +1,5 @@
 {
 "seen": {
-"0ed8579b87e6": 1795860941.6331582,
-"a19291cce365": 1795860941.633161,
-"7940cd058b9e": 1795860941.6332743,
 "b0d2abba2a68": 1795860951.8471785,
 "ffbf778222ce": 1795860951.8471804,
 "6c21645f977c": 1795860951.8471813,
@@ -2902,7 +2899,21 @@
 "8605953c27f9": 1796119245.768397,
 "1e0815cc8952": 1796119245.7683973,
 "40bb5b4cbd26": 1796119245.7683978,
-"bf4700749d07": 1796119245.7683983
+"bf4700749d07": 1796119245.7683983,
+"5d851780464a": 1796120143.6019487,
+"618f9113a9a4": 1796120144.3201685,
+"01eb146bf9c4": 1796120144.3201692,
+"79b8e9723432": 1796120144.3201694,
+"a4708e98d8fa": 1796120144.3201697,
+"fd3ebd86638a": 1796120144.3201704,
+"fced54c8be6c": 1796120144.3201718,
+"d99264951483": 1796120144.320172,
+"b4e603896469": 1796120144.3201725,
+"c7af5c238617": 1796120144.320173,
+"31995441950b": 1796120144.3201733,
+"7e308b1a1d37": 1796120144.3201735,
+"a96d0474f484": 1796120144.3201737,
+"d67d084145c1": 1796120144.3201742
 },
 "pending": [
 {
@@ -3129,6 +3140,36 @@
 "added": 1796116550.6135232,
 "rank": 8,
 "priority": "normal"
+},
+{
+"id": "79b8e9723432",
+"url": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
+"title": "Israeli settlers vandalise, set fire to churches in occupied West Bank",
+"summary": "Israeli settlers vandalised and set fire to churches and a priest's vehicle during nighttime attacks on the occupied West Bank villages of Taybeh and Aboud Tuesday, the army and religious authorities said. Israeli prime ministerial hopeful Gadi Eisenkot also condemned the attacks as \"acts of terror\", saying they tarnished Israel's image.",
+"ts": 1796119622,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/8aa3f94a-ed66-11f1-b30a-1991d4929b54/w:1024/p:16x9/AP26335252497404.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796120144.3201606,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "fced54c8be6c",
+"url": "https://defence-blog.com/u-s-air-forces-yfq-42a-becomes-second-fighter-drone-to-fire-aim-120/",
+"title": "U.S. Air Force’s YFQ-42A becomes second fighter drone to fire AIM-120",
+"summary": "General Atomics’ YFQ-42A Vengeance has fired an AIM-120 air-to-air missile for the first time, the U.S. Air Force said Nov. 30, making it the second Collaborative Combat Aircraft to complete a live-fire test. The drone fired the missile “at a digital target in secluded airspace over the Mojave Desert,” according to an Air Force release. […]",
+"ts": 1796119335,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1796120144.3201663,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3319,7 +3360,7 @@
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 8,
 "gemini-3.5-flash": 1,
-"gemini-3.5-flash-lite": 3
+"gemini-3.5-flash-lite": 4
 },
 "exhausted": {},
 "models": {
