@@ -1,8 +1,5 @@
 {
 "seen": {
-"931e3313f33e": 1795837541.6993647,
-"6b5bfee4fd15": 1795837543.0988905,
-"88c6b5965c28": 1795837543.098892,
 "bbb655f3f2f5": 1795838442.7179723,
 "8dd73f9c2c2a": 1795839348.1471925,
 "3eb64579f936": 1795839348.1471941,
@@ -2814,12 +2811,15 @@
 "157834bff1c5": 1796094945.140124,
 "4dc4be59729f": 1796094949.8462622,
 "4a216e5dfad0": 1796095850.478012,
-"01f2db38bd46": 1796095850.4780138
+"01f2db38bd46": 1796095850.4780138,
+"815fa78fc0c5": 1796096756.491563,
+"ccbf548c1e54": 1796096756.4915643,
+"dab3dbb45562": 1796096756.4915648,
+"47068cab3834": 1796096756.4915655
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Ukrainian veterans build Mockingbird to fake enemy radar signals",
 "Eisenkot says Israel unity talks with Netanyahu break down",
 "Israel’s new death penalty law faces first test as Hamas terrorist is indicted for murder",
 "Security shake-up in Iran hints at consolidation of power by supreme leader",
@@ -2878,7 +2878,8 @@
 "YFQ-42A Vengeance Fires Its First Missile And Did It From Its Weapons Bay",
 "New MH-60R/CG U.S. Coast Guard Helicopter Unveiled",
 "Watch: Israel moves to execute first Palestinian prisoner since passing of capital punishment bill",
-"Live: Zelensky meets US forces chief in Europe, warns of new Russian strikes"
+"Live: Zelensky meets US forces chief in Europe, warns of new Russian strikes",
+"Eisenkot bloc advances repeal of two key Netanyahu judicial overhaul laws"
 ],
 "usage": {
 "day": "2026-11-30",
@@ -2886,7 +2887,7 @@
 "gemini-3.6-flash": 6,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 23
+"gemini-3.1-flash-lite": 25
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -2914,17 +2915,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "196d7aa95748",
-"source": "Defence Blog",
-"fa_title": "ساخت سامانه فریبگر امواج راداری توسط کهنه‌سربازان اوکراینی",
-"paras": [
-"یک شرکت استونیایی به نام کلاروم الکترونیک سیستمز که توسط کهنه‌سربازان اوکراینی تأسیس شده، سامانه فریبگری به نام ماکینگ‌برد ساخته است که می‌تواند سیگنال‌های رادیویی تا فرکانس ۴۰ گیگاهرتز را شبیه‌سازی کند.",
-"این سامانه قادر است سیگنال‌های مربوط به رادارهای پدافند هوایی، تجهیزات جنگ الکترونیک و پهپادها را کپی کرده و دشمن را برای هدف قرار دادن اهداف کاذب گمراه کند.",
-"به گفته سازندگان، این سامانه قابلیت ضبط خودکار سیگنال‌ها در برد تا ۱۰۰ کیلومتر را دارد و تاکنون در خطوط مقدم جنگ اوکراین نیز به‌کار گرفته شده است."
-],
-"fingerprint": "6ccab83aa502f0b9a6438aab51aad475e93d6b2753ab6a51492b2b16ddc2b9c9"
-},
 {
 "id": "935a7286b288",
 "source": "Al-Monitor",
@@ -3557,6 +3547,17 @@
 "در این دیدار، زلنسکی نسبت به احتمال وقوع حملات جدید روسیه در روزهای آینده هشدار داد. جزئیات بیشتری از محورهای این گفتگو منتشر نشده است."
 ],
 "fingerprint": "0d7b0107d3345ec0fd7ed6bc1736fa19188c45480be927cb7653050f4e403afd"
+},
+{
+"id": "47068cab3834",
+"source": "ynet",
+"fa_title": "پیشروی کنست در لغو دو قانون کلیدی اصلاحات قضایی نتانیاهو",
+"paras": [
+"جریان سیاسی به رهبری گادی آیزنکوت در ادامه تلاش‌ها برای برچیدن قوانین اصلاحات قضایی دولت بنیامین نتانیاهو، موفق شد دو لایحه کلیدی را در قرائت اول در کنست به تصویب برساند. این اقدامات در حالی صورت می‌گیرد که ائتلاف پیشین با استفاده از تاکتیک‌های اطاله بررسی، سعی در به تعویق انداختن رای‌گیری داشت.",
+"لایحه نخست که با ۶۰ رای موافق در برابر ۴۳ رای مخالف تصویب شد، تغییرات اعمال شده در ترکیب کمیته انتخاب قضات را لغو می‌کند. قانون قبلی که در سال ۲۰۲۵ تصویب شده بود، قدرت انتصابات قضایی را از قضات سلب و به نهادهای سیاسی منتقل کرده بود که با انتقادات گسترده‌ای مواجه شده بود.",
+"لایحه دوم نیز که با ۵۳ رای موافق در برابر ۳۵ رای مخالف به تصویب رسید، محدودیت‌های اعمال شده بر اختیارات دادستان کل را لغو می‌کند. طبق این مصوبه، نظرات حقوقی مشاوران دولت دوباره به وضعیت الزام‌آور بازمی‌گردد و دولت دیگر نمی‌تواند به راحتی از وکلا برای دور زدن نظرات دادستان کل استفاده کند. این لوایح اکنون برای طی مراحل نهایی به کمیته‌های پارلمانی ارجاع شده‌اند."
+],
+"fingerprint": "36fa89606627c2a40feee349b81fb314f2ce9960853c892dcaf771db87a3eb48"
 }
 ],
 "uncertain": [
@@ -3808,7 +3809,7 @@
 }
 ],
 "sent_times": [
-1796095852.3820615
+1796096760.5404704
 ],
 "selection_fallbacks": 0
 }
