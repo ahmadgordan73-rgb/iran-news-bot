@@ -1,10 +1,5 @@
 {
 "seen": {
-"9b3e4e64bfea": 1795970739.842749,
-"ad0f74c1b7c0": 1795970739.8432431,
-"530ff0be7a87": 1795970740.4731498,
-"dec205c28471": 1795970740.4731507,
-"76ea6e83a48a": 1795970740.473151,
 "7c7ccf7f6dc7": 1795971641.2885187,
 "d2ea8eea3598": 1795971641.2886257,
 "21314edd12ab": 1795971641.2889009,
@@ -3599,7 +3594,22 @@
 "ee98bd80edc1": 1796229066.557988,
 "008b062e3b37": 1796229066.5579882,
 "d59f5535a854": 1796229066.557989,
-"742ce573c303": 1796229066.5579891
+"742ce573c303": 1796229066.5579891,
+"cd449e5ab871": 1796229942.423696,
+"5593f67b052f": 1796229942.4238746,
+"eb70ad61b8d6": 1796229943.2156346,
+"b475ac148a54": 1796229943.2156358,
+"6b99701877aa": 1796229943.215636,
+"cbd99948ec9a": 1796229943.215637,
+"2f33a1c16437": 1796229943.2156372,
+"c04ff5e9c06a": 1796229943.2156374,
+"07d82d156ea9": 1796229943.2156382,
+"401ac9a0231f": 1796229943.2156386,
+"4751e42a7341": 1796229943.2156389,
+"8f50df464f0b": 1796229943.2156398,
+"38bb45dc4eef": 1796229943.2156405,
+"5e20c18eeec6": 1796229943.215641,
+"cdca2c1e2e79": 1796229943.2156415
 },
 "pending": [
 {
@@ -3616,6 +3626,36 @@
 "added": 1796229066.5579739,
 "rank": 0,
 "priority": "urgent"
+},
+{
+"id": "c04ff5e9c06a",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-southern-iran",
+"title": "Explosions heard in southern Iran",
+"summary": "Explosions heard in southern Iran Explosions were heard in the coastal city of Sirik in Hormozgan province in southern Iran on Wednesday evening, local sources reported.",
+"ts": 1796229220,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796229943.2156277,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "2f33a1c16437",
+"url": "https://www.arabnews.com/middle-east/345-israeli-violations-documented-in-southern-syria-during-november-3014932",
+"title": "345 Israeli violations documented in Southern Syria during November",
+"summary": "LONDON: The Syrian Arab Republic’s state-run Syria TV said on Wednesday that it documented 345 Israeli violations in southern Syria in November, most of them in Quneitra province. Quneitra recorded 288 of the violations, according to a tally compiled by the broadcaster. Daraa province had 48, and the Rif Dimashq, or Damascus Countryside, province had nine. The broadcaster counted 54 flights by warplanes, helicopters and reconnaissance aircraft over the area. Its correspondents also logged 48 tem",
+"ts": 1796229330.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796229943.215633,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3777,7 +3817,7 @@
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 44,
+"gemini-3.5-flash-lite": 45,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 3
