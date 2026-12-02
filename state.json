@@ -1,16 +1,5 @@
 {
 "seen": {
-"a9c12968086c": 1795965340.9372945,
-"6f116b4f474a": 1795965340.9374907,
-"48884cdbf8ba": 1795965341.700886,
-"2b4dde6cf051": 1795965341.7008872,
-"7e30d460fa6f": 1795965341.7008874,
-"3d9e1b64422c": 1795965341.7008882,
-"8797d630a291": 1795965341.7008886,
-"e16ca717d796": 1795965341.7008889,
-"b83ef62b044f": 1795965341.7008898,
-"1ab161c83c60": 1795965341.70089,
-"2ce5269a45b3": 1795965341.7008908,
 "eda2470930b5": 1795966239.7418811,
 "0c0439b61d36": 1795966240.4747553,
 "b936b09d4413": 1795966240.474756,
@@ -3587,9 +3576,43 @@
 "fdefb27ac398": 1796223648.080876,
 "88dd014a74e7": 1796223648.0808766,
 "02bd38779e31": 1796223648.080877,
-"814897069f63": 1796223648.080877
+"814897069f63": 1796223648.080877,
+"d273902a7c6c": 1796224544.0192041,
+"2f42b24e949f": 1796224544.8276703,
+"e6eac4ee3038": 1796224544.8277037,
+"351de6016bc8": 1796224544.827705,
+"26b6931941da": 1796224544.8277054,
+"2c24e30bf90c": 1796224544.8277068,
+"4f11a50355e7": 1796224544.8277073,
+"6f8333a1728d": 1796224544.8277075,
+"a4a4e7c4a910": 1796224544.827709,
+"59f216f83e52": 1796224544.8277094,
+"537cf86495ce": 1796224544.82771,
+"932ab69022af": 1796224544.8277109,
+"dd0142370dda": 1796224544.8277118,
+"fe032cc1d8fb": 1796224544.827712,
+"47b9f04fca9a": 1796224544.8277128,
+"08259680faa2": 1796224544.827713,
+"fd681d3d1a54": 1796224544.8277133,
+"3d611eb81c26": 1796224544.8277137
 },
 "pending": [
+{
+"id": "2f42b24e949f",
+"url": "https://www.arabnews.com/world/iranian-drone-that-killed-6-soldiers-in-kuwait-evaded-us-defenses-army-inquiry-says-3014927",
+"title": "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
+"summary": "A US Army investigation found that an Iranian drone, which killed six US soldiers in Kuwait, bypassed American defense systems. The Shahed drone attack resulted in numerous other injuries at a US outpost.",
+"ts": 1796224263.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796224544.8276615,
+"rank": 0,
+"priority": "urgent",
+"limited_access": true
+},
 {
 "id": "60b69d6426dd",
 "url": "https://www.al-monitor.com/originals/2026/12/exclusive-us-treasury-moves-block-uae-branches-pakistans-united-bank-limited-over",
@@ -3624,6 +3647,22 @@
 "format_retries": 1
 },
 {
+"id": "e6eac4ee3038",
+"url": "https://www.military.com/new-congressional-defense-bill-amendment-would-cut-off-iran-war-funding-and-trumps-war-machine",
+"title": "New Congressional Defense Bill Amendment Would Cut Off Iran War Funding and 'Trump’s War Machine'",
+"summary": "The measure would block Pentagon money for most military action against Iran and demand readiness reports, but its path in Congress is narrow.",
+"ts": 1796224163,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/ap26326538524628.jpg",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796224544.8276665,
+"rank": 1,
+"priority": "normal",
+"limited_access": false
+},
+{
 "id": "01ede2905cc3",
 "url": "https://www.defensedaily.com/critical-materials-group-divergent-partner-on-future-munitions-production/advanced-transformational-technology/",
 "title": "Critical Materials Group, Divergent Partner On Future Munitions Production",
@@ -3638,6 +3677,22 @@
 "rank": 1,
 "priority": "normal",
 "limited_access": false
+},
+{
+"id": "351de6016bc8",
+"url": "https://www.arabnews.com/middle-east/us-treasury-says-moves-to-isolate-irans-economy-are-working-3014920",
+"title": "US Treasury says moves to isolate Iran’s economy are working",
+"summary": "The US Treasury Department claims its economic measures against Iran are effectively isolating the country. Sanctions have targeted numerous entities tied to Iran’s oil sales and financial networks.",
+"ts": 1796224143.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796224544.8276687,
+"rank": 2,
+"priority": "normal",
+"limited_access": true
 },
 {
 "id": "158d7e6c9b95",
@@ -3753,7 +3808,7 @@
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 36,
+"gemini-3.5-flash-lite": 37,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 3
@@ -3761,7 +3816,8 @@
 "exhausted": {
 "gemini-3.5-flash": true,
 "gemini-3.6-flash": true,
-"gemini-3.7-flash": true
+"gemini-3.7-flash": true,
+"gemini-3.8-flash": true
 },
 "models": {
 "day": "2026-12-02",
