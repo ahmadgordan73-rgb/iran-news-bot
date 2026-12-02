@@ -1,16 +1,5 @@
 {
 "seen": {
-"d6c7070cfa06": 1795983341.9312036,
-"a2822e4d8e59": 1795983341.9314036,
-"64f0596eb306": 1795983341.931555,
-"c0db8d36a981": 1795983341.931651,
-"a9f82fa11ad1": 1795983345.2243872,
-"e8a1b3e63166": 1795983345.2243886,
-"c8641bea80d6": 1795983345.2243893,
-"58d449237e17": 1795983345.22439,
-"c2c6e8e1b1bf": 1795983345.2243905,
-"6b84853ce9ec": 1795983345.2243915,
-"ab4a23372b61": 1795983345.224392,
 "64888d8aaff1": 1795984241.1092865,
 "48a3bfc22390": 1795984241.1093369,
 "1ac15b5249c3": 1795984241.1093395,
@@ -3704,9 +3693,32 @@
 "66b305005d9f": 1796241718.9719615,
 "fd54abe821e5": 1796241718.971962,
 "415b634c6d82": 1796241718.9719625,
-"44fe63eda51e": 1796241718.9719625
+"44fe63eda51e": 1796241718.9719625,
+"41c1c082d957": 1796242550.2546093,
+"91f39e999e76": 1796242550.254611,
+"fd6dac8a112c": 1796242550.254612,
+"e14c3660117c": 1796242550.2546124,
+"9fca48b653b9": 1796242550.254613,
+"4868894a11cb": 1796242550.2546139,
+"d3891ef5e3f7": 1796242550.2546144
 },
-"pending": [],
+"pending": [
+{
+"id": "41c1c082d957",
+"url": "https://news.usni.org/2026/12/02/sasc-sends-cao-toti-breckenridge-nominations-to-full-senate",
+"title": "SASC Sends Cao, Toti, Breckenridge Nominations to Full Senate",
+"summary": "(l to r) Hung Cao, Bill Toti, Richard Breckenridge The nominees for the Navy’s top three civilian leadership positions have made it past the Senate Armed Services Committee for a vote in the full Senate, USNI News has learned. Acting Secretary of the Navy Hung Cao, Navy Undersecretary nominee Bill Toti and assistant secretary of the Navy for research, development and acquisition nominee Richard Breckenridge cleared the committee earlier this week. The nomination of Breckenridge, a retired three-star Navy admiral, was included as part of a bill introduced Tuesday that included more than 100 nominees that are expected to be approved en bloc by the Senate. The bill also includes the nominee for assistant secretary of the Navy for financial management and comptroller Arthur Miller and nominee for assistant secretary of defense for international armaments cooperation Daniel Zimmerman. The Senate will consider the confirmation votes for Cao and Toti separately, a source familiar told USNI News. Cao is currently the confirmed Navy Undersecretary and has been serving as the acting secretary since April when former SECNAV John Phelan was removed from the position. Cao is a 1996 U.S. Naval Academy graduate and served as an explosive ordnance disposal and diving officer. He retired from the Navy as a captain in October of 2021, according to his Department of the Navy biography . Nominees for service secretaries must wait seven years from retirement from active service to be qualified to serve. Under current law, Cao wouldn’t be eligible until 2028. To serve now, Cao needs a waiver from both the House and the Senate. Toti has performed the duties of Navy Undersecretary since May. Toti, a former submariner, was working for Deputy Defense Secretary Steven Feinberg.",
+"ts": 1796242325,
+"date_verified": true,
+"img": "",
+"source": "USNI News",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796242550.2546048,
+"rank": 0,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "30fcdd9fa4db",
@@ -3904,7 +3916,7 @@
 "gemini-3.5-flash-lite": 58,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 10
+"gemini-3.1-flash-lite": 11
 },
 "exhausted": {
 "gemini-3.5-flash": true,
