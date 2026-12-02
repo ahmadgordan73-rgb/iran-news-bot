@@ -1,9 +1,5 @@
 {
 "seen": {
-"fbb0c8fd6b5f": 1795985143.6225016,
-"dc98abb786a2": 1795985143.6225364,
-"4dbf1d008cbe": 1795985144.3450086,
-"83c13dee1ef6": 1795985144.3450103,
 "43b4af1db0df": 1795986042.0167131,
 "0d6833c58827": 1795986042.0167167,
 "dbb576bedda2": 1795986042.0168116,
@@ -3692,12 +3688,44 @@
 "e5268583298e": 1796243453.73757,
 "63ee1c7922ec": 1796243453.7375715,
 "9c690a4b51cb": 1796243453.7376304,
-"4f771bbabddf": 1796243453.737638
+"4f771bbabddf": 1796243453.737638,
+"875c0dc925cf": 1796244340.7381184,
+"ac0c7587fa57": 1796244340.7386072,
+"91dd8ec10b4c": 1796244340.7387745,
+"8af4dd13ce95": 1796244340.7388127,
+"e88b6295b3d0": 1796244340.7388768,
+"52741f69a077": 1796244340.7388787,
+"c1a4011c5ee1": 1796244340.7388809,
+"6487a15920a2": 1796244340.7388828,
+"92234755baf1": 1796244340.7388842,
+"3d68e65e6f21": 1796244346.006014,
+"ecd318623460": 1796244346.0060165,
+"9f8a3fe71428": 1796244346.0060167,
+"40b7770de6f1": 1796244346.0060177,
+"4f3328f76a78": 1796244346.0060182,
+"2d0e4717a69e": 1796244346.0060189
 },
-"pending": [],
+"pending": [
+{
+"id": "2d0e4717a69e",
+"url": "https://www.defensedaily.com/coast-guard-begins-deploying-coastal-sentinel-maritime-domain-awareness-network/homeland-security/",
+"title": "Coast Guard Begins Deploying Coastal Sentinel Maritime Domain Awareness Network",
+"summary": "An integrated sensor and command and control network the Coast Guard initiated in 2025 to strengthen maritime domain awareness has begun deploying in two locations, a service official told Congress […]",
+"ts": 1796243557,
+"date_verified": true,
+"img": "https://www.defensedaily.com/wp-content/uploads/2026/12/top-cs-banner.png",
+"source": "Defense Daily",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796244346.0060127,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [],
 "posted_titles": [
-"Pope Leo decries 'racist' attacks on Palestinian churches",
 "US sees no reason for military action against Iran, Rubio says",
 "Lebanon: Hezbollah supporters take to streets over arms court referral",
 "Tusk says Israeli spyware firm had ‘full access’ to Polish surveillance data",
@@ -3756,14 +3784,15 @@
 "Trump Suggests Oval Office Gold Additions Cost More Than $10 Million",
 "Over 50 dead from alcohol poisoning in Iran: What to know",
 "US Senate passes new Epstein transparency bill, sending it to Trump’s desk",
-"Naftali Bennett expected to rule out Joint List support, dealing blow to Eisenkot’s coalition plans"
+"Naftali Bennett expected to rule out Joint List support, dealing blow to Eisenkot’s coalition plans",
+"The Army doesn’t need volume anymore. Now it’s looking for ‘precise’ recruits."
 ],
 "usage": {
 "day": "2026-12-02",
 "gemini-3.5-flash-lite": 58,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 11
+"gemini-3.1-flash-lite": 13
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3791,17 +3820,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "cc02272a9d91",
-"source": "Al-Monitor",
-"fa_title": "پاپ لئو حملات نژادپرستانه به کلیساهای فلسطینی را محکوم کرد",
-"paras": [
-"پاپ لئو حملات آتش‌سوزی ناشی از اقدامات نژادپرستانه شهرک‌نشینان اسرائیلی علیه کلیساهای مسیحی فلسطینی در کرانه باختری اشغالی را به شدت محکوم کرد.",
-"او در جریان دیدار هفتگی خود در واتیکان، خواستار تضمین آزادی مذهبی و حق زندگی در صلح و کرامت برای تمامی فلسطینیان شد.",
-"در همین هفته، شهرک‌نشینان افراطی یک کلیسای کاتولیک و خودروی یک کشیش را به آتش کشیدند و به یک صومعه باستانی در کرانه باختری حمله کردند که ارتش اسرائیل نیز این خشونت‌ها را محکوم کرد."
-],
-"fingerprint": "71ff6b75b0a1437e9cff839dde027e60a54204fa0dd5f42e0be35a8355a9ad49"
-},
 {
 "id": "32473e92d07a",
 "source": "ynet",
@@ -4421,6 +4439,17 @@
 "در صورت نهایی شدن مخالفت بنت با حمایت از دولت اقلیت، گزینه تشکیل دولت موقت برای برگزاری انتخابات مجدد نیز با ابهام روبه‌رو خواهد شد. این در حالی است که برخی اعضای حزب آیزنکوت نیز نسبت به تشکیل دولت با حمایت احزاب عربی ابراز تردید کرده‌اند."
 ],
 "fingerprint": "58ac13d7d15a826783f77076b269320ba748e3034567fa4adc0b8d1cd47a3543"
+},
+{
+"id": "40b7770de6f1",
+"source": "Task & Purpose",
+"fa_title": "تغییر استراتژی جذب نیروی ارتش آمریکا از کمیت به تخصص‌گرایی",
+"paras": [
+"فرماندهی جذب نیروی ارتش آمریکا اعلام کرد که پس از سال‌ها تمرکز بر جذب انبوه نیرو برای دستیابی به اهداف کمی، اکنون استراتژی خود را به سمت «دقت» و جذب نیروهای متخصص تغییر داده است. این تغییر رویکرد در پاسخ به نیازهای نوین میدان‌های نبرد، از جمله مقابله با تهدیدات پهپادی، جنگ الکترونیک و حملات سایبری صورت گرفته است.",
+"سپهبد جانی دیویس، فرمانده فرماندهی جذب نیروی ارتش آمریکا، تأکید کرد که اولویت فعلی، پر کردن تخصص‌های نظامی حیاتی (MOS) مانند اپراتورهای پهپاد، متخصصان سایبری، پدافند هوایی و توپخانه است. ارتش در حال بازنگری در ظرفیت‌های آموزشی خود برای پاسخگویی به این نیازهای فنی است، چرا که آموزش برخی از این تخصص‌ها ممکن است تا دو یا سه سال زمان ببرد.",
+"در همین راستا، ارتش آمریکا در حال توسعه ظرفیت‌های آموزشی برای رشته‌های تخصصی است که پیش‌تر فاقد آن بوده است. به عنوان نمونه، تخصص جدید «15X» برای متخصصان سیستم‌های هوایی بدون سرنشین تاکتیکی راه‌اندازی شده و ارتش قصد دارد بین ۲ تا ۳ هزار نیرو در این حوزه جذب کند. با این حال، تحقق این هدف وابسته به تأمین زیرساخت‌های لازم و نیروی انسانی متخصص برای آموزش است."
+],
+"fingerprint": "49a68084ae6cf07e71981829ac88f8af07e8a58faf77d6f835ff434247db006d"
 }
 ],
 "uncertain": [
@@ -4694,6 +4723,8 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796244349.3469777
+],
 "selection_fallbacks": 0
 }
