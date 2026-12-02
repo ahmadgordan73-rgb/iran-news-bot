@@ -1,12 +1,5 @@
 {
 "seen": {
-"43dd3e4eece3": 1795946442.6264987,
-"bce982d1e077": 1795946451.2460988,
-"6c6141f959be": 1795946451.2460997,
-"3d2b1c436eab": 1795946451.246101,
-"e225c2d04883": 1795946451.246102,
-"01d5cb9e2d4a": 1795946451.2461035,
-"137efffea462": 1795946451.246104,
 "dfdb54bf7d35": 1795947340.119857,
 "e85528e80830": 1795947340.119957,
 "8b9db3325d1e": 1795947340.1199687,
@@ -3469,86 +3462,54 @@
 "64e15c4c6611": 1796204746.3039393,
 "7d27e9949fa3": 1796204746.3039398,
 "888a438fa2b2": 1796204746.3039403,
-"0034073cd629": 1796204746.3039408
+"0034073cd629": 1796204746.3039408,
+"aa005fb33d97": 1796205643.9417486,
+"028185b6b4fe": 1796205643.9417846,
+"f0098d0f1ea1": 1796205643.9421644,
+"a7b17f54e899": 1796205644.6612928,
+"605aa66132ca": 1796205644.661294,
+"e7fcf60cd77c": 1796205644.6612947,
+"1031eecc28de": 1796205644.6612954,
+"275f2744197d": 1796205644.6612964,
+"9a733a71e740": 1796205644.6612968,
+"69c76aeaa8be": 1796205644.661297,
+"8bbf53e30af2": 1796205644.6612976,
+"70c7632459ea": 1796205644.6612985,
+"27a6e20a4280": 1796205644.661299,
+"dc2ad837c817": 1796205644.6612992,
+"610ffde31894": 1796205644.6613,
+"d063495fa1a2": 1796205644.6613004,
+"4f19d0a0d60a": 1796205644.661301
 },
-"pending": [],
-"ready": [
+"pending": [
 {
-"id": "64e15c4c6611",
-"url": "https://www.timesofisrael.com/in-crackdown-on-settler-violence-forces-raid-6-west-bank-outposts-arrest-13/",
-"title": "In crackdown on settler violence, forces raid 6 West Bank outposts, arrest 13",
-"summary": "IDF says illegal settlement outposts have been source of wave of violence, operation planned weeks before West Bank church attacks; settler activists say 5 outposts destroyed",
-"ts": 1796203295.0,
+"id": "69c76aeaa8be",
+"url": "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china",
+"title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
+"summary": "A top Democratic lawmaker has said that Nvidia chief Jensen Huang acknowledged that some of his company's chips were diverted to China. Huang faced questions from lawmakers on Capitol Hill on Tuesday in a marathon closed-door session over a scandal roiling one of the world's most valuable companies and raising questions about US national security.",
+"ts": 1796204898,
 "date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
+"img": "https://s.france24.com/media/display/ec86f2b0-ee34-11f1-bb07-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261202-100941-101143-CS.jpg",
+"source": "France 24",
+"country": "فرانسه",
 "lang": "انگلیسی",
-"added": 1796204746.3039286,
+"added": 1796205644.6612878,
 "rank": 0,
 "priority": "normal",
-"limited_access": true,
-"fa_title": "یورش نیروهای اسرائیلی به ۶ پاسگاه غیرقانونی در کرانه باختری و بازداشت ۱۳ نفر",
+"update_of": "880c0c731bd0",
+"previous_post": {
+"id": "880c0c731bd0",
+"fa_title": "بازجویی از مدیرعامل انویدیا در کنگره درباره ارتباط با جاسوس احتمالی چین",
 "paras": [
-"نیروهای نظامی اسرائیل در راستای مقابله با خشونت شهرک‌نشینان، به ۶ پاسگاه غیرقانونی در کرانه باختری یورش برده و ۱۳ نفر را بازداشت کردند. ارتش اسرائیل اعلام کرد این پاسگاه‌ها منشاء موجی از خشونت‌ها بوده‌اند و عملیات مذکور از هفته‌ها قبل برنامه‌ریزی شده بود.",
-"به گفته فعالان شهرک‌نشین، در جریان این عملیات ۵ پاسگاه به‌طور کامل تخریب شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "d237929f7cb9",
-"url": "https://defence-blog.com/ukraine-clears-triton-amphibious-ugv-for-frontline-use/",
-"title": "Ukraine clears Triton amphibious UGV for frontline use",
-"summary": "A Ukrainian unmanned ground vehicle that can drive into a river, cross up to 8 km (5 miles) of water and climb out the other side with 200 kg (440 lb) of cargo has been cleared for use by Ukraine’s military, the country’s Defense Ministry said. The ministry announced on Dec. 1 that it had […]",
-"ts": 1796204518,
-"date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3836.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1796204746.3039331,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تایید رسمی پهپاد زمینی و خاکی‌ابی «تریتون» برای استفاده در خط مقدم اوکراین",
-"paras": [
-"وزارت دفاع اوکراین از تایید و وارد کردن ربات زمینی خاکی‌ابی «تریتون» به کاتالوگ رسمی تجهیزات نظامی این کشور خبر داد. این خودروی بدون سرنشین با همکاری مجموعه فناوری‌های دفاعی Brave1 توسعه یافته و قادر است ۲۰۰ کیلوگرم بار را حمل کرده و تا مسافت ۸ کیلومتر در آب شناور بماند.",
-"ربات تریتون بر روی یک شاسی هشت چرخ حرکت می‌کند و در آب از پیشرانه‌های آبی و پمپ تخلیه خودکار بهره می‌برد. برد عملیاتی این سامانه در خشکی به ۶۰ کیلومتر می‌رسد و به ادعای سازنده، حتی با آسیب دیدن چهار چرخ نیز به حرکت خود ادامه می‌دهد.",
-"هدف از به‌کارگیری این ربات‌های خاکی‌ابی، ارسال مهمات، غذا و دارو به مناطقی است که عبور از رودخانه‌ها و باتلاق‌ها برای خودروهای معمولی ممکن نیست. همچنین نسخه‌هایی از این سامانه برای تخلیه مجروحان و مقابله با حملات پهپادی بهینه‌سازی شده‌اند."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "2ecfad215b8e",
-"url": "https://www.politico.eu/article/nato-struggles-plug-eastern-air-defense-gaps/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-"title": "‘Stretched’ NATO struggles to plug eastern air-defense gaps",
-"summary": "BRUSSELS — NATO allies are reluctant to commit new air-defense assets to the eastern flank despite pleas from Poland and Romania to counter Russian missiles and drones. Foreign ministers will discuss the issue Wednesday. Four diplomats said limited supplies and reluctance to place national assets under NATO command were holding allies back. Two said that no NATO-level decisions on transferring national capabilities are likely to emerge from the meeting. “The reality is we are a bit stretched,” said one diplomat who, like others, was granted anonymity to speak freely about the sensitive issue. Although the tempo of Russian action from the Baltic to the Black Sea is rising, the alliance’s leadership is sending a message that everything is under control. The alliance’s top commander, U.S. Gen. Alexus Grynkewich, “has all the tools he needs to defend NATO territory and he is currently … examining the deployment of additional assets,” NATO chief Mark Rutte told reporters on Tuesday. One NATO response was to set up a new civilian-military expert group called the Integrated Task Force in September with detailed options for responding to incidents, three diplomats said. That includes guidance on jointly attributing incidents and coordinating economic pressure on Russia. Polish Defense Minister Władysław Kosiniak-Kamysz speaks during a session under the title ‘How Can Europe Build the Military Power It Needs?’ during the Warsaw Security Forum in Warsaw, Poland on October 12, 2026. | Wojtek Radwanski Yet the lack of a more muscular response is frustrating eastern allies. “I would like the alliance to confirm its solidarity not only in words,” Polish Defense Minister Władysław Kosiniak-Kamysz said last week. Poland called on allies to shift critical capabilities like F-35 fighter jets and reconnaissance assets after saying three Russian Kh-101 cruise missiles crashed on its territory last month. While Grynkewich agreed to dispatch one AWACS surveillance aircraft following an emergency alliance meeting last week, there was no agreement on transfers from allies, two NATO diplomats said. A request by Warsaw at the same meeting to shoot down drones and missiles over Ukraine before they reach NATO skies drew a cool reception, the two diplomats said. “There is no consensus on this,” Rutte said Tuesday. In October, Romania similarly requested transfers of equipment in response to attacks by sea and airborne drones against commercial vessels in the Black Sea, but has not yet seen contributions, the two diplomats said. An AMRAAM missile is pictured during an event to unveil Denmark’s new NASAMS ground-based air defense system at the Skalstrup air base, Roskilde, Denmark, on December 17, 2025. | James Brooks/AFP via Getty Images Justin Bronk, a senior research fellow at London’s Royal United Services Institute think tank, said NATO’s eastern flank currently lacks airborne radars with ranges of “hundreds of kilometers” that can spot low-altitude threats like drones. There is also a “big deficit” in U.S.-made AMRAAM and AIM-9 Sidewinder missiles to shoot down aerial threats, he added. Allies are also lagging in sending equipment needed for NATO’s new SDP-12000 air defense plan agreed in July. In part, it shifts the alliance from passive air policing to active defense against drones and missiles and requires air defense systems, counter-drone technologies and interceptors. At a closed-door meeting of ambassadors last Wednesday, NATO Deputy Secretary-General Radmila Shekerinska asked allies to urgently put capabilities under Grynkewich’s authority, two of the diplomats said. “NATO’s air defence is a collective task — it requires contributions from all allies,” said Martin O’Donnell, Grynkewich’s spokesperson. “As Europe continues to spend more on its defence … it is important it does so through NATO.”",
-"ts": 1796191200,
-"date_verified": true,
-"img": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/01/GettyImages-2281919765-scaled.jpg",
-"source": "Politico Europe",
-"country": "بلژیک",
-"lang": "انگلیسی",
-"added": 1796203847.9198112,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "چالش ناتو در تأمین پدافند هوایی جناح شرقی اروپا",
-"paras": [
-"در پی درخواست‌های مکرر لهستان و رومانی برای تقویت پدافند هوایی در برابر حملات موشکی و پهپادی روسیه، اعضای ناتو به دلیل کمبود تجهیزات و تمایل نداشتن به واگذاری سامانه‌های ملی تحت فرماندهی مستقیم این سازمان، در پاسخ به این درخواست‌ها دچار مشکل شده‌اند.",
-"دیپلمات‌های غربی تأیید کرده‌اند که منابع پدافندی کشورهای عضو به شدت محدود است و احتمال نمی‌رود در نشست وزرای خارجه تصمیم فوری برای انتقال تجهیزات جدید اتخاذ شود.",
-"افت توان عملیاتی و فشار بر سامانه‌های موجود موجب شده تا ناتو نتواند به سرعت شکاف‌های پدافندی را در امتداد مرزهای شرقی خود پر کند."
-],
-"format_version": 3,
-"short_format": false
+"جنسن هوانگ، مدیرعامل انویدیا، در یک جلسه ۱۲ ساعته پشت درهای بسته در کنگره آمریکا به دلیل ارتباط با زنی که مظنون به جاسوسی برای چین است و همچنین نحوه توزیع تراشه‌های هوش مصنوعی این شرکت با وجود محدودیت‌های صادراتی، تحت بازجویی شدید قرار گرفت. قانون‌گذاران جمهوری‌خواه، از جمله رؤسای کمیته‌های منتخب چین و روابط خارجی، نسبت به پاسخ‌های هوانگ و عدم توجه وی به مسائل امنیت ملی ابراز ناامیدی کردند.",
+"در این جلسه فاش شد که این زن، که مدیر یک شرکت رایانش ابری در سنگاپور است، حداقل یک بار دسترسی بدون نظارت به دستگاه‌های الکترونیکی شخصی هوانگ داشته است. همچنین نمایندگان کنگره به بررسی کمک مالی ۲۵ میلیون دلاری انویدیا به پروژه سالن رقص دونالد ترامپ و ارتباط زمانی آن با تصمیم دولت برای صدور مجوز فروش تراشه‌های پیشرفته H200 به چین پرداختند.",
+"هوانگ در دفاعیات خود مدعی شد که از مسائل امنیتی یا جاسوسی بودن این فرد بی‌اطلاع بوده است. با این حال، گریگوری میکس، عضو ارشد دموکرات، اعلام کرد که هوانگ اعتراف کرده پیامک‌هایش با ترامپ پاک شده‌اند. دونالد ترامپ همچنان از مدیرعامل انویدیا حمایت کرده و اظهارات او را صادقانه خوانده است. هوانگ قرار است روز پنجشنبه در کمیته بانکی سنا نیز به صورت عمومی شهادت دهد."
+]
+}
 }
 ],
+"ready": [],
 "posted_titles": [
-"UAE eyes $800M Indian missile deal as it diversifies supply: What to know",
-"US Navy faces retention crisis among pilots, flight officers, rear admiral says",
-"Defence minister says Poland would aid NATO allies under attack even before Article 5 of the treaty",
 "Trump on Iran war: 'we don’t think we need an agreement any longer'",
 "Yemeni government forces say 576 operations carried out against Houthis",
 "Turkey sells East Libya two patrol vessels, raising ruler Haftar’s profile",
@@ -3605,11 +3566,14 @@
 "Israel successfully completes first flight test of Arrow 4, set to eventually replace Arrow 2 interceptors",
 "UK couple held in Iran resume hunger strikes: family",
 "Libya National Army commissions Turkish-built patrol vessels at Benghazi",
-"Russian strike on bus station in Ukraine's Kharkiv kills at least six, mayor says"
+"Russian strike on bus station in Ukraine's Kharkiv kills at least six, mayor says",
+"In crackdown on settler violence, forces raid 6 West Bank outposts, arrest 13",
+"Ukraine clears Triton amphibious UGV for frontline use",
+"‘Stretched’ NATO struggles to plug eastern air-defense gaps"
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 8,
+"gemini-3.5-flash-lite": 9,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3
 },
@@ -3634,39 +3598,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "1ae293893150",
-"source": "Al-Monitor",
-"fa_title": "امارات در پی خرید ۸۰۰ میلیون دلاری سامانه‌های موشکی از هند",
-"paras": [
-"امارات متحده عربی در حال مذاکرات پیشرفته با هند برای خرید حداقل پنج سامانه موشکی کروز مافوق‌صوت «براهموس» است. ارزش این قرارداد احتمالی حدود ۸۰۰ میلیون دلار برآورد شده و انتظار می‌رود اوایل سال آینده میلادی نهایی شود.",
-"این اقدام در راستای تلاش ابوظبی برای تنوع‌بخشی به منابع تسلیحاتی و تقویت توان نظامی پس از حملات مکرر در جریان جنگ اخیر با ایران صورت می‌گیرد. این قرارداد شامل خرید باتری‌های ساحلی و هنگ‌های موشکی زمین‌به‌زمین است.",
-"موشک براهموس که محصول مشترک هند و روسیه است، یکی از سریع‌ترین سامانه‌های موشکی کروز عملیاتی در جهان محسوب می‌شود که قابلیت پرتاب از زمین، هوا و دریا را دارد."
-],
-"fingerprint": "fe1c535dee38188e749e55f68525926f7551e3b6f94c8e07f864715b72ee2f7c"
-},
-{
-"id": "6270cb35f1c0",
-"source": "Defense News",
-"fa_title": "بحران خروج خلبانان از نیروی دریایی آمریکا به دلیل فشارهای عملیاتی",
-"paras": [
-"دریادار کریستوفر هیل، از فرماندهان ارشد نیروی دریایی آمریکا، نسبت به بحران جدی در حفظ خلبانان و افسران پروازی هشدار داد. طبق گزارش‌ها، نرخ خروج این نیروها به دلیل فشارهای عملیاتی مداوم و طولانی شدن دوره‌های اعزام به شدت افزایش یافته است.",
-"بنا بر آمارها، حدود ۷۵ درصد از خلبانان جنگنده پس از پایان دوره خدمت الزامی، ارتش را ترک می‌کنند و تنها ۳۶ درصد از خلبانانی که ۱۰ سال خدمت کرده‌اند، تا ۲۰ سالگی خدمت خود باقی می‌مانند. این وضعیت منجر به کمبود شدید تجربه عملیاتی در سطوح تصمیم‌گیری شده است.",
-"جنگ اخیر با ایران، چرخه‌های معمول اعزام ناوهای هواپیمابر را برهم زده و باعث شده ناوها فراتر از برنامه‌های تعمیر و نگهداری خود فعالیت کنند. فرماندهان نظامی تأکید دارند که برای کاهش فشار بر نیروها و کوتاه کردن زمان اعزام‌ها، نیروی دریایی به ظرفیت و ناوگان بزرگ‌تری نیاز دارد."
-],
-"fingerprint": "222fe7d012cee8d0b2816b015e43524b95a9048b9305c86ffd496178e6667f25"
-},
-{
-"id": "9a2d778222b1",
-"source": "Euronews",
-"fa_title": "لهستان: حتی پیش از ماده ۵ به متحدان ناتو کمک می‌کنیم",
-"paras": [
-"وزیر دفاع لهستان اعلام کرد این کشور در صورت وقوع حمله به هر یک از کشورهای پهنه شرقی ناتو، بدون انتظار برای تصمیم کل انسجام، به یاری آن‌ها خواهد شتافت.",
-"به گزارش رسانه‌ها، ورشو آماده است در صورت بروز تحریکات نظامی روسیه، حتی پیش از فعال شدن رسمی ماده ۵ پیمان ناتو، بلافاصله نیرو اعزام کند که این موضع با استقبال لیتوانی روبرو شد.",
-"ولادیسلاو کوسینیاک-کانیش تأکید کرد این تصمیم علاوه بر وفاداری به متحدان، ناشی از منافع امنیتی ملی لهستان است زیرا کشورهای حوزه شرقی خط مقدم دفاعی این کشور محسوب می‌شوند."
-],
-"fingerprint": "c5b86a72df8a5a4c8a21d40dfd7d56ee94de8aa0b1c62bfa59dec55056f9c19a"
-},
 {
 "id": "e9af49193854",
 "source": "Middle East Eye",
@@ -4270,6 +4201,38 @@
 "در مقابل، وزارت دفاع روسیه مدعی شد که پدافند هوایی این کشور بیش از ۸۵۰ پهپاد اوکراینی را طی یک حمله گسترده سرنگون کرده است؛ حمله‌ای که به گفته مقامات روسی حداقل ۳ کشته در مناطق مرزی برجای گذاشت."
 ],
 "fingerprint": "66e0d6aa8f800c5649f47cd8eca1021c8c8d4df7a369e19a11feb2837cddf9f3"
+},
+{
+"id": "64e15c4c6611",
+"source": "Times of Israel",
+"fa_title": "یورش نیروهای اسرائیلی به ۶ پاسگاه غیرقانونی در کرانه باختری و بازداشت ۱۳ نفر",
+"paras": [
+"نیروهای نظامی اسرائیل در راستای مقابله با خشونت شهرک‌نشینان، به ۶ پاسگاه غیرقانونی در کرانه باختری یورش برده و ۱۳ نفر را بازداشت کردند. ارتش اسرائیل اعلام کرد این پاسگاه‌ها منشاء موجی از خشونت‌ها بوده‌اند و عملیات مذکور از هفته‌ها قبل برنامه‌ریزی شده بود.",
+"به گفته فعالان شهرک‌نشین، در جریان این عملیات ۵ پاسگاه به‌طور کامل تخریب شده است."
+],
+"fingerprint": "3723bb0b7d19948f9dbd2105b2f70714c7ed57a22a0afbe5717f4f7cae56b4d6"
+},
+{
+"id": "d237929f7cb9",
+"source": "Defence Blog",
+"fa_title": "تایید رسمی پهپاد زمینی و خاکی‌ابی «تریتون» برای استفاده در خط مقدم اوکراین",
+"paras": [
+"وزارت دفاع اوکراین از تایید و وارد کردن ربات زمینی خاکی‌ابی «تریتون» به کاتالوگ رسمی تجهیزات نظامی این کشور خبر داد. این خودروی بدون سرنشین با همکاری مجموعه فناوری‌های دفاعی Brave1 توسعه یافته و قادر است ۲۰۰ کیلوگرم بار را حمل کرده و تا مسافت ۸ کیلومتر در آب شناور بماند.",
+"ربات تریتون بر روی یک شاسی هشت چرخ حرکت می‌کند و در آب از پیشرانه‌های آبی و پمپ تخلیه خودکار بهره می‌برد. برد عملیاتی این سامانه در خشکی به ۶۰ کیلومتر می‌رسد و به ادعای سازنده، حتی با آسیب دیدن چهار چرخ نیز به حرکت خود ادامه می‌دهد.",
+"هدف از به‌کارگیری این ربات‌های خاکی‌ابی، ارسال مهمات، غذا و دارو به مناطقی است که عبور از رودخانه‌ها و باتلاق‌ها برای خودروهای معمولی ممکن نیست. همچنین نسخه‌هایی از این سامانه برای تخلیه مجروحان و مقابله با حملات پهپادی بهینه‌سازی شده‌اند."
+],
+"fingerprint": "aedcaebe8f05ebe805efd1e68cf72eba28f4f67380f1a11cac1f87aa63e2eb84"
+},
+{
+"id": "2ecfad215b8e",
+"source": "Politico Europe",
+"fa_title": "چالش ناتو در تأمین پدافند هوایی جناح شرقی اروپا",
+"paras": [
+"در پی درخواست‌های مکرر لهستان و رومانی برای تقویت پدافند هوایی در برابر حملات موشکی و پهپادی روسیه، اعضای ناتو به دلیل کمبود تجهیزات و تمایل نداشتن به واگذاری سامانه‌های ملی تحت فرماندهی مستقیم این سازمان، در پاسخ به این درخواست‌ها دچار مشکل شده‌اند.",
+"دیپلمات‌های غربی تأیید کرده‌اند که منابع پدافندی کشورهای عضو به شدت محدود است و احتمال نمی‌رود در نشست وزرای خارجه تصمیم فوری برای انتقال تجهیزات جدید اتخاذ شود.",
+"افت توان عملیاتی و فشار بر سامانه‌های موجود موجب شده تا ناتو نتواند به سرعت شکاف‌های پدافندی را در امتداد مرزهای شرقی خود پر کند."
+],
+"fingerprint": "81a9d06305ec575b77e9a1341a08cf40226038fd690cb6752d31c3b8c03257c6"
 }
 ],
 "uncertain": [
@@ -4544,9 +4507,9 @@
 }
 ],
 "sent_times": [
-1796203941.7902987,
-1796203944.4231858,
-1796203946.9397547
+1796205645.1584923,
+1796205647.7321875,
+1796205650.2726047
 ],
 "selection_fallbacks": 0
 }
