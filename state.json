@@ -1,8 +1,5 @@
 {
 "seen": {
-"6e1857d8d206": 1795934741.0373244,
-"a7e5aacbfe5f": 1795934747.1547494,
-"73e7002f2e0d": 1795934747.1547503,
 "c5efd07a36e8": 1795935641.2879522,
 "9af33cc209a8": 1795935643.70415,
 "59da00214aac": 1795935643.7041507,
@@ -3401,12 +3398,20 @@
 "62215c264fde": 1796193044.8774273,
 "b3c3a8810c8f": 1796193044.8774278,
 "69e138083e1b": 1796193044.877428,
-"a9ad70f7f183": 1796193044.8774283
+"a9ad70f7f183": 1796193044.8774283,
+"6b0f82fd3c38": 1796193942.5770593,
+"bd597658e82d": 1796193942.5773966,
+"62405ae7d333": 1796193943.4122412,
+"31e843a620f4": 1796193943.4122422,
+"4de76238a93d": 1796193943.412243,
+"9c6158bafcbf": 1796193943.4122434,
+"3a7743b1ff6f": 1796193943.4122443,
+"a9decf535ad9": 1796193943.4122448,
+"260c6fb6a562": 1796193943.4122453
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"UN chief says he hopes for peace talks with new Israeli government",
 "Trump says he, Eisenkot and Netanyahu are aligned on Iran war after call with Yashar head",
 "Security Council condemns death of UN rights worker in Houthi jail, demands release of all detainees",
 "'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears",
@@ -3465,13 +3470,14 @@
 "Rubio praises Lebanon for referring Hezbollah case to high court",
 "Israeli landfill closure fuels environmental crisis in occupied West Bank",
 "‘Serious concerns’: Nvidia CEO Jensen Huang grilled in Congress over affair with alleged Chinese spy",
-"Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?"
+"Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
+"US Army probe finds Iranian drone that killed 6 soldiers in Kuwait eluded defenses"
 ],
 "usage": {
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 66,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 71
+"gemini-3.5-flash-lite": 73
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3499,17 +3505,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "05d658e38987",
-"source": "Al-Monitor",
-"fa_title": "امیدواری دبیرکل سازمان ملل به آغاز مذاکرات صلح با دولت جدید اسرائیل",
-"paras": [
-"آنتونیو گوترش، دبیرکل سازمان ملل متحد، در کنفرانس رویترز نکست اعلام کرد که با وجود نیت بخشی از دولت اسرائیل برای الحاق کرانه باختری، به تشکیل دولت جدید در این کشور و امکان ازسرگیری جدی مذاکرات صلح امیدوار است.",
-"گوترش با اشاره به رویکرد دولت فعلی اسرائیل گفت: مشخص است که دست‌کم بخشی از دولت اسرائیل قصد دارد به سمت الحاق کرانه باختری حرکت کند. با این حال، وی افزود که با روی کار آمدن دولت جدید، فرصتی برای پیگیری جدی صلح ایجاد خواهد شد.",
-"این اظهارات در حالی مطرح می‌شود که جامعه جهانی نسبت به سیاست‌های توسعه‌طلبانه در اراضی اشغالی حساسیت بالایی دارد و سازمان ملل همواره بر ضرورت توقف اقدامات یک‌جانبه در کرانه باختری تأکید کرده است."
-],
-"fingerprint": "35acc1e274a1c441b3a9f62810d49625e13594c223c2233ad5373d66088ff973"
-},
 {
 "id": "278657e2a92e",
 "source": "Haaretz",
@@ -4139,6 +4134,16 @@
 "تحلیلگران اقتصادی و صندوق بین‌المللی پول از رشد چشمگیر تورم، کاهش صادرات نفت به دلیل محاصره دریایی بنادر جنوبی و انقباض شدید اقتصادی ایران در سال جاری خبر داده‌اند."
 ],
 "fingerprint": "6126a85712c84addc769ba9bb49231226615d8b30618c7060d253125170fc4e2"
+},
+{
+"id": "9c6158bafcbf",
+"source": "Times of Israel",
+"fa_title": "ناتوانی پدافند در برابر پهپاد ایرانی در کویت",
+"paras": [
+"تحقیقات ارتش ایالات متحده نشان می‌دهد که یک فروند پهپاد ایرانی منجر به کشته شدن ۶ سرباز در کویت شده و توانسته از سامانه‌های دفاعی عبور کند.",
+"نظامیان اظهار داشتند که منابع پزشکی کافی برای واکنش به این حمله وجود نداشته است. با این حال، در این تحقیقات هیچ توصیه ای برای اقدام انضباطی مطرح نشده است."
+],
+"fingerprint": "a0ba87ce435c6f586353d2895ced6f2836b57d54dcf51f566d2bc5a9239182bf"
 }
 ],
 "uncertain": [
@@ -4413,7 +4418,7 @@
 }
 ],
 "sent_times": [
-1796192153.220738
+1796193946.2748399
 ],
 "selection_fallbacks": 0
 }
