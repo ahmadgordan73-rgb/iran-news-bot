@@ -1,7 +1,5 @@
 {
 "seen": {
-"948c263c66af": 1795936537.0760825,
-"13e7f5701028": 1795936537.0760837,
 "aa10dd615c38": 1795936589.9007134,
 "f1e589c88acc": 1795936589.9007146,
 "e8c1b27b5da6": 1795936589.9007156,
@@ -3406,10 +3404,69 @@
 "6bb7e5bc350c": 1796194845.5979252,
 "056a21776822": 1796194845.5979257,
 "62a96a310e53": 1796194845.5979261,
-"94fc070a052b": 1796194845.5979269
+"94fc070a052b": 1796194845.5979269,
+"013ddce7d8f3": 1796195741.6296465,
+"eab6de0484e0": 1796195742.4356513,
+"73316eb024d9": 1796195742.4356523,
+"631f5ebb98d9": 1796195742.435653,
+"b83ed1af8073": 1796195742.4356532,
+"faf97b1b7951": 1796195742.435654,
+"49fbd31b5222": 1796195742.4356549,
+"4ade9a449189": 1796195742.435655,
+"e331ee2e3930": 1796195742.4356554,
+"ec81a385d4dd": 1796195742.4356558,
+"1677f1a9c400": 1796195742.4356568,
+"1a8fcc84534e": 1796195742.435657
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "4ade9a449189",
+"url": "https://www.arabnews.com/energy/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-3014855",
+"title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+"summary": "NEW DELHI: Oil prices extended gains on Wednesday after jumping more than $4 a barrel in the previous session as ​attacks on shipping in the Strait of Hormuz stoked supply concerns. Brent crude futures rose ‌29 cents, or 0.31 percent, to $95.08 a barrel by 07:14 a.m. Saudi time. US West Texas Intermediate crude futures gained 33 cents, or 0.38 percent, to $86.74 a barrel. Both contracts posted monthly losses in November. Markets have been weighing geopolitical risk against rising supply, ​as the",
+"ts": 1796194719.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796195742.4356403,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "افزایش قیمت نفت به دنبال حملات به کشتی‌ها در تنگه هرمز",
+"paras": [
+"بهای معاملات نفت در بازارهای جهانی روز چهارشنبه به دنبال تداوم نگرانی‌ها درباره تامین انرژی و به دنبال حملات به کشتی‌ها در تنگه هرمز، با افزایش روبه‌رو شد.",
+"قراردادهای آتی نفت برنت با ۲۹ سنت افزایش به ۹۵.۰۸ دلار در هر بشکه رسید و نفت خام وست تگزاس اینترمیدیت آمریکا نیز ۳۳ سنت افزایش یافت و به ۸۶.۷۴ دلار در هر بشکه معامله شد."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "631f5ebb98d9",
+"url": "https://www.arabnews.com/world/rubio-attends-nato-meeting-amid-rising-frustration-over-us-handling-of-ukraine-war-3014856",
+"title": "Rubio attends NATO meeting amid rising frustration over US handling of Ukraine war",
+"summary": "US Secretary of State Marco Rubio faces tough questions at a NATO meeting in Brussels amid frustration over the US handling of the Ukraine war. Discussions may include the potential reduction of US troop numbers in Europe.",
+"ts": 1796195108.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796195742.4356453,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "حضور مارکو روبیو در نشست ناتو همزمان با چالش‌های جنگ اوکراین",
+"paras": [
+"مارکو روبیو، وزیر امور خارجه آمریکا، در نشست پیمان آتلانتیک شمالی (ناتو) در بروکسل با پرسش‌های دشواری درباره نحوه مدیریت جنگ اوکراین از سوی واشنگتن روبه‌رو شد.",
+"انتظار می‌رود در جریان این نشست، موضوع کاهش احتمالی تعداد نظامیان آمریکایی مستقر در اروپا نیز مورد بحث و تبادل نظر قرار گیرد."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
 "Bahrain and Jordan strengthen ties amid regional tensions",
 "Lebanese government refers explosives smuggling case to judicial council, state news agency says",
@@ -3476,7 +3533,7 @@
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 66,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 75
+"gemini-3.5-flash-lite": 77
 },
 "exhausted": {
 "gemini-3.6-flash": true,
