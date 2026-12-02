@@ -1,12 +1,5 @@
 {
 "seen": {
-"c5efd07a36e8": 1795935641.2879522,
-"9af33cc209a8": 1795935643.70415,
-"59da00214aac": 1795935643.7041507,
-"0e27c4994a61": 1795935643.704152,
-"f61bb7730767": 1795935643.704153,
-"47a664a80374": 1795935643.7041535,
-"d5d5d9963045": 1795935643.704154,
 "948c263c66af": 1795936537.0760825,
 "13e7f5701028": 1795936537.0760837,
 "aa10dd615c38": 1795936589.9007134,
@@ -3407,14 +3400,17 @@
 "9c6158bafcbf": 1796193943.4122434,
 "3a7743b1ff6f": 1796193943.4122443,
 "a9decf535ad9": 1796193943.4122448,
-"260c6fb6a562": 1796193943.4122453
+"260c6fb6a562": 1796193943.4122453,
+"77077888ce63": 1796194845.5979233,
+"7e155d131956": 1796194845.5979245,
+"6bb7e5bc350c": 1796194845.5979252,
+"056a21776822": 1796194845.5979257,
+"62a96a310e53": 1796194845.5979261,
+"94fc070a052b": 1796194845.5979269
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Trump says he, Eisenkot and Netanyahu are aligned on Iran war after call with Yashar head",
-"Security Council condemns death of UN rights worker in Houthi jail, demands release of all detainees",
-"'Like the Berlin Wall': Estonia closes its border with Russia amid sabotage fears",
 "Bahrain and Jordan strengthen ties amid regional tensions",
 "Lebanese government refers explosives smuggling case to judicial council, state news agency says",
 "UK military aircraft and drone-related exports to UAE soared after start of Sudan war",
@@ -3471,13 +3467,16 @@
 "Israeli landfill closure fuels environmental crisis in occupied West Bank",
 "‘Serious concerns’: Nvidia CEO Jensen Huang grilled in Congress over affair with alleged Chinese spy",
 "Trump’s Operation Economic Outcast at 100 days: How much has Iran suffered?",
-"US Army probe finds Iranian drone that killed 6 soldiers in Kuwait eluded defenses"
+"US Army probe finds Iranian drone that killed 6 soldiers in Kuwait eluded defenses",
+"Live: Saudi Arabia strikes cities across Yemen, Houthi media reports",
+"Houthis claim downing of Israeli drone over Yemen's Saada",
+"Yemeni armed forces say Houthi sites targetted in Marib"
 ],
 "usage": {
 "day": "2026-12-01",
 "gemini-3.1-flash-lite": 66,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 73
+"gemini-3.5-flash-lite": 75
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3505,36 +3504,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "278657e2a92e",
-"source": "Haaretz",
-"fa_title": "توافق ترامپ، آیزنکوت و نتانیاهو بر سر ضرورت مقابله با توان هسته‌ای ایران",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، پس از نخستین گفتگوی تلفنی خود با گادی آیزنکوت، رهبر حزب یشار، اعلام کرد که او و بنیامین نتانیاهو در خصوص ضرورت جلوگیری از دستیابی ایران به سلاح هسته‌ای هم‌نظر هستند.",
-"این اظهارات در حالی مطرح می‌شود که ترامپ یک روز پیش از آن، از اسرائیل خواسته بود تا زمان تشکیل دولتی باثبات، از انجام هرگونه حمله جدید خودداری کند. این هماهنگی نشان‌دهنده همسویی مواضع میان این سه چهره سیاسی در قبال پرونده هسته‌ای ایران است."
-],
-"fingerprint": "301bc1312bcaec2870266ed8e2379d2d3b92a6fe43b7a8fbec537f0bb4303c1e"
-},
-{
-"id": "0f5d7b8fd885",
-"source": "Arab News",
-"fa_title": "شورای امنیت سازمان ملل خواستار آزادی فوری بازداشت‌شدگان توسط انصارالله یمن شد",
-"paras": [
-"شورای امنیت سازمان ملل با صدور بیانیه‌ای، ضمن محکوم کردن شدید مرگ یکی از کارکنان حقوق بشری این سازمان در بازداشت انصارالله یمن، خواستار آزادی فوری و بدون قید و شرط تمامی بازداشت‌شدگان توسط این گروه شد.",
-"محمد الشامی، شهروند یمنی و کارمند دفتر کمیساریای عالی حقوق بشر سازمان ملل، که در ژوئن ۲۰۲۴ بازداشت شده بود، دومین کارمند سازمان ملل است که در کمتر از دو سال گذشته در بازداشت این گروه جان خود را از دست می‌دهد."
-],
-"fingerprint": "9b9b11487d7f45ca5f50b9cff797bb0718aa42a71b6a5ed76b60355c45cdc9db"
-},
-{
-"id": "14fa76231210",
-"source": "France 24",
-"fa_title": "استونی مرزهای خود با روسیه را به دلیل تهدیدات خرابکارانه بست",
-"paras": [
-"کشور استونی در پی وقوع اقدامات خرابکارانه علیه بخش دفاعی این کشور، مرزهای خود با روسیه را بست. سرویس اطلاعات داخلی استونی، مسکو را مسئول این اقدامات دانسته و آن را بخشی از یک کارزار گسترده‌تر روسیه در سراسر اروپا توصیف کرده است.",
-"مقامات استونی این اقدام امنیتی را به دیوار برلین تشبیه کرده‌اند تا بر جدیت وضعیت در مرزهای شرقی خود تأکید کنند."
-],
-"fingerprint": "0abd80ac8248e336a6d815784b4419dc21f1ac53c514ad0409c8920a2c1116c1"
-},
 {
 "id": "e2a44cc72d61",
 "source": "Arab News",
@@ -4144,6 +4113,35 @@
 "نظامیان اظهار داشتند که منابع پزشکی کافی برای واکنش به این حمله وجود نداشته است. با این حال، در این تحقیقات هیچ توصیه ای برای اقدام انضباطی مطرح نشده است."
 ],
 "fingerprint": "a0ba87ce435c6f586353d2895ced6f2836b57d54dcf51f566d2bc5a9239182bf"
+},
+{
+"id": "7e155d131956",
+"source": "France 24",
+"fa_title": "حملات هوایی عربستان به صنعا و الحدیده",
+"paras": [
+"رسانه‌های وابسته به انصارالله یمن از انجام حملات هوایی عربستان سعودی به چندین شهر تحت کنترل این جنبش خبر دادند.",
+"این حملات بامداد چهارشنبه پایتخت یمن، صنعا، و بندر استراتژیک الحدیده در دریای سرخ را هدف قرار داد."
+],
+"fingerprint": "3cb0c5fee32f8321a9a5fe7d96188702df14b94fb373560517516e0cbf4babec"
+},
+{
+"id": "77077888ce63",
+"source": "Middle East Eye",
+"fa_title": "سرنگونی پهپاد اسرائیلی در صعده توسط انصارالله",
+"paras": [
+"سخنگوی نظامی انصارالله یمن مدعی شد که این جنبش یک فروند پهپاد اسرائیلی را در استان صعده سرنگون کرده است.",
+"به گفته وی، این پهپاد در حال انجام فعالیت‌های خصمانه در منطقه بوده است."
+],
+"fingerprint": "795d29824044de0e42cd10f110def8d6ee6e4cbb0bb6fb7bbd898d47a9c029d6"
+},
+{
+"id": "6bb7e5bc350c",
+"source": "Middle East Eye",
+"fa_title": "هدف قرار گرفتن مواضع انصارالله در مارب",
+"paras": [
+"نیروهای مسلح یمن اعلام کردند که انبارها، مقرها و خطوط تدارکاتی انصارالله را در استان مارب هدف قرار داده و منهدم کرده‌اند."
+],
+"fingerprint": "476f40c6f2e68852817043a8c7365c3d921636c6f41a1290cc8bbf3bdcff7696"
 }
 ],
 "uncertain": [
@@ -4418,7 +4416,9 @@
 }
 ],
 "sent_times": [
-1796193946.2748399
+1796194848.2727885,
+1796194850.7131395,
+1796194853.1258495
 ],
 "selection_fallbacks": 0
 }
