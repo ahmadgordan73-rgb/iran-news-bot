@@ -1,11 +1,5 @@
 {
 "seen": {
-"7618f92a87ea": 1795993241.025277,
-"f31deb24b0ba": 1795993241.0253985,
-"a7fe6ed1b7d0": 1795993243.2283568,
-"007908169f6c": 1795993243.2283576,
-"1d62be835e0f": 1795993243.2283578,
-"6395c2145f37": 1795993243.2283585,
 "f2788082f526": 1795994146.349943,
 "28b848eae3c4": 1795995051.6113691,
 "dc873a242250": 1795995051.6113713,
@@ -3736,7 +3730,15 @@
 "7d72231b7e7b": 1796251544.5134807,
 "61c3d4faeb6a": 1796251544.5134814,
 "4146ed1e36b1": 1796251544.513482,
-"53c2d8057bb2": 1796251544.5134828
+"53c2d8057bb2": 1796251544.5134828,
+"e9cc8f36cec3": 1796252446.8685603,
+"18c2a5cab413": 1796252446.8685849,
+"895e9c0281b7": 1796252450.631166,
+"b57ad0f11076": 1796252450.6311667,
+"d025c7a3a723": 1796252450.631168,
+"952fe3f60a9e": 1796252450.6311686,
+"8a69e3c6e49c": 1796252450.631169,
+"d577c8773793": 1796252450.6311696
 },
 "pending": [
 {
@@ -3812,6 +3814,60 @@
 "lang": "انگلیسی",
 "added": 1796251544.5134776,
 "rank": 4,
+"priority": "normal"
+},
+{
+"id": "d577c8773793",
+"url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-protest-beirut-second-evening",
+"title": "Hezbollah supporters protest in Beirut for second evening",
+"summary": "By Raghed Waked and Maya Gebeily Dec 2 (Reuters) - Hezbollah supporters protested across Beirut for a second evening on Wednesday against a government decision to refer to court the case of 13 people accused of smuggling explosives for the Iran-backed group. The decision on Tuesday inflamed political tensions between Hezbollah and the government, led by President Joseph Aoun and Prime Minister Nawaf Salam, which has been seeking the disarmament of Hezbollah since taking office nearly two years ago.",
+"ts": 1796247993,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796252450.6311555,
+"rank": 0,
+"priority": "normal",
+"update_of": "1dc2073ae38b",
+"previous_post": {
+"id": "1dc2073ae38b",
+"fa_title": "ناآرامی در بیروت؛ هواداران حزب‌الله با ارتش لبنان درگیر شدند",
+"paras": [
+"برای دومین روز متوالی، هواداران حزب‌الله لبنان در اعتراض به تصمیم کابینه برای ارجاع پرونده مواد منفجره «ظهر البیدر» به شورای قضایی، دست به تجمع زدند. این اعتراضات در بیروت به مسدود شدن راه‌ها و درگیری با نیروهای ارتش منجر شد.",
+"معترضان با آتش زدن لاستیک و پرتاب سنگ به سمت سربازان، واکنش نشان دادند. ارتش لبنان برای کنترل اوضاع و بازگشایی مسیرها در پایتخت مستقر شده و تلاش می‌کند از گسترش تنش‌ها جلوگیری کند."
+]
+}
+},
+{
+"id": "895e9c0281b7",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-several-towns-west-bank-local-media-report-0",
+"title": "Israeli forces raid several towns in West Bank, local media report",
+"summary": "Israeli forces raid several towns in West Bank, local media report Israeli forces raided several towns in the occupied West Bank in the early hours of Thurday, local media reported. The raids included the towns of Husan, west of Beit Lahm, and Kafr Aqab, north of Jerusalem.",
+"ts": 1796252430,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796252450.6311624,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "952fe3f60a9e",
+"url": "https://www.abc.net.au/news/2026-12-03/david-anthony-hore-awarded-victoria-cross/107455124",
+"title": "Breaking: David Anthony Hore awarded Victoria Cross",
+"summary": "David Anthony Hore has been awarded the Victoria Cross for conspicuous acts of gallantry in action in Afghanistan.",
+"ts": 1796251699,
+"date_verified": true,
+"img": "https://live-production.wcms.abc-cdn.net.au/06607a9a563d702636b291b4a1e1233b?impolicy=wcms_crop_resize&cropH=674&cropW=1198&xPos=0&yPos=84&width=862&height=485",
+"source": "ABC News",
+"country": "استرالیا",
+"lang": "انگلیسی",
+"added": 1796252450.6311643,
+"rank": 2,
 "priority": "normal"
 }
 ],
@@ -4058,7 +4114,7 @@
 "gemini-3.5-flash-lite": 58,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 25
+"gemini-3.1-flash-lite": 26
 },
 "exhausted": {
 "gemini-3.5-flash": true,
