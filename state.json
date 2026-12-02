@@ -1,14 +1,5 @@
 {
 "seen": {
-"5a59a4cf47f2": 1795977942.6807823,
-"ac3623324862": 1795977942.6808171,
-"4ab2d002625b": 1795977942.6809237,
-"a179376d8815": 1795977943.5907872,
-"2df4e8bb8ee2": 1795977943.5907893,
-"9794b0539255": 1795977943.59079,
-"a4eb8460cd8f": 1795977943.5907907,
-"284c2291d2db": 1795977943.5907912,
-"c776dbec63c2": 1795977943.590792,
 "df6d6d726b92": 1795978841.5782,
 "c3ecdd90e83c": 1795978842.27433,
 "ee8ff8cfb3ec": 1795978842.274331,
@@ -3684,24 +3675,17 @@
 "0b687c80e032": 1796236249.6473475,
 "34f891294ee2": 1796236249.647348,
 "1d4e5108be55": 1796236249.6473482,
-"271653bb3a15": 1796236249.6473484
+"271653bb3a15": 1796236249.6473484,
+"ce38f92b8d12": 1796237144.0883813,
+"361b3d96a7c2": 1796237144.0883825,
+"8ac5302dbca1": 1796237144.088383,
+"86b9a8448f43": 1796237144.0883834,
+"e0e74a089a10": 1796237144.088384,
+"8540bd7a571c": 1796237144.0883842,
+"0062c29529bd": 1796237144.0883849
 },
-"pending": [
-{
-"id": "d593b5383bd6",
-"url": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
-"title": "China could ‘launch something major’ after Taiwan’s 2028 elections, Taiwanese official warns",
-"summary": "The 2028 threat “might get delayed,” Taiwanese Deputy Minister for Foreign Affairs Chen Ming-chi told Breaking Defense, “but still … the danger is there.”",
-"ts": 1796231642,
-"date_verified": true,
-"img": "",
-"source": "Breaking Defense",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796232645.9676902,
-"rank": 4,
-"priority": "normal"
-},
+"pending": [],
+"ready": [
 {
 "id": "048843695c31",
 "url": "https://www.arabnews.com/middle-east/eu-naval-force-boards-suspected-russian-shadow-fleet-vessel-in-arabian-sea-3014963",
@@ -3715,10 +3699,16 @@
 "lang": "انگلیسی",
 "added": 1796235347.394853,
 "rank": 0,
-"priority": "normal"
-}
+"priority": "normal",
+"limited_access": true,
+"fa_title": "رهگیری و بازرسی یک فروند کشتی ناوگان سایه روسیه در دریای عرب",
+"paras": [
+"نیروهای کماندوی نیروی دریایی اسپانیا مستقر در اقیانوس هند، یک فروند کشتی مشکوک به وابستگی به ناوگان سایه روسیه را در دریای عرب توقیف و بازرسی کردند.",
+"این شناور بدون پرچم بوده و در زمان بازرسی تنها حامل آب تعادل بوده است. هدف از فعالیت این ناوگان، تلاش برای دور تحریم‌ها عنوان شده است."
 ],
-"ready": [
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "f649eb913183",
 "url": "https://www.al-monitor.com/originals/2026/12/oil-breaches-96-hormuz-tensions-unsettle-markets-despite-supply-gains",
@@ -3739,6 +3729,30 @@
 "قیمت نفت برنت در روز چهارشنبه به دنبال حملات جدید به کشتی‌ها در تنگه هرمز و تشدید نگرانی‌ها درباره امنیت عرضه، از مرز ۹۶ دلار در هر بشکه فراتر رفت.",
 "این افزایش قیمت پس از آن رخ داد که سپاه پاسداران از اصابت مین‌های دریایی به پنج تانکر در تنگه هرمز خبر داد و مرکز عملیات تجارت دریایی بریتانیا نیز از برخورد یک پرتابه ناشناس به یک نفتکش ال‌ان‌جی خبر داد.",
 "این رخدادها توانست افت شدید قیمت‌ها در ماه گذشته میلادی را تا حدودی جبران کند و سایه تنش‌های منطقه‌ای را دوباره بر بازارهای جهانی انرژی بگستراند."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "d593b5383bd6",
+"url": "https://breakingdefense.com/2026/12/china-could-launch-something-major-after-taiwans-2028-elections-taiwanese-official-warns/",
+"title": "China could ‘launch something major’ after Taiwan’s 2028 elections, Taiwanese official warns",
+"summary": "The 2028 threat “might get delayed,” Taiwanese Deputy Minister for Foreign Affairs Chen Ming-chi told Breaking Defense, “but still … the danger is there.”",
+"ts": 1796231642,
+"date_verified": true,
+"img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/261201_taiwan_spec_ops_GettyImages-2298929826-e1796158203739.jpg",
+"source": "Breaking Defense",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796232645.9676902,
+"rank": 4,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "احتمال اقدام بزرگ نظامی چین علیه تایوان پس از انتخابات ۲۰۲۸",
+"paras": [
+"یک مقام ارشد تایوانی اعلام کرد که مقامات این جزیره با توجه به برگزاری انتخابات ریاست‌جمهوری در سال ۲۰۲۸، احتمال می‌دهند چین پس از آن تاریخ دست به اقدام نظامی بزرگی علیه تایوان بزند.",
+"چن مینگ‌چی، معاون وزیر خارجه تایوان، در مجمع امنیت بین‌المللی هالیفاکس گفت که این تاریخ نسبت به برآورد قبلی سال ۲۰۲۷ کمی به تأخیر افتاده است، اما خطر حمله همچنان پابرجاست.",
+"وی همچنین با اشاره به چالش تأخیر در تحویل تسلیحات آمریکایی به دلیل تحولات خاورمیانه، از آغاز تحویل جنگنده‌های اف-۱۶ وعده‌داده شده به تایوان خبر داد."
 ],
 "format_version": 3,
 "short_format": false
@@ -3808,7 +3822,7 @@
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 54,
+"gemini-3.5-flash-lite": 56,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 3
