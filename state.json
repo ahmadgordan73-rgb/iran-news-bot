@@ -1,12 +1,5 @@
 {
 "seen": {
-"e94d1ac9c94c": 1795941043.8656974,
-"bdfa8f27655a": 1795941043.8659098,
-"fd5ccd091748": 1795941047.673544,
-"2111438d4141": 1795941047.6735458,
-"4658380ee38f": 1795941047.6735463,
-"e3b10122ade3": 1795941047.6735468,
-"879b99c6b6a3": 1795941047.6735473,
 "d54227466903": 1795941942.647498,
 "24d4a8d0e432": 1795941942.6475334,
 "bd0f7686b1f6": 1795941947.2038,
@@ -3449,36 +3442,17 @@
 "33181b8c8113": 1796199368.134529,
 "881da7cc8e52": 1796199368.13453,
 "0e1657528ac7": 1796199368.1345305,
-"233f599bbaaf": 1796199368.1345308
+"233f599bbaaf": 1796199368.1345308,
+"6a5d7f639c04": 1796200253.8473952,
+"bed8a53ae97e": 1796200254.6557717,
+"f6bd592f4a59": 1796200254.655773,
+"3f8cac2a4c87": 1796200254.655774,
+"1b05865b4eb3": 1796200254.6557744,
+"cdd334a90eac": 1796200254.655775
 },
 "pending": [],
-"ready": [
-{
-"id": "881da7cc8e52",
-"url": "https://www.arabnews.com/world/cargo-ship-carrying-russian-corn-sinks-off-irans-caspian-port-of-anzali-15-crew-missing-3014861",
-"title": "Cargo ship carrying Russian corn sinks off Iran's Caspian port of Anzali, 15 crew missing",
-"summary": "A cargo ship with 2,800 metric tons of Russian corn sank near Iran’s port of Anzali, with 15 crew members reported missing.",
-"ts": 1796197544.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796199368.134524,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "غرق شدن کشتی حامل ذرت روسی در نزدیکی بندر انزلی و مفقود شدن ۱۵ خدمه",
-"paras": [
-"یک کشتی باری حامل ۲ هزار و ۸۰۰ تن ذرت روسی در نزدیکی بندر انزلی در دریای خزر غرق شد. بر اساس گزارش‌های اولیه، ۱۵ نفر از خدمه این کشتی مفقود شده‌اند."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
-"Spain judge seeks ICC review of Maersk over Israel-bound military shipments",
 "YFQ-42A Vengeance becomes first CCA to fire air-to-air munition from internal weapons bay",
 "Trump says US ‘not looking’ for a deal with Iran",
 "Beirut in turmoil: Hezbollah supporters riot as Lebanon escalates explosives smuggling case",
@@ -3536,12 +3510,14 @@
 "Four days to form a government: Eisenkot still at odds with ultra-Orthodox parties over military draft",
 "Cargo ship carrying Russian corn sinks off Iran’s Caspian port of Anzali, 15 crew missing, Fars reports",
 "Rubio attends NATO meeting amid rising frustration over US handling of Ukraine war",
-"Rubio meets NATO ministers amid deepening divisions over Russia"
+"Rubio meets NATO ministers amid deepening divisions over Russia",
+"Massive Ukraine drone attack kills at least three people in Russia, authorities say",
+"Cargo ship carrying Russian corn sinks off Iran's Caspian port of Anzali, 15 crew missing"
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 2,
-"gemini-3.6-flash": 2
+"gemini-3.5-flash-lite": 3,
+"gemini-3.6-flash": 3
 },
 "exhausted": {},
 "models": {
@@ -3564,26 +3540,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "f250635dd4e3",
-"source": "Al-Monitor",
-"fa_title": "ارجاع پرونده قاچاق مواد منفجره حزب‌الله به شورای قضایی لبنان",
-"paras": [
-"دولت لبنان در اقدامی بی‌سابقه، پرونده ۱۳ متهم به قاچاق مواد منفجره برای حزب‌الله را به شورای قضایی ارجاع داد. این شورا مسئول رسیدگی به پرونده‌های امنیت ملی است و احکام آن غیرقابل تجدیدنظر است. در پی این تصمیم، حامیان حزب‌الله با مسدود کردن جاده‌های اصلی بیروت، از جمله مسیر فرودگاه، دست به اعتراضات گسترده زدند.",
-"حزب‌الله پیش‌تر اعلام کرده بود که این محموله مواد منفجره که در ماه اکتبر کشف شد، برای استفاده در درگیری‌ها علیه اسرائیل بوده است. این اقدام دولت، تنش‌های سیاسی میان حزب‌الله و کابینه نجیب میقاتی را به شدت افزایش داده است. دو وزیر وابسته به حزب‌الله نیز در اعتراض به این تصمیم، جلسه کابینه را ترک کردند.",
-"این تحولات در حالی رخ می‌دهد که مخالفان حزب‌الله در لبنان، پس از تضعیف این گروه در جنگ سال ۲۰۲۴، تلاش‌های خود را برای خلع سلاح آن افزایش داده‌اند. ارتش لبنان با استقرار در ورودی ضاحیه جنوبی بیروت، تلاش کرد مانع از گسترش اعتراضات شود، اما معترضان با سردادن شعار، این اقدام دولت را مشارکت در تجاوز علیه مقاومت خواندند."
-],
-"fingerprint": "b9ab94d305ab8e140e308090dbfa0d8faa2f668838bf757b293084359d8f588d"
-},
-{
-"id": "ce304f525b62",
-"source": "Arab News",
-"fa_title": "درخواست قاضی اسپانیایی برای بررسی قضایی شرکت مرسک به دلیل ارسال سلاح به اسرائیل",
-"paras": [
-"یک قاضی اسپانیایی از دیوان کیفری بین‌المللی درخواست کرده است تا اقدامات شرکت کشتیرانی مرسک را در رابطه با حمل محموله‌های نظامی به مقصد اسرائیل بررسی کند. این قاضی احتمال داده است که این فعالیت‌ها مصداق جنایت علیه بشریت باشد."
-],
-"fingerprint": "103f79b0fba417c49bf8124ec0973f9a20ddfb509a8e6c13fb39230fb8d59727"
-},
 {
 "id": "15670acb01b7",
 "source": "Defense News",
@@ -4200,6 +4156,25 @@
 "علاوه بر این، ایالات متحده با اکثر متحدان ناتو درباره حملات اوکراین به پالایشگاه‌های نفت در عمق خاک روسیه اختلاف دارد. در حالی که مقامات ناتو از هدف قرار دادن زیرساخت‌های نظامی روسیه دفاع می‌کنند، مقامات آمریکایی انتقاد کرده‌اند که این حملات تاثیری در کند کردن پیشروی‌های مسکو نداشته است. همچنین تغییرات یک‌جانبه ترامپ در بیانیه مشترک اخیر با ناتو، تردیدهایی را درباره میزان تعهد واشنگتن ایجاد کرده است."
 ],
 "fingerprint": "4d222584bd4b6cfc0c0fffb14dc6a113fd0d81002c4801081eecf57ff0c20b12"
+},
+{
+"id": "3f8cac2a4c87",
+"source": "France 24",
+"fa_title": "حمله پهپادی گسترده اوکراین به منطقه بریاسنک روسیه با سه کشته",
+"paras": [
+"مقامات روسیه روز چهارشنبه اعلام کردند در جریان حمله پهپادی گسترده اوکراین طی شب گذشته به منطقه مرزی بریاسنک، اصابت یک پهپاد به یک خودروی غیرنظامی حداقل سه کشته بر جای گذاشته است.",
+"این موج از حملات پهپادی تنها یک روز پس از حمله موشک بالستیک روسیه به کی‌یف رخ داد که در جریان آن دست‌کم پنج نفر کشته و ده ها تن دیگر زخمی شدند."
+],
+"fingerprint": "5ad2fb7947eeb2e94d374f8183aa4eed32b0de24f5df1d7235a9376f0fcd69dc"
+},
+{
+"id": "881da7cc8e52",
+"source": "Arab News",
+"fa_title": "غرق شدن کشتی حامل ذرت روسی در نزدیکی بندر انزلی و مفقود شدن ۱۵ خدمه",
+"paras": [
+"یک کشتی باری حامل ۲ هزار و ۸۰۰ تن ذرت روسی در نزدیکی بندر انزلی در دریای خزر غرق شد. بر اساس گزارش‌های اولیه، ۱۵ نفر از خدمه این کشتی مفقود شده‌اند."
+],
+"fingerprint": "3a35ad2482f1017ee040e8ebcaaaf2f5f31bad28caa90dbd6c02489724e9e646"
 }
 ],
 "uncertain": [
@@ -4474,9 +4449,9 @@
 }
 ],
 "sent_times": [
-1796198620.19378,
-1796198622.9430559,
-1796199466.2014427
+1796199466.2014427,
+1796200285.5309796,
+1796200288.0830097
 ],
 "selection_fallbacks": 0
 }
