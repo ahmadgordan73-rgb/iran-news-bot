@@ -1,9 +1,5 @@
 {
 "seen": {
-"d726961f813b": 1795990542.1816008,
-"c2c905ba8ebb": 1795990543.044168,
-"894629651608": 1795990543.0441687,
-"176352baccd2": 1795990543.0441692,
 "c17def9459f7": 1795991442.9252474,
 "5991a9656df3": 1795991442.9252903,
 "bbc5789c6ab5": 1795991443.4825945,
@@ -3727,7 +3723,14 @@
 "06b8565071ab": 1796248862.3056202,
 "5981ff17bf73": 1796248862.3056204,
 "151a6d0b2d8a": 1796248862.3056207,
-"38bac0c6b228": 1796248862.305622
+"38bac0c6b228": 1796248862.305622,
+"98b964588bb9": 1796249746.6803226,
+"b5c2aaf2a5d7": 1796249746.6803243,
+"8d3fc12282e9": 1796249751.766576,
+"42b1ec0de8d4": 1796249751.766577,
+"288e381224f7": 1796249751.7665777,
+"3be0b74f064c": 1796249751.7665782,
+"4edb3ed4fe1b": 1796249751.7665784
 },
 "pending": [
 {
@@ -3742,6 +3745,59 @@
 "country": "اسرائیل",
 "lang": "انگلیسی",
 "added": 1796247951.45774,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "288e381224f7",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-says-talks-form-government-continue",
+"title": "Eisenkot says talks to form government continue",
+"summary": "Eisenkot says talks to form government continue Would-be Israeli prime minister Gadi Eisenkot said he was continuing talks with potential partners to form a new government. His statement came after Naftali Bennet said he opposes the formation of a government backed by the Arab-led Joint List, which dealt a major blow to efforts to form a minority government. Eisenkot has until Sunday to form a government, with a possible 14-day extension from Israeli President Isaac Herzog.",
+"ts": 1796249086,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796249751.766566,
+"rank": 0,
+"priority": "normal",
+"update_of": "583a2169d333",
+"previous_post": {
+"id": "583a2169d333",
+"fa_title": "تنش‌های سیاسی در اسرائیل؛ گادی آیزنکوت در آستانه برکناری نتانیاهو",
+"paras": [
+"تنش‌های سیاسی در اسرائیل با برگزاری تجمعات اعتراضی علیه دولت بنیامین نتانیاهو به اوج رسیده است. در حالی که نخست‌وزیر اسرائیل با مخالفت‌های گسترده در خصوص ائتلاف‌های دولتی روبه‌رو است، گزارش‌ها حاکی از آن است که گادی آیزنکوت، رهبر اپوزیسیون، در آستانه جایگزینی نتانیاهو قرار دارد."
+]
+}
+},
+{
+"id": "3be0b74f064c",
+"url": "https://www.arabnews.com/middle-east/23-children-dead-in-gaza-in-2-months-as-residents-brace-for-another-major-storm-aid-group-says-3014980",
+"title": "23 children dead in Gaza in 2 months as residents brace for another major storm, aid group says",
+"summary": "LONDON: At least 23 children in Gaza died over the past two months as a result of disease, flooding, freezing conditions and Israeli airstrikes, British charity Save the Children said on Wednesday. Meanwhile, the territory is facing a second major storm in the space of a month, which represents another threat to Palestinian families still recovering from severe flooding in early November. Nearly 200,000 children live in areas at extremely high risk of flooding, according to the aid organization.",
+"ts": 1796248814.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796249751.7665725,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "4edb3ed4fe1b",
+"url": "https://www.timesofisrael.com/5-idf-soldiers-suspended-over-recent-nationalist-attacks-on-west-bank-palestinians/",
+"title": "5 IDF soldiers suspended over recent ‘nationalist’ attacks on West Bank Palestinians",
+"summary": "Army confiscates weapons from off-duty troops who took part in violence, including weekend attack on electrical workers",
+"ts": 1796248095.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796249751.7665749,
 "rank": 2,
 "priority": "normal"
 }
@@ -3934,7 +3990,7 @@
 "gemini-3.5-flash-lite": 58,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 21
+"gemini-3.1-flash-lite": 22
 },
 "exhausted": {
 "gemini-3.5-flash": true,
