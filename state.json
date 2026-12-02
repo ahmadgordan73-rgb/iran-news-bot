@@ -1,20 +1,5 @@
 {
 "seen": {
-"ff8f999ae443": 1795968039.355539,
-"cb4a62a43062": 1795968039.355543,
-"d152672a8894": 1795968039.3556302,
-"2bf698d472d3": 1795968039.355961,
-"e91299a044b6": 1795968039.3559623,
-"126f6fc03592": 1795968040.0251791,
-"605dbab21450": 1795968040.0251803,
-"194bb4bc1c85": 1795968040.0251808,
-"c84d8239231e": 1795968040.0251815,
-"6bf1fb74c654": 1795968040.0251822,
-"269b2a54dbba": 1795968040.0251825,
-"e359ec6336ee": 1795968040.0251834,
-"2a0e81f36f8d": 1795968040.0251837,
-"86941d8e56cd": 1795968040.0251842,
-"261987b641ae": 1795968040.025185,
 "d75b4eb30521": 1795968948.5828667,
 "3f7c2b95ff49": 1795968949.354587,
 "de27e62ee944": 1795968949.3545885,
@@ -3611,7 +3596,25 @@
 "9724527f4cb1": 1796226344.9188023,
 "dfe04527e09f": 1796226344.9188032,
 "22b8ff70043e": 1796226344.9188035,
-"c68ff55f4e80": 1796226344.9188037
+"c68ff55f4e80": 1796226344.9188037,
+"5696f48fa14f": 1796227246.711436,
+"f297ec066de7": 1796227246.7114367,
+"e556f0d6d8f2": 1796227246.7114372,
+"6c3d34a4acc5": 1796227246.7114375,
+"f78a06077f5e": 1796227246.711438,
+"545643dc530c": 1796227246.7114387,
+"66416eddecd5": 1796227246.711439,
+"9e2cce5c58ff": 1796227246.7114396,
+"5df5416cef5e": 1796227246.7114396,
+"174f29bdacb0": 1796227246.7114403,
+"616486d1c986": 1796227246.7114406,
+"d5b75c5a6add": 1796227246.7114408,
+"7baa989e4b9f": 1796227246.7114418,
+"20f4b5c1f976": 1796227246.7114422,
+"c62347ff0ec8": 1796227246.7114425,
+"9cc85e4f10bb": 1796227246.7114427,
+"41678b326ff0": 1796227246.711443,
+"3cc5604e7785": 1796227246.7114432
 },
 "pending": [
 {
@@ -3675,82 +3678,63 @@
 "added": 1796226344.9187944,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "f297ec066de7",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-jazan",
+"title": "Saudi-led coalition says it intercepted Houthi missile targeting Jazan",
+"summary": "Saudi-led coalition says it intercepted Houthi missile targeting Jazan The Saudi-led coalition said it had intercepted and destroyed a Houthi missile targeting Jazan on Wednesday evening. This was the second attack targeting the southern region of the kingdom on Wednesday, as the coalition announced earlier in the day that it had intercepted a drone targeting the region.",
+"ts": 1796226883,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796227246.7114263,
+"rank": 0,
+"priority": "normal",
+"update_of": "95ebdfcc65f8",
+"previous_post": {
+"id": "95ebdfcc65f8",
+"fa_title": "رهگیری پهپاد و موشک بالستیک انصارالله یمن در آسمان عربستان",
+"paras": [
+"سامانه‌های پدافند هوایی ائتلاف به رهبری عربستان سعودی یک فروند پهپاد متعلق به انصارالله یمن را که به سمت منطقه ریاض در حرکت بود، رهگیری و منهدم کردند.",
+"ترکی المالکی، سخنگوی ائتلاف، همچنین اعلام کرد که پیش از این حمله نیز یک فروند موشک بالستیک شلیک‌شده از سوی انصارالله به سمت منطقه جازان توسط پدافند هوایی انهدام یافته است."
+]
+}
+},
+{
+"id": "d5b75c5a6add",
+"url": "https://www.al-monitor.com/originals/2026/12/russia-says-ukraine-used-albanian-coast-attacks-russian-vessels-libya",
+"title": "Russia says Ukraine used Albanian coast for attacks on Russian vessels off Libya",
+"summary": "MOSCOW, Dec 2 (Reuters) - Russia summoned the Albanian and Libyan ambassadors to protest over what it described as a Ukrainian attack on transiting Russian vessels at the port of Benghazi in eastern Libya on November 22, the Russian Foreign Ministry said on Wednesday. Ukraine has said it was behind the attacks off Libya, as well as a strike on a Russian military-linked cargo ship in the Gulf of Finland on November 21, sparking concerns that the war in Ukraine may spill over to a wider region.",
+"ts": 1796226418,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796227246.7114332,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "20f4b5c1f976",
+"url": "https://www.haaretz.com/israel-news/security-aviation/2026-12-02/ty-article/.premium/israel-investing-in-microwave-anti-drone-weapons-defense-official-says/000001a2-3713-df92-a1ff-77fffa100000",
+"title": "Israel investing in microwave anti-drone weapons, defense official says",
+"summary": "Israeli defense firms Rafael and Elbit are developing systems that could disable multiple drones at once. Researchers say they need large amounts of power and that spreading radiation could harm operators and nearby troops",
+"ts": 1796226134,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-371c-df92-a1ff-77ff5f5b0000/f2/cb/3629efe54a9eaebb9811ce48447b/whatsapp-image-2026-12-02-at-11-54-37.jpeg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796227246.7114348,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "3220d8ac2a44",
-"url": "https://www.navalnews.com/naval-news/2026/12/royal-navy-kraken-k3-usv-hms-stirling-castle/",
-"title": "Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle",
-"summary": "The Royal Navy has completed its first warship-based launch and recovery of a Kraken K3 SCOUT uncrewed surface vessel (USV), operating the craft from HMS Stirling Castle using an inflatable cradle system. Royal Navy press release The Royal Navy has launched and recovered a Kraken K3 SCOUT uncrewed surface vessel from a warship for the first time. The proof-of-concept trial saw the vessel be hoisted into the water from HMS Stirling Castle using the Integral Naval Systems’ IN-LARS cradle. IN-LARS is an inflatable cradle that fits onto the ship’s existing lifting gear. The K3 enters the water in the cradle and is released from it without sailors having to be on the waterline. For recovery, the cradle is towed alongside or astern of the ship. The K3 drives into it, the cradle secures it and the ship lifts it back on board. Because the cradle is inflatable and surrounds the K3, it cushions both boat and ship during launch and recovery, and therefore lowers the risk of damage in rougher seas like the North Atlantic, where normal davit launches are often challenging and dangerous. The main aim is to take people away from the waterline. Launching and recovering small boats is one of the riskier jobs at sea, and keeping people out of dull, dirty and dangerous work is one of the fundamental principles of hybrid navy. Neither the K3 nor the ship needs to be modified – the cradle can work across the wider fleet, not just on purpose-built ships. “These trials help provide another option for the launch and recovery of 1st Autonomous Squadron craft, increasing flexibility in where and how we are operated.” Commander Helen Coxon, Commanding Officer of 1st Autonomous Squadron Commanding Officer of HMS Stirling Castle, Commander Phil Harper, said: “Stirling Castle is proud to have been involved with this trial. The launch system is a robust, simple, British-designed solution to a key problem in autonomous naval warfare, and brings the hybrid navy one step closer.” The IN-LARS system gives the K3 vessels a new and practical way to work alongside the surface fleet, operating from a mothership in a range of sea states. Kraken K3 Scout USVs deployed to the sea (Royal Navy picture) Deployed from a warship, K3 can provide a rapid response, screen ahead of the ship for threats and provide an additional layer of force protection. It builds on the A400M airdrop trial the RN supported in July 2026. With that, K3 can now be deployed from land, sea and air, extending the reach of the capability. – End – Check out our interview with Kraken at Eurosatory 2026: The post Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle appeared first on Naval News .",
-"ts": 1796221440,
-"date_verified": true,
-"img": "https://www.youtube.com/embed/im8DRhQUWP0",
-"source": "Naval News",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796221847.2653294,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1,
-"fa_title": "آزمایش موفق سامانه پرتاب شناور بدون سرنشین در نیروی دریایی انگلیس",
-"paras": [
-"نیروی دریایی سلطنتی بریتانیا برای نخستین بار موفق شد یک شناور سطحی بدون سرنشین از نوع کراکن را از روی یک ناو جنگی به آب انداخته و آن را بازیابی کند.",
-"این آزمایش با استفاده از سامانه گهواره‌ای بادی انجام شد که روی تجهیزات بالابر موجود روی ناو استرلینگ کسل نصب شده بود. این سامانه به کاهش خطرات ناشی از عملیات در دریاهای مواج کمک می‌کند.",
-"استفاده از این فناوری جدید به نیروی دریایی بریتانیا امکان می‌دهد بدون به خطر انداختن ملوانان در خط آب، شناورهای بدون سرنشین خود را برای ماموریت‌های حفاظتی و شناسایی به کار گیرد."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "e6eac4ee3038",
-"url": "https://www.military.com/new-congressional-defense-bill-amendment-would-cut-off-iran-war-funding-and-trumps-war-machine",
-"title": "New Congressional Defense Bill Amendment Would Cut Off Iran War Funding and 'Trump’s War Machine'",
-"summary": "The measure would block Pentagon money for most military action against Iran and demand readiness reports, but its path in Congress is narrow.",
-"ts": 1796224163,
-"date_verified": true,
-"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/ap26326538524628.jpg",
-"source": "Military.com",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796224544.8276665,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "طرح سناتورهای آمریکایی برای قطع بودجه جنگ با ایران",
-"paras": [
-"سه سناتور دموکرات ایالات متحده متمم جدیدی را پیشنهاد کرده‌اند که هدف آن جلوگیری از تخصیص هرگونه بودجه جدید پنتاگون برای استفاده از زور علیه ایران است، مگر در مواردی که دفاع از حملات یا تخلیه شهروندان آمریکایی باشد.",
-"این طرح خواستار توقف هزینه‌های نظامی جنگ با ایران تا زمان تصویب قانونی آن توسط کنگره است. هزینه‌های مستقیم نظامی آمریکا در این درگیری تا اواسط نوامبر به ۴۸.۳ میلیارد دلار رسیده و دولت درخواست بودجه اضطراری بیشتری کرده است.",
-"این متمم همچنین وزارت دفاع را ملزم به ارائه گزارش‌های دوره‌ای درباره وضعیت آمادگی نیروها و خسارات وارده می‌کند. با این حال، با توجه به ترکیب کنگره، تصویب این طرح با چالش جدی روبرو است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "01ede2905cc3",
-"url": "https://www.defensedaily.com/critical-materials-group-divergent-partner-on-future-munitions-production/advanced-transformational-technology/",
-"title": "Critical Materials Group, Divergent Partner On Future Munitions Production",
-"summary": "Startups Critical Materials Group (CMG), an energetics manufacturer, and Divergent, which has an advanced manufacturing system, have partnered to explore a collaborative approach to the development and production of next-generation […]",
-"ts": 1796223582,
-"date_verified": true,
-"img": "https://www.defensedaily.com/wp-content/uploads/2025/07/dd-yoast-fallback-2025.png",
-"source": "Defense Daily",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796223648.0808663,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "همکاری دو استارتاپ برای توسعه تولید نسل جدید مهمات",
-"paras": [
-"شرکت‌های نوپای کریتیکال مادیالز گروپ و دایورجنت برای توسعه و تولید اجزای نسل آینده مهمات با یکدیگر شراکت کردند.",
-"این همکاری شامل تلفیق تولید خودکار مواد منفجره و سیستم تولید پیشرفته نرم‌افزاری برای ساخت سازه‌های فلزی پیچیده است.",
-"این اقدام در راستای تلاش‌های جاری برای تقویت زنجیره تامین و تولید تسلیحات نظامی صورت می‌گیرد."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "351de6016bc8",
 "url": "https://www.arabnews.com/middle-east/us-treasury-says-moves-to-isolate-irans-economy-are-working-3014920",
@@ -3799,9 +3783,6 @@
 }
 ],
 "posted_titles": [
-"UN investigation finds Israel committed war crimes in Lebanon",
-"Planet Labs opens Berlin satellite factory to boost Europe's access to Earth observation data",
-"EU’s Russian LNG bill hits €10bn as import ban looms",
 "Iran threatens Gulf oil exports as Trump says he’s not looking for a deal",
 "Gun violence in Israel’s Arab communities surges 376% in a decade as residents fear leaving home",
 "Rubio praises Lebanon for referring Hezbollah case to high court",
@@ -3858,11 +3839,14 @@
 "U.S. Air Force wants humanoid robots for aircraft maintenance",
 "Iranian drone that killed 6 soldiers in Kuwait evaded US defenses, Army inquiry says",
 "US Treasury says 'dominoes are falling for Iranian regime'",
-"Exclusive-US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions"
+"Exclusive-US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
+"Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle",
+"New Congressional Defense Bill Amendment Would Cut Off Iran War Funding and 'Trump’s War Machine'",
+"Critical Materials Group, Divergent Partner On Future Munitions Production"
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 40,
+"gemini-3.5-flash-lite": 41,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 3
@@ -3893,39 +3877,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "b9fa72711e8b",
-"source": "Middle East Eye",
-"fa_title": "گزارش سازمان ملل: اسرائیل و حزب‌الله مرتکب جنایات جنگی شده‌اند",
-"paras": [
-"یک هیئت تحقیق سازمان ملل متحد روز سه‌شنبه با انتشار گزارشی اعلام کرد که اسرائیل در جریان درگیری‌های امسال در لبنان، مرتکب جنایات جنگی شده است. بازرسان سازمان ملل در این گزارش به موارد متعددی از جمله جابه‌جایی اجباری گسترده جمعیت در جنوب لبنان اشاره کرده‌اند.",
-"در بخش دیگری از این گزارش، حملات مرگبار پهپادی اسرائیل به غیرنظامیان، از جمله نیروهای امدادی با لباس فرم، به عنوان مصادیق جنایت جنگی طبقه‌بندی شده است. این اقدامات بخشی از یافته‌های تیم تحقیق سازمان ملل درباره نقض حقوق بین‌الملل در منطقه عنوان شده است.",
-"این گزارش همچنین حزب‌الله لبنان را به ارتکاب جنایات جنگی در مناطق شمالی اسرائیل متهم کرده است. این یافته‌ها در حالی منتشر می‌شود که تنش‌های نظامی در مرزهای لبنان و سرزمین‌های اشغالی همچنان ادامه دارد و بررسی‌های نهادهای بین‌المللی بر ابعاد حقوقی این درگیری‌ها متمرکز شده است."
-],
-"fingerprint": "10fbb5e10b7e49d40aff5ff293424daeb844f615521d9a62253cce8379f374e7"
-},
-{
-"id": "a4e7394767ea",
-"source": "Euronews",
-"fa_title": "افتتاح کارخانه ماهواره‌سازی پلنت لبز در برلین برای تقویت نظارت فضایی اروپا",
-"paras": [
-"شرکت آمریکایی پلنت لبز با افتتاح یک مرکز تولید جدید در برلین، ظرفیت ساخت ماهواره‌های خود را در اروپا افزایش داد. این اقدام در حالی صورت می‌گیرد که اروپا در پی کاهش وابستگی به فناوری‌های آمریکایی و تقویت حاکمیت فضایی خود در مواجهه با مخاطرات امنیتی فزاینده است.",
-"این شرکت که پیش‌تر ماهواره‌های خود را تنها در سان‌فرانسیسکو تولید می‌کرد، اکنون با هدف دو برابر کردن ظرفیت تولید، فعالیت‌های خود را در آلمان گسترش داده است. داده‌های ماهواره‌ای این شرکت در حوزه‌های تجاری و نظامی کاربرد دوگانه دارند و تقاضا برای آن‌ها به‌ویژه در بخش دفاعی افزایش یافته است.",
-"دولت آلمان قراردادی ۲۴۰ میلیون یورویی با پلنت لبز برای تأمین تصاویر با وضوح بالا و اطلاعات راهبردی جهت حمایت از صلح و امنیت در اروپا، به‌ویژه برای اوکراین، منعقد کرده است. همچنین سازمان نقشه‌برداری و ژئودزی آلمان با قراردادی جدید، کنترل مستقیم بر بخشی از ناوگان ماهواره‌ای این شرکت برای مدیریت بحران و نظارت بر زیرساخت‌های حیاتی پیدا کرده است."
-],
-"fingerprint": "62a0cdfb645bb7d2297db88baab0cd1e4200b3677662784b2dadfc9bb1505fbe"
-},
-{
-"id": "a2db90f57150",
-"source": "Euronews",
-"fa_title": "تداوم وابستگی اروپا به گاز روسیه در آستانه ممنوعیت واردات ال‌ان‌جی",
-"paras": [
-"اتحادیه اروپا در حالی که تنها چند هفته تا اجرایی شدن ممنوعیت واردات گاز طبیعی مایع (ال‌ان‌جی) از روسیه در اول ژانویه ۲۰۲۷ فاصله دارد، همچنان به واردات از پروژه یامال ادامه می‌دهد. بر اساس داده‌های تحلیل‌شده، اروپا در ۱۱ ماه نخست سال ۲۰۲۶ حدود ۱۰.۲ میلیارد یورو برای این گاز هزینه کرده است.",
-"حجم محموله‌های دریافتی در بنادر اروپایی در ماه نوامبر به ۱۷ محموله افزایش یافته که نسبت به ماه اکتبر رشد قابل توجهی داشته است. فرانسه، بلژیک، اسپانیا و هلند بزرگ‌ترین خریداران این گاز هستند و بنادر اروپا همچنان اصلی‌ترین مقصد صادراتی پروژه یامال روسیه محسوب می‌شوند.",
-"با نزدیک شدن به زمان اعمال ممنوعیت، شرکت روسی نواتک در تلاش برای یافتن بازارهای جایگزین در ویتنام و ترکیه است، اما محدودیت‌های حمل‌ونقل و ظرفیت پایین این بازارها، جایگزینی کامل اروپا را دشوار کرده است. کارشناسان هشدار می‌دهند که برای جلوگیری از دور زدن تحریم‌ها، اتحادیه اروپا باید نظارت بر فروش و تغییر نام نفت‌کش‌های حامل انرژی روسیه را تشدید کند."
-],
-"fingerprint": "001b06266c56ddd8ab0d5228685c7e551071abe47af26ca28c3f0f00859a3f4f"
-},
 {
 "id": "aaaadd1d9684",
 "source": "Al Jazeera",
@@ -4523,6 +4474,39 @@
 "این اقدام همزمان با صدمین روز کمپین فشار اقتصادی آمریکا علیه ایران صورت گرفته است. قانون پیشنهادی جدید به مدت ۳۰ روز برای دریافت نظرات عمومی بررسی خواهد شد و حساب‌های کارگزاری این شعب را از دسترسی به دلار محروم می‌کند."
 ],
 "fingerprint": "6b67a826629f41bf18dc5c249c04964c5abb81be6ace3546dc1c4939303fe6f7"
+},
+{
+"id": "3220d8ac2a44",
+"source": "Naval News",
+"fa_title": "آزمایش موفق سامانه پرتاب شناور بدون سرنشین در نیروی دریایی انگلیس",
+"paras": [
+"نیروی دریایی سلطنتی بریتانیا برای نخستین بار موفق شد یک شناور سطحی بدون سرنشین از نوع کراکن را از روی یک ناو جنگی به آب انداخته و آن را بازیابی کند.",
+"این آزمایش با استفاده از سامانه گهواره‌ای بادی انجام شد که روی تجهیزات بالابر موجود روی ناو استرلینگ کسل نصب شده بود. این سامانه به کاهش خطرات ناشی از عملیات در دریاهای مواج کمک می‌کند.",
+"استفاده از این فناوری جدید به نیروی دریایی بریتانیا امکان می‌دهد بدون به خطر انداختن ملوانان در خط آب، شناورهای بدون سرنشین خود را برای ماموریت‌های حفاظتی و شناسایی به کار گیرد."
+],
+"fingerprint": "ef697490441bb5640d6422141b0226b80fddcd7366ed7670fa551b80f3ca6063"
+},
+{
+"id": "e6eac4ee3038",
+"source": "Military.com",
+"fa_title": "طرح سناتورهای آمریکایی برای قطع بودجه جنگ با ایران",
+"paras": [
+"سه سناتور دموکرات ایالات متحده متمم جدیدی را پیشنهاد کرده‌اند که هدف آن جلوگیری از تخصیص هرگونه بودجه جدید پنتاگون برای استفاده از زور علیه ایران است، مگر در مواردی که دفاع از حملات یا تخلیه شهروندان آمریکایی باشد.",
+"این طرح خواستار توقف هزینه‌های نظامی جنگ با ایران تا زمان تصویب قانونی آن توسط کنگره است. هزینه‌های مستقیم نظامی آمریکا در این درگیری تا اواسط نوامبر به ۴۸.۳ میلیارد دلار رسیده و دولت درخواست بودجه اضطراری بیشتری کرده است.",
+"این متمم همچنین وزارت دفاع را ملزم به ارائه گزارش‌های دوره‌ای درباره وضعیت آمادگی نیروها و خسارات وارده می‌کند. با این حال، با توجه به ترکیب کنگره، تصویب این طرح با چالش جدی روبرو است."
+],
+"fingerprint": "ef1cc3a79a9ef83dff32548a7184c6c292878a9c7682b4b38075b1743e4cea9f"
+},
+{
+"id": "01ede2905cc3",
+"source": "Defense Daily",
+"fa_title": "همکاری دو استارتاپ برای توسعه تولید نسل جدید مهمات",
+"paras": [
+"شرکت‌های نوپای کریتیکال مادیالز گروپ و دایورجنت برای توسعه و تولید اجزای نسل آینده مهمات با یکدیگر شراکت کردند.",
+"این همکاری شامل تلفیق تولید خودکار مواد منفجره و سیستم تولید پیشرفته نرم‌افزاری برای ساخت سازه‌های فلزی پیچیده است.",
+"این اقدام در راستای تلاش‌های جاری برای تقویت زنجیره تامین و تولید تسلیحات نظامی صورت می‌گیرد."
+],
+"fingerprint": "55188fb06027471625629289b4f14eca6dcacdc3373262d143c1ab5d1f15f872"
 }
 ],
 "uncertain": [
@@ -4797,9 +4781,9 @@
 }
 ],
 "sent_times": [
-1796225453.3143253,
-1796225455.6751723,
-1796225458.0791962
+1796227247.2130194,
+1796227249.711708,
+1796227252.1919043
 ],
 "selection_fallbacks": 0
 }
