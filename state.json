@@ -1,6 +1,5 @@
 {
 "seen": {
-"30fccaeca123": 1795912243.1472664,
 "0b240388f125": 1795912248.610397,
 "8b4fe2d03886": 1795912248.6103985,
 "331937baeaeb": 1795912248.6103992,
@@ -3386,12 +3385,16 @@
 "58bf8212bb81": 1796170572.1515822,
 "739b5131179c": 1796170572.1515825,
 "5f8d8b2b9c6d": 1796170572.151583,
-"4e611ece319b": 1796170572.1515834
+"4e611ece319b": 1796170572.1515834,
+"347d7e682b2e": 1796171443.1563013,
+"41a38a504ce6": 1796171443.1563025,
+"5d03ff2b7d08": 1796171443.1563032,
+"458f58c453fe": 1796171443.1563036,
+"b0b940603529": 1796171443.1563041
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Turkiye eyes end to F-35 spat as defense chief visits US",
 "Nvidia's Jensen Huang to face questions on Capitol Hill over national security risks",
 "Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot",
 "Eisenkot inks deal with Bennett: Can he form a government now?",
@@ -3450,11 +3453,12 @@
 "Hangars On Key Bab al-Mandeb Strait Island Airfield Obliterated",
 "Baghdad, Kurdistan governments reach agreement on three of four issues",
 "Israel wants private firms, not a UN force, to police south Lebanon",
-"Senate Democrats propose adding Iran War funding restrictions to CR"
+"Senate Democrats propose adding Iran War funding restrictions to CR",
+"Eisenkot’s party slams right-wing rally: Netanyahu, Ben Gvir ‘paving the way to the worst of all’"
 ],
 "usage": {
 "day": "2026-12-01",
-"gemini-3.1-flash-lite": 28,
+"gemini-3.1-flash-lite": 30,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 68
 },
@@ -3484,16 +3488,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "77fc46edd132",
-"source": "Arab News",
-"fa_title": "ابراز امیدواری ترکیه برای حل اختلاف برنامه‌ اف-۳۵ با آمریکا",
-"paras": [
-"ترکیه و ایالات متحده در مسیر حل‌وفصل اختلافات خود پیرامون برنامه جنگنده‌های پیشرفته اف-۳۵ به پیشرفت‌هایی دست یافته‌اند.",
-"وزیر دفاع ترکیه نسبت به دستیابی به راه‌حلی نهایی برای این مناقشه تا پایان سال جاری میلادی ابراز امیدواری کرده است."
-],
-"fingerprint": "90b1006d7abee549288c505d9ac82a53f88b3c7f85a7b0e995e080a93dfe279b"
-},
 {
 "id": "5a2daedd0535",
 "source": "Euronews",
@@ -4123,6 +4117,16 @@
 "مقامات ارشد سنا در حال بررسی این پیشنهاد برای جلب حمایت جمهوری‌خواهان هستند. جک رید، از اعضای ارشد کمیته نیروهای مسلح سنا، این طرح را شروعی مناسب برای مذاکرات دانسته و جان تیون، رهبر اکثریت سنا، نیز اعلام کرده که جمهوری‌خواهان در حال بررسی این متن هستند تا به توافقی مشترک دست یابند."
 ],
 "fingerprint": "f6c3e593bcf087fc4157d09f6c0fd77363f836d04a88f5c6194094fc6cc38f8c"
+},
+{
+"id": "b0b940603529",
+"source": "Times of Israel",
+"fa_title": "انتقاد شدید حزب آیزنکوت از تجمع راست‌گرایان در اسرائیل",
+"paras": [
+"حزب گادی آیزنکوت با انتقاد از تجمع اخیر جریان‌های راست‌گرا در مقابل کنست، بنیامین نتانیاهو و ایتامار بن‌گویر را به هموار کردن مسیر برای بدترین شرایط ممکن متهم کرد.",
+"این حزب همچنین تظاهرات مذکور را تلاشی برای تضعیف روند دموکراتیک دانست و آن را محکوم کرد."
+],
+"fingerprint": "a194bb3ff1aa2e750b9c7db43e8645a18731ae0d4842d2d1f698321cd7f6b907"
 }
 ],
 "uncertain": [
@@ -4398,7 +4402,8 @@
 ],
 "sent_times": [
 1796170576.1738932,
-1796170578.6018617
+1796170578.6018617,
+1796171446.4082289
 ],
 "selection_fallbacks": 0
 }
