@@ -1,11 +1,5 @@
 {
 "seen": {
-"d8ac4c7b3025": 1795939247.123238,
-"ab6dbd1f580f": 1795939247.1232398,
-"803bf16ebd7f": 1795939252.1607733,
-"63e4354f30e4": 1795939252.1607752,
-"fee9f0b90a7f": 1795939252.1607764,
-"cd29166647c8": 1795939252.1607773,
 "1bd5e806f896": 1795940141.8147473,
 "97182987abed": 1795940163.2509067,
 "7ec6bd702430": 1795940163.2509089,
@@ -3419,37 +3413,20 @@
 "567eb5d0d255": 1796197548.297628,
 "18dc32a837ee": 1796197548.297629,
 "7d73a3a0792c": 1796197548.2976294,
-"feace445072a": 1796197548.2976298
+"feace445072a": 1796197548.2976298,
+"dfc1b28b97af": 1796198445.6482232,
+"5e04d25bcd89": 1796198445.6482244,
+"caa68de2b22e": 1796198445.6482253,
+"910bbae7357d": 1796198445.6482258,
+"a10b28e8919d": 1796198445.6482267,
+"e8805776167f": 1796198445.648227,
+"fe43dacc38e4": 1796198445.648228,
+"39129d103ede": 1796198445.6482284,
+"8235855a9b32": 1796198445.648229
 },
 "pending": [],
-"ready": [
-{
-"id": "631f5ebb98d9",
-"url": "https://www.arabnews.com/world/rubio-attends-nato-meeting-amid-rising-frustration-over-us-handling-of-ukraine-war-3014856",
-"title": "Rubio attends NATO meeting amid rising frustration over US handling of Ukraine war",
-"summary": "US Secretary of State Marco Rubio faces tough questions at a NATO meeting in Brussels amid frustration over the US handling of the Ukraine war. Discussions may include the potential reduction of US troop numbers in Europe.",
-"ts": 1796195108.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796195742.4356453,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "حضور مارکو روبیو در نشست ناتو همزمان با چالش‌های جنگ اوکراین",
-"paras": [
-"مارکو روبیو، وزیر امور خارجه آمریکا، در نشست پیمان آتلانتیک شمالی (ناتو) در بروکسل با پرسش‌های دشواری درباره نحوه مدیریت جنگ اوکراین از سوی واشنگتن روبه‌رو شد.",
-"انتظار می‌رود در جریان این نشست، موضوع کاهش احتمالی تعداد نظامیان آمریکایی مستقر در اروپا نیز مورد بحث و تبادل نظر قرار گیرد."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"'If we don’t export oil, no ⁠one ​else can,' Iran's chief negotiator says",
-"Trump says US will sell F-35s to Turkey after Ankara agrees to give up Russian S-400 systems",
 "Production delays snag the US Army’s new 120mm tank shell",
 "Roads blocked in Beirut protest as government refers Hezbollah explosives case to court",
 "Spain judge seeks ICC review of Maersk over Israel-bound military shipments",
@@ -3507,22 +3484,18 @@
 "Yemeni armed forces say Houthi sites targetted in Marib",
 "IRGC Navy says two oil tankers ablaze after hitting naval mines in Hormuz Strait",
 "Oil prices extend gains on shipping attacks in Strait of Hormuz",
-"Four days to form a government: Eisenkot still at odds with ultra-Orthodox parties over military draft"
+"Four days to form a government: Eisenkot still at odds with ultra-Orthodox parties over military draft",
+"Cargo ship carrying Russian corn sinks off Iran’s Caspian port of Anzali, 15 crew missing, Fars reports",
+"Rubio attends NATO meeting amid rising frustration over US handling of Ukraine war"
 ],
 "usage": {
-"day": "2026-12-01",
-"gemini-3.1-flash-lite": 66,
-"gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 80
+"day": "2026-12-02",
+"gemini-3.5-flash-lite": 1,
+"gemini-3.6-flash": 1
 },
-"exhausted": {
-"gemini-3.6-flash": true,
-"gemini-3.7-flash": true,
-"gemini-3.5-flash": true,
-"gemini-3.8-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-12-01",
+"day": "2026-12-02",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
@@ -3538,31 +3511,9 @@
 "last_alert": 1796152562.9635963,
 "preferred_models": {
 "lite": "gemini-3.5-flash-lite",
-"flash": "gemini-3.5-flash"
+"flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "5ef657ae44d8",
-"source": "Middle East Eye",
-"fa_title": "هشدار قالیباف درباره انسداد صادرات نفت ایران",
-"paras": [
-"محمدباقر قالیباف، رئیس مجلس شورای اسلامی و مذاکره‌کننده ارشد ایران، در یک نشست خبری در تهران نسبت به پیامدهای اقتصادی تداوم محاصره دریایی ایران توسط ایالات متحده هشدار داد.",
-"قالیباف با اشاره به قوانین بین‌المللی، محاصره دریایی را دشوارتر از جنگ نظامی توصیف کرد و تأکید نمود که در صورت جلوگیری از صادرات نفت ایران، هیچ کشور دیگری نیز نباید امکان صادرات نفت داشته باشد.",
-"وی تصریح کرد که این اقدام مقابله‌جویانه شامل هرگونه حمله به کشتی‌ها، پایانه‌ها یا خطوط لوله انتقال نفت خواهد بود و عدم اتخاذ تصمیم قاطع در این زمینه، خسارات اقتصادی سنگینی به همراه خواهد داشت."
-],
-"fingerprint": "9efd7ce5001006075c16d2ce5906671fa903b97a9eeb00aed700011431606e24"
-},
-{
-"id": "8a134c24fd12",
-"source": "ynet",
-"fa_title": "ترامپ: ترکیه برای دریافت جنگنده‌های اف-۳۵ سامانه‌های اس-۴۰۰ را کنار می‌گذارد",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، اعلام کرد که ترکیه با کنار گذاشتن سامانه‌های پدافند هوایی اس-۴۰۰ ساخت روسیه موافقت کرده است. این توافق، راه را برای فروش جنگنده‌های پیشرفته اف-۳۵ به آنکارا هموار می‌کند.",
-"به گفته ترامپ، واشنگتن پیش از این به دلیل حضور سامانه‌های روسی در ترکیه، امکان فروش اف-۳۵ را نداشت. گزارش‌ها حاکی از آن است که ترکیه در حال رایزنی برای انتقال این سامانه‌ها به کشور ثالثی مانند آذربایجان یا عربستان سعودی است.",
-"لوید آستین، وزیر دفاع آمریکا، تأیید کرد که پس از تکمیل فرآیند انتقال سامانه‌های اس-۴۰۰ و راستی‌آزمایی آن، فروش جنگنده‌های اف-۳۵ به ترکیه نهایی خواهد شد. این در حالی است که مقامات اسرائیلی پیش‌تر نسبت به تغییر موازنه قوا در منطقه در صورت دستیابی ترکیه به این جنگنده‌ها هشدار داده بودند."
-],
-"fingerprint": "5b52bee76581bd71e25a08ea43d939e70d1490081a6bfc8044a3cb5b75cded48"
-},
 {
 "id": "267db522ef8c",
 "source": "Defense News",
@@ -4179,6 +4130,26 @@
 "در همین حال، کمبود نیروی انسانی در ارتش اسرائیل همچنان از چالش‌های جدی است و روزنامه‌های وابسته به احزاب حریدیم گزارش‌های متفاوتی از پیشرفت مذاکرات و نگرانی درباره هویت یهودی دولت منتشر کرده‌اند."
 ],
 "fingerprint": "2a01c3086d334e56cf0e99e87a274882ec87d917cc6f057ab561b859d0d6ebb0"
+},
+{
+"id": "a10b28e8919d",
+"source": "Arab News",
+"fa_title": "غرق شدن کشتی حامل ذرت روسی در نزدیکی بندرانزلی و مفقود شدن ۱۵ سرنشین",
+"paras": [
+"بر اساس گزارش خبرگزاری فارس، یک کشتی باری حامل ۲۸۰۰ تن ذرت روسی در نزدیکی بندر انزلی ایران در دریای خزر غرق شده است.",
+"در پی وقوع این حادثه، تا کنون ۱۵ نفر از اعضای خدمه این کشتی باری مفقود شده‌اند و تلاش‌ها در این زمینه ادامه دارد."
+],
+"fingerprint": "087e1ac0428edf6bafeb9d7499644196ad2b2346cf809979610bcd12a54408e4"
+},
+{
+"id": "631f5ebb98d9",
+"source": "Arab News",
+"fa_title": "حضور مارکو روبیو در نشست ناتو همزمان با چالش‌های جنگ اوکراین",
+"paras": [
+"مارکو روبیو، وزیر امور خارجه آمریکا، در نشست پیمان آتلانتیک شمالی (ناتو) در بروکسل با پرسش‌های دشواری درباره نحوه مدیریت جنگ اوکراین از سوی واشنگتن روبه‌رو شد.",
+"انتظار می‌رود در جریان این نشست، موضوع کاهش احتمالی تعداد نظامیان آمریکایی مستقر در اروپا نیز مورد بحث و تبادل نظر قرار گیرد."
+],
+"fingerprint": "7a09bc96e45a2466cd0f3cb9db3bf4d796476c757d048b6fe0f1f7f45077b6b2"
 }
 ],
 "uncertain": [
@@ -4453,9 +4424,8 @@
 }
 ],
 "sent_times": [
-1796196651.5279315,
-1796196653.9815924,
-1796196656.4428217
+1796198620.19378,
+1796198622.9430559
 ],
 "selection_fallbacks": 0
 }
