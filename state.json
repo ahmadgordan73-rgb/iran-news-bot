@@ -1,9 +1,5 @@
 {
 "seen": {
-"467e4e3cd562": 1795963540.2378988,
-"83cf762f793f": 1795963542.546919,
-"c0dc174f1672": 1795963542.546921,
-"01c7b0443c85": 1795963542.5469217,
 "d273902a7c6c": 1795964441.3916197,
 "8b5976ae258d": 1795964441.39175,
 "0422eb9898da": 1795964441.391802,
@@ -3569,7 +3565,26 @@
 "d4d623a10960": 1796221847.265339,
 "ce4ab3fe9f39": 1796221847.2653396,
 "4b3a089620a4": 1796221847.2653396,
-"48c11379689f": 1796221847.2653403
+"48c11379689f": 1796221847.2653403,
+"dcd682c33837": 1796222746.4741793,
+"332117b1d3ee": 1796222746.4741807,
+"cd98735aee88": 1796222746.4741814,
+"90f6ccf8039b": 1796222746.4741821,
+"4ab3035d5677": 1796222746.4741826,
+"a8dbb836332e": 1796222746.4741828,
+"70485d7d2ccc": 1796222746.474184,
+"445f93199de1": 1796222746.474185,
+"36099e574016": 1796222746.4741852,
+"31d52563397f": 1796222746.4741857,
+"d967d30677da": 1796222746.474186,
+"ea4fb2b060c9": 1796222746.4741862,
+"b7a73e719c58": 1796222746.4741864,
+"3ace0aaa78f7": 1796222746.4741867,
+"89309e366de6": 1796222746.4741874,
+"89f04ee21b65": 1796222746.474188,
+"1ef542bb7985": 1796222746.4741886,
+"1a2b8582a0b1": 1796222746.4741886,
+"c666fa94419b": 1796222746.4741888
 },
 "pending": [
 {
@@ -3586,30 +3601,75 @@
 "added": 1796221847.2653294,
 "rank": 0,
 "priority": "normal",
-"limited_access": false
+"limited_access": false,
+"format_retries": 1
 },
 {
-"id": "ce4ab3fe9f39",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
-"title": "Albania uses Israeli drones to curb protests",
-"summary": "Albanian police used Israeli drones to tear-gas people during massive anti-government demonstrations over the weekend.",
-"ts": 1796220660,
+"id": "1ef542bb7985",
+"url": "https://www.timesofisrael.com/israel-plans-to-spend-tens-of-billions-of-shekels-for-spy-satellites-over-next-decade/",
+"title": "Israel plans to spend ‘tens of billions of shekels’ for spy satellites over next decade",
+"summary": "Defense Ministry officials say hundreds of new satellites will be deployed to give army 24/7 surveillance intelligence, as superiority in space becomes essential to warfare",
+"ts": 1796221235.0,
 "date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/Clean-Thumbnail-1796220472.png?resize=1920%2C1080&quality=80",
-"source": "Al Jazeera",
-"country": "قطر",
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1796221847.2653334,
-"rank": 1,
-"priority": "normal",
-"limited_access": false
+"added": 1796222746.474178,
+"rank": 6,
+"priority": "normal"
 }
 ],
-"ready": [],
+"ready": [
+{
+"id": "90f6ccf8039b",
+"url": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato",
+"title": "Rubio warns Ukraine war could spread beyond borders as Poland seeks missile shootdowns at NATO",
+"summary": "US Secretary of State Marco Rubio said Wednesday that the Ukraine war could spread beyond its borders as Poland urged its NATO allies to consider allowing it to intercept Russian missiles on its soil. Poland's request came after three Russian missiles struck Polish territory last month in what Prime Minister Donald Tusk called \"a provocation intended to intimidate European nations\".",
+"ts": 1796222224,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/f30c0f80-ee48-11f1-ae79-1991d4929b54/w:1024/p:16x9/dd4a60d84313245617540fdd69f99eca8a90a9c1.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796222746.4741712,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "هشدار روبیو درباره گسترش جنگ اوکراین و درخواست لهستان از ناتو",
+"paras": [
+"مارکو روبیو، وزیر امور خارجه آمریکا، هشدار داد که جنگ اوکراین ممکن است فراتر از مرزهای خود گسترش یابد.",
+"این اظهارات همزمان با درخواست لهستان از متحدان ناتو برای رهگیری موشک‌های روسی مطرح شد."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "d967d30677da",
+"url": "https://defence-blog.com/u-s-air-force-wants-humanoid-robots-for-aircraft-maintenance/",
+"title": "U.S. Air Force wants humanoid robots for aircraft maintenance",
+"summary": "Asylon Inc., a Pennsylvania robotics company best known for robot dogs and security drones on U.S. Air Force bases, has won a $1,999,698 Small Business Innovation Research Phase II contract to build software that manages fleets of humanoid robots. The Air Force Sustainment Center’s maintenance contracting office at Robins Air Force Base, Georgia, awarded contract […]",
+"ts": 1796221918,
+"date_verified": true,
+"img": "https://defence-blog.com/wp-content/uploads/2026/07/DB_image_1491.jpg",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1796222746.474173,
+"rank": 4,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "قرارداد نیروی هوایی آمریکا برای مدیریت روبات‌های انسان‌نما",
+"paras": [
+"نیروی هوایی آمریکا قراردادی به ارزش حدود ۲ میلیون دلار را برای مدیریت ناوگان روبات‌های انسان‌نما به یک شرکت فناوری واگذار کرد.",
+"این قرارداد در راستای توسعه پلتفرم‌های مرکزی برای نظارت و هماهنگی فعالیت روبات‌ها در امور تعمیر و نگهداری هواپیماها انجام می‌شود.",
+"هدف از این طرح کاهش زمان توقف هواپیماها و استفاده از سیستم‌های خودکار در امور لجستیکی و تعمیراتی است."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
-"Pentagon “Aware” Of Chinese Space-Based Weapon Test",
-"USFJ, JSDF modernize the alliance",
 "Israel saw a surge in Turkish imported goods in 2026",
 "US wants NATO-lite for Ukraine. Allies aren’t so sure.",
 "AIPAC, Orthodox Union issue rare condemnations of settler violence after churches attacked",
@@ -3666,11 +3726,14 @@
 "How elections exposed Netanyahu's cynical vow to 'protect' the Druze",
 "Products exported from Israeli settlements to France despite planned ban",
 "Inside Iran's Basij expansion as fears of civil unrest grow",
-"Gaza's health ministry imposes emergency fuel rationing across remaining hospitals"
+"Gaza's health ministry imposes emergency fuel rationing across remaining hospitals",
+"Pentagon plans secure Space Campus at Al Udeid Air Base in Qatar",
+"Nine countries want another slice of the EU's €150bn defence loan programme",
+"Israel approves Gaza stabilization force: Who will deploy and how will Hamas be disarmed?"
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 33,
+"gemini-3.5-flash-lite": 35,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 3
@@ -3700,38 +3763,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2cb3b961678b",
-"source": "Al Jazeera",
-"fa_title": "مجمع عمومی سازمان ملل خواستار پایان حضور غیرقانونی اسرائیل در اراضی فلسطینی شد",
-"paras": [
-"مجمع عمومی سازمان ملل متحد با اکثریت قاطع آرا، قطعنامه‌ای را تصویب کرد که خواستار پایان حضور غیرقانونی اسرائیل در اراضی اشغالی فلسطین و حمایت از راهکار دو دولتی است. این قطعنامه که توسط سنگال ارائه شده بود، با ۱۵۱ رأی موافق در برابر ۸ رأی مخالف و ۱۷ رأی ممتنع به تصویب رسید.",
-"این قطعنامه بر حق تعیین سرنوشت مردم فلسطین تأکید کرده و خواستار توقف فعالیت‌های شهرک‌سازی و پایان حضور نظامی اسرائیل در سرزمین‌های اشغالی شده است. ریاض منصور، نماینده فلسطین در سازمان ملل، ضمن قدردانی از حمایت گسترده کشورهای عضو، این رأی‌گیری را نشان‌دهنده شفافیت مواضع جهانی در قبال رفتار اشغالگرانه اسرائیل دانست.",
-"در همین نشست، مجمع عمومی سازمان ملل قطعنامه دیگری را نیز با ۱۳۸ رأی موافق در مخالفت با اشغال بلندی‌های جولان سوریه توسط اسرائیل تصویب کرد. این در حالی است که اسرائیل پس از سقوط دولت بشار اسد در سال ۲۰۲۴، حضور نظامی خود را در منطقه حائل تحت نظارت سازمان ملل در سوریه گسترش داده است."
-],
-"fingerprint": "8abfba5cbb52bc7a12ca8bfc92fd8f4ad29da8eb5e7a9534f6da865f23064bef"
-},
-{
-"id": "16e758b502a7",
-"source": "The War Zone",
-"fa_title": "تایید آزمایش سلاح فضایی چین توسط پنتاگون",
-"paras": [
-"پنتاگون به‌طور رسمی انجام یک آزمایش تسلیحاتی فضایی توسط چین در مدار پایین زمین (LEO) در ماه اکتبر را تایید کرد. مقامات دفاعی آمریکا با اشاره به این رویداد، آن را نشان‌دهنده تبدیل شدن فضا به عرصه‌ای برای نبرد نظامی دانستند و تاکید کردند که چین فعالانه در حال توسعه قابلیت‌هایی است که امنیت ملی ایالات متحده را تهدید می‌کند.",
-"گزارش‌ها حاکی از آن است که این آزمایش احتمالا مربوط به یک سیستم تسلیحاتی جنبشی بوده که قادر به هدف قرار دادن ماهواره‌ها با پرتابه یا موشک است. با این حال، منابع مطلع اعلام کرده‌اند که این آزمایش منجر به ایجاد زباله‌های فضایی خطرناک برای سایر فضاپیماها نشده است. جزئیات دقیق ماهیت این سلاح هنوز مشخص نیست.",
-"دونالد ترامپ، رئیس‌جمهور آمریکا، در واکنش به این موضوع ضمن اشاره به برتری ایالات متحده در حوزه فضا به دلیل تشکیل «نیروی فضایی»، اعلام کرد که آمریکا نیز در حال آزمایش تسلیحات فضایی است. این تحولات در حالی رخ می‌دهد که نگرانی‌ها از گسترش درگیری‌های نظامی به خارج از جو زمین و توسعه تسلیحات ضدماهواره‌ای توسط قدرت‌های جهانی افزایش یافته است."
-],
-"fingerprint": "8f08aff28bfbdc81362d6cd513e5fbbadafce5fe6db899cc6aa59764b8985d21"
-},
-{
-"id": "4d7ff1ade029",
-"source": "INDOPACOM",
-"fa_title": "ارتقای همکاری نظامی آمریکا و ژاپن با افتتاح مرکز فرماندهی مشترک",
-"paras": [
-"نیروهای نظامی آمریکا در ژاپن و نیروهای دفاع‌ازخود ژاپن، گام مهمی در جهت یکپارچه‌سازی دفاعی دو کشور برداشتند. این دو نهاد نظامی، مرکز هماهنگی عملیات‌های مشترک دوجانبه را به عنوان یک گره فرماندهی و کنترل کاملاً عملیاتی در پایگاه هوایی یوکوتا افتتاح کردند.",
-"این اقدام به عنوان نقطه عطفی در همکاری‌های دفاعی واشنگتن و توکیو توصیف شده است که هدف آن افزایش هماهنگی عملیاتی و تقویت اتحاد نظامی میان دو کشور در منطقه است."
-],
-"fingerprint": "bc3086b96add6c8a70b0975e0977c1b91baeedddb2e584ebadc9b443b7a75a81"
-},
 {
 "id": "eb00ed152a12",
 "source": "Middle East Eye",
@@ -4329,6 +4360,39 @@
 "وزارت بهداشت غزه هشدار داد که این سهمیه‌بندی تنها پنج تا شش روز بحران را به تعویق می‌اندازد و پس از آن، بیمارستان‌ها در صورت عدم مداخله فوری با فلج کامل روبرو خواهند شد."
 ],
 "fingerprint": "e03c6815ef4c9bc57495ef4ba1745a1d860dbb1cab0d29214d54fabbf4304836"
+},
+{
+"id": "dcd682c33837",
+"source": "Defence Blog",
+"fa_title": "طراحی محوطه امن فضایی در پایگاه هوایی العديد قطر",
+"paras": [
+"سپاه مهندسی ارزیابی نیروی زمینی ارتش آمریکا به دنبال یک شرکت مهندسی مشاور برای طراحی یک محوطه امن فضایی در پایگاه هوایی العديد در قطر با قراردادی به ارزش ۱۵۰ میلیون دلار است.",
+"این قرارداد شامل مطالعات سایت، برنامه‌ریزی، طراحی و پشتیبانی ساخت بوده و برای ایجاد تاسیسات بسیار امن مطابق با استانداردهای اطلاعاتی حساس در نظر گرفته شده است.",
+"نیروهای فضایی آمریکا در منطقه سنتکام فعالیت دارند و پایگاه العديد به عنوان بزرگترین پایگاه نظامی آمریکا در خاورمیانه شناخته می‌شود."
+],
+"fingerprint": "d6e752a56abdb80f5183d76b8768705da7996688d952ccf50436865c5c224f3d"
+},
+{
+"id": "cd98735aee88",
+"source": "Euronews",
+"fa_title": "درخواست ۹ کشور برای دریافت وام دفاعی اتحادیه اروپا",
+"paras": [
+"کمیسیون اروپا اعلام کرد که ۹ کشور عضو این اتحادیه درخواست‌های رسمی خود را برای تمدید وام‌های دفاعی موجود به ارزش تقریبی ۱۲.۱ میلیارد یورو ثبت کرده‌اند.",
+"این برنامه با هدف تقویت توانمندی‌های دفاعی ملی و ارتقای خرید مشترک تسلیحات در راستای طرح‌های امنیتی اروپا اجرا می‌شود.",
+"کشورهای قبرس، چک، دانمارک، یونان، مجارستان، لیتوانی، رومانی، اسلواکی و اسلوونی در میان متقاضیان این دور از تامین مالی هستند."
+],
+"fingerprint": "c122f5103ddb45ae6d0959916f6d844633add6451b1a306959ae5cbacad8c688"
+},
+{
+"id": "31d52563397f",
+"source": "ynet",
+"fa_title": "تایید استقرار نیروی تثبیت بین‌المللی در غزه توسط اسرائیل",
+"paras": [
+"کابینه امنیتی اسرائیل طرح استقرار نیروی تثبیت بین‌المللی در نوار غزه را پس ماه‌ها برنامه‌ریزی تایید کرد و این طرح وارد مرحله اجرایی شد.",
+"استقرار این نیروها به صورت تدریجی و با یک برنامه آزمایشی محدود آغاز خواهد شد و به تدریج افزایش می‌یابد.",
+"فرماندهی این نیرو بر عهده یک ژنرال ارتش آمریکا خواهد بود و کشورهایی مانند مراکش، کوزوو و آلبانی توافق‌نامه‌های رسمی امضا کرده‌اند."
+],
+"fingerprint": "241b2c38104b34ebe9013917a22f007434fe4f2e157564992a8dea8e5b68654c"
 }
 ],
 "uncertain": [
@@ -4603,8 +4667,9 @@
 }
 ],
 "sent_times": [
-1796221029.146049,
-1796221031.6946497
+1796222752.1885853,
+1796222754.6192784,
+1796222757.1114757
 ],
 "selection_fallbacks": 0
 }
