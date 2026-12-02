@@ -1,16 +1,5 @@
 {
 "seen": {
-"055a27f6fefc": 1795972540.4538813,
-"c833a0de21c3": 1795972540.454031,
-"4b740feaec7a": 1795972541.3306172,
-"b258762b8339": 1795972541.3306184,
-"827dccda98dd": 1795972541.3306189,
-"26461f638f29": 1795972541.3306193,
-"d05a1cf527ef": 1795972541.3306198,
-"00a4a416e16e": 1795972541.3306205,
-"c8c421babef3": 1795972541.330621,
-"67ed09d3ca1f": 1795972541.3306217,
-"f567889fdc10": 1795972541.330623,
 "59af207e6b43": 1795973440.8057337,
 "146fa5ff5a82": 1795973440.8057384,
 "a6c6942175d2": 1795973440.80574,
@@ -3617,38 +3606,54 @@
 "2696601e8dd4": 1796230855.8163004,
 "64634a575d3f": 1796230855.8163009,
 "748f3ee2cd2a": 1796230855.8163013,
-"b5123422008e": 1796230855.8163016
+"b5123422008e": 1796230855.8163016,
+"7c7ccf7f6dc7": 1796231740.929371,
+"8d756b50680c": 1796231740.9293847,
+"d2ea8eea3598": 1796231740.9294102,
+"c739dbd659b9": 1796231744.3958235,
+"ed1d5646cf74": 1796231744.395825,
+"925573797a3c": 1796231744.395826,
+"a25b5570a0eb": 1796231744.3958273,
+"d31140b695df": 1796231744.3958282,
+"beb946d1ab61": 1796231744.395829,
+"e5fe57419f05": 1796231744.3958294,
+"5267b6e10718": 1796231744.3958297,
+"43ddbac498bb": 1796231744.3958302,
+"31e94dcceda7": 1796231744.395831,
+"b5689f8586ae": 1796231744.3958318,
+"1c5da90f8a9a": 1796231744.3958325,
+"c83d87d85214": 1796231744.3958328,
+"097abd5973e1": 1796231744.395833,
+"31e44345bcb2": 1796231744.3958333,
+"d4100d55dc81": 1796231744.395834,
+"cd7277589ce6": 1796231744.3958347,
+"f425f404401b": 1796231744.3958352,
+"6920f15fa723": 1796231744.3958356
 },
-"pending": [
+"pending": [],
+"ready": [
 {
-"id": "1875c324dbca",
-"url": "https://www.arabnews.com/middle-east/lng-tanker-struck-in-hormuz-strait-maritime-agency-3014942",
-"title": "LNG tanker struck in Hormuz strait: maritime agency",
-"summary": "An LNG tanker was attacked in the Strait of Hormuz, involving a natural gas carrier struck by an unknown projectile. The crew is reported safe.",
-"ts": 1796227749.0,
+"id": "a892525eeb2a",
+"url": "https://www.arabnews.com/middle-east/trump-clears-syria-to-receive-us-military-assistance-in-latest-step-towards-normalizing-ties-3014950",
+"title": "Trump clears Syria to receive US military assistance in latest step towards normalizing ties",
+"summary": "DAMASCUS: President Donald Trump has determined that Syria is eligible to receive US military assistance, a document published in the Federal Register on Wednesday showed, in the latest step towards normalizing military ties between Washington and Damascus. The Trump administration has been moving to dismantle restrictions on Syria in the wake of the overthrow of Bashar Assad in December 2024, as Washington seeks closer ties with the government of President Ahmad Al-Sharaa. The United States",
+"ts": 1796230263.0,
 "date_verified": true,
 "img": "",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1796229066.5579739,
+"added": 1796230855.8162868,
 "rank": 0,
-"priority": "urgent"
-},
-{
-"id": "c04ff5e9c06a",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-southern-iran",
-"title": "Explosions heard in southern Iran",
-"summary": "Explosions heard in southern Iran Explosions were heard in the coastal city of Sirik in Hormozgan province in southern Iran on Wednesday evening, local sources reported.",
-"ts": 1796229220,
-"date_verified": true,
-"img": "",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796229943.2156277,
-"rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "مجوز ترامپ برای ارائه کمک‌های نظامی آمریکا به سوریه",
+"paras": [
+"بر اساس سند منتشر شده در روز چهارشنبه، دونالد ترامپ، رئیس‌جمهور آمریکا، تعیین کرد که سوریه واجد شرایط دریافت کمک‌های نظامی ایالات متحده است.",
+"این اقدام در راستای تلاش واشنگتن برای عادی‌سازی روابط نظامی با دولت احمد الشرع و پس از سرنگونی حکومت بشار اسد در دسامبر ۲۰۲۴ صورت می‌گیرد."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "2f33a1c16437",
@@ -3663,40 +3668,16 @@
 "lang": "انگلیسی",
 "added": 1796229943.215633,
 "rank": 1,
-"priority": "normal"
-},
-{
-"id": "a892525eeb2a",
-"url": "https://www.arabnews.com/middle-east/trump-clears-syria-to-receive-us-military-assistance-in-latest-step-towards-normalizing-ties-3014950",
-"title": "Trump clears Syria to receive US military assistance in latest step towards normalizing ties",
-"summary": "DAMASCUS: President Donald Trump has determined that Syria is eligible to receive US military assistance, a document published in the Federal Register on Wednesday showed, in the latest step towards normalizing military ties between Washington and Damascus. The Trump administration has been moving to dismantle restrictions on Syria in the wake of the overthrow of Bashar Assad in December 2024, as Washington seeks closer ties with the government of President Ahmad Al-Sharaa. The United States",
-"ts": 1796230263.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796230855.8162868,
-"rank": 0,
-"priority": "normal"
-},
-{
-"id": "748f3ee2cd2a",
-"url": "https://www.al-monitor.com/originals/2026/12/israels-elbit-forms-defense-joint-venture-moroccos-al-nasr-what-know",
-"title": "Israel’s Elbit forms defense joint venture with Morocco’s AL NASR: What to know",
-"summary": "The two firms established an equally owned joint holding company to explore opportunities in naval technologies, advanced communications, digital systems and other defense-related activities.",
-"ts": 1796223791,
-"date_verified": true,
-"img": "",
-"source": "Al-Monitor",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796230855.816291,
-"rank": 1,
-"priority": "normal"
-}
+"priority": "normal",
+"limited_access": true,
+"fa_title": "ثبت ۳۴۵ مورد تخلف اسرائیل در جنوب سوریه طی ماه نوامبر",
+"paras": [
+"شبکه تلویزیونی دولتی سوریه اعلام کرد که در ماه نوامبر ۳۴۵ مورد تخلف اسرائیل را در جنوب این کشور مستند کرده است که بیشتر آن‌ها در استان قنیطره رخ داده است.",
+"بر اساس این گزارش، استان قنیطره با ۲۸۸ مورد، درعا با ۴۸ مورد و حومه دمشق با ۹ مورد در این آمار قرار دارند و همچنین ۵۴ پرواز نظامی نیز ثبت شده است."
 ],
-"ready": [
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "1ef542bb7985",
 "url": "https://www.timesofisrael.com/israel-plans-to-spend-tens-of-billions-of-shekels-for-spy-satellites-over-next-decade/",
@@ -3722,9 +3703,6 @@
 }
 ],
 "posted_titles": [
-"Live: Saudi Arabia strikes cities across Yemen, Houthi media reports",
-"Houthis claim downing of Israeli drone over Yemen's Saada",
-"Yemeni armed forces say Houthi sites targetted in Marib",
 "IRGC Navy says two oil tankers ablaze after hitting naval mines in Hormuz Strait",
 "Oil prices extend gains on shipping attacks in Strait of Hormuz",
 "Four days to form a government: Eisenkot still at odds with ultra-Orthodox parties over military draft",
@@ -3781,11 +3759,14 @@
 "Israel investing in microwave anti-drone weapons, defense official says",
 "US Treasury says moves to isolate Iran’s economy are working",
 "Report to Congress on the U.S. Army’s Long-range Hypersonic Weapon",
-"Hanwha Ocean Unveils OCEAN 2000 LAFKEN Submarine and FRIGATE 4000 at ExpoNaval 2026"
+"Hanwha Ocean Unveils OCEAN 2000 LAFKEN Submarine and FRIGATE 4000 at ExpoNaval 2026",
+"LNG tanker struck in Hormuz strait: maritime agency",
+"Explosions heard in southern Iran",
+"Israel’s Elbit forms defense joint venture with Morocco’s AL NASR: What to know"
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 46,
+"gemini-3.5-flash-lite": 48,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 3
@@ -3816,35 +3797,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "7e155d131956",
-"source": "France 24",
-"fa_title": "حملات هوایی عربستان به صنعا و الحدیده",
-"paras": [
-"رسانه‌های وابسته به انصارالله یمن از انجام حملات هوایی عربستان سعودی به چندین شهر تحت کنترل این جنبش خبر دادند.",
-"این حملات بامداد چهارشنبه پایتخت یمن، صنعا، و بندر استراتژیک الحدیده در دریای سرخ را هدف قرار داد."
-],
-"fingerprint": "3cb0c5fee32f8321a9a5fe7d96188702df14b94fb373560517516e0cbf4babec"
-},
-{
-"id": "77077888ce63",
-"source": "Middle East Eye",
-"fa_title": "سرنگونی پهپاد اسرائیلی در صعده توسط انصارالله",
-"paras": [
-"سخنگوی نظامی انصارالله یمن مدعی شد که این جنبش یک فروند پهپاد اسرائیلی را در استان صعده سرنگون کرده است.",
-"به گفته وی، این پهپاد در حال انجام فعالیت‌های خصمانه در منطقه بوده است."
-],
-"fingerprint": "795d29824044de0e42cd10f110def8d6ee6e4cbb0bb6fb7bbd898d47a9c029d6"
-},
-{
-"id": "6bb7e5bc350c",
-"source": "Middle East Eye",
-"fa_title": "هدف قرار گرفتن مواضع انصارالله در مارب",
-"paras": [
-"نیروهای مسلح یمن اعلام کردند که انبارها، مقرها و خطوط تدارکاتی انصارالله را در استان مارب هدف قرار داده و منهدم کرده‌اند."
-],
-"fingerprint": "476f40c6f2e68852817043a8c7365c3d921636c6f41a1290cc8bbf3bdcff7696"
-},
 {
 "id": "e68e3930a171",
 "source": "Middle East Eye",
@@ -4443,6 +4395,37 @@
 "این شرکت علاوه بر معرفی این شناورها، به دنبال همکاری‌های بلندمدت صنعتی با شیلی شامل طراحی مشترک، ساخت داخلی، انتقال فناوری و خدمات تعمیر و نگهداری است."
 ],
 "fingerprint": "3f4baa164bb4771ec8beaa84a09dc58231df9610807a1c3648b661414700f6a5"
+},
+{
+"id": "1875c324dbca",
+"source": "Arab News",
+"fa_title": "حمله به یک فروند تانکر گاز طبیعی در تنگه هرمز",
+"paras": [
+"یک فروند تانکر حامل گاز طبیعی مایع (ال‌ان‌جی) در تنگه هرمز هدف اصابت یک پرتابه ناشناس قرار گرفت.",
+"بر اساس گزارش نهادهای دریانوردی، خدمه این شناور در سلامت کامل به سر می‌برند و بررسی‌ها در این زمینه ادامه دارد."
+],
+"fingerprint": "ee8d83bf68c86d5f974f2ab1d5e62ed74411c6707c40fb131eacda7b889caa40"
+},
+{
+"id": "c04ff5e9c06a",
+"source": "Middle East Eye",
+"fa_title": "شنیده شدن صدای انفجار در جنوب ایران",
+"paras": [
+"منابع محلی گزارش دادند که عصر روز چهارشنبه صداهای انفجاری در شهر ساحلی سیریک واقع در استان هرمزگان در جنوب ایران شنیده شده است.",
+"جزئیات بیشتری درباره علت و منشاء این انفجارها هنوز منتشر نشده است."
+],
+"fingerprint": "96f1012449fa07dcb15f3d82911f3e6f0117c13b67b8b7130f001e803ec47a47"
+},
+{
+"id": "748f3ee2cd2a",
+"source": "Al-Monitor",
+"fa_title": "تأسیس شرکت مشترک دفاعی میان البیت سیستمز اسرائیل و النصر مراکش",
+"paras": [
+"شرکت صنایع دفاعی «البیت سیستمز» اسرائیل و شرکت مراکشی «النصر» روز چهارشنبه از تأسیس یک شرکت هلدینگ مشترک با مالکیت مساوی خبر دادند تا همکاری‌های نظامی دو کشور را عمق ببخشند.",
+"این شرکت مشترک به عنوان پلتفرمی برای گسترش همکاری‌های صنعتی، توسعه پروژه‌های دفاعی جدید و سرمایه‌گذاری‌های راهبردی در مراکش و بازارهای منتخب در آفریقا و خلیج فارس فعالیت خواهد کرد.",
+"حوزه‌های احتمالی همکاری شامل فناوری‌های دریایی، ارتباطات پیشرفته، سامانه‌های دیجیتال، سامانه‌های زمینی و ساخت مهمات است که دو شرکت تأکید کردند فعلاً در مرحله بررسی قرار دارند."
+],
+"fingerprint": "7f1326427f4bce3b4b57c91b784a8f2347fe60692cc385a4044df1f3c01fbb59"
 }
 ],
 "uncertain": [
@@ -4717,9 +4700,9 @@
 }
 ],
 "sent_times": [
-1796230856.2464993,
-1796230858.6622813,
-1796230862.0386865
+1796231772.643318,
+1796231775.120734,
+1796231777.5376883
 ],
 "selection_fallbacks": 0
 }
