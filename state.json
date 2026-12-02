@@ -1,13 +1,5 @@
 {
 "seen": {
-"08565702060d": 1795967142.8711476,
-"34546cb6ea2f": 1795967143.9139209,
-"73a9274e13b8": 1795967143.9139216,
-"92c5bbd03b5e": 1795967143.913922,
-"111b182ceecc": 1795967143.9139228,
-"8de4972cb923": 1795967143.9139237,
-"16135a62c2f6": 1795967143.9139245,
-"1bb9b5b89056": 1795967143.913925,
 "ff8f999ae443": 1795968039.355539,
 "cb4a62a43062": 1795968039.355543,
 "d152672a8894": 1795968039.3556302,
@@ -3605,7 +3597,21 @@
 "09ceebc2cb26": 1796225446.6564326,
 "79038867e04f": 1796225446.6564333,
 "29fc0f67ac37": 1796225446.6564336,
-"a136837de3cf": 1796225446.6564338
+"a136837de3cf": 1796225446.6564338,
+"eda2470930b5": 1796226343.0029008,
+"52c83ad087b4": 1796226344.9187963,
+"0be49af32d6f": 1796226344.918797,
+"21c22efc5f09": 1796226344.918798,
+"312d056131e5": 1796226344.9187987,
+"ced81f676541": 1796226344.9187996,
+"c24ea26a802d": 1796226344.9188004,
+"911b765cc8a2": 1796226344.9188006,
+"8cb85d421af8": 1796226344.918801,
+"9180f7f89ca4": 1796226344.918802,
+"9724527f4cb1": 1796226344.9188023,
+"dfe04527e09f": 1796226344.9188032,
+"22b8ff70043e": 1796226344.9188035,
+"c68ff55f4e80": 1796226344.9188037
 },
 "pending": [
 {
@@ -3639,6 +3645,36 @@
 "rank": 6,
 "priority": "normal",
 "limited_access": true
+},
+{
+"id": "0be49af32d6f",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/sirens-sound-southern-saudi-arabia",
+"title": "Sirens sound in southern Saudi Arabia",
+"summary": "Sirens sound in southern Saudi Arabia Sirens sounded in Khamis Mushait and Jazan in southern Saudi Arabia, the Saudi Civil Defence said. The announcement came a few hours after the Saudi-led caolition said it had intercepted and destroyed a Houthi drone targeting Riyadh.",
+"ts": 1796226149,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796226344.91879,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "ced81f676541",
+"url": "https://www.arabnews.com/middle-east/iran-launches-new-wave-of-arrests-against-bahai-minority-media-3014935",
+"title": "Iran launches new wave of arrests against Bahai minority: media",
+"summary": "Iranian authorities have intensified a crackdown on the Bahai community, accusing them of engaging in illegal educational activities. This wave of arrests has been linked to broader geopolitical tensions and domestic protests.",
+"ts": 1796225390.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796226344.9187944,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3826,7 +3862,7 @@
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 39,
+"gemini-3.5-flash-lite": 40,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 3
