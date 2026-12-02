@@ -1,15 +1,5 @@
 {
 "seen": {
-"54e31758c35d": 1795962646.1312637,
-"71cac83fdca6": 1795962646.1312668,
-"9f954b361ddb": 1795962646.131269,
-"de9cdf24dc8c": 1795962646.131503,
-"a1f7387a70ed": 1795962648.314734,
-"d8077907bda5": 1795962648.314736,
-"890849f8f28d": 1795962648.3147368,
-"87600e6efb33": 1795962648.314737,
-"370017bfa320": 1795962648.3147376,
-"28b959bff5b3": 1795962648.3147383,
 "467e4e3cd562": 1795963540.2378988,
 "83cf762f793f": 1795963542.546919,
 "c0dc174f1672": 1795963542.546921,
@@ -3567,9 +3557,54 @@
 "8343df380974": 1796220959.5454922,
 "ac239b52b5e8": 1796220959.545493,
 "b30e78bcaf85": 1796220959.5454934,
-"61534a3df036": 1796220959.5454936
+"61534a3df036": 1796220959.5454936,
+"09737a47d6e0": 1796221844.2373688,
+"edd6bca8007a": 1796221844.237371,
+"c37c5cbf69c3": 1796221847.2653353,
+"70ee89f3aec3": 1796221847.2653363,
+"3220d8ac2a44": 1796221847.2653365,
+"b185af29418d": 1796221847.265337,
+"5a3eb69b9b79": 1796221847.2653382,
+"430bd8bffd06": 1796221847.2653384,
+"d4d623a10960": 1796221847.265339,
+"ce4ab3fe9f39": 1796221847.2653396,
+"4b3a089620a4": 1796221847.2653396,
+"48c11379689f": 1796221847.2653403
 },
-"pending": [],
+"pending": [
+{
+"id": "3220d8ac2a44",
+"url": "https://www.navalnews.com/naval-news/2026/12/royal-navy-kraken-k3-usv-hms-stirling-castle/",
+"title": "Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle",
+"summary": "The Royal Navy has completed its first warship-based launch and recovery of a Kraken K3 SCOUT uncrewed surface vessel (USV), operating the craft from HMS Stirling Castle using an inflatable cradle system. Royal Navy press release The Royal Navy has launched and recovered a Kraken K3 SCOUT uncrewed surface vessel from a warship for the first time. The proof-of-concept trial saw the vessel be hoisted into the water from HMS Stirling Castle using the Integral Naval Systems’ IN-LARS cradle. IN-LARS is an inflatable cradle that fits onto the ship’s existing lifting gear. The K3 enters the water in the cradle and is released from it without sailors having to be on the waterline. For recovery, the cradle is towed alongside or astern of the ship. The K3 drives into it, the cradle secures it and the ship lifts it back on board. Because the cradle is inflatable and surrounds the K3, it cushions both boat and ship during launch and recovery, and therefore lowers the risk of damage in rougher seas like the North Atlantic, where normal davit launches are often challenging and dangerous. The main aim is to take people away from the waterline. Launching and recovering small boats is one of the riskier jobs at sea, and keeping people out of dull, dirty and dangerous work is one of the fundamental principles of hybrid navy. Neither the K3 nor the ship needs to be modified – the cradle can work across the wider fleet, not just on purpose-built ships. “These trials help provide another option for the launch and recovery of 1st Autonomous Squadron craft, increasing flexibility in where and how we are operated.” Commander Helen Coxon, Commanding Officer of 1st Autonomous Squadron Commanding Officer of HMS Stirling Castle, Commander Phil Harper, said: “Stirling Castle is proud to have been involved with this trial. The launch system is a robust, simple, British-designed solution to a key problem in autonomous naval warfare, and brings the hybrid navy one step closer.” The IN-LARS system gives the K3 vessels a new and practical way to work alongside the surface fleet, operating from a mothership in a range of sea states. Kraken K3 Scout USVs deployed to the sea (Royal Navy picture) Deployed from a warship, K3 can provide a rapid response, screen ahead of the ship for threats and provide an additional layer of force protection. It builds on the A400M airdrop trial the RN supported in July 2026. With that, K3 can now be deployed from land, sea and air, extending the reach of the capability. – End – Check out our interview with Kraken at Eurosatory 2026: The post Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle appeared first on Naval News .",
+"ts": 1796221440,
+"date_verified": true,
+"img": "https://www.youtube.com/embed/im8DRhQUWP0",
+"source": "Naval News",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796221847.2653294,
+"rank": 0,
+"priority": "normal",
+"limited_access": false
+},
+{
+"id": "ce4ab3fe9f39",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/albania-uses-israeli-drones-to-curb-protests?traffic_source=rss",
+"title": "Albania uses Israeli drones to curb protests",
+"summary": "Albanian police used Israeli drones to tear-gas people during massive anti-government demonstrations over the weekend.",
+"ts": 1796220660,
+"date_verified": true,
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/Clean-Thumbnail-1796220472.png?resize=1920%2C1080&quality=80",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796221847.2653334,
+"rank": 1,
+"priority": "normal",
+"limited_access": false
+}
+],
 "ready": [],
 "posted_titles": [
 "UN General Assembly backs end to Israel’s ‘unlawful presence’ in Palestine",
@@ -3635,7 +3670,7 @@
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 32,
+"gemini-3.5-flash-lite": 33,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 3
