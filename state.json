@@ -1,16 +1,5 @@
 {
 "seen": {
-"b33391a7cfd0": 1796002245.5967274,
-"7918c93d47fc": 1796002245.5967548,
-"82a0a4c8281b": 1796002245.5971353,
-"73946ad21f4a": 1796002246.5037925,
-"6e2fbc850706": 1796002246.5037942,
-"a3d0badac4fb": 1796002246.503795,
-"024667471f20": 1796002246.5037951,
-"99268c8a1604": 1796003147.921817,
-"6ba3d745d7fd": 1796003147.9218192,
-"1fab314e9db9": 1796003147.9218202,
-"4cf408f73a41": 1796003147.9218206,
 "a1e5806361ac": 1796004040.80594,
 "0f92f2f671a4": 1796004040.8059952,
 "2c8cc5ab3be6": 1796004040.805997,
@@ -3742,7 +3731,11 @@
 "06a46f12773f": 1796261441.789485,
 "541e7426e88c": 1796261441.789485,
 "5c219e8960c2": 1796261441.789485,
-"de313c3f706e": 1796261441.7894852
+"de313c3f706e": 1796261441.7894852,
+"a1395cd31b7a": 1796262345.3382676,
+"a45c2ace21f9": 1796262346.2242348,
+"7270c211d0aa": 1796262346.2242362,
+"36b47a3be6ea": 1796262346.2242372
 },
 "pending": [
 {
@@ -3834,79 +3827,34 @@
 "added": 1796251544.5134776,
 "rank": 4,
 "priority": "normal"
+},
+{
+"id": "a45c2ace21f9",
+"url": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+"title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+"summary": "Naftali Bennett's decision complicates Gadi Eisenkot's bid to remove Benjamin Netanyahu from power.",
+"ts": 1796261420,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796262346.224228,
+"rank": 0,
+"priority": "normal",
+"update_of": "2f3d718bb590",
+"previous_post": {
+"id": "2f3d718bb590",
+"fa_title": "مخالفت بنت با ائتلاف با فهرست مشترک عربی",
+"paras": [
+"نفتالی بنت، رئیس حزب بیاحد، در آستانه اعلام مخالفت رسمی خود با تشکیل دولتی متکی بر حمایت «فهرست مشترک» عربی قرار دارد. این تصمیم ضربه سنگینی به تلاش‌های گادی آیزنکوت، رهبر اپوزیسیون، برای تشکیل کابینه جدید اسرائیل وارد می‌کند.",
+"با این موضع‌گیری، ائتلاف آیزنکوت برای جایگزینی بنیامین نتانیاهو با چالش جدی مواجه شده و وابستگی آن به حزب یهودیت توراتی افزایش می‌یابد. آیزنکوت اکنون برای پیشبرد دولت خود، یا نیازمند توافق با حزب لیکود است یا باید رضایت احزاب ارتدوکس را جلب کند.",
+"در صورت نهایی شدن مخالفت بنت با حمایت از دولت اقلیت، گزینه تشکیل دولت موقت برای برگزاری انتخابات مجدد نیز با ابهام روبه‌رو خواهد شد. این در حالی است که برخی اعضای حزب آیزنکوت نیز نسبت به تشکیل دولت با حمایت احزاب عربی ابراز تردید کرده‌اند."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "2d90ac4c9d3a",
-"url": "https://nypost.com/2026/12/02/us-news/fort-hood-terrorist-nidal-hasans-execution-can-carry-on-as-planned-appeals-court/",
-"title": "Fort Hood terrorist Nidal Hasan’s execution can carry on as planned, appeals court rules",
-"summary": "The 10th US Circuit Court of Appeals made the stunning reversal on a federal judge’s Monday ruling.",
-"ts": 1796252792,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fundated-photo-provided-bell-county-149953442.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796253358.6092126,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "دادگاه استیناف آمریکا حکم اجرای اعدام نضال حسن را صادر کرد",
-"paras": [
-"دادگاه استیناف حوزه دهم آمریکا روز چهارشنبه با صدور حکمی، اجرای حکم اعدام نضال حسن، عامل حمله تروریستی فورت هود در سال ۲۰۰۹ را که قرار بود روز پنجشنبه انجام شود، تایید کرد.",
-"این دادگاه با رد تصمیم قاضی فدرال که اجرای حکم را برای بررسی درخواست تجدیدنظر حسن به تعویق انداخته بود، اعلام کرد که تأخیر در اجرای این حکم، اهداف بازدارندگی و عدالت را تضعیف می‌کند.",
-"نضال حسن که در حمله خود ۱۳ نفر را کشت، در صورت اجرای حکم، نخستین نظامی آمریکایی خواهد بود که از زمان جنگ جهانی دوم با جوخه آتش اعدام می‌شود. تاد بلانش، دادستان کل آمریکا، از این تصمیم حمایت کرده و آن را اجرای عدالت خوانده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "4edb3ed4fe1b",
-"url": "https://www.timesofisrael.com/5-idf-soldiers-suspended-over-recent-nationalist-attacks-on-west-bank-palestinians/",
-"title": "5 IDF soldiers suspended over recent ‘nationalist’ attacks on West Bank Palestinians",
-"summary": "Army confiscates weapons from off-duty troops who took part in violence, including weekend attack on electrical workers",
-"ts": 1796248095.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796249751.7665749,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "تعلیق پنج سرباز ارتش اسرائیل به دلیل حملات ملی‌گرایانه در کرانه باختری",
-"paras": [
-"ارتش اسرائیل پنج سرباز خود را به اتهام دست داشتن در حملات «ملی‌گرایانه» اخیر علیه فلسطینیان در کرانه باختری به حالت تعلیق درآورد.",
-"نظامیان ارتش همچنین تسلیحات این سربازان وظیفه‌نشناس را که در خشونت‌های اخیر، از جمله حمله آخر هفته به کارگران برق شرکت داشتند، ضبط کردند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "eceffb8eae38",
-"url": "https://www.timesofisrael.com/israel-summons-mexicos-envoy-alleging-threats-against-diplomats-in-the-country/",
-"title": "Israel summons Mexico’s envoy, alleging threats against diplomats in the country",
-"summary": "Foreign Ministry accuses Mexican government of fueling 'campaign of delegitimization' by failing to intervene, says it's already raised the issue multiple times",
-"ts": 1796246506.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796247951.45774,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "اسرائیل سفیر مکزیک را به دلیل تهدید علیه دیپلمات‌ها احضار کرد",
-"paras": [
-"وزارت خارجه اسرائیل سفیر مکزیک را در پی آنچه تهدید علیه دیپلمات‌های این کشور خوانده شد، احضار کرد.",
-"این وزارتخانه دولت مکزیک را متهم کرد که با عدم مداخله، به راهپیمایی و کمپین مشروعیت‌زدایی از اسرائیل دامن زده است."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "19b438127ec6",
 "url": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/",
@@ -3933,9 +3881,6 @@
 }
 ],
 "posted_titles": [
-"LNG tanker struck in Hormuz strait: maritime agency",
-"Explosions heard in southern Iran",
-"Israel’s Elbit forms defense joint venture with Morocco’s AL NASR: What to know",
 "Trump clears Syria to receive US military assistance in latest step towards normalizing ties",
 "345 Israeli violations documented in Southern Syria during November",
 "Israel plans to spend ‘tens of billions of shekels’ for spy satellites over next decade",
@@ -3992,11 +3937,14 @@
 "US appeals court allows execution of former army major to proceed",
 "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
 "Trump Has Asked Aides About A Potential Hegseth Replacement, Report Says",
-"Iranian hackers using AI arsenal to attack the West at home: report"
+"Iranian hackers using AI arsenal to attack the West at home: report",
+"5 IDF soldiers suspended over recent ‘nationalist’ attacks on West Bank Palestinians",
+"Fort Hood terrorist Nidal Hasan’s execution can carry on as planned, appeals court rules",
+"Israel summons Mexico’s envoy, alleging threats against diplomats in the country"
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 61,
+"gemini-3.5-flash-lite": 62,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 36
@@ -4027,37 +3975,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "1875c324dbca",
-"source": "Arab News",
-"fa_title": "حمله به یک فروند تانکر گاز طبیعی در تنگه هرمز",
-"paras": [
-"یک فروند تانکر حامل گاز طبیعی مایع (ال‌ان‌جی) در تنگه هرمز هدف اصابت یک پرتابه ناشناس قرار گرفت.",
-"بر اساس گزارش نهادهای دریانوردی، خدمه این شناور در سلامت کامل به سر می‌برند و بررسی‌ها در این زمینه ادامه دارد."
-],
-"fingerprint": "ee8d83bf68c86d5f974f2ab1d5e62ed74411c6707c40fb131eacda7b889caa40"
-},
-{
-"id": "c04ff5e9c06a",
-"source": "Middle East Eye",
-"fa_title": "شنیده شدن صدای انفجار در جنوب ایران",
-"paras": [
-"منابع محلی گزارش دادند که عصر روز چهارشنبه صداهای انفجاری در شهر ساحلی سیریک واقع در استان هرمزگان در جنوب ایران شنیده شده است.",
-"جزئیات بیشتری درباره علت و منشاء این انفجارها هنوز منتشر نشده است."
-],
-"fingerprint": "96f1012449fa07dcb15f3d82911f3e6f0117c13b67b8b7130f001e803ec47a47"
-},
-{
-"id": "748f3ee2cd2a",
-"source": "Al-Monitor",
-"fa_title": "تأسیس شرکت مشترک دفاعی میان البیت سیستمز اسرائیل و النصر مراکش",
-"paras": [
-"شرکت صنایع دفاعی «البیت سیستمز» اسرائیل و شرکت مراکشی «النصر» روز چهارشنبه از تأسیس یک شرکت هلدینگ مشترک با مالکیت مساوی خبر دادند تا همکاری‌های نظامی دو کشور را عمق ببخشند.",
-"این شرکت مشترک به عنوان پلتفرمی برای گسترش همکاری‌های صنعتی، توسعه پروژه‌های دفاعی جدید و سرمایه‌گذاری‌های راهبردی در مراکش و بازارهای منتخب در آفریقا و خلیج فارس فعالیت خواهد کرد.",
-"حوزه‌های احتمالی همکاری شامل فناوری‌های دریایی، ارتباطات پیشرفته، سامانه‌های دیجیتال، سامانه‌های زمینی و ساخت مهمات است که دو شرکت تأکید کردند فعلاً در مرحله بررسی قرار دارند."
-],
-"fingerprint": "7f1326427f4bce3b4b57c91b784a8f2347fe60692cc385a4044df1f3c01fbb59"
-},
 {
 "id": "a892525eeb2a",
 "source": "Arab News",
@@ -4658,6 +4575,37 @@
 "در همین حال، آژانس امنیت ملی آمریکا (NSA) در بیانیه‌ای نسبت به تهدیدات سایبری جدید هشدار داد و سازمان‌های نظامی را به استفاده از استانداردهای رمزنگاری نسل جدید برای مقابله با خطرات آینده ترغیب کرد."
 ],
 "fingerprint": "59ea1c744d7f2a5ad2b3a623cdd29c65cb463c83a4993b6debff7ed41e06acb6"
+},
+{
+"id": "4edb3ed4fe1b",
+"source": "Times of Israel",
+"fa_title": "تعلیق پنج سرباز ارتش اسرائیل به دلیل حملات ملی‌گرایانه در کرانه باختری",
+"paras": [
+"ارتش اسرائیل پنج سرباز خود را به اتهام دست داشتن در حملات «ملی‌گرایانه» اخیر علیه فلسطینیان در کرانه باختری به حالت تعلیق درآورد.",
+"نظامیان ارتش همچنین تسلیحات این سربازان وظیفه‌نشناس را که در خشونت‌های اخیر، از جمله حمله آخر هفته به کارگران برق شرکت داشتند، ضبط کردند."
+],
+"fingerprint": "8df55f442abcf72d51632caf0a42586e3249d222b78c43b65288aea23df9666c"
+},
+{
+"id": "2d90ac4c9d3a",
+"source": "New York Post",
+"fa_title": "دادگاه استیناف آمریکا حکم اجرای اعدام نضال حسن را صادر کرد",
+"paras": [
+"دادگاه استیناف حوزه دهم آمریکا روز چهارشنبه با صدور حکمی، اجرای حکم اعدام نضال حسن، عامل حمله تروریستی فورت هود در سال ۲۰۰۹ را که قرار بود روز پنجشنبه انجام شود، تایید کرد.",
+"این دادگاه با رد تصمیم قاضی فدرال که اجرای حکم را برای بررسی درخواست تجدیدنظر حسن به تعویق انداخته بود، اعلام کرد که تأخیر در اجرای این حکم، اهداف بازدارندگی و عدالت را تضعیف می‌کند.",
+"نضال حسن که در حمله خود ۱۳ نفر را کشت، در صورت اجرای حکم، نخستین نظامی آمریکایی خواهد بود که از زمان جنگ جهانی دوم با جوخه آتش اعدام می‌شود. تاد بلانش، دادستان کل آمریکا، از این تصمیم حمایت کرده و آن را اجرای عدالت خوانده است."
+],
+"fingerprint": "c7b4d2c27c5c22351da6509bd74eba706250ba866a5af7ea4575ef3ff47e0e28"
+},
+{
+"id": "eceffb8eae38",
+"source": "Times of Israel",
+"fa_title": "اسرائیل سفیر مکزیک را به دلیل تهدید علیه دیپلمات‌ها احضار کرد",
+"paras": [
+"وزارت خارجه اسرائیل سفیر مکزیک را در پی آنچه تهدید علیه دیپلمات‌های این کشور خوانده شد، احضار کرد.",
+"این وزارتخانه دولت مکزیک را متهم کرد که با عدم مداخله، به راهپیمایی و کمپین مشروعیت‌زدایی از اسرائیل دامن زده است."
+],
+"fingerprint": "5328b31a9b010644423c718e089044bf43e42405a1bda9b44f36c1d2e6b36277"
 }
 ],
 "uncertain": [
@@ -4932,9 +4880,9 @@
 }
 ],
 "sent_times": [
-1796260563.440185,
-1796260566.3709822,
-1796260568.9163065
+1796262346.8011386,
+1796262349.3012016,
+1796262351.8003004
 ],
 "selection_fallbacks": 0
 }
