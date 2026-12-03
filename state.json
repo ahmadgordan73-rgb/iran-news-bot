@@ -1,13 +1,5 @@
 {
 "seen": {
-"ad16d073424c": 1795996839.713088,
-"0499568c42a4": 1795996839.7130897,
-"8e15bef6f593": 1795996839.7133508,
-"06f214159483": 1795996840.3460822,
-"1a9a77b7ee44": 1795996840.3460836,
-"441e787d3bd2": 1795996840.3460844,
-"c6773a0a0ecc": 1795996840.3460846,
-"a60abd0220c5": 1795996840.3460853,
 "a2a59d164552": 1795997742.690744,
 "7301d2dd9d8d": 1795997742.6907454,
 "0a493280ed83": 1795997742.6907463,
@@ -3739,9 +3731,68 @@
 "e32094fe69a3": 1796255149.7009737,
 "35b9b7b1591c": 1796255149.700974,
 "a46c52533df1": 1796255149.7009761,
-"64925cd0a329": 1796255149.7009768
+"64925cd0a329": 1796255149.7009768,
+"28b848eae3c4": 1796256044.1405048,
+"dc873a242250": 1796256044.1405072,
+"85fce92ddad9": 1796256044.140563,
+"3990db2ff131": 1796256044.1405861,
+"b4c391187d37": 1796256044.1405911,
+"4b9d57193636": 1796256044.1405947,
+"3ee568e118c7": 1796256044.140598,
+"6869f1ae18a1": 1796256048.8709886,
+"0b3e53b30dcf": 1796256048.8709898,
+"115aa53b0d11": 1796256048.870991,
+"e8cb0a201084": 1796256048.870992,
+"3d5dea38d997": 1796256048.8709924
 },
 "pending": [
+{
+"id": "895e9c0281b7",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-several-towns-west-bank-local-media-report-0",
+"title": "Israeli forces raid several towns in West Bank, local media report",
+"summary": "Israeli forces raid several towns in West Bank, local media report Israeli forces raided several towns in the occupied West Bank in the early hours of Thurday, local media reported. The raids included the towns of Husan, west of Beit Lahm, and Kafr Aqab, north of Jerusalem.",
+"ts": 1796252430,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261123__D8BZ7G4__v2__HighRes__IranUsIsraelWarBillboard.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796252450.6311624,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+},
+{
+"id": "2d90ac4c9d3a",
+"url": "https://nypost.com/2026/12/02/us-news/fort-hood-terrorist-nidal-hasans-execution-can-carry-on-as-planned-appeals-court/",
+"title": "Fort Hood terrorist Nidal Hasan’s execution can carry on as planned, appeals court rules",
+"summary": "The 10th US Circuit Court of Appeals made the stunning reversal on a federal judge’s Monday ruling.",
+"ts": 1796252792,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fundated-photo-provided-bell-county-149953442.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796253358.6092126,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "952fe3f60a9e",
+"url": "https://www.abc.net.au/news/2026-12-03/david-anthony-hore-awarded-victoria-cross/107455124",
+"title": "Breaking: David Anthony Hore awarded Victoria Cross",
+"summary": "David Anthony Hore has been awarded the Victoria Cross for conspicuous acts of gallantry in action in Afghanistan.",
+"ts": 1796251699,
+"date_verified": true,
+"img": "https://live-production.wcms.abc-cdn.net.au/06607a9a563d702636b291b4a1e1233b?impolicy=wcms_crop_resize&cropH=674&cropW=1198&xPos=0&yPos=84&width=862&height=485",
+"source": "ABC News",
+"country": "استرالیا",
+"lang": "انگلیسی",
+"added": 1796252450.6311643,
+"rank": 2,
+"priority": "normal"
+},
 {
 "id": "4edb3ed4fe1b",
 "url": "https://www.timesofisrael.com/5-idf-soldiers-suspended-over-recent-nationalist-attacks-on-west-bank-palestinians/",
@@ -3788,6 +3839,21 @@
 "priority": "normal"
 },
 {
+"id": "7dc60c13e13f",
+"url": "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance",
+"title": "Jensen Huang jokes about ouster in surprise Nvidia appearance",
+"summary": "Jensen Huang has joked about his two-week absence from Nvidia, in a surprise appearance at a conference. The chipmaker's CEO was in between two days of gruelling questioning from US lawmakers about his relationship with a suspected Chinese spy, during which he admitted some chips may have illegally entered China. Also in the show: European leaders hit back at planned export curbs as they seek to 'win the AI race,' and French consumer groups sound the alarm on 'shrinkflation' in crisp packets.",
+"ts": 1796249994,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/6657b1de-ee9d-11f1-8528-bb901a9e300d/w:1024/p:16x9/capture-2d6a5e1b.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796253358.6092134,
+"rank": 3,
+"priority": "normal"
+},
+{
 "id": "045d63515a80",
 "url": "https://www.war.gov/News/News-Stories/Article/Article/4663196/recruiting-communitys-top-performers-recognized-at-pentagon/",
 "title": "Recruiting Community's Top Performers Recognized at Pentagon",
@@ -3816,7 +3882,9 @@
 "added": 1796251544.5134776,
 "rank": 4,
 "priority": "normal"
-},
+}
+],
+"ready": [
 {
 "id": "d577c8773793",
 "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-protest-beirut-second-evening",
@@ -3824,7 +3892,7 @@
 "summary": "By Raghed Waked and Maya Gebeily Dec 2 (Reuters) - Hezbollah supporters protested across Beirut for a second evening on Wednesday against a government decision to refer to court the case of 13 people accused of smuggling explosives for the Iran-backed group. The decision on Tuesday inflamed political tensions between Hezbollah and the government, led by President Joseph Aoun and Prime Minister Nawaf Salam, which has been seeking the disarmament of Hezbollah since taking office nearly two years ago.",
 "ts": 1796247993,
 "date_verified": true,
-"img": "",
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-02T205850Z_1_LYNXMPEMB11ZZ_RTROPTP_3_LEBANON-SECURITY-CABINET-HEZBOLLAH.JPG?h=c9f93661&itok=S95WK7It",
 "source": "Al-Monitor",
 "country": "آمریکا",
 "lang": "انگلیسی",
@@ -3839,145 +3907,16 @@
 "برای دومین روز متوالی، هواداران حزب‌الله لبنان در اعتراض به تصمیم کابینه برای ارجاع پرونده مواد منفجره «ظهر البیدر» به شورای قضایی، دست به تجمع زدند. این اعتراضات در بیروت به مسدود شدن راه‌ها و درگیری با نیروهای ارتش منجر شد.",
 "معترضان با آتش زدن لاستیک و پرتاب سنگ به سمت سربازان، واکنش نشان دادند. ارتش لبنان برای کنترل اوضاع و بازگشایی مسیرها در پایتخت مستقر شده و تلاش می‌کند از گسترش تنش‌ها جلوگیری کند."
 ]
-}
 },
-{
-"id": "895e9c0281b7",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-several-towns-west-bank-local-media-report-0",
-"title": "Israeli forces raid several towns in West Bank, local media report",
-"summary": "Israeli forces raid several towns in West Bank, local media report Israeli forces raided several towns in the occupied West Bank in the early hours of Thurday, local media reported. The raids included the towns of Husan, west of Beit Lahm, and Kafr Aqab, north of Jerusalem.",
-"ts": 1796252430,
-"date_verified": true,
-"img": "",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796252450.6311624,
-"rank": 1,
-"priority": "normal"
-},
-{
-"id": "952fe3f60a9e",
-"url": "https://www.abc.net.au/news/2026-12-03/david-anthony-hore-awarded-victoria-cross/107455124",
-"title": "Breaking: David Anthony Hore awarded Victoria Cross",
-"summary": "David Anthony Hore has been awarded the Victoria Cross for conspicuous acts of gallantry in action in Afghanistan.",
-"ts": 1796251699,
-"date_verified": true,
-"img": "https://live-production.wcms.abc-cdn.net.au/06607a9a563d702636b291b4a1e1233b?impolicy=wcms_crop_resize&cropH=674&cropW=1198&xPos=0&yPos=84&width=862&height=485",
-"source": "ABC News",
-"country": "استرالیا",
-"lang": "انگلیسی",
-"added": 1796252450.6311643,
-"rank": 2,
-"priority": "normal"
-},
-{
-"id": "520147af99f6",
-"url": "https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/",
-"title": "Bennett rules out minority gov’t reliant on Joint List, sets demands for enlistment opposed by UTJ",
-"summary": "Eisenkot calls for 'patience and composure,' maintains 'change and reform are on the way' as B'Yachad leader appears to further narrow his route to forming coalition; Lapid says Bennett 'entitled to his opinion,' Golan urges B'Yachad MKs to defect",
-"ts": 1796251604.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796253358.6092045,
-"rank": 0,
-"priority": "normal",
-"update_of": "583a2169d333",
-"previous_post": {
-"id": "583a2169d333",
-"fa_title": "تنش‌های سیاسی در اسرائیل؛ گادی آیزنکوت در آستانه برکناری نتانیاهو",
+"limited_access": false,
+"fa_title": "تداوم اعتراضات هواداران حزب‌الله در بیروت برای دومین شب",
 "paras": [
-"تنش‌های سیاسی در اسرائیل با برگزاری تجمعات اعتراضی علیه دولت بنیامین نتانیاهو به اوج رسیده است. در حالی که نخست‌وزیر اسرائیل با مخالفت‌های گسترده در خصوص ائتلاف‌های دولتی روبه‌رو است، گزارش‌ها حاکی از آن است که گادی آیزنکوت، رهبر اپوزیسیون، در آستانه جایگزینی نتانیاهو قرار دارد."
-]
-}
-},
-{
-"id": "e78a3388428d",
-"url": "https://www.newarab.com/news/iran-launches-new-wave-arrests-against-bahai-minority",
-"title": "Iran launches new wave of arrests against Bahai minority",
-"summary": "Iranian authorities have arrested more members of the Bahai community, the country's largest non-Muslim minority, accusing them of illegal activities in the education sector, the ISNA news agency said Wednesday. Bahai community representatives based outside Iran have said that persecution of the minority has intensified over the last months in the wake of protests in January and the US-Israeli war against the Islamic Republic. Revolutionary Guards in the central Isfahan province arrested a \"network\" of Bahais working in kindergartens and educational establishments who aimed to \"influence\" children and their parents, ISNA said, without saying how many were arrested. There was no immediate comment on the latest arrests from Bahai representatives outside Iran. But Persian news website IranWire , which is based outside Iran, said six people, some of them \"involved in children's music education and related activities\", had been arrested in Isfahan city on Sunday after security agents raided their homes. Unlike Christians, Jews and Zoroastrians, the Bahai religious minority is not recognised by the Islamic Republic's constitution, despite vastly outnumbering these other groups. Representatives say the minority has been targeted by persecution since the Islamic revolution in 1979, but the repression has been at its most severe level in recent years. The Bahai International Community, which represents Bahai interests at the United Nations , said this week that as of 24 November, 62 Bahais - 35 women and 27 men - are detained solely for their beliefs across Iran. IranWire said at least 15 Bahai citizens have been arrested in various cities across Iran over the past 20 days. The Bahai faith is a monotheistic religion dating back to the early 19th century. They have repeatedly faced accusations of being Israeli agents, in what the community regards as groundless stigmatisation during times of trouble. A major faith centre and pilgrimage site is in Haifa in northern Israel, but its establishment dates back to before the creation of the State of Israel. In one closely followed case, Iranian authorities last month sentenced two Bahai cousins, whose plight had been highlighted by Hollywood actors Mark Ruffalo and Penn Badgley, to heavy jail terms over this year's mass anti-government protests. Peyvand Naimi, 30, was jailed for 12-and-a-half years and Borna Naimi, 29, for eight years at a Revolutionary Court in Kerman, eastern Iran.",
-"ts": 1796251741.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796253358.609211,
-"rank": 1,
-"priority": "normal"
-},
-{
-"id": "2d90ac4c9d3a",
-"url": "https://nypost.com/2026/12/02/us-news/fort-hood-terrorist-nidal-hasans-execution-can-carry-on-as-planned-appeals-court/",
-"title": "Fort Hood terrorist Nidal Hasan’s execution can carry on as planned, appeals court rules",
-"summary": "The 10th US Circuit Court of Appeals made the stunning reversal on a federal judge’s Monday ruling.",
-"ts": 1796252792,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fundated-photo-provided-bell-county-149953442.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796253358.6092126,
-"rank": 2,
-"priority": "normal"
-},
-{
-"id": "7dc60c13e13f",
-"url": "https://www.france24.com/en/jensen-huang-jokes-about-ouster-in-surprise-nvidia-appearance",
-"title": "Jensen Huang jokes about ouster in surprise Nvidia appearance",
-"summary": "Jensen Huang has joked about his two-week absence from Nvidia, in a surprise appearance at a conference. The chipmaker's CEO was in between two days of gruelling questioning from US lawmakers about his relationship with a suspected Chinese spy, during which he admitted some chips may have illegally entered China. Also in the show: European leaders hit back at planned export curbs as they seek to 'win the AI race,' and French consumer groups sound the alarm on 'shrinkflation' in crisp packets.",
-"ts": 1796249994,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/6657b1de-ee9d-11f1-8528-bb901a9e300d/w:1024/p:16x9/capture-2d6a5e1b.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796253358.6092134,
-"rank": 3,
-"priority": "normal"
-},
-{
-"id": "b18a1847e55c",
-"url": "https://www.timesofisrael.com/liveblog-december-03-2026/",
-"title": "Israeli, Lebanese military officials to meet next week amid extended lull in talks",
-"summary": "Smoke seen rising in center of Saudi capital Riyadh after loud boom heard * US appeals court rules that execution of Fort Hood terrorist can go ahead",
-"ts": 1796252899.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796254246.885861,
-"rank": 0,
-"priority": "normal"
-},
-{
-"id": "35b9b7b1591c",
-"url": "https://www.newarab.com/news/us-treasury-blocks-pakistani-bank-branches-uae-over-iran-link",
-"title": "US Treasury blocks Pakistani bank branches in UAE over Iran link",
-"summary": "The US Treasury Department said on Wednesday it had moved to cut off Pakistani lender United Bank Limited's United Arab Emirates branches from US correspondent banking relationships and dollar access over accusations that they facilitated hundreds of millions of dollars in transactions to help Iran evade sanctions. The Treasury said its Financial Crimes Enforcement Network unit proposed a new anti-money-laundering rule against the UAE branches of United Bank Limited, also known as UBL Digital Bank. The Treasury also said in a statement that it had imposed sanctions against UBL UAE employee Omer Farooq Butt, saying that he exploited his position at the bank to facilitate the transactions. Butt had no immediate comment to make when Reuters contacted him. Reuters was earlier the first to report the declaration of UBL's UAE branches as an institution of primary money laundering concern under the USA Patriot Act. The Treasury said it estimates that since January 2024, UBL UAE has processed more than $775 million in transactions for companies \"that are potentially part of Iranian shadow banking networks .\" It said that these networks help launder funds, procure weapons and bankroll Iran's regional allied groups. The proposed FinCEN rule against UBL's UAE branches would not impact UBL's operations in Pakistan or its branches elsewhere. The move is similar to the Treasury's action in August to cut off the UAE branches of Egypt's Banque Misr, which left its Cairo head office and other global branches untouched. UBL is one of the largest lenders in Pakistan, with total assets of nearly 13 trillion Pakistani rupees ($47 billion) as of the end of September and more than 11 million clients. Its net profit rose to 115.2 billion rupees in the first nine months of the year from 98.5 billion a year earlier. UBL says on its website it has seven branches in the UAE, where about 1.8 million Pakistanis live. Workers' remittances to Pakistan from the Gulf state amounted to $8.81 billion in the financial year to the end of June, according to Pakistan's central bank, the State Bank of Pakistan. The UAE Central Bank did not immediately respond to a request for comment during a public holiday. UBL said in a statement on Wednesday that it acknowledges the announcement by the US Treasury and is committed to engaging cooperatively with the State Bank of Pakistan, the UAE Central Bank and US authorities. It said it continues to support the operations of its branches in the UAE, stressing that its operations in other countries \"are expressly excluded from the scope\". 100 days of economic pressure Both the UBL and Banque Misr actions are part of the US Treasury's stepped-up economic pressure campaign against Iran, dubbed \"Operation Economic Outcast\" and aimed at pressuring Tehran to halt attacks on shipping in the Strait of Hormuz and give up any nuclear ambitions. The Treasury has also sanctioned various companies operating in the UAE, including trading firms and foreign auto suppliers along with financial institutions based in Egypt and Turkey. \"Treasury will continue to deploy every tool at our disposal to sever the (Iranian) regime's access to the U.S. dollar,\" US Treasury Secretary Scott Bessent said in a statement. The UBL actions coincide with the 100th day of the operation, which the Treasury separately declared was working to isolate Iran's economy, halting its oil trade and sending its currency value to record lows. The Treasury said the Iran pressure campaign had imposed sanctions on 185 more entities, 66 individuals and 31 vessels, bringing the total since February 2025 to around 1,700. The UBL actions also come as Pakistan continues to play a key role as an interlocutor between Washington and Tehran. Its earlier mediation efforts resulted in an interim peace agreement, the Islamabad Memorandum, ​signed in ⁠June, but it soon faltered. 30-day comment period If finalised, FinCEN's proposed rule would prohibit US financial institutions from opening or maintaining correspondent accounts with or on behalf of UBL UAE and require them to refuse any transactions involving those branches. But the rule does not take effect immediately. It is subject to public comments for a 30-day period once the notice is published in the Federal Register, the Treasury said. The Office of Foreign Assets Control sanctions against UBL employee Butt take immediate effect, freezing any assets that he may have under US jurisdiction and effectively cutting him off from dollar transactions. The UAE has historically provided one of Iran's most critical economic lifelines, and Dubai's banks have long held substantial Iran-linked deposits, many of them immobilised under US sanctions. The Gulf country is home to a large Iranian community, with many businesses clustered around Dubai Creek, the emirate's historic trading hub. It was also among Iran's largest trade partners, providing 30% of its imports worth an overall $21 billion in 2024, according to the World Tr",
-"ts": 1796254281.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796255149.7009645,
-"rank": 0,
-"priority": "normal",
-"update_of": "8b2c002e5d77",
-"previous_post": {
-"id": "8b2c002e5d77",
-"fa_title": "آمریکا در پی تحریم شعبه‌های بانک پاکستانی در امارات به اتهام ارتباط با ایران",
-"paras": [
-"وزارت خزانه‌داری آمریکا اعلام کرد که در حال برنامه‌ریزی برای قطع دسترسی شعبه‌های اماراتی بانک «یونایتد بانک لیمیتد» پاکستان به دلار است. دلیل این اقدام، تسهیل تراکنش‌های مالی صدها میلیون دلاری برای شرکت‌هایی عنوان شده که واشنگتن آن‌ها را بخشی از شبکه‌های بانکی سایه ایران می‌داند.",
-"طبق گزارش خزانه‌داری آمریکا، از ژانویه ۲۰۲۴، این شعبه‌ها بیش از ۷۷۵ میلیون دلار تراکنش برای شبکه‌های مرتبط با ایران انجام داده‌اند. واشنگتن مدعی است ایران از این شبکه‌های بانکی سایه برای دور زدن محدودیت‌های ارزی، تأمین مالی گروه‌های نیابتی و خرید تسلیحات استفاده می‌کند.",
-"در صورت نهایی شدن این تصمیم، دسترسی این بانک به سیستم دلار آمریکا و تراکنش‌های سوئیفت قطع خواهد شد. وزارت خزانه‌داری تأکید کرده است که این محدودیت‌ها تنها شامل شعبه‌های اماراتی این بانک می‌شود و فعالیت‌های «یونایتد بانک لیمیتد» در پاکستان و سایر کشورها مشمول این تحریم نخواهد بود."
-]
-}
+"هواداران حزب‌الله لبنان برای دومین شب متوالی در بیروت در اعتراض به تصمیم دولت برای ارجاع پرونده ۱۳ نفر از متهمان قاچاق مواد منفجره به دادگاه، دست به تجمع زدند. این تصمیم دولت، تنش‌های سیاسی میان حزب‌الله و کابینه را که از دو سال پیش به دنبال خلع سلاح این گروه است، تشدید کرده است.",
+"معترضان با موتورسیکلت و در حالی که پرچم‌های حزب‌الله را حمل می‌کردند، در نقاط مختلف پایتخت حضور یافتند و در نزدیکی «سرای بزرگ» (مقر دولت) اقدام به پرتاب ترقه کردند. نیروهای ارتش و واحدهای اطلاعاتی لبنان برای کنترل اوضاع در محل مستقر شدند و در برخی نقاط، مسیرهای اصلی که توسط معترضان مسدود شده بود را بازگشایی کردند.",
+"حزب‌الله اعلام کرده است که مواد منفجره کشف‌شده در ۵ اکتبر، برای استفاده علیه اسرائیل در نظر گرفته شده بود. این نخستین بار است که دولت لبنان چنین اقدام حقوقی علیه این گروه انجام می‌دهد؛ اقدامی که تحلیلگران آن را مانوری در فضایی بسیار محدود توصیف کرده‌اند."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "e32094fe69a3",
@@ -3992,10 +3931,17 @@
 "lang": "انگلیسی",
 "added": 1796255149.7009714,
 "rank": 1,
-"priority": "normal"
-}
+"priority": "normal",
+"limited_access": false,
+"fa_title": "انتقاد شدید سناتور کاتن از مدیرعامل انویدیا به اتهام همکاری با چین",
+"paras": [
+"تام کاتن، سناتور جمهوری‌خواه، شرکت انویدیا و مدیرعامل آن، جنسن هوانگ را به «هم‌بستری با چین کمونیست» متهم کرد. کاتن مدعی است که انویدیا با وجود آگاهی از قاچاق تراشه‌های پیشرفته هوش مصنوعی به چین، در این زمینه شفافیت لازم را نداشته است.",
+"این سناتور آمریکایی با اشاره به رابطه خارج از عرف هوانگ با یک مدیر اجرایی مرتبط با نهادهای اطلاعاتی چین، مدعی شد که این ارتباطات امنیت ملی آمریکا را به خطر انداخته است. وی همچنین از بازگشت هوانگ به سمت مدیرعاملی انویدیا تحت فشار دولت ترامپ انتقاد کرد و آن را یک اشتباه راهبردی دانست.",
+"کمیته بانکداری سنا قرار است در جلسه‌ای به بررسی آگاهی هوانگ از قاچاق تراشه‌ها و تلاش‌های جاسوسی احتمالی بپردازد. پیش‌تر، گزارش‌هایی مبنی بر دسترسی شرکت‌های چینی به تراشه‌های انویدیا از طریق قاچاق یا دسترسی از راه دور منتشر شده بود که اکنون به محور اصلی تحقیقات کنگره تبدیل شده است."
 ],
-"ready": [
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "19b438127ec6",
 "url": "https://breakingdefense.com/2026/12/trading-dragons-for-tanks-skyral-once-aspiring-videogame-firm-aids-british-army-virtual-training/",
@@ -4022,8 +3968,6 @@
 }
 ],
 "posted_titles": [
-"US Treasury says 'dominoes are falling for Iranian regime'",
-"Exclusive-US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions",
 "Royal Navy Launches and Recovers Kraken K3 USV from HMS Stirling Castle",
 "New Congressional Defense Bill Amendment Would Cut Off Iran War Funding and 'Trump’s War Machine'",
 "Critical Materials Group, Divergent Partner On Future Munitions Production",
@@ -4081,14 +4025,16 @@
 "Schumer again facing messy gov’t shutdown crisis with progressive Dems over Iran war funding",
 "Future US Navy Supercarrier Used Reactors To Power Norfolk Naval Base",
 "Army Seeks Industry’s Aerial Resupply Drones For Expanded JTAARS Effort",
-"NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems"
+"NSA urges ‘immediate’ shift to post-quantum encryption for National Security Systems",
+"Houthi drone attack on tent kills 4 children in Yemen",
+"US Treasury blocks Pakistani bank branches in UAE over Iran link"
 ],
 "usage": {
 "day": "2026-12-02",
 "gemini-3.5-flash-lite": 58,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 29
+"gemini-3.1-flash-lite": 31
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -4116,28 +4062,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "c5b129a35e51",
-"source": "Middle East Eye",
-"fa_title": "خزانه داری آمریکا: فشارها اقتصاد ایران را هدف قرار داده است",
-"paras": [
-"همزمان با صدمین روز از کمپین فشار اقتصادی دولت آمریکا علیه ایران، وزارت خزانه‌داری این کشور با انتشار بیانیه‌ای مدعی شد که این اقدامات توانسته اقتصاد ایران را تضعیف کرده و این کشور را منزوی سازد.",
-"مقامات خزانه‌داری آمریکا اعلام کردند که شبکه‌های مالی و تجاری مورد نیاز تهران برای فروش نفت، دور زدن تحریم‌ها و تامین مالی تسلیحات هدف قرار گرفته است.",
-"وزیر خزانه‌داری آمریکا تاکید کرد که این روند تا زمان توقف برنامه‌های هسته‌ای ایران ادامه خواهد یافت و واشنگتن به فشارهای خود برای قطع دسترسی تهران به دلار ادامه می‌دهد."
-],
-"fingerprint": "1cf7d8ac2b4796980f796e14ae47aad5188c673b6ac4b98211e397514d9e4c59"
-},
-{
-"id": "60b69d6426dd",
-"source": "Al-Monitor",
-"fa_title": "اقدام خزانه‌داری آمریکا علیه شعب بانک پاکستانی در امارات",
-"paras": [
-"وزارت خزانه‌داری ایالات متحده در راستای فشار بر ایران، اقداماتی را برای قطع دسترسی شعب بانک متحد پاکستان در امارات متحده عربی به سیستم بانکی و دلاری آمریکا آغاز کرد. این تصمیم به دلیل اتهام تسهیل صدها میلیون دلار تراکنش مالی برای کمک به دورزدن تحریم‌های ایران اتخاذ شده است.",
-"واحد مبارزه با جرایم مالی خزانه‌داری آمریکا اعلام کرد که شعب این بانک در امارات از ژانویه ۲۰۲۴ بیش از ۷۷۵ میلیون دلار تراکنش مربوط به شبکه‌های مالی مرتبط با ایران را پردازش کرده‌اند. همچنین یک کارمند این بانک به دلیل نقش داشتن در این انتقال مالی تحریم شد.",
-"این اقدام همزمان با صدمین روز کمپین فشار اقتصادی آمریکا علیه ایران صورت گرفته است. قانون پیشنهادی جدید به مدت ۳۰ روز برای دریافت نظرات عمومی بررسی خواهد شد و حساب‌های کارگزاری این شعب را از دسترسی به دلار محروم می‌کند."
-],
-"fingerprint": "6b67a826629f41bf18dc5c249c04964c5abb81be6ace3546dc1c4939303fe6f7"
-},
 {
 "id": "3220d8ac2a44",
 "source": "Naval News",
@@ -4749,6 +4673,26 @@
 "با این حال، آژانس امنیت ملی در بیانیه‌ای مشترک با سایر نهادهای سایبری آمریکا تأکید کرد که یافته‌های اخیر شرکت‌های هوش مصنوعی، تهدید فوری و گسترده‌ای برای سیستم‌های رمزنگاری فعلی ایجاد نمی‌کند. با این وجود، این نهادها بر ضرورت همکاری دولت و صنعت برای ارتقای زیرساخت‌های دیجیتال تأکید کردند."
 ],
 "fingerprint": "d15c918abf8cb5394db5afbd8c0f8b17287eb0210982bfba95a8e7a4467bdc48"
+},
+{
+"id": "0b3e53b30dcf",
+"source": "Arab News",
+"fa_title": "حمله پهپادی انصارالله یمن به چادر آوارگان؛ ۴ کودک کشته شدند",
+"paras": [
+"منابع نظامی یمن گزارش دادند که در پی حمله پهپادی انصارالله یمن به چادر محل اسکان یک خانواده آواره در منطقه «خبط الرجاع» واقع در استان لحج، چهار کودک جان خود را از دست دادند.",
+"در این حمله که در منطقه «طور الباحه» رخ داد، شش عضو دیگر این خانواده از جمله پدر و سه کودک دیگر نیز مجروح شدند. ماجد النزیلی، سخنگوی نیروهای مسلح یمن، این حادثه را تایید کرده است."
+],
+"fingerprint": "c1c3dd59eeb52773e71ff8c5973965bb13196096c16a58cd20854778f9283242"
+},
+{
+"id": "35b9b7b1591c",
+"source": "The New Arab",
+"fa_title": "آمریکا شعبه‌های بانک پاکستانی در امارات را به اتهام همکاری با ایران تحریم کرد",
+"paras": [
+"وزارت خزانه‌داری آمریکا در راستای فشار اقتصادی بر ایران، اعلام کرد دسترسی شعبه‌های اماراتی «یونایتد بانک لیمیتد» پاکستان به سیستم بانکی دلار را قطع می‌کند. واشنگتن مدعی است این شعبه‌ها از ژانویه ۲۰۲۴، بیش از ۷۷۵ میلیون دلار تراکنش برای شبکه‌های بانکی سایه ایران انجام داده‌اند.",
+"علاوه بر این، وزارت خزانه‌داری آمریکا «عمر فاروق بات»، از کارمندان این بانک در امارات را به اتهام تسهیل این تراکنش‌ها تحریم کرد. این اقدام در صدمین روز از عملیات فشار اقتصادی آمریکا علیه ایران صورت می‌گیرد که هدف آن مسدودسازی دسترسی تهران به دلار و جلوگیری از دور زدن تحریم‌ها عنوان شده است."
+],
+"fingerprint": "3d5bb9c6f449f6846796424ab66661c27c65e3a288ce01ed08563f4a12dcd66e"
 }
 ],
 "uncertain": [
@@ -5023,9 +4967,8 @@
 }
 ],
 "sent_times": [
-1796255150.08544,
-1796255152.4195218,
-1796255154.779092
+1796256054.936623,
+1796256057.2708783
 ],
 "selection_fallbacks": 0
 }
