@@ -1,9 +1,5 @@
 {
 "seen": {
-"16ab8cc80905": 1796013939.8656445,
-"435e1cc0212e": 1796013940.7027097,
-"151b77831c36": 1796013940.7027116,
-"b49d34ef92f6": 1796013940.7027125,
 "f47f435617ee": 1796014841.1875706,
 "097ad338a54d": 1796014841.762454,
 "afea22f92600": 1796015740.773459,
@@ -3746,12 +3742,14 @@
 "733c444b0afd": 1796271349.7640378,
 "7c801a031690": 1796272246.4585853,
 "33e723e429fe": 1796272246.4585865,
-"e5593252e733": 1796272246.4585872
+"e5593252e733": 1796272246.4585872,
+"589924e8dce6": 1796273143.935524,
+"70cac0c7b5e0": 1796273145.1360636,
+"bf7b1ad891f2": 1796273145.1360648
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Naftali Bennett expected to rule out Joint List support, dealing blow to Eisenkot’s coalition plans",
 "The Army doesn’t need volume anymore. Now it’s looking for ‘precise’ recruits.",
 "Iran Is Hitting Ships and U.S. Drones as Hormuz Fighting Escalates",
 "Hezbollah supporters block roads, clash with soldiers in Beirut for second day",
@@ -3810,14 +3808,15 @@
 "US State Department sees high-level departures before Democrats take control of Congress",
 "A Jewish far-right network wants a holy war. The Shin Bet can't find it",
 "Army says it will execute ex-Maj. Nidal Hasan on Saturday for Fort Hood massacre",
-"From boycotting Israeli products to City Hall: Mamdani’s anti-Zionist artist"
+"From boycotting Israeli products to City Hall: Mamdani’s anti-Zionist artist",
+"Mass killer set to be executed by firing squad on Saturday"
 ],
 "usage": {
 "day": "2026-12-02",
 "gemini-3.5-flash-lite": 67,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 49
+"gemini-3.1-flash-lite": 51
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3845,17 +3844,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2f3d718bb590",
-"source": "ynet",
-"fa_title": "مخالفت بنت با ائتلاف با فهرست مشترک عربی",
-"paras": [
-"نفتالی بنت، رئیس حزب بیاحد، در آستانه اعلام مخالفت رسمی خود با تشکیل دولتی متکی بر حمایت «فهرست مشترک» عربی قرار دارد. این تصمیم ضربه سنگینی به تلاش‌های گادی آیزنکوت، رهبر اپوزیسیون، برای تشکیل کابینه جدید اسرائیل وارد می‌کند.",
-"با این موضع‌گیری، ائتلاف آیزنکوت برای جایگزینی بنیامین نتانیاهو با چالش جدی مواجه شده و وابستگی آن به حزب یهودیت توراتی افزایش می‌یابد. آیزنکوت اکنون برای پیشبرد دولت خود، یا نیازمند توافق با حزب لیکود است یا باید رضایت احزاب ارتدوکس را جلب کند.",
-"در صورت نهایی شدن مخالفت بنت با حمایت از دولت اقلیت، گزینه تشکیل دولت موقت برای برگزاری انتخابات مجدد نیز با ابهام روبه‌رو خواهد شد. این در حالی است که برخی اعضای حزب آیزنکوت نیز نسبت به تشکیل دولت با حمایت احزاب عربی ابراز تردید کرده‌اند."
-],
-"fingerprint": "58ac13d7d15a826783f77076b269320ba748e3034567fa4adc0b8d1cd47a3543"
-},
 {
 "id": "40b7770de6f1",
 "source": "Task & Purpose",
@@ -4477,6 +4465,15 @@
 "چلبی که پیش‌تر جایزه ۱۵ هزار دلاری پولیتزر خود را به سندیکای روزنامه‌نگاران فلسطینی اهدا کرده بود، به دلیل مواضع تند خود علیه رسانه‌های جریان اصلی و حمایت از جنبش‌های دانشجویی حامی فلسطین شناخته می‌شود. دفتر شهردار نیویورک در اطلاعیه رسمی خود هیچ اشاره‌ای به دیدگاه‌های سیاسی این هنرمند نکرده و تنها بر مهارت‌های گرافیکی و سابقه آموزشی او در کالج بارد قدس تأکید داشته است."
 ],
 "fingerprint": "a5cef1f862dcd2af4b7ef862a4bf532271e5668949a4e9676ed84136b1ada711"
+},
+{
+"id": "bf7b1ad891f2",
+"source": "Sky News",
+"fa_title": "اجرای حکم اعدام نضال حسن با جوخه آتش به شنبه موکول شد",
+"paras": [
+"ارتش آمریکا اعلام کرد که اجرای حکم اعدام نضال حسن، عامل حمله تروریستی فورت هود، به روز شنبه موکول شده است. این فرد که پیش‌تر به دلیل کشتن ۱۳ نفر در یک پایگاه نظامی به اعدام محکوم شده بود، قرار است با جوخه آتش اعدام شود."
+],
+"fingerprint": "d1187cf482af0156aa249385bf5c2a7579ea1365aa18c03ed89af46af1c9448c"
 }
 ],
 "uncertain": [
@@ -4751,9 +4748,8 @@
 }
 ],
 "sent_times": [
-1796271354.6189053,
-1796271357.1460752,
-1796272249.236971
+1796272249.236971,
+1796273147.1232421
 ],
 "selection_fallbacks": 0
 }
