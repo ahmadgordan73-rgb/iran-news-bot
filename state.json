@@ -1,12 +1,5 @@
 {
 "seen": {
-"73d5adc20f48": 1796020241.9936216,
-"9876192477e9": 1796020241.9936535,
-"fc09e6496ed7": 1796020241.9938693,
-"ae7ba4a12f5e": 1796020241.9938717,
-"28bbe234ded1": 1796020241.9939246,
-"15227459b71b": 1796020242.634727,
-"7677b4f95401": 1796020242.634728,
 "a7e316b6d7d1": 1796021142.1851146,
 "d37c75638ce6": 1796021142.185117,
 "db4ee082be30": 1796021142.1851175,
@@ -3754,12 +3747,16 @@
 "bf39f4aa4508": 1796278546.8753324,
 "9e5c3d429c1f": 1796278546.8753328,
 "be9f6418eb2d": 1796278546.875333,
-"258130861f48": 1796278546.8753333
+"258130861f48": 1796278546.8753333,
+"a6839e7534d4": 1796279442.7279248,
+"c5ea8d5b39da": 1796279443.4370704,
+"813125e23f44": 1796279443.4370723,
+"ef1be9ea35b4": 1796279443.4370735,
+"d63ebf196b06": 1796279443.4370737
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iraqi prime minister, Iranian president discuss efforts to bolster stability, office says",
 "Naftali Bennett faces backlash from October 7 families after ruling out Joint List-backed government",
 "High Court blasts state for failure to protect Palestinian residents of Jericho suburb",
 "US Congress passes a new Epstein files bill. What would it do?",
@@ -3818,11 +3815,12 @@
 "Fort Hood shooter asks US Supreme Court to halt execution",
 "Lebanon hands over former Bashar al-Assad adviser to France",
 "Saudi civil defence authorities say danger has passed in Jazan province",
-"بقيمة 738 مليون يورو.. رومانيا تتعاقد مع “راينميتال” لشراء 66 مركبة قتالية إضافية من طراز “لينكس”"
+"بقيمة 738 مليون يورو.. رومانيا تتعاقد مع “راينميتال” لشراء 66 مركبة قتالية إضافية من طراز “لينكس”",
+"Russia says shot down more than 900 Ukrainian drones"
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 75,
+"gemini-3.5-flash-lite": 77,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
 "gemini-3.1-flash-lite": 52
@@ -3853,16 +3851,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "d9ea5b2e1c61",
-"source": "Arab News",
-"fa_title": "رایزنی تلفنی رئیس‌جمهور ایران و نخست‌وزیر عراق درباره ثبات منطقه‌ای",
-"paras": [
-"مسعود پزشکیان، رئیس‌جمهور ایران و علی الزیدی، نخست‌وزیر عراق، در تماسی تلفنی پیرامون تحولات منطقه و تقویت ثبات و امنیت گفتگو کردند.",
-"در این گفتگو، رئیس‌جمهور ایران از نخست‌وزیر عراق برای شرکت در اجلاس سازمان همکاری اقتصادی (اکو) در تهران دعوت به عمل آورد."
-],
-"fingerprint": "a6cf1b8bb17c9f4cf6cb431690a7d1a9477c448814352ba17a70a4f1c5fcf4c3"
-},
 {
 "id": "90871832266e",
 "source": "ynet",
@@ -4485,6 +4473,16 @@
 "بر اساس برنامه‌ریزی انجام‌شده، تحویل این خودروهای قتالی از سال ۲۰۲۸ آغاز خواهد شد و تا سال ۲۰۳۰ میلادی تکمیل می‌گردد."
 ],
 "fingerprint": "62f157f0fde2ab5f7b23e726c98448e85d5f50495f5c1c9c09b2f764dc1dd681"
+},
+{
+"id": "d63ebf196b06",
+"source": "Arab News",
+"fa_title": "سرنگونی بیش از ۹۰۰ پهپاد اوکراینی از سوی روسیه",
+"paras": [
+"وزارت دفاع روسیه اعلام کرد که پدافند هوایی این کشور موفق به رهگیری و سرنگونی ۹۱۸ فروند پهپاد اوکراینی شده است.",
+"این حملات به‌ویژه منطقه روستوف را تحت تأثیر قرار داد و انهدام بیش از ۷۰ فروند پهپاد در این منطقه، اختلالاتی را در خطوط ریلی ایجاد کرد."
+],
+"fingerprint": "950c4d94b01f7b0bc5a541894b307911ea1b6dd88ca66e2c63862cd6b7a3cc82"
 }
 ],
 "uncertain": [
@@ -4760,7 +4758,8 @@
 ],
 "sent_times": [
 1796278549.9048557,
-1796278552.4707184
+1796278552.4707184,
+1796279444.6784477
 ],
 "selection_fallbacks": 0
 }
