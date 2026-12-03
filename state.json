@@ -1,15 +1,5 @@
 {
 "seen": {
-"0d030bafe1c0": 1796053542.796818,
-"abc8d6a859f7": 1796053545.8047647,
-"5fffe9b6790b": 1796053545.8047664,
-"56e594f3e3bc": 1796053545.8047674,
-"d0a02336c2f0": 1796053545.8047678,
-"4b1df9e226c8": 1796053545.804769,
-"5f958c5ae8a8": 1796053545.8047695,
-"0c55166de525": 1796053545.8047698,
-"ac979fa8ec64": 1796053545.8047702,
-"61880118cf83": 1796053545.8047707,
 "79bed9046316": 1796054442.470692,
 "4ace57a0053b": 1796054442.4713643,
 "3b42dcefb52a": 1796054443.2595518,
@@ -3734,7 +3724,29 @@
 "a975df24cad2": 1796311891.8513865,
 "918c1c1f67ae": 1796311891.8513868,
 "0dcd37f1f3a5": 1796311891.8513875,
-"f639288aa4e8": 1796311891.8513882
+"f639288aa4e8": 1796311891.8513882,
+"d113468179b9": 1796312745.8450942,
+"157dc90b8e14": 1796312745.8450956,
+"44a4eb95b841": 1796312745.845096,
+"a65942a21b0c": 1796312745.8450966,
+"317e41780617": 1796312745.8450975,
+"29a23acbaf1d": 1796312745.8450983,
+"444b53c96c15": 1796312745.8450987,
+"ad14de612a8d": 1796312745.8450992,
+"41ab15252a79": 1796312745.8450997,
+"6ccfae6930d8": 1796312745.8451004,
+"a61ac916dbae": 1796312745.8451006,
+"e24a32672145": 1796312745.8451014,
+"a6f852f7eda5": 1796312745.8451016,
+"4775ae1e9bc3": 1796312745.8451018,
+"f99e1ac6288b": 1796312745.8451025,
+"9e623824dbf5": 1796312745.8451028,
+"850a5914ad02": 1796312745.8451033,
+"6a457231eab6": 1796312745.8451042,
+"0b180e092852": 1796312745.8451047,
+"f0cb9928ad6a": 1796312745.845105,
+"8833dd89fe64": 1796312745.8451052,
+"5d84079bc26a": 1796312745.8451052
 },
 "pending": [
 {
@@ -4036,6 +4048,21 @@
 "added": 1796311891.8513832,
 "rank": 5,
 "priority": "normal"
+},
+{
+"id": "317e41780617",
+"url": "https://www.arabnews.com/middle-east/flydubai-resumes-flights-to-israel-halted-after-september-pilot-crash-attempt-3015093",
+"title": "Flydubai resumes flights to Israel halted after September pilot crash attempt",
+"summary": "JERUSALEM: Flydubai resumed flights to Israel on Thursday, more than two months after the airline suspended services following what the United Arab Emirates said was an attempted suicide attack involving one of its co-pilots. The UAE’s attorney general said the suspect, an Omani co-pilot, had intended to crash flight FZ1073 into a terminal at Israel’s Ben Gurion Airport before he was thwarted by the captain and some passengers. The aircraft — with 174 people on board, most of them Israeli nat",
+"ts": 1796312191.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796312745.8450902,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4176,7 +4203,7 @@
 "day": "2026-12-03",
 "gemini-3.1-flash-lite": 13,
 "gemini-3.7-flash": 1,
-"gemini-3.5-flash-lite": 23
+"gemini-3.5-flash-lite": 24
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -5116,5 +5143,5 @@
 1796311894.8374343,
 1796311897.3264282
 ],
-"selection_fallbacks": 1
+"selection_fallbacks": 0
 }
