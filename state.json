@@ -1,18 +1,5 @@
 {
 "seen": {
-"ae9512f3d394": 1796060743.4428303,
-"8ca7dda01935": 1796060743.4428318,
-"cde5e9fbb12f": 1796060743.4428332,
-"8d256a0f0e5c": 1796060743.442834,
-"d5daf0ff7b9e": 1796060743.4428346,
-"b473f6ac3ee1": 1796060743.442835,
-"557331019530": 1796060743.4428356,
-"030251b4f065": 1796060743.442836,
-"1dc0b3820051": 1796060743.4428365,
-"9b76764425dd": 1796060743.442837,
-"8da363129f3c": 1796060743.4428375,
-"75fcb88dc09c": 1796060743.442838,
-"899cffe16355": 1796060743.4428384,
 "ff2bfd5c1dfa": 1796061643.8123379,
 "2c40ae5ca15b": 1796061643.8124726,
 "66fbe8e4fe4f": 1796061643.8125503,
@@ -3740,115 +3727,39 @@
 "e2085ee58eda": 1796319054.4283643,
 "ad42ef96ebc2": 1796319054.428365,
 "0a59e3f2e774": 1796319054.4283652,
-"847c5fdc1972": 1796319054.4283657
+"847c5fdc1972": 1796319054.4283657,
+"d26cdf4e7d82": 1796319944.195393,
+"8cff1b39cf07": 1796319944.195404,
+"a5b05b2658d1": 1796319953.627261,
+"38a134fac444": 1796319953.6272619,
+"367915574e25": 1796319953.6272624,
+"7683cd7af936": 1796319953.627263,
+"b875416a3ed8": 1796319953.627264,
+"da974827b023": 1796319953.6272643,
+"bb09e27d7b1d": 1796319953.6272645,
+"f86331295a13": 1796319953.627265,
+"c07d92a8b868": 1796319953.6272652,
+"8f5004b8fa05": 1796319953.627266,
+"cd8f2f589c81": 1796319953.6272664,
+"3c0ec811f6fa": 1796319953.6272666,
+"67d2a7a8532c": 1796319953.6272674,
+"28cc0be68257": 1796319953.6272674,
+"82454b268933": 1796319953.6272683,
+"e972e1813366": 1796319953.6272686,
+"354511905f8c": 1796319953.6272688,
+"aeea60d1c1b6": 1796319953.627269,
+"80a0113c6462": 1796319953.6272693,
+"5c7a8b991b50": 1796319953.6272693,
+"064b614b94ae": 1796319953.6272702,
+"df707d69a923": 1796319953.6272707,
+"1cb3f9a30ff0": 1796319953.6272712,
+"830782c2c297": 1796319953.6272714,
+"bbf9e4e31d8c": 1796319953.627272,
+"4f8941389981": 1796319953.627272,
+"8acd3351e8b4": 1796319953.6272726,
+"fc778e993e3d": 1796319953.6272736
 },
 "pending": [
-{
-"id": "7c5f9e0d2b8a",
-"url": "https://www.al-monitor.com/originals/2026/12/kushner-sues-over-books-claim-he-controlled-corrupt-slush-fund",
-"title": "Kushner sues over book's claim he controlled corrupt 'slush fund'",
-"summary": "Jared Kushner, US President Donald Trump's son-in-law and close aide, filed a defamation suit on Thursday against the author and publisher of a book that alleged he controlled a $2 billion \"slush fund\" set up by Gulf leaders. The book by journalist Matthew Cole, \"Princes and Thieves: Jared Kushner and Mohamed bin Zayed's Secret Plot to Remake the Middle East,\" was published by Simon & Schuster in October and became a New York Times bestseller.",
-"ts": 1796319024,
-"date_verified": true,
-"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/000_d82h9lm.jpg?h=ddb1ad0c&itok=zkpXOmaY",
-"source": "Al-Monitor",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796319054.4283524,
-"rank": 0,
-"priority": "normal",
-"limited_access": false
-},
-{
-"id": "bcac39dc78b6",
-"url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues",
-"title": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
-"summary": "Reinstated Nvidia CEO Jensen Huang conceded the likelihood Thursday that his company's chips have been improperly smuggled to China. Huang's public testimony before the Senate Banking Committee followed an earlier marathon closed-door interview that frustrated lawmakers and came one day after his company's top lawyer gave contradictory testimony. FRANCE 24's Leela Jacinto tells us more.",
-"ts": 1796317538,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/45dfe442-ef3a-11f1-86de-3d6b480227b1/w:1024/p:16x9/EN-20261203-170838-171547-CS.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796318158.004401,
-"rank": 0,
-"priority": "normal",
-"update_of": "26fac65c3e06",
-"previous_post": {
-"id": "26fac65c3e06",
-"fa_title": "جنسن هوانگ در برابر سنا؛ چالش‌های امنیتی انویدیا و روابط با چین",
-"paras": [
-"جنسن هوانگ، مدیرعامل انویدیا، در پی افشای رابطه با زنی که مظنون به جاسوسی برای چین است، برای ادای شهادت در کمیته بانکی سنای آمریکا حاضر می‌شود. این جلسه بر بررسی کنترل‌های صادراتی آمریکا و احتمال دسترسی غیرمجاز چین به تراشه‌های پیشرفته تمرکز دارد.",
-"هوانگ پیش‌تر در جلسه‌ای غیرعلنی در مجلس نمایندگان، ضمن دفاع از عملکرد شرکتش، هرگونه ارائه اطلاعات حساس به این زن را رد کرد. با این حال، قانون‌گذاران آمریکایی نسبت به احتمال نشت اطلاعات و دور زدن تحریم‌های صادراتی توسط شرکت‌های واسطه ابراز نگرانی کرده‌اند.",
-"این پرونده با حمایت دونالد ترامپ از ابقای هوانگ در سمت مدیرعاملی پیچیده‌تر شده است. کمیته سنا قصد دارد مشخص کند که آیا رابطه شخصی هوانگ، امنیت ملی آمریکا را در حوزه فناوری‌های هوش مصنوعی به خطر انداخته است یا خیر."
-]
-},
-"limited_access": true
-},
-{
-"id": "98272cb1333d",
-"url": "https://www.twz.com/air/turkeys-f-35-comeback-bid-still-hinges-on-getting-rid-of-russian-s-400s",
-"title": "Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s",
-"summary": "Turkey’s effort to return to the F-35 Joint Strike Fighter program appears to have gained renewed momentum following President Donald Trump’s statement that Ankara has agreed to give up its Russian-made S-400 air defense systems. However, the practical arrangements for relinquishing the systems remain unclear, and the U.S. State Department has emphasized that Washington’s official position on Turkey’s eligibility to acquire the stealth fighter has not changed. A State Department spokesman told TWZ : “Türkiye is a valued NATO ally, and we continue to engage on all aspects of our important and multi-faceted relationship. There is no change in the U.S. position on Türkiye’s eligibility to acquire F-35s. U.S. law is clear: Türkiye cannot acquire F-35s while it possesses the S-400 missile defense system.” Trump made his announcement on December 1, saying Turkey had agreed to “get rid of” its S-400 systems and that the United States would subsequently get Ankara F-35s. The comments followed a meeting between Turkish Minister of Defense Yaşar Güler and U.S. Defense Secretary Pete Hegseth at the Pentagon. Turkish Minister of Defense Yaşar Güler (right) and U.S. Defense Secretary Pete Hegseth attend a Defense Ministers meeting at the NATO headquarters, in Brussels, Belgium on June 5, 2025. Photo by Dursun Aydemir/Anadolu via Getty Images Hegseth subsequently confirmed that the Turkish side had discussed finding a destination for the S-400s, but stressed that the United States would need to verify that the systems had been transferred before moving forward with potential F-35 sales. Güler has reportedly told Turkish journalists that Ankara is prepared to relinquish ownership of the systems and wants the issue resolved before the beginning of 2027. No finalized transfer agreement, recipient, or timetable has been publicly announced. The final parts of the second Russian S-400 missile defense system battery arrive at Murted Air Base in Ankara, Turkey, on September 15, 2019. Photo by TURKISH NATIONAL DEFENSE MINISTRY / HANDOUT / Anadolu Agency via Getty Images That position reflects restrictions imposed by Congress following Turkey’s acquisition of the Russian system in 2019. The purchase led to Ankara’s removal from the F-35 program and the imposition of U.S. sanctions under the Countering America’s Adversaries Through Sanctions Act (CAATSA). Under Section 1245 of the FY2020 National Defense Authorization Act, the United States is prohibited from transferring F-35 aircraft to Turkey while it possesses or operates the S-400 system . The statutory requirements also include certification to Congress and a subsequent waiting period before a transfer can take place. A separate set of statutory and political issues surrounding CAATSA sanctions would also have to be addressed. Turkey and the Joint Strike Fighter Turkey was an original Level 3 partner in the F-35 Joint Strike Fighter program , joining the development effort in 2002 and planning to acquire as many as 100 F-35A conventional takeoff and landing (CTOL) variants for the Turkish Air Force. Turkish naval ambitions also included interest in the short takeoff and vertical landing (STOVL) F-35B, although no firm F-35B procurement commitment was established. Turkish industry also had a significant role in the aircraft’s multinational supply chain, accounting for an estimated six to seven percent of the program’s industrial work and producing more than 900 components . Turkish Aerospace Industries (TAI) was a second-source manufacturer of the F-35’s center-fuselage barrel, as well as composite structures and other airframe components. Other Turkish companies, including ASELSAN, AYESAŞ, Kale, Alp Aviation, and Turkish engine-industry partner TEI, were involved in avionics, cockpit displays, wiring, landing gear, and F135 engine components. Turkey’s removal in 2019 therefore meant losing not only its planned fighter fleet but also billions of dollars in projected industrial work. The Pentagon subsequently qualified alternative suppliers, with Turkish production contracts largely phased out by 2022. In the meantime, Turkey has pursued several alternative avenues to modernize its fighter force and address an increasingly pressing capability gap. Ankara secured U.S. approval in 2024 for a potential acquisition of 40 new F-16C/D Block 70 fighters , along with upgrade kits for 79 existing aircraft, although progress on that package has been slow. It also turned to the Eurofighter Typhoon , eventually signing an agreement for 20 aircraft , after an earlier effort to acquire as many as 40 of those jets that encountered resistance, particularly from Germany. The country has also been working to extend the service life of its existing F-16 fleet through indigenous modernization efforts. A Turkish Air Force F-16 during air refueling operations in Exercise Ramstein Flag 25 over the North Sea, March 31, 2025. U.S. Air Force photo by Senior Airman Christopher Campbell Longer term, Turke",
-"ts": 1796317032,
-"date_verified": true,
-"img": "https://www.twz.com/wp-content/uploads/2026/12/TURKEY-F-35.jpg?quality=85",
-"source": "The War Zone",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796317267.0631313,
-"rank": 0,
-"priority": "normal",
-"limited_access": false
-},
-{
-"id": "c2a30120c0a6",
-"url": "https://www.arabnews.com/world/trump-says-iran-war-going-well-and-denies-planning-to-sack-hegseth-3015101",
-"title": "Trump says Iran war ‘going well’ and denies planning to sack Hegseth",
-"summary": "President Donald Trump has rejected claims of plans to remove Defense Secretary Pete Hegseth. Trump expressed satisfaction with Hegseth amid pressures surrounding his role.",
-"ts": 1796315798.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796316367.6502204,
-"rank": 0,
-"priority": "normal",
-"limited_access": true
-},
-{
-"id": "102071840935",
-"url": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
-"title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
-"summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure critical infrastructure , tactical platforms and weapons systems can withstand an evolving cyberthreat environment. The Department of Defense has made securing enterprise IT networks a first-order priority. Operational technologies and defense critical infrastructure, increasingly connected and no longer secure through isolation, are a growing modernization focus, Ryan McArthur, the DoD’s principal director of Enterprise Technology Excellence at the Office of the Chief Information Officer, told Military Times Wednesday on the sidelines of a Billington CyberSecurity event. “The OT side is … the hardest space to go, and it’s not actively connected to all the network,” said McArthur, which has made modernization less urgent. While DoD has a firm 2027 deadline mandating zero trust for IT networks, it set a soft target of 2030 to begin extending zero trust controls around OT, weapons systems and critical defense infrastructure. “Defense critical infrastructure is top of mind, but there’s a lot of funding requests that are associated with that from the department,” McArthur said. “You can’t modernize critical infrastructure and defense critical infrastructure if you don’t have that capability [funding] there.” DoD actively covers enterprise IT networks with flagship programs like Project Everest, the U.S. Navy’s Flank Speed and the Defense Information Systems Agency’s Thunderdome. Operational technology is still in its early phases. The Navy is modernizing the Consolidated Afloat Networks and Enterprise Services (CANES) to extend zero trust protections to tactical shipboard networks. The U.S. Coast Guard is also beginning its OT modernization, with efforts to secure legacy hardware. Capt. Patrick Thompson, technical director of Infrastructure and Data Services, said the U.S. Coast Guard is still “in the infancy” and “discovery phase” of securing shipboard OT. “There’s a recognition that the systems just take too long to build out, too long to change out,” he said. Thompson acknowledged the challenges of modernizing legacy hardware for security, citing 15-year certification timelines for gun weapon systems and hardware fixes that require opening a hull. Across DoD there is growing reliance on remote maintenance, real-time monitoring of industrial controls and networked tactical platforms. Introducing connectivity to systems designed largely to operate in silos is complicating security and testing how DoD and industry implement fixes without impacting availability in critical scenarios. “Any change is harder with legacy tech. This is doubly true in OT because of the availability focus and the potential physical consequences,” said Mischa Beckett, senior director of Cyber Threat Intelligence at GDIT. “Any changes you are making … are just that much harder, because the stakes of a screw-up or taking something down are so much more serious than having end users really irritated that their laptops require a restart.” Early this year, the Pentagon issued a security requirements guide for industrial and operational technology prioritizing continuous availability of systems while requiring patching, where feasible, and other baseline protections. The requirements give operators a 30-day window to file remediation plans for security gaps and up to a year to transition existing systems. The National Security Agency and DoD also released an April advisory with technical guidelines for hardening legacy OT. Acknowledging the challenges of transitioning to zero trust, the agencies identified 26 high-impact activities, including tightening remote access and enforcing least privilege, protecting OT data for integrity and availability, inventorying assets and enhancing visibility across OT systems.",
-"ts": 1796318782,
-"date_verified": true,
-"img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/6860758.jpg",
-"source": "Defense News",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796319054.4283576,
-"rank": 1,
-"priority": "normal",
-"limited_access": false
-},
-{
-"id": "03ae93456b22",
-"url": "https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html",
-"title": "Saudi Arabia Battles for Its Economy as Houthis Hit Oil and Financial Targets",
-"summary": "The kingdom started the year optimistic for bumper growth and gains in diversifying beyond energy. Two wars have instead brought economic contraction and uncertainty.",
-"ts": 1796317031,
-"date_verified": true,
-"img": "https://static01.nyt.com/images/2026/11/29/multimedia/Biz-Saudi-Attacks-01-zpmq/Biz-Saudi-Attacks-01-zpmq-mediumSquareAt3X.jpg",
-"source": "New York Times",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796317267.0631375,
-"rank": 1,
-"priority": "normal",
-"limited_access": true
-},
 {
 "id": "4e2b97aa7d7d",
 "url": "https://www.arabnews.com/world/germany-summons-russian-ambassador-after-provocative-attack-near-its-kyiv-embassy-3015102",
@@ -4225,28 +4136,82 @@
 "added": 1796305564.3675587,
 "rank": 5,
 "priority": "normal"
-},
-{
-"id": "2ce069a8d775",
-"url": "https://www.france24.com/en/video/20261203-eisenkot-s-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand",
-"title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
-"summary": "Israeli ex-military chief Gadi Eisenkot's path to power grew more difficult on Wednesday after a coalition partner ruled out a minority government backed by Israel's main Arab factions, complicating his attempt to oust Prime Minister Benjamin Netanyahu. Eisenkot was close to forming a government following inconclusive October elections, having secured deals with allied parties ​in a minority ‌coalition that he had sought to bring to a confidence vote within days.",
-"ts": 1796298268,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/38d69dee-ef0e-11f1-8bd5-7347ce762d59/w:1024/p:16x9/EN-20261203-120954-121125-CS.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796299335.7342007,
-"rank": 5,
-"priority": "normal"
 }
 ],
-"ready": [],
+"ready": [
+{
+"id": "c2a30120c0a6",
+"url": "https://www.arabnews.com/world/trump-says-iran-war-going-well-and-denies-planning-to-sack-hegseth-3015101",
+"title": "Trump says Iran war ‘going well’ and denies planning to sack Hegseth",
+"summary": "President Donald Trump has rejected claims of plans to remove Defense Secretary Pete Hegseth. Trump expressed satisfaction with Hegseth amid pressures surrounding his role.",
+"ts": 1796315798.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796316367.6502204,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "ترامپ: جنگ با ایران خوب پیش می‌رود",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، ادعاها درباره برنامه‌ریزی برای برکناری پیت هگست، وزیر دفاع این کشور را رد کرد.",
+"ترامپ همچنین در اظهاراتی روند جنگ با ایران را رضایت‌بخش توصیف کرد."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "7683cd7af936",
+"url": "https://nypost.com/2026/12/03/us-news/russian-diesel-tankers-blocked-from-nj-port-as-mikie-sherrill-rips-corrupt-and-illegal-trump-putin-deal/",
+"title": "Russian diesel tankers blocked from NJ port as Gov Mikie Sherrill rips ‘corrupt and illegal’ Trump-Putin deal",
+"summary": "WASHINGTON — Three tankers transporting Russian diesel to the US as part of a 300,000-ton fuel deal President Trump announced in October will not be able to dock in New Jersey, according to officials. Democratic Garden State Gov. Mikie Sherrill took a victory lap Wednesday, announcing in a statement that “[b]ecause of our efforts, two...",
+"ts": 1796319366,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fgov-sherrill-answers-questions-press-148123131.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796319953.6272585,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "جلوگیری از ورود نفتکش‌های دیزل روسیه به نیوجرسی",
+"paras": [
+"مقام‌های ایالت نیوجرسی از پهلوگیری سه نفتکش حامل دیزل روسیه در بنادر این ایالت جلوگیری کردند.",
+"میکی شریل، فرماندار نیوجرسی، توافق سوختی میان دونالد ترامپ و ولادیمیر پوتین را غیرقانونی خوان و هشدار داد که خرید این سوخت مشمول پیگردهای قانونی خواهد شد.",
+"این محموله‌ها بخشی از قرارداد ۳۰۰ هزار تنی اعلام‌شده در ماه اکتبر بود که با وجود اعطای مجوز موقت از سوی وزارت خزانه‌داری آمریکا، با مقاومت مقامات محلی مواجه شده است."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "102071840935",
+"url": "https://www.defensenews.com/digital-show-dailies/landeuro/2026/12/03/pentagon-turns-cybersecurity-focus-to-weapons-systems-operational-technology/",
+"title": "Pentagon turns cybersecurity focus to weapons systems, operational technology",
+"summary": "Defense leaders are working to secure legacy hardware amid an agency-wide push to ensure critical infrastructure , tactical platforms and weapons systems can withstand an evolving cyberthreat environment. The Department of Defense has made securing enterprise IT networks a first-order priority. Operational technologies and defense critical infrastructure, increasingly connected and no longer secure through isolation, are a growing modernization focus, Ryan McArthur, the DoD’s principal director of Enterprise Technology Excellence at the Office of the Chief Information Officer, told Military Times Wednesday on the sidelines of a Billington CyberSecurity event. “The OT side is … the hardest space to go, and it’s not actively connected to all the network,” said McArthur, which has made modernization less urgent. While DoD has a firm 2027 deadline mandating zero trust for IT networks, it set a soft target of 2030 to begin extending zero trust controls around OT, weapons systems and critical defense infrastructure. “Defense critical infrastructure is top of mind, but there’s a lot of funding requests that are associated with that from the department,” McArthur said. “You can’t modernize critical infrastructure and defense critical infrastructure if you don’t have that capability [funding] there.” DoD actively covers enterprise IT networks with flagship programs like Project Everest, the U.S. Navy’s Flank Speed and the Defense Information Systems Agency’s Thunderdome. Operational technology is still in its early phases. The Navy is modernizing the Consolidated Afloat Networks and Enterprise Services (CANES) to extend zero trust protections to tactical shipboard networks. The U.S. Coast Guard is also beginning its OT modernization, with efforts to secure legacy hardware. Capt. Patrick Thompson, technical director of Infrastructure and Data Services, said the U.S. Coast Guard is still “in the infancy” and “discovery phase” of securing shipboard OT. “There’s a recognition that the systems just take too long to build out, too long to change out,” he said. Thompson acknowledged the challenges of modernizing legacy hardware for security, citing 15-year certification timelines for gun weapon systems and hardware fixes that require opening a hull. Across DoD there is growing reliance on remote maintenance, real-time monitoring of industrial controls and networked tactical platforms. Introducing connectivity to systems designed largely to operate in silos is complicating security and testing how DoD and industry implement fixes without impacting availability in critical scenarios. “Any change is harder with legacy tech. This is doubly true in OT because of the availability focus and the potential physical consequences,” said Mischa Beckett, senior director of Cyber Threat Intelligence at GDIT. “Any changes you are making … are just that much harder, because the stakes of a screw-up or taking something down are so much more serious than having end users really irritated that their laptops require a restart.” Early this year, the Pentagon issued a security requirements guide for industrial and operational technology prioritizing continuous availability of systems while requiring patching, where feasible, and other baseline protections. The requirements give operators a 30-day window to file remediation plans for security gaps and up to a year to transition existing systems. The National Security Agency and DoD also released an April advisory with technical guidelines for hardening legacy OT. Acknowledging the challenges of transitioning to zero trust, the agencies identified 26 high-impact activities, including tightening remote access and enforcing least privilege, protecting OT data for integrity and availability, inventorying assets and enhancing visibility across OT systems.",
+"ts": 1796318782,
+"date_verified": true,
+"img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/6860758.jpg",
+"source": "Defense News",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796319054.4283576,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "تمرکز پنتاگون بر ارتقای امنیت سایبری سیستم‌های تسلیحاتی",
+"paras": [
+"وزارت دفاع ایالات متحده در راستای مقابله با تهدیدات سایبری در حال توسعه امنیت فناوری‌های عملیاتی و زیرساخت‌های حیاتی تسلیحاتی است.",
+"پنتاگون مهلت اولیه تا سال ۲۰۳۰ را برای اجرای چارچوب‌های اعتماد صفر روی شبکه‌های عملیاتی و سیستم‌های تسلیحاتی تعیین کرده است.",
+"به دلیل پیچیدگی‌های سخت‌افزارهای قدیمی و زمان‌بر بودن ارتقا، نهادهای نظامی راهنماهای امنیتی جدیدی برای مقاوم‌سازی و محدود کردن دسترسی‌های راه دور صادر کرده‌اند."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"Estonia would halt Russian attack with heavy losses, IISS wargame finds",
-"ELT Group’s ADRIAN C-UAS Selected for Italian Navy FREMM EVO",
-"ضمن برنامج “SAFE” الأوروبي.. فنلندا تعتزم اقتناء 160 مدرعة من طراز “CV90” السويدية لمواجهة المسيّرات",
 "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
 "Palestinian injured in Gaza strike succumbs as Israeli forces detain 20 in West Bank",
 "Lebanese Interior Minister to Asharq Al-Awsat: controlling the street is always a priority",
@@ -4303,18 +4268,22 @@
 "NATO commanders see multi-domain operations as antidote to Russian way of war",
 "French Reaper drone starts patrolling the Red Sea from Djibouti",
 "American Christian advocate held by Israeli border authorities during Palestine visit",
-"EU project to link battlefield sensors advances after 8-nation live test"
+"EU project to link battlefield sensors advances after 8-nation live test",
+"Eisenkot offers to grant ultra-Orthodox constitutional protection from military conscription",
+"'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
+"Turkey’s F-35 Comeback Bid Still Hinges On Getting Rid Of Russian S-400s"
 ],
 "usage": {
 "day": "2026-12-03",
 "gemini-3.1-flash-lite": 13,
 "gemini-3.7-flash": 1,
-"gemini-3.5-flash-lite": 31
+"gemini-3.5-flash-lite": 33
 },
 "exhausted": {
 "gemini-3.5-flash": true,
 "gemini-3.6-flash": true,
-"gemini-3.8-flash": true
+"gemini-3.8-flash": true,
+"gemini-3.7-flash": true
 },
 "models": {
 "day": "2026-12-03",
@@ -4336,39 +4305,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "ee5ed46cb8c9",
-"source": "Defense News",
-"fa_title": "شبیه‌سازی ناتو: مهار تهاجم سنگین روسیه به استونی با خسارات فراوان",
-"paras": [
-"اندیشکده بین‌المللی مطالعات راهبردی در یک بازی جنگی اعلام کرد استونی در صورت حمله روسیه در سال ۲۰۲۹ قادر به مهار آن خواهد بود، هرچند دو طرف متحمل تلفات بسیار سنگینی خواهند شد.",
-"طبق این سناریو، نیروهای روسیه با استفاده از برتری پهپادی ۱۰ بر یک در ساعات اولیه و اجرای روزانه ۵ هزار سورتی پرواز، از رود ناروا عبور کرده و ۱۳۵ کیلومتر مربع را اشغال می‌کنند، اما پس از سه روز زمین‌گیر می‌شوند.",
-"این مطالعه نشان داد عواملی چون آتش توپخانه و پهپادهای ناتو، عوارض سخت زمین و خروج مسکو از چتر حمایتی خود مانع از سقوط شهرهای اصلی استونی توسط چهار لشکر ۴۰ هزار نفری روسیه شد."
-],
-"fingerprint": "9be58a83df301166f082db05fb78a2dbbaa6c0f13de52df29274c45e74993740"
-},
-{
-"id": "396ef6e0340f",
-"source": "Naval News",
-"fa_title": "تجهیز ناوچه‌های ایتالیا به سامانه پیشرفته ضدپهپاد آدریان",
-"paras": [
-"نیروی دریایی ایتالیا سامانه پدافند ضدریزپرنده «آدریان» ساخت گروه ال‌تی را برای ناوچه‌های جدید رده فرم انتخاب کرد تا نخستین شناورهای اروپایی با حفاظت ضدپهپادی کاملاً یکپارچه باشند.",
-"این سامانه مدولار با تلفیق رادار سه‌بعدی، سامانه‌های اپترونیکی، حسگرهای صوتی و پشتیبانی جنگ الکترونیک مجهز به هوش مصنوعی، اهداف متخاصم کوچک را به سرعت شناسایی و ره‌گیری می‌کند.",
-"آدریان برای مقابله با ریزپرنده‌ها از اخلال هوشمند مخابراتی، جعل ناوبری ماهواره‌ای و حملات سایبری برای کنترل پهپاد بهره می‌برد و قابلیت اتصال به تسلیحات انهدام سخت را نیز داراست."
-],
-"fingerprint": "0538e0508551c36d829286afb4c7d5a5f8f731d4b284caf8ef008f27237a9cac"
-},
-{
-"id": "5a097e76ebb0",
-"source": "SdArabia",
-"fa_title": "خرید ۱۶۰ زره‌پوش جدید سی‌وی۹۰ توسط فنلاند در بزرگ‌ترین طرح ناتو",
-"paras": [
-"وزارت دفاع فنلاند اعلام کرد در قالب یک سفارش مشترک با چهار کشور اروپایی عضو ناتو، ۱۶۰ دستگاه خودرو رزمی پیاده‌نظام سی‌وی۹۰ به ارزش پایه ۱.۹۵۵ میلیارد یورو از شرکت بی‌ای‌ئی سیستمز خریداری می‌کند.",
-"این قرارداد شامل گزینه الحاقی خرید ۱۰۰ دستگاه دیگر است و بخشی از بودجه آن از طریق برنامه صندوق امنیتی اروپا تامین خواهد شد؛ همچنین بیش از ۳۰ درصد فرایند تولید با مشارکت صنایع دفاعی فنلاند انجام می‌شود.",
-"مدل جدید این زره‌پوش مجهز به موتور هزار اسب بخاری، زره پیشرفته ضد مین و سیستم‌های حفاظتی جهت دفع پرتابه‌ها و مقابله با ریزپرنده‌ها در شرایط نبردهای مدرن زمینی است."
-],
-"fingerprint": "8ead32d5577f594e66fb0d33c42a2355bff2ea16bfd52d66e1f78bb2899c9ce6"
-},
 {
 "id": "fa466aaa95b7",
 "source": "Euronews",
@@ -4975,6 +4911,38 @@
 "در آزمایش میدانی اخیر در پایگاه هوایی برتینی در فرانسه، هشت کشور اروپایی قابلیت همکاری دیجیتال سامانه‌های فرماندهی و مدیریت نبرد را به نمایش گذاشتند."
 ],
 "fingerprint": "154f55ebcb9171716ba9664baacec30c5a5087f4c17a17fb047e946610d88aba"
+},
+{
+"id": "cd8f2f589c81",
+"source": "ynet",
+"fa_title": "پیشنهاد آیزنکوت برای معافیت تحصیلی حریدیم از خدمت سربازی",
+"paras": [
+"مذاکرات برای تشکیل کابینه جدید اسرائیل توسط گادی آیزنکوت در حالی جریان دارد که توافق احتمالی با حزب یهودیت تورات متحد، معافیت دائمی دانشجویان حوزه‌های علمیه از خدمت سربازی را در ازای تأیید بودجه دولتی و شروط جدید در پی خواهد داشت.",
+"بر اساس طرح پیشنهادی که به قانون «شکدی» معروف است، کمیته‌ای تخصصی معیارهای دقیق معافیت را تعیین می‌کند و انتظار می‌رود این طرح در سال‌های نخست موجب افزایش جذب نیرو در رده‌های سنی ۲۲ تا ۲۴ سال شود.",
+"با وجود این توافقات و واگذاری مناصب کلیدی پارلمانی به احزاب حریدیم، مقامات نظامی تأکید می‌کنند که نیازهای نیروی انسانی ارتش فراتر از این چارچوب بوده و رهبران مذهبی هنوز تصمیم نهایی خود را اعلام نکرده‌اند."
+],
+"fingerprint": "5a83dfde2fa9cbe4ca472f435c9dfd0fb68298c3224da8e0b34a83234ffe81a7"
+},
+{
+"id": "bcac39dc78b6",
+"source": "France 24",
+"fa_title": "اعتراف جنسن هوانگ درباره قاچاق تراشه‌های انویدیا به چین",
+"paras": [
+"جنسن هوانگ، مدیرعامل انویدیا، در جلسه کمیته بانکی سنای آمریکا اعتراف کرد که احتمال دارد تراشه‌های این شرکت به طور غیرقانونی به چین قاچاق شده باشند.",
+"این اظهارات پس از مصاحبه فشرده غیرعلنی و شهادت متناقض وکلای شرکت مطرح شد و چالش‌های امنیتی پیرامون صادرات فناوری‌های پیشرفته هوش مصنوعی را برجسته‌تر کرد."
+],
+"fingerprint": "9b50a1cae557f0cccc372ed9d299993d32d121f8e1a381552dabde64a4b4286d"
+},
+{
+"id": "98272cb1333d",
+"source": "The War Zone",
+"fa_title": "شرط آمریکا برای بازگشت ترکیه به برنامه اف-۳۵",
+"paras": [
+"تلاش‌های ترکیه برای بازگشت به برنامه جنگنده‌های اف-۳۵ پس از اظهارات دونالد ترامپ مبنی بر موافقت آنکارا با کنار گذاشتن سامانه‌های اس-۴۰۰ قوت گرفته است.",
+"با این حال، وزارت خارجه آمریکا تأکید کرده که موضع رسمی وا تغییری نکرده و طبق قوانین ایالات متحده، تا زمانی که ترکیه سامانه موشکی اس-۴۰۰ را در اختیار داشته باشد، نمی‌تواند اف-۳۵ دریافت کند.",
+"وزیر دفاع ترکیه اعلام کرده که آنکارا آماده واگذاری مالکیت این سامانه‌ها است، اما هنوز توافق قطعی یا جدول زمانی مشخصی برای انتقال آن‌ها اعلام نشده و کنگره همچنان محدودیت‌های قانونی شدیدی در این زمینه اعمال می‌کند."
+],
+"fingerprint": "7b2d4e9ce437c384c30fe0aa154a3812c71645e83ca99482d17bb6a3b815fc98"
 }
 ],
 "uncertain": [
@@ -5248,6 +5216,10 @@
 "short_format": true
 }
 ],
-"sent_times": [],
-"selection_fallbacks": 1
+"sent_times": [
+1796319968.1364696,
+1796319970.791906,
+1796319973.4088361
+],
+"selection_fallbacks": 0
 }
