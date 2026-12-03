@@ -1,16 +1,5 @@
 {
 "seen": {
-"895d7ed3708e": 1796031940.0589747,
-"6b79a1276c2b": 1796031940.058982,
-"fee7061432e3": 1796031940.0591047,
-"a90218bc4928": 1796031940.941388,
-"bc50907c2ed7": 1796031940.9413893,
-"9501d0eb470f": 1796031940.9413903,
-"a7a68c64e1db": 1796031940.941391,
-"4538e3b781b1": 1796031940.9413915,
-"3bd1ccbde15b": 1796031940.9413917,
-"2fbbaed7aaa5": 1796031940.9413927,
-"a6d79054bd8f": 1796031940.9413934,
 "7b9a46460f01": 1796032852.513072,
 "3a6339d3fe8d": 1796032854.7350543,
 "491d2cd8f119": 1796032854.7350562,
@@ -3778,7 +3767,17 @@
 "7dac2d359bf9": 1796290243.6909263,
 "e0bf8409265a": 1796290243.6909268,
 "0e6c4eafa413": 1796290243.6909273,
-"ad1c1e1c2f99": 1796290243.6909275
+"ad1c1e1c2f99": 1796290243.6909275,
+"3daec6876d45": 1796291145.017631,
+"e487c4b88032": 1796291149.5432756,
+"b6b9e2f97976": 1796291149.5432765,
+"7e1aba079071": 1796291149.5432773,
+"a9223a57e549": 1796291149.543278,
+"7ef8dc2e4adb": 1796291149.5432782,
+"c678830ea20b": 1796291149.5432796,
+"154581b569cf": 1796291149.54328,
+"d3c1341cb2e8": 1796291149.54328,
+"805ce9a08aeb": 1796291149.5432801
 },
 "pending": [
 {
@@ -4173,85 +4172,64 @@
 "added": 1796290243.6909194,
 "rank": 4,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "4b340d7f0bcd",
-"url": "https://www.euronews.com/2026/12/03/big-tech-backs-us-call-for-post-quantum-cryptography-as-soon-as-possible-amid-ai-driven-cy",
-"title": "Big Tech backs US call for post-quantum cryptography ‘as soon as possible’ amid AI-driven cyber threat",
-"summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle are backing a US government-led effort to accelerate the transition to post-quantum cryptography, amid concerns that increasingly capable AI models could undermine existing encryption systems.",
-"ts": 1796287474,
+"id": "805ce9a08aeb",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-03/ty-article/.premium/haredi-source-draft-framework-agreed-with-eisenkot-awaiting-rabbis-approval/000001a2-3aa4-d609-a5fa-bebd3ebf0000",
+"title": "Haredi source: Draft framework agreed with Eisenkot, awaiting rabbis' approval",
+"summary": "The apparent breakthrough followed a setback earlier this week, when ultra-Orthodox rabbis balked at a draft conscription deal. Haredi conscription remains one of the last major obstacles to forming an Eisenkot-led government",
+"ts": 1796280601,
 "date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/01/84/30/1200x675_cmsv2_87d0a0c9-9d43-5cfb-b086-479a1df1ee5b-10018430.jpg",
+"img": "https://img.haarets.co.il/bs/000001a2-3aa4-d609-a5fa-bebd40800000/0d/ce/e271dcfb4a4cb03ea9b18bd3c546/120103.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796291149.5432653,
+"rank": 0,
+"priority": "normal",
+"update_of": "1ee4e263aff8",
+"previous_post": {
+"id": "1ee4e263aff8",
+"fa_title": "توقف مذاکرات ائتلافی آیزنکوت با یهودیت توراتی",
+"paras": [
+"رهبران مذهبی حزب یهودیت توراتی پس از بررسی پیش‌نویس توافق‌نامه مربوط به سربازی اجباری، مذاکرات ائتلافی با حزب یش‌عید به رهبری گادی آیزنکوت را متوقف کردند.",
+"اگرچه دو طرف روز چهارشنبه گفتگوها را از سر گرفتند، اما منابع نزدیک به حزب یهودیت توراتی اعلام کردند که پیشرفت چندانی در این مذاکرات حاصل نشده است."
+]
+}
+},
+{
+"id": "e487c4b88032",
+"url": "https://www.euronews.com/video/2026/12/03/settler-violence-part-of-broader-israeli-policy-to-displace-palestinians-says-human-rights",
+"title": "Settler violence part of broader Israeli 'policy' to displace Palestinians, says human rights campaigner",
+"summary": "Yair Dvir, human rights activist for B'Tselem, an Israeli organisation documenting human rights abuses, speaks to Euronews on recent settler violence.",
+"ts": 1796291006,
+"date_verified": true,
+"img": "",
 "source": "Euronews",
 "country": "فرانسه",
 "lang": "انگلیسی",
-"added": 1796287551.494676,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "هشدار امنیتی آمریکا و غول‌های فناوری درباره تهدید رمزنگاری توسط هوش مصنوعی",
-"paras": [
-"شرکت‌های بزرگ فناوری شامل آمازون، اپل، گوگل، مایکروسافت و اوپن‌ای‌آی در بیانیه‌ای مشترک از طرح دولت آمریکا برای تسریع در ارتقای سیستم‌ها به رمزنگاری پساکوانتومی پشتیبانی کردند.",
-"سازمان امنیت سایبری و آژانس امنیت ملی آمریکا هشدار دادند پیشرفت چشمگیر مدل‌های پیشرفته هوش مصنوعی در حل مسائل پیچیده ریاضی می‌تواند ساختارهای رمزنگاری فعلی زیرساخت‌ها را با مخاطره مواجه کند.",
-"این کارزار مشترک با استناد به فرمان اجرایی دونالد ترامپ که در ژوئن برای مقابله با تهدیدات سایبری ابلاغ شده بود، بر مقاوم‌سازی فوری بخش‌های انرژی، مالی و درمانی تأکید دارد."
-],
-"format_version": 3,
-"short_format": false
+"added": 1796291149.543272,
+"rank": 1,
+"priority": "normal"
 },
 {
-"id": "d1e3c3c65261",
-"url": "https://www.arabnews.com/middle-east/lebanese-interior-minister-to-asharq-al-awsat-controlling-the-street-is-always-a-priority-3015028",
-"title": "Lebanese Interior Minister to Asharq Al-Awsat: controlling the street is always a priority",
-"summary": "Cautious calm returned to the streets of Beirut on Wednesday morning, following a night of protests by Hezbollah supporters who rejected the government’s decision to refer the Dahr Al-Baidar explosives case to the Judicial Council. With roads reopened and the rubble and debris placed by protesters cleared away, traffic returned to normal, although traces of the unrest remained visible along roadsides, including burned tires, debris, and litter, as rain blanketed the capital and surrounding are",
-"ts": 1796284241.0,
+"id": "b6b9e2f97976",
+"url": "https://defence-blog.com/russia-launches-third-batch-of-rassvet-starlink-satellites/",
+"title": "Russia launches third batch of Rassvet ‘Starlink’ satellites",
+"summary": "Russia launched a third batch of Rassvet broadband satellites on Thursday, adding to the constellation Moscow is building as its answer to SpaceX’s Starlink. A Soyuz-2.1b rocket lifted off from the Plesetsk Cosmodrome in northern Russia on the morning of Dec. 3, and the satellites’ maker, Bureau 1440, said they had reached orbit. “All spacecraft […]",
+"ts": 1796290681,
 "date_verified": true,
 "img": "",
-"source": "Arab News",
-"country": "عربستان",
+"source": "Defence Blog",
+"country": "اوکراین",
 "lang": "انگلیسی",
-"added": 1796284855.134103,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "بازگشت آرامش به خیابان‌های بیروت پس از ناآرامی‌های شبانه",
-"paras": [
-"خیابان‌های بیروت پس از یک شب ناآرام ناشی از اعتراض هواداران حزب‌الله به تصمیم دولت درباره ارجاع پرونده مواد منفجره ضهر البیدر، شاهد بازگشت آرامش محتاطانه و بازگشایی معابر بود.",
-"وزیر کشور لبنان با تأکید بر اینکه کنترل امنیت خیابان‌ها همواره اولویت اصلی نیروهای انتظامی است، از پاکسازی موانع و جریان عادی تردد خودروها با وجود باقی ماندن برخی آثار درگیری خبر داد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "440fe22f5c58",
-"url": "https://www.asianmilitaryreview.com/2026/12/edge-group-and-tokai-tokyo-financial-holdings-agree-to-explore-advanced-technology-cooperation/",
-"title": "EDGE Group and Tokai Tokyo Financial Holdings Agree to Explore Advanced Technology Cooperation",
-"summary": "The MoU marks a first step towards cooperation between EDGE and Japan’s advanced technology and manufacturing ecosystem. EDGE Group has signed a Memorandum of Understanding (MoU) with Tokai Tokyo Financial Holdings (TTFH), a leading Japanese financial holdings company with long-standing relationships with manufacturers in Japan’s Chubu region, to jointly explore future cooperation between the UAE […] The post EDGE Group and Tokai Tokyo Financial Holdings Agree to Explore Advanced Technology Cooperation appeared first on Asian Military Review .",
-"ts": 1796279745,
-"date_verified": true,
-"img": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/EDGE-Group-and-Tokai-Tokyo-Financial-Holdings-Agree-to-Explore-Advanced-Technology-Cooperation-scaled.jpg",
-"source": "Asian Military Review",
-"country": "هنگ‌کنگ",
-"lang": "انگلیسی",
-"added": 1796282150.5711596,
-"rank": 7,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "همکاری گروه ادج امارات با هلدینگ مالی توکای توکیو ژاپن",
-"paras": [
-"گروه «ادج» امارات با هدف توسعه همکاری‌های دوجانبه در حوزه‌های فناوری پیشرفته و صنایع دفاعی، تفاهم‌نامه‌ای را با شرکت هلدینگ مالی «توکای توکیو» ژاپن امضا کرد. این توافق گامی در جهت بهره‌برداری از توافق‌نامه مشارکت اقتصادی جامع (CEPA) میان امارات و ژاپن است.",
-"بر اساس این تفاهم‌نامه، دو طرف قصد دارند با استفاده از شبکه تولیدکنندگان ژاپنی در منطقه «چوبو» و توانمندی‌های ادج، فرصت‌های همکاری متقابل را شناسایی کنند. مدیرعامل گروه ادج، قدرت ژاپن در فناوری‌های پیشرفته و تولید دقیق را عاملی کلیدی برای ایجاد ارزش افزوده در این همکاری دانست.",
-"جزئیات دقیق و حوزه‌های عملیاتی این همکاری در مذاکرات آتی میان طرفین و بر اساس قوانین و مقررات دو کشور تعیین خواهد شد. این اقدام بخشی از استراتژی ادج برای گسترش مشارکت‌های بین‌المللی در صنایع پیشرفته و صنعتی است."
-],
-"format_version": 3,
-"short_format": false
+"added": 1796291149.5432744,
+"rank": 2,
+"priority": "normal"
 }
 ],
+"ready": [],
 "posted_titles": [
-"Iran war live: Tehran threatens to hit regional energy hubs if attacked",
-"Trump clears Syria to receive U.S. military aid in step toward normalizing ties",
-"Debris from intercepted Houthi missile falls over Riyadh office tower, coalition says",
 "Ukraine appeals for more air defenses as 60 Patriot interceptors await Pentagon approval",
 "Republican Sen. Tom Cotton blasts Jensen Huang’s Nvidia comeback: ‘In bed with communist China’",
 "US appeals court allows execution of former army major to proceed",
@@ -4308,11 +4286,14 @@
 "ELT Group’s ADRIAN C-UAS Selected for Italian Navy FREMM EVO",
 "ضمن برنامج “SAFE” الأوروبي.. فنلندا تعتزم اقتناء 160 مدرعة من طراز “CV90” السويدية لمواجهة المسيّرات",
 "Nvidia CEO Jensen Huang to testify publicly as US chip inquiry widens",
-"Palestinian injured in Gaza strike succumbs as Israeli forces detain 20 in West Bank"
+"Palestinian injured in Gaza strike succumbs as Israeli forces detain 20 in West Bank",
+"Lebanese Interior Minister to Asharq Al-Awsat: controlling the street is always a priority",
+"Big Tech backs US call for post-quantum cryptography ‘as soon as possible’ amid AI-driven cyber threat",
+"EDGE Group and Tokai Tokyo Financial Holdings Agree to Explore Advanced Technology Cooperation"
 ],
 "usage": {
 "day": "2026-12-03",
-"gemini-3.1-flash-lite": 8,
+"gemini-3.1-flash-lite": 9,
 "gemini-3.7-flash": 1
 },
 "exhausted": {},
@@ -4336,38 +4317,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "459dd6572f84",
-"source": "Al Jazeera",
-"fa_title": "تهدید ایران به هدف قرار دادن مراکز انرژی منطقه در صورت حمله نظامی",
-"paras": [
-"یک مقام ارشد نظامی ایران اعلام کرد که در صورت هرگونه حمله هوایی به تأسیسات این کشور، تهران مراکز انرژی منطقه‌ای و تمامی زیرساخت‌های پیرامونی آن‌ها را هدف قرار داده و منهدم خواهد کرد.",
-"این هشدار در حالی مطرح می‌شود که تنش‌های نظامی در منطقه به سطح جدیدی رسیده است و مقامات دفاعی ایران بر آمادگی کامل برای پاسخ قاطع به هرگونه تجاوز تأکید دارند.",
-"همزمان در واشنگتن، دونالد ترامپ، رئیس‌جمهور آمریکا، از کنگره خواسته است تا بودجه نظامی ۱.۵ تریلیون دلاری را تصویب کند. این درخواست در شرایطی مطرح شده که دولت آمریکا با احتمال تعطیلی در ماه دسامبر به دلیل اختلافات بر سر تأمین مالی هزینه‌های جنگ مواجه است."
-],
-"fingerprint": "fb4f1b3a77d82baf1612703c0bd57790dea5a15d20d52a556b6bbe8c3fc51bc7"
-},
-{
-"id": "06a2896def5c",
-"source": "Haaretz",
-"fa_title": "ترامپ مجوز ارسال کمک‌های نظامی آمریکا به سوریه را صادر کرد",
-"paras": [
-"بر اساس سندی که روز چهارشنبه در دفتر ثبت فدرال آمریکا منتشر شد، دونالد ترامپ، رئیس‌جمهور آمریکا، سوریه را واجد شرایط دریافت کمک‌های نظامی این کشور اعلام کرد. این اقدام گامی در جهت عادی‌سازی روابط نظامی میان واشنگتن و دمشق ارزیابی می‌شود.",
-"سقوط دولت اسد مسیر را برای رفع تحریم‌ها و خروج سوریه از فهرست کشورهای حامی تروریسم هموار کرده است. در همین راستا، واشنگتن در حال گفتگو پیرامون یک برنامه چندملیتی برای آموزش سربازان سوری جهت عملیات مین‌روبی است."
-],
-"fingerprint": "3580d01944f075ab73da7502ee0a0491136f7cb153e295fb8ee2f67badf9aff2"
-},
-{
-"id": "968577f91af6",
-"source": "Middle East Eye",
-"fa_title": "سقوط بقایای موشک انصارالله یمن بر روی برجی در ریاض",
-"paras": [
-"ائتلاف تحت رهبری عربستان سعودی اعلام کرد که نیروهای پدافند هوایی این ائتلاف موفق به رهگیری و انهدام یک موشک کروز شلیک شده از سوی انصارالله یمن به سمت ریاض شده‌اند.",
-"ترکی المالکی، سخنگوی ائتلاف، تایید کرد که بقایای این موشک پس از رهگیری بر روی یک برج اداری در منطقه اولیا در مرکز ریاض سقوط کرده است. مقامات ذی‌ربط برای بررسی وضعیت در محل حضور یافته‌اند.",
-"گزارش‌های میدانی حاکی از شنیده شدن صدای انفجار مهیب در پایتخت عربستان و مشاهده دود در نزدیکی ساختمان‌های منطقه مرکزی ریاض است. این رویداد در ادامه تنش‌های اخیر و پس از رهگیری یک موشک بالستیک دیگر در روز چهارشنبه رخ داده است."
-],
-"fingerprint": "b24fe767ab389d8e387cc0263bde81aa9b5c09945c92d262625b5f09c2bf734e"
-},
 {
 "id": "3154cdd32b04",
 "source": "Arab News",
@@ -4968,6 +4917,38 @@
 "به گفته منابع حقوقی فلسطین، بازداشت‌شدگان در یک مرکز بازجویی میدانی در شرق اریحا پیش از آزادی مورد ضرب‌وشتم نیروهای ارتش اسرائیل قرار گرفتند."
 ],
 "fingerprint": "70ac4b79fcb7a99368a9ac39855c12cdbf1233543604b7c1a887d4fcf6869074"
+},
+{
+"id": "d1e3c3c65261",
+"source": "Arab News",
+"fa_title": "بازگشت آرامش به خیابان‌های بیروت پس از ناآرامی‌های شبانه",
+"paras": [
+"خیابان‌های بیروت پس از یک شب ناآرام ناشی از اعتراض هواداران حزب‌الله به تصمیم دولت درباره ارجاع پرونده مواد منفجره ضهر البیدر، شاهد بازگشت آرامش محتاطانه و بازگشایی معابر بود.",
+"وزیر کشور لبنان با تأکید بر اینکه کنترل امنیت خیابان‌ها همواره اولویت اصلی نیروهای انتظامی است، از پاکسازی موانع و جریان عادی تردد خودروها با وجود باقی ماندن برخی آثار درگیری خبر داد."
+],
+"fingerprint": "dc3cd790ddc3c2d6c46bcf46b9a7c52297455dbeb23ae97076bb65822d0cbd95"
+},
+{
+"id": "4b340d7f0bcd",
+"source": "Euronews",
+"fa_title": "هشدار امنیتی آمریکا و غول‌های فناوری درباره تهدید رمزنگاری توسط هوش مصنوعی",
+"paras": [
+"شرکت‌های بزرگ فناوری شامل آمازون، اپل، گوگل، مایکروسافت و اوپن‌ای‌آی در بیانیه‌ای مشترک از طرح دولت آمریکا برای تسریع در ارتقای سیستم‌ها به رمزنگاری پساکوانتومی پشتیبانی کردند.",
+"سازمان امنیت سایبری و آژانس امنیت ملی آمریکا هشدار دادند پیشرفت چشمگیر مدل‌های پیشرفته هوش مصنوعی در حل مسائل پیچیده ریاضی می‌تواند ساختارهای رمزنگاری فعلی زیرساخت‌ها را با مخاطره مواجه کند.",
+"این کارزار مشترک با استناد به فرمان اجرایی دونالد ترامپ که در ژوئن برای مقابله با تهدیدات سایبری ابلاغ شده بود، بر مقاوم‌سازی فوری بخش‌های انرژی، مالی و درمانی تأکید دارد."
+],
+"fingerprint": "1fe9800704e2a626bb6716d4c2c4a5083b32fb26298ba1c736e96d91b5b8accb"
+},
+{
+"id": "440fe22f5c58",
+"source": "Asian Military Review",
+"fa_title": "همکاری گروه ادج امارات با هلدینگ مالی توکای توکیو ژاپن",
+"paras": [
+"گروه «ادج» امارات با هدف توسعه همکاری‌های دوجانبه در حوزه‌های فناوری پیشرفته و صنایع دفاعی، تفاهم‌نامه‌ای را با شرکت هلدینگ مالی «توکای توکیو» ژاپن امضا کرد. این توافق گامی در جهت بهره‌برداری از توافق‌نامه مشارکت اقتصادی جامع (CEPA) میان امارات و ژاپن است.",
+"بر اساس این تفاهم‌نامه، دو طرف قصد دارند با استفاده از شبکه تولیدکنندگان ژاپنی در منطقه «چوبو» و توانمندی‌های ادج، فرصت‌های همکاری متقابل را شناسایی کنند. مدیرعامل گروه ادج، قدرت ژاپن در فناوری‌های پیشرفته و تولید دقیق را عاملی کلیدی برای ایجاد ارزش افزوده در این همکاری دانست.",
+"جزئیات دقیق و حوزه‌های عملیاتی این همکاری در مذاکرات آتی میان طرفین و بر اساس قوانین و مقررات دو کشور تعیین خواهد شد. این اقدام بخشی از استراتژی ادج برای گسترش مشارکت‌های بین‌المللی در صنایع پیشرفته و صنعتی است."
+],
+"fingerprint": "58bde3dd047110b8587a350b79f937412cf713dcf8d65ef1cf0475acf8358e8b"
 }
 ],
 "uncertain": [
@@ -5242,9 +5223,9 @@
 }
 ],
 "sent_times": [
-1796289351.2354617,
-1796289353.6325774,
-1796289356.1858647
+1796291150.217087,
+1796291152.7990944,
+1796291155.321686
 ],
 "selection_fallbacks": 0
 }
