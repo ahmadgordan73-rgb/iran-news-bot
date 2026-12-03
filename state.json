@@ -1,11 +1,5 @@
 {
 "seen": {
-"7cac14953909": 1796022041.1064773,
-"ffe000079f46": 1796022041.948103,
-"d1651be9505b": 1796022041.948104,
-"2738aa6d2edc": 1796022041.9481056,
-"802d454a770c": 1796022041.948106,
-"e52c8d89507c": 1796022041.9481065,
 "763eb615754c": 1796022939.0218549,
 "9861aa0c29c5": 1796022939.021859,
 "a5bcb73dcd45": 1796022939.0218608,
@@ -3758,13 +3752,65 @@
 "99e6d0f3c6dd": 1796280352.000308,
 "3e722a9b33f7": 1796280352.0003085,
 "b573fa8c8891": 1796280352.0003088,
-"f6da29eccc57": 1796280352.0003092
+"f6da29eccc57": 1796280352.0003092,
+"e9aa254c0048": 1796281246.9575677,
+"fc0be530bfe5": 1796281246.9575684,
+"1ee4e263aff8": 1796281246.9575691,
+"64411de9eb20": 1796281246.9575698,
+"bd84dfa248ce": 1796281246.9575703,
+"b684ad94a850": 1796281246.957571
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "fc0be530bfe5",
+"url": "https://www.ynetnews.com/article/bk11ylc0jmg",
+"title": "Gadi Eisenkot weighs seeking extension to form Israel’s next government after Bennett sets red line",
+"summary": "With just three days remaining on his mandate, Eisenkot is considering asking President Isaac Herzog for up to two additional weeks; Bennett has ruled out supporting a 48-seat minority government reliant on the Joint List",
+"ts": 1796280647,
+"date_verified": true,
+"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/15/rJG6SowCfl/rJG6SowCfl_0_0_850_479_0_large.jpg",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796281246.9575627,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "گادی آیزنکوت به دنبال تمدید مهلت تشکیل کابینه اسرائیل",
+"paras": [
+"با نزدیک شدن به پایان مهلت قانونی برای تشکیل دولت جدید در اسرائیل، گادی آیزنکوت، رئیس حزب یش‌عید، در حال بررسی درخواست تمدید مهلت از رئیس‌جمهور است. طبق قوانین اسرائیل، رئیس‌جمهور می‌تواند تا دو هفته این مهلت را تمدید کند.",
+"این تحولات پس از آن رخ داد که نفتالی بنت، رئیس حزب بیاحد، اعلام کرد از دولت اقلیت ۴۸ نفره که به فهرست مشترک عربی وابسته باشد، حمایت نخواهد کرد. با این حال، گزارش‌ها حاکی از آن است که بنت در گفتگوهای خصوصی گفته که علیه تشکیل دولت رای منفی نخواهد داد.",
+"آیزنکوت که پیش‌تر توافقات ائتلافی را با احزاب بلوک تغییر نهایی کرده بود، اکنون منتظر تصمیم رهبران مذهبی یهودیت توراتی درباره چارچوب سربازی اجباری است. او با دعوت از مردم به صبر، ابراز امیدواری کرده که روند اصلاحات و تغییرات به زودی به نتیجه برسد."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "64411de9eb20",
+"url": "https://www.axios.com/2026/12/03/tech-giants-join-us-in-urgent-encryption-warning",
+"title": "\"Do not ignore this. Do not underestimate it.\" Tech giants issue urgent AI encryption warning",
+"summary": "Eight of the world's largest technology and AI companies joined federal agencies Wednesday in urging organizations to immediately upgrade their encryption, following private briefings on new AI-driven mathematical discoveries that threaten foundational internet security. Why it matters : The coordinated push from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — alongside the National Security Agency — signals that the threat to widely used encryption standards is no longer theoretical or years away. \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal ,\" Cloudflare CEO Matthew Prince wrote on X, warning organizations to move quickly toward what he suggested should be called \"post-AI\" encryption standards. Driving the news: In a rare joint statement Wednesday , the eight tech giants backed U.S. government guidance urging organizations to quickly adopt new encryption standards developed by the Commerce Department's National Institute of Standards and Technology (NIST). Known as post-quantum cryptography , those protections are designed to withstand the anticipated power of quantum computers to break modern encryption in coming years. On X, Prince called out two forms of cryptography that form the mathematical backbone of nearly all internet security. He suggested anything relying on them could be affected. When asked by a user whether AI systems had cracked a specific kind of cryptography, Prince replied: \"There are things worse than that.\" How it works : Pressed on which systems administrators should assume are affected, Prince singled out RSA and Elliptic Curve cryptography, which both help protect web traffic, private messages, online banking and cryptocurrency wallets. Both rely on \"one-way functions\" — math problems that are easy to compute in one direction, like mixing two paint colors together, but virtually impossible to reverse-engineer, according to a technical memo from the AI research group Nightingale. RSA is the internet's oldest and most widely used encryption workhorse, locking data behind the extreme difficulty of factoring massive prime numbers, according to Palo Alto Networks and SSL.com . Elliptic Curve cryptography is a newer, faster alternative that uses the math of geometric curves to deliver the same security with much smaller digital keys. It is the default for modern web browsers, smartphones and connected devices. Threat level: Most modern encryption is trusted simply because it has resisted decades of human attempts to break it — an assumption that is suddenly wobbling as AI models solve math problems with shocking speed. If AI discovers practical ways to reverse-engineer a few of those core one-way functions, it could shatter nearly all public-key cryptography. The Nightingale's researchers compare that outcome to \"handing every internet attacker a large, working quantum computer,\" exposing recorded web traffic, emails and cryptocurrencies. Even if top AI companies disclose breakthroughs responsibly, any such algorithm instantly becomes a prime espionage target for foreign nation-states, raising the risk of leaks. Upgrading is also painfully slow : \"The firmware in fielded systems, from military hardware to local water utilities, can't be fixed with a software push,\" Philip Reiner, CEO of the Institute for Security and Technology, said in the Nightingale memo. Catch up quick: The joint industry statement followed an urgent NSA advisory Wednesday — the first time the agency cited present AI discoveries, rather than just future quantum computers, as a reason to hurry the transition. The NSA, CISA and the White House Office of the National Cyber Director emphasized in a separate statement that the disclosures do not yet pose an \"immediate and widespread threat.\" Still, the urgency marks a sharp escalation from Monday, when Anthropic disclosed a theoretical Claude attack on next-generation encryption that independent cryptographers initially viewed as impractical. What to watch: Cloudflare and other companies are expected to announce further steps Thursday. Watch for firm timelines for upgrading encryption, and any new details about the AI discoveries driving the urgency.",
+"ts": 1796280522,
+"date_verified": true,
+"img": "https://images.axios.com/a5Hp6dYXV9v5eMW14YjP-5Ezh_k=/0x0:1920x1080/1366x768/2026/02/23/1771878419622.jpeg",
+"source": "Axios",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796281246.9575667,
+"rank": 3,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "هشدار فوری غول‌های فناوری درباره تهدیدات هوش مصنوعی علیه رمزنگاری",
+"paras": [
+"هشت شرکت بزرگ فناوری جهان از جمله آمازون، گوگل، مایکروسافت و OpenAI با صدور هشداری فوری، از سازمان‌ها خواستند استانداردهای رمزنگاری خود را به دلیل کشفیات جدید ریاضی مبتنی بر هوش مصنوعی که امنیت اینترنت را تهدید می‌کند، ارتقا دهند.",
+"این هشدار که با همکاری آژانس امنیت ملی آمریکا (NSA) صادر شده، نشان می‌دهد که تهدید علیه استانداردهای رمزنگاری دیگر نظری نیست. کارشناسان هشدار داده‌اند که هوش مصنوعی می‌تواند با حل سریع مسائل ریاضی، رمزنگاری‌های رایج مانند RSA و Elliptic Curve را که زیربنای امنیت وب، پیام‌رسان‌ها و تراکنش‌های مالی هستند، بشکند."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"High Court blasts state for failure to protect Palestinian residents of Jericho suburb",
-"US Congress passes a new Epstein files bill. What would it do?",
 "‘Houthis are attacking all of us,’ US envoy tells UN, demands Iran be held accountable",
 "US moves to sanction one of Pakistan's largest banks in UAE, citing ties to Iran",
 "Ukraine war: Viral ‘Flying Sword’ bladed drones are AI fakes",
@@ -3822,14 +3868,16 @@
 "Saudi civil defence authorities say danger has passed in Jazan province",
 "بقيمة 738 مليون يورو.. رومانيا تتعاقد مع “راينميتال” لشراء 66 مركبة قتالية إضافية من طراز “لينكس”",
 "Russia says shot down more than 900 Ukrainian drones",
-"Israel battles to preserve military gains in Gaza ahead of international force deployment"
+"Israel battles to preserve military gains in Gaza ahead of international force deployment",
+"Ukraine: Russian daytime drone attacks kill 10 and injure dozens in Kyiv Meta description",
+"Rabbis stall Eisenkot's coalition talks with United Torah Judaism"
 ],
 "usage": {
 "day": "2026-12-02",
-"gemini-3.5-flash-lite": 79,
+"gemini-3.5-flash-lite": 80,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 3,
-"gemini-3.1-flash-lite": 52
+"gemini-3.1-flash-lite": 53
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3853,31 +3901,10 @@
 },
 "last_alert": 1796220064.8604171,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "b400896b35fc",
-"source": "Times of Israel",
-"fa_title": "انتقاد دیوان عالی اسرائیل از عدم حفاظت از فلسطینیان در اریحا",
-"paras": [
-"دیوان عالی اسرائیل در جریان یک جلسه رسیدگی، از عملکرد دولت و ارتش در قبال عدم حفاظت از ساکنان فلسطینی منطقه «عین الدیوک التحتا» در حومه اریحا به‌شدت انتقاد کرد.",
-"قضات دادگاه، همکاری ارتش با مدیر یک مزرعه شهرک‌نشین که متهم به سازماندهی آزار و اذیت فلسطینیان است را زیر سؤال بردند و خواستار پاسخگویی مقامات مسئول شدند."
-],
-"fingerprint": "2d8a3f05b6c06f388f9ba87c59b9d882129c9d415817fe5172ac6a691aebfddf"
-},
-{
-"id": "79a315681a9a",
-"source": "Al Jazeera",
-"fa_title": "تصویب لایحه جدید برای افشای اسناد جفری اپستین در کنگره آمریکا",
-"paras": [
-"مجلس سنای آمریکا لایحه جدیدی را تصویب کرد که به قربانیان پرونده جفری اپستین اجازه می‌دهد در صورت عدم انتشار اسناد مرتبط، از وزارت دادگستری شکایت کنند. این لایحه که با حمایت گسترده مجلس نمایندگان (۴۱۹ رأی موافق در برابر ۴ رأی مخالف) همراه بود، اکنون برای تصمیم‌گیری نهایی روی میز دونالد ترامپ قرار دارد.",
-"این مصوبه که «قانون شفافیت پرونده‌های اپستین ۲» نام دارد، به قربانیان و قانون‌گذاران اجازه می‌دهد تا در دادگاه فدرال، وزارت دادگستری را برای انتشار اسناد طبقه‌بندی نشده تحت فشار بگذارند. حامیان این طرح معتقدند وزارت دادگستری در اجرای قانون قبلی کوتاهی کرده و بسیاری از اسناد همچنان سانسور شده باقی مانده‌اند.",
-"وزارت دادگستری آمریکا با انتقاد شدید از این لایحه، آن را «دارای ایرادات اساسی» خوانده و مدعی است که این اقدام می‌تواند منجر به نقض احکام دادگاه و افشای نام قربانیان شود. با این حال، قربانیان و برخی نمایندگان کنگره تأکید دارند که تا زمان پاسخگویی کامل و شفاف‌سازی درباره افراد مرتبط با اپستین، به پیگیری‌های خود ادامه خواهند داد."
-],
-"fingerprint": "bc1cc1530b9051f69eed482f42a7dd95e761ab769dbee04e0ade0dbcc0a23225"
-},
 {
 "id": "83017fdc08f8",
 "source": "Arab News",
@@ -4489,6 +4516,27 @@
 "از سوی دیگر، نیروهای تثبیت بین‌المللی قرار است از ژانویه ۲۰۲۷ وارد غزه شوند و کابینه امنیتی اسرائیل استقرار آن‌ها را تصویب کرده است تا در مناطق تحت کنترل اسرائیل فعالیت کنند."
 ],
 "fingerprint": "756a89de28f56db1b22a6fde38567e514d10d3960bf9be8b4928ce232e1649a6"
+},
+{
+"id": "bd84dfa248ce",
+"source": "Euronews",
+"fa_title": "حمله پهپادی روسیه به کی‌یف با ۱۰ کشته و ده‌ها مجروح",
+"paras": [
+"حملات پهپادی گسترده روسیه در طول روز به پایتخت اوکراین، منجر به کشته شدن ۱۰ نفر و مجروح شدن ده‌ها تن دیگر شد. در این حملات، ساختمان‌های مسکونی و زیرساخت‌های انرژی هدف قرار گرفتند و آتش‌سوزی‌های گسترده‌ای در نزدیکی ساختمان اپرای ملی کی‌یف به وقوع پیوست.",
+"در میان قربانیان این حمله، یک دختر ۱۶ ساله دیده می‌شود و یک کودک دو ساله نیز در زمره مجروحان قرار دارد. همچنین سفارت آلمان در کی‌یف بر اثر این حملات آسیب دیده و شیشه‌های آن فرو ریخته است، هرچند وزیر خارجه آلمان اعلام کرد که کارکنان سفارت در پناهگاه حضور داشتند و آسیبی ندیده‌اند.",
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، این حملات را اقدامی نفرت‌انگیز از سوی روسیه توصیف کرد. ایوان ویهیویسکی، وزیر کشور اوکراین، گزارش داد که تنها در حملات روز چهارشنبه در سراسر این کشور، دست‌کم ۲۴ نفر کشته و بیش از ۹۰ نفر زخمی شده‌اند."
+],
+"fingerprint": "07229af782beb20c7318aaf7b1d874c0b52e39f25847be6e9d6eecbe68d25ba4"
+},
+{
+"id": "1ee4e263aff8",
+"source": "Haaretz",
+"fa_title": "توقف مذاکرات ائتلافی آیزنکوت با یهودیت توراتی",
+"paras": [
+"رهبران مذهبی حزب یهودیت توراتی پس از بررسی پیش‌نویس توافق‌نامه مربوط به سربازی اجباری، مذاکرات ائتلافی با حزب یش‌عید به رهبری گادی آیزنکوت را متوقف کردند.",
+"اگرچه دو طرف روز چهارشنبه گفتگوها را از سر گرفتند، اما منابع نزدیک به حزب یهودیت توراتی اعلام کردند که پیشرفت چندانی در این مذاکرات حاصل نشده است."
+],
+"fingerprint": "5742c2cfd89aaaf5f623ffe7d69d09e0cd96fc3b6caa10332f5fa3d5f3e5b076"
 }
 ],
 "uncertain": [
@@ -4763,7 +4811,8 @@
 }
 ],
 "sent_times": [
-1796280355.5464342
+1796281251.951645,
+1796281254.4412127
 ],
 "selection_fallbacks": 0
 }
