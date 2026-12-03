@@ -1,46 +1,5 @@
 {
 "seen": {
-"ef0666191b2e": 1796064354.0742524,
-"f1a79b2952cd": 1796064354.0745223,
-"2c7c2abfef18": 1796064354.0748117,
-"9a6eac03a0bb": 1796064354.7883234,
-"bb35162e0bfd": 1796064354.7883253,
-"64beeb912e98": 1796064354.7883258,
-"a46c39705637": 1796064354.788326,
-"3328ad7e60f1": 1796064354.7883272,
-"98497a7bca22": 1796064354.7883277,
-"c5b7630f93ec": 1796064354.788328,
-"5f8dc3ed81dc": 1796064354.7883282,
-"d07b32cb60bb": 1796064354.7883286,
-"6a9c8f76921c": 1796064354.7883291,
-"c5d25b737f06": 1796064354.7883298,
-"b073a03c0e39": 1796064354.7883303,
-"0bf0a3672bac": 1796064354.7883306,
-"e85976c07bf4": 1796064354.7883654,
-"62d0ed75f06a": 1796065243.5420053,
-"5afd8c412935": 1796065243.542016,
-"2d1eafc73c78": 1796065243.5420175,
-"2b743f026fc3": 1796065243.5424929,
-"5353f369430c": 1796065243.5426505,
-"2fb5b69cf530": 1796065243.5431075,
-"981a1fc7f512": 1796065243.543138,
-"233e11ddbb08": 1796065244.2259812,
-"166f93d22559": 1796065244.2259827,
-"f3ef52dd58b4": 1796065244.2259834,
-"d52b03606cbe": 1796065244.225984,
-"3e470982bd79": 1796065244.2259843,
-"bfc4d4e762ee": 1796065244.225985,
-"4feb7e67a189": 1796065244.2259855,
-"28ae02483737": 1796065244.2259862,
-"7ff9b30f4de8": 1796065244.2259865,
-"a2bbee25e795": 1796065244.225987,
-"fb6e2a7c6c23": 1796065244.2260137,
-"d961b6514351": 1796065244.226014,
-"e6a45cd8dae4": 1796065244.2260141,
-"cd20606d721d": 1796065244.2260141,
-"919749edb7ce": 1796065244.2260144,
-"aa2c47bf9c38": 1796065244.2260144,
-"1943cee2b274": 1796065244.2260146,
 "7bb1e438165e": 1796066143.3420784,
 "c0db78b51c3f": 1796066143.342116,
 "3efb8852d32a": 1796066143.3422358,
@@ -3781,7 +3740,11 @@
 "2ee2d2a64e9e": 1796323548.5119584,
 "6aab5c4e04d7": 1796323548.5119593,
 "1bdc309cf9e0": 1796323548.5119596,
-"89faa4dbd297": 1796323548.51196
+"89faa4dbd297": 1796323548.51196,
+"c342cadb67a0": 1796324457.9089878,
+"3a282da8dad7": 1796324457.9089894,
+"535b7c0e0e60": 1796324457.90899,
+"69d3f0a84493": 1796324457.9089909
 },
 "pending": [
 {
@@ -4250,84 +4213,70 @@
 "added": 1796323548.511947,
 "rank": 2,
 "priority": "normal"
-}
-],
-"ready": [
-{
-"id": "3e5408c598a7",
-"url": "https://www.arabnews.com/middle-east/lebanese-president-slams-hezbollah-street-protests-3015120",
-"title": "Lebanese president slams Hezbollah street protests",
-"summary": "BEIRUT: Lebanese President Joseph Aoun on Thursday criticized recent street protests called by Hezbollah after the government referred an explosives case involving the Iran-backed group to the judiciary. His comments came as Hezbollah urged supporters to stage fresh rallies after Friday prayers “in front of all mosques and in all regions” of Lebanon. The showdown follows a decision on Tuesday to refer the case of a half-ton shipment of explosives to the Judicial Council, Lebanon’s top excepti",
-"ts": 1796321729.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796322655.343738,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "انتقاد رئیس‌جمهور لبنان از تظاهرات خیابانی حزب‌الله",
-"paras": [
-"جوزپ عون، رئیس‌جمهور لبنان، روز پنجشنبه اعتراضات خیابانی اخیر فراخوانده شده توسط حزب‌الله را مورد انتقاد قرار داد. این اعتراضات پس از ارجاع پرونده محموله مواد منفجره منتسب به این گروه به قوه قضاییه شکل گرفت.",
-"این اظهارات در حالی مطرح شد که حزب‌الله از حامیان خود خواست روز جمعه پس از نمازهای جمعه در سراسر مناطق لبنان دست به تظاهرات جدید بزنند."
-],
-"format_version": 3,
-"short_format": true
 },
 {
-"id": "4e2b97aa7d7d",
-"url": "https://www.arabnews.com/world/germany-summons-russian-ambassador-after-provocative-attack-near-its-kyiv-embassy-3015102",
-"title": "Germany summons Russian ambassador after ‘provocative’ attack near its Kyiv embassy",
-"summary": "BERLIN: Germany said it had summoned the Russian ambassador on Thursday to protest over what it called a dangerous and provocative attack near its embassy in Kyiv. The incident took place on Wednesday when a drone slammed into parked vehicles across the street from the embassy, setting several cars ablaze. The strike — one of a series that killed at least 21 people in the Ukrainian capital — shattered windows at the embassy and damaged its facade. It was the latest of several Russian attacks",
-"ts": 1796315846.0,
+"id": "c342cadb67a0",
+"url": "https://www.twz.com/air/usaf-fighter-drones-fly-cross-country-to-their-first-large-scale-exercise",
+"title": "USAF ‘Fighter Drones’ Fly Cross-Country To Their First Large Scale Exercise",
+"summary": "U.S. Air Force YFQ-42 Vengeance and YFQ-44 Fury Collaborative Combat Aircraft (CCA) drones are off for their first appearance at a large-force employment (LFE) exercise. Sending the CCAs to the latest iteration of Exercise Emerald Flag will provide an important new opportunity to explore how they will work together with crewed fighters in the context of a larger operational scenario. The Air Force continues to lay the groundwork for fielding its first operational CCAs, but the service still has challenges to address . “CCA aircraft have departed Creech [Air Force Base in Nevada] for participation in their first Emerald Flag test event,” an Air Force spokesperson confirmed to TWZ this morning. “To protect operational security, additional details of their travel will not be provided.” C. Mark Brinkley, a spokesperson for the YFQ-42’s manufacturer, General Atomics, declined to comment when asked for more information. We also reached out to Anduril, which makes the YFQ-44, and were directed to the Air Force. The Air Force has ordered production batches of Vengeance and Fury drones under the first phase, or Increment 1, of its CCA program. The service is aiming to have a fleet of at least 500 CCAs by 2032 , which could be further bolstered by future Increment 2 designs . A composite image showing the FQ-42 and FQ-44 designs together with their new official nicknames. USAF Online flight trackers had earlier spotted two YFQ-42s and two YFQ-44s heading out from Creech. Tracking data showed the quartet of drones subsequently touched down at Tyndall Air Force Base in Florida. WILD 01/02 along with CUJO 01/02 departed Creech AFB just after midnight local time this morning enroute to exercise Emerald Flag at Tyndall AFB working NELLIS CONTROL. First large-force CCA integration: Emerald Flag 2026 marks the first large-force employment exercise involving… pic.twitter.com/5lMwEuSZd8 — Thenewarea51 (@thenewarea51) December 3, 2026 New CCAs On the move to Tyndall 4 of the US Air Force's in-test Collaborative Combat Aircraft (CCAs) are en-route to Tyndall from Creech this morning, the 4 believed to be: YFQ-44A \"CUJO01\" 25-1002 #AF9B5F (TBC) YFQ-44A \"CUJO02\" 25-1004 #AED49D (TBC) YFQ-42A \"WILD01\" 25-1003… pic.twitter.com/lNv5ubx6mQ — DefenceGeek (@DefenceGeek) December 3, 2026 Joint deployment out of Creech: The Anduril YFQ-44A Fury CCA 2x en-route to Eglin (?)with YFQ-42A Vengeance 2x support CCA's to possibly take part in Emerald Flag being held there the month of December 2026. This is their first LFE deployment. Anduril YFQ-44A Fury CCA… pic.twitter.com/XeEoHLIV2P — 1776Girl (@sipjack1776) December 3, 2026 The Air Force previously announced its plan to send CCAs to Emerald Flag this month. “We have not yet done a LFE with these [CCAs], for real,” Lt. Col. Lyndon “OTTO” Bartlett had said during a panel at the Air & Space Forces Association’s (AFA) 2026 Air, Space & Cyber Conference in September. “That’ll be our first tip dip [sic] of the toe in an actual force integration.” Bartlett is Director of Operations for the Experimental Operations Unit (EOU) at Nellis Air Force Base in Nevada. The squadron-sized EOU is a focal point for current efforts to ready its CCA for operational fielding toward the end of the decade. The Air Force’s 96th Test Wing at Eglin Air Force Base, which lies just to the northwest of Tyndall along the Florida Panhandle, has been leading Emerald Flag exercises since 2020 . Crewed and uncrewed aircraft taking part in those events do routinely operate bases besides Eglin. Eglin has been a hub for advanced drone test and evaluation activities , and not just in support of Air Force programs , for years now. Tyndall also has a long history as a launch point for target drones, including full-scale QF-16 “Zombie Vipers,” in support of exercises and test activities in the extensive ranges out in the Gulf. A pair of US Air Force F-35A Joint Strike Fighters fly together with a US Marine Corps XQ-58A Valkyrie drone during a test staged out of Eglin back in 2024. USAF Flying the CCAs directly from Creech to Florida, rather than transporting them to their destination by other means, is significant in itself. The Federal Aviation Administration (FAA) imposes major restrictions on where and when uncrewed aircraft, even ones belonging to the U.S. military, can operate for general safety reasons. The Air Force would have had to secure various clearances ahead of transit and take precautions while executing it. The drones were surely accompanied by crewed chase planes. The YFQ-42 and YFQ-44 are not capable of being refueled in flight, at least in their current form, either. So, the roughly 1,785-mile transit from Creech to Tyndall also offers a new window into how far those drones can fly. All of the planning and resources involved in just getting the CCAs to Emerald Flag may well turn out to be just as important as what the drones are tasked with during the event. In terms of the exercise itself, Emerald Flag typically",
+"ts": 1796324359,
 "date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
+"img": "https://www.twz.com/wp-content/uploads/2026/12/cca-drones-off-to-exercise-emerald-flag.jpg?quality=85",
+"source": "The War Zone",
+"country": "آمریکا",
 "lang": "انگلیسی",
-"added": 1796316367.6502247,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "احضار سفیر روسیه توسط آلمان در پی حمله در نزدیکی سفارت کی‌یف",
-"paras": [
-"دولت آلمان روز پنجشنبه اعلام کرد در پی حمله خطرناک یک فروند پهپاد در نزدیکی سفارت این کشور در کی‌یف، سفیر روسیه را احضار کرده است.",
-"این حمله که روز چهارشنبه رخ داد، باعث آتش‌سوزی در خودروهای پارک‌شده و آسیب به ساختمان سفارت شد."
-],
-"format_version": 3,
-"short_format": true
+"added": 1796324457.9089777,
+"rank": 0,
+"priority": "normal"
 },
 {
-"id": "545b70964c4d",
-"url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss",
-"title": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
-"summary": "US curbs UAE branches of Pakistan's UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.",
-"ts": 1796314459,
+"id": "3a282da8dad7",
+"url": "https://www.france24.com/en/americas/20261203-salvadoran-soldiers-in-haiti-a-pr-stunt-for-bukele-or-actual-progress-on-the-ground",
+"title": "Salvadoran soldiers in Haiti: A PR stunt for Bukele or actual progress on the ground?",
+"summary": "Salvadoran troops that deployed to Haiti in late October have helped Haitian forces regain ground in the capital, Port-au-Prince, that was lost to gangs for years. Residents have largely welcomed the operation, but the lack of transparency and heavy-handedness of Salvadoran President Nayib Bukele’s forces raises questions.",
+"ts": 1796323577.0,
 "date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261203__D9CD8NQ__v1__HighRes__PakistanUsBankingSanctions-1796298651.jpg?resize=1920%2C1440",
+"img": "",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796324457.9089832,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "535b7c0e0e60",
+"url": "https://www.euronews.com/2026/12/03/a-european-security-council-destroys-european-unity",
+"title": "A European Security Council destroys European unity",
+"summary": "European countries must invest more in their defence capabilities and increase weapons and ammunition production. However, a European Security Council would undermine European unity, argues Riho Terras, Vice-Chair of the EU Committee on Security and Defense, in an opinion piece for Euronews.",
+"ts": 1796323522,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796324457.9089854,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "69d3f0a84493",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss",
+"title": "‘Shchedryk’ echoes through Kyiv opera house after Russian attack",
+"summary": "Russian attacks killed at least 10 in Kyiv, damaging the capital's National Opera House and German Embassy.",
+"ts": 1796322798,
+"date_verified": true,
+"img": "",
 "source": "Al Jazeera",
 "country": "قطر",
 "lang": "انگلیسی",
-"added": 1796318158.0044084,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "اقدام آمریکا علیه شعبه‌های بانک پاکستانی به اتهام کمک به شبکه مالی ایران",
-"paras": [
-"ایالات متحده آمریکا اقداماتی را برای محدود کردن شعبه‌های بانک ملی پاکستان در امارات متحده عربی آغاز کرد و این نهاد مالی را به تسهیل تراکنش‌های صدها میلیون دلاری برای دور زدن تحریم‌های آمریکا علیه ایران متهم نمود.",
-"شبکه اجرای جرایم مالی وزارت خزانه‌داری آمریکا پیشنهاد قطع دسترسی این شعبه‌ها به خدمات بانکی ایالات متحده را مطرح کرد و تخمین زد که این مراکز بیش از ۷۷۵ میلیون دلار تراکنش مرتبط با شبکه‌های بانکی پنهان ایران انجام داده‌اند.",
-"بانک ملی پاکستان اعلام کرد که ضمن آغاز تحقیقات داخلی، با مقام‌های کشورهای پاکستان، امارات و آمریکا همکاری خواهد کرد."
-],
-"format_version": 3,
-"short_format": false
+"added": 1796324457.9089866,
+"rank": 3,
+"priority": "normal"
 }
 ],
+"ready": [],
 "posted_titles": [
-"China develops low-cost LDMF fighter in crewed and drone versions",
-"Haredi source: Draft framework agreed with Eisenkot, awaiting rabbis' approval",
-"Exclusive: Iraq's Jurf al-Sakhar takeover was 'illusory', documents appear to show",
 "Iran's Supreme Court upholds death sentence for 22-year-old rapper Mehnam Navab Safavi",
 "Settler violence part of broader Israeli 'policy' to displace Palestinians, says human rights campaigner",
 "US Army, European allies weaving ‘nation-to-nation kill web’ on NATO’s eastern flank",
@@ -4384,7 +4333,10 @@
 "Pentagon turns cybersecurity focus to weapons systems, operational technology",
 "Saudi-led coalition says it downed Houthi drone targeting Saudi Arabia",
 "Pakistan PM to visit Tehran on Friday amid US-Iran mediation efforts",
-"How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall"
+"How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall",
+"Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
+"Lebanese president slams Hezbollah street protests",
+"Germany summons Russian ambassador after ‘provocative’ attack near its Kyiv embassy"
 ],
 "usage": {
 "day": "2026-12-03",
@@ -4418,38 +4370,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "10a1e8265330",
-"source": "Defence Blog",
-"fa_title": "رونمایی چین از جنگنده جدید با قابلیت هدایت سرنشین‌دار و پهپادی",
-"paras": [
-"شرکت دولتی هوانوردی چین (AVIC) از مدل‌های جدیدی از یک جنگنده سبک با نام «LDMF» در آستانه نمایشگاه هوایی ژوهای رونمایی کرد. این جنگنده در دو نسخه سرنشین‌دار و بدون سرنشین (پهپاد) طراحی شده است.",
-"طراحی این جت که به نظر می‌رسد یک جنگنده تک‌موتوره نسل پنجم با ویژگی‌های رادارگریز باشد، برای بازار صادراتی در نظر گرفته شده است. این مدل‌ها در کنار سایر تجهیزات نظامی این شرکت در نمایشگاه به نمایش درآمده‌اند.",
-"کارشناسان معتقدند مفهوم «حالت دوگانه» در این طرح به معنای استفاده از یک بدنه واحد برای هر دو نوع عملیات با خلبان و بدون خلبان است. چین پیش از این نیز با صادرات جنگنده‌های J-10C به کشورهایی نظیر اندونزی و ازبکستان، حضور خود را در بازار صادراتی تسلیحات تقویت کرده است."
-],
-"fingerprint": "2e0f44483656cf077e2b47dc045356e53bac9b43b3a2e8b272cd2c665a012ab3"
-},
-{
-"id": "805ce9a08aeb",
-"source": "Haaretz",
-"fa_title": "توافق اولیه در مذاکرات ائتلافی آیزنکوت بر سر سربازی اجباری",
-"paras": [
-"منابع نزدیک به حزب «یهودیت توراتی» اعلام کردند که پیش‌نویس توافق‌نامه‌ای در خصوص سربازی اجباری با حزب «یش‌عید» به رهبری گادی آیزنکوت حاصل شده است.",
-"این توافق پس از بن‌بست اوایل هفته و مخالفت اولیه خاخام‌های ارتدوکس حاصل شده و اکنون در انتظار تایید نهایی آن‌هاست. مسئله سربازی حریدی‌ها همچنان یکی از موانع اصلی تشکیل دولت آیزنکوت محسوب می‌شود."
-],
-"fingerprint": "e15503a4f775f04410d8371d00b4ffc3116342cada0b9355da877454cc86d2ec"
-},
-{
-"id": "3387a1a0cf0d",
-"source": "Middle East Eye",
-"fa_title": "اسناد فاش‌شده: کنترل دولت عراق بر جرف الصخر صوری است",
-"paras": [
-"اسناد جدیدی که به دست میدل ایست آی رسیده، نشان می‌دهد که عملیات اخیر دولت عراق برای بازپس‌گیری منطقه جرف الصخر از کتائب حزب‌الله، عملاً تغییری در موازنه قدرت ایجاد نکرده است.",
-"با وجود اعلام رسمی بغداد مبنی بر پایان حضور نیروهای غیردولتی در این منطقه، اسناد نظامی نشان می‌دهند که کتائب حزب‌الله همچنان کنترل نقاط کلیدی را در اختیار دارد و نیروهای امنیتی عراق موفق به ورود به این مناطق نشده‌اند.",
-"این گزارش‌ها حاکی از آن است که عملیات مذکور تنها جابه‌جایی نیروها بوده و نهادهای امنیتی عراق در عمل در همان مواضع پیشین خود باقی مانده‌اند. این منطقه که از سال ۲۰۱۴ تحت تسلط گروه‌های مسلح بوده، به عنوان یکی از کانون‌های قاچاق نفت شناخته می‌شود."
-],
-"fingerprint": "ba0f159ee0a09a6828e2bf2962ca3a318558ab2497810f1a5ba49c5e3197dc1e"
-},
 {
 "id": "3bf16f444685",
 "source": "Euronews",
@@ -5055,6 +4975,37 @@
 "وی همچنین به تمرکز چین بر توسعه موشک‌های هوا به هوای دوربرد و سیستم‌های هدف‌گیری از راه دور به عنوان چالشی جدی برای ناوگان هوایی آمریکا اشاره کرد."
 ],
 "fingerprint": "e6fbedf5b93cde6bc5f6b7e2d28b00aad9c5fe50adeb3893753dc90c7d92a8d3"
+},
+{
+"id": "545b70964c4d",
+"source": "Al Jazeera",
+"fa_title": "اقدام آمریکا علیه شعبه‌های بانک پاکستانی به اتهام کمک به شبکه مالی ایران",
+"paras": [
+"ایالات متحده آمریکا اقداماتی را برای محدود کردن شعبه‌های بانک ملی پاکستان در امارات متحده عربی آغاز کرد و این نهاد مالی را به تسهیل تراکنش‌های صدها میلیون دلاری برای دور زدن تحریم‌های آمریکا علیه ایران متهم نمود.",
+"شبکه اجرای جرایم مالی وزارت خزانه‌داری آمریکا پیشنهاد قطع دسترسی این شعبه‌ها به خدمات بانکی ایالات متحده را مطرح کرد و تخمین زد که این مراکز بیش از ۷۷۵ میلیون دلار تراکنش مرتبط با شبکه‌های بانکی پنهان ایران انجام داده‌اند.",
+"بانک ملی پاکستان اعلام کرد که ضمن آغاز تحقیقات داخلی، با مقام‌های کشورهای پاکستان، امارات و آمریکا همکاری خواهد کرد."
+],
+"fingerprint": "7904c5173160ff6c66874dd961ee5e3b4fecd14a3689ee3c2dff39ce7e509734"
+},
+{
+"id": "3e5408c598a7",
+"source": "Arab News",
+"fa_title": "انتقاد رئیس‌جمهور لبنان از تظاهرات خیابانی حزب‌الله",
+"paras": [
+"جوزپ عون، رئیس‌جمهور لبنان، روز پنجشنبه اعتراضات خیابانی اخیر فراخوانده شده توسط حزب‌الله را مورد انتقاد قرار داد. این اعتراضات پس از ارجاع پرونده محموله مواد منفجره منتسب به این گروه به قوه قضاییه شکل گرفت.",
+"این اظهارات در حالی مطرح شد که حزب‌الله از حامیان خود خواست روز جمعه پس از نمازهای جمعه در سراسر مناطق لبنان دست به تظاهرات جدید بزنند."
+],
+"fingerprint": "78f96631025d9cfb5c7004a7457da4fa096bf10f7062c0fd76994c7c3eb0d219"
+},
+{
+"id": "4e2b97aa7d7d",
+"source": "Arab News",
+"fa_title": "احضار سفیر روسیه توسط آلمان در پی حمله در نزدیکی سفارت کی‌یف",
+"paras": [
+"دولت آلمان روز پنجشنبه اعلام کرد در پی حمله خطرناک یک فروند پهپاد در نزدیکی سفارت این کشور در کی‌یف، سفیر روسیه را احضار کرده است.",
+"این حمله که روز چهارشنبه رخ داد، باعث آتش‌سوزی در خودروهای پارک‌شده و آسیب به ساختمان سفارت شد."
+],
+"fingerprint": "5edbbd95a203088f6a739d9074124c21e3ec9d679c3458696d8e366d15c6fb04"
 }
 ],
 "uncertain": [
@@ -5329,9 +5280,9 @@
 }
 ],
 "sent_times": [
-1796322664.6310806,
-1796322667.044978,
-1796322669.4984612
+1796324459.835462,
+1796324463.0484018,
+1796324465.6843643
 ],
-"selection_fallbacks": 0
+"selection_fallbacks": 1
 }
