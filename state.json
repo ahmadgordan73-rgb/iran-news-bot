@@ -1,23 +1,5 @@
 {
 "seen": {
-"a1ea54cc42a4": 1796058947.8345354,
-"20d3d31b5dfd": 1796058947.8345373,
-"23365c574f31": 1796058947.8345385,
-"b479a9dfc83f": 1796058947.8345392,
-"15ebac89e58d": 1796058947.8345394,
-"0eb08ee70dc3": 1796058947.8345406,
-"01cfaa963ad9": 1796058947.8345408,
-"076878b6c8e6": 1796058947.8345408,
-"f768179ec0ef": 1796058947.834541,
-"c133f8298a55": 1796058947.8345416,
-"618e54abe3c5": 1796058947.8345418,
-"dbc42a8eca11": 1796058947.8345423,
-"0cc173b6bf7f": 1796058947.8345428,
-"67c9b88de404": 1796058947.834543,
-"dc06e5d095e8": 1796058947.8345435,
-"266f1d3b9223": 1796058947.834544,
-"b1f3e81e0f6e": 1796058947.8345442,
-"d0db4dfc1733": 1796058947.8345444,
 "90f57efb1a89": 1796059849.754866,
 "8cff1b39cf07": 1796059849.755469,
 "00807775d240": 1796059849.7562685,
@@ -3748,7 +3730,32 @@
 "a1f0d90f273e": 1796317267.0631454,
 "b32050a690c9": 1796317267.0631464,
 "288e61581cfa": 1796317267.063147,
-"c510650e5eb7": 1796317267.0631473
+"c510650e5eb7": 1796317267.0631473,
+"12a821d1e80a": 1796318144.5116508,
+"50477458711a": 1796318144.5118694,
+"16e20709f782": 1796318144.5120797,
+"178e248ef8aa": 1796318158.004415,
+"aeeaad21cda0": 1796318158.0044167,
+"6a72619ec4f2": 1796318158.0044174,
+"8199d8369604": 1796318158.0044181,
+"c6234d6ba740": 1796318158.0044184,
+"a20b62cfe247": 1796318158.0044186,
+"bcac39dc78b6": 1796318158.0044188,
+"8c2af2f2f30b": 1796318158.0044193,
+"84a486da3aed": 1796318158.0044208,
+"c4b320bd4363": 1796318158.0044212,
+"f9318a5e4d46": 1796318158.004422,
+"e93a5377f382": 1796318158.0044222,
+"2e590cead471": 1796318158.0044224,
+"57fcea1e5ec0": 1796318158.0044231,
+"ca0251a5f210": 1796318158.0044239,
+"0580a39f0c78": 1796318158.0044248,
+"b67df2f60fe6": 1796318158.0044258,
+"e985406e2221": 1796318158.0044262,
+"545b70964c4d": 1796318158.0044267,
+"ba82e03452d7": 1796318158.004427,
+"d2e9b0d55abe": 1796318158.0044274,
+"4a6b4ab3c5fa": 1796318158.0044289
 },
 "pending": [
 {
@@ -4065,85 +4072,95 @@
 "added": 1796317267.0631418,
 "rank": 5,
 "priority": "normal"
+},
+{
+"id": "bcac39dc78b6",
+"url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues",
+"title": "'Explosive session': Nvidia CEO Jensen Huang grilled on national security issues",
+"summary": "Reinstated Nvidia CEO Jensen Huang conceded the likelihood Thursday that his company's chips have been improperly smuggled to China. Huang's public testimony before the Senate Banking Committee followed an earlier marathon closed-door interview that frustrated lawmakers and came one day after his company's top lawyer gave contradictory testimony. FRANCE 24's Leela Jacinto tells us more.",
+"ts": 1796317538,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/45dfe442-ef3a-11f1-86de-3d6b480227b1/w:1024/p:16x9/EN-20261203-170838-171547-CS.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796318158.004401,
+"rank": 0,
+"priority": "normal",
+"update_of": "26fac65c3e06",
+"previous_post": {
+"id": "26fac65c3e06",
+"fa_title": "جنسن هوانگ در برابر سنا؛ چالش‌های امنیتی انویدیا و روابط با چین",
+"paras": [
+"جنسن هوانگ، مدیرعامل انویدیا، در پی افشای رابطه با زنی که مظنون به جاسوسی برای چین است، برای ادای شهادت در کمیته بانکی سنای آمریکا حاضر می‌شود. این جلسه بر بررسی کنترل‌های صادراتی آمریکا و احتمال دسترسی غیرمجاز چین به تراشه‌های پیشرفته تمرکز دارد.",
+"هوانگ پیش‌تر در جلسه‌ای غیرعلنی در مجلس نمایندگان، ضمن دفاع از عملکرد شرکتش، هرگونه ارائه اطلاعات حساس به این زن را رد کرد. با این حال، قانون‌گذاران آمریکایی نسبت به احتمال نشت اطلاعات و دور زدن تحریم‌های صادراتی توسط شرکت‌های واسطه ابراز نگرانی کرده‌اند.",
+"این پرونده با حمایت دونالد ترامپ از ابقای هوانگ در سمت مدیرعاملی پیچیده‌تر شده است. کمیته سنا قصد دارد مشخص کند که آیا رابطه شخصی هوانگ، امنیت ملی آمریکا را در حوزه فناوری‌های هوش مصنوعی به خطر انداخته است یا خیر."
+]
 }
-],
-"ready": [
-{
-"id": "a975df24cad2",
-"url": "https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test/",
-"title": "EU project to link battlefield sensors advances after 8-nation live test",
-"summary": "PARIS — The European Union-funded project led by France’s Thales aimed at sharing battlefield sensor data between ground forces from different nations moved into a second phase, after a live test with eight countries in November demonstrated interoperability between various tactical mission systems. The second phase of the Land Tactical Collaborative Combat project, or LATACC2 for short, kicked off on Dec. 1 and will run through to November 2030, with €45 million ($49 million) of co-funding from the European Defence Fund, Thales said in a statement on Thursday. While Europe’s leading militaries are working to accelerate the so-called sensor-to-shooter loop, a September study by consultancy Roland Berger noted that the continent’s roughly 30 armed forces remain split across national command networks. The Thales-led project is one of several efforts in Europe to share tactical data between forces, alongside NATO’s Eastern Flank Deterrence Initiative . “By connecting national capabilities within a collaborative framework, this project contributes to strengthening the responsiveness, resilience and operational effectiveness of European coalition forces,” said Christophe Salomon, Thales executive vice-president for secure communications and information systems, in the statement. The first phase of the project developed common operational concepts, interoperable architectures and building blocks to allow collaborative combat from the brigade-level command down to the level of combat vehicles and soldiers, Thales said. The second phase will shift the focus from joint spotting of threats and situational awareness to coordinating active combat, while expanding the scope of the project to add links with dismounted soldiers and helicopters. The multinational test in November included France, Germany, Italy, Spain, Norway, Greece, Estonia and Sweden, and allowed different units to share data gathered by radar and electro-optical systems on potential threats such as hostile drones and vehicles, as well as other tactical information, according to Thales. A key objective of the project is showing how information “can be passed seamlessly between units from different nations, enabling one unit to act on data collected by another,” Thales said. The goal is to boost situational awareness and coordinate action down to the platoon and company levels, according to the company. The field demonstration took place at the decommissioned Bretigny air base near Paris on Nov. 5 and 6, according to a November LinkedIn post by Nicola Leotta, a project manager at Thales and the global coordinator for LATACC. Leotta said the live test showed digital interoperability of tactical C2 and battlefield-management systems from more than five European countries, mainly using NATO’s Joint Dismounted Soldier System protocol, or JDSS. The test allowed multinational platoons to share force-tracking data, sensor feeds, information about danger areas such as minefields, and medical evacuation routing, he said. Thales is the coordinator for LATACC2 , with other consortium members including Airbus, Indra Sistemas, Leonardo, Rheinmetall, KNDS, Saab, Safran, MBDA and Milrem.",
-"ts": 1796311331,
-"date_verified": true,
-"img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2306536178.jpg",
-"source": "Defense News",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796311891.8513799,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "پیشرفت پروژه اروپایی اشتراک‌گذاری داده‌های حسگرهای میدان نبرد",
-"paras": [
-"فاز دوم پروژه مشترک اتحادیه اروپا موسوم به «لاتاک ۲» با محوریت شرکت تالس برای اشتراک‌گذاری داده‌های حسگرهای میدان نبرد میان نیروهای زمینی آغاز شد.",
-"این پروژه که ۴۹ میلیون یورو بودجه از صندوق دفاعی اروپا دریافت کرده، به دنبال هماهنگی نبرد فعال و ارتباط دادن پیاده‌نظام و بالگردها است.",
-"در آزمایش میدانی اخیر در پایگاه هوایی برتینی در فرانسه، هشت کشور اروپایی قابلیت همکاری دیجیتال سامانه‌های فرماندهی و مدیریت نبرد را به نمایش گذاشتند."
-],
-"format_version": 3,
-"short_format": false
 },
 {
-"id": "9b6104d8edf7",
-"url": "https://defence-blog.com/french-reaper-drone-starts-patrolling-the-red-sea-from-djibouti/",
-"title": "French Reaper drone starts patrolling the Red Sea from Djibouti",
-"summary": "France has started flying its MQ-9 Reaper drone from Djibouti, giving its forces in the Horn of Africa a surveillance aircraft that can stay in the air for 32 hours, the French Air and Space Force said Thursday. “The Reaper is making its first flights in Djibouti!” the service said. The drone is based at […]",
-"ts": 1796308437,
+"id": "545b70964c4d",
+"url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss",
+"title": "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
+"summary": "US curbs UAE branches of Pakistan's UBL, alleging facilitation of $775m in transactions linked to Iran’s shadow banking.",
+"ts": 1796314459,
 "date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3857.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
 "lang": "انگلیسی",
-"added": 1796309149.412022,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "آغاز گشت‌زنی پهپاد ریپر فرانسه در دریای سرخ از جیبوتی",
-"paras": [
-"نیروی هوافضای فرانسه اعلام کرد پهپادهای شناسایی ام‌کیو-۹ ریپر این کشور نخستین پروازهای خود را از پایگاه هوایی شماره ۱۸۸ در جیبوتی انجام داده‌اند.",
-"این پهپادها با استقامت پروازی ۳۲ ساعته برای رصد ریسک‌ها در شاخ آفریقا و دریای سرخ به کار گرفته شده‌اند.",
-"استقرار این تجهیزات در حالی است که حملات انصارالله یمن به کشتی‌ها، فرانسه را وادار به تقویت سامانه‌های دفاع هوایی و ضدپهپاد در این پایگاه کرده است."
-],
-"format_version": 3,
-"short_format": false
+"added": 1796318158.0044084,
+"rank": 1,
+"priority": "normal"
 },
 {
-"id": "b6115adb042b",
-"url": "https://www.arabnews.com/middle-east/american-christian-advocate-held-by-israeli-border-authorities-during-palestine-visit-3015091",
-"title": "American Christian advocate held by Israeli border authorities during Palestine visit",
-"summary": "Lex Pouliot, a worker for the Vulnerable People Project, was detained for over six hours by Israeli authorities at the King Hussein Bridge while planning to support the Christian community in Taybeh, where a church had recently been attacked by settlers. His prolonged interrogation included questioning by the Israeli secret police, and he was denied basic necessities. The incidents of violence against Christian sites in the West Bank have drawn international condemnation.",
-"ts": 1796312646.0,
+"id": "57fcea1e5ec0",
+"url": "https://www.timesofisrael.com/us-defense-contractor-anduril-set-to-open-tel-aviv-office-to-tap-local-tech/",
+"title": "US defense contractor Anduril set to open Tel Aviv office to tap local tech",
+"summary": "Anduril plans to sell its autonomous defense systems in Israel and seeks partnerships and investments with Israeli defense tech startups",
+"ts": 1796316830.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796318158.004411,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "ba82e03452d7",
+"url": "https://www.arabnews.com/middle-east/french-prosecutors-charge-former-assad-general-with-war-crimes-over-2013-syria-chemical-attack-3015096",
+"title": "French prosecutors charge former Assad general with war crimes over 2013 Syria chemical attack",
+"summary": "PARIS: French prosecutors charged a former Syrian general on Thursday with complicity in crimes against humanity and war crimes over chemical weapons attacks in Syria in 2013.Bassam Al-Hassan was arrested in Lebanon last month and extradited to France on Wednesday. France launched an investigation after a French-Syrian woman in 2021 filed a legal complaint over the attacks during the Syrian civil war. Al-Hassan was taken into custody when he arrived at the Roissy–Charles de Gaulle airport, the F",
+"ts": 1796313238.0,
 "date_verified": true,
 "img": "",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1796313646.6467695,
+"added": 1796318158.004412,
 "rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "بازداشت مدافع حقوق بشر آمریکایی توسط مرزبانان اسرائیلی",
-"paras": [
-"لکس پولیو، از کارکنان پروژه افراد آسیب‌پذیر، توسط مقامات اسرائیلی در پل کینگ حسین بازداشت و به مدت بیش از شش ساعت بازجویی شد.",
-"این فعال آمریکایی قصد داشت از جامعه مسیحی در شهر طیبه در کرانه باختری حمایت کند؛ جایی که کلیسای آن اخیراً مورد حمله شهرک‌نشینان قرار گرفته بود."
-],
-"format_version": 3,
-"short_format": true
+"priority": "normal"
+},
+{
+"id": "178e248ef8aa",
+"url": "https://www.france24.com/en/europe/20261203-russia-summons-uk-french-ambassadors-over-fake-macron-burnham-call-on-ukraine",
+"title": "Russia summons UK, French ambassadors over 'fake' Macron-Burnham call on Ukraine",
+"summary": "Moscow summoned the British and French ambassadors on Thursday over a supposed phone conversation between Andy Burnham and Emmanuel Macron. The Kremlin says the transcript shows both countries want to drag out the war in Ukraine and are preparing for a nuclear confrontation. London and Paris have rejected the document as fake.",
+"ts": 1796318033,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/b950bc34-ef3b-11f1-85ed-7347ce762d59/w:1024/p:16x9/AP26246381389752.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796318158.0044131,
+"rank": 4,
+"priority": "normal"
 }
 ],
+"ready": [],
 "posted_titles": [
-"Morning recap",
-"Hezbollah’s pressure fails to sway Lebanese Gov’t over explosives case",
-"Six Israeli MPs defect from Bennett’s party, enter talks with Eisenkot",
 "Estonia would halt Russian attack with heavy losses, IISS wargame finds",
 "ELT Group’s ADRIAN C-UAS Selected for Italian Navy FREMM EVO",
 "ضمن برنامج “SAFE” الأوروبي.. فنلندا تعتزم اقتناء 160 مدرعة من طراز “CV90” السويدية لمواجهة المسيّرات",
@@ -4200,13 +4217,16 @@
 "Russia threatens Poland over proposal to shoot down missiles over Ukraine",
 "France drafts plan to merge Lebanon-Israel deal with UNSCR 1701",
 "Eisenkot races ahead in Israel PM bid after torpedo attempt backfires",
-"NATO commanders see multi-domain operations as antidote to Russian way of war"
+"NATO commanders see multi-domain operations as antidote to Russian way of war",
+"French Reaper drone starts patrolling the Red Sea from Djibouti",
+"American Christian advocate held by Israeli border authorities during Palestine visit",
+"EU project to link battlefield sensors advances after 8-nation live test"
 ],
 "usage": {
 "day": "2026-12-03",
 "gemini-3.1-flash-lite": 13,
 "gemini-3.7-flash": 1,
-"gemini-3.5-flash-lite": 30
+"gemini-3.5-flash-lite": 31
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -4233,38 +4253,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "44d3a13a0a3f",
-"source": "Middle East Eye",
-"fa_title": "هشدار ایران درباره هدف قرار دادن زیرساخت‌های نفتی منطقه",
-"paras": [
-"سرلشکر علی عبداللهی، معاون ستاد کل نیروهای مسلح ایران، اعلام کرد که در صورت حمله به پالایشگاه‌ها و زیرساخت‌های انرژی ایران، این کشور زیرساخت‌ها و پایانه‌های نفتی در منطقه را هدف قرار داده و نابود خواهد کرد.",
-"در تحولی دیگر، وزارت اطلاع‌رسانی یمن از کشته شدن ۴ کودک و زخمی شدن ۶ نفر دیگر در حمله پهپادی انصارالله یمن در استان لحج خبر داد. همچنین، عربستان سعودی اعلام کرد که سقوط بقایای موشک کروز انصارالله بر روی یک برج اداری در ریاض، منجر به جراحت جزئی دو شهروند سعودی و دو تبعه مصری شده است.",
-"در همین حال، دونالد ترامپ، رئیس‌جمهور آمریکا، طی فرمانی سوریه را واجد شرایط دریافت کمک‌های نظامی ایالات متحده اعلام کرد. این اقدام گامی جدید در مسیر عادی‌سازی روابط نظامی میان واشنگتن و دمشق ارزیابی می‌شود. همچنین، گزارش‌ها از آوارگی بیش از ۳۸۰ هزار نفر در یمن از ماه اوت به دلیل تشدید درگیری‌ها حکایت دارد."
-],
-"fingerprint": "7ae5b9da46f337492967175e536c54dec177f4296d589fb0afe58eadac8a258c"
-},
-{
-"id": "4dfb9df18db1",
-"source": "Arab News",
-"fa_title": "شکست فشار حزب‌الله برای تغییر تصمیم دولت لبنان در پرونده مواد منفجره",
-"paras": [
-"تلاش‌های حزب‌الله برای وادار کردن دولت لبنان به عقب‌نشینی از تصمیم ارجاع پرونده مواد منفجره «ظهر البیدر» به شورای قضایی ناکام ماند.",
-"فراخوان‌های این جنبش برای برگزاری تجمعات اعتراضی در حومه جنوبی بیروت و سایر مناطق، با استقبال گسترده‌ای مواجه نشد و تعداد شرکت‌کنندگان بسیار کمتر از انتظارات حزب‌الله بود."
-],
-"fingerprint": "71c5e412145e10f710e5f6649af556759e248927082ebee966febfc847cc00b2"
-},
-{
-"id": "7c68d2c12480",
-"source": "Al Jazeera",
-"fa_title": "شورش هم‌حزبی‌های بنت و آغاز مذاکرات مستقل با آیزنکوت در اسرائیل",
-"paras": [
-"تمام شش نماینده حزب نفتالی بنت در پی مخالفت صریح او با تشکیل دولت اقلیت مورد حمایت احزاب عرب، از نخست‌وزیر سابق اسرائیل جدا شده و به‌طور مستقل وارد مذاکره با گادی آیزنکوت شدند.",
-"این نمایندگان در نامه‌ای اعلام کردند برای پایان دادن به دوران نخست‌وزیری بنیامین نتانیاهو و تشکیل یک کابینه جدید، مذاکرات مستقل را با آیزنکوت، مأمور جدید تشکیل دولت، پیش خواهند برد.",
-"گادی آیزنکوت که ماه گذشته از سوی رئیس اسرائیل مأمور ائتلاف‌سازی شد، علی‌رغم کارشکنی بنت خواهان حفظ آرامش شده و بر تلاش برای متحد کردن جبهه‌ای فراگیر از چپ تا راست تأکید کرده است."
-],
-"fingerprint": ""
-},
 {
 "id": "ee5ed46cb8c9",
 "source": "Defense News",
@@ -4872,6 +4860,38 @@
 "به گفته فرماندهان ارشد، تبادل داده‌ها از طریق بسترهای ابری مشترک و بهره‌گیری از فناوری‌های نوین برای تصمیم‌گیری سریع در عملیات‌های بزرگ ضروری است."
 ],
 "fingerprint": "7083855c4182b2cc335689f232158eba38434d7c231736241387c9bdf3499321"
+},
+{
+"id": "9b6104d8edf7",
+"source": "Defence Blog",
+"fa_title": "آغاز گشت‌زنی پهپاد ریپر فرانسه در دریای سرخ از جیبوتی",
+"paras": [
+"نیروی هوافضای فرانسه اعلام کرد پهپادهای شناسایی ام‌کیو-۹ ریپر این کشور نخستین پروازهای خود را از پایگاه هوایی شماره ۱۸۸ در جیبوتی انجام داده‌اند.",
+"این پهپادها با استقامت پروازی ۳۲ ساعته برای رصد ریسک‌ها در شاخ آفریقا و دریای سرخ به کار گرفته شده‌اند.",
+"استقرار این تجهیزات در حالی است که حملات انصارالله یمن به کشتی‌ها، فرانسه را وادار به تقویت سامانه‌های دفاع هوایی و ضدپهپاد در این پایگاه کرده است."
+],
+"fingerprint": "68c3b4bac76c797632a2e30e812c3ecf60e8fa4dcb33694cc617d581e1e8ba63"
+},
+{
+"id": "b6115adb042b",
+"source": "Arab News",
+"fa_title": "بازداشت مدافع حقوق بشر آمریکایی توسط مرزبانان اسرائیلی",
+"paras": [
+"لکس پولیو، از کارکنان پروژه افراد آسیب‌پذیر، توسط مقامات اسرائیلی در پل کینگ حسین بازداشت و به مدت بیش از شش ساعت بازجویی شد.",
+"این فعال آمریکایی قصد داشت از جامعه مسیحی در شهر طیبه در کرانه باختری حمایت کند؛ جایی که کلیسای آن اخیراً مورد حمله شهرک‌نشینان قرار گرفته بود."
+],
+"fingerprint": "f0e6fc02b02d1b8ccb1e1f56c4905673a7f4f5c77e62f4b5d9c58395417bffb6"
+},
+{
+"id": "a975df24cad2",
+"source": "Defense News",
+"fa_title": "پیشرفت پروژه اروپایی اشتراک‌گذاری داده‌های حسگرهای میدان نبرد",
+"paras": [
+"فاز دوم پروژه مشترک اتحادیه اروپا موسوم به «لاتاک ۲» با محوریت شرکت تالس برای اشتراک‌گذاری داده‌های حسگرهای میدان نبرد میان نیروهای زمینی آغاز شد.",
+"این پروژه که ۴۹ میلیون یورو بودجه از صندوق دفاعی اروپا دریافت کرده، به دنبال هماهنگی نبرد فعال و ارتباط دادن پیاده‌نظام و بالگردها است.",
+"در آزمایش میدانی اخیر در پایگاه هوایی برتینی در فرانسه، هشت کشور اروپایی قابلیت همکاری دیجیتال سامانه‌های فرماندهی و مدیریت نبرد را به نمایش گذاشتند."
+],
+"fingerprint": "154f55ebcb9171716ba9664baacec30c5a5087f4c17a17fb047e946610d88aba"
 }
 ],
 "uncertain": [
@@ -5146,9 +5166,9 @@
 }
 ],
 "sent_times": [
-1796316368.1896722,
-1796316370.674333,
-1796316373.1652434
+1796318158.5156622,
+1796318160.9614685,
+1796318163.3827832
 ],
-"selection_fallbacks": 1
+"selection_fallbacks": 0
 }
