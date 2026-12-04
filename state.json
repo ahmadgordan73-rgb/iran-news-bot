@@ -3721,7 +3721,17 @@
 "d0cfd3df1f4a": 1796391048.8681405,
 "5fb6eb5d4794": 1796391048.8681414,
 "99385a8e1e03": 1796391048.8681424,
-"54aaa69c8761": 1796391048.8681426
+"54aaa69c8761": 1796391048.8681426,
+"dff338b1db31": 1796391933.7041292,
+"61e07722fd5a": 1796391933.704131,
+"6e13b084edf0": 1796391938.138641,
+"c3b8295f19c8": 1796391938.138643,
+"755424bd75d6": 1796391938.1386435,
+"2d04ed322c84": 1796391938.138644,
+"e846d25b3651": 1796391938.1386442,
+"85476ee41987": 1796391938.1386447,
+"822e0f14a01e": 1796391938.1386454,
+"31de6f9891fb": 1796391938.1386464
 },
 "pending": [
 {
@@ -4319,6 +4329,51 @@
 "در همین حال، یک مقام نظامی در واحد هماهنگی امور دولتی اسرائیل (COGAT) مدعی شد که امتناع حماس از خلع سلاح، مانع بازسازی غزه می‌شود، چرا که مصالح ساختمانی ممکن است کاربرد نظامی داشته باشند. این مقام افزود که در ماه‌های اخیر بیش از ۱۰۳ هزار چادر و ۹۴۰۰ کامیون حامل تجهیزات زمستانی وارد غزه شده است."
 ]
 }
+},
+{
+"id": "6e13b084edf0",
+"url": "https://www.arabnews.com/middle-east/israel-says-strikes-infiltrators-in-syria-zone-deaths-reported-3015218",
+"title": "Israel says strikes infiltrators in Syria zone, deaths reported",
+"summary": "Israel launched strikes against armed suspects in southern Syria near the Israeli-occupied zone, with reports indicating casualties. Israeli helicopters were involved in the operation.",
+"ts": 1796391702.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796391938.1386337,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "2d04ed322c84",
+"url": "https://www.aljazeera.com/news/2026/12/4/russia-lost-68000-soldiers-in-november-to-gain-20sq-km-of-ukraine?traffic_source=rss",
+"title": "Russia lost 68,000 soldiers in November to gain 20sq km of Ukraine",
+"summary": "Ukraine has become more effective at intercepting infiltrations, but Starshield restrictions hamper its air defence.",
+"ts": 1796391148,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796391938.1386378,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "85476ee41987",
+"url": "https://nypost.com/2026/12/04/us-news/john-bolton-carries-white-house-tagged-bag-to-court-for-sentencing-in-classified-documents-case/",
+"title": "John Bolton carries White House-tagged bag to court for sentencing in classified documents case",
+"summary": "Former Trump adviser John Bolton faces up to 5 years in prison as he is sentenced for sharing 1,000 pages of classified notes for a memoir.",
+"ts": 1796391126,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-attend-sentencing-hearing-federal-150972678.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796391938.13864,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4532,7 +4587,7 @@
 ],
 "usage": {
 "day": "2026-12-04",
-"gemini-3.1-flash-lite": 10,
+"gemini-3.1-flash-lite": 11,
 "gemini-3.6-flash": 5
 },
 "exhausted": {},
