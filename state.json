@@ -1,11 +1,5 @@
 {
 "seen": {
-"cd21b652112a": 1796084146.65723,
-"49e07e82f5bc": 1796084146.6572309,
-"dae4e2414af3": 1796084146.6572318,
-"adb893376883": 1796084146.6572325,
-"3a10fa60b0fe": 1796084146.6572335,
-"c48954d107d4": 1796084146.6572337,
 "2c962cfb6015": 1796085044.6031585,
 "4a9a0286a37b": 1796085044.6031601,
 "0533ab47e2e0": 1796085044.6031606,
@@ -3771,7 +3765,17 @@
 "8ce592dcfb26": 1796342468.8416717,
 "abc4746f2994": 1796342468.841672,
 "1c2f093345af": 1796342468.8416724,
-"77e8c76a18ef": 1796342468.8416731
+"77e8c76a18ef": 1796342468.8416731,
+"e31ac592497f": 1796343342.382091,
+"23f31512cc30": 1796343342.3821802,
+"723764743154": 1796343350.0668094,
+"4a10094fd60c": 1796343350.0668108,
+"345820ca18f7": 1796343350.0668116,
+"363ac229ced1": 1796343350.0668125,
+"dcd89559c05b": 1796343350.0668132,
+"f4b0f29cb49b": 1796343350.0668135,
+"be0f6bd83bf5": 1796343350.0668142,
+"1a04d127568c": 1796343350.0668144
 },
 "pending": [
 {
@@ -3826,6 +3830,51 @@
 "country": "بریتانیا",
 "lang": "انگلیسی",
 "added": 1796342468.8416667,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "dcd89559c05b",
+"url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
+"title": "Trump signs permitting bill for development despite environment concerns",
+"summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
+"ts": 1796342074,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796343350.066801,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "f4b0f29cb49b",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-04/ty-article/.premium/eisenkots-coalition-hinges-on-a-haredi-draft-deal-the-high-court-may-not-allow/000001a2-3d9d-d4de-a9f7-3ddf0b6a0000",
+"title": "Eisenkot's coalition needs a Haredi draft law the High Court may strike down",
+"summary": "A legal expert told Haaretz that squaring the Haredi parties' demands with the law is like 'trying to pour moonlight into bottles.' Even enshrining the exemption in a Basic Law may not stop the court from striking it down",
+"ts": 1796342048,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-3d9d-d4de-a9f7-3ddf0d510000/b8/2a/f4b4821e4c49b6c96d4938d71de9/375304-2.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796343350.066806,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "be0f6bd83bf5",
+"url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
+"title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+"summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
+"ts": 1796342029,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796343350.0668082,
 "rank": 2,
 "priority": "normal"
 }
@@ -4016,7 +4065,7 @@
 ],
 "usage": {
 "day": "2026-12-03",
-"gemini-3.1-flash-lite": 28,
+"gemini-3.1-flash-lite": 29,
 "gemini-3.7-flash": 1,
 "gemini-3.5-flash-lite": 54
 },
