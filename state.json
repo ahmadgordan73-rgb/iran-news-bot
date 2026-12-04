@@ -1,21 +1,5 @@
 {
 "seen": {
-"9b83a072299f": 1796101249.4258084,
-"696f57e4a3ff": 1796101249.4258096,
-"d241a4246b22": 1796101249.4258103,
-"a703daee30f2": 1796101249.4258113,
-"a5febb98f6af": 1796101249.4258115,
-"e8f2fe641194": 1796101249.4258118,
-"f59c59b2fedd": 1796101249.425812,
-"8b9d48e24511": 1796102142.6017976,
-"e86e4a2d602a": 1796102147.3314567,
-"c03f4ea577f0": 1796102147.3314579,
-"6ec3aa797d0b": 1796102147.331458,
-"45d9c6c08ef0": 1796102147.3314583,
-"f5fa578b591a": 1796102147.3314586,
-"6d283b7bebb4": 1796102147.3314593,
-"5f4d842ab0c3": 1796102147.3314598,
-"b7c80411c36e": 1796102147.3314602,
 "b4c0f8facbad": 1796103042.5377295,
 "ff3551cdabe8": 1796103048.159209,
 "cc736e62af33": 1796103048.1592104,
@@ -3814,12 +3798,16 @@
 "8408e6606d8d": 1796360441.0988019,
 "c57959e622a8": 1796360442.8658264,
 "034133f8821b": 1796360442.8658276,
-"288a677e630b": 1796360442.865828
+"288a677e630b": 1796360442.865828,
+"61bd8c32817c": 1796361346.6680584,
+"051ba5d174e8": 1796361346.6680598,
+"70c039912d93": 1796361346.668061,
+"e346fcc40fa6": 1796361346.6680615,
+"fb688bfdbd7a": 1796361346.6680624
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Lebanese president slams Hezbollah street protests",
 "Germany summons Russian ambassador after ‘provocative’ attack near its Kyiv embassy",
 "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
 "Syrian naval chief, others killed in Saudi Arabia: What to know",
@@ -3878,13 +3866,14 @@
 "As missiles and drones hit Europe, what’s next for NATO?",
 "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow",
 "Head of Canadian museum quits over campaigns against Nakba exhibit",
-"Larsen & Toubro to build two corvettes for the Indian Navy"
+"Larsen & Toubro to build two corvettes for the Indian Navy",
+"Iran courts its neighbors as it seeks relief from the US blockade and sanctions"
 ],
 "usage": {
 "day": "2026-12-03",
 "gemini-3.1-flash-lite": 53,
 "gemini-3.7-flash": 1,
-"gemini-3.5-flash-lite": 59
+"gemini-3.5-flash-lite": 61
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3912,16 +3901,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "3e5408c598a7",
-"source": "Arab News",
-"fa_title": "انتقاد رئیس‌جمهور لبنان از تظاهرات خیابانی حزب‌الله",
-"paras": [
-"جوزپ عون، رئیس‌جمهور لبنان، روز پنجشنبه اعتراضات خیابانی اخیر فراخوانده شده توسط حزب‌الله را مورد انتقاد قرار داد. این اعتراضات پس از ارجاع پرونده محموله مواد منفجره منتسب به این گروه به قوه قضاییه شکل گرفت.",
-"این اظهارات در حالی مطرح شد که حزب‌الله از حامیان خود خواست روز جمعه پس از نمازهای جمعه در سراسر مناطق لبنان دست به تظاهرات جدید بزنند."
-],
-"fingerprint": "78f96631025d9cfb5c7004a7457da4fa096bf10f7062c0fd76994c7c3eb0d219"
-},
 {
 "id": "4e2b97aa7d7d",
 "source": "Arab News",
@@ -4554,6 +4533,16 @@
 "وزارت دفاع هند اعلام کرده است که این پروژه هشت‌فروندی علاوه بر ارتقای توان عملیاتی نیروی دریایی، تأثیر اقتصادی قابل‌توجهی در ایجاد اشتغال در صنایع کشتی‌سازی و شرکت‌های کوچک و متوسط طی ده سال آینده خواهد داشت. لارسن اند توبرو از سال ۲۰۱۰ تاکنون بیش از ۷۵ شناور دفاعی تولید کرده است."
 ],
 "fingerprint": "cfb19fcdac868c1ac4e00e8b425933819c7dc22d3eb3ff7677a0e20ee2823b3c"
+},
+{
+"id": "61bd8c32817c",
+"source": "Arab News",
+"fa_title": "تلاش ایران برای دورزدن تحریم‌های آمریکا از طریق نشست منطقه‌ای",
+"paras": [
+"ایران میزبان نشستی با حضور همسایگان اوراسیایی خود است تا شکست‌پذیری تحریم‌ها و محاصره اقتصادی ایالات متحده را به نمایش بگذارد.",
+"این رویداد با هدف برجسته‌سازی استمرار روابط تجاری و اقتصادی میان ایران و کشورهای منطقه با وجود فشارهای واشنگتن برگزار شده است."
+],
+"fingerprint": "0af49e079338ce96518c96bde02357a02034800e730f025610a228c0ff47ac05"
 }
 ],
 "uncertain": [
@@ -4827,6 +4816,8 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796361349.7483506
+],
 "selection_fallbacks": 0
 }
