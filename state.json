@@ -1,10 +1,5 @@
 {
 "seen": {
-"1aa1120b154f": 1796086844.4064877,
-"4fa321f11758": 1796086844.4065537,
-"f0a4da2c5875": 1796086845.4351869,
-"b0edc24a223d": 1796086845.4351883,
-"b462f57284cc": 1796086845.4351885,
 "cf45f59418c0": 1796087745.2197735,
 "ca906984166d": 1796087745.219775,
 "04c55d1ca922": 1796087745.2197754,
@@ -3772,7 +3767,11 @@
 "d52db6121468": 1796344264.9121735,
 "038ab0300280": 1796345150.3941033,
 "84bbc63d58c9": 1796345150.3941045,
-"514fbbca7c35": 1796345150.3941054
+"514fbbca7c35": 1796345150.3941054,
+"dc9eb5ab31ce": 1796346084.55555,
+"8ab33e4e5e61": 1796346084.5555515,
+"d794f0390a0b": 1796346084.555552,
+"ff00500975dc": 1796346084.5555522
 },
 "pending": [
 {
@@ -3788,6 +3787,21 @@
 "lang": "انگلیسی",
 "added": 1796342468.8416667,
 "rank": 2,
+"priority": "normal"
+},
+{
+"id": "d794f0390a0b",
+"url": "https://www.twz.com/sea/uss-george-washington-heading-home-after-combat-deployment-to-the-middle-east",
+"title": "USS George Washington Heading Home After Combat Deployment To The Middle East",
+"summary": "The U.S. Navy has repositioned an aircraft carrier from the Middle East to the Western Pacific. The only forward-deployed American flattop, the USS George Washington , transited the Singapore Strait and entered the South China Sea over the weekend. Two carriers, the USS Theodore Roosevelt and USS George H.W. Bush , are on station in the Arabian Sea. Force posture in the Middle East is unchanged, despite U.S. President Donald Trump telling troops on Thanksgiving that “we sent an extra aircraft carrier” to the region. Meanwhile, amphibious assault ship USS Boxer has moved back from the U.S. Pacific Command (PACOM) to the U.S. Central Command (CENTCOM) area of responsibility (AOR). USS Makin Island , expected to eventually relieve Boxer , departed Singapore and entered the Indian Ocean. Here’s TWZ’s weekly carrier tracker monitoring and visualizing America’s flattop fleet, including deployed Carrier Strike Groups (CSGs) and Amphibious Ready Groups (ARGs), using publicly available open-source information. Check out last week’s report here . Location and status of America’s aircraft carrier fleet and deployed amphibious assault ships. TWZ/IAN ELLIS-JONES Where Is USS George Washington? Washington moved through the congested Singapore Strait southeast-bound on November 29, followed and escorted by three guided-missile destroyers: USS John Finn , USS Milius , and USS Higgins , according to publicly available Automatic Identification System (AIS) data reviewed by TWZ. She completed a Photo Exercise (PHOTOEX) and was replaced by the USS Theodore Roosevelt in mid-November, and spent Thanksgiving in the Indian Ocean. USS George Washington (CVN 73) transits the Singapore Strait on November 29, 2026. U.S. Navy photo A homecoming date has not been announced, but more than 500 Sailors in the strike group who would otherwise continue living aboard are being offered quarters ashore in Yokosuka, Japan, according to Stars and Stripes . The program, dubbed Operation Ready Rack, guarantees those Sailors a barracks or hotel bed upon return instead of their racks on the ship. Command Master Chief Sergio Gonzalez told the outlet, “They deserve a hero’s welcome, because some ships have been out there for a very, very long time.” If Yokosuka, where the carrier is forward-stationed, is the next destination and no stops are made along the way, she could return as soon as this weekend. The strait transit places an American carrier back in the Western Pacific for the first time since Roosevelt left Singapore on November 8. Washington is not alone; China’s oldest aircraft carrier , CNS Liaoning , also arrived in the South China Sea around November 24 after operating for more than a month in the Philippine Sea. How Many Carriers Are In The Middle East? On Thanksgiving, Trump told an F-16 pilot during a call to deployed troops, “We sent an extra aircraft carrier” to the CENTCOM AOR. However, he did not name a specific ship, no additional deployments have been announced, and the next big decks scheduled to deploy are currently in port stateside. Nighttime flight operations aboard the USS Theodore Roosevelt . U.S. Navy photo While a third carrier did sail into the CENTCOM AOR, the overlap was short-lived, as TWZ anticipated . Roosevelt arrived in the region on or around November 15, but Washington departed approximately three days later. The carrier count is back down to two, and as mentioned before, force posture has remained relatively unchanged since the war with Iran began in February. The blockade of Iranian ports and coastal cities is still in full effect. U.S. aircraft fired precision munitions into the stern of M/V Pacific Archer , a Palau-flagged bulk carrier, in the Gulf of Oman on November 26, according to a statement from CENTCOM. The vessel, the sixth disabled since July, left the key Iranian port of Bandar Abbas and ignored multiple warnings before being fired upon. Three days later, U.S. forces destroyed an Iranian unmanned surface vehicle (USV) that was trying to lay mines in the Strait of Hormuz. As of December 3, 163 ships have been redirected since the second blockade began in July. Mk 15 Phalanx CIWS engages a simulated target during a live-fire exercise aboard USS George H.W. Bush . On Tuesday, the president said the U.S. is “not looking for an agreement in any way, shape, or form” with the Iranian regime, as TWZ reported . Neither carrier appears to be leaving the AOR, for now, although Bush has been deployed for over eight months and will need relief soon. But families were told to plan for crew being away for up to 12 months. How Did PCU John F. Kennedy Power Naval Station Norfolk? In a notable first, the Navy’s newest, yet-to-be-commissioned Ford class carrier powered the electricity grid at Naval Station (NS) Norfolk on Tuesday. The future USS John F. Kennedy provided approximately 34 megawatts of electricity from her two nuclear reactors into the base grid, a test of whether a flattop can serve as an emergency back",
+"ts": 1796345783,
+"date_verified": true,
+"img": "https://www.twz.com/wp-content/uploads/2026/12/TWZ-Aircraft-Carrier-Fleet-Tracker-as-of-December-3-2026.png?quality=85",
+"source": "The War Zone",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796346084.555547,
+"rank": 0,
 "priority": "normal"
 }
 ],
@@ -3985,7 +3999,7 @@
 ],
 "usage": {
 "day": "2026-12-03",
-"gemini-3.1-flash-lite": 32,
+"gemini-3.1-flash-lite": 33,
 "gemini-3.7-flash": 1,
 "gemini-3.5-flash-lite": 54
 },
