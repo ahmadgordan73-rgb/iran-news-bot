@@ -1,7 +1,5 @@
 {
 "seen": {
-"4a216e5dfad0": 1796095850.478012,
-"01f2db38bd46": 1796095850.4780138,
 "815fa78fc0c5": 1796096756.491563,
 "ccbf548c1e54": 1796096756.4915643,
 "dab3dbb45562": 1796096756.4915648,
@@ -3811,27 +3809,17 @@
 "1d3fc365402c": 1796354146.853843,
 "665fd8650ad2": 1796354146.8538432,
 "c85ac673c150": 1796354146.8538435,
-"0a12128fac1c": 1796354146.8538437
+"0a12128fac1c": 1796354146.8538437,
+"157834bff1c5": 1796355051.265828,
+"735deaa10211": 1796355051.2662735,
+"dd54919ec588": 1796355051.2662752,
+"e95590e056a0": 1796355051.2662764,
+"36991155d560": 1796355051.266277,
+"4006ce55441b": 1796355062.051611,
+"2914b7f5e92f": 1796355062.0516126,
+"ba3f6b275889": 1796355062.0516138
 },
-"pending": [
-{
-"id": "b8e31953752d",
-"url": "https://www.politico.eu/podcast/brussels-playbook-podcast/as-missiles-and-drones-hit-europe-whats-next-for-nato/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-"title": "As missiles and drones hit Europe, what’s next for NATO?",
-"summary": "Listen on Spotify Apple Music Amazon Music The war in Ukraine is spilling out beyond its borders. Russian missiles and drones have struck Poland and the Black Sea, while Ukraine has hit targets far outside its territory. This development is a thorny one for NATO. Allies are split on whether to support Kyiv’s long-range strikes and can’t agree on the best way to reinforce Europe’s eastern flank. To complicate matters, these questions are swirling all while the U.S. reconsiders its military presence on the continent. To discuss all this, host Kathryn Carlson sat down with Canadian Foreign Minister Anita Anand, who was in town for this week’s meeting of NATO foreign ministers. Anand talks about Europe’s security architecture and whether the alliance needs to be doing more in the face of Russia’s hybrid war. Next, Kathryn speaks with POLITICO’s NATO reporter Victor Jack to hear what insiders are saying about the future American military presence on the continent and chances for a Ukraine peace deal. Questions? Comments? Let us know on WhatsApp here or at +32 491 05 06 29. **A message from TikTok: Did you know TikTok advertising generated €31 billion in economic output across the EU in 2025? The platform helped businesses grow, supporting €13 billion in additional economic output for small and medium-sized businesses and helping millions of businesses reach customers across borders, new independent research shows. **",
-"ts": 1796353200,
-"date_verified": true,
-"img": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/05/15/Brussels-Playbook-Week-Ender.png",
-"source": "Politico Europe",
-"country": "بلژیک",
-"lang": "انگلیسی",
-"added": 1796354146.8538392,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1
-}
-],
+"pending": [],
 "ready": [
 {
 "id": "c85ac673c150",
@@ -3859,9 +3847,6 @@
 }
 ],
 "posted_titles": [
-"Trump says Iran war ‘going well’ and denies planning to sack Hegseth",
-"Pentagon turns cybersecurity focus to weapons systems, operational technology",
-"Saudi-led coalition says it downed Houthi drone targeting Saudi Arabia",
 "Pakistan PM to visit Tehran on Friday amid US-Iran mediation efforts",
 "How China’s Stealth Technology Stacks Up According To Ex Air Force Secretary Frank Kendall",
 "Pakistan to UAE: What is Iran’s ‘shadow banking’ network US is targeting?",
@@ -3918,11 +3903,14 @@
 "US State Department’s top lawyer Brock Dahl resigns amid wave of exits",
 "Netanyahu pushing Trump to approve Iran op that would kill thousands of civilians — report",
 "Hezbollah supporters riot in Beirut for third night over explosives smuggling probe",
-"Nvidia CEO says he never reported affair that raised Chinese spying concerns"
+"Nvidia CEO says he never reported affair that raised Chinese spying concerns",
+"Capitol Hill fights coming for post-Netanyahu Israel",
+"Mamdani says 'systematic' settler violence against Palestinians must end",
+"As missiles and drones hit Europe, what’s next for NATO?"
 ],
 "usage": {
 "day": "2026-12-03",
-"gemini-3.1-flash-lite": 48,
+"gemini-3.1-flash-lite": 50,
 "gemini-3.7-flash": 1,
 "gemini-3.5-flash-lite": 54
 },
@@ -3952,38 +3940,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "c2a30120c0a6",
-"source": "Arab News",
-"fa_title": "ترامپ: جنگ با ایران خوب پیش می‌رود",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، ادعاها درباره برنامه‌ریزی برای برکناری پیت هگست، وزیر دفاع این کشور را رد کرد.",
-"ترامپ همچنین در اظهاراتی روند جنگ با ایران را رضایت‌بخش توصیف کرد."
-],
-"fingerprint": "df2b620d46a0def383640a4f5fabe270a244c077c5a4535770b06bc0e0ae63d7"
-},
-{
-"id": "102071840935",
-"source": "Defense News",
-"fa_title": "تمرکز پنتاگون بر ارتقای امنیت سایبری سیستم‌های تسلیحاتی",
-"paras": [
-"وزارت دفاع ایالات متحده در راستای مقابله با تهدیدات سایبری در حال توسعه امنیت فناوری‌های عملیاتی و زیرساخت‌های حیاتی تسلیحاتی است.",
-"پنتاگون مهلت اولیه تا سال ۲۰۳۰ را برای اجرای چارچوب‌های اعتماد صفر روی شبکه‌های عملیاتی و سیستم‌های تسلیحاتی تعیین کرده است.",
-"به دلیل پیچیدگی‌های سخت‌افزارهای قدیمی و زمان‌بر بودن ارتقا، نهادهای نظامی راهنماهای امنیتی جدیدی برای مقاوم‌سازی و محدود کردن دسترسی‌های راه دور صادر کرده‌اند."
-],
-"fingerprint": "ead8262e0339cf9dd809e064c19bebea6ec26362c3ddb05a269e49e79c6f1510"
-},
-{
-"id": "93d6dce09574",
-"source": "Middle East Eye",
-"fa_title": "سرنگونی پهپاد انصارالله یمن توسط ائتلاف سعودی",
-"paras": [
-"ائتلاف تحت رهبری عربستان سعودی اعلام کرد که یک فروند پهپاد متعلق به انصارالله یمن را در منطقه جنوبی عربستان رهگیری و منهدم کرده است.",
-"این اقدام پس از ان انجام گرفت که انصارالله یمن از انجام رشته حملاتی به اهدافی در خاک عربستان سعودی خبر داده بود.",
-"ائتلاف سعودی وظیفه حمایت از دولت یمن را در این درگیری‌ها بر عهده دارد و جزئیات بیشتری درباره تلفات یا خسارات احتمالی این حمله منتشر نکرده است."
-],
-"fingerprint": "5a1708b12cd45f11d6a398114e69cf7fa8cd7a01db0e732b5a5859068d9b8ca3"
-},
 {
 "id": "0bdff7d6836b",
 "source": "Arab News",
@@ -4593,6 +4549,38 @@
 "این جلسه در شرایطی برگزار شد که ابهامات درباره رعایت محدودیت‌های صادراتی آمریکا توسط انویدیا افزایش یافته است. هوانگ اعلام کرد که پس از بازداشت این فرد در سنگاپور، موضوع را به مشاور حقوقی شرکت اطلاع داده است. با این حال، پاسخ‌های او در مورد عدم گزارش‌دهی این رابطه، با انتقاد شدید قانون‌گذاران آمریکایی مواجه شد که آن را نقض پروتکل‌های امنیتی می‌دانند."
 ],
 "fingerprint": "d88caf3f13a7a577722833f32bd2fa780cfa47c224fc6358fe8179b512ae199b"
+},
+{
+"id": "ba3f6b275889",
+"source": "Axios",
+"fa_title": "چالش‌های پیش روی دموکرات‌های آمریکا در قبال اسرائیل پس از نتانیاهو",
+"paras": [
+"با وجود تلاش‌های گادی آیزنکوت، رئیس پیشین ستاد ارتش اسرائیل برای تشکیل کابینه‌ای بدون حضور بنیامین نتانیاهو، نمایندگان دموکرات کنگره آمریکا همچنان در مورد تغییر سیاست‌های واشنگتن نسبت به تل‌آویو دچار اختلاف‌نظر هستند. در حالی که برخی نمایندگان امیدوارند کنار رفتن نتانیاهو به بهبود روابط منجر شود، طیف پیشرو حزب دموکرات معتقد است مشکل اصلی ساختار حاکم بر اسرائیل و سیاست‌های آن در قبال فلسطینیان است.",
+"نمایندگان دموکرات در کنگره قصد دارند سال آینده با فشار بر رهبری حزب، لوایحی نظیر «قانون مسدودسازی بمب‌ها» را به رأی بگذارند که هدف آن محدود کردن انتقال تسلیحات تهاجمی به اسرائیل است. همچنین بحث‌هایی پیرامون بازنگری در کمک‌های مالی و تعهدات نظامی آمریکا به اسرائیل در آستانه انقضای تفاهم‌نامه دوجانبه در سپتامبر ۲۰۲۸ مطرح شده است."
+],
+"fingerprint": "c469e9a8f869d8dd14731296c44e6a576bc2ed9516c75dd592c20a7360228330"
+},
+{
+"id": "2914b7f5e92f",
+"source": "Middle East Eye",
+"fa_title": "محکومیت خشونت سیستماتیک شهرک‌نشینان علیه فلسطینیان توسط شهردار نیویورک",
+"paras": [
+"زهران ممدانی، شهردار نیویورک، با محکوم کردن حملات اخیر شهرک‌نشینان به کلیسایی در کرانه باختری، خشونت‌های سیستماتیک علیه فلسطینیان را غیرقابل‌قبول خواند و خواستار پایان فوری آن شد. این اظهارات پس از آن مطرح شد که شهرک‌نشینان در اقدامی تلافی‌جویانه، کلیسایی را در نزدیکی «طیبه» به آتش کشیدند.",
+"ممدانی با اشاره به دیدار اخیر خود با پدر بشار فوادلی، کشیش کلیسای «مسیح منجی» در طیبه، تأکید کرد که او شخصاً از وحشت و خشونت‌های مداومی که شهرک‌نشینان طی سالیان متمادی بر ساکنان این منطقه تحمیل کرده‌اند، آگاه شده است.",
+"شهردار نیویورک این اقدامات را غیرقانونی و سیستماتیک توصیف کرد و با اشاره به همزمانی این حملات با ایام کریسمس، بر لزوم توقف فوری این رفتارهای خشونت‌آمیز علیه جامعه مسیحیان و فلسطینیان در اراضی اشغالی تأکید کرد."
+],
+"fingerprint": "86c4c3e2600019e6d5fb351493bc942177b7ed94c8e792ad6984351b26a9fb45"
+},
+{
+"id": "b8e31953752d",
+"source": "Politico Europe",
+"fa_title": "بحران امنیتی در اروپا و تردید ناتو در مواجهه با حملات روسیه",
+"paras": [
+"گسترش دامنه جنگ اوکراین به فراتر از مرزها و اصابت پهپادها و موشک‌های روسیه به لهستان و دریای سیاه، ناتو را با چالش‌های امنیتی جدی مواجه کرده است. متحدان غربی در حال حاضر بر سر نحوه حمایت از حملات دوربرد کی‌یف و استراتژی تقویت جناح شرقی اروپا دچار اختلاف‌نظر هستند.",
+"این تنش‌ها در حالی افزایش یافته که ایالات متحده در حال بازنگری در حضور نظامی خود در قاره اروپا است. آنیتا آناند، وزیر خارجه کانادا، در نشست اخیر وزرای خارجه ناتو، بر لزوم بازتعریف معماری امنیتی اروپا و افزایش اقدامات این ائتلاف در برابر جنگ ترکیبی روسیه تأکید کرد.",
+"گزارش‌ها حاکی از آن است که آینده حضور نظامی آمریکا در اروپا و احتمال دستیابی به توافق صلح برای اوکراین، به موضوع اصلی بحث‌های داخلی ناتو تبدیل شده است. این وضعیت، نگرانی‌ها را درباره توانایی ناتو برای مدیریت بحران‌های امنیتی در شرایطی که واشنگتن رویکرد خود را تغییر می‌دهد، افزایش داده است."
+],
+"fingerprint": "d04c0849c38e66956409868b4dd1a1dcecb61a80738867f7c888efdafe054548"
 }
 ],
 "uncertain": [
@@ -4867,9 +4855,9 @@
 }
 ],
 "sent_times": [
-1796353276.128463,
-1796354151.6814837,
-1796354154.1233242
+1796355067.0770364,
+1796355069.5356395,
+1796355071.8621829
 ],
 "selection_fallbacks": 0
 }
