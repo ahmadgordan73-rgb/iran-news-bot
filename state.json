@@ -1,21 +1,5 @@
 {
 "seen": {
-"6f1743f171ce": 1796106651.9028862,
-"7df13c842b8e": 1796106651.9028869,
-"f0bb891100f7": 1796106651.9028873,
-"dbf13a544659": 1796106651.9028876,
-"90b6c078df33": 1796106651.9028883,
-"cf79c09f0d06": 1796106651.9028888,
-"c0990cd8db99": 1796106651.902889,
-"f43e3d5c293e": 1796106651.9028893,
-"cf14880fb4fd": 1796106651.9028895,
-"25c13d026234": 1796106651.90289,
-"f9f8898b0656": 1796107543.818451,
-"cd0fa8387121": 1796107543.8184521,
-"14ca6238768d": 1796107543.8184528,
-"4f2186f635ef": 1796107543.818453,
-"070940246dc7": 1796107543.8184533,
-"863c76e4d141": 1796107543.8184538,
 "cf6873b25f4a": 1796108445.137676,
 "8f1b1377b3a3": 1796108445.1376774,
 "7be5922448e1": 1796108445.137678,
@@ -3809,12 +3793,22 @@
 "147df43b3b57": 1796365843.603322,
 "45501e9744cc": 1796365843.6033237,
 "3dd03a98ea0b": 1796365843.6033242,
-"572db03a45a8": 1796365843.6033251
+"572db03a45a8": 1796365843.6033251,
+"5f5eda3312db": 1796366742.4277384,
+"f3a9aa450dd2": 1796366742.4277406,
+"32b5155251d8": 1796366742.4278517,
+"37729aa80b66": 1796366742.4278533,
+"a5f588f90445": 1796366742.4278548,
+"99c5357e2b2a": 1796366742.4278562,
+"c4accfff3f81": 1796366751.6347263,
+"8a850a8a02d7": 1796366751.6347272,
+"13801b9bc582": 1796366751.6347277,
+"d71194bc916f": 1796366751.6347291,
+"f404a5f00370": 1796366751.6347294
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Germany summons Russian ambassador after ‘provocative’ attack near its Kyiv embassy",
 "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
 "Syrian naval chief, others killed in Saudi Arabia: What to know",
 "Israeli gunfire kill Palestinian man north of Khan Younis in Gaza",
@@ -3873,11 +3867,12 @@
 "Russia's shadow fleet: France and Britain rally the EU and allies to step up pressure on Moscow",
 "Head of Canadian museum quits over campaigns against Nakba exhibit",
 "Larsen & Toubro to build two corvettes for the Indian Navy",
-"Iran courts its neighbors as it seeks relief from the US blockade and sanctions"
+"Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+"Pakistan says troop deployment to Saudi will not affect ties with Iran"
 ],
 "usage": {
 "day": "2026-12-03",
-"gemini-3.1-flash-lite": 53,
+"gemini-3.1-flash-lite": 55,
 "gemini-3.7-flash": 1,
 "gemini-3.5-flash-lite": 66
 },
@@ -3903,20 +3898,10 @@
 },
 "last_alert": 1796319069.9910297,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "4e2b97aa7d7d",
-"source": "Arab News",
-"fa_title": "احضار سفیر روسیه توسط آلمان در پی حمله در نزدیکی سفارت کی‌یف",
-"paras": [
-"دولت آلمان روز پنجشنبه اعلام کرد در پی حمله خطرناک یک فروند پهپاد در نزدیکی سفارت این کشور در کی‌یف، سفیر روسیه را احضار کرده است.",
-"این حمله که روز چهارشنبه رخ داد، باعث آتش‌سوزی در خودروهای پارک‌شده و آسیب به ساختمان سفارت شد."
-],
-"fingerprint": "5edbbd95a203088f6a739d9074124c21e3ec9d679c3458696d8e366d15c6fb04"
-},
 {
 "id": "79e6a29c5f8f",
 "source": "BBC News",
@@ -4549,6 +4534,17 @@
 "این رویداد با هدف برجسته‌سازی استمرار روابط تجاری و اقتصادی میان ایران و کشورهای منطقه با وجود فشارهای واشنگتن برگزار شده است."
 ],
 "fingerprint": "0af49e079338ce96518c96bde02357a02034800e730f025610a228c0ff47ac05"
+},
+{
+"id": "13801b9bc582",
+"source": "Middle East Eye",
+"fa_title": "اسلام‌آباد: اعزام نیرو به عربستان تاثیری بر روابط با ایران ندارد",
+"paras": [
+"خواجه آصف، وزیر دفاع پاکستان، نگرانی‌ها مبنی بر اینکه اعزام نیروهای نظامی این کشور به عربستان سعودی به روابط اسلام‌آباد با تهران آسیب می‌زند را رد کرد. وی تاکید کرد که این اقدام خللی در مناسبات دوجانبه ایجاد نخواهد کرد.",
+"پاکستان به همراه عربستان و ترکیه عضو پیمان دفاعی مکه است که بر اساس آن، حمله مسلحانه به یکی از اعضا، حمله به هر سه کشور تلقی می‌شود. هفته گذشته مراسم بدرقه نیروهای پاکستانی برای اعزام به عربستان برگزار شد.",
+"وزیر دفاع پاکستان با بیان اینکه ایران بخشی از درگیری‌های یمن نیست، افزود که جنگ در یمن یک منازعه داخلی بر سر قدرت است که به امنیت عربستان سعودی آسیب می‌زند و این کشورها در حال مدیریت این تهدیدات هستند."
+],
+"fingerprint": "7aad2280e2298fc5693229c1f93cafc253973067d45dbbc039dc371bd5e8cbc1"
 }
 ],
 "uncertain": [
@@ -4822,6 +4818,8 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796366755.51399
+],
 "selection_fallbacks": 0
 }
