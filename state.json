@@ -1,21 +1,5 @@
 {
 "seen": {
-"3c683a02de17": 1796193044.2769098,
-"b07aad04b90f": 1796193044.277044,
-"98eb95bdc5a3": 1796193044.2772117,
-"dfee34fbcdd5": 1796193044.2773528,
-"93087b7211de": 1796193044.2773538,
-"0d78913441a1": 1796193044.8774238,
-"f0e47477b4e8": 1796193044.8774257,
-"af8d1bec8334": 1796193044.877426,
-"099c45188837": 1796193044.8774261,
-"612dc8e21e25": 1796193044.8774264,
-"11c5749e6a29": 1796193044.8774269,
-"6bec5505cd09": 1796193044.877427,
-"62215c264fde": 1796193044.8774273,
-"b3c3a8810c8f": 1796193044.8774278,
-"69e138083e1b": 1796193044.877428,
-"a9ad70f7f183": 1796193044.8774283,
 "6b0f82fd3c38": 1796193942.5770593,
 "bd597658e82d": 1796193942.5773966,
 "62405ae7d333": 1796193943.4122412,
@@ -3519,12 +3503,41 @@
 "9ba29a3d3e97": 1796451341.4658022,
 "5200d44ceed5": 1796451341.4658022,
 "432283d1349e": 1796451341.4658027,
-"bb5fdbd380dd": 1796451341.465803
+"bb5fdbd380dd": 1796451341.465803,
+"282d95a6c9e1": 1796452244.8474147,
+"a9c27d7bb73c": 1796452244.8474162,
+"7081bd57cbe6": 1796452244.8474166,
+"532eb9a1601f": 1796452244.8474169,
+"7eb4d0b49414": 1796452244.8474174,
+"ffd2289f66cb": 1796452244.8474178,
+"706f0e6dabca": 1796452244.8474183
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "706f0e6dabca",
+"url": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153",
+"title": "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
+"summary": "Donald Trump has said that Cuba will soon be \"free\", as a plane flew over Havana dropping leaflets calling for \"independence of the Cuban people\".",
+"ts": 1796445300,
+"date_verified": true,
+"img": "https://e3.365dm.com/26/12/1920x1080/skynews-havana-cuba_7424699.jpg?20261205052553",
+"source": "Sky News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796452244.847413,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "ادعای ترامپ درباره آزادی کوبا هم‌زمان با پخش اعلامیه بر فراز هاوانا",
+"paras": [
+"دونالد ترامپ ادعا کرد که کوبا به زودی آزاد خواهد شد. هم‌زمان یک هواپیما بر فراز هاوانا، پایتخت کوبا، به پرواز درآمد و اعلامیه‌هایی در حمایت از استقلال مردم این کشور پخش کرد."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
 "Supreme Court Won’t Halt Firing Squad Execution of Nidal Hasan, Who Killed 13 People at Fort Hood",
 "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza",
 "International force could enter Gaza in a month, Board of Peace head tells the AP",
@@ -3583,16 +3596,17 @@
 "Nvidia CEO Jensen Huang was asked if he had a ‘memory disorder’ during congressional hearing where he responded ‘I don’t know’ or ‘I do not recall’ 260 times",
 "Militants seize 30 hostages including Australians in Pakistan mine attack",
 "“ليوناردو” تكشف عن طائرة “إم-346” الجديدة لفريق الاستعراضات الجوية الإيطالي",
-"Israeli army shells Quneitra outskirts, targets Raqqad Valley in Syria"
+"Israeli army shells Quneitra outskirts, targets Raqqad Valley in Syria",
+"Trump names UN envoy Mike Waltz as next White House press secretary"
 ],
 "usage": {
 "day": "2026-12-04",
-"gemini-3.1-flash-lite": 69,
+"gemini-3.1-flash-lite": 70,
 "gemini-3.6-flash": 22,
 "gemini-3.5-flash-lite": 6,
 "gemini-3.5-flash": 1,
 "gemini-3.8-flash": 1,
-"gemini-3.7-flash": 7
+"gemini-3.7-flash": 8
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3618,17 +3632,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "abf1c46473e7",
-"source": "Breaking Defense",
-"fa_title": "برنامه شرکت کارخانجات ماشینا برای احداث کارخانه رباتیک هوش مصنوعی در هانتسویل",
-"paras": [
-"شرکت نوپای ساخت‌وساز «ماشینا» قصد دارد کارخانه جدید ۲۰۰ هزار مربعی مبتنی بر رباتیک و هوش مصنوعی را در هانتسویل آلاباما احداث کند. مدیرعامل این شرکت اعلام کرد که تمرکز اولیه این تسهیلات بر تولید قطعات دفاعی به ویژه موشک کروز پنهان‌کار JASSM شرکت لاکهید مارتین خواهد بود و انتظار می‌رود این کارخانه تا اواسط سال ۲۰۲۷ عملیاتی شود.",
-"این کارخانه نخستین واحد از سه تسهیلات جدید برنامه‌ریزی‌شده ماشینا است و این شرکت در نظر دارد سال آینده حداقل دو کارخانه دیگر در داخل و خارج از آمریکا افتتاح کند. شرکت ماشینا از سلول‌های ساخت هوشمند موسوم به RoboCraftsman استفاده می‌کند که قادرند قطعات سازه‌ای مانند بدنه موشک‌ها یا شناورهای دریایی را به همراه قطعات تجاری به صورت انعطاف‌پذیر تولید کنند.",
-"قراردادهای دفاعی در حال حاضر بین ۷۰ تا ۸۰ درصد از کسب‌وکار ماشینا را تشکیل می‌دهند. این شرکت علاوه بر پروژه موشک JASSM، اخیراً قراردادی برای ساخت بدنه پهپاد LUCAS (نمونه آمریکایی پهپاد شاهد) و همچنین تامین قطعات نگهداری هواپیماهای ترابری بزرگ نیروی هوایی آمریکا دریافت کرده است."
-],
-"fingerprint": "3fa06a9d28274b30a4066ab0f2124ad19b49e157d4be9d819d92ff27fe5981d9"
-},
 {
 "id": "4d1b1f96a99a",
 "source": "Military.com",
@@ -4251,6 +4254,16 @@
 "این گلوله‌باران پس از حادثه دیگری رخ داد که طی آن، نیروهای اسرائیلی شش گلوله خمپاره به سوی دره رودخانه رقاد در استان درعا واقع در جنوب سوریه شلیک کردند."
 ],
 "fingerprint": "0aec3c4583f6f27f9787222fdedd759f9d460ad46cf7c7a6b10097826f2998cd"
+},
+{
+"id": "532eb9a1601f",
+"source": "Times of Israel",
+"fa_title": "انتصاب مایکل والتز به عنوان سخنگوی کاخ سفید توسط ترامپ",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، مایک والتز، نماینده این کشور در سازمان ملل و مشاور سابق امنیت ملی را به عنوان سخنگوی جدید کاخ سفید معرفی کرد و او را فردی بسیار محترم خواند.",
+"والتز پیش‌تر سمت مشاور امنیت ملی را پس از افزودن یک خبرنگار به یک گفت‌وگوی حساس در پیام‌رسان سیگنال از دست داده بود."
+],
+"fingerprint": "fb6eb2296919f73e428c3643814df3685f5bc79046d9eddfa8d844bf13afe97b"
 }
 ],
 "uncertain": [
@@ -4558,7 +4571,8 @@
 ],
 "sent_times": [
 1796451381.365227,
-1796451383.794668
+1796451383.794668,
+1796452269.222597
 ],
 "selection_fallbacks": 0
 }
