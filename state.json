@@ -3498,12 +3498,13 @@
 "87f9913e97a8": 1796457659.0951016,
 "4d91174c71e8": 1796457659.095103,
 "99abb4c6dcdf": 1796457659.0951037,
-"f6a1b03428d1": 1796457659.095104
+"f6a1b03428d1": 1796457659.095104,
+"8d2338e3ef4e": 1796458539.2443218,
+"671b7e404c7c": 1796458539.244323
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"I documented how settlers carry out the ethnic cleansing of the West Bank, step by step",
 "This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
 "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
 "Syria buries four army officers killed in Saudi training accident as allies offer condolences",
@@ -3562,12 +3563,13 @@
 "Saudi Civil Defence issues all-clear in Farasan after danger alert",
 "Iranian army says U.S. F-16 was shot down by another U.S. F-16 over Hormuz; pilot safe",
 "Former US security adviser Bolton sentenced to six months in prison",
-"IDF introduces fitness tests for reservists: what happens if they fail?"
+"IDF introduces fitness tests for reservists: what happens if they fail?",
+"UN conference urges nuclear nations to ensure human control of weapons, warns of AI use"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 1,
-"gemini-3.6-flash": 1
+"gemini-3.1-flash-lite": 2,
+"gemini-3.6-flash": 2
 },
 "exhausted": {},
 "models": {
@@ -3590,16 +3592,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "cbdfd868f2f4",
-"source": "Haaretz",
-"fa_title": "گزارش مستند از تخلیه و پاکسازی قومی جوامع فلسطینی در کرانه باختری",
-"paras": [
-"گزارش‌های میدانی از منطقه راس عین العوجه در جنوب دره اردن نشان می‌دهد که تمامی ۱۱۰ خانوار فلسطینی این روستا در پی حملات و فشارهای مداوم شهرک‌نشینان صهیونیست، مجبور به ترک منازل خود شده‌اند.",
-"این اقدامات که منجر به محو کامل بزرگ‌ترین جامعه شبانی در کرانه باختری شده، بخشی از روند گسترده‌تر یهودی‌سازی و اخراج اجباری فلسطینیان از مناطقی چون جنوب الخلیل و اریحا است."
-],
-"fingerprint": "ced495529ed584f2b31a03053dfe4a0f95c3d7622eed7f635bf0020b4496a1e0"
-},
 {
 "id": "5f4b98b42c95",
 "source": "The War Zone",
@@ -4216,6 +4208,16 @@
 "بر اساس آمارهای اعلام‌شده، حدود ۷۵ درصد از نیروهای تیپ الکساندرونی موفق به قبولی در این آزمون شده‌اند. ارتش اسرائیل اعلام کرده افرادی که در این تست‌ها رد شوند اخراج نخواهند شد، بلکه برنامه تمرینی شخصی دریافت می‌کنند تا قبل از اعزام بعدی دوباره ارزیابی شوند."
 ],
 "fingerprint": "4eedad7dd9617d37ecdf6abbfc01398608692c362778dde3466ba900ecae522f"
+},
+{
+"id": "671b7e404c7c",
+"source": "Times of Israel",
+"fa_title": "هشدار کنفرانس سازمان ملل درباره به‌کارگیری هوش مصنوعی در تسلیحات هسته‌ای",
+"paras": [
+"کنفرانس سازمان ملل متحد با هشدار درباره خطرات استفاده از هوش مصنوعی، از کشورهای دارنده سلاح هسته‌ای خواست تا کنترل انسانی بر این تسلیحات را حفظ کنند.",
+"این نشست که خواستار برچیده شدن تمامی تسلیحات اتمی در جهان است، توسط ۹ کشور دارنده یا دارای پتانسیل تسلیحات هسته‌ای از جمله اسرائیل تحریم شد."
+],
+"fingerprint": "4f2fa23bdec0154ee3e52f76e6b0f7c8e7bf682f69d33a59b1448a2d817042c8"
 }
 ],
 "uncertain": [
@@ -4522,7 +4524,8 @@
 }
 ],
 "sent_times": [
-1796457923.6644425
+1796457923.6644425,
+1796458541.495547
 ],
 "selection_fallbacks": 0
 }
