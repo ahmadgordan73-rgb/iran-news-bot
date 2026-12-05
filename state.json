@@ -1,12 +1,5 @@
 {
 "seen": {
-"26679a7ec4c1": 1796169669.1798759,
-"542b2b9a75dd": 1796169669.1798773,
-"f0d12a51725f": 1796169669.1798785,
-"7ac104fce41f": 1796169669.1798792,
-"3d0eff1f00ee": 1796169669.1798797,
-"afc99b8a9bc8": 1796169669.1798804,
-"2f9b5626e6de": 1796169669.1798806,
 "a834fc5a01a2": 1796170572.1515787,
 "0a8f1c2bb6f8": 1796170572.15158,
 "aa778dab3c83": 1796170572.1515808,
@@ -3550,7 +3543,23 @@
 "00fd7a0ee8b1": 1796428852.4081893,
 "af030303f568": 1796428852.4081905,
 "d9159012fb12": 1796428852.4081912,
-"f3da548ec37f": 1796428852.4081922
+"f3da548ec37f": 1796428852.4081922,
+"1299cfc1e4f4": 1796429737.7258148,
+"8191a7916953": 1796429737.7258167,
+"5e39a2162c42": 1796429737.7258182,
+"823956b5b872": 1796429737.725819,
+"8de40e3d4565": 1796429737.7258198,
+"d35e1972c1d2": 1796429737.725821,
+"805ba34eb3a6": 1796429737.7262905,
+"76795bfb9b62": 1796429743.307928,
+"039b3496723e": 1796429743.3079293,
+"89765f0b7b1b": 1796429743.3079305,
+"7dd2cc3d8b4b": 1796429743.3079307,
+"826b32282795": 1796429743.3079317,
+"cc9515660ff9": 1796429743.307932,
+"08a3a7c74cf8": 1796429743.3079324,
+"b57d4c75e475": 1796429743.3079326,
+"9cf858800642": 1796429743.307933
 },
 "pending": [
 {
@@ -3567,6 +3576,21 @@
 "added": 1796428852.408185,
 "rank": 0,
 "priority": "urgent"
+},
+{
+"id": "7dd2cc3d8b4b",
+"url": "https://www.arabnews.com/world/russia-steps-up-pressure-on-europe-as-ukraine-strikes-missile-incursion-raise-alarm-3015289",
+"title": "Russia steps up pressure on Europe as Ukraine strikes, missile incursion raise alarm",
+"summary": "PARIS/BERLIN: Russia is stepping up pressure on Ukraine’s European allies through increasingly risky military actions, strikes on diplomatic missions in Kyiv and disinformation targeting Western leaders, analysts and officials say. Germany’s military chief, Gen. Carsten Breuer, on Friday described the incursion of three Russian cruise missiles into Poland two weeks ago as an attack and a clear signal to the West, warning that such actions carried serious escalation risks. He said the incurs",
+"ts": 1796428859.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796429743.3079243,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3796,7 +3820,7 @@
 ],
 "usage": {
 "day": "2026-12-04",
-"gemini-3.1-flash-lite": 44,
+"gemini-3.1-flash-lite": 45,
 "gemini-3.6-flash": 20,
 "gemini-3.5-flash-lite": 6,
 "gemini-3.5-flash": 1
