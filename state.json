@@ -1,10 +1,5 @@
 {
 "seen": {
-"7647c63af31a": 1796184120.7363806,
-"cf8db2833654": 1796184120.736383,
-"f5e82f31b296": 1796184939.7688875,
-"13466b61a35f": 1796184941.3909304,
-"d5003a099560": 1796184941.3909311,
 "b0f4520058bb": 1796185844.3886416,
 "6dfd05adb074": 1796185844.3886428,
 "bb64b5378075": 1796185844.3886433,
@@ -3567,10 +3562,37 @@
 "da6aab703072": 1796442338.923427,
 "ac95d6332f4a": 1796442338.9234276,
 "77f288bda22a": 1796442338.923428,
-"b3fb60a39d26": 1796443253.837016
+"b3fb60a39d26": 1796443253.837016,
+"9115bef74459": 1796444140.7212098,
+"564e25e08236": 1796444140.7212117,
+"43b747ea2361": 1796444140.7212124,
+"bed5fa705004": 1796444140.7212129
 },
 "pending": [],
 "ready": [
+{
+"id": "9115bef74459",
+"url": "https://www.arabnews.com/middle-east/board-of-peace-head-international-force-could-enter-gaza-in-a-month-3015275",
+"title": "Board of Peace head: International force could enter Gaza in a month",
+"summary": "DOHA: A long-awaited international stabilization force for Gaza should enter the war-shattered territory in the next 30 to 60 days, the head of the US-created Board of Peace overseeing the ceasefire told The Associated Press on Friday. In an interview, Nickolay Mladenov also said the training of a vetted Palestinian police force is expected to begin in Egypt “very soon.” Both steps would pave the way for the phased entry of a committee of Palestinian technocrats to take over Gaza’s day-to-day go",
+"ts": 1796443895.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796444140.7212026,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "ورود نیروهای بین‌المللی به نوار غزه طی یک تا دو ماه آینده",
+"paras": [
+"رئیس «هیئت صلح» تحت نظارت آمریکا اعلام کرد که نیروهای بین‌المللی تثبیت ثبات احتمالاً ظرف ۳۰ تا ۶۰ روز آینده وارد نوار غزه خواهند شد. نیکولای ملادینف همچنین از آغاز قریب‌الوقوع آموزش یک نیروی پلیس فلسطینی بررسی‌شده در مصر خبر داد.",
+"این اقدامات قرار است زمینه را برای ورود تدریجی کمیته‌ای از تکنوکرات‌های فلسطینی جهت به دست گرفتن امور روزمره و مدیریت نوار غزه هموار کند."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "326f2f4006f2",
 "url": "https://www.haaretz.com/us-news/2026-12-05/ty-article/iran-linked-hackers-steal-u-s-inmate-data-send-bomb-threats-to-jails/000001a2-43c2-dd1f-a9a3-cfe732b60000",
@@ -3658,12 +3680,12 @@
 ],
 "usage": {
 "day": "2026-12-04",
-"gemini-3.1-flash-lite": 60,
+"gemini-3.1-flash-lite": 61,
 "gemini-3.6-flash": 22,
 "gemini-3.5-flash-lite": 6,
 "gemini-3.5-flash": 1,
 "gemini-3.8-flash": 1,
-"gemini-3.7-flash": 2
+"gemini-3.7-flash": 3
 },
 "exhausted": {
 "gemini-3.6-flash": true,
