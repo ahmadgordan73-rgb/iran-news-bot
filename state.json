@@ -1,11 +1,5 @@
 {
 "seen": {
-"77077888ce63": 1796194845.5979233,
-"7e155d131956": 1796194845.5979245,
-"6bb7e5bc350c": 1796194845.5979252,
-"056a21776822": 1796194845.5979257,
-"62a96a310e53": 1796194845.5979261,
-"94fc070a052b": 1796194845.5979269,
 "013ddce7d8f3": 1796195741.6296465,
 "eab6de0484e0": 1796195742.4356513,
 "73316eb024d9": 1796195742.4356523,
@@ -3509,12 +3503,15 @@
 "48ff4e876c3c": 1796453142.4139717,
 "c60a26b9e906": 1796453142.4139721,
 "1553f41acea7": 1796453142.4139724,
-"015b76a64ee3": 1796453142.4139729
+"015b76a64ee3": 1796453142.4139729,
+"31e843a620f4": 1796454046.6287682,
+"1356851a02e9": 1796454052.373938,
+"5fa834e2307f": 1796454052.3739395,
+"8133cf8684b0": 1796454052.3739405
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"International force could enter Gaza in a month, Board of Peace head tells the AP",
 "Cruise Missile Startup Covenant Raises $500 Million To Scale Production",
 "AI-powered cyberattacks: China-linked hackers suspected of breaching CIA, FBI and other US agencies",
 "Trump joins TSMC groundbreaking for Arizona chip campus",
@@ -3573,16 +3570,17 @@
 "Israeli army shells Quneitra outskirts, targets Raqqad Valley in Syria",
 "Trump names UN envoy Mike Waltz as next White House press secretary",
 "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
-"US Army prepares to execute Fort Hood shooter Nidal Hasan"
+"US Army prepares to execute Fort Hood shooter Nidal Hasan",
+"Settlers invaded a Palestinian family's home. Then they casually opened fire"
 ],
 "usage": {
 "day": "2026-12-04",
-"gemini-3.1-flash-lite": 71,
+"gemini-3.1-flash-lite": 72,
 "gemini-3.6-flash": 22,
 "gemini-3.5-flash-lite": 6,
 "gemini-3.5-flash": 1,
 "gemini-3.8-flash": 1,
-"gemini-3.7-flash": 9
+"gemini-3.7-flash": 10
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3608,16 +3606,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "5931dc708398",
-"source": "Arab News",
-"fa_title": "احتمال ورود نیروهای بین‌المللی به غزه ظرف یک تا دو ماه آینده",
-"paras": [
-"رئیس هیئت صلح تشکیل‌شده توسط آمریکا در مصاحبه با آسوشیتدپرس اعلام کرد نیروهای بین‌المللی تثبیت استقرار در غزه احتمالاً طی ۳۰ تا ۶۰ روز آینده وارد این منطقه خواهند شد.",
-"نیکولای ملادینوف همچنین افزود آموزش نیروهای پلیس تأییدشده فلسطینی به‌زودی در مصر آغاز می‌شود تا زمینه برای ورود تدریجی کمیته تکنوکرات‌های فلسطینی برای اداره امور روزمره غزه فراهم شود."
-],
-"fingerprint": "13c27b6657508a98df6c436fcd54025ea2dae11ba252d71edc32d3fc0e45c8cc"
-},
 {
 "id": "eec784e36f60",
 "source": "Defense Daily",
@@ -4237,6 +4225,16 @@
 "بر اساس گزارش‌ها، حکم اعدام او با تیرباران اجرا خواهد شد؛ روشی که آخرین بار در سال ۱۹۴۵ توسط ارتش آمریکا استفاده شده بود."
 ],
 "fingerprint": "31dacec7eb57995f2ea89179e9894231e0e73d29f7a42fb308e73cb879be1cd6"
+},
+{
+"id": "1356851a02e9",
+"source": "Haaretz",
+"fa_title": "حمله مسلحانه شهرک‌نشینان صهیونیست به خانه یک خانواده فلسطینی در کرانه باختری",
+"paras": [
+"سه شهرک‌نشین مسلح صهیونیست در روز روشن و بدون نقاب به محوطه مسکونی یک خانواده فلسطینی در روستای التوانی واقع در منطقه مسافر یطا در جنوب کرانه باختری یورش بردند.",
+"در حالی که همسایگان فلسطینی قصد داشتند با پلیس تماس بگیرند، دو تن از این شهرک‌نشینان با خونسردی به سمت اهالی تیراندازی کردند که در جریان این تیراندازی تلفن همراه یکی از ساکنان فلسطینی مورد اصابت گلوله قرار گرفت."
+],
+"fingerprint": "bac0280e2a5663fcf188bd8e6c62b5a588a319295150459d3b9c8ed41cae92cb"
 }
 ],
 "uncertain": [
@@ -4543,9 +4541,7 @@
 }
 ],
 "sent_times": [
-1796452269.222597,
-1796453164.1675076,
-1796453166.5367522
+1796454092.362076
 ],
 "selection_fallbacks": 0
 }
