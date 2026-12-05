@@ -1,10 +1,5 @@
 {
 "seen": {
-"5251c74a9e77": 1796255149.700973,
-"e32094fe69a3": 1796255149.7009737,
-"35b9b7b1591c": 1796255149.700974,
-"a46c52533df1": 1796255149.7009761,
-"64925cd0a329": 1796255149.7009768,
 "28b848eae3c4": 1796256044.1405048,
 "dc873a242250": 1796256044.1405072,
 "85fce92ddad9": 1796256044.140563,
@@ -3132,63 +3127,14 @@
 "9d97d5f04c7a": 1796512560.8145761,
 "3f0b20fa5d29": 1796512560.814577,
 "721f437c25e7": 1796513446.784272,
-"efd687219b90": 1796513446.7842734
+"efd687219b90": 1796513446.7842734,
+"e7b98900691f": 1796514339.9688842,
+"c3fc1796b603": 1796514339.968886,
+"fd9c551c4aee": 1796514339.9688866
 },
-"pending": [
-{
-"id": "5a0a349aba79",
-"url": "https://www.arabnews.com/world/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack-that-killed-8-hostages-3015389",
-"title": "Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
-"summary": "Eight hostages, including an Australian and two South Africans, were killed in a militant attack on a mining camp in Balochistan, Pakistan. All seven attackers and a Pakistani soldier were killed during the rescue operation, which limited the hostage count to around 30. The Balochistan Liberation Front claimed responsibility for the violence, which aims to undermine investment and economic development in the region.",
-"ts": 1796511787.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796512560.814569,
-"rank": 0,
-"priority": "normal"
-}
-],
-"ready": [
-{
-"id": "49c3699b7f9c",
-"url": "https://www.arabnews.com/world/how-the-us-military-carried-out-its-first-firing-squad-execution-since-wwii-3015386",
-"title": "How the US military carried out its first firing squad execution since WWII",
-"summary": "The US military executed Nidal Hasan via firing squad, marking the first such execution since WWII. Hasan was sentenced to death for a 2009 mass shooting at Fort Hood, Texas.",
-"ts": 1796510582.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796510738.7692213,
-"rank": 2,
-"priority": "normal",
-"update_of": "e418f05884b5",
-"previous_post": {
-"id": "e418f05884b5",
-"fa_title": "آماده‌سازی ارتش آمریکا برای اعدام عامل حمله تروریستی فورت هود",
-"paras": [
-"نضال حسن، عامل حمله تروریستی سال ۲۰۰۹ در پایگاه نظامی فورت هود، قرار است توسط جوخه تیرباران متشکل از نیروهای داوطلب ارتش آمریکا اعدام شود.",
-"این مراسم اعدام در یک محوطه کوچک فضای باز که ارتش ایالات متحده مخصوص این امر آماده کرده است برگزار خواهد شد.",
-"طبق گزارش‌های منتشر شده، انتظار می‌رود تا ۹۰ نفر از بازماندگان و قربانیان این حادثه به همراه دو نماینده رسانه‌ای در محل اعدام حضور داشته باشند."
-]
-},
-"limited_access": true,
-"fa_title": "اجرای حکم اعدام عامل حمله فورت هود توسط جوخه تیرباران ارتش آمریکا",
-"paras": [
-"ارتش ایالات متحده حکم اعدام نضال حسن، عامل تیراندازی مرگبار سال ۲۰۰۹ در پایگاه فورت هود تگزاس را توسط جوخه تیرباران به اجرا درآورد.",
-"این اقدام نخستین اعدام به روش جوخه تیرباران توسط ارتش آمریکا از زمان جنگ جهانی دوم تاکنون محسوب می‌شود."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"pending": [],
+"ready": [],
 "posted_titles": [
-"Araghchi begins Doha address, says 'perhaps the hand of God' downed US F-16",
-"Jerusalem Daily: 22,000 tents flooded in Gaza",
 "Hezbollah chief announces 'move to defend our existence' amid Beirut protests",
 "Trump names UN ambassador Mike Waltz as White House Press Secretary",
 "Rare footage shows Ukraine using U.S.-made Dominator drones",
@@ -3246,16 +3192,20 @@
 "China’s ‘brazen’ weapon test lifts veil on space warfare, US admiral says",
 "Bennett left alone as six rebel lawmakers join Eisenkot’s Yashar faction",
 "Right-wing protesters clash with ultra-Orthodox youth outside home of top UTJ rabbi",
-"Israeli army gunfire injures five Palestinians, including children in central Gaza"
+"Israeli army gunfire injures five Palestinians, including children in central Gaza",
+"Pakistan says all attackers are dead following a mining camp attack that killed 8 hostages",
+"How the US military carried out its first firing squad execution since WWII"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 62,
+"gemini-3.1-flash-lite": 63,
 "gemini-3.6-flash": 14,
-"gemini-3.8-flash": 8,
+"gemini-3.8-flash": 9,
 "gemini-3.5-flash": 10
 },
-"exhausted": {},
+"exhausted": {
+"gemini-3.6-flash": true
+},
 "models": {
 "day": "2026-12-05",
 "flash": [
@@ -3273,31 +3223,9 @@
 "last_alert": 1796401100.3860664,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.6-flash"
+"flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "45b18d962974",
-"source": "Middle East Eye",
-"fa_title": "عراقچی: شاید «دست خدا» در سقوط جنگنده اف۱۶ آمریکا دخیل بوده است",
-"paras": [
-"عباس عراقچی، وزیر امور خارجه ایران، سخنرانی خود در مجمع دوحه قطر را با اشاره به سقوط روز جمعه یک فروند جنگنده اف۱۶ آمریکا بر فراز تنگه هرمز آغاز کرد و گفت: «شاید دست خدا در این حادثه در کار بوده است.»",
-"بر برعکس ادعاهای قبلی، گزارش‌ها درباره علت این سقوط متناقض است؛ قرارگاه خاتم‌الانبیاء ایران اعلام کرده جنگنده آمریکایی توسط یک اف۱۶ دیگر ایالات متحده هدف قرار گرفته، در حالی که خبرگزاری مهر آن را به پدافند ایران نسبت داده است.",
-"از سوی دیگر، دونالد ترامپ، رئیس‌جمهور آمریکا، اظهار داشت که این هواپیما «ممکن است مورد اصابت قرار گرفته باشد یا اینکه دچار نقص فنی شده باشد». طبق اعلام مقامات آمریکایی، خلبان این جنگنده بدون آسیب‌دیدگی نجات یافته است."
-],
-"fingerprint": "e965865824ac38e011a353e5e012815d01ac0c622cf265cfdd339fb2044578e0"
-},
-{
-"id": "05d8dc7d0b42",
-"source": "Al Jazeera",
-"fa_title": "روزنامه اورشلیم دیلی: ۲۲ هزار چادر آوارگان در غزه دچار آب‌گرفتگی شد",
-"paras": [
-"طوفان و بارندگی‌های شدید زمستانی در نوار غزه موجب غیرقابل سکونت شدن هزاران چادر شده و ۲۲ هزار چادر آوارگان به زیر آب رفته است. این شرایط بیش از یک میلیون فلسطینی را در معرض خطر غرق‌شدگی و آوارگی مجدد قرار داده است.",
-"در همین حال، سازمان ملل متحد بار دیگر از اسرائیل خواست تا محدودیت‌های اعمال‌شده بر ورود کمک‌های بشردوستانه و اقلام ضروری به غزه را فوراً لغو کند تا از وقوع فاجعه انسانی بیشتر جلوگیری شود.",
-"گزارش‌های میدانی نشان می‌دهد که افت شدید دما و نداشتن سرپناه مناسب، زندگی آوارگان غزه را در بحران عمیق‌تری فرو برده است."
-],
-"fingerprint": "f34e256c1247bb62c72c142a57cb52e9a4bb9e95bd38a9489fd16693282f19e1"
-},
 {
 "id": "3d2dd632c6fc",
 "source": "Haaretz",
@@ -3913,6 +3841,26 @@
 "این منابع همچنین تأیید کردند که با وجود آغاز آتش‌بس از ۱۱ اکتبر ۲۰۲۵، تاکنون دست‌کم هزار و ۷۳۹ فلسطینی در اثر حملات به شهادت رسیده و بیش از ۶ هزار و ۲۸۲ تن دیگر مجروح شده‌اند."
 ],
 "fingerprint": "e8a5bc836f946358f69d5fc4a02911f24092051b4e245dd082ace40795115eda"
+},
+{
+"id": "5a0a349aba79",
+"source": "Arab News",
+"fa_title": "کشته شدن مهاجمان و گروگان‌ها در حمله شبه‌نظامیان به یک معدن در پاکستان",
+"paras": [
+"مقامات پاکستان اعلام کردند در پی حمله شبه‌نظامیان به یک کمپ معدنی در ایالت بلوچستان، هشت گروگان از جمله یک شهروند استرالیایی و دو تبعه آفریقای جنوبی جان باختند. در جریان عملیات امداد و نجات نیروهای امنیتی، هر هفت مهاجم مسلح و یک نظامی پاکستانی نیز کشته شدند.",
+"این عملیات مانع از به گروگان رفتن حدود ۳۰ نفر دیگر شد. گروه موسوم به «جبهه آزادی‌بخش بلوچستان» مسئولیت این حمله مرگبار را بر عهده گرفته است؛ اقدامی که با هدف ضربه زدن به سرمایه‌گذاری‌ها و توسعه اقتصادی در این منطقه ارزیابی می‌شود."
+],
+"fingerprint": "21059cd67ffe8a1172cabcc1d4bac948723f2ad7995b7b3b59c860be7655d2f5"
+},
+{
+"id": "49c3699b7f9c",
+"source": "Arab News",
+"fa_title": "اجرای حکم اعدام عامل حمله فورت هود توسط جوخه تیرباران ارتش آمریکا",
+"paras": [
+"ارتش ایالات متحده حکم اعدام نضال حسن، عامل تیراندازی مرگبار سال ۲۰۰۹ در پایگاه فورت هود تگزاس را توسط جوخه تیرباران به اجرا درآورد.",
+"این اقدام نخستین اعدام به روش جوخه تیرباران توسط ارتش آمریکا از زمان جنگ جهانی دوم تاکنون محسوب می‌شود."
+],
+"fingerprint": "b63301bc2fb7c5d174705b6ca908833ae67d6ab2efa091b5b5bb4124ad37f90a"
 }
 ],
 "uncertain": [
@@ -4219,9 +4167,8 @@
 }
 ],
 "sent_times": [
-1796512561.2835464,
-1796513447.2557497,
-1796513449.657405
+1796514454.2956452,
+1796514456.624406
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
