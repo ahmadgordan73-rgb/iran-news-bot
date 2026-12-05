@@ -1,19 +1,5 @@
 {
 "seen": {
-"8b87e3d39753": 1796247042.6077132,
-"959196349ad2": 1796247042.607872,
-"edfbda5a53c0": 1796247042.6079993,
-"ddb7443808bb": 1796247042.6080205,
-"7b2d7fe7e631": 1796247042.6080914,
-"c78589f33c92": 1796247049.5986035,
-"83017fdc08f8": 1796247049.598605,
-"ab6adc0c31a1": 1796247049.5986052,
-"32e256da6ae9": 1796247049.5986056,
-"9bc87212687c": 1796247049.5986063,
-"0730d7fc7fe3": 1796247049.5986066,
-"b97764a50b64": 1796247049.5986068,
-"4a6c7fa0c543": 1796247049.598607,
-"0b4a28960a18": 1796247049.5986078,
 "f09dfc02c30d": 1796247942.7042997,
 "49940477563a": 1796247942.704315,
 "37b65bbccfcd": 1796247951.4577417,
@@ -3166,12 +3152,44 @@
 "9a5454e2d20b": 1796505332.753075,
 "0a4bc249051a": 1796505335.3455803,
 "be68e15e0821": 1796505335.3455813,
-"af71aa7ec494": 1796505335.3455822
+"af71aa7ec494": 1796505335.3455822,
+"750189664e3d": 1796506241.6511464,
+"45a0f57c2bdf": 1796506241.6512206,
+"209ae35b960a": 1796506245.2881076,
+"79eb6d77fb49": 1796506245.2881083,
+"02503680443c": 1796506245.2881086,
+"c802e2482140": 1796506245.288109,
+"477251e862e5": 1796506245.2881093,
+"021be6dd8d51": 1796506245.28811
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "79eb6d77fb49",
+"url": "https://breakingdefense.com/2026/12/laser-focused-caudle-urges-pentagon-wide-directed-energy-strategy/",
+"title": "Laser focused: Caudle urges Pentagon-wide directed energy strategy",
+"summary": "Caudle has long advocated for integrating laser weapons on ships more quickly.",
+"ts": 1796505491,
+"date_verified": true,
+"img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/02/Caudle-scaled-e1770755870823.jpg",
+"source": "Breaking Defense",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796506245.288106,
+"rank": 2,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "فرمانده عملیات نیروی دریایی آمریکا خواستار تدوین راهبرد جامع تسلیحات لیزری شد",
+"paras": [
+"دریادار داریل کادل، فرمانده عملیات نیروی دریایی آمریکا، در همایش دفاع ملی ریگان تأکید کرد که پنتاگون باید یک راهبرد واحد و منسجم را برای ادغام سلاح‌های انرژی هدایت‌پذیر (لیزری) در تمامی شاخه‌های نیروهای مسلح این کشور به کار گیرد.",
+"کادل اعلام کرد که این فناوری مستقیماً به سامانه‌های پدافند ضدپهپاد و پروژه گنبد زرین مرتبط است. او با اشاره به سرمایه‌گذاری‌های ارتش در این بخش، تأکید کرد زمان تغییر نگرش از آزمایشگاهی به قابلیت‌های عملیاتی فرا رسیده و سلاح‌های لیزری باید به سرعت وارد ناوگان شوند.",
+"در حال حاضر سامانه‌هایی نظیر هلیوس (HELIOS) روی ناوشکن پربل و اودین (ODIN) روی ناوشکن‌های دیویی و استاکدیل مستقر هستند. ارتش آمریکا نیز اخیراً قراردادی ۴۶۴.۸ میلیون دلاری را با شرکت ایروورومنت برای تولید تسلیحات لیزری پرانرژی امضا کرده است."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"Houthis strike Saudi Red Sea port as attacks on kingdom’s infrastructure escalate",
 "Qatar Energy minister wishes he could erase 2026 from his memory as \"billions and billions\" lost",
 "Saudi Arabia to attend military industry shows in China, South Korea",
 "Spanish firm develops laser-guided micro-missile for drones",
@@ -3230,13 +3248,14 @@
 "New Details On China’s Orbital Missile Interceptor Test From America’s Top General In The Pacific",
 "IDF says weapons found on bodies of six gunmen killed in southern Syria",
 "Trump reacts to execution of ‘vicious murderer’ Nidal Hasan for Fort Hood massacre: ‘Act of Justice’",
-"Border Patrol Chief gives blunt response to Native American tribe fighting Trump’s wall in court"
+"Border Patrol Chief gives blunt response to Native American tribe fighting Trump’s wall in court",
+"Israeli forces kill teenager in Beit Fajar in West Bank"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 53,
+"gemini-3.1-flash-lite": 54,
 "gemini-3.6-flash": 11,
-"gemini-3.8-flash": 6,
+"gemini-3.8-flash": 7,
 "gemini-3.5-flash": 10
 },
 "exhausted": {},
@@ -3260,17 +3279,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "883426711997",
-"source": "Middle East Eye",
-"fa_title": "حمله موشکی انصارالله یمن به اسکله دريايی بندر فرسان عربستان",
-"paras": [
-"نیروهای انصارالله یمن روز شنبه با یک فروند موشک بالستیک، اسکله دریایی بندر فرسان در بزرگ‌ترین جزیره عربستان در البحر الاحمر را هدف قرار دادند. ائتلاف تحت رهبری عربستان اعلام کرد این حمله خسارات محدودی بر جای گذاشته و تلفات جانی نداشته است.",
-"ترکی المالکی، سخنگوی ائتلاف، تأکید کرد که حمله به جزیره فرسان بدون پاسخ نخواهد ماند. این اقدام در پی افزایش حملات متقابل دو طرف به تاسیسات زیربنایی، بنادر و مراکز انرژی در هفته‌های اخیر صورت گرفته است.",
-"در همین حال، ائتلاف مدعی شد که پدافند هوایی عربستان روز شنبه یک موشک بالستیک و یک پهپاد دیگر را که به سمت ریاض شلیک شده بودند، رهگیری و منهدم کرده است."
-],
-"fingerprint": "6f9d43c94cba7a82ba03f32cdd7bc8de59fea38c075855bf96c1b20474b821f0"
-},
 {
 "id": "74ab3f313e33",
 "source": "Euronews",
@@ -3894,6 +3902,17 @@
 "مقامات گشت مرزی اعلام کرده‌اند که با وجود لغو این نشست، همچنان آماده گفتگو با رهبران قبیله در مورد مکان‌یابی دقیق دیوار هستند، اما اقدامات ساخت‌وساز مرزی به هیچ وجه متوقف نخواهد شد."
 ],
 "fingerprint": "37ae31e69bb5553d0818b937d1cedeb677dda30751f3df8ba261f54d0e259ca1"
+},
+{
+"id": "209ae35b960a",
+"source": "Middle East Eye",
+"fa_title": "شهادت نوجوان ۱۸ ساله فلسطینی به ضرب گلوله نظامیان صهیونیست در کرانه باختری",
+"paras": [
+"نیروهای ارتش رژیم صهیونیستی طی یورشی به شهرک بیت فجار در جنوب بیت‌لحم واقع در کرانه باختری اشغالی، یک نوجوان ۱۸ ساله به نام احمد ابو سال را به ضرب گلوله مستقیم به شهادت رساندند.",
+"تصاویر دوربین‌های مداربسته نشان می‌دهد که نظامیان صهیونیست این نوجوان را در حالی هدف قرار دادند که به تنهایی در ورودی یک فروشگاه در خیابانی خلوت ایستاده بود و هیچ‌گونه خطری ایجاد نمی‌کرد.",
+"این جوان که از ساکنان اردوگاه پناهندگان العروب بود، از ناحیه سینه هدف اصابت گلوله قرار گرفت. تلاش تیم‌های درمانی برای احیای وی بی‌نتیجه ماند و پس از انتقال به بیمارستان دولتی بیت جالا، شهادت او اعلام شد."
+],
+"fingerprint": "2a4f44a8410695ebdb9026dfa0f13d8fac5cac6e37282ec092351a04bff13194"
 }
 ],
 "uncertain": [
@@ -4201,7 +4220,8 @@
 ],
 "sent_times": [
 1796505581.0569727,
-1796505583.4212415
+1796505583.4212415,
+1796506290.5673263
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
