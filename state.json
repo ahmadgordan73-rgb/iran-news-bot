@@ -1,14 +1,5 @@
 {
 "seen": {
-"6b0f82fd3c38": 1796193942.5770593,
-"bd597658e82d": 1796193942.5773966,
-"62405ae7d333": 1796193943.4122412,
-"31e843a620f4": 1796193943.4122422,
-"4de76238a93d": 1796193943.412243,
-"9c6158bafcbf": 1796193943.4122434,
-"3a7743b1ff6f": 1796193943.4122443,
-"a9decf535ad9": 1796193943.4122448,
-"260c6fb6a562": 1796193943.4122453,
 "77077888ce63": 1796194845.5979233,
 "7e155d131956": 1796194845.5979245,
 "6bb7e5bc350c": 1796194845.5979252,
@@ -3510,36 +3501,19 @@
 "532eb9a1601f": 1796452244.8474169,
 "7eb4d0b49414": 1796452244.8474174,
 "ffd2289f66cb": 1796452244.8474178,
-"706f0e6dabca": 1796452244.8474183
+"706f0e6dabca": 1796452244.8474183,
+"78e795978366": 1796453132.7091172,
+"3336ea880201": 1796453142.4139686,
+"ca70399010a1": 1796453142.4139702,
+"33dac5edbf31": 1796453142.4139707,
+"48ff4e876c3c": 1796453142.4139717,
+"c60a26b9e906": 1796453142.4139721,
+"1553f41acea7": 1796453142.4139724,
+"015b76a64ee3": 1796453142.4139729
 },
 "pending": [],
-"ready": [
-{
-"id": "706f0e6dabca",
-"url": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153",
-"title": "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
-"summary": "Donald Trump has said that Cuba will soon be \"free\", as a plane flew over Havana dropping leaflets calling for \"independence of the Cuban people\".",
-"ts": 1796445300,
-"date_verified": true,
-"img": "https://e3.365dm.com/26/12/1920x1080/skynews-havana-cuba_7424699.jpg?20261205052553",
-"source": "Sky News",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796452244.847413,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "ادعای ترامپ درباره آزادی کوبا هم‌زمان با پخش اعلامیه بر فراز هاوانا",
-"paras": [
-"دونالد ترامپ ادعا کرد که کوبا به زودی آزاد خواهد شد. هم‌زمان یک هواپیما بر فراز هاوانا، پایتخت کوبا، به پرواز درآمد و اعلامیه‌هایی در حمایت از استقلال مردم این کشور پخش کرد."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Supreme Court Won’t Halt Firing Squad Execution of Nidal Hasan, Who Killed 13 People at Fort Hood",
-"Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza",
 "International force could enter Gaza in a month, Board of Peace head tells the AP",
 "Cruise Missile Startup Covenant Raises $500 Million To Scale Production",
 "AI-powered cyberattacks: China-linked hackers suspected of breaching CIA, FBI and other US agencies",
@@ -3597,16 +3571,18 @@
 "Militants seize 30 hostages including Australians in Pakistan mine attack",
 "“ليوناردو” تكشف عن طائرة “إم-346” الجديدة لفريق الاستعراضات الجوية الإيطالي",
 "Israeli army shells Quneitra outskirts, targets Raqqad Valley in Syria",
-"Trump names UN envoy Mike Waltz as next White House press secretary"
+"Trump names UN envoy Mike Waltz as next White House press secretary",
+"Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
+"US Army prepares to execute Fort Hood shooter Nidal Hasan"
 ],
 "usage": {
 "day": "2026-12-04",
-"gemini-3.1-flash-lite": 70,
+"gemini-3.1-flash-lite": 71,
 "gemini-3.6-flash": 22,
 "gemini-3.5-flash-lite": 6,
 "gemini-3.5-flash": 1,
 "gemini-3.8-flash": 1,
-"gemini-3.7-flash": 8
+"gemini-3.7-flash": 9
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3632,28 +3608,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "4d1b1f96a99a",
-"source": "Military.com",
-"fa_title": "رد آخرین درخواست نضال حسن در دیوان عالی و جزئیات نحوه اعدام او",
-"paras": [
-"دیوان عالی آمریکا کمتر از ۲۴ ساعت پیش از زمان تعیین‌شده برای اعدام نضال حسن، روان‌پزشک سابق ارتش و عامل کشته شدن ۱۳ نفر در فورت هود، درخواست وقوف حکم وی را بدون ثبت نظر مخالف رد کرد. وکلا و نهادهای حقوقی تلاش داشتند مانع اجرای حکم شوند، اما دادگاه تجدیدنظر و دیوان عالی با توجه به ابعاد جنایت، ادعای اعمال نفوذ غیرقانونی ترامپ و پیت هگست را رد کردند.",
-"دونالد ترامپ هنگام خروج از کاخ سفید با تأکید بر پلید بودن اقدام نضال حسن اعلام کرد نمایندگانی از سوی دولت در مراسم اعدام حضور خواهند داشت. پیش‌تر پیت هگست، وزیر دفاع، قصد پخش زنده این اعدام را داشت که پس از اعتراضات فراوان، ترامپ این برنامه را لغو کرد.",
-"حکم اعدام نضال حسن قرار است ساعت ۱۳ به وقت محلی روز شنبه در پایگاه فورت هود تگزاس از طریق جوخه تیرباران اجرا شود. ارتش آمریکا جزئیات کمی درباره نحوه اجرای این حکم منتشر کرده و هنوز مشخص نیست محل دقیق تیرباران، تعداد تیراندازان و نحوه انتخاب آنان به چه صورت خواهد بود."
-],
-"fingerprint": "87be08667538e8ff5a4965dd956887f02612fb389f3896416f0acdc9183efeb5"
-},
-{
-"id": "051c08647ee1",
-"source": "Al-Monitor",
-"fa_title": "رایزنی امیر قطر و ترامپ درباره دیپلماسی منطقه‌ای، امنیت دریانوردی و غزه",
-"paras": [
-"شیخ تمیم بن حمد آل ثانی، امیر قطر، در گفت‌وگوی تلفنی با دونالد ترامپ، رئیس‌جمهور آمریکا، درباره تلاش‌های دیپلماتیک برای کاهش تنش‌های منطقه‌ای، تضمین آزادی دریانوردی و تقویت امنیت و ثبات در منطقه گفتگو کرد.",
-"قطر نقش میانجی کلیدی را در تلاش‌ها برای حل مناقشه میان ایالات متحده و ایران ایفا کرده و از روابط خود با هر دو طرف و همکاری با شرکای منطقه‌ای برای تسهیل مسیر دیپلماسی بهره گرفته است.",
-"دو طرف همچنین در این گفتگو آخرین تحولات غزه، تلاش‌ها برای حمایت از غیرنظامیان و اطمینان از ارسال کمک‌های بشردوستانه را بررسی کردند و امیر قطر بر حمایت کشورش از گفت‌وگو و حل‌وفصل مسالمت‌آمیز مناقشات تأکید کرد."
-],
-"fingerprint": "a67d8b87dbd5d2db061c27b2e80e1ae62ab09592a40af7fc8fa4ae4de9b696af"
-},
 {
 "id": "5931dc708398",
 "source": "Arab News",
@@ -4264,6 +4218,25 @@
 "والتز پیش‌تر سمت مشاور امنیت ملی را پس از افزودن یک خبرنگار به یک گفت‌وگوی حساس در پیام‌رسان سیگنال از دست داده بود."
 ],
 "fingerprint": "fb6eb2296919f73e428c3643814df3685f5bc79046d9eddfa8d844bf13afe97b"
+},
+{
+"id": "706f0e6dabca",
+"source": "Sky News",
+"fa_title": "ادعای ترامپ درباره آزادی کوبا هم‌زمان با پخش اعلامیه بر فراز هاوانا",
+"paras": [
+"دونالد ترامپ ادعا کرد که کوبا به زودی آزاد خواهد شد. هم‌زمان یک هواپیما بر فراز هاوانا، پایتخت کوبا، به پرواز درآمد و اعلامیه‌هایی در حمایت از استقلال مردم این کشور پخش کرد."
+],
+"fingerprint": "d6a52dbc919ad5a9e56f0103ce84fb9c3f04e6347e19214e5e37a074ec2f1942"
+},
+{
+"id": "1553f41acea7",
+"source": "Arab News",
+"fa_title": "ارتش آمریکا آماده اعدام عامل تیراندازی پایگاه فورت هود می‌شود",
+"paras": [
+"ارتش ایالات متحده در حال آماده‌سازی برای اجرای حکم اعدام نضال حسن، روان‌پزشک سابق ارتش است که در سال ۲۰۰۹ با تیراندازی در پایگاه نظامی فورت هود، ۱۳ نفر را به قتل رساند.",
+"بر اساس گزارش‌ها، حکم اعدام او با تیرباران اجرا خواهد شد؛ روشی که آخرین بار در سال ۱۹۴۵ توسط ارتش آمریکا استفاده شده بود."
+],
+"fingerprint": "31dacec7eb57995f2ea89179e9894231e0e73d29f7a42fb308e73cb879be1cd6"
 }
 ],
 "uncertain": [
@@ -4570,9 +4543,9 @@
 }
 ],
 "sent_times": [
-1796451381.365227,
-1796451383.794668,
-1796452269.222597
+1796452269.222597,
+1796453164.1675076,
+1796453166.5367522
 ],
 "selection_fallbacks": 0
 }
