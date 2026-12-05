@@ -1,23 +1,5 @@
 {
 "seen": {
-"055a27f6fefc": 1796232644.723191,
-"b8cdddee6f9d": 1796232645.9676917,
-"f658d2073fcd": 1796232645.9676926,
-"cc8e7e0fa6e5": 1796232645.967693,
-"a956e8acbce6": 1796232645.9676936,
-"386e06cc7897": 1796232645.9676943,
-"8c116d3a39ea": 1796232645.9676955,
-"69c66577befd": 1796232645.9676957,
-"5e5c571d1af1": 1796232645.967696,
-"c2c77dcab127": 1796232645.9676967,
-"d593b5383bd6": 1796232645.967697,
-"595371c287d2": 1796232645.9676971,
-"593418c68601": 1796232645.9676976,
-"4a103b980079": 1796232645.9676979,
-"dc190d9b1db6": 1796232645.9676983,
-"88edd022fd50": 1796232645.967699,
-"16aa7a185ff5": 1796232645.9676993,
-"c6e57a6ef8e5": 1796232645.9676995,
 "59af207e6b43": 1796233542.3012583,
 "146fa5ff5a82": 1796233542.3012636,
 "a6c6942175d2": 1796233542.3012652,
@@ -3266,7 +3248,24 @@
 "942ae2fa9803": 1796490944.8697474,
 "e19b097ce120": 1796490944.8697479,
 "36c0008ae502": 1796490944.869748,
-"48b63b573ea1": 1796490944.869749
+"48b63b573ea1": 1796490944.869749,
+"8d756b50680c": 1796491843.6172168,
+"925573797a3c": 1796491843.6175497,
+"1a153f2bf037": 1796491851.4228382,
+"f2a225b0a81f": 1796491851.4228394,
+"53bfe00140a9": 1796491851.4228399,
+"ac29de523ce0": 1796491851.4228404,
+"c60be0d7446e": 1796491851.4228413,
+"15a40caedc12": 1796491851.4228418,
+"2cff6fcc662d": 1796491851.4228423,
+"fe37e00388c2": 1796491851.422843,
+"ff9c2a948963": 1796491851.4228432,
+"0ab2a9e32ddd": 1796491851.4228435,
+"bfa5a24d1f13": 1796491851.4228451,
+"a7d6beb7ac09": 1796491851.4228456,
+"087feec2b4ba": 1796491851.4228463,
+"48eb01f691ac": 1796491851.4228468,
+"6f198d564ae0": 1796491851.422847
 },
 "pending": [
 {
@@ -3654,33 +3653,64 @@
 "added": 1796487338.2329276,
 "rank": 5,
 "priority": "normal"
+},
+{
+"id": "ff9c2a948963",
+"url": "https://www.timesofisrael.com/houthis-threaten-to-hit-riyadh-towers-after-saudis-urge-evacuation-of-sanaa-fuel-depot/",
+"title": "Houthis threaten to hit Riyadh towers after Saudis urge evacuation of Sanaa fuel depot",
+"summary": "Saudi-led coalition announces 'decisive military response' to attacks by the Iran-backed rebels in Yemen, who respond by ordering evacuation of key sites in 'the capital of the Saudi enemy'",
+"ts": 1796490431.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796491851.4228277,
+"rank": 0,
+"priority": "normal",
+"update_of": "883426711997",
+"previous_post": {
+"id": "883426711997",
+"fa_title": "حمله موشکی انصارالله یمن به اسکله دريايی بندر فرسان عربستان",
+"paras": [
+"نیروهای انصارالله یمن روز شنبه با یک فروند موشک بالستیک، اسکله دریایی بندر فرسان در بزرگ‌ترین جزیره عربستان در البحر الاحمر را هدف قرار دادند. ائتلاف تحت رهبری عربستان اعلام کرد این حمله خسارات محدودی بر جای گذاشته و تلفات جانی نداشته است.",
+"ترکی المالکی، سخنگوی ائتلاف، تأکید کرد که حمله به جزیره فرسان بدون پاسخ نخواهد ماند. این اقدام در پی افزایش حملات متقابل دو طرف به تاسیسات زیربنایی، بنادر و مراکز انرژی در هفته‌های اخیر صورت گرفته است.",
+"در همین حال، ائتلاف مدعی شد که پدافند هوایی عربستان روز شنبه یک موشک بالستیک و یک پهپاد دیگر را که به سمت ریاض شلیک شده بودند، رهگیری و منهدم کرده است."
+]
+}
+},
+{
+"id": "087feec2b4ba",
+"url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+"title": "Trump renames California forest after John Wayne",
+"summary": "Trump's announcement that the San Bernardino National Forest will now be John Wayne National Forest comes after the actor's name was stripped from an airport.",
+"ts": 1796489978,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796491851.4228346,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "6f198d564ae0",
+"url": "https://www.france24.com/en/live-news/20261205-uk-spy-chief-urges-collective-action-over-ai-peril",
+"title": "UK spy chief urges collective action over AI 'peril'",
+"summary": "The head of Britain's MI6 intelligence service warned Saturday of the danger posed by AI, urging countries, businesses and individuals all to prepare for a new era of cyber disruption.",
+"ts": 1796473040,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/d143d59a-f0a5-11f1-a72a-7347ce762d59/w:1024/p:16x9/25e0152e6784427c8317ca8237695f24d8284512.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796491851.4228368,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "1837ec76c5c7",
-"url": "https://www.ynetnews.com/article/byk7fh11xmg",
-"title": "Eisenkot weighs announcing new government before mandate expires",
-"summary": "With his mandate set to expire at midnight Sunday, Gadi Eisenkot is weighing forming a coalition with ultra-Orthodox parties or establishing a temporary emergency government that would rely on the Joint List abstaining from the vote",
-"ts": 1796488445,
-"date_verified": true,
-"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/23/HydqtKn11Jme/HydqtKn11Jme_0_133_1280_721_0_large.jpg",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796489142.0565794,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "رایزنی‌های آیزنکوت برای اعلام تشکیل کابینه اضطراری در اسرائیل",
-"paras": [
-"گادی آیزنکوت، رئیس حزب یاشار، و تیم سیاسی او رایزنی‌های فشرده‌ای را برای بررسی امکان اعلام تشکیل کابینه جدید پیش از پایان مهلت قانونی خود آغاز کرده‌اند.",
-"آیزنکوت اعلام کرده در صورت عدم موفقیت در گسترش ائتلاف، یک کابینه موقت و اضطراری را به رای‌گیری خواهد گذاشت و در صورت عدم دستیابی به ثبات، مجدداً به آراء عمومی رجوع خواهد کرد.",
-"در همین حال، احزاب حریدی مانند یهدوت هتورا هنوز تصمیم نهایی خود را برای پیوستن به این ائتلاف یا درخواست اصلاحات بیشتر در قوانین معافیت‌های نظامی اعلام نکرده‌اند."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "e418f05884b5",
 "url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-to-be-executed-by-army-volunteers-with-up-to-90-survivors-victims-loved-ones-watching/",
@@ -3807,7 +3837,6 @@
 }
 ],
 "posted_titles": [
-"UN conference urges nuclear nations to ensure human control of weapons, warns of AI use",
 "Attack on Canadian-operated mining project in Pakistan kills five",
 "Tanker attacked near Hormuz, IRGC says captured US vessel",
 "'There's no way to prepare': The Americans who have witnessed firing squad executions",
@@ -3866,11 +3895,12 @@
 "Hezbollah vows to protest government decisions ‘indefinitely’",
 "Russian drone deliberately targets people by Christmas tree",
 "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
-"Iran ready for diplomacy if US agrees to Tehran's demands, Araghchi says"
+"Iran ready for diplomacy if US agrees to Tehran's demands, Araghchi says",
+"Eisenkot weighs announcing new government before mandate expires"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 38,
+"gemini-3.1-flash-lite": 39,
 "gemini-3.6-flash": 11,
 "gemini-3.8-flash": 5,
 "gemini-3.5-flash": 4
@@ -3896,16 +3926,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "671b7e404c7c",
-"source": "Times of Israel",
-"fa_title": "هشدار کنفرانس سازمان ملل درباره به‌کارگیری هوش مصنوعی در تسلیحات هسته‌ای",
-"paras": [
-"کنفرانس سازمان ملل متحد با هشدار درباره خطرات استفاده از هوش مصنوعی، از کشورهای دارنده سلاح هسته‌ای خواست تا کنترل انسانی بر این تسلیحات را حفظ کنند.",
-"این نشست که خواستار برچیده شدن تمامی تسلیحات اتمی در جهان است، توسط ۹ کشور دارنده یا دارای پتانسیل تسلیحات هسته‌ای از جمله اسرائیل تحریم شد."
-],
-"fingerprint": "4f2fa23bdec0154ee3e52f76e6b0f7c8e7bf682f69d33a59b1448a2d817042c8"
-},
 {
 "id": "0670e877bdab",
 "source": "Euronews",
@@ -4527,6 +4547,17 @@
 "وزیر امور خارجه ایران تصریح کرد که تهران برای هر دو سناریوی دیپلماسی یا درگیری جدید آمادگی کامل دارد."
 ],
 "fingerprint": "ed263dcbb847ad13ca5f07cc6e5216f967569e564f69684d86730adf510c2d4e"
+},
+{
+"id": "1837ec76c5c7",
+"source": "ynet",
+"fa_title": "رایزنی‌های آیزنکوت برای اعلام تشکیل کابینه اضطراری در اسرائیل",
+"paras": [
+"گادی آیزنکوت، رئیس حزب یاشار، و تیم سیاسی او رایزنی‌های فشرده‌ای را برای بررسی امکان اعلام تشکیل کابینه جدید پیش از پایان مهلت قانونی خود آغاز کرده‌اند.",
+"آیزنکوت اعلام کرده در صورت عدم موفقیت در گسترش ائتلاف، یک کابینه موقت و اضطراری را به رای‌گیری خواهد گذاشت و در صورت عدم دستیابی به ثبات، مجدداً به آراء عمومی رجوع خواهد کرد.",
+"در همین حال، احزاب حریدی مانند یهدوت هتورا هنوز تصمیم نهایی خود را برای پیوستن به این ائتلاف یا درخواست اصلاحات بیشتر در قوانین معافیت‌های نظامی اعلام نکرده‌اند."
+],
+"fingerprint": "b2ae9c72f5101986c87277904eded62ea8c2de5471c91532dbcc4a1f639e74b3"
 }
 ],
 "uncertain": [
@@ -4834,7 +4865,8 @@
 ],
 "sent_times": [
 1796490958.2205179,
-1796490960.544345
+1796490960.544345,
+1796491851.9933705
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
