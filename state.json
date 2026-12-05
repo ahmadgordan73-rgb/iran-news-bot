@@ -1,11 +1,5 @@
 {
 "seen": {
-"6a5d7f639c04": 1796200253.8473952,
-"bed8a53ae97e": 1796200254.6557717,
-"f6bd592f4a59": 1796200254.655773,
-"3f8cac2a4c87": 1796200254.655774,
-"1b05865b4eb3": 1796200254.6557744,
-"cdd334a90eac": 1796200254.655775,
 "e94d1ac9c94c": 1796201143.208739,
 "05770394667d": 1796201144.1429908,
 "e5d5837e7f49": 1796201144.1429925,
@@ -3474,12 +3468,14 @@
 "8aaa85ef4b3f": 1796459445.0255215,
 "5014acf35b74": 1796459445.025522,
 "165153435507": 1796459445.025523,
-"3b29fa0c67ab": 1796459445.0255232
+"3b29fa0c67ab": 1796459445.0255232,
+"0670e877bdab": 1796460336.6367912,
+"8059ee89369f": 1796460336.6367931,
+"b89f0cf2d2d1": 1796460336.6367936
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"This Chinese Satellite Just Fired A Space-Based Anti-Missile Interceptor: Report",
 "Nearly A Third Of Ships Sailing Through ‘Tehran Tollbooth’ Aren’t Linked to Iran",
 "Syria buries four army officers killed in Saudi training accident as allies offer condolences",
 "Pentagon Sets Milestones For Establishing AUTOWARCOM, As NDAA Support Looks Tenuous",
@@ -3538,12 +3534,13 @@
 "Iranian army says U.S. F-16 was shot down by another U.S. F-16 over Hormuz; pilot safe",
 "Former US security adviser Bolton sentenced to six months in prison",
 "IDF introduces fitness tests for reservists: what happens if they fail?",
-"UN conference urges nuclear nations to ensure human control of weapons, warns of AI use"
+"UN conference urges nuclear nations to ensure human control of weapons, warns of AI use",
+"Attack on Canadian-operated mining project in Pakistan kills five"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 3,
-"gemini-3.6-flash": 2
+"gemini-3.1-flash-lite": 4,
+"gemini-3.6-flash": 3
 },
 "exhausted": {},
 "models": {
@@ -3566,17 +3563,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "5f4b98b42c95",
-"source": "The War Zone",
-"fa_title": "رویترز از جزئیات جدید درباره آزمایش انهدام موشک توسط ماهواره شی‌یان ۳۳ چین خبر داد",
-"paras": [
-"گزارش‌های جدید رسانه‌ای نشان می‌دهد سلاح فضایی که چین پیشتر در ماه اکتبر آزمایش کرده بود، یک سامانه پدافندی و رهگیر ضد بالستیک پایه فضایی بوده است. طبق ارزیابی تصاویر ماهواره‌ای، ماهواره شی‌یان ۳۳ پلتفرم پرتاب این رهگیر مدارگرد بوده است.",
-"به گزارش رویترز به نقل از منابع مطلع، چین در این آزمایش سعی کرده یک موشک شلیک‌شده از زمین را با استفاده از سلاح مستقر بر روی ماهواره در حال گردش منهدم کند، اگرچه هنوز موفقیت‌آمیز بودن آن مشخص نیست. داده‌های مستقل نشان می‌دهد مسیر پروازی شی‌یان ۳۳ با آزمایش موشکی ۳۱ اکتبر از مرکز فضایی تای‌یوآن همخوانی دارد.",
-"تصاویر شرکت وانتور نشان می‌دهد این ماهواره ۱۰ متری به پیشران‌های متحرک برای مانورپذیری بالا و یک رینگ آداپتور پرتاب مجهز است. مقامات آمریکایی توسعه چنین فناوری‌هایی را علاوه بر انهدام موشک‌ها، خطری مستقیم برای ماهواره‌های خود نیز ارزیابی می‌کنند."
-],
-"fingerprint": "69abb63c6bb8b7c855075e697e2a5650c9ab630bdcd8ac8b2e4f1f96f701ed2c"
-},
 {
 "id": "e34f0a0bd633",
 "source": "USNI News",
@@ -4192,6 +4178,17 @@
 "این نشست که خواستار برچیده شدن تمامی تسلیحات اتمی در جهان است، توسط ۹ کشور دارنده یا دارای پتانسیل تسلیحات هسته‌ای از جمله اسرائیل تحریم شد."
 ],
 "fingerprint": "4f2fa23bdec0154ee3e52f76e6b0f7c8e7bf682f69d33a59b1448a2d817042c8"
+},
+{
+"id": "0670e877bdab",
+"source": "Euronews",
+"fa_title": "کشته شدن پنج نفر در حمله به پروژه معدنی کانادایی در پاکستان",
+"paras": [
+"در پی حمله شبه‌نظامیان جدایی‌طلب به پروژه معدن مس و طلای ریکودیک در ایالت بلوچستان پاکستان و درگیری‌های پس از آن، دست‌کم پنج نفر شامل چهار غیرنظامی و یک نیروی امنیتی کشته و ۱۴ نفر دیگر زخمی شدند.",
+"طبق اعلام مقامات محلی، حدود ۹۵۰ نفر نجات یافته‌اند اما دو جین نفر از جمله اتباع خارجی همچنان در گروگان هستند. دولت استرالیا تایید کرده که احتمالاً دست‌کم دو شهروند این کشور در میان گروگان‌ها حضور دارند.",
+"گروه «جبهه آزادی‌بخش بلوچستان» مسئولیت این حمله را بر عهده گرفته است. شهباز شریف، نخست‌وزیر پاکستان، آزادسازی ایمن گروگان‌ها را اولویت اصلی دولت اعلام کرده و شرکت کانادایی باریک نیز همکاری نزدیک با مقامات برای رسیدگی به اوضاع را تایید کرده است."
+],
+"fingerprint": "08de04b7e02b3d52f726fc2f9544ba549a47dac424cce2bbd65d564bcf78fe86"
 }
 ],
 "uncertain": [
@@ -4497,7 +4494,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796460339.406433
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
