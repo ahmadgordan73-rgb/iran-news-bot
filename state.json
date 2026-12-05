@@ -1,10 +1,5 @@
 {
 "seen": {
-"6e1417bcb76f": 1796186742.7754629,
-"24c13585f27d": 1796186742.7754638,
-"3a73d12e07fe": 1796186742.7754645,
-"b5dbe8160b60": 1796186742.7754648,
-"4a9de0ad335c": 1796186742.775465,
 "204f835fffef": 1796187644.8794162,
 "8a4b9566052d": 1796187644.8794546,
 "3e96022de1e3": 1796187644.8794563,
@@ -3563,12 +3558,15 @@
 "d2a2f290aaea": 1796445051.2967641,
 "5f9ac3edff86": 1796445051.296766,
 "9a5303866cec": 1796445051.2967663,
-"0bb84037de3a": 1796445051.2967668
+"0bb84037de3a": 1796445051.2967668,
+"3fc154d6247f": 1796445944.1764967,
+"bed96c4bf016": 1796445944.1764977,
+"6d10cbda48c8": 1796445944.1764982,
+"6fb52601debf": 1796445944.1764987
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Pakistan PM offers to host Iran, US talks in Islamabad",
 "Israeli fire kills Palestinian girl and injures others in Gaza amid winter floods",
 "Israeli army kills at least four people near southern Syria buffer zone",
 "Pakistan offers to host fresh US-Iran peace talks in Islamabad",
@@ -3627,16 +3625,17 @@
 "Eisenkot's draft plan proposes committee and Basic Law to regulate ultra-Orthodox conscription",
 "Nvidia CEO said ‘I don’t know’ or ‘I do not recall’ 260 times in Congress as Trump defends him",
 "Board of Peace head: International force could enter Gaza in a month",
-"Iran-linked hackers steal U.S. inmate data, send bomb threats to jails"
+"Iran-linked hackers steal U.S. inmate data, send bomb threats to jails",
+"Trump names UN Ambassador Mike Waltz as White House press secretary after teasing major shakeup"
 ],
 "usage": {
 "day": "2026-12-04",
-"gemini-3.1-flash-lite": 62,
+"gemini-3.1-flash-lite": 63,
 "gemini-3.6-flash": 22,
 "gemini-3.5-flash-lite": 6,
 "gemini-3.5-flash": 1,
 "gemini-3.8-flash": 1,
-"gemini-3.7-flash": 3
+"gemini-3.7-flash": 4
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3662,17 +3661,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "380e1383142d",
-"source": "Al-Monitor",
-"fa_title": "پیشنهاد پاکستان برای میزبانی از مذاکرات میان ایران و آمریکا",
-"paras": [
-"شهباز شریف، نخست‌وزیر پاکستان، پیشنهاد داد که اسلام‌آباد میزبان مذاکرات مستقیم میان ایران و ایالات متحده آمریکا باشد تا به کاهش تنش‌های فزاینده میان دو کشور کمک کند. دفتر نخست‌وزیری پاکستان با صدور بیانیه‌ای تأکید کرد که این کشور به تعاملات مسالمت‌آمیز، گفتگو و دیپلماسی برای حل و فصل مناقشات متعهد است.",
-"این پیشنهاد میانجی‌گری در شرایطی مطرح می‌شود که تنش‌ها میان تهران و واشنگتن در منطقه افزایش یافته و پاکستان تلاش می‌کند فضایی را برای گفتگوهای دیپلماتیک فراهم سازد. تاکنون جزئیات بیشتری درباره پاسخ رسمی ایران یا آمریکا به این دعوت منتشر نشده است.",
-"پاکستان به عنوان کشور همسایه ایران، پیش از این نیز در مقاطع مختلف آمادگی خود را برای کاهش تنش‌های منطقه‌ای و تسهیل کانال‌های ارتباطی میان طرفین مناقشه اعلام کرده بود."
-],
-"fingerprint": "3a796373d1aab7f828e00da76c53af18b74f78ae132afb2aadb3edb9d71caaff"
-},
 {
 "id": "00e65e07daad",
 "source": "Middle East Eye",
@@ -4293,6 +4281,17 @@
 "یک گروه هکری مرتبط با ایران با نفوذ به سامانه‌های چند زندان در آمریکا، حدود ۱۳۰ گیگابایت داده شامل پیام‌های خصوصی و فایل صوتی تماس‌های زندانیان را به سرقت برده و با استفاده از تبلت‌های زندان، پیام‌های تهدید به بمب‌گذاری ارسال کرده است."
 ],
 "fingerprint": "e77b98b50de4fa16da7ed0d65b9ca626b6d49381412e0d661a6e1739876f2488"
+},
+{
+"id": "bed96c4bf016",
+"source": "New York Post",
+"fa_title": "مایکل والتز به عنوان سخنگوی جدید کاخ سفید منصوب شد",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، اعلام کرد مایکل والتز، نماینده کنونی این کشور در سازمان ملل، به عنوان سخنگوی جدید کاخ سفید فعالیت خواهد کرد. این تصمیم ساعاتی پس از اشاره تلویحی ترامپ به تغییرات در تیم دولتش در نشست دفاعی ریگان اعلام شد.",
+"ترامپ در حساب کاربری خود در تروث سوشال با تمجید از مایکل والتز، این سمت را یکی از معتبرترین مسئولیت‌ها خواند. طبق اعلام رئیس‌جمهور آمریکا، والتز که پیش‌تر مشاور امنیت ملی ترامپ نیز بوده است، کار خود را در این جایگاه جدید آغاز خواهد کرد.",
+"رئیس‌جمهور آمریکا همچنین خاطرنشان کرد که جانشین مایکل والتز برای تصدی نمایندگی ایالات متحده در سازمان ملل متحد، در زمان مقتضی معرفی خواهد شد."
+],
+"fingerprint": "24704d3f26b13688cb706b2a65c3b1c203b2bf64d3e4e2a02f2e01815f77e9ec"
 }
 ],
 "uncertain": [
@@ -4599,8 +4598,7 @@
 }
 ],
 "sent_times": [
-1796445051.768489,
-1796445054.1555028
+1796445981.9710367
 ],
 "selection_fallbacks": 0
 }
