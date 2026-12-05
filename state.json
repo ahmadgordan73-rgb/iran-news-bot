@@ -1,18 +1,5 @@
 {
 "seen": {
-"a834fc5a01a2": 1796170572.1515787,
-"0a8f1c2bb6f8": 1796170572.15158,
-"aa778dab3c83": 1796170572.1515808,
-"f64d536b3d6a": 1796170572.1515818,
-"58bf8212bb81": 1796170572.1515822,
-"739b5131179c": 1796170572.1515825,
-"5f8d8b2b9c6d": 1796170572.151583,
-"4e611ece319b": 1796170572.1515834,
-"347d7e682b2e": 1796171443.1563013,
-"41a38a504ce6": 1796171443.1563025,
-"5d03ff2b7d08": 1796171443.1563032,
-"458f58c453fe": 1796171443.1563036,
-"b0b940603529": 1796171443.1563041,
 "30fccaeca123": 1796172339.7864113,
 "400c38805cbe": 1796172343.7584841,
 "c0f3939a885f": 1796172343.7584853,
@@ -3559,7 +3546,15 @@
 "cc9515660ff9": 1796429743.307932,
 "08a3a7c74cf8": 1796429743.3079324,
 "b57d4c75e475": 1796429743.3079326,
-"9cf858800642": 1796429743.307933
+"9cf858800642": 1796429743.307933,
+"26679a7ec4c1": 1796430654.1740403,
+"333ec9257535": 1796430660.1304011,
+"dff0d3f9cf92": 1796430660.130402,
+"a35ce078bc15": 1796430660.1304026,
+"bc0b811618fa": 1796430660.130403,
+"a9b7ef72687a": 1796430660.1304033,
+"b58c1f7fa41d": 1796430660.1304038,
+"308a5ac5a863": 1796430660.130405
 },
 "pending": [
 {
@@ -3591,65 +3586,89 @@
 "added": 1796429743.3079243,
 "rank": 0,
 "priority": "normal"
+},
+{
+"id": "dff0d3f9cf92",
+"url": "https://www.nytimes.com/2026/12/04/us/politics/air-force-pilot-rescued-crash-strait-of-hormuz.html",
+"title": "Air Force Pilot Rescued After F-16 Jet Crashes Into Strait of Hormuz",
+"summary": "The reasons for the crash were unclear, including whether the jet was hit by an Iranian missile. The pilot was in the water for less than an hour before he was rescued, officials said.",
+"ts": 1796429502,
+"date_verified": true,
+"img": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-pilot-lwcp/04dc-pilot-lwcp-mediumSquareAt3X.jpg",
+"source": "New York Times",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796430660.1303656,
+"rank": 0,
+"priority": "urgent",
+"update_of": "f8e37a475212",
+"previous_post": {
+"id": "f8e37a475212",
+"fa_title": "سقوط یک فروند جنگنده اف۱۶ آمریکا در نزدیکی تنگه هرمز",
+"paras": [
+"روزنامه وال‌استریت ژورنال به نقل از منابع آگاه گزارش داد یک فروند جنگنده اف۱۶ آمریکایی روز جمعه در نزدیکی تنگه هرمز سقوط کرده است. خلبان این جنگنده در جریان عملیات نجات توسط یک شناور هدایت‌پذیر از دور (پهپاد شناور) آمریکایی از آب گرفته شد.",
+"بر اساس این گزارش، خلبان هنگام وقوع حادثه در حال انجام یک ماموریت پروازی در نزدیکی این آبراه استراتژیک بوده است.",
+"ایالات متحده آمریکا اعلام کرده تحقیقات برای تعیین علت و دلایل اصلی سقوط این مقاتله در منطقه همچنان ادامه دارد."
+]
+}
+},
+{
+"id": "bc0b811618fa",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
+"title": "Iran war live: Yemen’s Houthis target Riyadh for third consecutive night",
+"summary": "Saudi-led coalition says it intercepted a ballistic missile fired by Houthi rebels towards the Saudi capital, Riyadh.",
+"ts": 1796428800,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796430660.1303954,
+"rank": 1,
+"priority": "normal",
+"update_of": "c4d1714a6930",
+"previous_post": {
+"id": "c4d1714a6930",
+"fa_title": "رهگیری موشک شلیک‌شده به سوی ریاض توسط ائتلاف سعودی",
+"paras": [
+"ائتلاف به رهبری عربستان سعودی شامگاه جمعه اعلام کرد یک فروند موشک بالستیک را که از سوی نیروهای انصارالله یمن به سمت منطقه ریاض شلیک شده بود، رهگیری و منهدم کرده است.",
+"سازمان دفاع شهری عربستان پیش از این اعلامیه، هشدار اولیه‌ای درباره خطر احتمالی در منطقه صادر کرد و پس از مدت کوتاهی در پیام دیگری از رفع خطر خبر داد.",
+"درگیری‌ها میان عربستان و انصارالله یمن پس از پیشروی‌های اخیر نیروهای یمنی در امتداد ساحل دریای سرخ و مبادلات موشکی و پهپادی به سمت تاسیسات نفتی و فرودگاه‌های سعودی شدت یافته است."
+]
+}
+},
+{
+"id": "a9b7ef72687a",
+"url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
+"title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
+"summary": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
+"ts": 1796428036,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796430660.1303985,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "b58c1f7fa41d",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
+"title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
+"summary": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
+"ts": 1796427938,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796430660.1303997,
+"rank": 3,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "ca19785cde2b",
-"url": "https://www.timesofisrael.com/liveblog-december-05-2026/",
-"title": "Report: US F-16 goes down near Strait of Hormuz; cause of crash not immediately clear",
-"summary": "WSJ says naval drone used to rescue pilot * Saudi-led coalition reports downing of Houthi missile fired at Riyadh area * Top Rubio aide who led US delegation in Israel-Lebanon talks to resign from State Department",
-"ts": 1796426037.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796427052.1310961,
-"rank": 1,
-"priority": "urgent",
-"limited_access": true,
-"fa_title": "سقوط جنگنده اف۱۶ آمریکا در نزدیکی تنگه هرمز",
-"paras": [
-"به گزارش وال‌استریت ژورنال، یک فروند جنگنده اف۱۶ آمریکایی در نزدیکی تنگه هرمز سقوط کرده و خلبان آن توسط یک شناور بدون سرنشین نجات یافته است. علت این حادثه هنوز مشخص نیست."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "41a6a5e826d5",
-"url": "https://nypost.com/2026/12/04/us-news/john-boltons-fate-behind-bars-could-be-in-todd-blanches-hands-as-lawyers-warn-of-revenge-and-iranian-death-threats/",
-"title": "John Bolton’s fate behind bars could be in Todd Blanche’s hands as lawyers warn of revenge and Iranian death threats",
-"summary": "John Bolton's allies are fretting that Attorney General Todd Blanche's team could send the 78-year-old to a brutal prison complex rather than a club med one.",
-"ts": 1796425082,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Facting-attorney-general-todd-blanche-151020777.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796425260.4135056,
-"rank": 0,
-"priority": "normal",
-"update_of": "b321d7bd1124",
-"previous_post": {
-"id": "b321d7bd1124",
-"fa_title": "محکومیت جان بولتون به شش ماه زندان در پرونده نگهداری اسناد محرمانه",
-"paras": [
-"جان بولتون، مشاور سابق امنیت ملی آمریکا، به دلیل نگهداری غیرقانونی اسناد دفاعی و محرمانه به شش ماه زندان محکوم شد. قاضی دادگاه علاوه بر این جریمه ۲.۲۵ میلیون دلاری قبلی، درخواست داد داد دادستان‌ها برای پنج سال حبس را رد و حکم شش ماه زندان را صادر کرد.",
-"بر اساس تصمیم دادگاه، بولتون باید از تاریخ ۸ فوریه ۲۰۲۷ خود را برای تحمل حبس معرفی کند، جریمه تعیین‌شده را پرداخت نماید، از دریافت حقوق حقوق حقوق بازنشستگی دولتی صرف‌نظر کند و ۱۰۰ ساعت خدمات عمومی انجام دهد.",
-"بولتون قبل از صدور حکم در دادگاه ابراز ندامت کرد و اذعان داشت که مرتکب اشتباه جدی شده و قانون را نقض کرده است، اما تأکید کرد که هرگز قصد آسیب رساندن به کشورش را نداشته است."
-]
-},
-"limited_access": false,
-"fa_title": "نگرانی وکلا از اختیارات وزیر دادگستری آمریکا در تعیین محل حبس جان بولتون",
-"paras": [
-"در جلسه محاکمه جان بولتون، مشاور سابق امنیت ملی آمریکا، موضوع اختیارات تاد بلانش، دادستان کل، برای تعیین محل حبس ۶ ماهه او مطرح شد. وکلا ابراز نگرانی کردند که دولت ترامپ ممکن است با استناد به تهدیدات مداوم از سوی ایران، بولتون را به زندانی با شرایط سخت‌تر منتقل کند.",
-"تغییر سیاست‌های وزارت دادگستری آمریکا در ماه مه این اختیار را به دادستان کل داده است که شخصاً درباره محل نگهداری زندانیان تصمیم‌گیری کند. وکلا هشدار داده‌اند که ممکن است تدابیر امنیتی کافی برای حفاظت از بولتون در برابر تهدیدات جانی اتخاذ نشود.",
-"با وجود این نگرانی‌ها، قاضی دادگاه حکم ۶ ماه حبس بولتون را بدون نظارت پس از خروج تایید و زمان معرفی او به زندان را ۸ فوریه ۲۰۲۷ تعیین کرد. دونالد ترامپ نیز در واکنش، از صدور این حکم ابراز خرسندی کرده است."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "237cae1d5417",
 "url": "https://www.timesofisrael.com/report-eisenkot-met-top-security-chiefs-for-briefing-apparently-focused-on-iran/",
@@ -3681,30 +3700,6 @@
 ],
 "format_version": 3,
 "short_format": true
-},
-{
-"id": "66e3aa7d1fd8",
-"url": "https://www.defenseone.com/business/2026/12/diu-picks-three-companies-project-hydra-connect-space-force-ground-systems/417584/",
-"title": "DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems",
-"summary": "Anduril, Raft, and Snowflake will develop software prototypes to link the Space Force’s fragmented ground architecture.",
-"ts": 1796423812,
-"date_verified": true,
-"img": "https://cdn.defenseone.com/media/img/cd/2026/12/04/7512629/large.jpg",
-"source": "Defense One",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796425260.4135108,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "انتخاب سه شرکت برای یکپارچه‌سازی سامانه‌های زمینی نیروی فضایی آمریکا",
-"paras": [
-"واحد نوآوری دفاعی پنتاگون (DIU) سه شرکت آندوریل، رفت و اسنوفلیک را برای ساخت نمونه‌های اولیه نرم‌افزاری در قالب «پروژه هیدرا» انتخاب کرد. هدف این پروژه اتصال و یکپارچه‌سازی شبکه پراکنده و آسیب‌پذیر سامانه‌های زمینی نیروی فضایی ایالات متحده است.",
-"مقامات نظامی تاکید دارند که گره‌های زمینی نیروی فضایی، به دلیل ایستا بودن، در برابر حملات سایبری و فیزیکی دشمنان بسیار آسیب‌پذیر هستند. پروژه هیدرا قصد دارد شبکه اشتراک‌گذاری داده‌ها را به‌گونه‌ای بازطراحی کند که حتی در صورت انهدام یک بخش، کل سیستم به کار خود ادامه دهد.",
-"توسعه این نرم‌افزارها نیازمندی به تعویض کامل سخت‌افزارهای موجود را کاهش می‌دهد و به فرماندهی اجازه می‌دهد جریان اطلاعات میان ایستگاه‌های زمینی و دارایی‌های فضایی را در شرایط نبرد به صورت آنلاین و ایمن حفظ کند."
-],
-"format_version": 3,
-"short_format": false
 },
 {
 "id": "b016ab4e324a",
@@ -3757,9 +3752,6 @@
 }
 ],
 "posted_titles": [
-"European Diplomats Vow a Tougher Clampdown on Russia’s Shadow Fleet",
-"Lockheed eyes European partners for low-cost, ground-launched JASSM cruise missile: Exec",
-"Pakistan’s PM and Iranian president meet in Tehran",
 "U.S. Army’s Obadal outlines land power plan for Europe",
 "Israel preps for possible new war with Iran amid US tensions",
 "John Bolton carries White House-tagged bag to court for sentencing in classified documents case",
@@ -3816,11 +3808,14 @@
 "Navy Seeks Industry Participants In Silent Swarm 2027 Experimentation Series",
 "F-16 goes down near Iran, pilot rescued by drone boat, WSJ reports",
 "F-16 goes down near Iran, pilot rescued by drone boat, WSJ reports",
-"Saudi Arabia says it destroyed missile launched by Houthis towards Riyadh region"
+"Saudi Arabia says it destroyed missile launched by Houthis towards Riyadh region",
+"Report: US F-16 goes down near Strait of Hormuz; cause of crash not immediately clear",
+"John Bolton’s fate behind bars could be in Todd Blanche’s hands as lawyers warn of revenge and Iranian death threats",
+"DIU picks three companies for ‘Project Hydra,’ to connect Space Force ground systems"
 ],
 "usage": {
 "day": "2026-12-04",
-"gemini-3.1-flash-lite": 45,
+"gemini-3.1-flash-lite": 46,
 "gemini-3.6-flash": 20,
 "gemini-3.5-flash-lite": 6,
 "gemini-3.5-flash": 1
@@ -3846,37 +3841,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "bdb6cc8ec660",
-"source": "Military.com",
-"fa_title": "توافق کشورهای اروپایی برای تشدید توقیف ناوگان سایه نفت روسیه",
-"paras": [
-"دیپلمات‌های ارشد کشورهای اروپایی در نشستی در پاریس توافق کردند تا عملیات رهگیری و توقیف کشتی‌های متصل به «ناوگان سایه» روسیه را افزایش داده و هماهنگی‌ها را برای جلوگیری از دور زدن تحریم‌های نفتی مسکو فشرده‌تر کنند.",
-"ژان نوئل بارو، وزیر امور خارجه فرانسه و اد میلیبند، وزیر امور خارجه بریتانیا، اعلام کردند که بیش از ۶۰۰ نفتکش شناسایی شده‌اند و تدابیر جدیدی شامل لغو پرچم‌های جعلی، تشدید بازرسی‌ها و محدود کردن دسترسی روسیه به واردات نفتی اجرا خواهد شد.",
-"در این نشست که نمایندگانی از حدود ۴۰ کشور و اتحادیه اروپا حضور داشتند، وزیر خارجه اوکراین درآمدهای نفتی مسکو را ۱۶۲ میلیارد دلار برآورد کرد؛ هم‌زمان نیروهای دریایی اتحادیه اروپا از نخستین رهگیری یک نفتکش مشکوک در دریاهای منطقه خاورمیانه خبر دادند."
-],
-"fingerprint": "163b01787d40ef97fafb6d3704bb33ddac0f90f6262111042f1ea2ab4b3194bc"
-},
-{
-"id": "4595d2213457",
-"source": "Breaking Defense",
-"fa_title": "برنامه لاکهید مارتین برای تولید موشک کروز زمینی جاسک در اروپا",
-"paras": [
-"شرکت آمریکایی لاکهید مارتین در حال رایزنی با دولت‌ها و صنایع دفاعی اروپا برای توسعه و پشتیبانی بومی نسخه جدید زمین‌پایه موشک کروز جاسک (JASSM ACE GL) است تا تاییدیه تولید این سلاح را در قاره اروپا به دست آورد.",
-"این موشک جدید که قابل پرتاب از سامانه هیمارس است، برد بیش از ۹۰۰ کیلومتر داشته و با سر جنگی ۴۵۰ کیلویی، هزینه‌ای معادل نیمی از مدل‌های دوربرد فعلی دارد. لاکهید مارتین در حال ارزیابی شرکت‌های اروپایی نظیر رین‌متال و دیل آلمان برای شراکت در تولید قطعات مختلف آن است.",
-"در همین حال، مقام ارشد لاکهید اعلام کرد توافقات لازم برای افزایش سه برابری نرخ تولید رهگیرهای سامانه پدافندی پاتریوت (PAC-3) صورت گرفته تا مصارف بالای این موشک‌ها توسط نیروهای آمریکایی در مواجهه با ایران جبران شود."
-],
-"fingerprint": "522cb612794ec90831a1b570de28c4397b05cc592456f411cc86f224af0ae5d9"
-},
-{
-"id": "dab8add8e5e6",
-"source": "Arab News",
-"fa_title": "دیدار نخست‌وزیر پاکستان با رئیس‌جمهور ایران در تهران",
-"paras": [
-"شهباز شریف، نخست‌وزیر پاکستان و مسعود پزشکیان، رئیس‌جمهور ایران، در تهران دیدار و درباره تلاش‌های جاری برای پایان دادن به مناقشه ایران و آمریکا گفتگو کردند. بازگشایی تنگه هرمز و مذاکرات مربوط به برنامه هسته‌ای تهران از محورهای اصلی این رایزنی‌ها بود."
-],
-"fingerprint": "00df264b7125982ea515985253fd32fa77fc601189a2bad77cff3885f718df88"
-},
 {
 "id": "0bffcd436794",
 "source": "Defence Blog",
@@ -4477,6 +4441,37 @@
 "درگیری‌ها میان عربستان و انصارالله یمن پس از پیشروی‌های اخیر نیروهای یمنی در امتداد ساحل دریای سرخ و مبادلات موشکی و پهپادی به سمت تاسیسات نفتی و فرودگاه‌های سعودی شدت یافته است."
 ],
 "fingerprint": "2e6af14e86a38732fdb53f08156f0c09fb7b8eaa1f3b1315f908c0c05060d1d6"
+},
+{
+"id": "ca19785cde2b",
+"source": "Times of Israel",
+"fa_title": "سقوط جنگنده اف۱۶ آمریکا در نزدیکی تنگه هرمز",
+"paras": [
+"به گزارش وال‌استریت ژورنال، یک فروند جنگنده اف۱۶ آمریکایی در نزدیکی تنگه هرمز سقوط کرده و خلبان آن توسط یک شناور بدون سرنشین نجات یافته است. علت این حادثه هنوز مشخص نیست."
+],
+"fingerprint": "48a12c4a2b283640297c2039726429f2487cfcbbcca8e92768b9642ebe31b7af"
+},
+{
+"id": "41a6a5e826d5",
+"source": "New York Post",
+"fa_title": "نگرانی وکلا از اختیارات وزیر دادگستری آمریکا در تعیین محل حبس جان بولتون",
+"paras": [
+"در جلسه محاکمه جان بولتون، مشاور سابق امنیت ملی آمریکا، موضوع اختیارات تاد بلانش، دادستان کل، برای تعیین محل حبس ۶ ماهه او مطرح شد. وکلا ابراز نگرانی کردند که دولت ترامپ ممکن است با استناد به تهدیدات مداوم از سوی ایران، بولتون را به زندانی با شرایط سخت‌تر منتقل کند.",
+"تغییر سیاست‌های وزارت دادگستری آمریکا در ماه مه این اختیار را به دادستان کل داده است که شخصاً درباره محل نگهداری زندانیان تصمیم‌گیری کند. وکلا هشدار داده‌اند که ممکن است تدابیر امنیتی کافی برای حفاظت از بولتون در برابر تهدیدات جانی اتخاذ نشود.",
+"با وجود این نگرانی‌ها، قاضی دادگاه حکم ۶ ماه حبس بولتون را بدون نظارت پس از خروج تایید و زمان معرفی او به زندان را ۸ فوریه ۲۰۲۷ تعیین کرد. دونالد ترامپ نیز در واکنش، از صدور این حکم ابراز خرسندی کرده است."
+],
+"fingerprint": "3d0ce845f6c9c4f26c822ab6692d813c76022146609ffb8bebda9031f9f8a9dd"
+},
+{
+"id": "66e3aa7d1fd8",
+"source": "Defense One",
+"fa_title": "انتخاب سه شرکت برای یکپارچه‌سازی سامانه‌های زمینی نیروی فضایی آمریکا",
+"paras": [
+"واحد نوآوری دفاعی پنتاگون (DIU) سه شرکت آندوریل، رفت و اسنوفلیک را برای ساخت نمونه‌های اولیه نرم‌افزاری در قالب «پروژه هیدرا» انتخاب کرد. هدف این پروژه اتصال و یکپارچه‌سازی شبکه پراکنده و آسیب‌پذیر سامانه‌های زمینی نیروی فضایی ایالات متحده است.",
+"مقامات نظامی تاکید دارند که گره‌های زمینی نیروی فضایی، به دلیل ایستا بودن، در برابر حملات سایبری و فیزیکی دشمنان بسیار آسیب‌پذیر هستند. پروژه هیدرا قصد دارد شبکه اشتراک‌گذاری داده‌ها را به‌گونه‌ای بازطراحی کند که حتی در صورت انهدام یک بخش، کل سیستم به کار خود ادامه دهد.",
+"توسعه این نرم‌افزارها نیازمندی به تعویض کامل سخت‌افزارهای موجود را کاهش می‌دهد و به فرماندهی اجازه می‌دهد جریان اطلاعات میان ایستگاه‌های زمینی و دارایی‌های فضایی را در شرایط نبرد به صورت آنلاین و ایمن حفظ کند."
+],
+"fingerprint": "0c1cefec3d640d6a7f3477144d23db8f10c6cfca688ce978109f4301fcee7fe5"
 }
 ],
 "uncertain": [
@@ -4783,9 +4778,9 @@
 }
 ],
 "sent_times": [
-1796428852.779635,
-1796428855.2449167,
-1796428857.7397373
+1796430660.4654257,
+1796430662.7861001,
+1796430665.1351404
 ],
 "selection_fallbacks": 0
 }
