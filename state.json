@@ -3299,7 +3299,22 @@
 "4931adfb8e42": 1796487338.2329361,
 "2292d019161c": 1796487338.2329366,
 "ddec2d505049": 1796487338.2329369,
-"be57acdd14e6": 1796487338.2329376
+"be57acdd14e6": 1796487338.2329376,
+"e359ec6336ee": 1796488245.6854043,
+"5d3aaf3dd6a0": 1796488245.6860428,
+"7f80331b9ee9": 1796488252.8016682,
+"5c94d10bd0a8": 1796488252.8016691,
+"e418f05884b5": 1796488252.8016698,
+"73a53042c26a": 1796488252.80167,
+"9001862b70d5": 1796488252.8016706,
+"a2aba112218e": 1796488252.801672,
+"a523288b108a": 1796488252.8016725,
+"534d32ea4d9a": 1796488252.8016727,
+"8e7259a87572": 1796488252.801673,
+"a38458878a49": 1796488252.8016734,
+"ebcad7b6e72d": 1796488252.801674,
+"0d4c5731e6e8": 1796488252.8016746,
+"040fc4828439": 1796488252.8016753
 },
 "pending": [
 {
@@ -3583,66 +3598,49 @@
 "added": 1796487338.2329276,
 "rank": 5,
 "priority": "normal"
+},
+{
+"id": "e418f05884b5",
+"url": "https://nypost.com/2026/12/05/us-news/fort-hood-terrorist-nidal-hasan-to-be-executed-by-army-volunteers-with-up-to-90-survivors-victims-loved-ones-watching/",
+"title": "Fort Hood terrorist Nidal Hasan to be executed by Army volunteers with up to 90 survivors, victims’ loved ones watching",
+"summary": "Key details on Nidal Hasan’s scheduled firing-squad execution, with Army volunteers and up to 90 survivors and relatives expected.",
+"ts": 1796488031,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FVICS-FT-HOOD.jpg?quality%3D90%26strip%3Dall",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796488252.801658,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "9001862b70d5",
+"url": "https://www.haaretz.com/middle-east-news/iran/2026-12-05/ty-article/.premium/araghchi-says-iran-doesnt-care-who-replaces-netanyahu-as-pm-in-doha-forum/000001a2-46be-d87f-a7e7-d6ff80d40000",
+"title": "In Doha, Araghchi says attacks on Iran have sparked debate over nuclear policy",
+"summary": "Speaking at the Doha Forum, Iran's foreign minister says Tehran doesn't care who leads Israel, while Syria's al-Sharaa expresses hope that Netanyahu's successor will change course",
+"ts": 1796487584,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-46e6-d919-afbb-d6ef84730000/bc/02/856de6f142f18efa78eaffcd197d/393202.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796488252.8016634,
+"rank": 1,
+"priority": "normal",
+"update_of": "a2fff9f0e737",
+"previous_post": {
+"id": "a2fff9f0e737",
+"fa_title": "عراقچی: تغییری در اداره اسرائیل برای ما اهمیت ندارد",
+"paras": [
+"عباس عراقچی، وزیر امور خارجه ایران، در مجمع دوحه اعلام کرد که کنار رفتن بنیامین نتانیاهو از قدرت، تغییری در رویکرد ایران نسبت به اسرائیل ایجاد نخواهد کرد و تهران اهمیتی نمی‌دهد چه کسی در اسرائیل بر سر کار باشد.",
+"وی با اشاره به فشارهای اقتصادی و افزایش تورم، تأکید کرد که مردم ایران هزینه‌های اقتصادی دفاع از کشور را درک می‌کنند و می‌دانند این تورم ناشی از هزینه دفاع از خود است.",
+"عراقچی همچنین اظهار داشت که با وجود افزایش قیمت‌ها، تمامی کالاها در بازارها موجود است و مردم به زندگی عادی خود ادامه می‌دهند."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "cd111d0656f8",
-"url": "https://www.ynetnews.com/article/hjg4lhwlmx",
-"title": "IDF eliminates two Hamas operatives working to rebuild military capabilities in Gaza",
-"summary": "The IDF and Shin Bet say two Hamas operatives, including a Nukhba cell deputy commander, were killed in separate Gaza airstrikes after working to rebuild the group’s military capabilities and planning attacks in violation of the ceasefire",
-"ts": 1796485622,
-"date_verified": true,
-"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/05/B1e0x3Wl7x/B1e0x3Wl7x_0_0_1280_720_0_large.jpg",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796486453.9703474,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "کشته شدن دو فرمانده حماس در حملات هوایی ارتش اسرائیل به غزه",
-"paras": [
-"ارتش اسرائیل و سازمان اطلاعات و امنیت داخلی (شاباک) در بیانیه‌ای مشترک از کشته شدن دو عضو حماس در جریان حملات هوایی هدفمند به نوار غزه خبر دادند. طبق این بیانیه، «نضال عبد الغنی حسن ابو جزر» در خان یونس و «احمد اشرف فرج زحیون»، جانشین فرمانده یک واحد در نیروهای زبده نخبه، در شهر غزه هدف قرار گرفتند.",
-"دستگاه‌های امنیتی اسرائیل مدعی شدند این دو فرد در تلاش برای بازسازی توانمندی‌های نظامی حماس و طراحی حملاتی علیه نیروها و شهروندان اسرائیلی در طول جنگ بودند و اقدامات آنها نقض سیستماتیک توافق آتش‌بس محسوب می‌شد.",
-"بر اساس ارزیابی‌های نظامی اسرائیل، جنبش حماس با وجود از دست دادن بخش عمده‌ای از توان رزمی خود، همچنان به جذب نیرو و جایگزینی فرماندهان کشته‌شده ادامه می‌دهد؛ در مقابل، حماس نیز اسرائیل را به نقض مداوم آتش‌بس از طریق انجام حملات هوایی متهم کرده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "3e902f8e6b47",
-"url": "https://www.al-monitor.com/originals/2026/12/hezbollah-chief-vows-more-protests-against-lebanese-government",
-"title": "Hezbollah chief vows more protests against Lebanese government",
-"summary": "By Laila Bassam, Eman Abouhassira and Enas Alashray BEIRUT, Dec 5 (Reuters) - Hezbollah leader Naim Qassem said on Saturday the Iran-backed group was launching a political campaign against what he described as Lebanese government efforts to undermine the movement, vowing protests and other forms of civil action. He was speaking after four days of protests by the group's supporters over a government decision on December 1 to refer a case accusing 13 people of smuggling explosives for Hezbollah to the Judicial Council, the court that handles national security cases.",
-"ts": 1796485586,
-"date_verified": true,
-"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-05T145258Z_1_LYNXMPEMB40BE_RTROPTP_3_IRAN-CRISIS-HEZBOLLAH.JPG?h=c9f93661&itok=GIOmPj4G",
-"source": "Al-Monitor",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796486453.9703531,
-"rank": 1,
-"priority": "normal",
-"update_of": "c95cf1d728d7",
-"previous_post": {
-"id": "c95cf1d728d7",
-"fa_title": "نعیم قاسم از برگزاری تظاهرات در اعتراض به اقدامات دولت لبنان خبر داد",
-"paras": [
-"نعیم قاسم، دبیرکل حزب‌الله لبنان، اعلام کرد که این گروه برنامه‌هایی برای برگزاری تظاهرات علیه آنچه «زیاده‌روی و فشارهای دولت لبنان» خوانده، تدارک دیده است.",
-"این تصمیم در واکنش به صدور تصمیمات قضایی اخیر در لبنان علیه این جنبش اتخاذ شده است."
-]
-},
-"limited_access": false,
-"fa_title": "هشدار نعیم قاسم درباره آغاز کمپین سیاسی و اعتراضات خیابانی علیه دولت لبنان",
-"paras": [
-"نعیم قاسم، دبیرکل حزب‌الله لبنان، در سخنرانی تلویزیونی جدیدی اعلام کرد که این جنبش یک کمپین سیاسی و مردمی را علیه تصمیمات اخیر دولت لبنان آغاز کرده است. این موضع‌گیری پس از چهار روز اعتراض هواداران حزب‌الله به ارجاع پرونده ۱۳ متهم به قاچاق مواد منفجره به شورای عالی قضایی صورت می‌گیرد.",
-"دبیرکل حزب‌الله تأکید کرد که اعتراض این گروه تنها محدود به شورای عالی قضایی نیست، بلکه آنان احساس می‌کنند مقامات سیاسی مسیر جرم‌انگاری و حذف مقاومت را پیش گرفته‌اند. وی تصریح کرد حزب‌الله با همکاری متحدان خود از تمام ابزارهای موجود از جمله تحصن و تظاهرات استفاده خواهد کرد، اما خواهان جنگ و درگیری داخلی نیست.",
-"در جریان تظاهرات روزهای گذشته در بیروت، ارتش لبنان ۱۳ نفر را به اتهام پرتاب پرتابه و نارنجک به سوی نیروهای نظامی بازداشت و از زخمی شدن ۵ سرباز خبر داد. این تنش‌ها در حالی بالا گرفته که دولت لبنان پس از درگیری‌های منطقه‌ای اخیر، به دنبال خلع سلاح و محدود کردن فعالیت‌های نظامی حزب‌الله است."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "b6f1dab68a67",
 "url": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
@@ -3768,8 +3766,6 @@
 }
 ],
 "posted_titles": [
-"US Army prepares to execute Fort Hood shooter Nidal Hasan",
-"Settlers invaded a Palestinian family's home. Then they casually opened fire",
 "يعمل بالذكاء الاصطناعي.. “كيه إن دي إس” الألمانية تكشف عن نظام “FENNEK AIR” المتطور المضاد للمسيرات",
 "Palestinian national dialogue stalls as Hamas delays response to Abbas’ conditions",
 "Saudi Civil Defence issues all-clear in Farasan after danger alert",
@@ -3827,11 +3823,13 @@
 "Araghchi: We don't care who is running Israel",
 "EU says recent Russian attacks could be war crimes as strikes kill four in Ukraine",
 "Syria's Sharaa says Israel walked away from deals 'at the last moment'",
-"U.S. Navy Corsair drone boat falls into Iranian hands"
+"U.S. Navy Corsair drone boat falls into Iranian hands",
+"IDF eliminates two Hamas operatives working to rebuild military capabilities in Gaza",
+"Hezbollah chief vows more protests against Lebanese government"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 34,
+"gemini-3.1-flash-lite": 35,
 "gemini-3.6-flash": 11,
 "gemini-3.8-flash": 5,
 "gemini-3.5-flash": 3
@@ -3857,26 +3855,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "1553f41acea7",
-"source": "Arab News",
-"fa_title": "ارتش آمریکا آماده اعدام عامل تیراندازی پایگاه فورت هود می‌شود",
-"paras": [
-"ارتش ایالات متحده در حال آماده‌سازی برای اجرای حکم اعدام نضال حسن، روان‌پزشک سابق ارتش است که در سال ۲۰۰۹ با تیراندازی در پایگاه نظامی فورت هود، ۱۳ نفر را به قتل رساند.",
-"بر اساس گزارش‌ها، حکم اعدام او با تیرباران اجرا خواهد شد؛ روشی که آخرین بار در سال ۱۹۴۵ توسط ارتش آمریکا استفاده شده بود."
-],
-"fingerprint": "31dacec7eb57995f2ea89179e9894231e0e73d29f7a42fb308e73cb879be1cd6"
-},
-{
-"id": "1356851a02e9",
-"source": "Haaretz",
-"fa_title": "حمله مسلحانه شهرک‌نشینان صهیونیست به خانه یک خانواده فلسطینی در کرانه باختری",
-"paras": [
-"سه شهرک‌نشین مسلح صهیونیست در روز روشن و بدون نقاب به محوطه مسکونی یک خانواده فلسطینی در روستای التوانی واقع در منطقه مسافر یطا در جنوب کرانه باختری یورش بردند.",
-"در حالی که همسایگان فلسطینی قصد داشتند با پلیس تماس بگیرند، دو تن از این شهرک‌نشینان با خونسردی به سمت اهالی تیراندازی کردند که در جریان این تیراندازی تلفن همراه یکی از ساکنان فلسطینی مورد اصابت گلوله قرار گرفت."
-],
-"fingerprint": "bac0280e2a5663fcf188bd8e6c62b5a588a319295150459d3b9c8ed41cae92cb"
-},
 {
 "id": "4609c7948fdd",
 "source": "SdArabia",
@@ -4486,6 +4464,28 @@
 "بر اساس برخی گزارش‌های دیگر رسانه‌های داخلی، این شناور ۱.۵ میلیون دلاری پس از پایان عملیات نجات خلبان در دریا رها شده و به سمت ساحل حرکت کرده بود که توسط نیروهای لشکر ۲۵ کربلا سپاه مهار شد. شناور کورسیر با قابلیت طی مسافت ۱۸۵۰ کیلومتر و حمل ۴۵۰ کیلوگرم بار، پیشتر نیز در تیرماه برای حمله به تأسیسات بندرعباس استفاده شده بود."
 ],
 "fingerprint": "c127913e4df287d687e8faf85b678f491661e23c43d2001616f93cdc1b658d1f"
+},
+{
+"id": "cd111d0656f8",
+"source": "ynet",
+"fa_title": "کشته شدن دو فرمانده حماس در حملات هوایی ارتش اسرائیل به غزه",
+"paras": [
+"ارتش اسرائیل و سازمان اطلاعات و امنیت داخلی (شاباک) در بیانیه‌ای مشترک از کشته شدن دو عضو حماس در جریان حملات هوایی هدفمند به نوار غزه خبر دادند. طبق این بیانیه، «نضال عبد الغنی حسن ابو جزر» در خان یونس و «احمد اشرف فرج زحیون»، جانشین فرمانده یک واحد در نیروهای زبده نخبه، در شهر غزه هدف قرار گرفتند.",
+"دستگاه‌های امنیتی اسرائیل مدعی شدند این دو فرد در تلاش برای بازسازی توانمندی‌های نظامی حماس و طراحی حملاتی علیه نیروها و شهروندان اسرائیلی در طول جنگ بودند و اقدامات آنها نقض سیستماتیک توافق آتش‌بس محسوب می‌شد.",
+"بر اساس ارزیابی‌های نظامی اسرائیل، جنبش حماس با وجود از دست دادن بخش عمده‌ای از توان رزمی خود، همچنان به جذب نیرو و جایگزینی فرماندهان کشته‌شده ادامه می‌دهد؛ در مقابل، حماس نیز اسرائیل را به نقض مداوم آتش‌بس از طریق انجام حملات هوایی متهم کرده است."
+],
+"fingerprint": "d1e8aee344e5e3638ebbd3b423f2dd78e596db2f408c7a877f11157f86f3dfd6"
+},
+{
+"id": "3e902f8e6b47",
+"source": "Al-Monitor",
+"fa_title": "هشدار نعیم قاسم درباره آغاز کمپین سیاسی و اعتراضات خیابانی علیه دولت لبنان",
+"paras": [
+"نعیم قاسم، دبیرکل حزب‌الله لبنان، در سخنرانی تلویزیونی جدیدی اعلام کرد که این جنبش یک کمپین سیاسی و مردمی را علیه تصمیمات اخیر دولت لبنان آغاز کرده است. این موضع‌گیری پس از چهار روز اعتراض هواداران حزب‌الله به ارجاع پرونده ۱۳ متهم به قاچاق مواد منفجره به شورای عالی قضایی صورت می‌گیرد.",
+"دبیرکل حزب‌الله تأکید کرد که اعتراض این گروه تنها محدود به شورای عالی قضایی نیست، بلکه آنان احساس می‌کنند مقامات سیاسی مسیر جرم‌انگاری و حذف مقاومت را پیش گرفته‌اند. وی تصریح کرد حزب‌الله با همکاری متحدان خود از تمام ابزارهای موجود از جمله تحصن و تظاهرات استفاده خواهد کرد، اما خواهان جنگ و درگیری داخلی نیست.",
+"در جریان تظاهرات روزهای گذشته در بیروت، ارتش لبنان ۱۳ نفر را به اتهام پرتاب پرتابه و نارنجک به سوی نیروهای نظامی بازداشت و از زخمی شدن ۵ سرباز خبر داد. این تنش‌ها در حالی بالا گرفته که دولت لبنان پس از درگیری‌های منطقه‌ای اخیر، به دنبال خلع سلاح و محدود کردن فعالیت‌های نظامی حزب‌الله است."
+],
+"fingerprint": "3e077a7a1468bf5d74ec51879c52907a5e27c8391d47708265fd026b2f6aff34"
 }
 ],
 "uncertain": [
@@ -4792,8 +4792,8 @@
 }
 ],
 "sent_times": [
-1796486459.128972,
-1796487356.8171432
+1796488253.2654169,
+1796488255.821887
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
