@@ -1,14 +1,5 @@
 {
 "seen": {
-"ac6d345975f5": 1796301048.2835572,
-"05b520237116": 1796301048.2835588,
-"aee1582997a9": 1796301048.283559,
-"91150da253f2": 1796301048.2835593,
-"ed7ce9f03999": 1796301048.2835603,
-"203dd0604ad2": 1796301048.283561,
-"5cf2565aa30f": 1796301048.2835612,
-"2966f3d3ec1a": 1796301048.2835617,
-"89026a702b28": 1796301048.283562,
 "8dedfc72240f": 1796301945.155589,
 "692af78a9787": 1796301945.155591,
 "b82bcb3995a7": 1796301945.155592,
@@ -2962,12 +2953,45 @@
 "8efa36d89b53": 1796559336.0034573,
 "8178e64af13d": 1796559336.003458,
 "7b4c6e8a6bdf": 1796559336.0034583,
-"18e809ae710d": 1796559336.0034585
+"18e809ae710d": 1796559336.0034585,
+"160892d4d3cd": 1796560240.7546003,
+"4c79f53cd620": 1796560240.7546823,
+"c15a82bed319": 1796560240.7548306,
+"5f30c31d4d9d": 1796560243.928966,
+"24fec7a6c717": 1796560243.928967,
+"f270153282b3": 1796560243.9289672,
+"3ef8415d766f": 1796560243.9289675,
+"5e5c6b7d0784": 1796560243.9289677,
+"6cd618b390da": 1796560243.928969,
+"cf68af585491": 1796560243.9289691
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "5f30c31d4d9d",
+"url": "https://www.arabnews.com/middle-east/yemens-army-says-it-targeted-17-houthi-sites-with-rockets-drones-3015452",
+"title": "Yemen’s army says it targeted 17 Houthi sites with rockets, drones",
+"summary": "DUBAI: Yemen’s armed forces carried out a military operation targeting 17 Houthi militia sites using rocket launchers and drones, the Yemeni military spokesman said Sunday. The targets included weapons and ammunition depots, as well as forward supply points used to reinforce the group’s capabilities and support attacks against the Yemeni people, the statement said.",
+"ts": 1796560198.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796560243.9289641,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "حمله موشکی و پهپادی ارتش یمن به ۱۷ موضع انصارالله",
+"paras": [
+"سخنگوی نظامی ارتش یمن روز یکشنبه اعلام کرد که نیروهای مسلح این کشور در یک عملیات نظامی، ۱۷ موضع متعلق به انصارالله یمن را با استفاده از راکت‌اندازها و پهپادها هدف قرار داده‌اند.",
+"بر اساس این بیانیه، اهداف مورد حمله شامل انبارها و زاغه‌های مهمات و تسلیحات و همچنین نقاط پشتیبانی پیشرو بوده است که برای تقویت توانمندی‌ها و پشتیبانی از حملات استفاده می‌شدند."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"Board of Peace says it exerted ‘massive’ pressure on Israel, but regional leaders say it wasn’t enough",
 "Syria arrests suspects in 2013 Quneitra massacre as accountability drive gathers pace",
 "Saudi-led coalition air defences intercept Houthi drone over Riyadh region",
 "Araghchi, Prince Faisal call for 'preventing escalation of insecurity'",
@@ -3026,13 +3050,14 @@
 "Iran’s FM Abbas Araghchi mixes defiance with dialogue at Doha Forum - analysis",
 "Hezbollah supporters target Lebanese politician's home as Salam confirms 80 security personnel hurt",
 "Eisenkot set to declare Sunday he can form government, despite missing pieces",
-"Lebanon's Aoun urges de-escalation after days of protests"
+"Lebanon's Aoun urges de-escalation after days of protests",
+"Maritime Authority: Unknown Projectile Strikes Tanker off Khor Fakkan, UAE"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 18,
+"gemini-3.1-flash-lite": 19,
 "gemini-3.7-flash": 1,
-"gemini-3.6-flash": 12,
+"gemini-3.6-flash": 13,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -3057,16 +3082,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "8929f469ce60",
-"source": "Times of Israel",
-"fa_title": "انتقاد رهبران منطقه از عملکرد شورای صلح در قبال اسرائیل",
-"paras": [
-"نیکولای ملادنوف مدعی شد شورای نظارت بر غزه تحت مدیریت آمریکا فشار شدیدی بر اسرائیل برای تسهیل اقدامات بشردوستانه وارد کرده است، اما مقامات ارشد کشورهای همجوار تاکید دارند که این اقدامات باید بسیار زودتر انجام می‌شد.",
-"رهبران منطقه‌ای بر این باورند که فشارهای اعمال‌شده بر تل‌آویو برای کاهش بحران انسانی کافی نبوده و نفوذ آمریکا در این زمینه نتایج سریع و مطلوبی به دنبال نداشته است."
-],
-"fingerprint": "dcc95996c415fedbfb3a3fcf205332bd1651065173fa39c42f1a006fcd6d2724"
-},
 {
 "id": "2829b2c2b0d8",
 "source": "Arab News",
@@ -3692,6 +3707,16 @@
 "رئیس‌جمهور لبنان با تأکید بر اینکه آزادی بیان نباید به قیمت ضربه به امنیت و ثبات کشور تمام شود، از همه طرف‌ها خواست به تقابل با نیروهای ارتش و امنیت داخلی پایان دهند. حزب‌الله اعلام کرده این مواد منفجره برای مقابله با اسرائیل در نظر گرفته شده بود و نعیم قاسم نیز از تداوم اعتراضات علیه اقدامات دولت خبر داده است."
 ],
 "fingerprint": "85a53a621ca10e7e06e3626d9f3ce8caece9ea5060c81a89deb36d605c831d48"
+},
+{
+"id": "f270153282b3",
+"source": "Arab News",
+"fa_title": "اصابت پرتابه ناشناس به یک نفتکش در نزدیکی خور فکان امارات",
+"paras": [
+"سازمان دریانوردی گزارش داد که یک نفتکش در نزدیکی خور فکان در سواحل امارات متحده عربی هدف اصابت یک پرتابه ناشناس قرار گرفته است. طبق گزارش‌های اولیه، تمامی خدمه این شناور در سلامت کامل به سر می‌برند.",
+"مقامات مسئول تحقیقات خود را درباره این حادثه آغاز کرده‌اند و تاکنون هیچ‌گونه آسیب یا آلودگی زیست‌محیطی گزارش نشده است."
+],
+"fingerprint": "fae9aa6ee94fc9b02a67352799b7033094ea68535bf60b775593d8b7f42829ba"
 }
 ],
 "uncertain": [
@@ -3999,7 +4024,8 @@
 ],
 "sent_times": [
 1796559434.3411493,
-1796559436.8508372
+1796559436.8508372,
+1796560246.5984504
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
