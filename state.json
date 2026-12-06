@@ -1,22 +1,5 @@
 {
 "seen": {
-"30c231e439ce": 1796258744.516615,
-"009656fab443": 1796258748.4810815,
-"931c8c7c2be4": 1796258748.481083,
-"8c3309ce1b11": 1796258748.4810836,
-"27f60c9ec8c4": 1796258748.4810839,
-"ba5306f15a44": 1796258748.481084,
-"aa05613cc09d": 1796259652.1515687,
-"57d9af7347a1": 1796259652.1515696,
-"6c60336eb661": 1796259652.1515698,
-"35580f28fe86": 1796259652.1515703,
-"6f5834f16b2c": 1796259652.1515708,
-"f848db03e2c8": 1796259652.151571,
-"241c973877bd": 1796259652.1515713,
-"6ba71686a914": 1796259652.1515718,
-"235ec6f77f76": 1796259652.1515722,
-"3c739f72b61c": 1796259652.1515732,
-"4d7d4c84f22f": 1796259652.1515741,
 "9e4cb99f6417": 1796260555.0359857,
 "16cd50e2eaef": 1796260555.0359876,
 "c3d0ab4bf621": 1796260555.0359888,
@@ -3139,12 +3122,18 @@
 "8929f469ce60": 1796517045.6441004,
 "06a2896def5c": 1796517936.0937605,
 "bbf6dedec54e": 1796517940.6556706,
-"c02ce22f3a9e": 1796517940.655672
+"c02ce22f3a9e": 1796517940.655672,
+"d72dbb4ef9ff": 1796518853.3181562,
+"fa1562eea8a7": 1796518853.3181572,
+"1e02c8b0a6a4": 1796518853.318158,
+"a21eb8ddf8f5": 1796518853.3181581,
+"48ecace04436": 1796518853.3181586,
+"73e07503bc81": 1796518853.3181593,
+"90576c2c1d3d": 1796518853.3181596
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"EU says recent Russian attacks could be war crimes as strikes kill four in Ukraine",
 "Syria's Sharaa says Israel walked away from deals 'at the last moment'",
 "U.S. Navy Corsair drone boat falls into Iranian hands",
 "IDF eliminates two Hamas operatives working to rebuild military capabilities in Gaza",
@@ -3203,14 +3192,15 @@
 "Five oil tankers catch fire in Strait of Hormuz, IRGC navy says",
 "US military probes friendly fire in jet downed near Iran, media reports say",
 "Board of Peace says it exerted ‘massive’ pressure on Israel, but regional leaders say it wasn’t enough",
-"Syria arrests suspects in 2013 Quneitra massacre as accountability drive gathers pace"
+"Syria arrests suspects in 2013 Quneitra massacre as accountability drive gathers pace",
+"Saudi-led coalition air defences intercept Houthi drone over Riyadh region"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 67,
+"gemini-3.1-flash-lite": 68,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
-"gemini-3.5-flash": 12
+"gemini-3.5-flash": 13
 },
 "exhausted": {
 "gemini-3.6-flash": true
@@ -3235,17 +3225,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "8c5a8a7e83c1",
-"source": "Euronews",
-"fa_title": "اتحادیه اروپا: حملات جدید روسیه به اوکراین می‌تواند جنایت جنگی باشد",
-"paras": [
-"کایا کالاس، مسئول سیاست خارجی اتحادیه اروپا، اعلام کرد که حملات موشکی و پهپادی اخیر روسیه به مناطق مسکونی و زیرساخت‌های غیرنظامی اوکراین می‌تواند در زمره جنایات جنگی قرار گیرد.",
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، از شلیک ۱۲۳ پهپاد و ۲۵ موشک توسط روسیه خبر داد و تأکید کرد که نیروهای اوکراینی موفق به سرنگونی تمام موشک‌های کروز شده‌اند، اما این حملات جان چهار نفر را گرفته است.",
-"مقامات اوکراین و کشورهای عضو اتحادیه اروپا پرونده‌های متعددی را برای بررسی جنایات جنگی احتمالی روسیه در طول این نبرد پنج ساله به جریان انداخته‌اند."
-],
-"fingerprint": "21a61bfc0656278de590460e89124bd1117006d7fa3f7aefe343df044ef41ee0"
-},
 {
 "id": "157ea4cd42e0",
 "source": "Middle East Eye",
@@ -3870,6 +3849,17 @@
 "این بازداشت‌ها که شامل متهمان اصلی کشته شدن اعضای خانواده «المحیرس» می‌شود، بخشی از تلاش‌های گسترده‌تر برای رسیدگی به نقض حقوق بشر و کشتارهای صورت‌گرفته در دوره رژیم سابق است."
 ],
 "fingerprint": "db93ea3bd5bfa3fedbf264f4df59e3bfd513d72a2d03f8e03d405868507ce2b8"
+},
+{
+"id": "d72dbb4ef9ff",
+"source": "Middle East Eye",
+"fa_title": "رهگیری و انهدام یک فروند پهپاد انصارالله یمن در آسمان منطقه ریاض",
+"paras": [
+"پدافند هوایی ائتلاف به رهبری عربستان سعودی یک فروند پهپاد شلیک‌شده از سوی نیروهای انصارالله یمن به سمت منطقه ریاض را رهگیری و منهدم کرد.",
+"ترکی المالکی، سخنگوی رسمی نیروهای ائتلاف با تایید این خبر اعلام کرد که این پهپاد پیش از رسیدن به هدف توسط سامانه‌های دفاع هوایی شناسایی و در sky نابود شده است.",
+"این حادثه در چارچوب درگیری‌های مداوم میان نیروهای انصارالله یمن و ائتلاف تحت رهبری عربستان صورت گرفته است."
+],
+"fingerprint": "8dc5be4a20f4e2222f96095b27497b09b0c4f041b1995cb0cea48d1db1c2f6ad"
 }
 ],
 "uncertain": [
@@ -4176,8 +4166,7 @@
 }
 ],
 "sent_times": [
-1796517049.4506435,
-1796517051.8253903
+1796518862.9914532
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
