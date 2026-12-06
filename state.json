@@ -3095,40 +3095,17 @@
 "f34b9e6b4446": 1796531450.236444,
 "8f03e486ef17": 1796531450.2364447,
 "dbb6dc051ad6": 1796531450.2364454,
-"dcc29d3db0dd": 1796531450.236446
+"dcc29d3db0dd": 1796531450.236446,
+"42b1be9abe42": 1796532333.4736228,
+"550408bc1f14": 1796532333.473625,
+"1c3b3a0b1582": 1796532336.9714541,
+"0386962cf232": 1796532336.9714568,
+"69aa5a2a9716": 1796532336.9714572,
+"1fa817af857a": 1796532336.971458
 },
-"pending": [
-{
-"id": "f34b9e6b4446",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-woman-injured-during-israeli-raid-last-week-succumbs",
-"title": "Palestinian woman injured during Israeli raid last week succumbs",
-"summary": "Palestinian woman injured during Israeli raid last week succumbs A 40-year-old Palestinians woman, Rania Fallah Ahmed Yassin, died from a severe brain haemorrhage sustained after Israeli forces raided her home in the village of Yasouf last Tuesday, the Palestinian news agency Wafa reported. On Saturday, Israeli forces shot dead 18-year-old Palestinian, Ahmed Muhammad Abdul Razeq Abu Sal, during a raid on the town of Beit Fajjar in the occupied West Bank. Wafa also reported that the Palestinian Red Crescent Society crews treated nine people suffering from tear gas inhalation during confrontations that erupted as Israeli forces raided the village of Tayasir, east of Tubas. Israeli forces also arrested five Palestinians during raids in Jenin, Jericho and Bethlehem.",
-"ts": 1796530828,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796531450.2364402,
-"rank": 1,
-"priority": "normal",
-"update_of": "209ae35b960a",
-"previous_post": {
-"id": "209ae35b960a",
-"fa_title": "شهادت نوجوان ۱۸ ساله فلسطینی به ضرب گلوله نظامیان صهیونیست در کرانه باختری",
-"paras": [
-"نیروهای ارتش رژیم صهیونیستی طی یورشی به شهرک بیت فجار در جنوب بیت‌لحم واقع در کرانه باختری اشغالی، یک نوجوان ۱۸ ساله به نام احمد ابو سال را به ضرب گلوله مستقیم به شهادت رساندند.",
-"تصاویر دوربین‌های مداربسته نشان می‌دهد که نظامیان صهیونیست این نوجوان را در حالی هدف قرار دادند که به تنهایی در ورودی یک فروشگاه در خیابانی خلوت ایستاده بود و هیچ‌گونه خطری ایجاد نمی‌کرد.",
-"این جوان که از ساکنان اردوگاه پناهندگان العروب بود، از ناحیه سینه هدف اصابت گلوله قرار گرفت. تلاش تیم‌های درمانی برای احیای وی بی‌نتیجه ماند و پس از انتقال به بیمارستان دولتی بیت جالا، شهادت او اعلام شد."
-]
-},
-"limited_access": false,
-"format_retries": 1
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"Hezbollah chief vows protests to continue, accuses Beirut of cowing to Israel and US",
 "Degel HaTorah rabbis seek final adjustments to military draft exemption plan",
 "Trump renames California forest after John Wayne",
 "Houthis report 91 Saudi air, missile attacks across Yemen in 24 hours",
@@ -3187,11 +3164,12 @@
 "Amnesty chief urges states backing ICC to stop appeasing US",
 "Coalition: Air defenses destroy Houthi drones targeting Riyadh",
 "Democrats will use their majority to end 'Trump's illegal war', Senator says",
-"IDF strikes senior Hamas terrorist in Gaza City following series of targeted killings"
+"IDF strikes senior Hamas terrorist in Gaza City following series of targeted killings",
+"Palestinian woman injured during Israeli raid last week succumbs"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 87,
+"gemini-3.1-flash-lite": 89,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3223,16 +3201,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "565a556ddbfd",
-"source": "Times of Israel",
-"fa_title": "هشدار رهبر حزب‌الله و متهم کردن بیروت به تسلیم در برابر آمریکا",
-"paras": [
-"شیخ نعیم قاسم، رهبر حزب‌الله لبنان، با تاکید بر تداوم اعتراضات، دولت لبنان را به تسلیم شدن در برابر خواسته‌های آمریکا و اسرائیل متهم کرد.",
-"وی اعلام کرد ارجاع پرونده محموله مواد منفجره توقیف‌شده به دادگاه عالی در راستای خدمت به منافع اسرائیل و با دستور آمریکا صورت گرفته است."
-],
-"fingerprint": "1b7672f58647d8cad9e76b076b68dcd5415081acdf6044692781e3a063d8d186"
-},
 {
 "id": "ce9506c52a9d",
 "source": "ynet",
@@ -3858,6 +3826,17 @@
 "مقامات امنیتی اسرائیل با اشاره به ترورهای اخیر در دستگاه امنیت داخلی حماس، مدعی شدند که این اقدامات ضربه‌ای به ساختاری است که آن را با «بسیج» ایران مقایسه می‌کنند. به ادعای این مقامات، هدف قرار دادن چهره‌های کلیدی حماس که دارای دانش سازمانی گسترده بودند، یک دستاورد عملیاتی برای اسرائیل محسوب می‌شود."
 ],
 "fingerprint": "c934d8f40d29d05eda799c9f4f5f816989ed1923bf97e49342c7241a28d866df"
+},
+{
+"id": "f34b9e6b4446",
+"source": "Middle East Eye",
+"fa_title": "شهادت یک زن فلسطینی بر اثر جراحات وارده در یورش نظامیان صهیونیست",
+"paras": [
+"رانیه فلاح احمد یاسین، زن ۴۰ ساله فلسطینی که هفته گذشته در جریان یورش نیروهای ارتش رژیم صهیونیستی به منزلش در روستای یاسوف هدف حمله قرار گرفته بود، به دلیل خونریزی شدید مغزی به شهادت رسید.",
+"خبرگزاری رسمی فلسطین، وفا، گزارش داد که این زن فلسطینی بر اثر جراحات ناشی از حمله نظامیان صهیونیست به خانه وی در روز سه‌شنبه گذشته جان باخته است.",
+"علاوه بر این، در تحولات اخیر کرانه باختری، نظامیان صهیونیست در یورش به روستای تایاسیر در شرق طوباس، موجب مصدومیت ۹ فلسطینی بر اثر استنشاق گاز اشک‌آور شدند و ۵ تن دیگر را نیز در شهرهای جنین، اریحا و بیت‌لحم بازداشت کردند."
+],
+"fingerprint": "a733fc490da0d01ee3a6e86c149062357900a139e93fbf01ec3abfeb020fc950"
 }
 ],
 "uncertain": [
@@ -4164,7 +4143,8 @@
 }
 ],
 "sent_times": [
-1796531454.2273254
+1796531454.2273254,
+1796532339.6891458
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
