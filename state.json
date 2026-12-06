@@ -1,6 +1,5 @@
 {
 "seen": {
-"802d454a770c": 1796282143.0442111,
 "a421a0768687": 1796282150.571163,
 "c00066f8203b": 1796282150.571164,
 "47d6e907d627": 1796282150.5711646,
@@ -3079,12 +3078,51 @@
 "db6e5b738f64": 1796540465.2642376,
 "b986068c3a32": 1796540465.2642379,
 "e2b147bb88f8": 1796540465.2642388,
-"5b7d4fc0666e": 1796540465.2642395
+"5b7d4fc0666e": 1796540465.2642395,
+"64411de9eb20": 1796541335.96054,
+"3b7e0ebbbea8": 1796541341.4232707,
+"7e3bda02f38b": 1796541341.423272,
+"3006d232c156": 1796541341.4232726,
+"dec212db05bc": 1796541341.4232736,
+"fe6c63b468cb": 1796541341.4232743,
+"459bbf691b8f": 1796541341.4232745
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "7e3bda02f38b",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-downs-another-houthi-drone-targeting-riyadh-region",
+"title": "Saudi-led coalition downs another Houthi drone targeting Riyadh region",
+"summary": "Saudi-led coalition downs another Houthi drone targeting Riyadh region A Houthi drone fired towards Saudi Arabia's Riyadh region was intercepted and destroyed by Saudi-led coalition's air defences, according to Turki al-Maliki, spokesman for the coalition. This is the second drone targeting the region that was destroyed since Sunday morning.",
+"ts": 1796541030,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796541341.4232666,
+"rank": 1,
+"priority": "normal",
+"update_of": "c0fa350e07a7",
+"previous_post": {
+"id": "c0fa350e07a7",
+"fa_title": "رهگیری و انهدام دو پهپاد انصارالله یمن توسط پدافند ائتلاف در ریاض",
+"paras": [
+"سرلشکر ترکی المالکی، سخنگوی ائتلاف تحت رهبری عربستان، از رهگیری و انهدام موفقیت‌آمیز دو فروند پهپاد انصارالله یمن که قصد حمله به ریاض را داشتند، خبر داد.",
+"این اقدام در حالی صورت می‌گیرد که ائتلاف سعودی اعلام کرده است حملات اخیر انصارالله یمن، زیرساخت‌های غیرنظامی از جمله تأسیسات نفتی و فرودگاه‌ها را هدف قرار داده و با واکنش نظامی متقابل مواجه شده است."
+]
+},
+"limited_access": true,
+"fa_title": "رهگیری و انهدام پهپاد دیگر انصارالله یمن در آسمان ریاض",
+"paras": [
+"ائتلاف تحت رهبری عربستان سعودی اعلام کرد که پدافند هوایی این ائتلاف یک فروند پهپاد دیگر متعلق به انصارالله یمن را که به سمت منطقه ریاض پرتاب شده بود، رهگیری و منهدم کرده است.",
+"به گفته سرلشکر ترکی المالکی، سخنگوی ائتلاف، این دومین پهپاد انصارالله یمن است که از صبح یکشنبه تاکنون در تلاش برای نفوذ به حریم هوایی منطقه ریاض، توسط سامانه‌های دفاعی ائتلاف سرنگون شده است."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"Araghchi says war on Iran has sparked internal debate over nuclear policy",
 "Explosive belts found on terrorists killed near Israeli-Syrian border, IDF says",
 "Bennett says Israel 'marching toward disaster' with Eisenkot-led minority government",
 "U.S. military executes Fort Hood shooter by firing squad",
@@ -3143,11 +3181,12 @@
 "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
 "Death toll from Israeli strike on Gaza apartment rises to four",
 "Croatia said to expel IRGC colonel serving as military attaché over Europe plots",
-"North Korea’s First Nuclear Submarine In Final Stage Of Construction"
+"North Korea’s First Nuclear Submarine In Final Stage Of Construction",
+"روسيا.. أول غواصة في العالم مزودة بصواريخ فرط صوتية تدخل الخدمة"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 106,
+"gemini-3.1-flash-lite": 108,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3179,16 +3218,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "8b87c6e35dcf",
-"source": "Haaretz",
-"fa_title": "عراقچی: حملات به تاسیسات هسته‌ای ایران بحث سیاست هسته‌ای را داغ کرد",
-"paras": [
-"عباس عراقچی، وزیر امور خارجه ایران، در مجمع دوحه اعلام کرد که حملات اخیر به تأسیسات هسته‌ای کشور، مباحثات و مناقشات داخلی را درباره تجدیدنظر در سیاست هسته‌ای تهران برانگیخته است.",
-"عراقچی همچنین تکرار کرد که برای ایران اهمیتی ندارد چه کسی در اسرائیل به قدرت برسد. این در حالی است که آنتونیو گوترش، دبیرکل سازمان ملل، در همان اجلاس حق تعیین سرنوشت فلسطینیان را کلید صلح منطقه‌ای خواند."
-],
-"fingerprint": "d280231de800877c45144295f41b7f5a270588e766e87dc6afbad1c333baf9d1"
-},
 {
 "id": "4b65d2007021",
 "source": "ynet",
@@ -3819,6 +3848,17 @@
 "کارشناسان نظامی معتقدند دستیابی به فناوری زیردریایی‌های اتمی، تغییری راهبردی در توان عملیاتی نیروی دریایی کره شمالی ایجاد خواهد کرد که امکان حضور طولانی‌مدت و پنهانی در آب‌های دوردست را برای این کشور فراهم می‌سازد."
 ],
 "fingerprint": "5423fbf29f19bbd8f0eb1cc4633404a464f3bf04f77f9f07690975aba28c0312"
+},
+{
+"id": "dec212db05bc",
+"source": "SdArabia",
+"fa_title": "ورود نخستین زیردریایی جهان با قابلیت شلیک موشک‌های مافوق صوت به ناوگان روسیه",
+"paras": [
+"نیروی دریایی روسیه از الحاق زیردریایی «پرم» از کلاس «یاسن-ام» به ناوگان عملیاتی خود خبر داد. این نخستین زیردریایی در جهان است که به‌طور اختصاصی برای حمل و شلیک موشک‌های کروز مافوق صوت «زیرکان» طراحی و ساخته شده است. این زیردریایی که ششمین فروند از کلاس یاسن-ام محسوب می‌شود، ۱۴ هزار تن وزن دارد و می‌تواند تا ۳۲ موشک کروز را حمل کند.",
+"موشک زیرکان با سرعت ۹ ماخ و برد ۱۰۰۰ کیلومتر، به عنوان نخستین موشک کروز مافوق صوت عملیاتی در جهان شناخته می‌شود. روسیه با استقرار این زیردریایی در ناوگان اقیانوس آرام، به دنبال تقویت توان بازدارندگی خود در برابر حضور نظامی ایالات متحده در منطقه و مقابله با ناوگان‌های بزرگ‌تر ناتو از طریق استراتژی نامتقارن و تکیه بر برتری موشکی است.",
+"زیردریایی‌های کلاس یاسن-ام با قابلیت حمله به اهداف دریایی و زمینی، جایگزین شناورهای قدیمی دوران جنگ سرد خواهند شد. طبق گزارش‌ها، این زیردریایی‌ها توانایی هدف قرار دادن تأسیسات نظامی کلیدی در فواصل دور را دارند و با توجه به استقرار زیردریایی پرم در اقیانوس آرام، روسیه قصد دارد توان عملیاتی خود را در شمال اقیانوس آرام و دریای اوخوتسک افزایش دهد."
+],
+"fingerprint": "5e62f911528f699446d80a0c821959d3140fc4c86d7adccd68c1b8d0d7ef0c34"
 }
 ],
 "uncertain": [
@@ -4126,7 +4166,8 @@
 ],
 "sent_times": [
 1796540468.0033863,
-1796540470.3507116
+1796540470.3507116,
+1796541344.7622163
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
