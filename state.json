@@ -2744,9 +2744,54 @@
 "3d141fd984a5": 1796599851.477154,
 "195dc671398a": 1796599851.4771547,
 "674e8e2dfcfe": 1796599851.477155,
-"3180316d666f": 1796599851.4771554
+"3180316d666f": 1796599851.4771554,
+"ddd3800ad547": 1796600738.7024012,
+"d8801d8d69d8": 1796600738.7024026,
+"08df84111797": 1796600738.7024028,
+"4c57ae358346": 1796600738.7024035
 },
-"pending": [],
+"pending": [
+{
+"id": "d8801d8d69d8",
+"url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+"title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+"summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
+"ts": 1796600209,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796600738.7023926,
+"rank": 0,
+"priority": "normal",
+"update_of": "eb3b648509de",
+"previous_post": {
+"id": "eb3b648509de",
+"fa_title": "پنتاگون اصطلاح آتش خودی را حذف کرد؛ تایید سقوط اف-۱۶ بر اثر هدف‌گیری اشتباه",
+"paras": [
+"فرماندهی مرکزی ایالات متحده (سنتکام) در بیانیه‌ای رسمی تایید کرد که سقوط جنگنده اف-۱۶ این کشور در نزدیکی تنگه هرمز در ۴ دسامبر، ناشی از «هدف‌گیری اشتباه» توسط یک هواپیمای دیگر آمریکایی بوده است. طبق ارزیابی‌های اولیه، این حادثه در محیطی عملیاتی و پرتنش رخ داده است.",
+"در تحولی جدید، وزارت جنگ آمریکا اعلام کرد که با مشورت دونالد ترامپ، استفاده از اصطلاح «آتش خودی» (Friendly Fire) را متوقف کرده و از این پس برای توصیف درگیری نیروهای خودی یا متحد، از عبارت «هدف‌گیری اشتباه» (Incorrect Targeting) استفاده خواهد کرد. سخنگوی این وزارتخانه تاکید کرد که هیچ‌چیز «دوستانه‌ای» در این نوع حوادث وجود ندارد.",
+"سنتکام اعلام کرد که تحقیقات کامل درباره این سانحه همچنان ادامه دارد. خلبان این جنگنده که پس از خروج اضطراری در آب‌های ساحلی عمان سقوط کرده بود، توسط یک شناور بدون سرنشین و بالگردهای امداد نجات یافت و در وضعیت جسمانی مناسبی قرار دارد. این حادثه در شرایطی رخ داد که تنش‌ها میان نیروهای آمریکایی و سپاه پاسداران در منطقه افزایش یافته است."
+]
+}
+},
+{
+"id": "4c57ae358346",
+"url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+"title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+"summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
+"ts": 1796599716,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796600738.7023993,
+"rank": 1,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "167ad54cb464",
@@ -2884,7 +2929,7 @@
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 79,
+"gemini-3.1-flash-lite": 80,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 18,
 "gemini-3.8-flash": 1,
