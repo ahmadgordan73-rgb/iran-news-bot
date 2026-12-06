@@ -1,8 +1,5 @@
 {
 "seen": {
-"f400db5480ed": 1796277644.2423325,
-"110e04043152": 1796277644.2423334,
-"9f30f5c5f2d3": 1796277644.2423337,
 "305338cb1d9b": 1796278546.8753264,
 "5a4b18dcfa95": 1796278546.8753278,
 "1850a5466e1f": 1796278546.8753288,
@@ -3087,12 +3084,14 @@
 "afea22f92600": 1796535931.9208739,
 "1cffd7c0b6ee": 1796535937.6035557,
 "d092f420929b": 1796535937.6035569,
-"9fcc23723dfc": 1796535937.6035573
+"9fcc23723dfc": 1796535937.6035573,
+"bf74d22ed02f": 1796536851.9237947,
+"4aa86781289b": 1796536858.1480877,
+"3ab647f6ce9e": 1796536858.1480892
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Houthis threaten to hit Riyadh towers after Saudis urge evacuation of Sanaa fuel depot",
 "Yemeni army reports 553 operations against Houthis, claims 121 fighters killed",
 "Iran’s FM acknowledges costly impact of US sanctions but shows no sign of backing down",
 "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
@@ -3151,11 +3150,12 @@
 "The execution of Nidal Hasan: a Reuters eyewitness account",
 "IDF reveals how troops and attack helicopters stopped armed cell near Syrian border",
 "Three Palestinians killed in Israeli strike on Gaza apartment, report says",
-"Doha Forum: Saudi Arabia says foreign ministers of five nations urge dialogue"
+"Doha Forum: Saudi Arabia says foreign ministers of five nations urge dialogue",
+"Netanyahu, Katz say Israel struck Hamas chief in Gaza amid shaky cease-fire"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 96,
+"gemini-3.1-flash-lite": 98,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3187,16 +3187,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "ff9c2a948963",
-"source": "Times of Israel",
-"fa_title": "تهدید انصارالله یمن به هدف قرار دادن برج‌های ریاض",
-"paras": [
-"در پی درخواست اائلاف تحت رهبری عربستان برای تخلیه انبار سوخت صنعا، نیروهای انصارالله یمن با صدور دستور تخلیه مواضع کلیدی در پایتخت عربستان، تهدید کردند که برج‌های شهر ریاض را هدف حملات خود قرار خواهند داد.",
-"در مقابل، ائتلاف تحت رهبری عربستان سعودی از آغاز «پاسخ نظامی قاطع» به حملات اخیر نیروهای انصارالله یمن خبر داده است."
-],
-"fingerprint": "2426d22d54a53c25be68934880ab7202f25e1c4c26214f4453ef8edb6fb5c0a4"
-},
 {
 "id": "b7284bd9558d",
 "source": "Arab News",
@@ -3825,6 +3815,16 @@
 "علاوه بر این نشست فراگیر، دیداری جداگانه نیز میان وزرای خارجه عربستان، پاکستان، مصر و ترکیه تحت عنوان گروه چهارجانبه (R4) برگزار شد. تمرکز اصلی این گروه کوچک‌تر بر تلاش‌های عملیاتی برای کاهش تنش‌ها و مهار بحران‌های جاری در منطقه بوده است که نشان‌دهنده تلاش‌های دیپلماتیک فشرده‌تر در حاشیه این مجمع است."
 ],
 "fingerprint": "4217d80dd391a0704882c2d1ad9f735fac3e2936e6edad623ffde9442db92f8b"
+},
+{
+"id": "3ab647f6ce9e",
+"source": "Haaretz",
+"fa_title": "تلاش اسرائیل برای ترور رئیس حماس در غزه",
+"paras": [
+"بنیامین نتانیاهو، نخست‌وزیر و اسرائیل کاتز، وزیر دفاع رژیم صهیونیستی اعلام کردند که ارتش این رژیم در یک عملیات ترور، نافذ صبیح، رئیس حماس در غزه را هدف قرار داده است. این حمله که در ساعات اولیه صبح یکشنبه انجام شد، طبق گزارش‌ها منجر به کشته شدن چهار نفر شده است.",
+"این عملیات در حالی صورت می‌گیرد که سه روز از اعلام استقرار ۵۰۰ نیروی حافظ صلح با حمایت آمریکا در غزه می‌گذرد. این اقدام در شرایطی انجام شده که وضعیت آتش‌بس در منطقه همچنان شکننده گزارش می‌شود."
+],
+"fingerprint": "b11a343a1107fabe5754098235fbab53f3e68ebc5bf61cbe24da3218808b6fe0"
 }
 ],
 "uncertain": [
@@ -4131,7 +4131,7 @@
 }
 ],
 "sent_times": [
-1796535939.939684
+1796536861.087313
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
