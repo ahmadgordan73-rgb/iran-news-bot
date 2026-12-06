@@ -1,16 +1,5 @@
 {
 "seen": {
-"1161e8207375": 1796271349.7640338,
-"b83f4a67049c": 1796271349.7640345,
-"e7fded50b402": 1796271349.764035,
-"0a69ed429f66": 1796271349.7640352,
-"4095c6165472": 1796271349.7640357,
-"83d1d336c74b": 1796271349.7640362,
-"fc91e9364471": 1796271349.7640374,
-"733c444b0afd": 1796271349.7640378,
-"7c801a031690": 1796272246.4585853,
-"33e723e429fe": 1796272246.4585865,
-"e5593252e733": 1796272246.4585872,
 "589924e8dce6": 1796273143.935524,
 "70cac0c7b5e0": 1796273145.1360636,
 "bf7b1ad891f2": 1796273145.1360648,
@@ -3102,12 +3091,43 @@
 "d05afcf1da49": 1796530543.0106947,
 "65579c56e369": 1796530543.0106952,
 "b815520ba3c9": 1796530543.010696,
-"80242f6e0e4c": 1796530543.0106962
+"80242f6e0e4c": 1796530543.0106962,
+"f34b9e6b4446": 1796531450.236444,
+"8f03e486ef17": 1796531450.2364447,
+"dbb6dc051ad6": 1796531450.2364454,
+"dcc29d3db0dd": 1796531450.236446
 },
-"pending": [],
+"pending": [
+{
+"id": "f34b9e6b4446",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-woman-injured-during-israeli-raid-last-week-succumbs",
+"title": "Palestinian woman injured during Israeli raid last week succumbs",
+"summary": "Palestinian woman injured during Israeli raid last week succumbs A 40-year-old Palestinians woman, Rania Fallah Ahmed Yassin, died from a severe brain haemorrhage sustained after Israeli forces raided her home in the village of Yasouf last Tuesday, the Palestinian news agency Wafa reported. On Saturday, Israeli forces shot dead 18-year-old Palestinian, Ahmed Muhammad Abdul Razeq Abu Sal, during a raid on the town of Beit Fajjar in the occupied West Bank. Wafa also reported that the Palestinian Red Crescent Society crews treated nine people suffering from tear gas inhalation during confrontations that erupted as Israeli forces raided the village of Tayasir, east of Tubas. Israeli forces also arrested five Palestinians during raids in Jenin, Jericho and Bethlehem.",
+"ts": 1796530828,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-09/Vessels%20near%20the%20Strait%20of%20Hormuz%2C%20as%20seen%20from%20Musandam%2C%20Oman%2C%2031%20August%202026%20%28Reuters%29.JPG",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796531450.2364402,
+"rank": 1,
+"priority": "normal",
+"update_of": "209ae35b960a",
+"previous_post": {
+"id": "209ae35b960a",
+"fa_title": "شهادت نوجوان ۱۸ ساله فلسطینی به ضرب گلوله نظامیان صهیونیست در کرانه باختری",
+"paras": [
+"نیروهای ارتش رژیم صهیونیستی طی یورشی به شهرک بیت فجار در جنوب بیت‌لحم واقع در کرانه باختری اشغالی، یک نوجوان ۱۸ ساله به نام احمد ابو سال را به ضرب گلوله مستقیم به شهادت رساندند.",
+"تصاویر دوربین‌های مداربسته نشان می‌دهد که نظامیان صهیونیست این نوجوان را در حالی هدف قرار دادند که به تنهایی در ورودی یک فروشگاه در خیابانی خلوت ایستاده بود و هیچ‌گونه خطری ایجاد نمی‌کرد.",
+"این جوان که از ساکنان اردوگاه پناهندگان العروب بود، از ناحیه سینه هدف اصابت گلوله قرار گرفت. تلاش تیم‌های درمانی برای احیای وی بی‌نتیجه ماند و پس از انتقال به بیمارستان دولتی بیت جالا، شهادت او اعلام شد."
+]
+},
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [],
 "posted_titles": [
-"Fort Hood terrorist Nidal Hasan to be executed by Army volunteers with up to 90 survivors, victims’ loved ones watching",
 "Hezbollah chief vows protests to continue, accuses Beirut of cowing to Israel and US",
 "Degel HaTorah rabbis seek final adjustments to military draft exemption plan",
 "Trump renames California forest after John Wayne",
@@ -3166,11 +3186,12 @@
 "Hegseth calls Fort Hood execution by firing squad ‘justice’",
 "Amnesty chief urges states backing ICC to stop appeasing US",
 "Coalition: Air defenses destroy Houthi drones targeting Riyadh",
-"Democrats will use their majority to end 'Trump's illegal war', Senator says"
+"Democrats will use their majority to end 'Trump's illegal war', Senator says",
+"IDF strikes senior Hamas terrorist in Gaza City following series of targeted killings"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 85,
+"gemini-3.1-flash-lite": 87,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3202,17 +3223,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "e418f05884b5",
-"source": "New York Post",
-"fa_title": "آماده‌سازی ارتش آمریکا برای اعدام عامل حمله تروریستی فورت هود",
-"paras": [
-"نضال حسن، عامل حمله تروریستی سال ۲۰۰۹ در پایگاه نظامی فورت هود، قرار است توسط جوخه تیرباران متشکل از نیروهای داوطلب ارتش آمریکا اعدام شود.",
-"این مراسم اعدام در یک محوطه کوچک فضای باز که ارتش ایالات متحده مخصوص این امر آماده کرده است برگزار خواهد شد.",
-"طبق گزارش‌های منتشر شده، انتظار می‌رود تا ۹۰ نفر از بازماندگان و قربانیان این حادثه به همراه دو نماینده رسانه‌ای در محل اعدام حضور داشته باشند."
-],
-"fingerprint": "eb11bd3b7dfb9fbbc7cbe8e5ec60686f4622a74068cb5092fa1509691c8f0729"
-},
 {
 "id": "565a556ddbfd",
 "source": "Times of Israel",
@@ -3837,6 +3847,17 @@
 "این اظهارات در حالی مطرح می‌شود که تنش‌های سیاسی در واشنگتن بر سر رویکرد نظامی دولت ترامپ در قبال ایران افزایش یافته است. گالگو تأکید کرد که حزب دموکرات مصمم است با استفاده از ابزارهای قانونی در کنگره، مانع از ادامه این مسیر نظامی شود."
 ],
 "fingerprint": "2fe69948d149fad37000f837e077c5f5462c488bf6c221ba2bdf05285bfabb19"
+},
+{
+"id": "8f03e486ef17",
+"source": "ynet",
+"fa_title": "ادامه ترورهای هدفمند ارتش اسرائیل علیه فرماندهان حماس در غزه",
+"paras": [
+"ارتش اسرائیل و سازمان امنیت داخلی این رژیم (شاباک) اعلام کردند که در جدیدترین عملیات خود، یکی از فرماندهان ارشد حماس را در شهر غزه هدف قرار داده‌اند. گزارش‌های فلسطینی حاکی از آن است که این حمله به یک آپارتمان مسکونی در مرکز شهر غزه صورت گرفته و منجر به شهادت یک نفر و مجروح شدن تعدادی دیگر شده است.",
+"این عملیات در حالی انجام شد که ارتش اسرائیل روز گذشته از ترور احمد اشرف فرج زحیون، معاون فرمانده یگان نخبه حماس و همچنین نضال عبدالغنی حسن ابوجزار، از دیگر نیروهای حماس در خان‌یونس خبر داده بود. پیش‌تر نیز منابع امنیتی اسرائیل مدعی ترور خالد ابوندا، مسئول بخش اقتصادی و مدیرکل وزارت آموزش حماس شده بودند.",
+"مقامات امنیتی اسرائیل با اشاره به ترورهای اخیر در دستگاه امنیت داخلی حماس، مدعی شدند که این اقدامات ضربه‌ای به ساختاری است که آن را با «بسیج» ایران مقایسه می‌کنند. به ادعای این مقامات، هدف قرار دادن چهره‌های کلیدی حماس که دارای دانش سازمانی گسترده بودند، یک دستاورد عملیاتی برای اسرائیل محسوب می‌شود."
+],
+"fingerprint": "c934d8f40d29d05eda799c9f4f5f816989ed1923bf97e49342c7241a28d866df"
 }
 ],
 "uncertain": [
@@ -4143,8 +4164,7 @@
 }
 ],
 "sent_times": [
-1796529654.9456358,
-1796529657.3939936
+1796531454.2273254
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
