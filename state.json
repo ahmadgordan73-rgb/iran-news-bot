@@ -1,13 +1,5 @@
 {
 "seen": {
-"3eae46ffa2e6": 1796286652.725675,
-"ef5e59f1fa84": 1796286652.7256763,
-"c7594e1cb138": 1796286652.7256775,
-"f869b37809bd": 1796286652.7256784,
-"1d30c697be73": 1796286652.725679,
-"a246f86a0c20": 1796286652.72568,
-"e8ee5ceaec14": 1796286652.725681,
-"827aace8d07f": 1796286652.7256813,
 "4b340d7f0bcd": 1796287551.4946797,
 "e5ad65fbc75e": 1796287551.494681,
 "2bb2c67ccc76": 1796287551.4946814,
@@ -3069,12 +3061,15 @@
 "e078c296da0e": 1796545845.3515134,
 "451a6057c564": 1796545845.3515146,
 "b01ae0f3c94a": 1796545845.351515,
-"5959132b7b2f": 1796545845.3515155
+"5959132b7b2f": 1796545845.3515155,
+"fc89ddd90156": 1796546734.526879,
+"9f0e83f0777e": 1796546734.527005,
+"72eda83088b3": 1796546740.0079083,
+"e41b9b1ad457": 1796546740.0079095
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"IDF says weapons found on bodies of six gunmen killed in southern Syria",
 "Trump reacts to execution of ‘vicious murderer’ Nidal Hasan for Fort Hood massacre: ‘Act of Justice’",
 "Border Patrol Chief gives blunt response to Native American tribe fighting Trump’s wall in court",
 "Israeli forces kill teenager in Beit Fajar in West Bank",
@@ -3133,13 +3128,14 @@
 "Will Beirut be declared a security zone?",
 "Lebanon’s Aoun warns against escalation after pro-Hezbollah protests",
 "Bennett defectors set to receive three ministries, security cabinet seats in Eisenkot government",
-"Three arrested over suspected murder of Palestinian man in West Bank"
+"Three arrested over suspected murder of Palestinian man in West Bank",
+"Israel's Eisenkot races to form government as Sunday deadline looms"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 3,
+"gemini-3.1-flash-lite": 4,
 "gemini-3.7-flash": 1,
-"gemini-3.6-flash": 2
+"gemini-3.6-flash": 3
 },
 "exhausted": {},
 "models": {
@@ -3162,16 +3158,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "93bf587b4159",
-"source": "Haaretz",
-"fa_title": "کشفیات جدید ارتش اسرائیل از اجساد ۶ فرد مسلح در جنوب سوریه",
-"paras": [
-"ارتش اسرائیل اعلام کرد در بازرسی از اجساد ۶ فرد مسلح که روز جمعه در جنوب سوریه کشته شدند، علاوه بر کمربندهای انتحاری و تفنگ، نارنجک‌اندازهای آرپی‌جی نیز کشف شده است.",
-"بر اساس این گزارش، ارتش اسرائیل هنوز موفق به تشخیص هویت یا وابستگی سازمانی این افراد مسلح نشده است."
-],
-"fingerprint": "e0aeb183e86f7bef214fa32abf7901f6b567af5037fa179a5ed0f39d175bd9f9"
-},
 {
 "id": "be68e15e0821",
 "source": "New York Post",
@@ -3800,6 +3786,16 @@
 "پلیس اسرائیل و پلیس تشکیلات خودگردان فلسطين تحقیقات خود را درباره کشته شدن یک مرد ۳۵ ساله فلسطینی در نزدیکی اورشلیم آغاز کرده‌اند. در جریان این پرونده، سه مظنون که همگی ساکن شرق اورشلیم هستند بازداشت شده و تحت بازجویی قرار دارند."
 ],
 "fingerprint": "3c0a2a394419f7a0d52f8107595429950a6725649649637d10c7ca9a9463e7f5"
+},
+{
+"id": "e41b9b1ad457",
+"source": "France 24",
+"fa_title": "تلاش آیزنکوت برای تشکیل کابینه اسرائیل در آستانه پایان مهلت قانونی",
+"paras": [
+"گادی آیزنکوت تا نیمه‌شب یکشنبه مهلت دارد تا کابینه جدید اسرائیل را برای برکناری بنیامین نتانیاهو از قدرت تشکیل دهد یا خواستار تمدید دو هفته‌ای این مهلت شود.",
+"این رئیس سابق ستاد کل ارتش اسرائیل روز جمعه اعلام کرد که هفته آینده دولت پیشنهادی خود را حتی بدون داشتن اکثریت به رأی کنست خواهد گذاشت."
+],
+"fingerprint": "1412ebd636e7303588a1ec9fa955d5816afb8a98e8951eea4e290661f4c993dd"
 }
 ],
 "uncertain": [
@@ -4106,9 +4102,8 @@
 }
 ],
 "sent_times": [
-1796545071.467755,
-1796545073.895515,
-1796545848.0894337
+1796545848.0894337,
+1796546742.3964896
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
