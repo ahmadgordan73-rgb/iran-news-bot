@@ -1,11 +1,5 @@
 {
 "seen": {
-"8ec938b4c76a": 1796284855.1341069,
-"44d3a13a0a3f": 1796284855.134108,
-"d1e3c3c65261": 1796284855.1341088,
-"fa466aaa95b7": 1796284855.134109,
-"381459250bf1": 1796284855.1341093,
-"1800e1f41d1a": 1796284855.1341097,
 "a996a40cb18a": 1796285748.4883482,
 "292e80c38e46": 1796285748.488349,
 "6fe6abf17734": 1796285748.48835,
@@ -3070,62 +3064,14 @@
 "075404a872f7": 1796543159.1810837,
 "483b1d9fac60": 1796543162.9011362,
 "74e24e5750ca": 1796543162.9011374,
-"859a57d09925": 1796543162.9011385
+"859a57d09925": 1796543162.9011385,
+"a6fe74bd8ca3": 1796544046.2790494,
+"85018178fbd3": 1796544052.8385122,
+"fb63a9bcc482": 1796544052.8385136
 },
-"pending": [
-{
-"id": "74e24e5750ca",
-"url": "https://nypost.com/2026/12/06/us-news/mike-waltz-vows-to-be-a-fighter-for-trump-as-next-white-house-press-secretary/",
-"title": "Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary",
-"summary": "Waltz affirmed his loyalty to the president in his first public appearance since being picked for the job.",
-"ts": 1796542499,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fu-s-ambassador-united-nations-151054373.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796543162.9011328,
-"rank": 0,
-"priority": "normal"
-}
-],
-"ready": [
-{
-"id": "a8d4a495cfa7",
-"url": "https://www.arabnews.com/middle-east/will-beirut-be-declared-a-security-zone-3015413",
-"title": "Will Beirut be declared a security zone?",
-"summary": "Recent clashes in Beirut, prompted by Hezbollah-led protests, have renewed calls from lawmakers to declare the city a 'security zone' and implement stricter security measures, including increased military presence and road checkpoints. Legal experts note that while disturbances warrant concern, a state of emergency may not yet be justified under Lebanese law, and enforcing previous decisions to keep Beirut weapons-free remains a significant challenge.",
-"ts": 1796541752.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796542250.2764232,
-"rank": 3,
-"priority": "normal",
-"update_of": "b9561b2b6038",
-"previous_post": {
-"id": "b9561b2b6038",
-"fa_title": "نخست‌وزیر لبنان اعتراضات حزب‌الله را اقدام جنگی خواند",
-"paras": [
-"نواف سلام، نخست‌وزیر لبنان با محکوم کردن درگیری‌های اخیر در بیروت، معترضانی را که به گفته او از طرفداران حزب‌الله هستند به انجام «اقدامات جنگی» متهم کرد و از زخمی شدن بیش از ۸۰ نیروی نظامی و امنیتی خبر داد.",
-"این درگیری‌ها پس از آن شدت گرفت که نعیم قاسم، رهبر حزب‌الله لبنان، از آغاز کمپینی برای دفاع از موجودیت این گروه از طریق اعتراضات و نافرمانی مدنی خبر داد."
-]
-},
-"limited_access": true,
-"fa_title": "درخواست‌ها برای اعلام بیروت به عنوان منطقه امنیتی",
-"paras": [
-"در پی درگیری‌های اخیر در بیروت که با اعتراضات حزب‌الله همراه بود، برخی قانون‌گذاران لبنانی خواستار اعلام این شهر به عنوان «منطقه امنیتی» و تشدید تدابیر نظامی، از جمله ایجاد ایست‌وبازرسی‌های جاده‌ای شده‌اند.",
-"کارشناسان حقوقی معتقدند با وجود نگرانی‌ها، وضعیت فعلی ممکن است هنوز توجیه‌کننده اعلام وضعیت اضطراری نباشد. همچنین اجرای تصمیمات پیشین برای عاری‌سازی بیروت از سلاح، همچنان چالشی بزرگ برای مقامات این کشور باقی مانده است."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"pending": [],
+"ready": [],
 "posted_titles": [
-"UK spy chief describes a new era of \"unpeace\", in rare speech at Doha Forum",
-"Belgian king meets UNIFIL chief in south Lebanon town where Israel struck Hezbollah",
 "Houthi missile alert interrupts Assala concert in Riyadh",
 "OMB chief still wants $1.5T for defense, but Dems signal that’s ‘not realistic’",
 "New Details On China’s Orbital Missile Interceptor Test From America’s Top General In The Pacific",
@@ -3183,24 +3129,18 @@
 "Hamas announces its readiness to cooperate with peacekeeping forces in Gaza",
 "Saudi-led coalition downs another Houthi drone targeting Riyadh region",
 "Six Israelis, including IDF soldier, arrested on suspicion of spying for Iran",
-"Israeli settlers are targeting West Bank workers to cripple civilian life"
+"Israeli settlers are targeting West Bank workers to cripple civilian life",
+"Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary",
+"Will Beirut be declared a security zone?"
 ],
 "usage": {
-"day": "2026-12-05",
-"gemini-3.1-flash-lite": 111,
-"gemini-3.6-flash": 14,
-"gemini-3.8-flash": 9,
-"gemini-3.5-flash": 17,
+"day": "2026-12-06",
+"gemini-3.1-flash-lite": 1,
 "gemini-3.7-flash": 1
 },
-"exhausted": {
-"gemini-3.6-flash": true,
-"gemini-3.5-flash": true,
-"gemini-3.8-flash": true,
-"gemini-3.7-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-12-05",
+"day": "2026-12-06",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
@@ -3219,27 +3159,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "8c1eaf89e549",
-"source": "Euronews",
-"fa_title": "هشدار رئیس سازمان اطلاعات خارجی بریتانیا درباره تهدیدهای هوش مصنوعی و بحران‌های منطقه‌ای",
-"paras": [
-"بلز مترولی، رئیس سازمان اطلاعات خارجی بریتانیا (MI6)، در سخنرانی خود در نشست دوحه قطر هشدار داد که جهان با شتاب گرفتن تهدیدهای ناشی از هوش مصنوعی و افزایش تنش‌های بین‌المللی در آستانه ورود به دوره‌ای از «ناامنی و بی‌ثباتی» قرار گرفته است. وی با تاکید بر لزوم کنترل انسانی بر سامانه‌های هوش مصنوعی، خواهان همکاری بین‌المللی برای جلوگیری از خارج شدن کنترل این فناوری شد.",
-"رئیس MI6 با اشاره به وضعیت خاورمیانه ادعا کرد که اقدامات ایران، از جمله حملات موشکی و پهپادی و تهدید تنگه هرمز، می‌تواند ریسک شعله‌ور شدن مجدد جنگ را افزایش دهد. او راهکار دستیابی به صلح پایدار، امنیت دریانوردی و حل موضوع هسته‌ای ایران را دیپلماسی و بازسازی اعتماد دانست و در پیامی مستقیم، شعری از مولوی را خطاب به تهران قرائت کرد.",
-"مترولی همچنین به بررسی نقش چین و روسیه در معادلات جهانی پرداخت و بر لزوم حفظ خطوط ارتباطی با پکن برای مدیریت بحران تاکید کرد. او در خصوص جنگ اوکراین نیز با اعلام وارد آمدن تلفات سنگین به نیروهای روس، اتهاماتی را درباره حملات سایبری و جنگ شناختی روسیه علیه کشورهای اروپایی مطرح کرد."
-],
-"fingerprint": "96413559a7e933c77fcabbf1a7c9501a736f41153e42fd7d4b7fde50fc3d9c8f"
-},
-{
-"id": "8f59048c9459",
-"source": "Times of Israel",
-"fa_title": "دیدار پادشاه بلژیک با فرمانده نیروهای یونيفل در جنوب لبنان",
-"paras": [
-"فیلیپ، پادشاه بلژیک، در جریان سفر به شهرک جنگ‌زده تبنین در جنوب لبنان، با فرمانده نیروهای موقت سازمان ملل متحد (یونیفل) دیدار کرد.",
-"این منطقه پیشتر هدف حملات شدید اسرائیل علیه حزب‌الله قرار گرفته بود و در این بازدید، گزارش جامع آخرین وضعیت میدانی به پادشاه بلژیک ارائه شد."
-],
-"fingerprint": "8761940038841d5c673a9bf18f243638afdb534cf3fb20e94b9c883648b22786"
-},
 {
 "id": "446fb6ac181d",
 "source": "The New Arab",
@@ -3860,6 +3779,27 @@
 "مسئولان فنی شرکت‌های آب و برق اعلام کرده‌اند که از زمان آغاز جنگ غزه، فعالیت‌های نظامی و خشونت‌های شهرک‌نشینان در کرانه باختری تشدید شده و تنها در یک مورد، ۱۱۱ حمله علیه کارکنان و تاسیسات ثبت شده است. با وجود شکایت‌های رسمی، پلیس اسرائیل در بسیاری از موارد اقدامی علیه مهاجمان انجام نداده است."
 ],
 "fingerprint": "586caefab27ab8d2c31a76d7f6c7631669021b8c80ad77ddea231cbd2580ba24"
+},
+{
+"id": "74e24e5750ca",
+"source": "New York Post",
+"fa_title": "مایک والتز: سخنگوی جدید کاخ سفید برای دفاع از سیاست‌های ترامپ خواهم بود",
+"paras": [
+"مایک والتز، سفیر آمریکا در سازمان ملل که به‌تازگی از سوی دونالد ترامپ به‌عنوان سخنگوی بعدی کاخ سفید منصوب شده است، در همایش دفاع ملی ریگان اعلام کرد که نقش یک «مدافع» و «جنگجو» را برای رئیس‌جمهور ایفا خواهد کرد. ترامپ این انتصاب را جمعه‌شب و در جریان سفر با هواپیمای اختصاصی ریاست‌جمهوری اعلام کرد و قرار است والتز کار خود را از اول ژانویه آغاز کند. والتز با اشاره به تجربیاتش در کنگره و مذاکرات فشرده دیپلماتیک در سازمان ملل، خود را کاملاً آماده رویارویی با کنگره تحت کنترل دموکرات‌ها دانست.",
+"سخنگوی جدید کاخ سفید پیش از این به‌عنوان مشاور امنیت ملی ترامپ فعالیت می‌کرد، اما پس از افشای تصادفی اضافه شدن یک خبرنگار به گروه محرمانه سیگنال پیرامون حملات علیه انصارالله یمن، به نمایندگی در سازمان ملل منتقل شد. او در مسئولیت جدید خود موظف خواهد بود در برابر برنامه‌های گسترده دموکرات‌های کنگره برای تحقیق و تفحص از دولت، از مواضع و تصمیمات کاخ سفید حمایت کرده و افکار عمومی را همراه کند.",
+"والتز در این نشست ضمن دفاع جدی از سیاست‌های دولت ترامپ در قبال ایران و اوکراین، به تبیین رویکرد واشنگتن علیه تهران پرداخت. او مدعی شد آمریکا اوضاع را تحت کنترل دارد و با تحمیل ویرانی اقتصادی به ایران پیش می‌رود؛ وضعیتی که به گفته او هیچ کشوری قادر به تحمل آن نیست. والتز وظیفه خود را اقناع شهروندان آمریکایی درباره اهمیت جلوگیری از دستیابی ایران به سلاح هسته‌ای دانست و هم‌زمان از آمادگی دولت برای توافق با رهبران دموکرات سخن گفت."
+],
+"fingerprint": "2d6991d01352298f1e2859a4492c4b8a8c2302f3206c4243fb12c40a8446c62e"
+},
+{
+"id": "a8d4a495cfa7",
+"source": "Arab News",
+"fa_title": "درخواست‌ها برای اعلام بیروت به عنوان منطقه امنیتی",
+"paras": [
+"در پی درگیری‌های اخیر در بیروت که با اعتراضات حزب‌الله همراه بود، برخی قانون‌گذاران لبنانی خواستار اعلام این شهر به عنوان «منطقه امنیتی» و تشدید تدابیر نظامی، از جمله ایجاد ایست‌وبازرسی‌های جاده‌ای شده‌اند.",
+"کارشناسان حقوقی معتقدند با وجود نگرانی‌ها، وضعیت فعلی ممکن است هنوز توجیه‌کننده اعلام وضعیت اضطراری نباشد. همچنین اجرای تصمیمات پیشین برای عاری‌سازی بیروت از سلاح، همچنان چالشی بزرگ برای مقامات این کشور باقی مانده است."
+],
+"fingerprint": "1df3c139f1fc93dba18e195d3eee8e905e522dbcdd4a0dacf8e0b248de7ae722"
 }
 ],
 "uncertain": [
@@ -4166,8 +4106,8 @@
 }
 ],
 "sent_times": [
-1796543163.368725,
-1796543165.7889469
+1796544069.0786624,
+1796544071.4112208
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
