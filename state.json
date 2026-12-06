@@ -1,12 +1,5 @@
 {
 "seen": {
-"0f92f2f671a4": 1796264143.455327,
-"2c8cc5ab3be6": 1796264143.455329,
-"64c23358e08b": 1796264143.455501,
-"d5716b407aa9": 1796264144.5697584,
-"4eae3e167c49": 1796264144.5697594,
-"c635de5412c5": 1796264144.56976,
-"5e710711ada5": 1796264144.5697603,
 "820ffb3c15ac": 1796265067.4722943,
 "fb38f3064d3a": 1796265946.96819,
 "2cbd4a358bdd": 1796265946.9682739,
@@ -3109,12 +3102,37 @@
 "e84b40e7ce7e": 1796522456.9814637,
 "55c8c2d921ab": 1796522456.9814649,
 "615cb4577489": 1796522456.9814658,
-"4a6a533d4f2a": 1796522456.9814665
+"4a6a533d4f2a": 1796522456.9814665,
+"b33391a7cfd0": 1796523336.6581476,
+"7918c93d47fc": 1796523336.6581647,
+"7270c211d0aa": 1796523336.6582355,
+"d56612d2c941": 1796523341.6715536,
+"ea824fac6e16": 1796523341.6715543,
+"eeed6ce1aa38": 1796523341.6715546,
+"4800a86dab7f": 1796523341.671555,
+"7027e4220ccf": 1796523341.6715558,
+"290adee7ba98": 1796523341.6715567
 },
-"pending": [],
+"pending": [
+{
+"id": "4800a86dab7f",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+"title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+"summary": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+"ts": 1796522438,
+"date_verified": true,
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-01.56.51-1796522341.png?resize=1200%2C675",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796523341.6715522,
+"rank": 2,
+"priority": "normal",
+"limited_access": false
+}
+],
 "ready": [],
 "posted_titles": [
-"IDF eliminates two Hamas operatives working to rebuild military capabilities in Gaza",
 "Hezbollah chief vows more protests against Lebanese government",
 "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
 "Yemen's Houthis threaten to hit Saudi skyscraper, Aramco HQ",
@@ -3173,14 +3191,15 @@
 "Syria arrests suspects in 2013 Quneitra massacre as accountability drive gathers pace",
 "Saudi-led coalition air defences intercept Houthi drone over Riyadh region",
 "Araghchi, Prince Faisal call for 'preventing escalation of insecurity'",
-"Daesh cell leader in Daraa killed as Syrian security forces pursue extremists"
+"Daesh cell leader in Daraa killed as Syrian security forces pursue extremists",
+"GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 72,
+"gemini-3.1-flash-lite": 73,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
-"gemini-3.5-flash": 15
+"gemini-3.5-flash": 16
 },
 "exhausted": {
 "gemini-3.6-flash": true
@@ -3205,17 +3224,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "cd111d0656f8",
-"source": "ynet",
-"fa_title": "کشته شدن دو فرمانده حماس در حملات هوایی ارتش اسرائیل به غزه",
-"paras": [
-"ارتش اسرائیل و سازمان اطلاعات و امنیت داخلی (شاباک) در بیانیه‌ای مشترک از کشته شدن دو عضو حماس در جریان حملات هوایی هدفمند به نوار غزه خبر دادند. طبق این بیانیه، «نضال عبد الغنی حسن ابو جزر» در خان یونس و «احمد اشرف فرج زحیون»، جانشین فرمانده یک واحد در نیروهای زبده نخبه، در شهر غزه هدف قرار گرفتند.",
-"دستگاه‌های امنیتی اسرائیل مدعی شدند این دو فرد در تلاش برای بازسازی توانمندی‌های نظامی حماس و طراحی حملاتی علیه نیروها و شهروندان اسرائیلی در طول جنگ بودند و اقدامات آنها نقض سیستماتیک توافق آتش‌بس محسوب می‌شد.",
-"بر اساس ارزیابی‌های نظامی اسرائیل، جنبش حماس با وجود از دست دادن بخش عمده‌ای از توان رزمی خود، همچنان به جذب نیرو و جایگزینی فرماندهان کشته‌شده ادامه می‌دهد؛ در مقابل، حماس نیز اسرائیل را به نقض مداوم آتش‌بس از طریق انجام حملات هوایی متهم کرده است."
-],
-"fingerprint": "d1e8aee344e5e3638ebbd3b423f2dd78e596db2f408c7a877f11157f86f3dfd6"
-},
 {
 "id": "3e902f8e6b47",
 "source": "Al-Monitor",
@@ -3839,6 +3847,17 @@
 "این اقدام در پی حمله اخیر منسوب به داعش انجام شد که نگرانی‌ها درباره سواستفاده این گروه از خلاءهای امنیتی در سوریه را افزایش داده و موجب شد نیروهای امنیتی سرکوب تروریست‌ها را در مناطق مختلف شدت بخشند."
 ],
 "fingerprint": "b1c315fa259b0dd0c2975ecf8cfa2dc4e19f25b38012e2369de5172009bb5ca1"
+},
+{
+"id": "ea824fac6e16",
+"source": "Breaking Defense",
+"fa_title": "تغییر استراتژی جمهوری‌خواهان برای تأمین بودجه دفاعی آمریکا",
+"paras": [
+"کن کالیورت، رئیس کمیته فرعی تخصیص اعتبارات دفاعی مجلس نمایندگان آمریکا، اعلام کرد با بن‌بست در طرح تطبیق بودجه ۳۵۰ میلیارد دلاری، دولت ترامپ و جمهوری‌خواهان مجبورند بودجه دفاعی را به صورت مرحله‌ای و تدریجی افزایش دهند تا بتوانند به سقف مدنظر ۱.۵ تریلیون دلاری در سال ۲۰۲۷ برسند.",
+"با متوقف شدن فرایند تطبیق بودجه، تمرکز کنگره بر تصویب یک قطعنامه ادامه اعتبار معطوف شده است که تا ماه مارس بودجه دولت را تأمین می‌کند. جولز هرست، حسابرس پنتاگون، در این نشست اشاره کرد که وزارت دفاع در نظر دارد حدود ۴۵ میلیارد دلار بودجه فوری برای تأمین و تسریع تولید مهمات حیاتی اختصاص دهد.",
+"کالیورت هشدار داد که در صورت عدم تأمین بودجه‌های درخواستی، پروژه‌های عمده‌ای مانند سامانه گنبد طلایی، پهپادها، جنگنده‌های اف-۳۵ و صنایع کشتی‌سازی متضرر خواهند شد و این امر بیشترین آسیب را به شرکت‌های نوآفرین (استارت‌آپ‌های) حوزه دفاعی وارد خواهد کرد."
+],
+"fingerprint": "dedd919d5fa46477aaf26be113d1dfd01032b0b519c46eb6ad20ea22bd24037c"
 }
 ],
 "uncertain": [
@@ -4145,7 +4164,8 @@
 }
 ],
 "sent_times": [
-1796522458.8816774
+1796522458.8816774,
+1796523347.386382
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
