@@ -1,13 +1,5 @@
 {
 "seen": {
-"4c4bd54d58d6": 1796267742.3951855,
-"f1f5d0dd1d41": 1796267742.3952174,
-"e4473a3bbdb5": 1796267742.395963,
-"8781817e72ac": 1796267742.3959646,
-"bba62c5139ef": 1796267747.5682197,
-"1743e1f8fdab": 1796267747.5682206,
-"9657fe91cdab": 1796267747.568221,
-"0ea15a7a1337": 1796267747.568222,
 "18c5d7f9b597": 1796268652.1497128,
 "eb45ab479692": 1796268652.1503258,
 "b67d4b29c683": 1796268652.1503282,
@@ -3114,12 +3106,12 @@
 "6db49cd9c246": 1796526056.50832,
 "356e061dd0b5": 1796526935.0407054,
 "1317c010287e": 1796526935.0407069,
-"1b6e46e24c3b": 1796526935.0407076
+"1b6e46e24c3b": 1796526935.0407076,
+"76f19e8f7126": 1796527846.1679535
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
 "Iran ready for diplomacy if US agrees to Tehran's demands, Araghchi says",
 "Eisenkot weighs announcing new government before mandate expires",
 "Fort Hood terrorist Nidal Hasan to be executed by Army volunteers with up to 90 survivors, victims’ loved ones watching",
@@ -3178,11 +3170,12 @@
 "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
 "Yemeni forces claim eight Taiz airstrikes, Houthis accused of targeting ambulances",
 "As Israel prepares to revive terrorist death penalty, here's how executions are carried out worldwide",
-"Hegseth calls Fort Hood execution by firing squad ‘justice’"
+"Hegseth calls Fort Hood execution by firing squad ‘justice’",
+"Amnesty chief urges states backing ICC to stop appeasing US"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 78,
+"gemini-3.1-flash-lite": 80,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3214,16 +3207,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "e19b097ce120",
-"source": "France 24",
-"fa_title": "بررسی احتمال نقش آتش خودی در سقوط اف-۱۶ آمریکا در تنگه هرمز",
-"paras": [
-"شبکه فرانس ۲۴ اعلام کرد احتمال دارد جنگنده اف-۱۶ ایالات متحده که روز جمعه در نزدیکی تنگه هرمز سقوط کرد، هدف آتش خودی قرار گرفته باشد.",
-"اگرچه ارتش ایران پیشتر اعلام کرده بود این هواپیما بر اثر شلیک اشتباه یک اف-۱۶ دیگر آمریکایی سرنگون شده، ارتش آمریکا هنوز این روایت را تأیید نکرده و سنتکام اعلام کرده تحقیقات درباره علل حادثه ادامه دارد."
-],
-"fingerprint": "fd57f48606ebf58c8d57c4f4df8482aa90a04fa1650bc8a55eda049ae5876dec"
-},
 {
 "id": "6d0fa7042589",
 "source": "Middle East Eye",
@@ -3849,6 +3832,17 @@
 "طبق اعلام مقامات، این نخستین مورد اجرای حکم اعدام توسط جوخه آتش در ارتش آمریکا از زمان جنگ جهانی دوم تاکنون محسوب می‌شود."
 ],
 "fingerprint": "5bdae53ba5358cf62699629d7396de6f8d98b4cae744619b9e97dfe9733fd355"
+},
+{
+"id": "76f19e8f7126",
+"source": "Middle East Eye",
+"fa_title": "فراخوان عفو بین‌الملل برای مقابله با فشارهای آمریکا علیه دیوان کیفری بین‌المللی",
+"paras": [
+"اگنس کالامار، دبیرکل سازمان عفو بین‌الملل، از کشورهای حامی دیوان کیفری بین‌المللی خواست تا در برابر سیاست‌های تهدیدآمیز و تحریم‌های ایالات متحده علیه این نهاد قضایی تسلیم نشوند. او تأکید کرد که انجام گفتگو با واشنگتن در شرایطی که قضات دیوان با تهدید و صدور حکم بازداشت مواجه هستند، بی‌معناست و کشورهای عضو نباید با «قربانی کردن» عدالت، به دنبال جلب رضایت آمریکا باشند.",
+"کالامار برای مقابله با این فشارها، پیشنهاد کرد که دیوان کیفری بین‌المللی هرچه سریع‌تر برای افتتاح یک حساب حاکمیتی در بانک مرکزی اروپا اقدام کند. وی با استناد به ماده ۲۳ اساسنامه این بانک، تصریح کرد که این مسیر قانونی برای سازمان‌های بین‌المللی فراهم است و کشورهای عضو اتحادیه اروپا باید در نشست ۱۷ دسامبر کمیسیون اروپا، حمایت صریح خود را از این درخواست اعلام کنند.",
+"دبیرکل عفو بین‌الملل همچنین خواستار فعال‌سازی قوانین مسدودکننده اتحادیه اروپا و کشورهای عضو برای مقابله با تبعیت بیش از حد شرکت‌ها از تحریم‌های آمریکا شد. وی با بیان اینکه هدف اصلی تحریم‌های واشنگتن ایجاد ترس است، از دولت‌ها خواست تا با شجاعت در برابر این اقدامات ایستادگی کنند و از دیوان به عنوان تنها امید قربانیان برای دستیابی به عدالت، دفاع کنند."
+],
+"fingerprint": "7a444311ea5c5af0819470a037346c695d0924025137c58465b20482022ae2b5"
 }
 ],
 "uncertain": [
@@ -4155,7 +4149,7 @@
 }
 ],
 "sent_times": [
-1796526936.8924751
+1796527848.9306254
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
