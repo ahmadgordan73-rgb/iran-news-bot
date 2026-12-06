@@ -1,24 +1,5 @@
 {
 "seen": {
-"2095ccb4a99d": 1796337950.231142,
-"d69e58f180e6": 1796337950.2311432,
-"4d3c99e6fb31": 1796337950.2311437,
-"4abdbd532171": 1796337950.2311444,
-"7e48ab6c3c9c": 1796337950.231145,
-"f73a3c043bb7": 1796337950.2311451,
-"f3599ea1ef42": 1796337950.2311454,
-"8c1fe913b570": 1796337950.2311456,
-"6235ef8a86e5": 1796337950.2311468,
-"af368bfdfc3c": 1796337950.231148,
-"9981cf7f742c": 1796338842.678054,
-"a1a80742fe38": 1796338842.678056,
-"84244ebb8e84": 1796338842.6780577,
-"06ea865e065f": 1796338846.464303,
-"373ebbe3afcc": 1796338846.4643044,
-"f6fdd44a5e19": 1796338846.4643054,
-"93c913bc051b": 1796338846.4643059,
-"21c46287e07c": 1796338846.464306,
-"1461935bb9e3": 1796338846.4643068,
 "ee3fbf697d32": 1796339742.4458876,
 "d989cbe2eb91": 1796339742.4462698,
 "4ddfb5f0bb35": 1796339744.9983668,
@@ -2754,23 +2735,45 @@
 "7cfc4cb571e6": 1796597142.964178,
 "69de655763bd": 1796597142.9641788,
 "18e4d0323a00": 1796597142.9641793,
-"eee82e25036a": 1796597142.9641798
+"eee82e25036a": 1796597142.9641798,
+"3e20208628b8": 1796598051.9937952,
+"4ec2084ebfc2": 1796598058.7790277,
+"e5cfc1cd24fc": 1796598058.7790284,
+"2c325ec83fea": 1796598058.779029,
+"17db629afb66": 1796598058.7790296,
+"38086875721d": 1796598058.7790306,
+"c0b53ac08924": 1796598058.7790308,
+"4b349c428e0c": 1796598058.779031
 },
-"pending": [],
-"ready": [
+"pending": [
 {
-"id": "eb3b648509de",
-"url": "https://defence-blog.com/u-s-military-blames-own-aircraft-for-f-16-loss-near-hormuz/",
-"title": "U.S. military blames own aircraft for F-16 loss near Hormuz",
-"summary": "The U.S. Air Force F-16 that went down near the Strait of Hormuz on Friday was brought down by another American aircraft, U.S. Central Command said Sunday, in its first account of what caused the loss. “CENTCOM’s preliminary assessment indicates that a U.S. Air Force F-16 pilot conducted an emergency ejection on Dec. 4 due […]",
-"ts": 1796596339,
+"id": "38086875721d",
+"url": "https://www.ynetnews.com/article/sy00o06fxml",
+"title": "Creating the next Hezbollah? Iran-aligned militia moves to claim Syrian anger at Israel",
+"summary": "Two years after Israeli troops entered southern Syria following the fall of Bashar al-Assad, growing resentment over Israel’s military presence is creating an opening for a group called Uli al-Baas",
+"ts": 1796597188,
 "date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_207.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1796597142.964163,
+"added": 1796598058.7790146,
 "rank": 0,
+"priority": "normal"
+},
+{
+"id": "4ec2084ebfc2",
+"url": "https://www.arabnews.com/world/us-defense-department-replaces-friendly-fire-with-incorrect-targeting-3015494",
+"title": "US Defense Department replaces ‘friendly fire’ with ‘incorrect targeting’",
+"summary": "The US Department of Defense has decided to replace the term 'friendly fire' with 'incorrect targeting' to eliminate its misleading connotation, according to Pentagon spokesperson Sean Parnell. This change follows a recent incident where a US Air Force F-16 was mistakenly targeted by another US aircraft, forcing the pilot to eject. The Pentagon emphasized the importance of accurate terminology in the context of military engagements.",
+"ts": 1796597837.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796598058.7790198,
+"rank": 1,
 "priority": "normal",
 "update_of": "98f6dbca4b38",
 "previous_post": {
@@ -2781,65 +2784,50 @@
 "سنتکام اعلام کرد که این سانحه در محیطی عملیاتی و پس از تهدیدات پهپادی و موشکی سپاه پاسداران علیه کشتی‌های تجاری و نیروهای آمریکایی به وقوع پیوسته است. تحقیقات کامل درباره جزئیات این حادثه همچنان ادامه دارد.",
 "در حالی که واشنگتن علت سقوط را خطای انسانی اعلام کرده، خبرگزاری مهر مدعی شده است که این جنگنده توسط سامانه پدافندی ۱۵ خرداد ارتش ایران سرنگون شده است. خلبان این جنگنده پس از خروج اضطراری نجات یافته و در وضعیت جسمانی مناسبی قرار دارد."
 ]
-},
-"limited_access": false,
-"fa_title": "پنتاگون اصطلاح آتش خودی را حذف کرد؛ تایید سقوط اف-۱۶ بر اثر هدف‌گیری اشتباه",
-"paras": [
-"فرماندهی مرکزی ایالات متحده (سنتکام) در بیانیه‌ای رسمی تایید کرد که سقوط جنگنده اف-۱۶ این کشور در نزدیکی تنگه هرمز در ۴ دسامبر، ناشی از «هدف‌گیری اشتباه» توسط یک هواپیمای دیگر آمریکایی بوده است. طبق ارزیابی‌های اولیه، این حادثه در محیطی عملیاتی و پرتنش رخ داده است.",
-"در تحولی جدید، وزارت جنگ آمریکا اعلام کرد که با مشورت دونالد ترامپ، استفاده از اصطلاح «آتش خودی» (Friendly Fire) را متوقف کرده و از این پس برای توصیف درگیری نیروهای خودی یا متحد، از عبارت «هدف‌گیری اشتباه» (Incorrect Targeting) استفاده خواهد کرد. سخنگوی این وزارتخانه تاکید کرد که هیچ‌چیز «دوستانه‌ای» در این نوع حوادث وجود ندارد.",
-"سنتکام اعلام کرد که تحقیقات کامل درباره این سانحه همچنان ادامه دارد. خلبان این جنگنده که پس از خروج اضطراری در آب‌های ساحلی عمان سقوط کرده بود، توسط یک شناور بدون سرنشین و بالگردهای امداد نجات یافت و در وضعیت جسمانی مناسبی قرار دارد. این حادثه در شرایطی رخ داد که تنش‌ها میان نیروهای آمریکایی و سپاه پاسداران در منطقه افزایش یافته است."
-],
-"format_version": 3,
-"short_format": false
+}
 },
 {
-"id": "69de655763bd",
-"url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-"title": "Qatar PM says Middle East security must come from within the region",
-"summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
-"ts": 1796595596,
+"id": "e5cfc1cd24fc",
+"url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+"title": "Watch: What hurdles remain before a new Israeli government forms?",
+"summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+"ts": 1796597519,
 "date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15b587ec82-1796584839.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
 "lang": "انگلیسی",
-"added": 1796597142.96417,
-"rank": 1,
+"added": 1796598058.7790241,
+"rank": 2,
 "priority": "normal",
-"limited_access": false,
-"fa_title": "نخست‌وزیر قطر: امنیت خاورمیانه باید توسط کشورهای منطقه تامین شود",
+"update_of": "5087a69f4615",
+"previous_post": {
+"id": "5087a69f4615",
+"fa_title": "گادی آیزنکوت تشکیل دولت جدید اسرائیل را به رئیس‌جمهور اعلام کرد",
 "paras": [
-"شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر و وزیر خارجه قطر در مجمع دوحه تاکید کرد که همکاری با ایالات متحده باید صرفاً بر امور دفاعی متمرکز باشد و نباید به ابزاری برای حمله یا تعرض علیه همسایگان تبدیل شود. وی تصریح کرد که امنیت پایدار در خاورمیانه تنها توسط کشورهای همین منطقه ایجاد می‌شود.",
-"وی با اشاره به تلاش‌های شش‌ماهه قطر برای احیای توافق میان واشنگتن و تهران، هر تماس میان طرفین را گامی کوچک به سوی صلح دانست. آل ثانی همچنین بر لزوم حل مسئله فلسطین تاکید کرد و گفت که منطقه تنها پس از بازگشت حقوق فلسطینیان آماده عادی‌سازی روابط با اسرائیل خواهد بود و ثبات بدون حل این بحران ممکن نیست.",
-"در حاشیه این مجمع، نخست‌وزیر قطر با مقامات ایران، عربستان، ترکیه و پاکستان درباره کاهش تنش‌ها و هماهنگی‌های منطقه‌ای گفتگو کرد. سخنگوی وزارت خارجه ایران نیز در شبکه اجتماعی ایکس از دیدار با همتای قطری خود با محوریت تقویت همکاری‌های رسانه‌ای و هماهنگی در روابط دوجانبه خبر داد."
-],
-"format_version": 3,
-"short_format": false
+"گادی آیزنکوت، رهبر حزب یش‌عتید، دقایقی پیش از پایان مهلت قانونی، به اسحاق هرتزوگ، رئیس‌جمهور اسرائیل، رسماً اطلاع داد که موفق به تشکیل کابینه شده است. او اکنون باید برای کسب رأی اعتماد، دولت خود را به کنست معرفی کند.",
+"مراسم تحلیف دولت جدید به‌طور آزمایشی برای روز چهارشنبه برنامه‌ریزی شده است، هرچند این زمان‌بندی به نتیجه مذاکرات نهایی با حزب ارتدوکس «یهودیت توراتی» بستگی دارد. آیزنکوت تأکید کرده که هدف او تشکیل دولتی برای تمامی شهروندان اسرائیل و جلوگیری از برگزاری انتخابات مجدد است.",
+"با اعلام این خبر، مسئولیت حقوقی به رئیس کنست واگذار شده است تا جلسه علنی برای معرفی دولت را ظرف هفت روز آینده برگزار کند. آیزنکوت برای پیروزی در رأی اعتماد، نیازمند اکثریت مطلق ۶۱ کرسی نیست و می‌تواند با اتکا به حمایت‌های خارجی یا آرای ممتنع، دولت اقلیت تشکیل دهد."
+]
+}
 },
 {
-"id": "8d6f56dab7a1",
-"url": "https://nosi.org/2026/12/06/righting-the-ship-building-a-relevant-us-navy-fleet-for-twenty-first-century-deterrence-and-combat/",
-"title": "Righting the Ship: Building a Relevant US Navy Fleet for Twenty-First-Century Deterrence and Combat",
-"summary": "Hudson Institute – The US Navy should not sleepwalk into irrelevance. Instead of attempting to recapture the lost fleet and industrial base of a bygone era, the US government needs to “right the ship” by building a force to compete rather than dominate. The Navy has a window during which private companies are accelerating production, defense spending is increasing, and lessons from Ukraine to Iran are fresh. It needs to exploit this opportunity or risk losing the ability to protect freedom of the seas or US interests outside America’s own hemisphere.",
-"ts": 1796596377,
+"id": "2c325ec83fea",
+"url": "https://www.axios.com/2026/12/06/gop-2028-presidential-election-jump-ball",
+"title": "Why the GOP presidential primary is a \"jump ball\"",
+"summary": "Before last month's midterms, the 2028 GOP presidential nomination was JD Vance 's for the taking. No longer. \"We just have a jump ball on our hands now,\" retiring Sen. Steve Daines (R-Mont.) told Axios in a brief interview. Why it matters: The midterm wipeout for Republicans has left MAGA's future more in doubt than ever since Donald Trump descended the escalator 11 years ago. Zoom in: Before the midterms, Vance was such an odds-on favorite that there were few supposed Republican challengers beyond Texas Sen. Ted Cruz. The picture has changed. Florida Gov. Ron DeSantis, who would've been laughed out of a greenroom in October, now looks like an OK bet to run. Sens. Rand Paul of Kentucky, Tom Cotton of Arkansas and Rick Scott of Florida have signaled an openness to running that wasn't there before the Nov. 3 election. Secretary of State Marco Rubio led Vance in one early state matchup poll , is leading the VP in one national survey and is gaining on him in yet another . (Note: Rubio has said he won't run against Vance.) Between the lines: Republicans see little upside to jumping into the 2028 race early — and considerable downside. Presidential hopefuls traditionally benefit from having a long runway to introduce themselves to primary voters, but Republicans say the opposite may be true this cycle. Running for the GOP nomination means articulating a vision for the post-Trump Republican Party — a politically perilous exercise while Trump is still in the White House. That's especially true for more traditionally conservative Republicans, such as Cruz and former Virginia Gov. Glenn Youngkin, whose policy prescriptions differ from Trump's in key respects. Friction point: At the heart of Vance's potential 2028 troubles is the same problem GOP candidates faced in November: Trump, whose approval ratings are inversely proportional to his recognition of how bad they are. Republicans widely expect Trump to aggressively insert himself into the 2028 presidential primary, either intentionally or unintentionally. Almost no one believes it'll be good for the GOP. \"I love the president. I don't love how JD is going to have to deal with this,\" said one Republican who speaks frequently with the vice president. \"It's impossible to escape the president's shadow for him — or anyone, really.\" What to watch: Many Republicans weighing a run for the White House aren't rushing to assemble campaign teams or preparing to declare early. It's the opposite — this is a play for time. They figure that the longer prospective candidates wait to declare, the less time Trump has to undermine their candidacies. Republicans who openly position themselves for 2028 also risk being seen by Trump and his supporters as more interested in their own political futures than in helping the president succeed during his last two years in office. With Vance the early favorite for the nomination, other prospective GOP candidates have an incentive to wait and see how his political standing evolves and whether he shows signs of vulnerability. Democratic prospects for president, on the other hand, have an incentive to get out early and establish themselves as leaders of the opposition to Trump. In effect, Trump is accelerating the pace of the 2028 Democratic primary — and likely slowing down the Republican one. Who to watch: Speculation continues to swirl around Rubio, despite his insistence that he wouldn't run against Vance. From governors' mansions, Republicans Youngkin, Brian Kemp (Georgia) and Sarah Huckabee Sanders (Arkansas) are often floated. Some see the less \"Trumpy\" candidates as having a stronger pitch post-midterms. \"If a Republican were going to win in 2028, it's like a Youngkin-Kemp ticket,\" another Republican senator told Axios. \"People who are thoughtful, pragmatic conservatives is exactly what our party needs to elevate right now.\" \"Four months ago, it would have been Vance-Rubio — done. Like, best of luck,\" the senator said. \"Now, four months later, we're in a different spot.\"",
+"ts": 1796597408,
 "date_verified": true,
-"img": "https://2.gravatar.com/avatar/b788c136c272484654e7bee8b3787971bce7784a708e3dff6f3825ea2f5c4412?s=96&d=identicon&r=G",
-"source": "NOSI",
+"img": "https://images.axios.com/44sdZAG5YmAKdHmhpDh1rWghiKw=/0x0:1920x1080/1366x768/2026/12/04/1796416240680.jpeg",
+"source": "Axios",
 "country": "آمریکا",
 "lang": "انگلیسی",
-"added": 1796597142.9641728,
+"added": 1796598058.7790267,
 "rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "هشدار اندیشکده هادسون درباره لزوم بازسازی ناوگان دریایی آمریکا",
-"paras": [
-"اندیشکده هادسون در گزارشی با هشدار نسبت به خطر انفعال نیروی دریایی ایالات متحده، خواستار تغییر رویکرد این نیرو از «سلطه‌گری» به «رقابت» شد. این گزارش تاکید می‌کند که نیروی دریایی آمریکا نباید در پی بازسازی ناوگان دوران گذشته باشد، بلکه باید برای بازدارندگی در قرن بیست و یکم بازطراحی شود.",
-"نویسندگان این گزارش معتقدند واشنگتن در حال حاضر فرصتی طلایی در اختیار دارد که با بهره‌گیری از افزایش بودجه دفاعی و شتاب گرفتن تولیدات بخش خصوصی، توانمندی‌های خود را ارتقا دهد. این گزارش به ضرورت درس‌آموزی از تحولات نظامی اخیر از اوکراین تا ایران اشاره دارد.",
-"طبق این تحلیل، اگر نیروی دریایی آمریکا از این فرصت برای نوسازی و رقابت استفاده نکند، توانایی خود را برای حفاظت از آزادی دریانوردی و تامین منافع ایالات متحده در خارج از نیمکره غربی از دست خواهد داد. این گزارش بر لزوم انطباق با واقعیت‌های جدید نظامی تاکید جدی دارد."
+"priority": "normal"
+}
 ],
-"format_version": 3,
-"short_format": false
-},
+"ready": [
 {
 "id": "d595bb01c055",
 "url": "https://nosi.org/2026/12/06/chinas-mysterious-trimaran-is-an-ultra-modular-uncrewed-arsenal-ship/",
@@ -2866,9 +2854,6 @@
 }
 ],
 "posted_titles": [
-"What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-"Behind the Curtain: Two lame ducks",
-"Armenia seeks talks with US, Europe as plans to process Iranian oil held up by sanctions",
 "The Unlikely Answer to Russia’s Jet-Powered Drones",
 "How Vance will play his cards in the run-up to 2028",
 "Eisenkot Has Until Midnight to Form a New Israeli Government and Unseat Netanyahu",
@@ -2925,11 +2910,14 @@
 "Netherlands: Hundreds march in The Hague in support of the ICC",
 "With hours to spare, Eisenkot announces he has formed a government, paving the way to oust Netanyahu",
 "Houthi attack on Saudi Farasan Island power plant results in no injuries, Saudi-led coalition says",
-"In 1st interview since party’s collapse, Bennett says he never hid talks with Netanyahu"
+"In 1st interview since party’s collapse, Bennett says he never hid talks with Netanyahu",
+"U.S. military blames own aircraft for F-16 loss near Hormuz",
+"Qatar PM says Middle East security must come from within the region",
+"Righting the Ship: Building a Relevant US Navy Fleet for Twenty-First-Century Deterrence and Combat"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 75,
+"gemini-3.1-flash-lite": 76,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 18,
 "gemini-3.8-flash": 1,
@@ -2961,38 +2949,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2c81f48313f6",
-"source": "Al Jazeera",
-"fa_title": "ابهام در علت سقوط جنگنده اف-۱۶ آمریکا در نزدیکی تنگه هرمز",
-"paras": [
-"در حالی که دو روز از سقوط یک فروند جنگنده اف-۱۶ نیروی هوایی آمریکا در نزدیکی تنگه هرمز می‌گذرد، روایت‌های متناقضی درباره علت این حادثه مطرح شده است. مقامات نظامی ایران که ابتدا مدعی سرنگونی این جنگنده توسط پدافند هوایی شده بودند، این ادعا را پس گرفتند و اکنون مدعی هستند که این هواپیما بر اثر شلیک خودی سقوط کرده است.",
-"فرماندهی مرکزی آمریکا (سنتکام) ضمن تأیید نجات خلبان، اعلام کرده است که علت سقوط همچنان تحت بررسی است. مقامات آمریکایی احتمال «شلیک خودی» توسط یک جنگنده دیگر را رد نکرده‌اند، اما تأکید دارند که سایر احتمالات از جمله نقص فنی یا عوامل دیگر نیز در دست بررسی است.",
-"گزارش‌ها حاکی از آن است که در عملیات نجات خلبان از آب‌های تنگه هرمز، از یک قایق بدون سرنشین مدل «سارونیک کورسر» استفاده شده است. این پهپاد دریایی که مجهز به دوربین‌های حرارتی و رادار است، خلبان را از منطقه خطر خارج کرده و به تیم‌های امداد و نجات تحویل داده است."
-],
-"fingerprint": "ab9bb815520ae96ca77f738f1a1069058cbfd864620731950dd4f5b12151f0a4"
-},
-{
-"id": "da3810774b2a",
-"source": "Axios",
-"fa_title": "دوران «اردک لنگ» در واشنگتن؛ ترامپ و شومر در پایان راه",
-"paras": [
-"با آغاز سال جدید میلادی، واشنگتن شاهد وضعیتی تاریخی خواهد بود که در آن هم رئیس‌جمهور و هم رهبر اکثریت سنا در وضعیت «اردک لنگ» (پایان دوره مسئولیت) قرار دارند. چاک شومر اعلام کرده است که در انتخابات ۲۰۲۸ شرکت نخواهد کرد و به ۴۸ سال فعالیت سیاسی خود پایان می‌دهد.",
-"این همزمانی باعث شده است که هر دو چهره سیاسی با چالش کاهش نفوذ و رقابت جانشینان برای تصاحب جایگاه آن‌ها مواجه شوند. شومر تأکید کرده که در ماه‌های باقی‌مانده بدون نگرانی از انتخابات پیش‌رو، بر ایجاد تغییرات ساختاری تمرکز خواهد کرد."
-],
-"fingerprint": "da66e1b557590fc29954cb3f86f0324c4e4864d63ef204c600e29a167aa65204"
-},
-{
-"id": "96823aa34f4e",
-"source": "Jerusalem Post",
-"fa_title": "چالش ارمنستان در پالایش نفت ایران به دلیل تحریم‌های غرب",
-"paras": [
-"نیکول پاشینیان، نخست‌وزیر ارمنستان، تأیید کرد که برنامه‌های این کشور برای ساخت پالایشگاهی جهت فرآوری نفت خام ایران به دلیل تحریم‌های غرب علیه تهران متوقف شده است. تأمین‌کنندگان تجهیزات به دلیل ترس از تحریم‌های آمریکا، از همکاری در این پروژه خودداری کرده‌اند.",
-"این در حالی است که روابط اقتصادی و نظامی ارمنستان و ایران در حال گسترش است. گزارش‌ها نشان می‌دهد ارمنستان در رژه نظامی اخیر خود از سامانه‌های پدافندی «مجید» و بمب‌های هدایت‌شونده «یاسین» ساخت ایران استفاده کرده است.",
-"تجارت دوجانبه ارمنستان و ایران در سال ۲۰۲۵ به ۷۶۸ میلیون دلار رسید که نسبت به سال ۲۰۲۰ دو برابر شده است. با وجود فشارهای آمریکا برای اجرای تحریم‌ها، دو کشور همچنان بر همکاری‌های استراتژیک در حوزه‌های انرژی، فناوری و نظامی تأکید دارند."
-],
-"fingerprint": "9d9951d08cbb2f568b614a3f1c05afded0641f9371111dd96cc22ae7742d518e"
-},
 {
 "id": "8046bcbfa365",
 "source": "The Atlantic",
@@ -3585,6 +3541,39 @@
 "او با وجود جدایی اعضای حزب، تأکید کرد که همچنان به نمایندگانی که از او جدا شدند احترام می‌گذارد."
 ],
 "fingerprint": "dd602964a81403dd1fd5e01c0e3c144f223969c2a5c707e5b996880597355bc6"
+},
+{
+"id": "eb3b648509de",
+"source": "Defence Blog",
+"fa_title": "پنتاگون اصطلاح آتش خودی را حذف کرد؛ تایید سقوط اف-۱۶ بر اثر هدف‌گیری اشتباه",
+"paras": [
+"فرماندهی مرکزی ایالات متحده (سنتکام) در بیانیه‌ای رسمی تایید کرد که سقوط جنگنده اف-۱۶ این کشور در نزدیکی تنگه هرمز در ۴ دسامبر، ناشی از «هدف‌گیری اشتباه» توسط یک هواپیمای دیگر آمریکایی بوده است. طبق ارزیابی‌های اولیه، این حادثه در محیطی عملیاتی و پرتنش رخ داده است.",
+"در تحولی جدید، وزارت جنگ آمریکا اعلام کرد که با مشورت دونالد ترامپ، استفاده از اصطلاح «آتش خودی» (Friendly Fire) را متوقف کرده و از این پس برای توصیف درگیری نیروهای خودی یا متحد، از عبارت «هدف‌گیری اشتباه» (Incorrect Targeting) استفاده خواهد کرد. سخنگوی این وزارتخانه تاکید کرد که هیچ‌چیز «دوستانه‌ای» در این نوع حوادث وجود ندارد.",
+"سنتکام اعلام کرد که تحقیقات کامل درباره این سانحه همچنان ادامه دارد. خلبان این جنگنده که پس از خروج اضطراری در آب‌های ساحلی عمان سقوط کرده بود، توسط یک شناور بدون سرنشین و بالگردهای امداد نجات یافت و در وضعیت جسمانی مناسبی قرار دارد. این حادثه در شرایطی رخ داد که تنش‌ها میان نیروهای آمریکایی و سپاه پاسداران در منطقه افزایش یافته است."
+],
+"fingerprint": "daedf749ea15996f10e8c08e1bb577bf9811101d9d80b59695adee0efb1088f4"
+},
+{
+"id": "69de655763bd",
+"source": "Al Jazeera",
+"fa_title": "نخست‌وزیر قطر: امنیت خاورمیانه باید توسط کشورهای منطقه تامین شود",
+"paras": [
+"شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر و وزیر خارجه قطر در مجمع دوحه تاکید کرد که همکاری با ایالات متحده باید صرفاً بر امور دفاعی متمرکز باشد و نباید به ابزاری برای حمله یا تعرض علیه همسایگان تبدیل شود. وی تصریح کرد که امنیت پایدار در خاورمیانه تنها توسط کشورهای همین منطقه ایجاد می‌شود.",
+"وی با اشاره به تلاش‌های شش‌ماهه قطر برای احیای توافق میان واشنگتن و تهران، هر تماس میان طرفین را گامی کوچک به سوی صلح دانست. آل ثانی همچنین بر لزوم حل مسئله فلسطین تاکید کرد و گفت که منطقه تنها پس از بازگشت حقوق فلسطینیان آماده عادی‌سازی روابط با اسرائیل خواهد بود و ثبات بدون حل این بحران ممکن نیست.",
+"در حاشیه این مجمع، نخست‌وزیر قطر با مقامات ایران، عربستان، ترکیه و پاکستان درباره کاهش تنش‌ها و هماهنگی‌های منطقه‌ای گفتگو کرد. سخنگوی وزارت خارجه ایران نیز در شبکه اجتماعی ایکس از دیدار با همتای قطری خود با محوریت تقویت همکاری‌های رسانه‌ای و هماهنگی در روابط دوجانبه خبر داد."
+],
+"fingerprint": "aaef131b5b42e8b24bb1431aef11eb0a0a7f77e78bbd67f09a341cd46d78f0cf"
+},
+{
+"id": "8d6f56dab7a1",
+"source": "NOSI",
+"fa_title": "هشدار اندیشکده هادسون درباره لزوم بازسازی ناوگان دریایی آمریکا",
+"paras": [
+"اندیشکده هادسون در گزارشی با هشدار نسبت به خطر انفعال نیروی دریایی ایالات متحده، خواستار تغییر رویکرد این نیرو از «سلطه‌گری» به «رقابت» شد. این گزارش تاکید می‌کند که نیروی دریایی آمریکا نباید در پی بازسازی ناوگان دوران گذشته باشد، بلکه باید برای بازدارندگی در قرن بیست و یکم بازطراحی شود.",
+"نویسندگان این گزارش معتقدند واشنگتن در حال حاضر فرصتی طلایی در اختیار دارد که با بهره‌گیری از افزایش بودجه دفاعی و شتاب گرفتن تولیدات بخش خصوصی، توانمندی‌های خود را ارتقا دهد. این گزارش به ضرورت درس‌آموزی از تحولات نظامی اخیر از اوکراین تا ایران اشاره دارد.",
+"طبق این تحلیل، اگر نیروی دریایی آمریکا از این فرصت برای نوسازی و رقابت استفاده نکند، توانایی خود را برای حفاظت از آزادی دریانوردی و تامین منافع ایالات متحده در خارج از نیمکره غربی از دست خواهد داد. این گزارش بر لزوم انطباق با واقعیت‌های جدید نظامی تاکید جدی دارد."
+],
+"fingerprint": "b81120238dfcbee49f10e46500e186a8ec315aa4454e20e765dbe7761259a86d"
 }
 ],
 "uncertain": [
@@ -3891,9 +3880,9 @@
 }
 ],
 "sent_times": [
-1796596252.9694834,
-1796596255.3139563,
-1796596257.66103
+1796598059.3403392,
+1796598061.8519232,
+1796598064.3893776
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
