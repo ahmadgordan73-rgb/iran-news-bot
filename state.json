@@ -2757,10 +2757,59 @@
 "437af9ffaa60": 1796590873.9630277,
 "9d24ad371f71": 1796590873.963028,
 "960ddefe141a": 1796590873.9630296,
-"8b14f7bd5a12": 1796590873.96303
+"8b14f7bd5a12": 1796590873.96303,
+"4000dd51dc0c": 1796591733.4306538,
+"c0e0f5fea11d": 1796591733.4307692,
+"6a6f0f0eb955": 1796591733.4307816,
+"d481d430c678": 1796591733.4307895,
+"126735c088ff": 1796591733.430812,
+"e994c7d73120": 1796591733.430816,
+"6af52c1260ad": 1796591734.43618,
+"4b96b2feaf2a": 1796591734.4361815,
+"4014aecfa2d5": 1796591734.4361818,
+"c46cd5135aac": 1796591734.4361825,
+"02c545c01386": 1796591734.436183,
+"98254573e5b3": 1796591734.4361837,
+"3a68a0ddba04": 1796591734.4361844,
+"4b8532f3800e": 1796591734.436185,
+"2a312ac298fc": 1796591734.4361851,
+"79c6fc280350": 1796591734.4361854
 },
 "pending": [],
 "ready": [
+{
+"id": "4014aecfa2d5",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-opposition-leader-eisenkot-announces-new-government",
+"title": "Israeli opposition leader Eisenkot announces new government",
+"summary": "Israeli opposition leader Eisenkot announces new government Israeli opposition leader Gadi Eisenkot announced that he has formed an emergency government and will seek a confidence vote in the next few days to replace Prime Minister Benjamin Netanyahu. The Knesset vote will settle whether to approve Eisenkot and his coalition of centrist, right and left-wing parties to unseat Netanyahu and his far-right partners. \"I did it!\", Eisenkot said in a post on X and explained in a separate video statement that he will form a new emergency government first, and from there, he \"will continue negotiations to expand it from a stable and strong position\". Read more: Israeli opposition leader Eisenkot announces new government In this file photo, former military chief Gadi Eisenkot gives a thumbs-up following the exit polls at his party headquarters, on the evening of Israel's national election, in Tel Aviv, Israel 28 October 2026 (Reuters)",
+"ts": 1796591407,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/images-story/Palestinians%20react%20near%20rubble%20following%20Israeli%20forces%27%20withdrawal%20from%20the%20area%2C%20after%20Israel%20and%20Hamas%20agreed%20on%20the%20Gaza%20ceasefire%2C%20in%20Khan%20Younis%2C%20in%20the%20southern%20Gaza%20Strip%2C%20October%2010%2C%202025-reuters_0.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796591734.4361777,
+"rank": 1,
+"priority": "normal",
+"update_of": "4c7f40f3d002",
+"previous_post": {
+"id": "4c7f40f3d002",
+"fa_title": "گادی آیزنکوت از تشکیل دولت جدید در اسرائیل خبر داد",
+"paras": [
+"گادی آیزنکوت، رهبر اپوزیسیون اسرائیل، روز یکشنبه اعلام کرد که موفق به تشکیل کابینه جدید شده است. او قصد دارد در روزهای آینده برای جایگزینی بنیامین نتانیاهو، از پارلمان رأی اعتماد بگیرد.",
+"این اعلامیه در حالی صادر شد که مهلت قانونی آیزنکوت برای تشکیل دولت رو به پایان بود. او بدون دستیابی به توافق نهایی با حزب ارتدوکس «یهودیت توراتی» این خبر را اعلام کرد و اکنون یک هفته فرصت دارد تا دولت خود را به رأی بگذارد."
+]
+},
+"limited_access": false,
+"fa_title": "گادی آیزنکوت از تشکیل دولت اضطراری در اسرائیل خبر داد",
+"paras": [
+"گادی آیزنکوت، رهبر اپوزیسیون اسرائیل، اعلام کرد که موفق به تشکیل یک دولت اضطراری شده است. او قصد دارد در روزهای آینده برای جایگزینی بنیامین نتانیاهو و ائتلاف راست افراطی او، از کنست رأی اعتماد بگیرد.",
+"آیزنکوت با انتشار پیامی در شبکه اجتماعی ایکس و یک بیانیه ویدیویی، تأکید کرد که پس از تشکیل این دولت اضطراری، مذاکرات خود را برای گسترش کابینه از موضعی باثبات و قدرتمند ادامه خواهد داد. این اقدام تلاشی برای کنار زدن نتانیاهو از قدرت است.",
+"سرنوشت این دولت جدید به رأی‌گیری پارلمان بستگی دارد. در این رأی‌گیری مشخص خواهد شد که آیا ائتلاف آیزنکوت متشکل از احزاب میانه‌رو، راست و چپ، موفق به کسب اکثریت برای برکناری نتانیاهو و شرکای او خواهد شد یا خیر."
+],
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "9d24ad371f71",
 "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-06/ty-article/.premium/netanyahu-echoes-white-nationalist-nick-fuentes-saying-eisenkot-to-weaken-israel/000001a2-4cfb-dee8-a5be-ecffd4ae0000",
@@ -2872,7 +2921,7 @@
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 62,
+"gemini-3.1-flash-lite": 64,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 18,
 "gemini-3.8-flash": 1,
