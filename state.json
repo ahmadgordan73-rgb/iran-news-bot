@@ -1,14 +1,5 @@
 {
 "seen": {
-"c084ed3c1054": 1796275844.3729143,
-"d56ca3101986": 1796275844.372916,
-"e9670572ce16": 1796275844.3729165,
-"bf74d22ed02f": 1796276740.818367,
-"55bfef26a6b6": 1796276741.5131896,
-"f8a4a91913f3": 1796276741.5131912,
-"7fc78d94f341": 1796276741.5131922,
-"91de1b839ad3": 1796276741.513193,
-"902b5a5e56b2": 1796276741.5131931,
 "f400db5480ed": 1796277644.2423325,
 "110e04043152": 1796277644.2423334,
 "9f30f5c5f2d3": 1796277644.2423337,
@@ -3092,12 +3083,15 @@
 "c487b7a21895": 1796534135.8937309,
 "a4d61d21eb73": 1796534135.8937323,
 "89b3e05c7c74": 1796534135.8937328,
-"e4693e74cfd3": 1796535043.678329
+"e4693e74cfd3": 1796535043.678329,
+"afea22f92600": 1796535931.9208739,
+"1cffd7c0b6ee": 1796535937.6035557,
+"d092f420929b": 1796535937.6035569,
+"9fcc23723dfc": 1796535937.6035573
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"In Doha, Araghchi says attacks on Iran have sparked debate over nuclear policy",
 "Houthis threaten to hit Riyadh towers after Saudis urge evacuation of Sanaa fuel depot",
 "Yemeni army reports 553 operations against Houthis, claims 121 fighters killed",
 "Iran’s FM acknowledges costly impact of US sanctions but shows no sign of backing down",
@@ -3156,11 +3150,12 @@
 "Palestinian woman injured during Israeli raid last week succumbs",
 "The execution of Nidal Hasan: a Reuters eyewitness account",
 "IDF reveals how troops and attack helicopters stopped armed cell near Syrian border",
-"Three Palestinians killed in Israeli strike on Gaza apartment, report says"
+"Three Palestinians killed in Israeli strike on Gaza apartment, report says",
+"Doha Forum: Saudi Arabia says foreign ministers of five nations urge dialogue"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 94,
+"gemini-3.1-flash-lite": 96,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3192,16 +3187,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "9001862b70d5",
-"source": "Haaretz",
-"fa_title": "عراقچی: حملات به تاسیسات ایران بحث‌های هسته‌ای را برانگیخته است",
-"paras": [
-"عباس عراقچی، وزیر امور خارجه ایران، در مجمع دوحه اعلام کرد که حملات صورت‌گرفته به تأسیسات هسته‌ای ایران، مباحثات داخلی درباره سیاست‌های هسته‌ای کشور را برانگیخته است.",
-"وی همچنین تأکید کرد که برای تهران تفاوتی ندارد چه کسی رهبری اسرائیل را بر عهده داشته باشد."
-],
-"fingerprint": "bcf7bb155be5efb1e376feb078cccce8b97809d2e12a02b16f4ff7d4ea1603d8"
-},
 {
 "id": "ff9c2a948963",
 "source": "Times of Israel",
@@ -3829,6 +3814,17 @@
 "این رویداد در ادامه سلسله حملات هدفمند اخیر اسرائیل علیه فرماندهان و نیروهای حماس رخ می‌دهد که پیش‌تر منجر به شهادت تعدادی از مسئولان و فرماندهان این جنبش در مناطق مختلف نوار غزه شده بود."
 ],
 "fingerprint": "28465c424ff5acf6bf2aede2c0168f7c8690a8e8280a89ca156f4b2df1c34627"
+},
+{
+"id": "1cffd7c0b6ee",
+"source": "Middle East Eye",
+"fa_title": "نشست وزرای خارجه ایران و پنج کشور دیگر در حاشیه مجمع دوحه برای کاهش تنش‌های منطقه‌ای",
+"paras": [
+"وزارت امور خارجه عربستان سعودی اعلام کرد که وزرای خارجه ایران، عربستان، ترکیه، پاکستان، مصر و نخست‌وزیر قطر در حاشیه مجمع دوحه با یکدیگر دیدار کردند. محور اصلی این گفتگوها، اهمیت تقویت دیپلماسی برای مدیریت تنش‌های منطقه‌ای و یافتن راهکارهای سیاسی جهت برقراری ثبات و امنیت پایدار در غرب آسیا بوده است.",
+"در این نشست، طرف‌ها ضمن تبادل نظر درباره تحولات اخیر منطقه، بر ضرورت هماهنگی بیشتر برای مقابله با چالش‌های مشترک تأکید کردند. بیانیه وزارت خارجه عربستان تصریح می‌کند که شرکت‌کنندگان از میانجی‌گری‌های قطر و پاکستان در این زمینه حمایت کرده و بر اولویت‌بخشی به راهکارهای سیاسی برای رفع نگرانی‌های امنیتی کشورهای منطقه توافق داشتند.",
+"علاوه بر این نشست فراگیر، دیداری جداگانه نیز میان وزرای خارجه عربستان، پاکستان، مصر و ترکیه تحت عنوان گروه چهارجانبه (R4) برگزار شد. تمرکز اصلی این گروه کوچک‌تر بر تلاش‌های عملیاتی برای کاهش تنش‌ها و مهار بحران‌های جاری در منطقه بوده است که نشان‌دهنده تلاش‌های دیپلماتیک فشرده‌تر در حاشیه این مجمع است."
+],
+"fingerprint": "4217d80dd391a0704882c2d1ad9f735fac3e2936e6edad623ffde9442db92f8b"
 }
 ],
 "uncertain": [
@@ -4134,7 +4130,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796535939.939684
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
