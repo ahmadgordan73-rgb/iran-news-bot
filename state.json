@@ -3087,12 +3087,19 @@
 "9fcc23723dfc": 1796535937.6035573,
 "bf74d22ed02f": 1796536851.9237947,
 "4aa86781289b": 1796536858.1480877,
-"3ab647f6ce9e": 1796536858.1480892
+"3ab647f6ce9e": 1796536858.1480892,
+"0aeccb02e52a": 1796537739.990435,
+"4da2e4787f44": 1796537739.9904363,
+"dec0496ac7ca": 1796537739.9904366,
+"8f940eecca70": 1796537739.990437,
+"be8d35863cfc": 1796537739.9904373,
+"6c504c626c89": 1796537739.990438,
+"44aafd40002d": 1796537739.9904382,
+"b2f67a369302": 1796537739.9904385
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Yemeni army reports 553 operations against Houthis, claims 121 fighters killed",
 "Iran’s FM acknowledges costly impact of US sanctions but shows no sign of backing down",
 "US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
 "Bennett slams Eisenkot over minority government plans after six lawmakers defect",
@@ -3151,11 +3158,12 @@
 "IDF reveals how troops and attack helicopters stopped armed cell near Syrian border",
 "Three Palestinians killed in Israeli strike on Gaza apartment, report says",
 "Doha Forum: Saudi Arabia says foreign ministers of five nations urge dialogue",
-"Netanyahu, Katz say Israel struck Hamas chief in Gaza amid shaky cease-fire"
+"Netanyahu, Katz say Israel struck Hamas chief in Gaza amid shaky cease-fire",
+"Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 98,
+"gemini-3.1-flash-lite": 100,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3187,16 +3195,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "b7284bd9558d",
-"source": "Arab News",
-"fa_title": "ادعای ارتش یمن درباره کشته شدن ۱۲۱ تن از نیروهای انصارالله",
-"paras": [
-"ارتش وابسته به دولت مستعفی یمن ادعا کرد در جریان ۵۵۳ عملیات علیه مواضع انصارالله در جبهه‌های مختلف، ۱۲۱ تن از فرماندهان و نیروهای این جنبش کشته شده‌اند.",
-"بر اساس اعلام سخنگوی این نیروها، این عملیات‌ها در قالب کارزار «سپیده‌دم یمن» انجام شده و شامل ۲۶ حمله هوایی، ۴۳۰ حمله توپخانه‌ای و ۲۶ حمله پهپادی به مواضع، تجهیزات و انبارهای تسلیحاتی انصارالله بوده است."
-],
-"fingerprint": "c3ea8aa1b5bc8e1793de81df3e3b8b17e00e581d387063a3047dc79c80a5c9be"
-},
 {
 "id": "3e2e1ee16183",
 "source": "Times of Israel",
@@ -3825,6 +3823,17 @@
 "این عملیات در حالی صورت می‌گیرد که سه روز از اعلام استقرار ۵۰۰ نیروی حافظ صلح با حمایت آمریکا در غزه می‌گذرد. این اقدام در شرایطی انجام شده که وضعیت آتش‌بس در منطقه همچنان شکننده گزارش می‌شود."
 ],
 "fingerprint": "b11a343a1107fabe5754098235fbab53f3e68ebc5bf61cbe24da3218808b6fe0"
+},
+{
+"id": "0aeccb02e52a",
+"source": "Middle East Eye",
+"fa_title": "جزئیات جدید از هدف قرار گرفتن فرمانده شاخه نظامی حماس توسط اسرائیل",
+"paras": [
+"بنیامین نتانیاهو، نخست‌وزیر و اسرائیل کاتز، وزیر دفاع رژیم صهیونیستی در بیانیه‌ای مشترک اعلام کردند که در حمله نظامی صبح یکشنبه به غزه، نافذ صبیح، رئیس شاخه نظامی حماس هدف قرار گرفته است.",
+"طبق اعلام مقامات اسرائیلی، نافذ صبیح پنجمین فردی است که از زمان ترور یحیی سنوار در سال ۲۰۲۴، مسئولیت فرماندهی شاخه نظامی حماس را بر عهده داشته و هدف عملیات قرار گرفته است.",
+"در حالی که ارتش و سرویس امنیتی شین‌بت مدعی هدف قرار دادن این مقام ارشد حماس هستند، منابع بیمارستانی در غزه گزارش داده‌اند که در پی حمله به یک آپارتمان مسکونی، سه فلسطینی به شهادت رسیده‌اند."
+],
+"fingerprint": "f8c992033d6a2ffbd21df933bbfc58e87de8794113ce9c9b3d9bb43668bf5895"
 }
 ],
 "uncertain": [
@@ -4131,7 +4140,8 @@
 }
 ],
 "sent_times": [
-1796536861.087313
+1796536861.087313,
+1796537744.6018293
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
