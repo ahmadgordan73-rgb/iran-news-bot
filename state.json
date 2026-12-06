@@ -3111,12 +3111,14 @@
 "2cbd4a358bdd": 1796526052.084357,
 "a9069e1aaceb": 1796526056.508317,
 "034e16efe2d4": 1796526056.5083194,
-"6db49cd9c246": 1796526056.50832
+"6db49cd9c246": 1796526056.50832,
+"356e061dd0b5": 1796526935.0407054,
+"1317c010287e": 1796526935.0407069,
+"1b6e46e24c3b": 1796526935.0407076
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Russian drone deliberately targets people by Christmas tree",
 "Is friendly fire to blame for the US F-16 crash in the Strait of Hormuz?",
 "Iran ready for diplomacy if US agrees to Tehran's demands, Araghchi says",
 "Eisenkot weighs announcing new government before mandate expires",
@@ -3175,11 +3177,12 @@
 "Why are Israeli quadcopters dropping cigarettes on Gaza?",
 "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
 "Yemeni forces claim eight Taiz airstrikes, Houthis accused of targeting ambulances",
-"As Israel prepares to revive terrorist death penalty, here's how executions are carried out worldwide"
+"As Israel prepares to revive terrorist death penalty, here's how executions are carried out worldwide",
+"Hegseth calls Fort Hood execution by firing squad ‘justice’"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 76,
+"gemini-3.1-flash-lite": 78,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3188,7 +3191,8 @@
 "exhausted": {
 "gemini-3.6-flash": true,
 "gemini-3.5-flash": true,
-"gemini-3.8-flash": true
+"gemini-3.8-flash": true,
+"gemini-3.7-flash": true
 },
 "models": {
 "day": "2026-12-05",
@@ -3210,17 +3214,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "219419b3f3aa",
-"source": "Defence Blog",
-"fa_title": "حمله پهپادی روسیه به تجمع مردم در زاپروژیا و مجروح شدن پنج نفر",
-"paras": [
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، اعلام کرد که بر اثر برخورد یک فروند پهپاد انتحاری روسیه به تجمع مردم در کنار درخت کریسمس در میدانی در مرکز شهر زاپروژیا، پنج نفر از جمله دو کودک خردسال مجروح شدند.",
-"پلیس ملی اوکراین اعلام کرد در این حمله از پهپادهای انتحاری بال‌ثابت مدل «مولنیا» استفاده شده که توانایی حمل حداکثر ۵ کیلوگرم مواد منفجره را دارند. کودکان مجروح برای مداوا به بیمارستان منتقل شده‌اند.",
-"زلنسکی این اقدام را یک حمله وحشیانه و عامدانه خواند و از جامعه جهانی خواست در برابر این گونه حملات به مناطق غیرنظامی و شهروندان سکوت نکند."
-],
-"fingerprint": "2aac97d405820eaa8d5c761f2b031dfaa108a77b8c872d907f35d1d3a2e9ad3c"
-},
 {
 "id": "e19b097ce120",
 "source": "France 24",
@@ -3846,6 +3839,16 @@
 "گزارش سازمان عفو بین‌الملل نشان می‌دهد در سال ۲۰۲۵ حداقل ۲۷۰۷ نفر در ۱۷ کشور اعدام شدند که جهشی ۷۸ درصدی را نشان می‌دهد و بالاترین رقم از سال ۱۹۸۱ است. در این گزارش اشاره شده که بیشترین احکام ثبت‌شده به ترتیب در ایران با دست‌کم ۲۱۵۹ مورد، عربستان با ۳۵۶ و یمن با ۵۱ مورد به اجرا درآمده است."
 ],
 "fingerprint": "33c2821c2284260cc2f28f3f2e4e3b6e48a31eeea20e96badb570ec57dd33ad1"
+},
+{
+"id": "1b6e46e24c3b",
+"source": "Al Jazeera",
+"fa_title": "واکنش وزیر دفاع آمریکا به اعدام نضال حسن",
+"paras": [
+"پیت هگست، وزیر دفاع آمریکا، اعدام نضال حسن، عامل حمله پایگاه فورت هود توسط جوخه آتش را اجرای عدالت توصیف کرد.",
+"طبق اعلام مقامات، این نخستین مورد اجرای حکم اعدام توسط جوخه آتش در ارتش آمریکا از زمان جنگ جهانی دوم تاکنون محسوب می‌شود."
+],
+"fingerprint": "5bdae53ba5358cf62699629d7396de6f8d98b4cae744619b9e97dfe9733fd355"
 }
 ],
 "uncertain": [
@@ -4152,9 +4155,7 @@
 }
 ],
 "sent_times": [
-1796525166.9970276,
-1796525169.362718,
-1796525171.7162483
+1796526936.8924751
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
