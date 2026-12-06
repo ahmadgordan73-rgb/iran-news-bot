@@ -3046,12 +3046,15 @@
 "c7992d12200f": 1796547653.8765619,
 "61980879d1a6": 1796547653.876562,
 "7a9774ec8734": 1796547653.8765626,
-"0a2578756e21": 1796547653.8765628
+"0a2578756e21": 1796547653.8765628,
+"5d0ce8e83ad2": 1796548534.883956,
+"d0378468bced": 1796548539.8502216,
+"b55337b4e6b2": 1796548539.8502228,
+"9f233c0b5c88": 1796548539.850224
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Trump reacts to execution of ‘vicious murderer’ Nidal Hasan for Fort Hood massacre: ‘Act of Justice’",
 "Border Patrol Chief gives blunt response to Native American tribe fighting Trump’s wall in court",
 "Israeli forces kill teenager in Beit Fajar in West Bank",
 "Eisenkot reportedly holding ‘intense’ coalition talks as mandate to form gov’t nears expiry",
@@ -3110,13 +3113,14 @@
 "Lebanon’s Aoun warns against escalation after pro-Hezbollah protests",
 "Bennett defectors set to receive three ministries, security cabinet seats in Eisenkot government",
 "Three arrested over suspected murder of Palestinian man in West Bank",
-"Israel's Eisenkot races to form government as Sunday deadline looms"
+"Israel's Eisenkot races to form government as Sunday deadline looms",
+"Eisenkot set to announce government Sunday, eyes Monday swearing-in"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 5,
+"gemini-3.1-flash-lite": 6,
 "gemini-3.7-flash": 1,
-"gemini-3.6-flash": 4
+"gemini-3.6-flash": 5
 },
 "exhausted": {},
 "models": {
@@ -3139,17 +3143,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "be68e15e0821",
-"source": "New York Post",
-"fa_title": "واکنش ترامپ به اعدام عامل تیراندازی فورت هود: اجرای عدالت بود",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، ساعاتی پس از تیرباران نضال حسن، عامل تیراندازی مرگبار سال ۲۰۰۹ در پایگاه فورت هود، این اعدام را «اقدامی در جهت اجرای عدالت» توصیف کرد.",
-"ترامپ در شبکه‌های اجتماعی نوشت نضال مالک حسن، قاتل بیرحم فاجعه فورت هود تگزاس، به سزای اعمالش رسید و این اعدام ادای احترامی به ۱۳ قربانی آن حادثه، از جمله یک زن باردار و نوزادش، و بیش از ۳۰ مجروح دیگر است.",
-"رئیس‌جمهور آمریکا که شخصاً حکم اعدام این سرگرد و روان‌پزشک سابق ارتش را تایید کرده بود، تاکید کرد تحت رهبری او، ایالات متحده هرگز پناهگاه امنی برای تروریست‌هایی که شهروندان بی‌گناه آمریکایی را به قتل می‌رسانند نخواهد بود."
-],
-"fingerprint": "9efff4befe520140b002bc8fc67f7b63e8a7898dc5ae1d05eca2845ac5b2526f"
-},
 {
 "id": "2ab9e43dd2c7",
 "source": "New York Post",
@@ -3777,6 +3770,16 @@
 "این رئیس سابق ستاد کل ارتش اسرائیل روز جمعه اعلام کرد که هفته آینده دولت پیشنهادی خود را حتی بدون داشتن اکثریت به رأی کنست خواهد گذاشت."
 ],
 "fingerprint": "1412ebd636e7303588a1ec9fa955d5816afb8a98e8951eea4e290661f4c993dd"
+},
+{
+"id": "b55337b4e6b2",
+"source": "Haaretz",
+"fa_title": "برنامه‌ریزی آیزنکوت برای اعلام تشکیل کابینه و برگزاری مراسم تحلیف",
+"paras": [
+"گادی آیزنکوت، رئیس حزب یاشار، قصد دارد امروز یکشنبه موفقیت خود در تشکیل کابینه جدید اسرائیل را اعلام کند، حتی اگر رهبری مذهبی حزب یهودیت متحد توراتی به اعضای خود دستور دهد که به این دولت نپیوندند. تیم آیزنکوت در انتظار تأیید توافق معافیت از خدمت سربازی توسط خاخام‌ها است.",
+"در صورت اعلام تشکیل دولت تا ظهر امروز، مراسم تحلیف می‌تواند روز دوشنبه برگزار شود. با این حال، استعفای هر یک از نمایندگان کنست می‌تواند این مراسم را دست‌کم تا روز سه‌شنبه به تأخیر بیندازد."
+],
+"fingerprint": "dfe0e0fb7c0df397965814aee293cb03e3ed1ed6b4bd09b3542ecf0468bcc515"
 }
 ],
 "uncertain": [
@@ -4082,7 +4085,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796548542.7725365
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
