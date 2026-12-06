@@ -3081,12 +3081,19 @@
 "200c85b3e57c": 1796538648.2070944,
 "ccd4bff0673e": 1796538648.2070959,
 "82e88467218c": 1796538648.2070963,
-"7931dd2b2637": 1796538648.2070966
+"7931dd2b2637": 1796538648.2070966,
+"be9f6418eb2d": 1796539532.5765107,
+"a6839e7534d4": 1796539532.5767918,
+"6c76e99a9c07": 1796539538.1224816,
+"301a7013ff89": 1796539538.1224825,
+"525286723e92": 1796539538.122483,
+"b9dd9d20913b": 1796539538.1224842,
+"d7632944adc0": 1796539538.1224847,
+"0d3f620f408e": 1796539538.122485
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"US rescues F-16 pilot off Oman as Iran says jet was hit by friendly fire",
 "Bennett slams Eisenkot over minority government plans after six lawmakers defect",
 "Yemeni government says army ‘neutralised’ 121 Houthis",
 "Araghchi says war on Iran has sparked internal debate over nuclear policy",
@@ -3145,11 +3152,12 @@
 "Doha Forum: Saudi Arabia says foreign ministers of five nations urge dialogue",
 "Netanyahu, Katz say Israel struck Hamas chief in Gaza amid shaky cease-fire",
 "Netanyahu and Katz say Hamas armed wing head Nafiz Sabah targeted",
-"Israel says it killed Hamas commander Nafez Sabih in Gaza attack"
+"Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+"Death toll from Israeli strike on Gaza apartment rises to four"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 102,
+"gemini-3.1-flash-lite": 104,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3181,16 +3189,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "7f0ff6435407",
-"source": "France 24",
-"fa_title": "پیدا شدن خلبان اف۱۶ آمریکا و ادعای سپاه درباره توقیف شناور پهپادی",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، اعلام کرد خلبان جنگنده اف۱۶ که در نزدیکی آب‌های ایران سقوط کرده بود، در سواحل عمان نجات یافته و در سلامت کامل است. وی افزود هنوز مشخص نیست آیا هواپیما مورد اصابت قرار گرفته یا خیر.",
-"در همین حال، نیروهای مسلح ایران اعلام کردند این جنگنده بر اثر آتش خودی و توسط یک اف۱۶ دیگر آمریکایی سرنگون شده است. سپاه پاسداران انقلاب اسلامی نیز ادعا کرد یک شناور بدون سرنشین آمریکایی را که برای نجات خلبان فرستاده شده بود، توقیف کرده است."
-],
-"fingerprint": "7a873d00cfc1692a9689c2f82dd2ccbc602cd7bc719ffce7ad6ce80d7b8fc5f0"
-},
 {
 "id": "a9c95989a749",
 "source": "ynet",
@@ -3821,6 +3819,17 @@
 "این حمله هوایی که یک آپارتمان مسکونی در شهر غزه را هدف قرار داد، طبق اعلام منابع بیمارستانی منجر به شهادت حداقل چهار نفر و مجروح شدن تعدادی دیگر شده است. حماس تاکنون واکنشی به این ادعای رژیم صهیونیستی نشان نداده است."
 ],
 "fingerprint": "07eb1ff54232c929581e69b2c7f8a4094b40584b238e92c127346cc6393652cb"
+},
+{
+"id": "525286723e92",
+"source": "Middle East Eye",
+"fa_title": "افزایش شمار شهدای حمله هوایی اسرائیل به غزه به چهار نفر",
+"paras": [
+"منابع بیمارستانی در غزه اعلام کردند که شمار شهدای حمله هوایی ارتش اسرائیل به یک آپارتمان مسکونی در محله الصحابه در مرکز شهر غزه، به چهار نفر افزایش یافته است.",
+"این حمله که منجر به مجروح شدن چندین تن دیگر شده، به گفته مقامات اسرائیلی با هدف قرار دادن «نافذ صباح»، از فرماندهان شاخه نظامی حماس انجام شده است.",
+"با وجود ادعای مقامات ارتش اسرائیل مبنی بر هدف قرار دادن این فرمانده حماس، هنوز گزارش دقیقی از وضعیت سلامت یا شهادت وی در این حمله منتشر نشده است."
+],
+"fingerprint": "86df768b61a0976324782a27a3ce3125329430be73851aa6ef027fc25651565a"
 }
 ],
 "uncertain": [
@@ -4127,7 +4136,8 @@
 }
 ],
 "sent_times": [
-1796538651.8600013
+1796538651.8600013,
+1796539540.738689
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
