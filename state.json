@@ -1,7 +1,5 @@
 {
 "seen": {
-"fc89ddd90156": 1796286649.8508267,
-"9f0e83f0777e": 1796286649.8509023,
 "3eae46ffa2e6": 1796286652.725675,
 "ef5e59f1fa84": 1796286652.7256763,
 "c7594e1cb138": 1796286652.7256775,
@@ -3066,12 +3064,16 @@
 "d9fa6e7ecbb5": 1796544936.6316605,
 "1cc8c1bb2216": 1796544936.6316607,
 "c81180b14cc2": 1796544936.631661,
-"142cc94d4461": 1796544936.6316614
+"142cc94d4461": 1796544936.6316614,
+"5a097e76ebb0": 1796545840.9249308,
+"e078c296da0e": 1796545845.3515134,
+"451a6057c564": 1796545845.3515146,
+"b01ae0f3c94a": 1796545845.351515,
+"5959132b7b2f": 1796545845.3515155
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"New Details On China’s Orbital Missile Interceptor Test From America’s Top General In The Pacific",
 "IDF says weapons found on bodies of six gunmen killed in southern Syria",
 "Trump reacts to execution of ‘vicious murderer’ Nidal Hasan for Fort Hood massacre: ‘Act of Justice’",
 "Border Patrol Chief gives blunt response to Native American tribe fighting Trump’s wall in court",
@@ -3130,13 +3132,14 @@
 "Mike Waltz vows to be a ‘fighter’ for Trump as next White House press secretary",
 "Will Beirut be declared a security zone?",
 "Lebanon’s Aoun warns against escalation after pro-Hezbollah protests",
-"Bennett defectors set to receive three ministries, security cabinet seats in Eisenkot government"
+"Bennett defectors set to receive three ministries, security cabinet seats in Eisenkot government",
+"Three arrested over suspected murder of Palestinian man in West Bank"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 2,
+"gemini-3.1-flash-lite": 3,
 "gemini-3.7-flash": 1,
-"gemini-3.6-flash": 1
+"gemini-3.6-flash": 2
 },
 "exhausted": {},
 "models": {
@@ -3159,17 +3162,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "e4cfdd451e9c",
-"source": "The War Zone",
-"fa_title": "فرمانده آمریکایی از گستاخی چین در آزمایش سلاح ضد موشک مداری ابراز شگفت‌زدگی کرد",
-"paras": [
-"فرمانده نیروهای آمریکایی در اقیانوس آرام اعلام کرد چین برای نخستین‌بار از یک سلاح نوظهور فضایی استفاده کرده است. به گفته این مقام ارشد نظامی، آزمایش اخیر شامل لغو پوشش از یک سامانه رهگیر موشکی مستقر در فضا بوده که با استفاده از ماهواره شییان-۳۳ هدایت و اجرا شده است.",
-"دریادار سام پاپارو در نشست دفاع ملی ریگان تأکید کرد که اگرچه از دستیابی چین به این فناوری چندان شگفت‌زده نشده، اما گستاخی پکن در اجرای این آزمایش فضایی او را غافلگیر کرده است. گزارش‌ها نشان می‌دهد چین سعی داشته آزمایش ضد موشکی خود را در پوشش شلیک یک موخت سطح‌به‌هوا پنهان کند.",
-"در همین حال، مقامات نیروی هوایی آمریکا اعلام کردند واشنگتن نیز برای ارسال پیام به رقبا، آزمایش سلاح‌های فضایی خود را آغاز کرده است. به گفته مقامات آمریکایی، برتری در حوزه فضا و سایبر خط مقدم هرگونه نبرد نوین است و پنتاگون سرمایه‌گذاری در این بخش را به‌شدت افزایش داده است."
-],
-"fingerprint": "6772770e75dcaa51b4e5c187b725968a05e8217e0c8c5dbce4bdc23690679d57"
-},
 {
 "id": "93bf587b4159",
 "source": "Haaretz",
@@ -3799,6 +3791,15 @@
 "از نظر مالی، الحاق این شش نماینده به حزب آیزنکوت موجب اضافه شدن حدود ۶۰۰ هزار شگل به بودجه ماهانه این حزب خواهد شد، در حالی که نفتالی بنت تنها با یک نماینده در کنست باقی می‌ماند. آیزنکوت با تمجید از اقدام این نمایندگان اعلام کرد که آن‌ها با شجاعت و تعهد به اصلاحات، در جهت منافع ملی اسرائیل گام برخواهند داشت."
 ],
 "fingerprint": "c5c5597bc4ff347947aea95890ffe4c600048411f6722c86abe44cf1e66a822c"
+},
+{
+"id": "5959132b7b2f",
+"source": "Times of Israel",
+"fa_title": "بازداشت سه مظنون در پرونده قتل یک مرد فلسطینی در کرانه باختری",
+"paras": [
+"پلیس اسرائیل و پلیس تشکیلات خودگردان فلسطين تحقیقات خود را درباره کشته شدن یک مرد ۳۵ ساله فلسطینی در نزدیکی اورشلیم آغاز کرده‌اند. در جریان این پرونده، سه مظنون که همگی ساکن شرق اورشلیم هستند بازداشت شده و تحت بازجویی قرار دارند."
+],
+"fingerprint": "3c0a2a394419f7a0d52f8107595429950a6725649649637d10c7ca9a9463e7f5"
 }
 ],
 "uncertain": [
@@ -4106,7 +4107,8 @@
 ],
 "sent_times": [
 1796545071.467755,
-1796545073.895515
+1796545073.895515,
+1796545848.0894337
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
