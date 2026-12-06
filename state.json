@@ -1,20 +1,5 @@
 {
 "seen": {
-"895d7ed3708e": 1796292055.3875813,
-"6b79a1276c2b": 1796292055.3875859,
-"3387a1a0cf0d": 1796292135.249126,
-"95c7f356b37a": 1796292135.2491274,
-"e6ce51d9f80a": 1796292135.2491283,
-"dac67edcc6ff": 1796292135.249129,
-"bfcf3f430e4e": 1796292135.2491295,
-"9f1891f7efb9": 1796292135.2491305,
-"acc427639065": 1796292135.2491312,
-"2be7d3e970ec": 1796292135.2491317,
-"00fb5ad6fa24": 1796292135.249132,
-"72dcaef2d5c1": 1796292135.2491329,
-"58b9ac97d90c": 1796292135.2491336,
-"6305b3a2d577": 1796292135.2491343,
-"b116b0006b48": 1796292135.249135,
 "3bc5dd0263f7": 1796292950.9904027,
 "de889e15e5a8": 1796292950.990404,
 "e7e278e4c1cf": 1796292950.9904041,
@@ -3028,14 +3013,45 @@
 "cae75db55ae5": 1796550348.852983,
 "53a7fc02b73d": 1796550348.8529844,
 "f40dbea9cdbc": 1796550348.8529851,
-"c4dfc0199818": 1796550348.8529856
+"c4dfc0199818": 1796550348.8529856,
+"3daec6876d45": 1796551249.315736,
+"6c8dfe77f72e": 1796551257.5394828,
+"31d324709063": 1796551257.5394843,
+"9558d33c0b22": 1796551257.5394847,
+"de607ccd517a": 1796551257.5394852,
+"ca5fb8dda5bc": 1796551257.539486,
+"f650a5e6c319": 1796551257.5394862,
+"ccbe5a28faba": 1796551257.5394864,
+"4a20a9063285": 1796551257.539487,
+"288f52414674": 1796551257.5394878
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "de607ccd517a",
+"url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack",
+"title": "Pakistan says all attackers are dead following a mining camp attack",
+"summary": "An Australian and two South Africans were among eight hostages killed in an attack by militants on a copper and gold mining camp in the province of Balochistan in southwestern Pakistan, the government said Saturday. All seven attackers and a Pakistani soldier were also killed during the rescue operation that was launched at the Reko Diq mining project in Chagai district after militants took hostages, including two South Africans and two Australians who worked at the camp. The other five hostages killed were Pakistani civilians.",
+"ts": 1796550722,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/f955b42a-f156-11f1-b802-7347ce762d59/w:1024/p:16x9/EN-20261206-080943-081131-CS.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796551257.5394757,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "کشته‌شدن تمام مهاجمان و گروگان‌ها در حمله به معدنی در بلوچستان پاکستان",
+"paras": [
+"دولت پاکستان اعلام کرد در پی حمله شبه‌نظامیان به یک اردوگاه استخراج مس و طلا در منطقه چاغی ایالت بلوچستان، هشت گروگان شامل یک تبعه استرالیا، دو تبعه آفریقای جنوبی و پنج غیرنظامی پاکستانی کشته شدند.",
+"در جریان عملیات نجات در پروژه معدنی ریکو دیک، هر هفت مهاجم مسلح و یک سرباز ارتش پاکستان نیز جان خود را از دست دادند."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"Israeli forces kill teenager in Beit Fajar in West Bank",
-"Eisenkot reportedly holding ‘intense’ coalition talks as mandate to form gov’t nears expiry",
-"Vought Says Reconciliation No Longer A Path To Get $1.5 Trillion Defense Topline, Assessing ‘Different Vehicles’",
 "Mystery Chinese Trimaran Is A Stealthy Drone Arsenal Ship Built Around Containerized Weapons",
 "Eisenkot plans to announce government formation even without ultra-Orthodox backing",
 "Who is Mike Waltz, Donald Trump’s new White House press secretary?",
@@ -3092,13 +3108,17 @@
 "Three arrested over suspected murder of Palestinian man in West Bank",
 "Israel's Eisenkot races to form government as Sunday deadline looms",
 "Eisenkot set to announce government Sunday, eyes Monday swearing-in",
-"Germany set to approve $1bn in arms exports to Israel in 2026, five times last year’s total"
+"Germany set to approve $1bn in arms exports to Israel in 2026, five times last year’s total",
+"Iran says war with US remains volatile as leaders attend Doha Forum",
+"Sources: Shin Bet's Jewish terror official quits after clashing with Zini",
+"Eisenkot faces last-minute rabbinical standoff as coalition deadline looms"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 8,
+"gemini-3.1-flash-lite": 9,
 "gemini-3.7-flash": 1,
-"gemini-3.6-flash": 7
+"gemini-3.6-flash": 7,
+"gemini-3.8-flash": 1
 },
 "exhausted": {},
 "models": {
@@ -3118,41 +3138,9 @@
 "last_alert": 1796401100.3860664,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.6-flash"
+"flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "209ae35b960a",
-"source": "Middle East Eye",
-"fa_title": "شهادت نوجوان ۱۸ ساله فلسطینی به ضرب گلوله نظامیان صهیونیست در کرانه باختری",
-"paras": [
-"نیروهای ارتش رژیم صهیونیستی طی یورشی به شهرک بیت فجار در جنوب بیت‌لحم واقع در کرانه باختری اشغالی، یک نوجوان ۱۸ ساله به نام احمد ابو سال را به ضرب گلوله مستقیم به شهادت رساندند.",
-"تصاویر دوربین‌های مداربسته نشان می‌دهد که نظامیان صهیونیست این نوجوان را در حالی هدف قرار دادند که به تنهایی در ورودی یک فروشگاه در خیابانی خلوت ایستاده بود و هیچ‌گونه خطری ایجاد نمی‌کرد.",
-"این جوان که از ساکنان اردوگاه پناهندگان العروب بود، از ناحیه سینه هدف اصابت گلوله قرار گرفت. تلاش تیم‌های درمانی برای احیای وی بی‌نتیجه ماند و پس از انتقال به بیمارستان دولتی بیت جالا، شهادت او اعلام شد."
-],
-"fingerprint": "2a4f44a8410695ebdb9026dfa0f13d8fac5cac6e37282ec092351a04bff13194"
-},
-{
-"id": "3354fc0c5c8d",
-"source": "Times of Israel",
-"fa_title": "حمایت فهرست مشترک از سرنگونی نتانیاهو در بحبوحه مذاکرات ائتلافی",
-"paras": [
-"در حالی که مهلت قانونی گادی آیزنکوت برای تشکیل کابینه جدید اسرائیل رو به پایان است، رایزنی‌های فشرده سیاسی ادامه دارد. در همین راستا، رهبر فهرست مشترک تأیید کرد که تمام احزاب این ائتلاف از برکناری بنیامین نتانیاهو پشتیبانی خواهند کرد. این اعلام موضع پس از انتشار گزارش‌هایی درباره احتمال مخالفت حزب بلد صورت می‌گیرد.",
-"هم‌زمان، رئیس حزب یهدوت هتورا برای تعیین موضع نهایی خود با رهبران خاخامی دیدار کرده است."
-],
-"fingerprint": "8dfbfd82caab5cdd79d28de47046d84e911adeee1437b06baba9b4f6a4facaaf"
-},
-{
-"id": "0320cfc58669",
-"source": "Defense Daily",
-"fa_title": "تغییر رویکرد کاخ سفید برای تأمین بودجه دفاعی ۱.۵ تریلیون دلاری",
-"paras": [
-"راسل وت، رئیس دفتر مدیریت و بودجه کاخ سفید، اعلام کرد که استفاده از سازوکار تطبیق بودجه دیگر مسیری ممکن برای تصویب لایحه عظیم دفاعی نیست و این رویکرد به بن‌بست رسیده است.",
-"وی در مجمع دفاع ملی ریگان تأکید کرد که استفاده از این سازوکار به دوره نمایندگان جمهوری‌خواه مربوط بوده و برای سال آینده دولت ترامپ از مسیرهای دیگری برای رسیدن به سقف بودجه ۱.۵ تریلیون دلاری سال مالی ۲۰۲۷ استفاده خواهد کرد.",
-"این اظهارات نشان‌دهنده یک چرخش راهبردی در کاخ سفید است تا بتواند با به‌کارگیری ابزارهای قانونی دیگر، طرح مدنظر خود برای تقویت بودجه دفاعی را محقق کند."
-],
-"fingerprint": "6868279dc9c3e3e38b57316a96c209844d3764ddd8b66c9108ec9adca7e9a287"
-},
 {
 "id": "b68517c60942",
 "source": "The War Zone",
@@ -3758,6 +3746,35 @@
 "افشای این آمار پس از پرسش پارلمانی حزب چپ آلمان صورت گرفت. سخنگوی امور بین‌الملل این حزب تداوم صادرات سلاح به اسرائیل را با توجه به نقض گسترده حقوق بشر و جنایات جنگی در غزه یک رسوایی خواند و تاکید کرد که مسئولان این اقدامات روزی باید در دادگاه‌های بین‌المللی پاسخگو باشند."
 ],
 "fingerprint": "85b0d48801d1f5658febfb41bd3a461e3782e4ee965f9f395038bb40ae5226a2"
+},
+{
+"id": "f650a5e6c319",
+"source": "France 24",
+"fa_title": "هشدار وزیر خارجه ایران درباره شکنندگی اوضاع در مجمع دوحه",
+"paras": [
+"عباس عراقچی، وزیر امور خارجه ایران، در جریان حضور در مجمع دوحه هشدار داد که اوضاع در هر لحظه‌ای ممکن است از کنترل خارج شود. رهبران منطقه‌ای و بین‌المللی حاضر در این نشست نیز نسبت به نبود راهبرد خروج مشخص برای جنگ میان آمریکا و ایران ابراز نگرانی کردند."
+],
+"fingerprint": "fc497582f8af4679261ba79044967dd7330847400486bce2fb2d5bbd923cf5a4"
+},
+{
+"id": "31d324709063",
+"source": "Haaretz",
+"fa_title": "استعفای مقام ارشد شین‌بت در پی اختلاف بر سر مقابله با تروریسم یهودی",
+"paras": [
+"رئیس بخش تروریسم یهودی در سازمان امنیت داخلی اسرائیل (شین‌بت) پس از گذشت کمتر از دو سال از انتصاب خود استعفا داد. این استعفا در پی اختلافات شدید وی با دیوید زینی، رئیس این سازمان، پیرامون نحوه مدیریت افزایش تروریسم یهودی در کرانه باختری و درخواست‌ها برای برخورد قاطعانه‌تر با فعالان راست افراطی صورت گرفت."
+],
+"fingerprint": "9c229f0c1388ae6725ad2a71d3efc62122d76f951c9065ffbf13cbba3a1a2d6e"
+},
+{
+"id": "4a20a9063285",
+"source": "ynet",
+"fa_title": "اختلاف خاخام‌های ارتدوکس بر سر پیوستن به ائتلاف آیزنکوت در ساعات پایانی",
+"paras": [
+"در فاصله چند ساعت مانده به پایان مهلت گادی آیزنکوت برای تشکیل کابینه، اختلاف‌نظر میان دو خاخام ارشد جامعه ارتدوکس لیتوانیایی، روند پیوستن حزب «یهدوت هتورا» به ائتلاف را با چالش مواجه کرده است. خاخام دوف لاندو با تثبیت معافیت از خدمت سربازی در قالب قانون اساسی موافق است، اما خاخام موشه هیلل هیرش نگران رد احتمالی آن در دیوان عالی و برهم خوردن روابط با جناح راست است.",
+"طبق توافق در حال شکل‌گیری، قانون اساسی جدید معافیت از سربازی را بدون تعیین مجازات برای محصلان یشیوایی برقرار می‌کند و کمیته‌ای به ریاست الیعزر شکدی، سرلشکر بازنشسته، معیارهای مشمولان را مشخص خواهد کرد. از سوی دیگر، جزئیات تقسیم مناصب میان نمایندگان جداشده از حزب «بیخاد» مشخص شده است؛ از جمله کرن ترنر و لیران آویشار بن هورین به عنوان وزیران حمل‌ونقل و دارایی وارد کابینه امنیتی می‌شوند.",
+"همچنین ایتان گینزبورگ به عنوان وزیر بهداشت معرفی خواهد شد. حزب یهدوت هتورا اعلام کرده است که پیش از حل و فصل قطعی موضوعاتی چون وضعیت محصلان تورات و استقلال آموزش ارتدوکس و تایید آن توسط مراجع مذهبی، هیچ بحثی درباره توزیع پست‌های وزارتی از جمله مسکن و امور داخلی رسمیت نخواهد داشت."
+],
+"fingerprint": "eb930d701ea425e0c2bf904df9e32fab1a0b016d7547d7919b3bf2a1bb967b1f"
 }
 ],
 "uncertain": [
@@ -4064,7 +4081,9 @@
 }
 ],
 "sent_times": [
-1796549462.2106
+1796551471.7172124,
+1796551474.237724,
+1796551476.7383492
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
