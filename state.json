@@ -3098,12 +3098,16 @@
 "1fa817af857a": 1796532336.971458,
 "4cfa0fbb62db": 1796533257.5197837,
 "62cf6d6699a7": 1796533257.5197845,
-"de1b9b3753ca": 1796533257.5197852
+"de1b9b3753ca": 1796533257.5197852,
+"589924e8dce6": 1796534132.904934,
+"16ab8cc80905": 1796534132.9051154,
+"c487b7a21895": 1796534135.8937309,
+"a4d61d21eb73": 1796534135.8937323,
+"89b3e05c7c74": 1796534135.8937328
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Houthis report 91 Saudi air, missile attacks across Yemen in 24 hours",
 "In Doha, Araghchi says attacks on Iran have sparked debate over nuclear policy",
 "Houthis threaten to hit Riyadh towers after Saudis urge evacuation of Sanaa fuel depot",
 "Yemeni army reports 553 operations against Houthis, claims 121 fighters killed",
@@ -3162,11 +3166,12 @@
 "IDF strikes senior Hamas terrorist in Gaza City following series of targeted killings",
 "Palestinian woman injured during Israeli raid last week succumbs",
 "The execution of Nidal Hasan: a Reuters eyewitness account",
-"IDF reveals how troops and attack helicopters stopped armed cell near Syrian border"
+"IDF reveals how troops and attack helicopters stopped armed cell near Syrian border",
+"Three Palestinians killed in Israeli strike on Gaza apartment, report says"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 91,
+"gemini-3.1-flash-lite": 93,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
 "gemini-3.5-flash": 17,
@@ -3198,16 +3203,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "1650d50daaee",
-"source": "Middle East Eye",
-"fa_title": "گزارش انصارالله یمن از ۹۱ حمله هوایی و موشکی عربستان ظرف ۲۴ ساعت",
-"paras": [
-"یحیی سریع، سخنگوی نیروهای مسلح انصارالله یمن، اعلام کرد ائتلاف تحت رهبری عربستان سعودی طی ۲۴ ساعت گذشته ۹۱ حمله هوایی و موشکی به مناطق مختلف یمن انجام داده است.",
-"به گفته یحیی سریع در پلتفرم تلگرام، این حملات استان‌های صنعا، الجوف، تعز، صعده، مأرب، لحج، البيضاء و الحدیده را هدف قرار داده‌اند."
-],
-"fingerprint": "adea89aed883a87f6792213b823bdf10c9ad6ff78e2de24c8936308aca11f4f5"
-},
 {
 "id": "9001862b70d5",
 "source": "Haaretz",
@@ -3834,6 +3829,17 @@
 "فرمانده اسکادران ۱۹۰ تأیید کرد که در جریان این تبادل آتش، بالگرد او هدف اصابت گلوله قرار گرفته است، اما عملیات تا از پای درآمدن مهاجمان ادامه یافت. ارتش اسرائیل اعلام کرد که این تیم قصد انجام عملیات علیه نیروها یا شهرک‌های بلندی‌های جولان را داشته است."
 ],
 "fingerprint": "08f6464c3f99398565c1303b285751bd89323fcf954fd982ce827ce68c62438d"
+},
+{
+"id": "a4d61d21eb73",
+"source": "Middle East Eye",
+"fa_title": "افزایش شمار شهدای حمله هوایی اسرائیل به آپارتمانی در شهر غزه",
+"paras": [
+"منابع بیمارستانی در غزه گزارش دادند که در پی حمله هوایی ارتش اسرائیل به یک آپارتمان مسکونی در شهر غزه، سه فلسطینی به شهادت رسیده و چندین نفر دیگر مجروح شدند.",
+"این حمله در حالی صورت گرفت که ارتش اسرائیل با انتشار پیامی در شبکه اجتماعی ایکس، مدعی شد در یک عملیات مشترک با سازمان امنیت داخلی این رژیم (شاباک)، یکی از اعضای ارشد حماس را در غزه هدف قرار داده است.",
+"این رویداد در ادامه سلسله حملات هدفمند اخیر اسرائیل علیه فرماندهان و نیروهای حماس رخ می‌دهد که پیش‌تر منجر به شهادت تعدادی از مسئولان و فرماندهان این جنبش در مناطق مختلف نوار غزه شده بود."
+],
+"fingerprint": "28465c424ff5acf6bf2aede2c0168f7c8690a8e8280a89ca156f4b2df1c34627"
 }
 ],
 "uncertain": [
@@ -4141,7 +4147,8 @@
 ],
 "sent_times": [
 1796533265.6838048,
-1796533268.2733781
+1796533268.2733781,
+1796534138.2108676
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
