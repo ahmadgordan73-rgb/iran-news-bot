@@ -3111,29 +3111,16 @@
 "eeed6ce1aa38": 1796523341.6715546,
 "4800a86dab7f": 1796523341.671555,
 "7027e4220ccf": 1796523341.6715558,
-"290adee7ba98": 1796523341.6715567
+"290adee7ba98": 1796523341.6715567,
+"0f92f2f671a4": 1796524244.067119,
+"2c8cc5ab3be6": 1796524244.0671275,
+"c635de5412c5": 1796524244.067283,
+"64c23358e08b": 1796524244.0672917,
+"48dea70c03d8": 1796524249.3892443
 },
-"pending": [
-{
-"id": "4800a86dab7f",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
-"title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-"summary": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
-"ts": 1796522438,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-01.56.51-1796522341.png?resize=1200%2C675",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1796523341.6715522,
-"rank": 2,
-"priority": "normal",
-"limited_access": false
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"Hezbollah chief vows more protests against Lebanese government",
 "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
 "Yemen's Houthis threaten to hit Saudi skyscraper, Aramco HQ",
 "Hezbollah vows to protest government decisions ‘indefinitely’",
@@ -3192,14 +3179,15 @@
 "Saudi-led coalition air defences intercept Houthi drone over Riyadh region",
 "Araghchi, Prince Faisal call for 'preventing escalation of insecurity'",
 "Daesh cell leader in Daraa killed as Syrian security forces pursue extremists",
-"GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert"
+"GOP will have to take ‘piecemeal’ approach on scaling $1.5T budget mountain: Calvert",
+"Why are Israeli quadcopters dropping cigarettes on Gaza?"
 ],
 "usage": {
 "day": "2026-12-05",
-"gemini-3.1-flash-lite": 73,
+"gemini-3.1-flash-lite": 74,
 "gemini-3.6-flash": 14,
 "gemini-3.8-flash": 9,
-"gemini-3.5-flash": 16
+"gemini-3.5-flash": 17
 },
 "exhausted": {
 "gemini-3.6-flash": true
@@ -3224,17 +3212,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "3e902f8e6b47",
-"source": "Al-Monitor",
-"fa_title": "هشدار نعیم قاسم درباره آغاز کمپین سیاسی و اعتراضات خیابانی علیه دولت لبنان",
-"paras": [
-"نعیم قاسم، دبیرکل حزب‌الله لبنان، در سخنرانی تلویزیونی جدیدی اعلام کرد که این جنبش یک کمپین سیاسی و مردمی را علیه تصمیمات اخیر دولت لبنان آغاز کرده است. این موضع‌گیری پس از چهار روز اعتراض هواداران حزب‌الله به ارجاع پرونده ۱۳ متهم به قاچاق مواد منفجره به شورای عالی قضایی صورت می‌گیرد.",
-"دبیرکل حزب‌الله تأکید کرد که اعتراض این گروه تنها محدود به شورای عالی قضایی نیست، بلکه آنان احساس می‌کنند مقامات سیاسی مسیر جرم‌انگاری و حذف مقاومت را پیش گرفته‌اند. وی تصریح کرد حزب‌الله با همکاری متحدان خود از تمام ابزارهای موجود از جمله تحصن و تظاهرات استفاده خواهد کرد، اما خواهان جنگ و درگیری داخلی نیست.",
-"در جریان تظاهرات روزهای گذشته در بیروت، ارتش لبنان ۱۳ نفر را به اتهام پرتاب پرتابه و نارنجک به سوی نیروهای نظامی بازداشت و از زخمی شدن ۵ سرباز خبر داد. این تنش‌ها در حالی بالا گرفته که دولت لبنان پس از درگیری‌های منطقه‌ای اخیر، به دنبال خلع سلاح و محدود کردن فعالیت‌های نظامی حزب‌الله است."
-],
-"fingerprint": "3e077a7a1468bf5d74ec51879c52907a5e27c8391d47708265fd026b2f6aff34"
-},
 {
 "id": "b6f1dab68a67",
 "source": "Al Jazeera",
@@ -3858,6 +3835,17 @@
 "کالیورت هشدار داد که در صورت عدم تأمین بودجه‌های درخواستی، پروژه‌های عمده‌ای مانند سامانه گنبد طلایی، پهپادها، جنگنده‌های اف-۳۵ و صنایع کشتی‌سازی متضرر خواهند شد و این امر بیشترین آسیب را به شرکت‌های نوآفرین (استارت‌آپ‌های) حوزه دفاعی وارد خواهد کرد."
 ],
 "fingerprint": "dedd919d5fa46477aaf26be113d1dfd01032b0b519c46eb6ad20ea22bd24037c"
+},
+{
+"id": "4800a86dab7f",
+"source": "Al Jazeera",
+"fa_title": "پرتاب سیگار و قهوه توسط کوادکوپترهای اسرائیل در غزه برای جاسوسی",
+"paras": [
+"کوادکوپترهای ارتش اسرائیل در اقدامی جدید، بسته‌هایی حاوی سیگار، قهوه و فندک را به همراه اعلامیه‌هایی بر فراز نوار غزه رها می‌کنند. این اعلامیه‌ها از ساکنان فلسطین می‌خواهند اطلاعاتی درباره نیروهای حماس ارائه دهند.",
+"این تاکتیک در پی کمبود شدید کالاهای اساسی در غزه اجرا می‌شود که باعث شده قیمت یک عدد سیگار در برخی موارد تا ۹ دلار افزایش یابد.",
+"ارتش اسرائیل با سوءاستفاده از وضعیت بحرانی و نایاب شدن کالاها، تلاش می‌کند از نیازهای روزمره مردم برای جمع‌آوری اطلاعات و پروراندن شبکه جاسوسی استفاده کند."
+],
+"fingerprint": "ee2200fa96f752df42c22e16c8c84cef55e0d5f7aa9ffb3f850b6e5ad4963503"
 }
 ],
 "uncertain": [
@@ -4164,8 +4152,7 @@
 }
 ],
 "sent_times": [
-1796522458.8816774,
-1796523347.386382
+1796524264.9626694
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
