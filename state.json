@@ -1,12 +1,5 @@
 {
 "seen": {
-"43acbcc36714": 1796427934.5973346,
-"507cdbce89ed": 1796427940.196566,
-"032d58fdd076": 1796427940.1965673,
-"937ce381912a": 1796427940.1965675,
-"f8e37a475212": 1796427940.1965683,
-"305dc4f61ed9": 1796427940.1965685,
-"82e4034bb166": 1796427940.1965692,
 "e8ce91e8bc7b": 1796428848.5709693,
 "00fd7a0ee8b1": 1796428852.4081893,
 "af030303f568": 1796428852.4081905,
@@ -2709,7 +2702,17 @@
 "8728f09e0e3d": 1796686245.4990141,
 "3260c6d0df31": 1796686245.4990149,
 "8140c49e80f7": 1796686245.499015,
-"2665300c83b1": 1796686245.4990156
+"2665300c83b1": 1796686245.4990156,
+"51c247047a2b": 1796687148.8094158,
+"a1dff3405033": 1796687148.8094172,
+"0921139dc481": 1796687148.809418,
+"e2f35ba0a1ac": 1796687148.8094184,
+"555b27d86e85": 1796687148.8094187,
+"5fd9723f7f21": 1796687148.809419,
+"3d556cb96be0": 1796687148.8094196,
+"46bbb5c2eb55": 1796687148.8094199,
+"edb551cdb0a0": 1796687148.8094206,
+"04bd9116d1f0": 1796687148.8094213
 },
 "pending": [
 {
@@ -2813,67 +2816,92 @@
 "added": 1796686245.4990096,
 "rank": 1,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "cff50148333d",
-"url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-"title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-"summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
-"ts": 1796684390,
+"id": "04bd9116d1f0",
+"url": "https://www.timesofisrael.com/liveblog-december-08-2026/",
+"title": "Iran ‘will lose all oil income by end of month,’ says US Treasury Secretary Bessent",
+"summary": "US CENTCOM chief reportedly working on ways to define ‘victory’ in war on Iran * UTJ leader Asher holds another late-night meeting with influential rabbi amid coalition talks with Yashar",
+"ts": 1796685457.0,
 "date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b171071542b-1796673649.jpg?resize=1920%2C1440",
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796687148.8094037,
+"rank": 0,
+"priority": "urgent"
+},
+{
+"id": "e2f35ba0a1ac",
+"url": "https://www.arabnews.com/world/us-removes-8-iran-linked-tankers-from-sanctions-list-appearing-to-clear-the-way-for-scrapping-3015593",
+"title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping",
+"summary": "LOS ANGELES: The US Treasury Department removed eight tankers with ties to Iran or Iran-affiliated groups from its sanctions list on Monday, in a move that appears to clear the way for those aged vessels to be recycled. Treasury, which has been clearing sanctions lists of vessels no longer believed to be operating, did not immediately comment. Shipping data and some media reports show that the ships are no longer operating. The Trump administration separately is considering de-listing some so-ca",
+"ts": 1796686646.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796687148.8094077,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "3d556cb96be0",
+"url": "https://www.arabnews.com/middle-east/bahrain-and-greece-launch-un-group-to-defend-maritime-freedom-amid-hormuz-and-red-sea-threats-3015591",
+"title": "Bahrain and Greece launch UN group to defend maritime freedom amid Hormuz and Red Sea threats",
+"summary": "NEW YORK CITY: Bahrain and Greece on Monday launched a coalition at the UN to protect freedom of maritime navigation. They said attacks in recent months on commercial shipping in the Strait of Hormuz and Bab Al-Mandab Strait showed that the security of the world’s sea lanes “cannot be taken for granted.” The Group of Friends for the Freedom of Navigation has 26 founding members, including Saudi Arabia, the UAE, Qatar, Kuwait, Egypt and Morocco. It will be co-chaired in New York by Bahrain and Gr",
+"ts": 1796686502.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796687148.8094096,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "555b27d86e85",
+"url": "https://www.ynetnews.com/article/ski1179ng7l",
+"title": "Jerry Nadler, longtime Israel ally in Congress, accuses Israel of genocide",
+"summary": "The veteran Jewish congressman wore an Israeli flag pin for months after the October 7 massacre and previously rejected genocide allegations against Israel; weeks before retiring, he supports halting offensive weapons transfers and warns Israel risks becoming an apartheid state",
+"ts": 1796686546,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796687148.8094108,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "edb551cdb0a0",
+"url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+"title": "More than 100 states pledge to uphold rules of war at Jordan conference",
+"summary": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.",
+"ts": 1796686136,
+"date_verified": true,
+"img": "",
 "source": "Al Jazeera",
 "country": "قطر",
 "lang": "انگلیسی",
-"added": 1796685341.6443405,
-"rank": 1,
+"added": 1796687148.8094122,
+"rank": 4,
 "priority": "normal",
-"limited_access": false,
-"fa_title": "تهدید ترامپ به خروج نیروهای آمریکایی در صورت عدم تصویب بودجه",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، تهدید کرد در صورتی که دموکرات‌ها با تصویب بودجه فدرال جدید در هفته جاری مخالفت کنند، کمک‌های بین‌المللی و حضور نظامی ایالات متحده در جهان را به‌طور چشمگیری کاهش خواهد داد.",
-"ترامپ در پیامی اعلام کرد که در صورت تعطیلی دولت، نیروهای آمریکایی از آسیا، اروپا و آفریقا خارج خواهند شد و کمک‌های خارجی، از جمله به اوکراین، قطع می‌شود. این فشارها در حالی است که کنگره تا جمعه برای تصویب بودجه فرصت دارد.",
-"در همین حال، برخی قانون‌گذاران دموکرات و جمهوری‌خواه در سنا در حال بررسی اصلاحیه‌ای برای بودجه هستند که بودجه «هرگونه عملیات یا فعالیت نظامی» علیه ایران را قطع کند. سناتور تامی داک‌ورث از حامیان این طرح، هدف آن را پایان دادن به جنگ‌های انتخابی رئیس‌جمهور عنوان کرده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "087822719a8e",
-"url": "https://www.defensedaily.com/another-navy-corsair-rescues-a-downed-pilot-while-officials-tout-usv-flexibility-for-hybrid-warfare/navy-usmc/",
-"title": "Another Navy Corsair Rescues a Downed Pilot While Officials Tout USV Flexibility For Hybrid Warfare",
-"summary": "Amid reports Friday that a 24-foot Saronic Corsair performed the second rescue of American servicemembers in the Persian Gulf in recent days, officials this weekend said this shows the flexibility […]",
-"ts": 1796682766,
-"date_verified": true,
-"img": "https://www.defensedaily.com/wp-content/uploads/2024/10/corsair-still-04-v002.jpg",
-"source": "Defense Daily",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796683539.4164493,
-"rank": 1,
-"priority": "normal",
-"update_of": "3989ce136af2",
+"update_of": "ec2ccd1db781",
 "previous_post": {
-"id": "3989ce136af2",
-"fa_title": "واکنش ونس به سقوط جنگنده آمریکایی در نزدیکی تنگه هرمز",
+"id": "ec2ccd1db781",
+"fa_title": "تأکید فرانسه بر لزوم هزینه سیاسی برای نقض قوانین جنگ",
 "paras": [
-"جی‌دی ونس، معاون رئیس‌جمهور آمریکا، اعلام کرد که سقوط یک فروند جنگنده اف-۱۶ نیروی هوایی این کشور در نزدیکی تنگه هرمز، بازتاب‌دهنده افزایش فعالیت‌ها در منطقه است.",
-"با این حال، ونس تأکید کرد که ایالات متحده در حال حاضر در مرحله عملیات رزمی بزرگ قرار ندارد و ارزیابی‌های اولیه ارتش نشان می‌دهد که هدف‌گیری نادرست توسط یک هواپیمای دیگر آمریکایی باعث سرنگونی این جنگنده شده است.",
-"خلبان این جنگنده نجات یافته و در وضعیت خوبی به سر می‌برد و تحقیقات کامل درباره ابعاد این حادثه همچنان ادامه دارد. این در حالی است که ارتش ایران مدعی سرنگونی آن توسط سیستم پدافند هوایی ۱۵ خرداد شده بود."
+"یک سخنگوی وزارت خارجه فرانسه اعلام کرد که این کشور خواستار آن است افرادی که قوانین جنگ را نقض می‌کنند، هزینه سیاسی آن را بپردازند و حمایت ۱۳۲ کشور از ابتکار جدید، نشان‌دهنده پشتیبانی اکثریت جهان از این رویکرد است."
 ]
-},
-"limited_access": false,
-"fa_title": "تایید استفاده از شناور بدون سرنشین برای نجات خلبان آمریکایی",
-"paras": [
-"مقامات نظامی آمریکا تأیید کردند که یک شناور بدون سرنشین (USV) مدل سارونیک کورسیر، در عملیات نجات خلبان جنگنده اف-۱۶ که اخیراً در نزدیکی تنگه هرمز سقوط کرده بود، نقش داشته است.",
-"این دومین عملیات نجات نیروهای آمریکایی در خلیج فارس توسط این نوع شناورها در روزهای اخیر بوده است. مقامات دفاعی آمریکا این موفقیت را نشان‌دهنده انعطاف‌پذیری و کارایی شناورهای بدون سرنشین در عملیات‌های نظامی توصیف کرده‌اند.",
-"در تحولی دیگر، نمایندگان کنگره اعلام کردند مذاکرات بودجه دفاعی برای سال ۲۰۲۷ احتمالاً تا مارس آینده تمدید خواهد شد. همچنین پنتاگون در حال برنامه‌ریزی برای ایجاد «فرماندهی جنگ خودمختار» (AUTOWARCOM) تا اکتبر آینده است."
+}
+}
 ],
-"format_version": 3,
-"short_format": false
-},
+"ready": [
 {
 "id": "3050c5ea4ab9",
 "url": "https://www.middleeasteye.net/live-blog/live-blog-update/smotrich-israel-midst-national-disaster",
@@ -2967,8 +2995,6 @@
 }
 ],
 "posted_titles": [
-"Defense Minister Katz: President Herzog asked Eisenkot to delay forming government over Iran tensions",
-"Israeli president rejects Katz’s claim he asked Eisenkot to delay forming government",
 "Eisenkot to tap ex-IDF hostage chief as new National Security Council head",
 "Eisenkot tells Israeli parliament speaker he has formed a government",
 "Closer than ever to power, Eisenkot faces a threat from within",
@@ -3026,13 +3052,15 @@
 "USAF/DIU Pick Seven Companies for MMA",
 "Netanyahu minister falsely claims imminent Iran strike amid government struggle",
 "Eisenkot meets Yashar MK who reportedly plans to vote against government rather than resign",
-"Houthis say they intercepted five Saudi drones targeting civilians"
+"Houthis say they intercepted five Saudi drones targeting civilians",
+"Trump threatens Ukraine aid, military shift over budget row with Democrats",
+"Another Navy Corsair Rescues a Downed Pilot While Officials Tout USV Flexibility For Hybrid Warfare"
 ],
 "usage": {
 "day": "2026-12-07",
 "gemini-3.5-flash-lite": 55,
 "gemini-3.6-flash": 9,
-"gemini-3.1-flash-lite": 21,
+"gemini-3.1-flash-lite": 22,
 "gemini-3.5-flash": 1
 },
 "exhausted": {
@@ -3061,27 +3089,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "392c2ec5ea66",
-"source": "Haaretz",
-"fa_title": "ادعای وزیر دفاع درباره درخواست رئیس‌جمهور برای تعویق تشکیل دولت",
-"paras": [
-"اسرائیل کاتز وزیر دفاع مدعی شد که اسحاق هرزوگ رئیس‌جمهور اسرائیل، از گادی آیزنکوت خواسته است به دلیل تنش‌ها با ایران، اعلام تشکیل دولت جدید را به تعویق بیندازد.",
-"با این حال، اقامتگاه ریاست‌جمهوری اسرائیل این ادعا را رد کرد."
-],
-"fingerprint": "61bf1dd3afdf5885fc29012476aea6256c327f1728eb7a5534c615345cfa7a75"
-},
-{
-"id": "5947be605e4b",
-"source": "Middle East Eye",
-"fa_title": "واکنش دفتر رئیس‌جمهور اسرائیل به ادعاهای وزیر دفاع درباره ایران",
-"paras": [
-"دفتر اسحاق هرزوگ، رئیس‌جمهور اسرائیل، ادعاهای اسرائیل کاتز وزیر دفاع درباره نقش هرزوگ در روند تشکیل دولت اضطراری را رد کرد.",
-"کاتز مدعی شده بود که پس از ارائه برآوردهای امنیتی درباره تهدیدات ایران به گادی آیزنکوت، هرزوگ از او خواسته است تشکیل دولت را به تاخیر بیندازد تا مانع حمله مشترک آمریکا و اسرائیل به ایران شود.",
-"دفتر رئیس‌جمهور اعلام کرد اظهارات منتسب به وی به گونه‌ای که ادعا شده مطرح نشده است و حزب یشار نیز سخنان کاتز را دروغی آشکار خواند."
-],
-"fingerprint": "5807a7bcd2cbafbcf26299b69cadc86a60d5cd0807f7bd707c4f5e19ee969c62"
-},
 {
 "id": "f4c24be7e21b",
 "source": "Haaretz",
@@ -3690,6 +3697,28 @@
 "این عملیات در ساعات گذشته انجام شده و انصارالله تأکید کرده است که این پهپادها غیرنظامیان را هدف قرار داده بودند."
 ],
 "fingerprint": "95967e14b83b1feb1172500cfeb70262ca879a70a479b86fcb1502d752cdb156"
+},
+{
+"id": "cff50148333d",
+"source": "Al Jazeera",
+"fa_title": "تهدید ترامپ به خروج نیروهای آمریکایی در صورت عدم تصویب بودجه",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، تهدید کرد در صورتی که دموکرات‌ها با تصویب بودجه فدرال جدید در هفته جاری مخالفت کنند، کمک‌های بین‌المللی و حضور نظامی ایالات متحده در جهان را به‌طور چشمگیری کاهش خواهد داد.",
+"ترامپ در پیامی اعلام کرد که در صورت تعطیلی دولت، نیروهای آمریکایی از آسیا، اروپا و آفریقا خارج خواهند شد و کمک‌های خارجی، از جمله به اوکراین، قطع می‌شود. این فشارها در حالی است که کنگره تا جمعه برای تصویب بودجه فرصت دارد.",
+"در همین حال، برخی قانون‌گذاران دموکرات و جمهوری‌خواه در سنا در حال بررسی اصلاحیه‌ای برای بودجه هستند که بودجه «هرگونه عملیات یا فعالیت نظامی» علیه ایران را قطع کند. سناتور تامی داک‌ورث از حامیان این طرح، هدف آن را پایان دادن به جنگ‌های انتخابی رئیس‌جمهور عنوان کرده است."
+],
+"fingerprint": "d1d02e95a32991f24cf4bde4c966d3d9eb8de061a411ec118ce867cefc81c312"
+},
+{
+"id": "087822719a8e",
+"source": "Defense Daily",
+"fa_title": "تایید استفاده از شناور بدون سرنشین برای نجات خلبان آمریکایی",
+"paras": [
+"مقامات نظامی آمریکا تأیید کردند که یک شناور بدون سرنشین (USV) مدل سارونیک کورسیر، در عملیات نجات خلبان جنگنده اف-۱۶ که اخیراً در نزدیکی تنگه هرمز سقوط کرده بود، نقش داشته است.",
+"این دومین عملیات نجات نیروهای آمریکایی در خلیج فارس توسط این نوع شناورها در روزهای اخیر بوده است. مقامات دفاعی آمریکا این موفقیت را نشان‌دهنده انعطاف‌پذیری و کارایی شناورهای بدون سرنشین در عملیات‌های نظامی توصیف کرده‌اند.",
+"در تحولی دیگر، نمایندگان کنگره اعلام کردند مذاکرات بودجه دفاعی برای سال ۲۰۲۷ احتمالاً تا مارس آینده تمدید خواهد شد. همچنین پنتاگون در حال برنامه‌ریزی برای ایجاد «فرماندهی جنگ خودمختار» (AUTOWARCOM) تا اکتبر آینده است."
+],
+"fingerprint": "9ae36e3f5501f57ecbb07d3f91e4fce19ceb63b7288dbd20068c97de52612009"
 }
 ],
 "uncertain": [
@@ -4020,9 +4049,8 @@
 }
 ],
 "sent_times": [
-1796686245.9425817,
-1796686248.3551645,
-1796686250.775267
+1796687149.4395044,
+1796687151.9855032
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
