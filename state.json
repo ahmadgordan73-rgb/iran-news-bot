@@ -1,24 +1,5 @@
 {
 "seen": {
-"f59e5b6be7e2": 1796409934.814904,
-"ca409fc696c1": 1796409934.8164108,
-"b321d7bd1124": 1796409941.1397173,
-"762eb41161f4": 1796409941.139718,
-"af31e4e4b279": 1796409941.1397192,
-"f0470487f27e": 1796409941.1397195,
-"f65a0028ac43": 1796409941.1397197,
-"9cb805aea279": 1796409941.1397207,
-"45a3bba6edbd": 1796409941.1397214,
-"229ce2e0a91b": 1796409941.1397216,
-"0587dbf61270": 1796409941.1397219,
-"06f98b3c22c4": 1796409941.1397223,
-"f0dde068fd9d": 1796409941.1397228,
-"f4fc6f9459f7": 1796409941.1397233,
-"baefa5445b28": 1796409941.1397235,
-"34343cff7bde": 1796409941.139724,
-"19a26d7e00f0": 1796409941.1397247,
-"c0bc3768563f": 1796409941.1397257,
-"5bfdb71853c1": 1796409941.139726,
 "071528d61a85": 1796410865.632582,
 "c2666bd0624a": 1796410865.6325831,
 "4a80a41d5957": 1796410865.6325836,
@@ -2715,9 +2696,36 @@
 "c2950120631a": 1796668263.1067557,
 "0b66b4721889": 1796668263.1067564,
 "7f215751e1aa": 1796668263.1067567,
-"00295cb66ab6": 1796668263.1067572
+"00295cb66ab6": 1796668263.1067572,
+"18d0af0e7624": 1796669152.057166,
+"124495c98f0a": 1796669152.0571692,
+"aef424c7ec24": 1796669152.0571706,
+"d50712385d8a": 1796669152.0571718,
+"4bed87450f4d": 1796669152.0571725,
+"a328003cef2c": 1796669152.057173,
+"f4cce498edc6": 1796669152.0571733,
+"253154ca7841": 1796669152.057174,
+"19c006ade4bc": 1796669152.0571744,
+"2d6104e9b475": 1796669152.057175,
+"5cb407c095e8": 1796669152.0571759
 },
 "pending": [
+{
+"id": "18d0af0e7624",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/netanyahu-says-israel-will-be-destroyed-within",
+"title": "Netanyahu says Israel will be 'destroyed from within'",
+"summary": "Netanyahu says Israel will be 'destroyed from within' In a video published on Monday, Israeli Prime Minister Benjamin Netanyahu warned that Israel will be \"destroyed from within\" with the formation of the new government. \"This is not political spin; this is the truth,\" Netanyahu said. The Israeli caretaker prime minister described \"Israel's enemies\" as eagerly waiting for the formation of the new government. \"[Iranians] are just waiting for this government to be established, because they know it will not stand up to anything,\" Netanyahu stated. \"The same thing is happening in Syria; the Syrian president welcomes the formation of the planned government,\" he added.",
+"ts": 1796668840,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796669152.0571609,
+"rank": 0,
+"priority": "normal",
+"limited_access": false
+},
 {
 "id": "b8858b43c90c",
 "url": "https://www.newarab.com/analysis/turkeys-f-35-comeback-could-reshape-middle-eastern-air-power",
@@ -2823,13 +2831,14 @@
 "summary": "Turkey's plan to relinquish its Russian-made S-400s faces a major hurdle: finding a buyer acceptable to both Washington and Moscow.",
 "ts": 1796656216,
 "date_verified": true,
-"img": "",
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/GettyImages-1232779987.jpg?h=632477e0&itok=XojmyP0h",
 "source": "Al-Monitor",
 "country": "آمریکا",
 "lang": "انگلیسی",
 "added": 1796662864.3849826,
 "rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false
 },
 {
 "id": "a6e5ae6f1bbf",
@@ -2935,22 +2944,6 @@
 "added": 1796659272.6133687,
 "rank": 2,
 "priority": "normal"
-},
-{
-"id": "b600f03c6dc5",
-"url": "https://www.aljazeera.com/news-analysis/2026/12/7/pakistans-balochistan-dilemma-shown-up-by-mine-bomb-attack?traffic_source=rss",
-"title": "Pakistan’s Balochistan dilemma shown up by mine bomb attack",
-"summary": "Pakistan points to Indian interference, but analysts say the attack exposes a deeper crisis rooted in Balochistan.",
-"ts": 1796646805,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/14501246-1796634130.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1796647546.2908657,
-"rank": 2,
-"priority": "normal",
-"limited_access": false
 },
 {
 "id": "3bfdadfb611a",
@@ -3373,7 +3366,7 @@
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 41,
+"gemini-3.5-flash-lite": 42,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 7,
 "gemini-3.5-flash": 1
