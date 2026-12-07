@@ -1,36 +1,5 @@
 {
 "seen": {
-"852ad08acd89": 1796418060.738817,
-"c1718cb7c323": 1796418060.7388504,
-"892dd4be5e63": 1796418060.7388515,
-"ca4b0e024c62": 1796418060.7388713,
-"d1b28ae03f7b": 1796418060.7391331,
-"87808622f629": 1796418060.739239,
-"65b4340dd35e": 1796418060.7393334,
-"68b8037d4618": 1796418063.654392,
-"3d0351f64ffb": 1796418063.6543941,
-"addc7f1b1d8d": 1796418063.6543949,
-"0a1c7a8cd818": 1796418063.654395,
-"fa60710c98ee": 1796418063.6543956,
-"051c08647ee1": 1796418063.6543958,
-"d6755e6669bf": 1796418063.6543968,
-"70bd7f51225c": 1796418063.6543975,
-"1c3af024df50": 1796418063.6543977,
-"0af146a1dbd1": 1796418063.654398,
-"763678900316": 1796418063.6543984,
-"41619afcccf8": 1796418935.639193,
-"d941238f950d": 1796418935.6392448,
-"474316aae7a5": 1796418941.8897128,
-"eec784e36f60": 1796418941.8897138,
-"fa20068a5316": 1796418941.889714,
-"cbdfd868f2f4": 1796418941.8897142,
-"1dc904a18f93": 1796418941.8897147,
-"50991b945dc1": 1796418941.889715,
-"dca102df8bef": 1796418941.889716,
-"5931dc708398": 1796418941.8897161,
-"68dfe71b2ece": 1796418941.889717,
-"19f1769753eb": 1796418941.8897178,
-"ffa1adce673b": 1796418941.8897183,
 "11931c797ae2": 1796419845.6173716,
 "3f4d160a3ddc": 1796419845.6173878,
 "61528c2055df": 1796419845.6174061,
@@ -2723,12 +2692,48 @@
 "20ad8a66d4ac": 1796677258.5304844,
 "813ea885d8ef": 1796677258.5304847,
 "37201efbe6ec": 1796677258.5304852,
-"57c5ef7ef698": 1796677258.530486
+"57c5ef7ef698": 1796677258.530486,
+"b80cf61114a4": 1796678135.4445684,
+"6c4213243cb2": 1796678135.445163,
+"673d6239dffc": 1796678135.4451654,
+"e52e5531c27a": 1796678135.445167,
+"eb1980e2e3f7": 1796678136.46541,
+"125ab30336f9": 1796678136.4654117,
+"34be94c44d69": 1796678136.465414,
+"fcc577d68e9f": 1796678136.4654512,
+"50c2b6df243d": 1796678136.4654515,
+"8f87da59cd92": 1796678136.4654517,
+"e4a5e895e22c": 1796678136.4654522,
+"c6964a3638c9": 1796678136.4654522,
+"6d91b304f5ab": 1796678136.4654524,
+"3f4e5d0d7ea0": 1796678136.465453,
+"9aa7a2b89e75": 1796678136.4654531,
+"b87e7d09ba9b": 1796678136.4654534,
+"962f1d02e08b": 1796678136.4654536,
+"cfb2cfe6527f": 1796678136.4654539,
+"974c917599b1": 1796678136.465454
 },
-"pending": [],
+"pending": [
+{
+"id": "9aa7a2b89e75",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-it-intercepted-houthi-missile-targeting-riyadh",
+"title": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
+"summary": "Saudi-led coalition says it intercepted Houthi missile targeting Riyadh The Saudi-led coalition said late on Monday that it had intercepted and destroyed a Houthi ballistic missile targeting Riyadh.",
+"ts": 1796677368,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-11-23T150000Z_268097912_RC2OTOALV528_RTRMADP_3_ISRAEL-POLITICS-NETANYAHU.JPG",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796678136.4654064,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [],
 "posted_titles": [
-"Iran says US sanctions won’t raise diplomatic leverage",
 "Doha says progress made in efforts to broker US-Iran agreement",
 "Hezbollah ramps up pressure on government in 7th day of protests",
 "Can the C-17 Production Line Be Reopened—and Should It Be?",
@@ -2787,13 +2792,14 @@
 "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
 "Tankers on fire in Hormuz, Saudi coalition strikes Yemen",
 "Schumer says new Israeli government can 'readjust' Democratic and American attitudes to Israel",
-"Saudi Civil Defence: Danger passed in Riyadh"
+"Saudi Civil Defence: Danger passed in Riyadh",
+"Iran: 'We do not want war'"
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 54,
+"gemini-3.5-flash-lite": 55,
 "gemini-3.6-flash": 9,
-"gemini-3.1-flash-lite": 8,
+"gemini-3.1-flash-lite": 9,
 "gemini-3.5-flash": 1
 },
 "exhausted": {
@@ -2818,19 +2824,10 @@
 },
 "last_alert": 1796665642.7821248,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "af136dc279b2",
-"source": "Arab News",
-"fa_title": "وزارت خارجه ایران: تحریم‌های آمریکا اهرم دیپلماتیک واشنگتن را تقویت نمی‌کند",
-"paras": [
-"وزارت امور خارجه ایران اعلام کرد که تشدید تحریم‌های ایالات متحده علیه این کشور، تاثیری در افزایش قدرت دیپلماتیک واشنگتن در تحولات منطقه خاورمیانه نخواهد داشت. این موضع‌گیری در واکنش به دور جدید تحریم‌های سخت‌گیرانه آمریکا در بحبوحه تنش‌های جاری اتخاذ شده است."
-],
-"fingerprint": "2126b52427c253d21b79ce0256cd160b12074d111a5416dce7d0220a6e553d94"
-},
 {
 "id": "4c417f125db7",
 "source": "The New Arab",
@@ -3452,6 +3449,17 @@
 "به گزارش منابع محلی، صدای یک انفجار در ریاض شنیده شد، اما هنوز مشخص نیست که این انفجار ناشی از عملیات رهگیری بوده یا اصابت مستقیم."
 ],
 "fingerprint": "54f4e3716c22ab330bd763d8b8771860ffed93bd1031f33d7b3cc4617a445bfe"
+},
+{
+"id": "eb1980e2e3f7",
+"source": "Middle East Eye",
+"fa_title": "تأکید عراقچی بر عدم تمایل ایران به جنگ و لزوم دستیابی به توافقی عادلانه",
+"paras": [
+"سید عباس عراقچی، وزیر امور خارجه ایران، در واکنش به مصاحبه اخیر خود با تاکر کارلسون، مجری آمریکایی، بار دیگر بر سیاست اصولی جمهوری اسلامی مبنی بر عدم تمایل به جنگ تأکید کرد.",
+"عراقچی با اشاره به حملات صورت‌گرفته در میانه مذاکرات، تصریح کرد که تهران خواستار توافقی است که صلح واقعی را تضمین کند. وی افزود که ایران در عین آمادگی برای دفاع قاطع، طرحی عادلانه و منصفانه را روی میز مذاکره قرار داده است.",
+"وزیر امور خارجه ایران همچنین در این گفتگو، تنش‌های اخیر را توطئه‌ای از سوی بنیامین نتانیاهو برای کشاندن ایالات متحده به درگیری‌های منطقه‌ای با هدف تأمین منافع شخصی وی توصیف کرد."
+],
+"fingerprint": "eccd153420ac3799577687f5e55b94de1bf5d8fc524bf0d7792213cf660e0e81"
 }
 ],
 "uncertain": [
@@ -3781,7 +3789,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796678145.9334893
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
