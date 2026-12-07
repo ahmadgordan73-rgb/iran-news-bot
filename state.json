@@ -1,14 +1,5 @@
 {
 "seen": {
-"cc346a62840d": 1796423455.4090283,
-"2df7009f3d6c": 1796423455.4090295,
-"b5e449dc614f": 1796423455.4090297,
-"fe64ae80cbd0": 1796423455.4090304,
-"b745f8d642a7": 1796423455.409031,
-"69990f442845": 1796423455.4090316,
-"f571ce06c6b9": 1796424335.6519992,
-"94b4bc3d38ed": 1796424335.652037,
-"607d35342c8a": 1796424335.6520734,
 "a4a83cf22bbe": 1796424342.5359726,
 "b016ab4e324a": 1796424342.5359733,
 "213cf029ab84": 1796424342.5359738,
@@ -2707,7 +2698,19 @@
 "a12a888fb46b": 1796682643.399234,
 "c90d96a1cea4": 1796682643.3992343,
 "b5fdd8ebbb2f": 1796682643.3992348,
-"f90aa1033cfe": 1796682643.399235
+"f90aa1033cfe": 1796682643.399235,
+"8ab6ae6c3619": 1796683534.7342913,
+"2ba598b179a2": 1796683534.7342932,
+"e1d671b204e3": 1796683534.7344217,
+"5f4b98b42c95": 1796683534.734563,
+"e05bb4c70ca5": 1796683539.4164557,
+"ca1e6ea781d8": 1796683539.4164572,
+"098e2be39a4f": 1796683539.4164586,
+"087822719a8e": 1796683539.4164593,
+"e69bea6b92fd": 1796683539.4164598,
+"d214d5b49d5f": 1796683539.416461,
+"7438e66bbbbe": 1796683539.4164612,
+"542250bf96e0": 1796683539.4164617
 },
 "pending": [
 {
@@ -2856,6 +2859,61 @@
 "با وجود این ناآرامی‌ها، برخی تحلیلگران معتقدند که تداوم خاطرات تلخ جنگ داخلی پیشین و موضع جنبش امل می‌تواند به کاهش تنش‌ها کمک کند."
 ]
 }
+},
+{
+"id": "e69bea6b92fd",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-say-they-intercepted-five-saudi-drones-targeting-civilians",
+"title": "Houthis say they intercepted five Saudi drones targeting civilians",
+"summary": "Houthis say they intercepted five Saudi drones targeting civilians Iran-aligned Houthis said that their air defences had intercepted and destroyed five Saudi drones targeting civilians in Sanaa City as well as the governorates of Sanaa and Amran over the past few hours, according to Houthi-affiliated media.",
+"ts": 1796682686,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796683539.416444,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "087822719a8e",
+"url": "https://www.defensedaily.com/another-navy-corsair-rescues-a-downed-pilot-while-officials-tout-usv-flexibility-for-hybrid-warfare/navy-usmc/",
+"title": "Another Navy Corsair Rescues a Downed Pilot While Officials Tout USV Flexibility For Hybrid Warfare",
+"summary": "Amid reports Friday that a 24-foot Saronic Corsair performed the second rescue of American servicemembers in the Persian Gulf in recent days, officials this weekend said this shows the flexibility […]",
+"ts": 1796682766,
+"date_verified": true,
+"img": "",
+"source": "Defense Daily",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796683539.4164493,
+"rank": 1,
+"priority": "normal",
+"update_of": "3989ce136af2",
+"previous_post": {
+"id": "3989ce136af2",
+"fa_title": "واکنش ونس به سقوط جنگنده آمریکایی در نزدیکی تنگه هرمز",
+"paras": [
+"جی‌دی ونس، معاون رئیس‌جمهور آمریکا، اعلام کرد که سقوط یک فروند جنگنده اف-۱۶ نیروی هوایی این کشور در نزدیکی تنگه هرمز، بازتاب‌دهنده افزایش فعالیت‌ها در منطقه است.",
+"با این حال، ونس تأکید کرد که ایالات متحده در حال حاضر در مرحله عملیات رزمی بزرگ قرار ندارد و ارزیابی‌های اولیه ارتش نشان می‌دهد که هدف‌گیری نادرست توسط یک هواپیمای دیگر آمریکایی باعث سرنگونی این جنگنده شده است.",
+"خلبان این جنگنده نجات یافته و در وضعیت خوبی به سر می‌برد و تحقیقات کامل درباره ابعاد این حادثه همچنان ادامه دارد. این در حالی است که ارتش ایران مدعی سرنگونی آن توسط سیستم پدافند هوایی ۱۵ خرداد شده بود."
+]
+}
+},
+{
+"id": "ca1e6ea781d8",
+"url": "https://www.defensedaily.com/pentagon-cfo-says-45-billion-needed-for-munitions-requirements-in-potential-supplemental/pentagon/",
+"title": "Pentagon CFO Says $45 Billion Needed For Munitions Requirements In Potential Supplemental",
+"summary": "The Pentagon’s chief financial officer has said the department would need approximately $45 billion in a potential supplemental funding bill to cover fiscal year ‘26 and ‘27 critical munitions requirements. […]",
+"ts": 1796683187,
+"date_verified": true,
+"img": "",
+"source": "Defense Daily",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796683539.416454,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -2997,7 +3055,7 @@
 "day": "2026-12-07",
 "gemini-3.5-flash-lite": 55,
 "gemini-3.6-flash": 9,
-"gemini-3.1-flash-lite": 16,
+"gemini-3.1-flash-lite": 17,
 "gemini-3.5-flash": 1
 },
 "exhausted": {
