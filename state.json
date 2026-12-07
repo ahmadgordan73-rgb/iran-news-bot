@@ -1,28 +1,5 @@
 {
 "seen": {
-"04ade6902367": 1796413534.1268778,
-"799db2fa2189": 1796413534.1268795,
-"de6e9c0a7c75": 1796413534.1269183,
-"01f5538c280a": 1796413541.8107884,
-"d845b1712d04": 1796413541.810789,
-"d2fc459b8807": 1796413541.81079,
-"be6b8f0fec8d": 1796413541.810791,
-"1316b5702552": 1796413541.8107915,
-"4fe69273a7f5": 1796413541.8107917,
-"10aa26aed25d": 1796413541.8107927,
-"4a5c55e9b98b": 1796413541.810793,
-"39785e91b5cd": 1796413541.8107934,
-"b1e71fcdda76": 1796413541.8107936,
-"b15fea129c85": 1796413541.8107944,
-"e76233ab5f04": 1796413541.8107946,
-"4c0175201664": 1796413541.810795,
-"4ccb7c7198f5": 1796413541.8107955,
-"d606364ca16b": 1796413541.8107958,
-"bdea18e618a4": 1796413541.8107963,
-"9268c6ce2079": 1796413541.8107967,
-"8800bd24047e": 1796413541.8107967,
-"305908d95e00": 1796413541.8107972,
-"692fe1fa42e9": 1796413541.8107982,
 "5a27d4d89bb6": 1796414448.5884101,
 "ad416fb68305": 1796414452.8940122,
 "3cd547917441": 1796414452.8940136,
@@ -2700,7 +2677,14 @@
 "c1c7205595a0": 1796672015.921128,
 "c2050ac1b7c9": 1796672015.921128,
 "55d04bfcb93e": 1796672015.9211287,
-"ecb83800c5f8": 1796672015.9211292
+"ecb83800c5f8": 1796672015.9211292,
+"56540b858ce1": 1796672740.2031362,
+"6a6813f730df": 1796672740.2033226,
+"81fcd7ba6d24": 1796672754.6604538,
+"1c7c906f5ce7": 1796672754.6604552,
+"df607a1a8c07": 1796672754.660456,
+"fa81f70ff569": 1796672754.6604564,
+"149c89f671df": 1796672754.6604567
 },
 "pending": [
 {
@@ -2818,7 +2802,8 @@
 "lang": "انگلیسی",
 "added": 1796663746.4152079,
 "rank": 2,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false
 },
 {
 "id": "19528e9d4f20",
@@ -3133,7 +3118,6 @@
 ],
 "ready": [],
 "posted_titles": [
-"Israeli bombing kills Palestinian child who sought treatment in Jordan",
 "IDF probes Iran and ISIS links to Syria terror cell as Israeli minister blames al-Sharaa",
 "Israel's Gadi Eisenkot looks to broaden coalition after announcing minority government",
 "Gaza storms damage more than 103,000 tents as hospitals run short of fuel",
@@ -3192,11 +3176,12 @@
 "Why Saudi Arabia is an unlikely taker for Turkey’s Russian S-400s",
 "Iran nuclear chief says Khamenei has not allowed nuclear talks",
 "Arms makers’ revenues hit record $766 billion, SIPRI says",
-"France wants breaking the rules of war to carry a political cost, says foreign ministry spokesperson"
+"France wants breaking the rules of war to carry a political cost, says foreign ministry spokesperson",
+"Iran says four tankers on fire after hitting mines in Hormuz"
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 46,
+"gemini-3.5-flash-lite": 48,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 8,
 "gemini-3.5-flash": 1
@@ -3223,21 +3208,10 @@
 },
 "last_alert": 1796665642.7821248,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "d99575de316b",
-"source": "Middle East Eye",
-"fa_title": "شهادت کودک فلسطینی زخمی‌شده در حملات اسرائیل پس از انتقال به اردن",
-"paras": [
-"حمزه سامی طَبَش، کودک فلسطینی اهل منطقه عبسان کبیره در شرق خان‌یونس واقع در جنوب غربی غزه، بر اثر شدت جراحات ناشی از بمباران ارتش اسرائیل، هنگام دریافت درمان در کشور اردن به شهادت رسید.",
-"هم‌زمان با این رویداد، جنگنده‌های اسرائیلی بامداد امروز خانه‌ای را در محله شیخ رضوان در شمال شهر غزه هدف قرار دادند که در جریان آن دو فلسطینی از جمله یک کودک دیگر شهادت رسیده و چند نفر دیگر زخمی شدند.",
-"گزارش‌های رسمی حاکی از تداوم حملات هوایی اسرائیل به مناطق مختلف نوار غزه و هدف قرار گرفتن مناطق سکونتی و غیرنظامیان است."
-],
-"fingerprint": "ff4b435b247a345fba91885027cd23b1eea9223109df01b0bf024228ea40df92"
-},
 {
 "id": "a1a208af649b",
 "source": "ynet",
@@ -3860,6 +3834,16 @@
 "یک سخنگوی وزارت خارجه فرانسه اعلام کرد که این کشور خواستار آن است افرادی که قوانین جنگ را نقض می‌کنند، هزینه سیاسی آن را بپردازند و حمایت ۱۳۲ کشور از ابتکار جدید، نشان‌دهنده پشتیبانی اکثریت جهان از این رویکرد است."
 ],
 "fingerprint": "4116de2298023b8f3a6e8d1cb6f31967392dde6be9be730adf01234dfcd9eab9"
+},
+{
+"id": "149c89f671df",
+"source": "Arab News",
+"fa_title": "برخورد مین دریایی با نفتکش‌ها در تنگه هرمز",
+"paras": [
+"نیروی دریایی ایران اعلام کرد یک فروند نفتکش در پی برخورد با یک مین دریایی در بخش شرقی تنگه هرمز دچار آتش‌سوزی شد.",
+"گزارش‌های تکمیلی حاکی از آن است که در مجموع چهار نفتکش پس از برخورد با مین در این منطقه طعمه حریق شده‌اند."
+],
+"fingerprint": "411c2bf410a9d65ba1e3f68a9fc6e23f01a19a6d751b7a0078204b59dedbb78b"
 }
 ],
 "uncertain": [
@@ -4191,7 +4175,8 @@
 ],
 "sent_times": [
 1796672035.8006616,
-1796672038.221549
+1796672038.221549,
+1796672757.0644977
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
