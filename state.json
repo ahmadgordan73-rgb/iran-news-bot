@@ -1,27 +1,5 @@
 {
 "seen": {
-"1d86e2e1226e": 1796402734.015087,
-"d2772015f350": 1796402734.9712791,
-"48c547376f9c": 1796402734.9712808,
-"2aa7397d649a": 1796402734.971282,
-"8e8e752213fa": 1796402734.9712822,
-"e4ccf410b471": 1796402734.9712834,
-"e9ac581086c0": 1796402734.9712837,
-"d4ec868309a7": 1796402734.971284,
-"e37fa0e2f4d4": 1796402734.9712844,
-"1fd8239715cd": 1796402734.9712846,
-"096d0b644a6a": 1796402734.971285,
-"29cba2c74bc9": 1796402734.9712856,
-"6b75a1a9d936": 1796402734.9712863,
-"568a1006faf0": 1796402734.9712865,
-"1016e2655287": 1796402734.971287,
-"8d71f8763663": 1796402734.9712873,
-"4447619f06d9": 1796402734.9712877,
-"0025e1dfc304": 1796402734.971288,
-"6d9ed8f0d6f5": 1796402734.9712887,
-"dbf6bcd555f5": 1796402734.971289,
-"c59e19715ca6": 1796402734.9712892,
-"9b545b6194d6": 1796402734.9712896,
 "a04fd8ab269c": 1796403691.0760262,
 "2905f9226704": 1796403691.0760279,
 "67eaf8d10617": 1796403691.0760286,
@@ -2724,7 +2702,20 @@
 "344cf12b9075": 1796661056.0506575,
 "103265c41e7b": 1796661056.0506577,
 "a78a65462afd": 1796661056.050658,
-"aba0c81618ba": 1796661056.0506582
+"aba0c81618ba": 1796661056.0506582,
+"aa3500374826": 1796661941.8116689,
+"5245044a2498": 1796661941.8116698,
+"1d8f6a8f1652": 1796661941.8116708,
+"2f5a19b8de25": 1796661941.811671,
+"da9715d4e402": 1796661941.8116717,
+"b94142ed6bd9": 1796661941.8116722,
+"b49569f10077": 1796661941.811707,
+"b41ffff1c512": 1796661941.8117075,
+"e9d6691545fc": 1796661941.8117077,
+"f65f779b2d09": 1796661941.811708,
+"f3b1c70dcff5": 1796661941.8117082,
+"1cd10dad2c01": 1796661941.8117085,
+"80d94d489215": 1796661941.8117085
 },
 "pending": [
 {
@@ -3130,6 +3121,36 @@
 "added": 1796660146.384924,
 "rank": 5,
 "priority": "normal"
+},
+{
+"id": "b94142ed6bd9",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-foreign-ministry-unprecedented-level-coordination-among-national",
+"title": "Iranian Foreign Ministry: 'Unprecedented' level of coordination among national institutions",
+"summary": "Iranian Foreign Ministry: 'Unprecedented' level of coordination among national institutions In a speech given on Monday at Tarbiat Modares University, Iran's foreign ministry spokesman Esmail Baqaei highlighted the \"unprecedented\" level of coordination among the political, diplomatic, and military institutions since the US declared war on Tehran. Baqaei praised Iranian President Masoud Pezeshkian for his administration's \"policy of consensus,\" dismissing claims of a lack of coordination in Iranian foreign policy. With regard to the current situation, Baqaei stressed that the seven conditions laid down by Iran for negotiations are \"legal rights\" rather than preconditions.",
+"ts": 1796661293,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796661941.8116634,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "1cd10dad2c01",
+"url": "https://www.newarab.com/news/iran-nuclear-chief-says-khamenei-has-not-allowed-nuclear-talks",
+"title": "Iran nuclear chief says Khamenei has not allowed nuclear talks",
+"summary": "Iran's nuclear chief Mohammad Eslami on Monday said the country's supreme leader Ayatollah Mojtaba Khamenei has not permitted nuclear negotiations. \"Up until now, he has not given any permission regarding nuclear negotiations. The other side principally wants it and insists on nuclear negotiations, but we do not have such an order,\" Eslami said during remarks aired on state TV. The head of Iran's Atomic Energy Organisation also downplayed US President Donald Trump's threats of attacking the Pickaxe Mountain in central Iran, a suspected nuclear site which Tehran denies is such a facility. \"Look at the Pickaxe Mountain that they are highlighting so much now. They are constantly stirring it up. So, go and hit that mountain. It is a mountain. They can go and hit it until they die,\" he told a group of university students in Tehran. In late October, Trump said he still had to \"take care\" of one or two targets in Iran, including the so-called Pickaxe Mountain. \"You probably could look at Pickaxe Mountain, and you have to take care of that. We can do that all very quickly,\" the US president said. The United States and Israel launched the Middle East war on 28 February, killing Iran's supreme leader and many other high-ranking military and political officials. The war plunged the region into chaos, with Tehran's retaliatory strikes targeting Washington's Gulf allies, while it argues that it only targets US military bases and facilities in those countries. Tehran has since insisted that Washington meet conditions including the release of frozen assets abroad, sanctions removal and an end to the US naval blockade of Iranian ports in exchange for reopening the strategic Strait of Hormuz , which in normal circumstances carries about one-fifth of global oil supplies.",
+"ts": 1796660559.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796661941.8116672,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3269,7 +3290,7 @@
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 33,
+"gemini-3.5-flash-lite": 34,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 7,
 "gemini-3.5-flash": 1
