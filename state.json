@@ -1,31 +1,5 @@
 {
 "seen": {
-"793320007e7c": 1796393747.757019,
-"bdd0e4592905": 1796393747.7571433,
-"bc9c417d36dc": 1796393747.7575352,
-"18c70b19f1c1": 1796393760.4743166,
-"0a976b4d598c": 1796393760.4743173,
-"da12fda721e8": 1796393760.474318,
-"8fe5853d35cf": 1796393760.4743185,
-"4f3c15315270": 1796393760.4743187,
-"3e4ce83ce2c7": 1796393760.47432,
-"1a70c3d62845": 1796393760.474321,
-"f9ca7b253ad8": 1796393760.4743216,
-"bb298d2b7f2c": 1796393760.4743218,
-"d02f69862dea": 1796393760.474323,
-"fa744cfab8b5": 1796393760.4743237,
-"ca8df5dba792": 1796393760.4743242,
-"95b6c38709cc": 1796394651.8345873,
-"3b9145410881": 1796394651.8345888,
-"0cdfc20da02e": 1796394651.8345902,
-"3be41a36ae8c": 1796394651.8345907,
-"97684fb3181c": 1796394651.834591,
-"775307076dc8": 1796394651.8345912,
-"cbe6a091e3bb": 1796394651.8345923,
-"72a050717e91": 1796394651.8345926,
-"139035c10f50": 1796394651.8345938,
-"b30fa2d9c2a8": 1796394651.8345942,
-"9d60a3adbecf": 1796394651.8345945,
 "3d85f8f73878": 1796395535.7700145,
 "f4d27f42f8d4": 1796395543.3420265,
 "d286590054c5": 1796395543.3420277,
@@ -2729,7 +2703,13 @@
 "79ae76065eea": 1796652938.3577297,
 "e99956f6bb46": 1796652938.3577302,
 "3b6df8bacc86": 1796652938.3577306,
-"ccd57689427c": 1796652938.357731
+"ccd57689427c": 1796652938.357731,
+"d877e7138005": 1796653858.6822164,
+"f69f3512e4fe": 1796653858.6822412,
+"9ffcfa2e93c5": 1796653858.6822414,
+"66479063efbc": 1796653858.6822417,
+"da94df827590": 1796653858.6822422,
+"561bd8ce35ae": 1796653858.6822422
 },
 "pending": [
 {
@@ -2946,58 +2926,99 @@
 "added": 1796652938.357724,
 "rank": 3,
 "priority": "normal"
+},
+{
+"id": "d877e7138005",
+"url": "https://www.ynetnews.com/article/sjzh1rvl7g",
+"title": "Eisenkot coalition talks: ultra-Orthodox party seeks sweeping veto over religion and state",
+"summary": "United Torah Judaism seeks to preserve restrictions on Shabbat public transportation, civil marriage and religious reforms; an internal draft reveals the scope of its demands, while senior rabbis remain divided over proposed military service exemptions",
+"ts": 1796653278,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796653858.6822064,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "f69f3512e4fe",
+"url": "https://www.military.com/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-says-during-zelenskyy-visit",
+"title": "Britain to Supply Ukraine With More Long-Range Missiles, Burnham Says During Zelenskyy Visit",
+"summary": "LONDON (AP) — Britain will supply Kyiv with a “significant package” of long-range cruise missiles next month, Prime Minister Andy Burnham said Monday as visiting Ukrainian President Volodymyr Zelenskyy called for tougher sanctions on Russia and help with air defense.",
+"ts": 1796653215,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/ap26340600972002.jpg",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796653858.6822119,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "9ffcfa2e93c5",
+"url": "https://www.jpost.com/middle-east/article-917402",
+"title": "Hezbollah riots likely to escalate, though civil war remains uncertain, expert tells 'Post'",
+"summary": "The riots followed a decision by the Lebanese cabinet on Tuesday to refer a case involving an explosives shipment seized at a checkpoint in Dahr al-Baidar to the Judicial Council.",
+"ts": 1796652884,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796653858.682213,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "66479063efbc",
+"url": "https://www.arabnews.com/middle-east/iran-nuclear-chief-says-supreme-leader-does-not-allow-nuclear-talks-3015560",
+"title": "Iran nuclear chief says supreme leader does not allow nuclear talks",
+"summary": "Iran’s nuclear chief, Mohammad Eslami, stated that the supreme leader, Ayatollah Khamenei, has not authorized nuclear negotiations, despite external pressure for talks.",
+"ts": 1796652764.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796653858.6822143,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "da94df827590",
+"url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in",
+"title": "Israel's Eisenkot a 'beleaguered, embattled leader going in'",
+"summary": "Israel’s Gadi Eisenkot rushed Monday to build broader support before a parliamentary vote, as the far right attacked him for working with Arab lawmakers. After four weeks of negotiations, the 66-year-old army veteran has announced he can form a minority government to unseat Israel's veteran leader Benjamin Netanyahu, But, with Eisenkot still needing parliament’s approval within a week, he still faces an uphill battle to become prime minister and, of he does, things could get even tougher once he’s in the post, says France 24’s Doug Herbert.",
+"ts": 1796652613,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/42eb968a-f243-11f1-becd-39135063a4e7/w:1024/p:16x9/EN-20261207-130417-130902-CS.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796653858.682215,
+"rank": 4,
+"priority": "normal"
+},
+{
+"id": "561bd8ce35ae",
+"url": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
+"title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
+"summary": "From Gaza to Ukraine, Guterres decries disregard for laws safeguarding civilians in conflicts worldwide.",
+"ts": 1796652582,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796653858.682216,
+"rank": 5,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "25de1233eac3",
-"url": "https://www.middleeasteye.net/opinion/can-azerbaijan-maintain-ties-israel-while-avoiding-iran-war",
-"title": "Can Azerbaijan maintain ties with Israel while avoiding Iran war?",
-"summary": "Can Azerbaijan maintain ties with Israel while avoiding Iran war? Submitted by Shady Ibrahim on Thu, 12/03/2026 - 18:15 Oil-for-arms arrangement built their alliance, but ongoing regional conflict risks turning it into a liability Israeli Prime Minister Benjamin Netanyahu and Azerbaijani President Ilham Aliyev are pictured during a 2016 meeting in Baku (Handout) Off Tensions were on display in the Oval Office this week, when US President Donald Trump and Azerbaijani President Ilham Aliyev signed a charter deepening bilateral defence and economic ties. When the conversation turned to Iran , Trump said Washington was not seeking an agreement with Tehran. Sitting beside him, Aliyev said he hoped the two countries would make peace. As early as August 2025, Washington was in talks with Baku about bringing Azerbaijan into the Abraham Accords. For years, Baku has sold oil to Israel and bought its weapons ; joining the accords would give that relationship a public US endorsement, at a time when Aliyev wants to preserve the freedom to stay out of a war on his own doorstep. This past March, after a drone strike on the exclave of Nakhchivan, the Azerbaijani leader warned that attacks would be met with an “ iron fist ”, and began mobilising the country’s armed forces. For a few tense days, it looked as though the Iran war might spill into the South Caucasus. Tehran answered by calling on Azerbaijan to “ expel the Zionists ” from its soil and stop endangering Iran’s security. But the temperature soon dropped, with Iran’s president officially denying any role in the Nakhchivan attack and vowing to investigate. The crisis passed, but the central question lingered: how did a Shia-majority former Soviet republic become one of Israel’s most valuable assets against Iran - and how far can that partnership go before Baku pays the price? Growing relations Israel’s interest in Azerbaijan began in Tehran in 1979. Under the shah, Iran became the second Muslim-majority country to recognise Israel in 1950, and kept supplying it with oil , even at the height of the 1973 war. Through the 1950s and 1960s, the relationship grew into close cooperation on intelligence, energy and security, with an Israeli mission in Tehran working as an undeclared embassy . Iran was a pillar of former Israeli leader David Ben-Gurion’s “ periphery doctrine ”: encircle the Arab world by allying with the non-Arab states on its edges. The revolution tore that up. Ayatollah Ruhollah Khomeini’s government expelled the Israeli mission and handed its building to the Palestine Liberation Organisation, renaming the street outside after Palestine. Israel had lost its eastern anchor just months after Camp David had closed the Egyptian front. Israel found in Baku a partial substitute for the shah’s Iran: a reliable energy source and a foothold on the Iranian border The Soviet collapse in 1991 opened a new door. Backed by Turkey and welcomed by the West, Baku drifted away from Russia and Iran, while Armenia, its rival over Nagorno-Karabakh, moved closer to both. Azerbaijan needed an armed partner. Israel wanted a foothold on Iran’s northern border. The fit was obvious. Israel was among the first states to recognise Azerbaijan’s independence, establishing diplomatic relations in 1992, a fact Israeli Prime Minister Benjamin Netanyahu still likes to recall . By the following year, Israel had opened an embassy in Baku and was supplying Stinger missiles to Azerbaijani forces. Baku was slower to reciprocate. It waited 30 years, until March 2023, to open an embassy in Tel Aviv , wary of losing Arab and Muslim support on Nagorno-Karabakh. By then, Israeli weapons had already settled that question on the battlefield. Netanyahu’s 1997 visit to Baku set the pace for a flurry of bilateral exchanges in the years to come. The real leap came in the five years leading to the 2020 Nagorno-Karabakh war: according to the Stockholm International Peace Research Institute (Sipri), Israel supplied around 69 percent of Azerbaijan’s major arms imports between 2016 and 2020. What Israel sold matters more than the quantity. Drones, precision munitions and reconnaissance systems formed the backbone of Azerbaijan’s superiority in 2020. Turkish drones grabbed the headlines, but Israeli technology did much of the work. Trade resilience The year 2006 marked a pivotal moment in this relationship. The Baku-Tbilisi-Ceyhan pipeline began pumping crude to the Mediterranean just as the first publicly known arms deals got under way , with drones and rocket launchers delivered between 2005 and 2008. A Sipri senior researcher noted in 2023 that Israeli weapons had played a “very significant role” in helping Azerbaijan’s army reach its goals. With oil flowing the other way, Azerbaijan now provides nearly half of Israel’s crude imports. Deliveries hit 94,000 barrels a day in 2025, up more than 31 percent from the previous year. What stands out is not the volume, but the resilience. The oil kept flowing and grew ",
-"ts": 1796646168,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/images-story/azerbaijan-israel-baku-meeting-netanyahu-aliyev-2016-handout.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796646644.7915182,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1,
-"fa_title": "روابط راهبردی آذربایجان و اسرائیل و سایه تنش با ایران",
-"paras": [
-"رئیس‌جمهور آذربایجان و رئیس‌جمهور آمریکا در حالی منشور تحکیم روابط دفاعی و اقتصادی را امضا کردند که مسئله ایران از محورهای گفتگوهای آنان بود.",
-"باکو در سال‌های گذشته یکی از تأمین‌کنندگان اصلی نفت اسرائیل بوده و تسلیحات پیشرفته این رژیم را دریافت کرده است که این همکاری‌ها به ویژه در جنگ سال ۲۰۲۰ قره‌باغ برجسته شد.",
-"با وجود تنش‌های منطقه‌ای و ناآرامی‌های مرزی، جریان صادرات نفت آذربایجان به اسرائیل تداوم داشته و باکو به یکی از شرکای کلیدی تل‌آویو تبدیل شده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "43fd52270666",
-"url": "https://www.middleeasteye.net/news/israel-eisenkot-opponents-condemn-prospect-government-palestinian-parties-backing",
-"title": "Eisenkot opponents condemn prospect of Israeli government with Palestinian-led parties’ backing",
-"summary": "Eisenkot opponents condemn prospect of Israeli government with Palestinian-led parties’ backing Submitted by MEE staff on Mon, 12/07/2026 - 12:39 Netanyahu’s Likud and his far-right allies decry a government they say will be backed by ‘terror-supporters’ and ‘enemies of the state’ Israeli former military chief Gadi Eisenkot, leader of the Yashar party, attends a faction meeting at the Knesset, Israel's parliament, in Jerusalem, 30 November 2026 (Reuters/Ronen Zvulun) Off Outgoing Israeli Prime Minister Benjamin Netanyahu’s Likud party and its far-right allies have lashed out at the proposed minority government led by Gadi Eisenkot, which is likely be reliant on Palestinian-led parties' votes. In a statement posted on Netanyahu’s X account, Likud accused Eisenkot of choosing to form a government with “enemies of the state” who “support terrorism”. “Anyone who lends a hand to this disastrous government through support, resignation or abstention will be remembered in infamy and judged by history,” the party said. Eisenkot, a former chief of the Israeli military, informed President Isaac Herzog on Sunday that he had succeeded in forming an “emergency government” which is set to be sworn in next week. An Eisenkot-led bloc currently has 47 members of the Knesset, Israel’s 120-seat parliament. To survive a no-confidence vote, his government would need a simple majority, with more votes in favour than against. Palestinian-led parties, the Joint List and the United Arab List, which hold a combined 19 seats, have previously expressed support for an Eisenkot-led government. Israel: Tibi urges Eisenkot to show 'courage' and form minority government with Palestinians Read More » However, Eisenkot’s Yashar party has yet to reach a coalition agreement with either party or with its other potential partners, the ultra-Orthodox parties. It remains unclear whether Palestinian parties will join Eisenkot’s coalition or provide a safety net from outside by abstaining in parliamentary votes. The Joint List and the United Arab List are led by Palestinian citizens of Israel , who make up roughly 20 percent of the country’s population. They are descendants of Palestinians who remained in their homeland after the 1948 Nakba, during which Zionist militias expelled around 750,000 Palestinians to establish the State of Israel. Although they were granted Israeli citizenship, they have long faced discrimination. Incitement against them has intensified following record voter turnout and electoral gains in the October elections. Members of Netanyahu’s bloc have repeatedly accused them of stealing the elections and branded them “ barbarians ” and “terror supporters”. ‘It’s in Allah’s hands’ Netanyahu’s far-right allies were also quick to dismiss Eisenkot's minority government. Like the Likud, Religious Zionism leader Bezalel Smotrich accused Eisenkot of relying on \"enemies of Israel\". Voting in favour of the government would be “remembered in the black pages” of Israel’s and the Jewish people’s history, he said. Jewish Power leader Itamar Ben Gvir posted on X: “It’s in Allah’s hands!” “Terror supporters are celebrating today. They succeeded,” said Yoav Kisch, Likud’s outgoing education minister. Outgoing Defence Minister Israel Katz claimed Eisenkot had rushed to announce the formation of his government to pre-empt the possibility of a joint Israeli-American attack on Iran. Who is Gadi Eisenkot, the former army chief challenging Netanyahu? Read More » He also claimed that Herzog had asked Eisenkot to postpone forming the government in light of the situation. “With the swearing-in of a government that will rely on Arab parties that support terrorism, the possibility of an attack on Iran will be completely ruled out, and Israeli citizens will be exposed to an unprecedented danger,” Katz said. Eisenkot’s Yashar party and Herzog’s office swiftly rejected Katz’s claims. “Unlike Katz and his colleagues in Likud, Eisenkot will never bring political considerations into Israel’s security,” Yashar said, accusing Katz of lying about Herzog asking Eisenkot to delay forming a government. The party also said Eisenkot had informed Netanyahu that he would support Israeli-American military action against Iran. Herzog’s office separately rejected Katz’s account. The Knesset is now expected to swear in the new government before Monday, in a session that will include a confidence vote. Eisenkot must submit his coalition agreements to lawmakers for approval at least 24 hours before the vote. In the meantime, the former army general has said he will continue seeking to bring more parties into his bloc, with ultra-Orthodox parties the likeliest additions. Inside Israel News Post Date Override 0 Update Date Mon, 05/04/2020 - 21:19 Update Date Override 0",
-"ts": 1796650621,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/images-story/2026-11-30T134631Z_292020638_RC2CYOABG57M_RTRMADP_3_ISRAEL-POLITICS%20%281%29.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796651147.235106,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "واکنش تند احزاب راست‌گرا به دولت اقلیت آیزونکوت",
-"paras": [
-"حزب لیکود و احزاب راست‌گرای اسرائیل به دولت اقلیت پیشنهادی به رهبری گادی آیزونکوت که متکی به آرای احزاب عربی است، به شدت اعتراض کردند.",
-"لیکود آیزونکوت را به توافق با حامیان تروریسم متهم کرد، در حالی که احزاب عربی و فهرست مشترک پیش‌تر حمایت خود را از این دولت اعلام کرده بودند.",
-"مقامات ارشد دولت پیشین همچنین مدعی شدند که آیزونکوت برای جلوگیری از حملات احتمالی علیه ایران شتاب‌زده عمل کرده است که این ادعا از سوی حزب یشار رد شد."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "c3ef600124b8",
 "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-six-and-wounds-16-gaza-24-hours",
@@ -3044,36 +3065,9 @@
 ],
 "format_version": 3,
 "short_format": true
-},
-{
-"id": "8e4f50250cd2",
-"url": "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order/",
-"title": "Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order",
-"summary": "Kongsberg Australia has achieved the Factory Acceptance Test (FAT) for Phase 1 of domestic Naval Strike Missile (NSM) production, coinciding with a new AUD 175 million production order from the Commonwealth of Australia for locally manufactured missiles. Announced on December 7, 2026, the Phase 1 FAT qualifies key domestic assembly and integration processes required to produce a complete NSM Launcher Missile Module (LMM). Under Phase 1, local production encompasses manufacturing the launcher, installing the missile into the launcher, and integrating energetics into the missile. The Royal Australian Navy is acquiring the NSM under Project SEA 1300 Phase 1 (Navy Guided Weapons) to replace legacy Harpoon anti-ship missiles aboard its Anzac-class frigates and Hobart-class destroyers. Completing the qualification test marks an initial step toward establishing sovereign Australian production and sustainment for the long-range maritime strike weapon. John Fry, Managing Director of Kongsberg Australia, said the achievement was an important milestone for its local team and the Commonwealth of Australia, demonstrating tangible progress toward establishing sovereign NSM manufacturing and maintenance capability in the country. “Through our investment in local manufacturing, assembly and testing capabilities, we are building the skills, expertise and industrial capacity needed to support the delivery and sustainment of critical defence capabilities in Australia,” Fry said. Alongside the qualification milestone, the Commonwealth of Australia and Kongsberg signed an official AUD 175 million production order under the Kongsberg Program Agreement. The contract covers NSMs to be manufactured domestically at the Kongsberg Missile Factory (KMF) in Williamtown, New South Wales, located at Newcastle Airport. HMAS Sydney fires Royal Australian Navy’s first Naval Strike Missile during a SINKEX off the coast of Oahu, Hawaii as a part of Exercise Rim of the Pacific (RIMPAC) 2024. (ADF) According to Kongsberg, deliveries under this initial full-rate production order will transition the Williamtown site from construction and qualification into a confirmed multi-year manufacturing pipeline. Construction of the KMF remains on track for completion in the first quarter of 2027. Once operational, the plant will be the first facility outside Norway to produce both the NSM and the Joint Strike Missile (JSM), establishing local manufacturing and maintenance capacity in the Hunter region. “Executing this order and securing a production pipeline under the Kongsberg Program Agreement is a major step forward in delivering long-term sovereign missile manufacturing at pace in Australia,” Fry added. Øyvind Kolset, Executive Vice President of Kongsberg and President of Missiles & Aerostructures, said the order reflects the strength of the company’s partnership with the Commonwealth and a shared commitment to rapidly establishing a capable and resilient domestic guided weapons industrial base. The post Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order appeared first on Naval News .",
-"ts": 1796647716,
-"date_verified": true,
-"img": "https://www.navalnews.com/wp-content/uploads/2024/07/Royal-Australian-Navy-Fires-NSM-from-HMAS-Sydney-1-scaled.jpg",
-"source": "Naval News",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796648526.0360568,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "پیشرفت تولید موشک‌های ضدکشتی در استرالیا با قرارداد کنگسبرگ",
-"paras": [
-"شرکت کنگسبرگ استرالیا موفق به گذراندن آزمون پذیرش کارخانه برای فاز نخست تولید داخلی موشک‌های ضربتی دریایی شد.",
-"این موفقیت هم‌زمان با عقد قرارداد تولید جدیدی به ارزش ۱۷۵ میلیون دلار استرالیا از سوی دولت این کشور برای ساخت داخلی موشک‌ها اعلام شد.",
-"نیروی دریایی استرالیا این موشک‌ها را برای جایگزینی تسلیحات قدیمی هارپون روی ناوچه‌ها و نا‌شکست‌های خود به‌کار می‌گیرد."
-],
-"format_version": 3,
-"short_format": false
 }
 ],
 "posted_titles": [
-"How the backlash to Trump is shaping Europe",
-"Hezbollah retreats from airport road on 6th night of Beirut protests",
-"'NPT places no limit on Uranium enrichment': Iran reacts to UN chief's Doha remarks",
 "Canada condemns Houthi attack on Riyadh, urges protection of civilians",
 "UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says",
 "Eisenkot’s incoming government could cost taxpayers an extra 180 million shekels under Norwegian Law",
@@ -3130,7 +3124,10 @@
 "Eisenkot to tap ex-IDF hostage chief as new National Security Council head",
 "Eisenkot tells Israeli parliament speaker he has formed a government",
 "Closer than ever to power, Eisenkot faces a threat from within",
-"The long reach of the US Army’s Multi-Domain Task Forces, explained"
+"The long reach of the US Army’s Multi-Domain Task Forces, explained",
+"Can Azerbaijan maintain ties with Israel while avoiding Iran war?",
+"Eisenkot opponents condemn prospect of Israeli government with Palestinian-led parties’ backing",
+"Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order"
 ],
 "usage": {
 "day": "2026-12-07",
@@ -3164,39 +3161,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "d742a8c3a3d0",
-"source": "Politico Europe",
-"fa_title": "تلاش اروپا برای کاهش وابستگی نظامی به آمریکا در دوران ترامپ",
-"paras": [
-"گزارش‌های تحلیلی نشان می‌دهد که سیاست‌های دونالد ترامپ، رئیس‌جمهور آمریکا، کشورهای اروپایی را به سمت تقویت خودمختاری راهبردی و کاهش وابستگی نظامی و اقتصادی به واشینگتن سوق داده است.",
-"در همین راستا، شرکت‌های دفاعی اروپایی از جمله شرکت اوکراینی «فایر پوینت» در حال توسعه فناوری‌های بومی مانند موشک‌های کروز دوربرد هستند تا نیاز به سامانه‌های آمریکایی نظیر پاتریوت را کاهش دهند. هدف از این اقدامات، جلوگیری از استفاده واشینگتن از حمایت‌های نظامی به عنوان اهرم فشار است.",
-"همچنین، تحریم‌های دولت ترامپ علیه نیکلاس گیلو، قاضی دادگاه کیفری بین‌المللی به دلیل صدور حکم بازداشت مقامات ارشد اسرائیل، موجی از نگرانی را در اروپا ایجاد کرده است. این مسئله باعث شده تا مقامات اروپایی به دنبال ایجاد زیرساخت‌های مالی و دیجیتال مستقل برای مصون ماندن از دسترسی و فشارهای آمریکا باشند."
-],
-"fingerprint": "dcdd779da0ac548a652dc15579bac887a9555abe2b0c96bed05c8428c6b19a33"
-},
-{
-"id": "33ed55a62aaf",
-"source": "Al Jazeera",
-"fa_title": "عقب‌نشینی نیروهای حزب‌الله از جاده فرودگاه بیروت",
-"paras": [
-"در ششمین شب از اعتراضات ضد دولتی در لبنان، حامیان حزب‌الله لبنان روند خروج و عقب‌نشینی خود را از جاده اصلی منتهی به فرودگاه بیروت آغاز کردند.",
-"این اقدام پس از آن صورت گرفت که رهبران حزب‌الله رسماً خواستار بازگشایی این مسیر حیاتی شدند. مسدود شدن این جاده در روزهای گذشته باعث بروز تنش‌های گسترده‌ای در پایتخت لبنان شده بود.",
-"با وجود بازگشایی مسیر فرودگاه، گزارش‌ها حاکی از آن است که تجمعات اعتراضی و مسدودسازی سایر معابر و خیابان‌های بیروت همچنان توسط معترضان ادامه دارد."
-],
-"fingerprint": "77091e3b5e60a3e2ddf6cb8b640aaaab1cc74cd513a6757124103817c588baff"
-},
-{
-"id": "2d873938d70b",
-"source": "Middle East Eye",
-"fa_title": "واکنش ایران به اظهارات دبیرکل سازمان ملل درباره غنی‌سازی اورانیوم",
-"paras": [
-"نمایندگی دائم ایران در سازمان ملل در وین با انتشار بیانیه‌ای، اظهارات آنتونیو گوترش، دبیرکل سازمان ملل در مجمع دوحه مبنی بر تعیین سقف ۳ درصدی برای غنی‌سازی اورانیوم را نادرست خواند و خواستار شفاف‌سازی در این زمینه شد.",
-"در این بیانیه تاکید شده است که معاهده منع گسترش سلاح‌های هسته‌ای (NPT) هیچ محدودیتی برای غنی‌سازی اورانیوم با اهداف صلح‌آمیز تعیین نکرده است. ایران تصریح کرد که حق غنی‌سازی، حقی ذاتی است و هیچ نهاد یا کشوری نمی‌تواند سقف عددی خودساخته‌ای را به عنوان قانون تحمیل کند.",
-"نمایندگی ایران همچنین با اشاره به کاربردهای صلح‌آمیز غنی‌سازی، افزود که هیچ محدودیتی برای غنی‌سازی جهت تولید رادیوایزوتوپ‌ها (۲۰ درصد) یا سوخت پیشرانه‌های دریایی (بالای ۲۰ درصد) در معاهده NPT یا سایر اسناد الزام‌آور وجود ندارد."
-],
-"fingerprint": "fa64ea610a6ab107dc0b68c1de53cd7e591980c4170eec9d2fbfec424a7bdf96"
-},
 {
 "id": "fec3a18eb478",
 "source": "Middle East Eye",
@@ -3805,6 +3769,39 @@
 "ایالات متحده چهار کارگروه چندحوزه‌ای ایجاد کرده که بیشتر آن‌ها بر منطقه آسیا-پاسفیک تمرکز دارند تا قابلیت‌های بازدارندگی و واکنش سریع را تقویت کنند."
 ],
 "fingerprint": "403159a1dbc281134403ef19b856e764cb92700642d19a324bfab8bd30428491"
+},
+{
+"id": "25de1233eac3",
+"source": "Middle East Eye",
+"fa_title": "روابط راهبردی آذربایجان و اسرائیل و سایه تنش با ایران",
+"paras": [
+"رئیس‌جمهور آذربایجان و رئیس‌جمهور آمریکا در حالی منشور تحکیم روابط دفاعی و اقتصادی را امضا کردند که مسئله ایران از محورهای گفتگوهای آنان بود.",
+"باکو در سال‌های گذشته یکی از تأمین‌کنندگان اصلی نفت اسرائیل بوده و تسلیحات پیشرفته این رژیم را دریافت کرده است که این همکاری‌ها به ویژه در جنگ سال ۲۰۲۰ قره‌باغ برجسته شد.",
+"با وجود تنش‌های منطقه‌ای و ناآرامی‌های مرزی، جریان صادرات نفت آذربایجان به اسرائیل تداوم داشته و باکو به یکی از شرکای کلیدی تل‌آویو تبدیل شده است."
+],
+"fingerprint": "6a2e41f37bb5250c47447fc3128d3907a45f70cf40928a03ebb5b09410ff9108"
+},
+{
+"id": "43fd52270666",
+"source": "Middle East Eye",
+"fa_title": "واکنش تند احزاب راست‌گرا به دولت اقلیت آیزونکوت",
+"paras": [
+"حزب لیکود و احزاب راست‌گرای اسرائیل به دولت اقلیت پیشنهادی به رهبری گادی آیزونکوت که متکی به آرای احزاب عربی است، به شدت اعتراض کردند.",
+"لیکود آیزونکوت را به توافق با حامیان تروریسم متهم کرد، در حالی که احزاب عربی و فهرست مشترک پیش‌تر حمایت خود را از این دولت اعلام کرده بودند.",
+"مقامات ارشد دولت پیشین همچنین مدعی شدند که آیزونکوت برای جلوگیری از حملات احتمالی علیه ایران شتاب‌زده عمل کرده است که این ادعا از سوی حزب یشار رد شد."
+],
+"fingerprint": "0b68f2789b21b70b3a19c1e87537044b700fdb5d22d7f5589c4b9983bc11c23a"
+},
+{
+"id": "8e4f50250cd2",
+"source": "Naval News",
+"fa_title": "پیشرفت تولید موشک‌های ضدکشتی در استرالیا با قرارداد کنگسبرگ",
+"paras": [
+"شرکت کنگسبرگ استرالیا موفق به گذراندن آزمون پذیرش کارخانه برای فاز نخست تولید داخلی موشک‌های ضربتی دریایی شد.",
+"این موفقیت هم‌زمان با عقد قرارداد تولید جدیدی به ارزش ۱۷۵ میلیون دلار استرالیا از سوی دولت این کشور برای ساخت داخلی موشک‌ها اعلام شد.",
+"نیروی دریایی استرالیا این موشک‌ها را برای جایگزینی تسلیحات قدیمی هارپون روی ناوچه‌ها و نا‌شکست‌های خود به‌کار می‌گیرد."
+],
+"fingerprint": "6039907bc47711feab1908ac66d03e1141d378640ffc35c929419beccccfeaa5"
 }
 ],
 "uncertain": [
@@ -4135,10 +4132,10 @@
 }
 ],
 "sent_times": [
-1796652073.1786706,
-1796652075.7775943,
-1796652938.946333
+1796653859.1350002,
+1796653861.5640998,
+1796653863.9686189
 ],
-"selection_fallbacks": 0,
+"selection_fallbacks": 1,
 "key_renewal_reminder_sent": true
 }
