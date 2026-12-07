@@ -1,10 +1,5 @@
 {
 "seen": {
-"61bd8c32817c": 1796361346.6680584,
-"051ba5d174e8": 1796361346.6680598,
-"70c039912d93": 1796361346.668061,
-"e346fcc40fa6": 1796361346.6680615,
-"fb688bfdbd7a": 1796361346.6680624,
 "8b9d48e24511": 1796362241.2304852,
 "4259a0b7eea3": 1796362245.4623764,
 "72cb64d727b8": 1796362245.4623785,
@@ -2690,12 +2685,18 @@
 "931e3313f33e": 1796618739.7641242,
 "3e575d86e326": 1796618745.2722464,
 "2540a60a6005": 1796618745.272248,
-"1f0372d8865e": 1796618745.2722485
+"1f0372d8865e": 1796618745.2722485,
+"fec3a18eb478": 1796620546.8839178,
+"8f640e2bc9a2": 1796620546.8839188,
+"0f4aa2ca414b": 1796620546.8839197,
+"b0e5f5d2e034": 1796620546.8839207,
+"f45becda5a52": 1796620546.883921,
+"2d43af3ffafb": 1796620546.8839219,
+"ffda3c70bca2": 1796620546.8839223
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"British businessmen jailed in Dubai for 18 years freed after diplomatic intervention",
 "Houthis claim attack on Riyadh’s Faisaliah Tower",
 "Inside the Israeli operation that killed Hamas military chief Nafez Sabih in Gaza",
 "El-Sayed continues Trump charm offensive, says president should make Medicare for All his legacy — with a twist",
@@ -2754,11 +2755,12 @@
 "Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say",
 "How the backlash to Trump is shaping Europe",
 "Hezbollah retreats from airport road on 6th night of Beirut protests",
-"'NPT places no limit on Uranium enrichment': Iran reacts to UN chief's Doha remarks"
+"'NPT places no limit on Uranium enrichment': Iran reacts to UN chief's Doha remarks",
+"Canada condemns Houthi attack on Riyadh, urges protection of civilians"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 113,
+"gemini-3.1-flash-lite": 115,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 18,
 "gemini-3.8-flash": 1,
@@ -2790,17 +2792,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "5b41a41c2b40",
-"source": "Middle East Eye",
-"fa_title": "آزادی دو تبعه بریتانیایی از زندان دبی پس از ۱۸ سال حبس",
-"paras": [
-"رایان کورنلیوس و چارلز ریدلی، دو تاجر بریتانیایی که به اتهام اختلاس و بدهی در دبی زندانی بودند، پس از مداخله دیپلماتیک دولت بریتانیا آزاد شده و به کشورشان بازگشتند. این دو نفر از سال ۲۰۰۸ در امارات در بازداشت به سر می‌بردند.",
-"آزادی این افراد در حالی صورت می‌گیرد که تنش‌های دیپلماتیک میان لندن و ابوظبی بر سر مسائل مختلف از جمله پرونده‌های حقوق بشری و مواضع امارات در جنگ سودان وجود داشت. سازمان ملل پیش‌تر بازداشت کورنلیوس را خودسرانه و ناقض حقوق بین‌الملل خوانده بود.",
-"اد میلیبند، وزیر خارجه بریتانیا، ضمن استقبال از آزادی این دو تبعه، از تلاش‌های صورت‌گرفته برای حل این پرونده خبر داد. با این حال، برخی نمایندگان پارلمان بریتانیا همچنان نسبت به نحوه رفتار سیستم قضایی امارات با این زندانیان انتقادهای شدیدی دارند."
-],
-"fingerprint": "ddb83b395edc8018b90b44705dedc83f0ce04102979a35d14eaf3dc4a46b82b6"
-},
 {
 "id": "471b4b68b982",
 "source": "Middle East Eye",
@@ -3430,6 +3421,17 @@
 "نمایندگی ایران همچنین با اشاره به کاربردهای صلح‌آمیز غنی‌سازی، افزود که هیچ محدودیتی برای غنی‌سازی جهت تولید رادیوایزوتوپ‌ها (۲۰ درصد) یا سوخت پیشرانه‌های دریایی (بالای ۲۰ درصد) در معاهده NPT یا سایر اسناد الزام‌آور وجود ندارد."
 ],
 "fingerprint": "fa64ea610a6ab107dc0b68c1de53cd7e591980c4170eec9d2fbfec424a7bdf96"
+},
+{
+"id": "fec3a18eb478",
+"source": "Middle East Eye",
+"fa_title": "واکنش کانادا به عملیات انصارالله یمن علیه ریاض",
+"paras": [
+"دولت کانادا با صدور بیانیه‌ای، حمله اخیر انصارالله یمن به شهر ریاض در عربستان سعودی را محکوم کرد. وزارت امور خارجه کانادا در این بیانیه بر لزوم حفاظت از غیرنظامیان و زیرساخت‌های غیرنظامی تاکید کرده است.",
+"در بیانیه رسمی کانادا آمده است که این کشور حملات هدفمند به زیرساخت‌های غیرنظامی و ساختمان‌های بخش مالی در پایتخت عربستان را به شدت محکوم می‌کند. اتاوا این اقدامات را بی‌پروا خوانده و آن را تهدیدی برای امنیت و ثبات منطقه دانسته است.",
+"مقامات کانادایی در ادامه موضع‌گیری خود، تمامی طرف‌های درگیر را به رعایت حقوق غیرنظامیان و پرهیز از آسیب رساندن به تاسیسات غیرنظامی فراخواندند. این واکنش در حالی صورت می‌گیرد که تنش‌ها در منطقه همچنان ادامه دارد."
+],
+"fingerprint": "567982c06b9011ee34349636bf2d6260871cde39ceb4a951624e052502d3932e"
 }
 ],
 "uncertain": [
@@ -3759,7 +3761,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796620551.628379
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
