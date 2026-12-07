@@ -1,9 +1,5 @@
 {
 "seen": {
-"c6dfbde58554": 1796407260.5341425,
-"6d51535eae97": 1796407260.534144,
-"ed9a88b56e30": 1796407260.534215,
-"b75bf7e83d80": 1796407260.5346437,
 "49775c17e7d4": 1796407365.1271873,
 "38ccdc6185eb": 1796407365.1271892,
 "35e139c1df50": 1796407365.1271899,
@@ -2699,7 +2695,26 @@
 "0c0ef9233989": 1796665551.3153162,
 "959fc9da9b26": 1796665551.3153164,
 "0d0ce87f410d": 1796665551.3153167,
-"2ff26a73de4b": 1796665551.3153174
+"2ff26a73de4b": 1796665551.3153174,
+"4c8014648e0d": 1796666453.3692296,
+"08bd09b90023": 1796666453.3696084,
+"a302dc0d8a1d": 1796666453.3703516,
+"529c0cb2d7d8": 1796666454.7698634,
+"4ea9fe6408e9": 1796666454.7698655,
+"980c54b5310b": 1796666454.769866,
+"408cb3e35e44": 1796666454.7698667,
+"dd49e2160e28": 1796666454.7698674,
+"5fb2f7aa91eb": 1796666454.7698684,
+"44ab00dee126": 1796666454.769869,
+"15baf14a7c1d": 1796666454.7698693,
+"37396ec29a51": 1796666454.7698698,
+"5e36615af0e8": 1796666454.7698705,
+"f23d35b365f5": 1796666454.7698708,
+"621404334c91": 1796666454.769872,
+"1189c1c3935f": 1796666454.7698724,
+"7c3f9fccdc98": 1796666454.7698727,
+"2c20fd08e0cc": 1796666454.7698731,
+"94e4efae03b3": 1796666454.7698743
 },
 "pending": [
 {
@@ -2717,6 +2732,22 @@
 "rank": 0,
 "priority": "normal",
 "limited_access": false
+},
+{
+"id": "7c3f9fccdc98",
+"url": "https://www.timesofisrael.com/eisenkot-eager-to-replace-mossad-shin-bet-heads-appointed-by-netanyahu-report/",
+"title": "Eisenkot eager to replace Mossad, Shin Bet heads appointed by Netanyahu – report",
+"summary": "Presumptive PM has panned appointments of spy chief Gofman, domestic security head Zini; Yashar party says officials to be judged on performance",
+"ts": 1796664118.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796666454.7698567,
+"rank": 0,
+"priority": "normal",
+"limited_access": true
 },
 {
 "id": "059fe0ccc355",
@@ -2750,6 +2781,22 @@
 "priority": "normal",
 "limited_access": true,
 "format_retries": 1
+},
+{
+"id": "4ea9fe6408e9",
+"url": "https://www.arabnews.com/middle-east/iranians-turn-on-their-leaders-as-war-and-blockade-sink-public-mood-to-record-lows-survey-finds-3015575",
+"title": "Iranians turn on their leaders as war and blockade sink public mood to record lows, survey finds",
+"summary": "NEW YORK CITY: Iranians feel worse about their economy, their leaders and their daily lives than at almost any time in nearly 20 years, according to the results of a Gallup survey published on Monday. The findings revealed a population worn down by the war against the US and Israel, a naval blockade and a deadly crackdown on dissent. A record 72 percent of Iranian adults said economic conditions where they lived were getting worse, compared with 24 percent who saw improvement. Approval of th",
+"ts": 1796666023.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796666454.7698615,
+"rank": 1,
+"priority": "normal",
+"limited_access": true
 },
 {
 "id": "d159fd95db65",
@@ -3378,7 +3425,7 @@
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 37,
+"gemini-3.5-flash-lite": 38,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 7,
 "gemini-3.5-flash": 1
@@ -4376,6 +4423,6 @@
 "sent_times": [
 1796665643.3255475
 ],
-"selection_fallbacks": 2,
+"selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
