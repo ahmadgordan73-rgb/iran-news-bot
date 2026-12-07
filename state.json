@@ -2698,12 +2698,18 @@
 "ba3f6b275889": 1796616050.3866124,
 "4815b8a76186": 1796616054.3225884,
 "33ed55a62aaf": 1796616054.3225896,
-"65fefbf82f02": 1796616054.3225908
+"65fefbf82f02": 1796616054.3225908,
+"0d2392059664": 1796616934.8760128,
+"0cfc6b897b05": 1796616934.8760185,
+"2d873938d70b": 1796616936.1578357,
+"33d607849606": 1796616936.157837,
+"4847dce00a01": 1796616936.1578372,
+"da05b35edfd1": 1796616936.1578383,
+"713f081bbeb2": 1796616936.1578388
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israeli forces kill Palestinian teenager in occupied West Bank",
 "British businessmen jailed in Dubai for 18 years freed after diplomatic intervention",
 "Houthis claim attack on Riyadh’s Faisaliah Tower",
 "Inside the Israeli operation that killed Hamas military chief Nafez Sabih in Gaza",
@@ -2762,11 +2768,12 @@
 "Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims",
 "Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say",
 "How the backlash to Trump is shaping Europe",
-"Hezbollah retreats from airport road on 6th night of Beirut protests"
+"Hezbollah retreats from airport road on 6th night of Beirut protests",
+"'NPT places no limit on Uranium enrichment': Iran reacts to UN chief's Doha remarks"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 108,
+"gemini-3.1-flash-lite": 110,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 18,
 "gemini-3.8-flash": 1,
@@ -2798,16 +2805,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "c62fcc4eea62",
-"source": "The New Arab",
-"fa_title": "شهادت یک جوان فلسطینی در یورش نظامیان صهیونیست به کرانه باختری",
-"paras": [
-"نظامیان رژیم صهیونیستی در جریان یورش به منطقه بیت فجار در جنوب بیت‌لحم، یک جوان ۱۸ ساله فلسطینی به نام احمد ابوسال را با شلیک گلوله جنگی به شهادت رساندند. تصاویر دوربین‌های مداربسته نشان می‌دهد که این جوان در لحظه تیراندازی در ورودی یک مغازه بوده و هیچ تهدیدی ایجاد نکرده بود.",
-"این یورش بخشی از عملیات‌های گسترده نظامیان صهیونیست در کرانه باختری است که در جریان آن، چندین خانه مورد بازرسی قرار گرفته و اموال ساکنان تخریب شده است. همچنین در مناطق دیگر از جمله جنین و رام‌الله نیز گزارش‌هایی از بازداشت فلسطینیان و استفاده از نارنجک‌های صوتی علیه غیرنظامیان منتشر شده است."
-],
-"fingerprint": "165831cfe9e2ba869e6ddb7c4576b0763717447c07b680cede0476f2afdf7f1e"
-},
 {
 "id": "5b41a41c2b40",
 "source": "Middle East Eye",
@@ -3437,6 +3434,17 @@
 "با وجود بازگشایی مسیر فرودگاه، گزارش‌ها حاکی از آن است که تجمعات اعتراضی و مسدودسازی سایر معابر و خیابان‌های بیروت همچنان توسط معترضان ادامه دارد."
 ],
 "fingerprint": "77091e3b5e60a3e2ddf6cb8b640aaaab1cc74cd513a6757124103817c588baff"
+},
+{
+"id": "2d873938d70b",
+"source": "Middle East Eye",
+"fa_title": "واکنش ایران به اظهارات دبیرکل سازمان ملل درباره غنی‌سازی اورانیوم",
+"paras": [
+"نمایندگی دائم ایران در سازمان ملل در وین با انتشار بیانیه‌ای، اظهارات آنتونیو گوترش، دبیرکل سازمان ملل در مجمع دوحه مبنی بر تعیین سقف ۳ درصدی برای غنی‌سازی اورانیوم را نادرست خواند و خواستار شفاف‌سازی در این زمینه شد.",
+"در این بیانیه تاکید شده است که معاهده منع گسترش سلاح‌های هسته‌ای (NPT) هیچ محدودیتی برای غنی‌سازی اورانیوم با اهداف صلح‌آمیز تعیین نکرده است. ایران تصریح کرد که حق غنی‌سازی، حقی ذاتی است و هیچ نهاد یا کشوری نمی‌تواند سقف عددی خودساخته‌ای را به عنوان قانون تحمیل کند.",
+"نمایندگی ایران همچنین با اشاره به کاربردهای صلح‌آمیز غنی‌سازی، افزود که هیچ محدودیتی برای غنی‌سازی جهت تولید رادیوایزوتوپ‌ها (۲۰ درصد) یا سوخت پیشرانه‌های دریایی (بالای ۲۰ درصد) در معاهده NPT یا سایر اسناد الزام‌آور وجود ندارد."
+],
+"fingerprint": "fa64ea610a6ab107dc0b68c1de53cd7e591980c4170eec9d2fbfec424a7bdf96"
 }
 ],
 "uncertain": [
@@ -3767,7 +3775,8 @@
 }
 ],
 "sent_times": [
-1796616056.1197765
+1796616056.1197765,
+1796616939.5810926
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
