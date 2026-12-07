@@ -1,26 +1,5 @@
 {
 "seen": {
-"94745120cee3": 1796421650.3751767,
-"492cca61569e": 1796421650.375567,
-"0c0472c1bad0": 1796421650.3757942,
-"ffd0395b3805": 1796421667.1336856,
-"a617be6022a1": 1796421667.1336868,
-"e34f0a0bd633": 1796421667.1336873,
-"de4d111af761": 1796421667.1336882,
-"554e3a7b56c9": 1796421667.1336887,
-"44e0b1d7a621": 1796421667.133689,
-"c860c3d93952": 1796421667.133689,
-"e4c86f66230a": 1796421667.1336894,
-"d7492cf7a2b5": 1796421667.1336904,
-"9741bde09ecb": 1796421667.1336913,
-"668c8bfa3cad": 1796421667.1336915,
-"b919d12f2dcd": 1796421667.1336923,
-"b2bd7a5934d4": 1796421667.1336925,
-"f4692a3a49a7": 1796421667.1336932,
-"94a733dcfbc2": 1796421667.1336937,
-"29dde6be0ed6": 1796421667.133694,
-"48c7cb1e8051": 1796421667.1336942,
-"691d7741b1a6": 1796421667.133695,
 "88a4befa8fdf": 1796422541.5932825,
 "6b679a1658d2": 1796422541.593284,
 "5f4b98b42c95": 1796422541.5932846,
@@ -2712,9 +2691,39 @@
 "8706cbe7aaee": 1796679958.5799987,
 "054cda424346": 1796679958.58,
 "49ba14f0649e": 1796679958.5800004,
-"fb014e2ceff1": 1796679958.5800016
+"fb014e2ceff1": 1796679958.5800016,
+"df9cd4eff42d": 1796680852.0426896,
+"72c073ec17c8": 1796680852.0426977,
+"c4176a8bb4c3": 1796680852.0428193,
+"8a992e4ab567": 1796680856.025505,
+"7a5503ed0d93": 1796680856.0255067,
+"a5b3291df919": 1796680856.025508,
+"b61547218ab3": 1796680856.0255084,
+"9652f274bd5d": 1796680856.025509,
+"13dc6584c259": 1796680856.02551,
+"04094c46b1aa": 1796680856.0255105,
+"d245bcd20d2f": 1796680856.0255115,
+"c52b7d86b82c": 1796680856.0255122,
+"49450c944894": 1796680856.025513
 },
 "pending": [
+{
+"id": "49ba14f0649e",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
+"title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
+"summary": "An Israeli cruise ship carrying around 1,500 tourists was met with rival chants and protests in Catania, Italy.",
+"ts": 1796678042,
+"date_verified": true,
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796677953.jpg?resize=1920%2C1080&quality=80",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796679958.5799909,
+"rank": 5,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+},
 {
 "id": "478324e8edc4",
 "url": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
@@ -2744,45 +2753,32 @@
 "added": 1796679049.6691108,
 "rank": 8,
 "priority": "normal"
-},
-{
-"id": "054cda424346",
-"url": "https://www.timesofisrael.com/trump-refused-to-accept-phone-call-from-netanyahu-last-week-report/",
-"title": "Trump refused to accept phone call from Netanyahu last week – report",
-"summary": "Senior adviser to US president says 'not aware' of any plans to order a strike on Iran in coming days, 'sounds as though Netanyahu is trying to cook up a war'",
-"ts": 1796678153.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796679958.5799716,
-"rank": 0,
-"priority": "urgent"
-},
-{
-"id": "8706cbe7aaee",
-"url": "https://www.ynetnews.com/article/rjyhqongxg",
-"title": "Eisenkot’s numbers game: the Knesset vote that could make or break his bid to replace Netanyahu",
-"summary": "Eisenkot’s bloc holds 47 seats against Netanyahu’s 46, but a government needs only a simple majority of votes cast; opposition from United Torah Judaism, Naftali Bennett and dissenting lawmakers could make support from Arab parties decisive",
-"ts": 1796678957,
-"date_verified": true,
-"img": "",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796679958.5799782,
-"rank": 1,
-"priority": "normal",
-"update_of": "b5b01c1033d2",
-"previous_post": {
-"id": "b5b01c1033d2",
-"fa_title": "اعلام تشکیل دولت جدید اسرائیل از سوی گادی آیزونکوت",
-"paras": [
-"گادی آیزونکوت، رئیس پیشین ستاد کل ارتش اسرائیل، اعلام کرد که پس از هفته‌ها مذاکرات توانسته است دولتی با حمایت ۴۷ قانون‌گذار تشکیل دهد و این موضوع را به رئیس‌جمهور و رئیس کنست اطلاع داده است.",
-"با این اقدام، دوره هفت‌روزه کنست برای برگزاری رأی اعتماد به دولت پیشنهادی آغاز شده و آیزونکوت برای کسب اکثریت به توافق با دیگر احزاب نیاز دارد."
-]
 }
+],
+"ready": [
+{
+"id": "7a5503ed0d93",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-raid-towns-occupied-west-bank-local-media-reports",
+"title": "Israeli forces raid towns in occupied West Bank, local media reports",
+"summary": "Israeli forces raid towns in occupied West Bank, local media reports Israeli forces have raided the towns of Arqa and Silat al-Harithiya in Jenin governorate in the occupied West Bank in the early hours of Tuesday, local media reported. During the raids, Israeli forces stormed and searched homes in both towns.",
+"ts": 1796680558,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/Gaza_AFP_071226.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796680856.0254972,
+"rank": 0,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "یورش نظامیان اسرائیلی به شهرهای کرانه باختری",
+"paras": [
+"منابع محلی گزارش دادند که نیروهای ارتش اسرائیل در ساعات اولیه بامداد سه‌شنبه به شهرهای «عرقه» و «سیله الحارثیه» در استان جنین واقع در کرانه باختری یورش بردند.",
+"بر اساس این گزارش‌ها، نظامیان اسرائیلی در جریان این عملیات، به خانه‌های شهروندان در هر دو شهر هجوم برده و اقدام به بازرسی منازل کردند.",
+"این اقدامات در چارچوب عملیات‌های مستمر ارتش اسرائیل در مناطق مختلف کرانه باختری صورت گرفته است."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "c39ba38675fd",
@@ -2797,7 +2793,15 @@
 "lang": "انگلیسی",
 "added": 1796679958.5799835,
 "rank": 2,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "واکنش آیزونکوت به رویکرد نتانیاهو در قبال جریان‌های افراطی",
+"paras": [
+"گادی آیزونکوت، رهبر اپوزیسیون اسرائیل، با اشاره به تحرکات اخیر بنیامین نتانیاهو، تشکیل آنچه «دولت اضطراری» خوانده را ضروری دانست.",
+"به گفته تحلیلگران، این اقدام آیزونکوت در واکنش به عبور نتانیاهو از خطوط قرمز سیاسی در هفته جاری صورت گرفته و هدف آن جلوگیری از خطراتی است که به زعم وی، نخست‌وزیر مستعفی برای اسرائیل ایجاد کرده است."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "f853473d89a7",
@@ -2812,7 +2816,15 @@
 "lang": "انگلیسی",
 "added": 1796679958.579985,
 "rank": 3,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "تصویب بودجه اضافی برای امور مذهبی توسط بلوک آیزونکوت",
+"paras": [
+"کمیته مالی کنست روز دوشنبه با درخواست وزارت خدمات مذهبی برای انتقال ۶۷ میلیون شکل (حدود ۲۰.۶ میلیون دلار) از ذخایر عمومی بودجه سال ۲۰۲۶ موافقت کرد.",
+"نکته قابل توجه این است که با وجود وعده آیزونکوت برای مذاکرات جدی، اکثر نمایندگان بلوک او پیش از رأی‌گیری صحن کمیته را ترک کردند، اما سه تن از آن‌ها از جمله لیران آویسار بن هورین، وزیر دارایی آتی، به این بودجه رأی مثبت دادند."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "fb014e2ceff1",
@@ -2821,7 +2833,7 @@
 "summary": "A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah's influence.",
 "ts": 1796677898,
 "date_verified": true,
-"img": "",
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b160dffacbf-1796607487.jpg?resize=1920%2C1440",
 "source": "Al Jazeera",
 "country": "قطر",
 "lang": "انگلیسی",
@@ -2837,25 +2849,17 @@
 "این اعتراضات پس از تصمیم کابینه لبنان برای ارجاع پرونده محموله مواد منفجره به شورای قضایی شکل گرفت و به درگیری با نیروهای امنیتی و مسدود شدن جاده فرودگاه بیروت منجر شد.",
 "با وجود این ناآرامی‌ها، برخی تحلیلگران معتقدند که تداوم خاطرات تلخ جنگ داخلی پیشین و موضع جنبش امل می‌تواند به کاهش تنش‌ها کمک کند."
 ]
-}
 },
-{
-"id": "49ba14f0649e",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-"title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-"summary": "An Israeli cruise ship carrying around 1,500 tourists was met with rival chants and protests in Catania, Italy.",
-"ts": 1796678042,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1796679958.5799909,
-"rank": 5,
-"priority": "normal"
-}
+"limited_access": false,
+"fa_title": "ادامه اعتراضات حامیان حزب‌الله و مسدود شدن جاده‌های لبنان",
+"paras": [
+"اعتراضات حامیان حزب‌الله در لبنان برای هفتمین روز متوالی ادامه یافت و معترضان با آتش زدن لاستیک، مسیرهای منتهی به مرکز بیروت و فرودگاه بین‌المللی این کشور را مسدود کردند. این ناآرامی‌ها پس از تصمیم دولت برای ارجاع پرونده محموله مواد منفجره به شورای قضایی آغاز شد و تاکنون بیش از ۱۱۵ نیروی امنیتی و پلیس در درگیری‌ها مجروح شده‌اند.",
+"حزب‌الله اعلام کرده است که این مبارزه برای بقای این گروه است و تا زمانی که دولت تصمیمات خود مبنی بر ممنوعیت فعالیت‌های نظامی و امنیتی این گروه را لغو نکند، به اعتراضات ادامه خواهد داد. در مقابل، دولت لبنان تأکید کرده که تصمیماتش قانونی بوده و از آن عقب‌نشینی نخواهد کرد.",
+"در حالی که ارتش لبنان برای حفظ نظم بدون استفاده از نیروی قهریه تلاش می‌کند، گزارش‌های جدید حاکی از آن است که مذاکرات غیرمستقیم میان لبنان و اسرائیل با میانجی‌گری آمریکا از طریق جلسات نظامی آنلاین از سر گرفته خواهد شد. این در حالی است که اسرائیل همچنان حدود شش درصد از خاک لبنان را در اشغال خود دارد."
 ],
-"ready": [
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "a64591833889",
 "url": "https://www.twz.com/air/x-bat-vtol-fighter-drone-achieves-engine-light-off",
@@ -2906,9 +2910,6 @@
 }
 ],
 "posted_titles": [
-"US AI giants join top arms makers amid record sales: SIPRI",
-"Eisenkot backs joint US-Israeli attack on Iran, his party says",
-"Pentagon's move to redefine 'friendly fire' after F-16 incident sparks backlash - analysis",
 "Does the US have an exit strategy for the Iran war?",
 "Hamas vows to renew leadership after Israel kills commander",
 "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
@@ -2965,13 +2966,16 @@
 "Israeli strike in Gaza kills Hamas official and teen girl, Palestinians say",
 "Yemen's Houthis say Saudi strikes kill 9 after Riyadh skyscraper hit",
 "UK police probe packages sent to barracks, Ireland links suspected",
-"Saudi-led coalition says it intercepted Houthi missile targeting Riyadh"
+"Saudi-led coalition says it intercepted Houthi missile targeting Riyadh",
+"Trump refused to accept phone call from Netanyahu last week – report",
+"Zelensky: Russia 'now at its weakest on the battlefield in years' as UK pledges long-range missiles",
+"Eisenkot’s numbers game: the Knesset vote that could make or break his bid to replace Netanyahu"
 ],
 "usage": {
 "day": "2026-12-07",
 "gemini-3.5-flash-lite": 55,
 "gemini-3.6-flash": 9,
-"gemini-3.1-flash-lite": 12,
+"gemini-3.1-flash-lite": 14,
 "gemini-3.5-flash": 1
 },
 "exhausted": {
@@ -3000,39 +3004,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "8f87560bc15d",
-"source": "Al-Monitor",
-"fa_title": "ورود غول‌های هوش مصنوعی آمریکا به فهرست بزرگ‌ترین تولیدکنندگان تسلیحات جهان",
-"paras": [
-"مؤسسه تحقیقات صلح بین‌المللی استکهلم (سیپری) در گزارش جدید خود اعلام کرد که شرکت‌های آمریکایی «آندوریل» و «پالانتیر» در سال ۲۰۲۵ به جمع ۱۰۰ تولیدکننده بزرگ تسلیحات جهان پیوسته‌اند. این ورود همزمان با ثبت رکورد فروش ۷۶۶ میلیارد دلاری در صنعت تسلیحات جهانی رخ داده است.",
-"طبق این گزارش، افزایش درگیری‌ها در اوکراین و خاورمیانه منجر به رشد ۷.۷ درصدی فروش ۱۰۰ شرکت برتر تسلیحاتی شده است. شرکت‌های آندوریل و پالانتیر با افزایش چشمگیر فعالیت‌های خود در حوزه هوش مصنوعی نظامی، سریع‌ترین نرخ رشد را در این صنعت به ثبت رسانده‌اند.",
-"سیپری تأکید کرده است که تقاضای فزاینده برای سامانه‌های خودمختار و کاربردهای نظامی هوش مصنوعی، شرکت‌های تسلیحاتی را به سمت همکاری یا سرمایه‌گذاری در شرکت‌های فناوری سوق داده است. در این فهرست، لاکهید مارتین و آر‌تی‌اکس از آمریکا و روستک روسیه در رتبه‌های نخست قرار دارند."
-],
-"fingerprint": "2bb68a0e92e7c372912371a4c6bee160c58f56cb62727322947301757a0f4a7f"
-},
-{
-"id": "5645bcaad9c4",
-"source": "Middle East Eye",
-"fa_title": "تأکید گادی آیزنکوت بر حمایت از عملیات نظامی مشترک آمریکا و اسرائیل علیه ایران",
-"paras": [
-"حزب «یشار» به رهبری گادی آیزنکوت، نامزد نخست‌وزیری اسرائیل، اعلام کرد که وی در گفتگو با دونالد ترامپ، رئیس‌جمهور آمریکا و بنیامین نتانیاهو، نخست‌وزیر مستعفی اسرائیل، آمادگی خود را برای حمایت از یک عملیات نظامی مشترک علیه ایران ابراز کرده است.",
-"این بیانیه در واکنش به ادعاهای اسرائیل کاتز، وزیر دفاع مستعفی اسرائیل منتشر شد که آیزنکوت را به تلاش برای تشکیل سریع کابینه جهت جلوگیری از حمله مشترک به ایران متهم کرده بود. حزب یشار ضمن رد این اتهامات، آن را دروغی آشکار خواند.",
-"در این بیانیه تأکید شده است که آیزنکوت بر خلاف کاتز و هم‌حزبی‌هایش در لیکود، هرگز ملاحظات سیاسی را بر امنیت اسرائیل مقدم نخواهد شمرد و ادعای درخواست رئیس‌جمهور برای تعویق تشکیل دولت نیز تکذیب شده است."
-],
-"fingerprint": "a0761137b8b13c1773c418bc6eb5c68092cb73e85f5954def4eda99b0e775919"
-},
-{
-"id": "7d3392ff3e51",
-"source": "Jerusalem Post",
-"fa_title": "تأیید سرنگونی جنگنده آمریکایی توسط آتش خودی در نزدیکی تنگه هرمز",
-"paras": [
-"فرماندهی مرکزی ایالات متحده (سنتکام) تأیید کرد که سقوط یک فروند جنگنده اف-۱۶ نیروی هوایی آمریکا در تاریخ ۴ دسامبر، ناشی از هدف‌گیری اشتباه توسط یک هواپیمای دیگر آمریکایی بوده است. خلبان این جنگنده موفق به خروج اضطراری شده و در وضعیت جسمانی مناسبی قرار دارد.",
-"این حادثه در شرایطی رخ داد که تنش‌های عملیاتی در منطقه به دلیل تهدیدات پهپادی و موشکی سپاه پاسداران علیه کشتی‌های تجاری و نیروهای آمریکایی در نزدیکی تنگه هرمز بالا بود. سنتکام اعلام کرده که تحقیقات کامل درباره جزئیات این رویداد همچنان ادامه دارد.",
-"در پی این حادثه، پنتاگون اعلام کرد که عبارت «آتش خودی» (Friendly Fire) را از ادبیات نظامی خود حذف و اصطلاح «هدف‌گیری نادرست» (Incorrect Targeting) را جایگزین آن می‌کند. این تغییر ترمینولوژی با واکنش‌های گسترده و انتقادی در شبکه‌های اجتماعی مواجه شده است."
-],
-"fingerprint": "32ed7974ee2f695305c2f42413960c4665babe0bc0caad8286e9d40c2ab83b51"
-},
 {
 "id": "64c80c35db74",
 "source": "Al Jazeera",
@@ -3632,6 +3603,37 @@
 "ائتلاف تحت رهبری عربستان سعودی اعلام کرد که اواخر دوشنبه شب، یک موشک بالستیک شلیک‌شده از سوی انصارالله یمن را که قصد هدف قرار دادن ریاض را داشت، رهگیری و منهدم کرده است."
 ],
 "fingerprint": "f68ab1f5c3eb08f8961340d39bd93f6464f334116e893650762b9df21bf3c86d"
+},
+{
+"id": "054cda424346",
+"source": "Times of Israel",
+"fa_title": "گزارش‌ها از امتناع ترامپ از پاسخ به تماس تلفنی نتانیاهو",
+"paras": [
+"برخی گزارش‌های رسانه‌ای حاکی از آن است که دونالد ترامپ، رئیس‌جمهور منتخب آمریکا، هفته گذشته از پاسخ به تماس تلفنی بنیامین نتانیاهو، نخست‌وزیر اسرائیل، خودداری کرده است.",
+"در همین حال، یکی از مشاوران ارشد ترامپ با بیان اینکه از هیچ برنامه‌ای برای دستور حمله به ایران در روزهای آینده اطلاع ندارد، مدعی شد که به نظر می‌رسد نتانیاهو در تلاش برای ایجاد تنش و جنگ‌افروزی است."
+],
+"fingerprint": "e05c6f741c1d3458fb2a25383d0c3caad3737f237673a505bba8150eb8314e64"
+},
+{
+"id": "c52b7d86b82c",
+"source": "France 24",
+"fa_title": "زلنسکی: روسیه در ضعیف‌ترین وضعیت نظامی سال‌های اخیر قرار دارد",
+"paras": [
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، در سفر خود به لندن اعلام کرد که روسیه در حال حاضر در ضعیف‌ترین وضعیت نظامی خود در میدان‌های نبرد طی سال‌های اخیر قرار دارد.",
+"همزمان با این اظهارات، اندی برنهام، نخست‌وزیر بریتانیا، وعده داد که محموله جدیدی از موشک‌های دوربرد «استورم شادو» ساخت این کشور از ماه ژانویه به اوکراین ارسال خواهد شد."
+],
+"fingerprint": "064ca5ef94d9545d2ff8ff8b4ef4327e10817d4635671e262e69a939235d8d28"
+},
+{
+"id": "8706cbe7aaee",
+"source": "ynet",
+"fa_title": "چالش‌های پیش روی آیزونکوت برای کسب رأی اعتماد دولت",
+"paras": [
+"گادی آیزونکوت، رئیس پیشین ستاد کل ارتش اسرائیل، در حالی برای تشکیل دولت جدید تلاش می‌کند که رأی‌گیری کنست در روز پنجشنبه با پیچیدگی‌های سیاسی همراه است. بلوک آیزونکوت ۴۷ کرسی در اختیار دارد، در حالی که بلوک نتانیاهو ۴۶ کرسی را در دست دارد و احزاب دیگر نقش تعیین‌کننده‌ای در نتیجه نهایی ایفا می‌کنند.",
+"بر اساس برآوردها، در صورت مخالفت حزب «یهودیت توراتی» با دولت پیشنهادی، آیزونکوت برای کسب اکثریت به حمایت فعال حزب «رعم» یا حداقل بخشی از «لیست مشترک» نیاز خواهد داشت. طبق قوانین اسرائیل، برای تشکیل دولت نیازی به کسب ۶۱ کرسی نیست و تنها کسب اکثریت ساده آرای نمایندگان حاضر در جلسه کفایت می‌کند.",
+"سناریوهای مختلفی برای این رأی‌گیری مطرح است؛ از جمله امتناع احزاب کلیدی از رأی‌دهی که می‌تواند به پیروزی حداقلی آیزونکوت منجر شود، تا احتمال شکست دولت در صورت پیوستن برخی نمایندگان به مخالفان. آیزونکوت برای عبور از این مرحله حساس، نیازمند مدیریت دقیق آرای احزاب عربی و جلوگیری از ریزش آرا در بلوک خود است."
+],
+"fingerprint": "51d247c52965e94774f557787c5afd909393f49302a0cc2e33ed7341b6d18ec1"
 }
 ],
 "uncertain": [
@@ -3962,8 +3964,9 @@
 }
 ],
 "sent_times": [
-1796679061.644729,
-1796679959.1661673
+1796680863.0424607,
+1796680865.4750988,
+1796680867.8257437
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
