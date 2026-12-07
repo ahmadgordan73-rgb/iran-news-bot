@@ -1,12 +1,5 @@
 {
 "seen": {
-"82c4345d7fcb": 1796352340.719682,
-"31b6200b3367": 1796352340.719887,
-"4d9d61e8cf3c": 1796352347.3689315,
-"b3d40f003d8b": 1796352347.3689322,
-"5d12ab2f449d": 1796352347.3689334,
-"2155354d3714": 1796352347.3689344,
-"1ac6f69a22b8": 1796352347.3689346,
 "5d0c589504f4": 1796353268.208644,
 "1835d47730e2": 1796353268.2087536,
 "5353f369430c": 1796353268.208755,
@@ -2727,12 +2720,36 @@
 "6fdd72694d60": 1796610641.0712476,
 "39288658d00c": 1796611534.7196808,
 "d1a94839a639": 1796611536.1687393,
-"7b6208e1d2b6": 1796611536.1687407
+"7b6208e1d2b6": 1796611536.1687407,
+"6dc82598718c": 1796612451.3155062,
+"6683f5727400": 1796612454.9714231,
+"716b9b880d4a": 1796612454.9714246,
+"1f4e18f40334": 1796612454.9714522,
+"0851ba76c2dd": 1796612454.9714525,
+"b635189915b0": 1796612454.9714527,
+"12ceff8f1893": 1796612454.971453
 },
-"pending": [],
+"pending": [
+{
+"id": "0851ba76c2dd",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss",
+"title": "American detained by Israel, US Embassy refused to help",
+"summary": "An American Catholic aid worker, Lex Pouliot, says Israeli officials held her for seven hours on her way to Bethlehem.",
+"ts": 1796611371,
+"date_verified": true,
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796611227.jpg?resize=1920%2C1080&quality=80",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796612454.9714222,
+"rank": 3,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [],
 "posted_titles": [
-"Israel court jails Palestinian student activist despite uproar",
 "Eisenkot faces internal rebellion and ultra-Orthodox uncertainty hours before mandate expires",
 "Israeli military kills chief of Hamas' armed wing in Gaza strike",
 "Yemeni forces claim 767 strikes on Houthis, accuse militia of attacks on civilians in Taiz",
@@ -2791,11 +2808,12 @@
 "Jerusalem resident beaten as Israeli forces, settlers continue West Bank raids",
 "Israeli opposition leader Eisenkot forms a government. What’s next?",
 "Eisenkot allies welcome his announcement, as Netanyahu bloc pans partnership with ‘terror backers’",
-"Aragchi says Netanyahu 'too small' to demand fall of Iranian government"
+"Aragchi says Netanyahu 'too small' to demand fall of Iranian government",
+"Lebanon fears civil war once again, but Hezbollah's fate will be decided in Iran"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 98,
+"gemini-3.1-flash-lite": 100,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 18,
 "gemini-3.8-flash": 1,
@@ -2827,16 +2845,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "7dc706452d18",
-"source": "The New Arab",
-"fa_title": "دادگاه اسرائیل حکم بازداشت شش‌ماهه فعال فلسطینی را صادر کرد",
-"paras": [
-"دادگاه اسرائیل با وجود اعتراضات گسترده، حکم بازداشت اداری شش‌ماهه «مهدی تونسی»، فعال صلح فلسطینی را صادر کرد. تونسی که از اعضای جنبش «ایستادن در کنار هم» است، ماه گذشته از خوابگاه خود در دانشگاه عبری بازداشت شد.",
-"در این جلسه دادگاه که به‌صورت غیرعلنی برگزار شد، قاضی حکم به تداوم بازداشت بدون اتهام وی داد. این در حالی است که صدها دانشجو و استاد در اعتراض به این اقدام در مقابل دادگاه تجمع کرده بودند. این بازداشت در ادامه فشارهای فزاینده اسرائیل بر فعالان عرب و فلسطینی صورت می‌گیرد."
-],
-"fingerprint": "f98aa0a4b673fbff8f9c774018d556ee59c3fe8c71553f4dc34b827db0641abc"
-},
 {
 "id": "a7c4ecda87fb",
 "source": "ynet",
@@ -3461,6 +3469,16 @@
 "وزیر امور خارجه ایران همچنین در خصوص مذاکرات با آمریکا تصریح کرد که تهران هرگز میز مذاکره را ترک نکرده است. وی افزود که ایران به آمریکا اعتماد ندارد و برای جلب اعتماد، واشنگتن باید هفت خواسته ایران را برآورده کند یا اقدامات اعتمادساز برای ورود به گفت‌وگوهای فنی انجام دهد."
 ],
 "fingerprint": "8e67a44b4132381639a0b804f6fdb777d0beae7e1501f09aef1ec19fccc513fa"
+},
+{
+"id": "1f4e18f40334",
+"source": "Haaretz",
+"fa_title": "نگرانی‌ها از وقوع جنگ داخلی در لبنان و نقش تعیین‌کننده تهران در سرنوشت حزب‌الله",
+"paras": [
+"لبنان بار دیگر با سایه سنگین تهدید جنگ داخلی روبروست. ارجاع پرونده محموله مواد منفجره به دستگاه قضایی این کشور، موجی از اعتراضات را به همراه داشته که منجر به درگیری میان حامیان حزب‌الله و نیروهای امنیتی در بیروت شده است.",
+"در حالی که خیابان‌های بیروت شاهد مسدود شدن مسیرها و تهدید علیه دولت و نهاد ریاست‌جمهوری است، تحلیلگران معتقدند که سرنوشت نهایی حزب‌الله و چگونگی پیشبرد این تنش‌ها، بیش از آنکه در بیروت رقم بخورد، در تهران تصمیم‌گیری می‌شود."
+],
+"fingerprint": "03802b28a42078ca487cf392e44526ffab270a5482a72bc28900d2a2cd64de64"
 }
 ],
 "uncertain": [
@@ -3767,8 +3785,7 @@
 }
 ],
 "sent_times": [
-1796610645.607747,
-1796610648.004631
+1796612459.1623795
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
