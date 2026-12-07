@@ -1,14 +1,5 @@
 {
 "seen": {
-"58d453417ccf": 1796355943.5201151,
-"e358e369f8ad": 1796355943.5201168,
-"0d2392059664": 1796356844.1146815,
-"0cfc6b897b05": 1796356844.114688,
-"5ecf5f313f6f": 1796356849.7138221,
-"cc73845f24cc": 1796356849.7138236,
-"2643a66f8788": 1796356849.713824,
-"bdb2352c3ec8": 1796356849.7138247,
-"167434226954": 1796356849.7138252,
 "931e3313f33e": 1796357742.503143,
 "0a54f056bdfc": 1796357745.625314,
 "ea71bfb15b19": 1796357745.6253152,
@@ -2702,12 +2693,16 @@
 "441d4cd4d3cd": 1796615137.0365,
 "4cfc410eeb9f": 1796615137.0365002,
 "cc7e915e9ff7": 1796615137.036501,
-"8da72acf0f26": 1796615137.0365014
+"8da72acf0f26": 1796615137.0365014,
+"157834bff1c5": 1796616050.3864872,
+"ba3f6b275889": 1796616050.3866124,
+"4815b8a76186": 1796616054.3225884,
+"33ed55a62aaf": 1796616054.3225896,
+"65fefbf82f02": 1796616054.3225908
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Air strikes on Yemen's Sanaa injure three people, Houthi media report",
 "Israeli forces kill Palestinian teenager in occupied West Bank",
 "British businessmen jailed in Dubai for 18 years freed after diplomatic intervention",
 "Houthis claim attack on Riyadh’s Faisaliah Tower",
@@ -2766,11 +2761,12 @@
 "Lebanon fears civil war once again, but Hezbollah's fate will be decided in Iran",
 "Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims",
 "Saudi-led coalition carried out 128 attacks in seven governorates, Houthis say",
-"How the backlash to Trump is shaping Europe"
+"How the backlash to Trump is shaping Europe",
+"Hezbollah retreats from airport road on 6th night of Beirut protests"
 ],
 "usage": {
 "day": "2026-12-06",
-"gemini-3.1-flash-lite": 106,
+"gemini-3.1-flash-lite": 108,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 18,
 "gemini-3.8-flash": 1,
@@ -2802,15 +2798,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "b499888100a3",
-"source": "Middle East Eye",
-"fa_title": "حملات هوایی به صنعا و مجروح شدن سه غیرنظامی",
-"paras": [
-"رسانه‌های وابسته به انصارالله یمن گزارش دادند که در پی حملات هوایی به پایتخت یمن، سه نفر در منطقه السبعین صنعا مجروح شده‌اند. این حملات در طول روز چندین نقطه از جمله مناطق بنی حشیش و بنی الحارث را هدف قرار داده است."
-],
-"fingerprint": "1c8150dfcba24e27b1c2b771f779726aa45ed55ed8f3e9e5024a2ff82e8307ea"
-},
 {
 "id": "c62fcc4eea62",
 "source": "The New Arab",
@@ -3439,6 +3426,17 @@
 "همچنین، تحریم‌های دولت ترامپ علیه نیکلاس گیلو، قاضی دادگاه کیفری بین‌المللی به دلیل صدور حکم بازداشت مقامات ارشد اسرائیل، موجی از نگرانی را در اروپا ایجاد کرده است. این مسئله باعث شده تا مقامات اروپایی به دنبال ایجاد زیرساخت‌های مالی و دیجیتال مستقل برای مصون ماندن از دسترسی و فشارهای آمریکا باشند."
 ],
 "fingerprint": "dcdd779da0ac548a652dc15579bac887a9555abe2b0c96bed05c8428c6b19a33"
+},
+{
+"id": "33ed55a62aaf",
+"source": "Al Jazeera",
+"fa_title": "عقب‌نشینی نیروهای حزب‌الله از جاده فرودگاه بیروت",
+"paras": [
+"در ششمین شب از اعتراضات ضد دولتی در لبنان، حامیان حزب‌الله لبنان روند خروج و عقب‌نشینی خود را از جاده اصلی منتهی به فرودگاه بیروت آغاز کردند.",
+"این اقدام پس از آن صورت گرفت که رهبران حزب‌الله رسماً خواستار بازگشایی این مسیر حیاتی شدند. مسدود شدن این جاده در روزهای گذشته باعث بروز تنش‌های گسترده‌ای در پایتخت لبنان شده بود.",
+"با وجود بازگشایی مسیر فرودگاه، گزارش‌ها حاکی از آن است که تجمعات اعتراضی و مسدودسازی سایر معابر و خیابان‌های بیروت همچنان توسط معترضان ادامه دارد."
+],
+"fingerprint": "77091e3b5e60a3e2ddf6cb8b640aaaab1cc74cd513a6757124103817c588baff"
 }
 ],
 "uncertain": [
@@ -3769,7 +3767,7 @@
 }
 ],
 "sent_times": [
-1796614248.5946739
+1796616056.1197765
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
