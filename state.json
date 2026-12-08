@@ -1,28 +1,5 @@
 {
 "seen": {
-"04e744feca51": 1796500892.854693,
-"fae2b19c2114": 1796500892.854694,
-"a583533a6708": 1796500892.8546946,
-"b777f216d7c4": 1796500892.8546953,
-"8c1eaf89e549": 1796500892.854696,
-"710648f69a83": 1796500892.8546963,
-"abcef1f16162": 1796500892.854697,
-"8f59048c9459": 1796500892.8546975,
-"8e76b522f835": 1796501733.804787,
-"cbbdfe1d60e8": 1796501733.804835,
-"24dff7f85529": 1796501733.8049164,
-"b1b082f3d735": 1796501735.716764,
-"d9e3156bda06": 1796501735.716765,
-"39ebb46ce1d4": 1796501735.7167652,
-"faa71ca9e374": 1796501735.7167659,
-"7f9c0fc566d1": 1796501735.716767,
-"87d537f569b9": 1796501735.7167673,
-"b5b9f9a6d9a5": 1796501735.716768,
-"5e8897801688": 1796501735.7167685,
-"7f938679c86f": 1796501735.716769,
-"273a1872a9e2": 1796501735.7167692,
-"a1220ce9dcf7": 1796501735.7167695,
-"db3830d20941": 1796501735.71677,
 "4057f76fcbcd": 1796502644.1858935,
 "3634ff5849e4": 1796502644.1859012,
 "bf52a312523b": 1796502644.1861062,
@@ -3069,7 +3046,18 @@
 "f05d9ebc1747": 1796760056.708809,
 "ef29c1518672": 1796760056.7088091,
 "6a63d2c10ea5": 1796760056.7088096,
-"7ee6f57bf2af": 1796760056.7088106
+"7ee6f57bf2af": 1796760056.7088106,
+"085e0c61d3cb": 1796760945.9459507,
+"8f40152e857e": 1796760945.9459522,
+"96f50445149a": 1796760945.9459527,
+"c1f641cfc362": 1796760945.9459534,
+"c72f89317928": 1796760945.9459538,
+"5d5bd6233893": 1796760945.9459543,
+"16399aa246a4": 1796760945.9459543,
+"f80688881b58": 1796760945.945955,
+"a1a6898aa8bd": 1796760945.9459553,
+"1c7acf3fb389": 1796760945.9459555,
+"e85902899c6c": 1796760945.9459565
 },
 "pending": [
 {
@@ -3637,6 +3625,30 @@
 "added": 1796760056.7088013,
 "rank": 8,
 "priority": "normal"
+},
+{
+"id": "c1f641cfc362",
+"url": "https://www.arabnews.com/middle-east/aoun-signs-decree-sending-hezbollah-explosives-case-to-judicial-council-3015710",
+"title": "Aoun signs decree sending Hezbollah explosives case to Judicial Council",
+"summary": "Lebanese President Joseph Aoun signed a decree on Tuesday referring the case of a seized Hezbollah explosives shipment to the Judicial Council, pressing ahead a week after the Cabinet’s decision sparked protests and roadblocks across Beirut. The decree covers the explosives seized at Dahr Al-Baidar on Oct. 5 and anyone the investigation identifies as a participant, accomplice or instigator. Hezbollah has acknowledged that the shipment belonged to the group. “The authority of the state must be up",
+"ts": 1796760316.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796760945.9459453,
+"rank": 0,
+"priority": "normal",
+"update_of": "6f9310a9b14a",
+"previous_post": {
+"id": "6f9310a9b14a",
+"fa_title": "ارجاع پرونده تسلیحاتی حزب‌الله به دادگاه عالی لبنان",
+"paras": [
+"دولت لبنان در اقدامی تنش‌زا، پرونده قاچاق سلاح مرتبط با اعضای حزب‌الله را به شورای قضایی ارجاع داده است. این تصمیم در حالی اتخاذ شده که تحلیلگران معتقدند حزب‌الله اکنون فراتر از بحث خلع سلاح، به دنبال بازنگری در کل ساختار قدرت در لبنان است.",
+"جوزف باهوت، مدیر موسسه عصام فارس، با اشاره به تصمیمات دولت در اوت ۲۰۲۵ و مارس ۲۰۲۶، هشدار داد که حزب‌الله نه تنها خواستار لغو این تصمیمات است، بلکه به دنبال تغییرات ساختاری بنیادین در نظام سیاسی کشور می‌باشد."
+]
+}
 }
 ],
 "ready": [
@@ -3814,7 +3826,7 @@
 "gemini-3.1-flash-lite": 30,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 19
+"gemini-3.5-flash-lite": 20
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3838,7 +3850,7 @@
 },
 "last_alert": 1796752919.6034539,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
