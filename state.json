@@ -1,8 +1,5 @@
 {
 "seen": {
-"6a30f28aceeb": 1796478333.846076,
-"769db2e896a9": 1796478333.846264,
-"41ddc4bfb4e6": 1796478333.8464296,
 "0b5f6e880649": 1796478335.4555752,
 "b71bbf707561": 1796478335.4555767,
 "24b783539ec0": 1796478335.4555776,
@@ -2923,7 +2920,21 @@
 "91357f41779c": 1796736646.2439618,
 "0d8d741f89f8": 1796736646.243962,
 "1e67d9b1fcca": 1796736646.2439623,
-"94103a6add56": 1796736646.2439625
+"94103a6add56": 1796736646.2439625,
+"e3e64f6af85f": 1796737534.205752,
+"4d4086a62b25": 1796737534.2058039,
+"4f43ea51375a": 1796737535.0982678,
+"e0625189c1e5": 1796737535.0982702,
+"23b80edbf058": 1796737535.0982707,
+"e41192368d26": 1796737535.098271,
+"d8c9aaa15336": 1796737535.0982711,
+"74ce80ec1600": 1796737535.098272,
+"f4684f609be5": 1796737535.0982723,
+"266a64640d73": 1796737535.0982726,
+"503cb83f63e2": 1796737535.098273,
+"9b371c7a12c0": 1796737535.0982735,
+"9077b1042783": 1796737535.098274,
+"5ceb6de9d5f3": 1796737535.0982742
 },
 "pending": [
 {
@@ -3388,6 +3399,21 @@
 "added": 1796736646.2439518,
 "rank": 2,
 "priority": "normal"
+},
+{
+"id": "e0625189c1e5",
+"url": "https://defence-blog.com/germany-shows-new-boxer-air-defense-vehicle-with-iris-t-missiles/",
+"title": "Germany shows new Boxer air defense vehicle with IRIS-T missiles",
+"summary": "Rheinmetall has shown a new German air defense vehicle for the first time: a Boxer armored carrier with a turret holding four IRIS-T SLS missiles, six radar panels and a machine gun for shooting down small drones. The vehicle, called the FlaRakPanzer IRIS-T SLS, was put on public display on Monday in Lüneburg, where the […]",
+"ts": 1796737216,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1796737535.0982633,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3599,7 +3625,7 @@
 "gemini-3.1-flash-lite": 22,
 "gemini-3.6-flash": 8,
 "gemini-3.5-flash": 3,
-"gemini-3.5-flash-lite": 2
+"gemini-3.5-flash-lite": 3
 },
 "exhausted": {},
 "models": {
