@@ -1,10 +1,5 @@
 {
 "seen": {
-"b3fb60a39d26": 1796443253.837016,
-"9115bef74459": 1796444140.7212098,
-"564e25e08236": 1796444140.7212117,
-"43b747ea2361": 1796444140.7212124,
-"bed5fa705004": 1796444140.7212129,
 "f5e82f31b296": 1796445043.6656528,
 "d2a2f290aaea": 1796445051.2967641,
 "5f9ac3edff86": 1796445051.296766,
@@ -2734,12 +2729,14 @@
 "54bbee90b4c6": 1796702451.786708,
 "ad65bb0ec113": 1796702451.786709,
 "f072e8d91906": 1796702451.7867093,
-"4d2eb9b98692": 1796702451.7867095
+"4d2eb9b98692": 1796702451.7867095,
+"bb8573fa6452": 1796703345.6911004,
+"43e71933027a": 1796703345.691102,
+"2ed5320865d8": 1796703345.6911025
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Eisenkot’s bid to replace Netanyahu faces new hurdle as party urges dissenting lawmakers to resign",
 "Counterterrorism police investigate suspicious package sent to UK military barracks",
 "Iranian Foreign Ministry: 'Unprecedented' level of coordination among national institutions",
 "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies",
@@ -2798,11 +2795,12 @@
 "UN condemns attacks on hospitals during conflicts and demands a halt; US and Russia abstain",
 "US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory",
 "Trump says US no longer needs to ‘deal with Iran,’ stops short of declaring end to campaign",
-"Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid"
+"Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+"CENTCOM tasked with defining victory against Iran as US strategy faces mounting criticism - report"
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 64,
+"gemini-3.5-flash-lite": 65,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 38,
 "gemini-3.5-flash": 1
@@ -2833,17 +2831,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "dd1bff458578",
-"source": "ynet",
-"fa_title": "چالش‌های جدید آیزونکوت برای جایگزینی نتانیاهو",
-"paras": [
-"تلاش‌های گادی آیزونکوت برای تشکیل دولت جدید با موانع درون‌حزبی مواجه شده و حزب یه‌شار از قانون‌گذاران مخالف اقلیت خواست استعفا دهند تا جایگزین آن‌ها در رأی اعتماد شرکت کنند.",
-"این تحولات همزمان با بالا گرفتن تنش‌ها درباره احتمال اقدام نظامی علیه ایران مطرح شده است؛ جایی که وزیر دفاع پیشین مدعی شد آیزونکوت برای جلوگیری از حمله به ایران شتاب کرده است، ادعایی که رد شد.",
-"رأی اعتماد به دولت پیشنهادی آیزونکوت باید پیش از دوشنبه آینده برگزار شود و تا زمان سوگند دولت جدید، بنیامین نتانیاهو به عنوان نخست‌وزیر موقت به فعالیت ادامه می‌دهد."
-],
-"fingerprint": "f3f157e45925df725a2f7e1aa53bd4534fdddeb2d4fe32ce6dd8c8ade1403542"
-},
 {
 "id": "938fd8c1f0f3",
 "source": "Arab News",
@@ -3457,6 +3444,17 @@
 "زلنسکی همچنین در پی عدم دعوت به نشست آینده گروه ۲۰، به دنبال جلب حمایت اروپاست. نگرانی‌ها درباره احتمال به حاشیه رانده شدن اوکراین در روند مذاکرات به دلیل تقویت روابط واشنگتن و مسکو افزایش یافته است."
 ],
 "fingerprint": "44671faa91066908e5428ce7cb322be37735a8eaea1668e1f59d3629935ff729"
+},
+{
+"id": "bb8573fa6452",
+"source": "Jerusalem Post",
+"fa_title": "ماموریت سنتکام برای تعریف پیروزی علیه ایران",
+"paras": [
+"فرماندهی مرکزی ایالات متحده آمریکا ماموریت یافته است تا سناریوها و تعریف مشخصی از پیروزی واشنگتن علیه ایران تدوین کند. این اقدام به دلیل انتقادات گسترده از نبود استراتژی مشخص از سوی رهبری غیرنظامی صورت گرفته است.",
+"بر اساس گزارش سی‌ان‌ان، مقامات نظامی و امنیتی آمریکا نسبت به طولانی شدن وضعیت موجود و فشارهای اقتصادی بر ایران ابراز نگرانی کرده و وضعیت نیروهای آمریکایی را فرسایشی توصیف کرده‌اند.",
+"در همین حال، مقامات اطلاعاتی آمریکا بر این باورند که رهبران ایران معتقدند می‌توانند در برابر فشارها مقاومت کنند و احتمال تسلیم شدن آن‌ها کم است، در حالی که دونالد ترامپ بر ادامه سیاست فشار اقتصادی تاکید دارد."
+],
+"fingerprint": "8021d4f3849fdffba3c39af218f82ae35565cb0fb97aca1bb52e3c7ac82e2dac"
 }
 ],
 "uncertain": [
@@ -3786,7 +3784,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
-"selection_fallbacks": 0,
+"sent_times": [
+1796703348.0418181
+],
+"selection_fallbacks": 1,
 "key_renewal_reminder_sent": true
 }
