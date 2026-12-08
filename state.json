@@ -1,13 +1,5 @@
 {
 "seen": {
-"d2a2f290aaea": 1796445051.2967641,
-"5f9ac3edff86": 1796445051.296766,
-"9a5303866cec": 1796445051.2967663,
-"0bb84037de3a": 1796445051.2967668,
-"3fc154d6247f": 1796445944.1764967,
-"bed96c4bf016": 1796445944.1764977,
-"6d10cbda48c8": 1796445944.1764982,
-"6fb52601debf": 1796445944.1764987,
 "8289f1f99e94": 1796446857.9474616,
 "25aa12bcf4d7": 1796446857.9474638,
 "ac87df363d4c": 1796446857.9474642,
@@ -2735,9 +2727,45 @@
 "b68acb707ade": 1796704245.6246371,
 "0496df9676cb": 1796704245.6246386,
 "f51381f84f8a": 1796704245.624639,
-"7c0dab9f0d2a": 1796704245.6246393
+"7c0dab9f0d2a": 1796704245.6246393,
+"f5e82f31b296": 1796705132.451235,
+"6f0f1e5d6e16": 1796705133.4907315,
+"09544760f12d": 1796705133.4907324,
+"12da2df0dd85": 1796705133.490733,
+"81021cdc11f0": 1796705133.4907336,
+"f2d4235e4327": 1796705133.4907339,
+"e77353dec63d": 1796705133.4907358,
+"22cd432d8276": 1796705133.4907367,
+"3f10dc4b88e8": 1796705133.4907372
 },
-"pending": [],
+"pending": [
+{
+"id": "e77353dec63d",
+"url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
+"title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
+"summary": "US President Donald Trump threatened Monday to pull American troops from Asia and Europe and to further cut funding to Ukraine if Congress fails to avert a government shutdown over Christmas.",
+"ts": 1796703821,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796705133.4907253,
+"rank": 0,
+"priority": "normal",
+"update_of": "cff50148333d",
+"previous_post": {
+"id": "cff50148333d",
+"fa_title": "تهدید ترامپ به خروج نیروهای آمریکایی در صورت عدم تصویب بودجه",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، تهدید کرد در صورتی که دموکرات‌ها با تصویب بودجه فدرال جدید در هفته جاری مخالفت کنند، کمک‌های بین‌المللی و حضور نظامی ایالات متحده در جهان را به‌طور چشمگیری کاهش خواهد داد.",
+"ترامپ در پیامی اعلام کرد که در صورت تعطیلی دولت، نیروهای آمریکایی از آسیا، اروپا و آفریقا خارج خواهند شد و کمک‌های خارجی، از جمله به اوکراین، قطع می‌شود. این فشارها در حالی است که کنگره تا جمعه برای تصویب بودجه فرصت دارد.",
+"در همین حال، برخی قانون‌گذاران دموکرات و جمهوری‌خواه در سنا در حال بررسی اصلاحیه‌ای برای بودجه هستند که بودجه «هرگونه عملیات یا فعالیت نظامی» علیه ایران را قطع کند. سناتور تامی داک‌ورث از حامیان این طرح، هدف آن را پایان دادن به جنگ‌های انتخابی رئیس‌جمهور عنوان کرده است."
+]
+},
+"limited_access": true
+}
+],
 "ready": [],
 "posted_titles": [
 "Counterterrorism police investigate suspicious package sent to UK military barracks",
@@ -2803,7 +2831,7 @@
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 66,
+"gemini-3.5-flash-lite": 67,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 38,
 "gemini-3.5-flash": 1
@@ -3787,9 +3815,7 @@
 "short_format": false
 }
 ],
-"sent_times": [
-1796703348.0418181
-],
+"sent_times": [],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
