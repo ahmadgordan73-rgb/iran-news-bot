@@ -1,7 +1,5 @@
 {
 "seen": {
-"01ede2905cc3": 1796483731.6117525,
-"158d7e6c9b95": 1796483731.611811,
 "8169d6ef984e": 1796483737.9001758,
 "157ea4cd42e0": 1796483737.9001763,
 "fd0f26142d98": 1796483737.9001775,
@@ -2956,7 +2954,26 @@
 "5e4da63ffd70": 1796742057.2319567,
 "e6977e5976e9": 1796742057.2319574,
 "c1c0be393121": 1796742057.2319577,
-"286210a90115": 1796742057.2319584
+"286210a90115": 1796742057.2319584,
+"445f93199de1": 1796742934.707327,
+"36099e574016": 1796742934.707353,
+"590739c41a8e": 1796742934.7074106,
+"3d2dd632c6fc": 1796742934.7075799,
+"30666ad80c25": 1796742936.375869,
+"ef3f20f8852e": 1796742936.3758702,
+"9af148c9ae4c": 1796742936.3758707,
+"f29c73c61ad2": 1796742936.3758714,
+"1af8a3a173b9": 1796742936.3758717,
+"1ccfb3406765": 1796742936.3758724,
+"fe3e56919656": 1796742936.3758726,
+"aa163f491106": 1796742936.3758729,
+"784b0653e94c": 1796742936.375873,
+"be3cc0ce3a49": 1796742936.3758738,
+"c0a325fa17df": 1796742936.375874,
+"be7620b14f78": 1796742936.3758743,
+"0a7071df84a8": 1796742936.3758748,
+"3823ddc77944": 1796742936.3758748,
+"6b1a7532996e": 1796742936.3758752
 },
 "pending": [
 {
@@ -3587,6 +3604,21 @@
 "added": 1796729451.293962,
 "rank": 12,
 "priority": "normal"
+},
+{
+"id": "aa163f491106",
+"url": "https://www.arabnews.com/world/chinese-experts-installed-machinery-at-iranian-factory-run-by-aerospace-firm-subject-to-us-sanctions-sources-say-3015674",
+"title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say",
+"summary": "Chinese experts installed machinery at an Iranian aerospace factory under US sanctions. Beijing denies involvement while the US accuses the firm of military ties.",
+"ts": 1796742081.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796742936.3758657,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3752,7 +3784,7 @@
 "gemini-3.1-flash-lite": 22,
 "gemini-3.6-flash": 8,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 7
+"gemini-3.5-flash-lite": 8
 },
 "exhausted": {},
 "models": {
