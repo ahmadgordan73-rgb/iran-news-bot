@@ -1,11 +1,5 @@
 {
 "seen": {
-"678bd3b8b6c4": 1796442334.3127751,
-"6291d6e5701f": 1796442338.9234247,
-"33170427a118": 1796442338.9234266,
-"da6aab703072": 1796442338.923427,
-"ac95d6332f4a": 1796442338.9234276,
-"77f288bda22a": 1796442338.923428,
 "b3fb60a39d26": 1796443253.837016,
 "9115bef74459": 1796444140.7212098,
 "564e25e08236": 1796444140.7212117,
@@ -2726,29 +2720,18 @@
 "3e6872c7b3f5": 1796700659.736529,
 "0c419fa32f94": 1796700659.7365296,
 "942a24b32c51": 1796700659.73653,
-"09dc6e734b79": 1796700659.7365305
+"09dc6e734b79": 1796700659.7365305,
+"64820429ad88": 1796701535.9162586,
+"fd73c9cce431": 1796701535.9163816,
+"c0ffc6f9e2d5": 1796701535.91656,
+"86ec0ec98142": 1796701536.4888437,
+"a99fcd20948e": 1796701536.488873,
+"7cd6ec7ee052": 1796701536.4888735,
+"d11f4f1083dc": 1796701536.4888737
 },
-"pending": [
-{
-"id": "ef63b480f546",
-"url": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
-"title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
-"summary": "Ukrainian President Volodymyr Zelensky urged Washington on Monday to pressure Moscow to end the war as US President Donald Trump threatened to cut aid to Kyiv. Zelensky is seeking European support after being excluded from next week’s G20 summit, amid concerns that warming US-Russian ties could sideline Ukraine in negotiations.",
-"ts": 1796699560,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/7dca912c-f2b4-11f1-8c84-bb901a9e300d/w:1024/p:16x9/4d61b912da2bea680c6b7c28e9c2ea4522362a30.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796700659.7365217,
-"rank": 0,
-"priority": "normal",
-"limited_access": true
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"Hezbollah riots likely to escalate, though civil war remains uncertain, expert tells 'Post'",
 "Eisenkot’s bid to replace Netanyahu faces new hurdle as party urges dissenting lawmakers to resign",
 "Counterterrorism police investigate suspicious package sent to UK military barracks",
 "Iranian Foreign Ministry: 'Unprecedented' level of coordination among national institutions",
@@ -2807,11 +2790,12 @@
 "Board of Peace member pans US-controlled oversight panel’s handling of Gaza rebuild",
 "UN condemns attacks on hospitals during conflicts and demands a halt; US and Russia abstain",
 "US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory",
-"Trump says US no longer needs to ‘deal with Iran,’ stops short of declaring end to campaign"
+"Trump says US no longer needs to ‘deal with Iran,’ stops short of declaring end to campaign",
+"Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid"
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 61,
+"gemini-3.5-flash-lite": 63,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 38,
 "gemini-3.5-flash": 1
@@ -2842,17 +2826,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "9ffcfa2e93c5",
-"source": "Jerusalem Post",
-"fa_title": "هشدار درباره احتمال تشدید تنش‌ها و ناآرامی‌های حزب‌الله",
-"paras": [
-"یک پژوهشگر انституت مطالعات امنیت ملی اسرائیل اعلام کرد ناآرامی‌های حامیان حزب‌الله ممکن است تشدید شود، هرچند وقوع جنگ داخلی جدید در لبنان همچنان نامشخص است.",
-"این اعتراضات پس از تصمیم کابینه لبنان برای ارجاع پرونده محموله مواد منفجره به شورای قضایی شکل گرفت و به درگیری با نیروهای امنیتی و مسدود شدن جاده فرودگاه بیروت منجر شد.",
-"با وجود این ناآرامی‌ها، برخی تحلیلگران معتقدند که تداوم خاطرات تلخ جنگ داخلی پیشین و موضع جنبش امل می‌تواند به کاهش تنش‌ها کمک کند."
-],
-"fingerprint": "85d239e8b88afeb76c3c7561f26c61f9cdf0e2e91fd116e70049ad58e4010bfb"
-},
 {
 "id": "dd1bff458578",
 "source": "ynet",
@@ -3467,6 +3440,16 @@
 "وی همچنین در بخش دیگری از سخنان خود به موضوع جنگ اوکراین، روابط پوتین و زلنسکی و برخی مسائل داخلی آمریکا پرداخت."
 ],
 "fingerprint": "40676fac02a508f918747d23d5793cad912c38d9ceb7b5ecebcc4ad56008af59"
+},
+{
+"id": "ef63b480f546",
+"source": "France 24",
+"fa_title": "فشار زلنسکی بر آمریکا همزمان با تهدید ترامپ به کاهش کمک‌ها",
+"paras": [
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، از واشنگتن خواست مسکو را برای پایان دادن به جنگ تحت فشار بگذارد. این درخواست همزمان با تهدید دونالد ترامپ، رئیس‌جمهور آمریکا، برای کاهش کمک‌های مالی و نظامی به کی‌یف مطرح شد.",
+"زلنسکی همچنین در پی عدم دعوت به نشست آینده گروه ۲۰، به دنبال جلب حمایت اروپاست. نگرانی‌ها درباره احتمال به حاشیه رانده شدن اوکراین در روند مذاکرات به دلیل تقویت روابط واشنگتن و مسکو افزایش یافته است."
+],
+"fingerprint": "44671faa91066908e5428ce7cb322be37735a8eaea1668e1f59d3629935ff729"
 }
 ],
 "uncertain": [
@@ -3796,7 +3779,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796701538.186695
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
