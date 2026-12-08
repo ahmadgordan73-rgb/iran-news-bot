@@ -1,18 +1,5 @@
 {
 "seen": {
-"64820429ad88": 1796440534.6809509,
-"b65331eebd74": 1796440534.680952,
-"61c44041e7e6": 1796440534.680953,
-"038fd0ab6493": 1796440534.6809535,
-"778dd2896686": 1796440534.6809542,
-"0e96c46866e9": 1796441448.1930432,
-"fd73c9cce431": 1796441448.193047,
-"ed50567b5b9e": 1796441456.1505144,
-"b8cfaabf54be": 1796441456.1505156,
-"782e9fc88a3d": 1796441456.1505158,
-"c0ffc6f9e2d5": 1796441456.1505163,
-"782faf0a0fea": 1796441456.1505165,
-"19db551c46df": 1796441456.1505167,
 "678bd3b8b6c4": 1796442334.3127751,
 "6291d6e5701f": 1796442338.9234247,
 "33170427a118": 1796442338.9234266,
@@ -2729,9 +2716,36 @@
 "49497c23bd71": 1796698854.8460243,
 "a53dc7a838c2": 1796699733.1798213,
 "f5e80f114d5d": 1796699733.1798234,
-"211a2d8f1d03": 1796699733.826962
+"211a2d8f1d03": 1796699733.826962,
+"5ca95076dded": 1796700658.2909856,
+"599eb26ed218": 1796700658.2910178,
+"326f2f4006f2": 1796700658.291414,
+"69dbe4d2ca5b": 1796700658.2914164,
+"ec9c4724eb38": 1796700659.7365274,
+"ef63b480f546": 1796700659.7365286,
+"3e6872c7b3f5": 1796700659.736529,
+"0c419fa32f94": 1796700659.7365296,
+"942a24b32c51": 1796700659.73653,
+"09dc6e734b79": 1796700659.7365305
 },
-"pending": [],
+"pending": [
+{
+"id": "ef63b480f546",
+"url": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
+"title": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+"summary": "Ukrainian President Volodymyr Zelensky urged Washington on Monday to pressure Moscow to end the war as US President Donald Trump threatened to cut aid to Kyiv. Zelensky is seeking European support after being excluded from next week’s G20 summit, amid concerns that warming US-Russian ties could sideline Ukraine in negotiations.",
+"ts": 1796699560,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/7dca912c-f2b4-11f1-8c84-bb901a9e300d/w:1024/p:16x9/4d61b912da2bea680c6b7c28e9c2ea4522362a30.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796700659.7365217,
+"rank": 0,
+"priority": "normal",
+"limited_access": true
+}
+],
 "ready": [],
 "posted_titles": [
 "Hezbollah riots likely to escalate, though civil war remains uncertain, expert tells 'Post'",
@@ -2797,7 +2811,7 @@
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 60,
+"gemini-3.5-flash-lite": 61,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 38,
 "gemini-3.5-flash": 1
@@ -2822,7 +2836,7 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1796665642.7821248,
+"last_alert": 1796700676.9806607,
 "preferred_models": {
 "lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
