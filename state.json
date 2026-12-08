@@ -1,9 +1,5 @@
 {
 "seen": {
-"87f9913e97a8": 1796457659.0951016,
-"4d91174c71e8": 1796457659.095103,
-"99abb4c6dcdf": 1796457659.0951037,
-"f6a1b03428d1": 1796457659.095104,
 "8d2338e3ef4e": 1796458539.2443218,
 "671b7e404c7c": 1796458539.244323,
 "b3d8f3125085": 1796459445.0255198,
@@ -2816,99 +2812,47 @@
 "eabd702523f5": 1796715942.400634,
 "0fc584135b1b": 1796715942.4006343,
 "55a0e033f42b": 1796715942.4006345,
-"697da7f56a9d": 1796715942.4006348
+"697da7f56a9d": 1796715942.4006348,
+"14ee51a23065": 1796716858.4177477,
+"07927c94b5ea": 1796716858.4177656,
+"a25e294a98f6": 1796716858.4178526,
+"b52c4ee2aa3e": 1796716858.4178536,
+"3cdca7bbeeb3": 1796716858.4178545,
+"337a431dbc8c": 1796716858.4178565,
+"6c77bfb7a353": 1796716865.1077785,
+"8d12dc1e90a7": 1796716865.1077795,
+"95ac45765dff": 1796716865.1077805,
+"6dc2423a9588": 1796716865.1077816,
+"1c4fb3df68ed": 1796716865.1077821
 },
-"pending": [],
+"pending": [
+{
+"id": "95ac45765dff",
+"url": "https://www.al-monitor.com/originals/2026/12/exclusive-chinese-experts-installed-machinery-iranian-factory-run-us-sanctioned",
+"title": "Exclusive-Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm, sources say",
+"summary": "By John Irish and Parisa Hafezi PARIS, Dec 8 (Reuters) - Engineers from China helped install sophisticated machinery at an Iranian factory run by a US-sanctioned aerospace firm with ties to Iran’s armed forces, according to company documents reviewed by Reuters and people familiar with the effort. The project, which hasn’t been previously reported, shows the extent of Chinese assistance to Iran as it attempts to rebuild weapons stockpiles following two conflicts with the United States and Israel in the past two years.",
+"ts": 1796715988,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796716865.1077726,
+"rank": 0,
+"priority": "normal",
+"update_of": "5619d31a73fd",
+"previous_post": {
+"id": "5619d31a73fd",
+"fa_title": "حضور متخصصان چینی در کارخانه هوافضای ایران برای نصب تجهیزات پیشرفته",
+"paras": [
+"اسناد شرکت «توربین مهندسی ساخت» (TEM) که تحت تحریم‌های ایالات متحده قرار دارد، نشان می‌دهد که گروهی از متخصصان چینی برای نصب ماشین‌آلات دقیق در این کارخانه به ایران سفر کرده‌اند. این شرکت که با وزارت دفاع و نیروهای مسلح ایران مرتبط است، در زمینه تولید موتورهای توربوجت فعالیت می‌کند.",
+"بر اساس گزارش‌ها، این تجهیزات برای بازسازی ظرفیت تولیدی نصب شده‌اند که در جریان حملات هوایی مشترک آمریکا و اسرائیل در ژوئن ۲۰۲۵ آسیب دیده بود. تحلیلگران نظامی معتقدند موتورهای تولیدی این کارخانه در ساخت موشک‌های کروز کاربرد دارند و هرگونه کمک خارجی برای ارتقای این خطوط تولید، از اهمیت راهبردی برخوردار است.",
+"وزارت خارجه چین با رد این گزارش‌ها، تلاش برای مرتبط کردن تنش‌های منطقه‌ای به پکن را محکوم کرد. این در حالی است که وزارت خزانه‌داری آمریکا تأکید کرده است که هرگونه همکاری با نهادهای تحریم‌شده ایرانی، پیامدهای جدی مالی و بین‌المللی به همراه خواهد داشت."
+]
+}
+}
+],
 "ready": [
-{
-"id": "f75f69b4a535",
-"url": "https://www.arabnews.com/middle-east/hezbollah-escalates-street-protests-against-lebanese-government-while-clinging-to-its-cabinet-seats-3015617",
-"title": "Hezbollah escalates street protests against Lebanese government while clinging to Its cabinet seats",
-"summary": "Hezbollah is escalating its confrontation with the Lebanese government in the streets while simultaneously refusing to relinquish its seats in the Cabinet. This paradox has sparked debate over whether the group is attempting to topple the government or simply coerce it into reversing recent decisions without forfeiting its last remaining positions inside the state. In the current Cabinet, the Shiite community holds five ministerial portfolios: two aligned with Hezbollah, two with the Amal Moveme",
-"ts": 1796715025.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796715942.4006214,
-"rank": 3,
-"priority": "normal",
-"update_of": "fb014e2ceff1",
-"previous_post": {
-"id": "fb014e2ceff1",
-"fa_title": "ادامه اعتراضات حامیان حزب‌الله و مسدود شدن جاده‌های لبنان",
-"paras": [
-"اعتراضات حامیان حزب‌الله در لبنان برای هفتمین روز متوالی ادامه یافت و معترضان با آتش زدن لاستیک، مسیرهای منتهی به مرکز بیروت و فرودگاه بین‌المللی این کشور را مسدود کردند. این ناآرامی‌ها پس از تصمیم دولت برای ارجاع پرونده محموله مواد منفجره به شورای قضایی آغاز شد و تاکنون بیش از ۱۱۵ نیروی امنیتی و پلیس در درگیری‌ها مجروح شده‌اند.",
-"حزب‌الله اعلام کرده است که این مبارزه برای بقای این گروه است و تا زمانی که دولت تصمیمات خود مبنی بر ممنوعیت فعالیت‌های نظامی و امنیتی این گروه را لغو نکند، به اعتراضات ادامه خواهد داد. در مقابل، دولت لبنان تأکید کرده که تصمیماتش قانونی بوده و از آن عقب‌نشینی نخواهد کرد.",
-"در حالی که ارتش لبنان برای حفظ نظم بدون استفاده از نیروی قهریه تلاش می‌کند، گزارش‌های جدید حاکی از آن است که مذاکرات غیرمستقیم میان لبنان و اسرائیل با میانجی‌گری آمریکا از طریق جلسات نظامی آنلاین از سر گرفته خواهد شد. این در حالی است که اسرائیل همچنان حدود شش درصد از خاک لبنان را در اشغال خود دارد."
-]
-},
-"limited_access": true,
-"fa_title": "تشدید اعتراضات خیابانی حزب‌الله همزمان با حفظ کرسی‌های کابینه در لبنان",
-"paras": [
-"حزب‌الله لبنان در حالی که اعتراضات خیابانی علیه دولت را تشدید کرده، همچنان از واگذاری کرسی‌های خود در کابینه امتناع می‌ورزد. این رویکرد دوگانه، بحث‌های گسترده‌ای را در فضای سیاسی لبنان ایجاد کرده است.",
-"تحلیلگران می‌پرسند که آیا هدف این گروه سرنگونی دولت است یا صرفاً فشار برای لغو تصمیمات اخیر، بدون از دست دادن نفوذ در بدنه حاکمیت. در کابینه فعلی، جامعه شیعه پنج کرسی وزارتی در اختیار دارد که دو کرسی آن متعلق به حزب‌الله و دو کرسی متعلق به جنبش امل است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "b003b3cf55ac",
-"url": "https://www.arabnews.com/world/russia-displays-weapons-upgraded-helicopter-at-china-air-show-as-ukraine-war-fuels-arms-growth-3015616",
-"title": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth",
-"summary": "Russian manufacturers highlighted advanced military systems at China’s largest air show, driven by the Ukraine conflict’s boosting effect on the defense sector.",
-"ts": 1796715270.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796715942.4006236,
-"rank": 4,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "نمایش تجهیزات نظامی پیشرفته روسیه در نمایشگاه هوایی چین",
-"paras": [
-"تولیدکنندگان تسلیحات روسی در بزرگترین نمایشگاه هوایی چین، از سامانه‌های نظامی پیشرفته و بالگردهای ارتقایافته خود رونمایی کردند.",
-"این حضور گسترده در حالی صورت می‌گیرد که تداوم جنگ در اوکراین، تقاضا برای محصولات بخش دفاعی روسیه را افزایش داده و این کشور به دنبال بازارهای جدید برای تجهیزات نظامی خود است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "154db2c2c897",
-"url": "https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges",
-"title": "Two years after Assad’s fall, Syrians face rebuilding challenges",
-"summary": "Exactly two years after the fall of Bashar al-Assad, Syria's reconstruction has been hampered by a shortage of public funds. President Ahmed Shaara’s government has been forced to rely on private investment and the initiative of residents returning after the devastating civil war. In the suburbs of Damascus, many residents find it an uphill challenge.",
-"ts": 1796714922,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/4852f04e-f2d6-11f1-ab73-bb901a9e300d/w:1024/p:16x9/syria-rebuild.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796715942.4006252,
-"rank": 5,
-"priority": "normal",
-"update_of": "0c25774278d7",
-"previous_post": {
-"id": "0c25774278d7",
-"fa_title": "دو سال پس از سقوط اسد، دولت جدید سوریه با چالش‌های داخلی و تنش با اسرائیل روبه‌روست",
-"paras": [
-"دو سال پس از سقوط رژیم بشار اسد، احمد الشرع، رئیس‌جمهور سوریه، با چالش‌های قابل‌توجه داخلی، تنش با اقلیت‌ها و مناقشه با اسرائیل دست‌به‌گریبان است. دولت جدید با وجود کسب مشروعیت بین‌المللی و گشایش‌های دیپلماتیک، نتوانسته اقتدار خود را به‌طور کامل در برخی استان‌های فقیر و ناآرام، به‌ویژه در مناطق مرزی با اسرائیل، مستقر کند.",
-"الشرع در مجمع دوحه ضمن تشریح دستاوردهای دو سال گذشته از جمله بازسازی نهادهای دولتی و دریافت تاییدیه از سوی دونالد ترامپ برای دریافت کمک‌های نظامی آمریکا، به روابط با اسرائیل پرداخت. وی با اشاره به میانجی‌گری ایالات متحده با حمایت بریتانیا و روسیه، خواستار پایبندی به توافق ۱۹۷۴ و عقب‌نشینی اسرائیل از مناطق تصرف‌شده پس از سقوط اسد شد.",
-"با وجود ارزیابی مثبت برخی حامیان دولت درباره وضعیت حقوق اقلیت‌ها و آزادی‌های عمومی در سوریه پس از پایان حکومت اسد، گزارش‌ها حاکی از آن است که این کشور همچنان با چالش‌های عمیق داخلی، ناآرامی در مناطق مختلف و تنش‌های مرزی فزاینده با اسرائیل روبه‌روست."
-]
-},
-"limited_access": true,
-"fa_title": "چالش‌های بازسازی سوریه دو سال پس از سقوط بشار اسد",
-"paras": [
-"دو سال پس از سقوط بشار اسد، روند بازسازی سوریه به دلیل کمبود بودجه عمومی با کندی مواجه شده است. دولت احمد الشرع برای پیشبرد پروژه‌های عمرانی، ناچار به تکیه بر سرمایه‌گذاری‌های خصوصی و ابتکارات ساکنان محلی شده است.",
-"در حومه دمشق، بسیاری از شهروندان بازگشته از جنگ، همچنان با دشواری‌های فراوانی برای بازسازی خانه‌ها و زیرساخت‌های تخریب‌شده روبه‌رو هستند."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "2edc4af4ebc2",
 "url": "https://www.arabnews.com/world/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-official-says-3015614",
@@ -2934,9 +2878,6 @@
 }
 ],
 "posted_titles": [
-"Why Netanyahu might still order an Iran strike before Eisenkot swears in a new government",
-"British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
-"Turkey's F-35 comeback could reshape Middle Eastern air power",
 "Netanyahu says Israel will be 'destroyed from within'",
 "Houthi drone targeted UK carrier: Report",
 "One dead, several injured in Gaza after building damaged by Israeli bombardment collapses",
@@ -2993,23 +2934,18 @@
 "As War Looms, Is Iran up for Round Two?",
 "Iran calls for diplomacy, Trump says no deal needed",
 "Chinese experts installed machinery at Iranian factory run by US-sanctioned aerospace firm",
-"Top Haredi party rabbi drops opposition to joining Eisenkot's government"
+"Top Haredi party rabbi drops opposition to joining Eisenkot's government",
+"Hezbollah escalates street protests against Lebanese government while clinging to Its cabinet seats",
+"Two years after Assad’s fall, Syrians face rebuilding challenges",
+"Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth"
 ],
 "usage": {
-"day": "2026-12-07",
-"gemini-3.5-flash-lite": 80,
-"gemini-3.6-flash": 9,
-"gemini-3.1-flash-lite": 40,
-"gemini-3.5-flash": 1
+"day": "2026-12-08",
+"gemini-3.1-flash-lite": 1
 },
-"exhausted": {
-"gemini-3.5-flash": true,
-"gemini-3.6-flash": true,
-"gemini-3.8-flash": true,
-"gemini-3.7-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-12-07",
+"day": "2026-12-08",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
@@ -3028,36 +2964,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "42b117350b8f",
-"source": "Haaretz",
-"fa_title": "ادعای وزیر دفاع اسرائیل درباره تعویق تشکیل دولت",
-"paras": [
-"اسرائیل کاتز، وزیر دفاع اسرائیل، مدعی شد گادی آیزنکوت برای جلوگیری از انجام یک حمله نظامی مشترک میان ایالات متحده و اسرائیل علیه ایران، شتاب‌زده تشکیل دولت جدید را اعلام کرده است."
-],
-"fingerprint": "345c515cddb635257a59adeea9e671744ddccbe85a8788c9ddd314a65117ee08"
-},
-{
-"id": "059fe0ccc355",
-"source": "Defense News",
-"fa_title": "آزمایش پهپاد رزمی تالون توسط نیروی دریایی بریتانیا",
-"paras": [
-"نیروی دریایی سلطنتی بریتانیا برنامه‌ریزی کرده است تا سال آینده میلادی یک پهپاد رزمی مجهز به موتور جت ساخت شرکت نورثروپ گرومن را از روی عرشه ناو هواپیمابر ملکه الیزابت به پرواز درآورد.",
-"این پرواز آزمایشی بخشی از «پروژه ونکوئیش» است که با هدف ارزیابی عملکرد سیستم‌های بدون سرنشین در کنار جنگنده‌های اف-۳۵بی و هلیکوپترها برای تشکیل بال‌های هوایی ترکیبی انجام می‌شود.",
-"این پهپاد تثبیت‌شده پس از برخاستن خودکار از روی عرشه ناو، پرواز خود را تکمیل کرده و در یک فرودگاه داخلی به زمین خواهد نشست تا داده‌های واقعی درباره عملیات مشترک پهپادها و هواپیماهای سرنشین‌دار فراهم شود."
-],
-"fingerprint": "098859e363e9f953011bbd70263667fdca9d19b79a74ff36e4c98d49981a018a"
-},
-{
-"id": "b8858b43c90c",
-"source": "The New Arab",
-"fa_title": "تمایل ترکیه برای واگذاری سامانه‌های اس-۴۰۰ جهت خرید جنگنده‌های اف-۳۵",
-"paras": [
-"ترکیه اعلام کرده است که آمادگی دارد مالکیت سامانه‌های دفاع موشکی اس-۴۰۰ ساخت روسیه را واگذار کند تا بتواند دوباره وارد برنامه جنگنده مشترک اف-۳۵ شود و ۱۰۰ فروند از این هواپیماهای رزمی نسل پنجم را خریداری کند.",
-"یاشار گولر، وزیر دفاع ترکیه، پس از دیدار با پیت هگست همسایه آمریکایی خود این موضوع را از اولویت‌های راهبردی کشورش خواند و دونالد ترامپ نیز تأیید کرد که ترکیه با کنار گذاشتن اس-۴۰۰ها برای خرید اف-۳۵ موافقت کرده است."
-],
-"fingerprint": "40bc0cd592346bd93ec4ed6e8c9fdef14344c0de8dfb692da247aaef4e3dafee"
-},
 {
 "id": "18d0af0e7624",
 "source": "Middle East Eye",
@@ -3651,6 +3557,36 @@
 "این تصمیم، بن‌بست چند هفته‌ای میان رهبران مذهبی این حزب بر سر معافیت‌های سربازی را پایان داد و راه را برای تشکیل ائتلاف آیزونکوت هموار کرد."
 ],
 "fingerprint": "cbc8335f3b56e3c802353a7df2b2fe94801491cb0c36d308f154cd2fa45c1097"
+},
+{
+"id": "f75f69b4a535",
+"source": "Arab News",
+"fa_title": "تشدید اعتراضات خیابانی حزب‌الله همزمان با حفظ کرسی‌های کابینه در لبنان",
+"paras": [
+"حزب‌الله لبنان در حالی که اعتراضات خیابانی علیه دولت را تشدید کرده، همچنان از واگذاری کرسی‌های خود در کابینه امتناع می‌ورزد. این رویکرد دوگانه، بحث‌های گسترده‌ای را در فضای سیاسی لبنان ایجاد کرده است.",
+"تحلیلگران می‌پرسند که آیا هدف این گروه سرنگونی دولت است یا صرفاً فشار برای لغو تصمیمات اخیر، بدون از دست دادن نفوذ در بدنه حاکمیت. در کابینه فعلی، جامعه شیعه پنج کرسی وزارتی در اختیار دارد که دو کرسی آن متعلق به حزب‌الله و دو کرسی متعلق به جنبش امل است."
+],
+"fingerprint": "1efad8763e7b4457a3249097c1868fd6d2e967233371f9a442a7e7c2773e1347"
+},
+{
+"id": "154db2c2c897",
+"source": "France 24",
+"fa_title": "چالش‌های بازسازی سوریه دو سال پس از سقوط بشار اسد",
+"paras": [
+"دو سال پس از سقوط بشار اسد، روند بازسازی سوریه به دلیل کمبود بودجه عمومی با کندی مواجه شده است. دولت احمد الشرع برای پیشبرد پروژه‌های عمرانی، ناچار به تکیه بر سرمایه‌گذاری‌های خصوصی و ابتکارات ساکنان محلی شده است.",
+"در حومه دمشق، بسیاری از شهروندان بازگشته از جنگ، همچنان با دشواری‌های فراوانی برای بازسازی خانه‌ها و زیرساخت‌های تخریب‌شده روبه‌رو هستند."
+],
+"fingerprint": "62a3b8f30fd428f57523eaa0e04ccf2984b6be385ec663be7d4b1b8f9858e5eb"
+},
+{
+"id": "b003b3cf55ac",
+"source": "Arab News",
+"fa_title": "نمایش تجهیزات نظامی پیشرفته روسیه در نمایشگاه هوایی چین",
+"paras": [
+"تولیدکنندگان تسلیحات روسی در بزرگترین نمایشگاه هوایی چین، از سامانه‌های نظامی پیشرفته و بالگردهای ارتقایافته خود رونمایی کردند.",
+"این حضور گسترده در حالی صورت می‌گیرد که تداوم جنگ در اوکراین، تقاضا برای محصولات بخش دفاعی روسیه را افزایش داده و این کشور به دنبال بازارهای جدید برای تجهیزات نظامی خود است."
+],
+"fingerprint": "c360caded0482373cc6319ed906701c590e2e3e35696446f04b42a0bab11e71b"
 }
 ],
 "uncertain": [
@@ -3981,9 +3917,9 @@
 }
 ],
 "sent_times": [
-1796715956.694367,
-1796715959.0837035,
-1796715961.4752622
+1796716865.7373452,
+1796716868.4307895,
+1796716870.987057
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
