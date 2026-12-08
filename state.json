@@ -1,9 +1,5 @@
 {
 "seen": {
-"fb3ec6fff656": 1796437846.318689,
-"8568ea82ff35": 1796437846.31869,
-"4a7e2580d734": 1796437846.318691,
-"d79190ff7f66": 1796437846.3186915,
 "f6c4243352b0": 1796438742.2849145,
 "b606b2e05cb3": 1796438742.2849154,
 "f1731e98b233": 1796438742.284916,
@@ -2720,12 +2716,36 @@
 "c91527761385": 1796695268.9154096,
 "b15a6fbae1dc": 1796695268.9154103,
 "568f12cd9457": 1796696161.214312,
-"07c5af60869b": 1796696161.214314
+"07c5af60869b": 1796696161.214314,
+"56423aec954c": 1796697047.4552026,
+"551f68c83839": 1796697047.4552162,
+"995ec0635205": 1796697060.0526881,
+"f5c2d02ab674": 1796697060.052689,
+"5b5e90ada3d9": 1796697060.0526903,
+"b48982d7db75": 1796697060.0526907,
+"26e22bd44fbc": 1796697060.0526915
 },
-"pending": [],
+"pending": [
+{
+"id": "5b5e90ada3d9",
+"url": "https://www.jpost.com/middle-east/iran-news/article-917456",
+"title": "Trump says US no longer needs to ‘deal with Iran,’ stops short of declaring end to campaign",
+"summary": "Speaking ahead of the Kennedy Center Honors, Trump said a government shutdown would affect Ukraine more than US operations involving Iran",
+"ts": 1796696192,
+"date_verified": true,
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749732",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796697060.052686,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [],
 "posted_titles": [
-"Israeli blasts in southern Lebanon register as earthquakes, minister says",
 "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
 "Hezbollah riots likely to escalate, though civil war remains uncertain, expert tells 'Post'",
 "Eisenkot’s bid to replace Netanyahu faces new hurdle as party urges dissenting lawmakers to resign",
@@ -2784,13 +2804,14 @@
 "Pentagon is developing baseline AI training for personnel",
 "Chinese newspaper says space weapon assertions are US hype to justify defense spending",
 "Board of Peace member pans US-controlled oversight panel’s handling of Gaza rebuild",
-"UN condemns attacks on hospitals during conflicts and demands a halt; US and Russia abstain"
+"UN condemns attacks on hospitals during conflicts and demands a halt; US and Russia abstain",
+"US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory"
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 55,
+"gemini-3.5-flash-lite": 56,
 "gemini-3.6-flash": 9,
-"gemini-3.1-flash-lite": 37,
+"gemini-3.1-flash-lite": 38,
 "gemini-3.5-flash": 1
 },
 "exhausted": {
@@ -2815,20 +2836,10 @@
 },
 "last_alert": 1796665642.7821248,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "306f628d2181",
-"source": "Arab News",
-"fa_title": "انفجارهای نظامی اسرائیل در لبنان و ثبت لرزه‌ها",
-"paras": [
-"وزیر محیط زیست لبنان اعلام کرد که انفجارهای نظامی اسرائیل در جنوب این کشور به قدری شدید بوده که در دستگاه‌های لرزه‌نگاری در سوریه و ترکیه ثبت شده است.",
-"او هشدار داد که این انفجارها می‌تواند به گسل‌های فعال زمین‌لرزه فشار وارد کند و از دولت خواست این موضوع را به شورای امنیت سازمان ملل متحد ارجاع دهد."
-],
-"fingerprint": "eb514bca967fec63b69692785c10f8992bf1356d46a46fe6891164bdd1a71d6e"
-},
 {
 "id": "65bbea50f511",
 "source": "Al Jazeera",
@@ -3441,6 +3452,17 @@
 "نمایندگان آمریکا و روسیه دلیل رای ممتنع خود را مغایرت بخش‌هایی از این قطعنامه با حقوق بین‌الملل عنوان کردند. این قطعنامه همچنین از شورای امنیت خواسته است تا در صورت تداوم حملات، تدابیر تنبیهی و تحریمی علیه طرف‌های درگیر در نظر بگیرد و از همه طرف‌های جنگ خواسته است از استفاده نظامی از مراکز درمانی خودداری کنند."
 ],
 "fingerprint": "4bb2ec43fd214d066a97edefdbf9b7774bb8571b3e60a02f64ce92aba8415c49"
+},
+{
+"id": "995ec0635205",
+"source": "ynet",
+"fa_title": "دستور فرمانده سنتکام برای ترسیم سناریوهای پیروزی در جنگ با ایران",
+"paras": [
+"فرمانده سنتکام از کادر تحت امر خود خواسته سناریوهای مختلفی را برای تعریف پیروزی واشنگتن در جنگ با ایران تدوین کنند. این اقدام نشان‌دهنده چالش‌های جدی و فقدان استراتژی روشن در دولت ترامپ پس از گذشت ۹ ماه از درگیری است.",
+"به گفته مقامات آمریکایی، ارتش این کشور اخیراً آماده اجرای یک عملیات بزرگ رزمی بود که در آخرین لحظات لغو شد. اطلاعات ارزیابی‌شده نشان می‌دهد رهبران ایران معتقدند می‌توانند فشارها را بیشتر از واشنگتن تحمل کنند.",
+"گزارش‌ها حاکی از آن است که فشارهای اقتصادی و مسدودسازی نفت‌کش‌ها در تنگه هرمز تغییری در تمایل تهران برای مذاکره ایجاد نکرده و مقامات نظامی از ادامه این روند ابراز خستگی و ناامیدی کرده‌اند."
+],
+"fingerprint": "3cbab859c2f8d96ea61d33a9334dd5c425394d73b5f36f16ba218272fbe2eb7d"
 }
 ],
 "uncertain": [
@@ -3771,7 +3793,7 @@
 }
 ],
 "sent_times": [
-1796695269.2728097
+1796697065.4753244
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
