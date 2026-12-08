@@ -1,9 +1,5 @@
 {
 "seen": {
-"3c6c1991e052": 1796461254.002405,
-"cf35f2b140dc": 1796461254.0024061,
-"49c03c2d0e4e": 1796461254.0024064,
-"731627415c4f": 1796461254.0024066,
 "c2da0e8b00e8": 1796462139.9923759,
 "e5ecfc58f765": 1796462139.992379,
 "d54227466903": 1796462139.9923825,
@@ -2841,37 +2837,18 @@
 "51583562fe4e": 1796719540.012734,
 "d05fa9ea7794": 1796719540.0127344,
 "d37da0e911a2": 1796719540.0127347,
-"7aafea098f04": 1796719540.0127358
+"7aafea098f04": 1796719540.0127358,
+"0babf4da2994": 1796720469.5674028,
+"d26e42d8dc13": 1796720469.5674038,
+"c517e80a594e": 1796720469.5674045,
+"0653f2cd72fb": 1796720469.5674047,
+"5e2187f16f38": 1796720469.567405,
+"8a767f0e2304": 1796720469.5674052,
+"090cc8279699": 1796720469.5674062
 },
 "pending": [],
-"ready": [
-{
-"id": "2edc4af4ebc2",
-"url": "https://www.arabnews.com/world/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-official-says-3015614",
-"title": "Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says",
-"summary": "A Pakistani airstrike on an Afghan security post in Nimroz province resulted in three deaths and four injuries. Pakistan has not yet commented on the incident.",
-"ts": 1796714993.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796715942.4006271,
-"rank": 6,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "حمله هوایی پاکستان به پاسگاه مرزی افغانستان با ۳ کشته",
-"paras": [
-"مقامات محلی اعلام کردند که در پی حمله هوایی پاکستان به یک پاسگاه امنیتی در ولایت نیمروز افغانستان، سه نفر کشته و چهار تن دیگر مجروح شدند.",
-"دولت پاکستان تاکنون واکنشی به این حادثه نشان نداده است."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"France wants breaking the rules of war to carry a political cost, says foreign ministry spokesperson",
-"Iran says four tankers on fire after hitting mines in Hormuz",
 "Vance: US not in major combat operations with Iran after downed jet near Hormuz Strait",
 "Tankers on fire in Hormuz, Saudi coalition strikes Yemen",
 "Schumer says new Israeli government can 'readjust' Democratic and American attitudes to Israel",
@@ -2929,12 +2906,14 @@
 "QatarEnergy turns to US LNG as Hormuz crisis puts pressure on global energy markets",
 "Trump tells Zelenskyy it’s his war to end — and snubs him for the G20",
 "ST Engineering integrates smart training capabilities at SAFTI City",
-"China says it backs global framework for AI safety"
+"China says it backs global framework for AI safety",
+"Palestinians Christians are struggling for a merry Christmas",
+"Pakistan airstrike on Afghanistan security post kills 3 and wounds 4, official says"
 ],
 "usage": {
 "day": "2026-12-08",
-"gemini-3.1-flash-lite": 5,
-"gemini-3.6-flash": 2
+"gemini-3.1-flash-lite": 6,
+"gemini-3.6-flash": 3
 },
 "exhausted": {},
 "models": {
@@ -2957,25 +2936,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ec2ccd1db781",
-"source": "Arab News",
-"fa_title": "تأکید فرانسه بر لزوم هزینه سیاسی برای نقض قوانین جنگ",
-"paras": [
-"یک سخنگوی وزارت خارجه فرانسه اعلام کرد که این کشور خواستار آن است افرادی که قوانین جنگ را نقض می‌کنند، هزینه سیاسی آن را بپردازند و حمایت ۱۳۲ کشور از ابتکار جدید، نشان‌دهنده پشتیبانی اکثریت جهان از این رویکرد است."
-],
-"fingerprint": "4116de2298023b8f3a6e8d1cb6f31967392dde6be9be730adf01234dfcd9eab9"
-},
-{
-"id": "149c89f671df",
-"source": "Arab News",
-"fa_title": "برخورد مین دریایی با نفتکش‌ها در تنگه هرمز",
-"paras": [
-"نیروی دریایی ایران اعلام کرد یک فروند نفتکش در پی برخورد با یک مین دریایی در بخش شرقی تنگه هرمز دچار آتش‌سوزی شد.",
-"گزارش‌های تکمیلی حاکی از آن است که در مجموع چهار نفتکش پس از برخورد با مین در این منطقه طعمه حریق شده‌اند."
-],
-"fingerprint": "411c2bf410a9d65ba1e3f68a9fc6e23f01a19a6d751b7a0078204b59dedbb78b"
-},
 {
 "id": "3989ce136af2",
 "source": "Al-Monitor",
@@ -3581,6 +3541,26 @@
 "در همین حال، دونالد ترامپ، رئیس‌جمهور آمریکا، بارها مقررات بین‌المللی برای هوش مصنوعی را رد کرده و هشدار داده است که چنین محدودیت‌هایی می‌تواند واشنگتن را در رقابت تکنولوژیک با پکن عقب بیندازد."
 ],
 "fingerprint": "76c4c846e7eeb927acf580d7b5d511845ad02a583526807d0140c31e13628a3a"
+},
+{
+"id": "8a767f0e2304",
+"source": "The New Arab",
+"fa_title": "برگزاری مراسم کریسمس در کرانه باختری تحت سایه محدودیت‌ها و حملات اسرائیل",
+"paras": [
+"مسیحیان فلسطینی دومین سال متوالی کریسمس را در سایه ادامه حملات شهرک‌نشینان و نفوذ نظامیان اسرائیلی و همچنین محدودیت‌های شدید تردد در کرانه باختری برگزار می‌کنند. با وجود این فشارها، درخت کریسمس در میدان المهد بیت‌لحم روشن شده است.",
+"سخنگوی وزارت گردشگری فلسطین از ورود محدود گروه‌های گردشگری خارجی خبر داده، اما تاکید کرد که حملات شهرک‌نشینان از جمله آتش‌سوزی در کلیسای مکیه کاتولیک در طیبه، همچنان تهدیدی جدی برای جامعه مسیحیان منطقه محسوب می‌شود."
+],
+"fingerprint": "3d3f9f073a6323db07010f180d54d527ca1174b2bb36137f00725e609396b4b0"
+},
+{
+"id": "2edc4af4ebc2",
+"source": "Arab News",
+"fa_title": "حمله هوایی پاکستان به پاسگاه مرزی افغانستان با ۳ کشته",
+"paras": [
+"مقامات محلی اعلام کردند که در پی حمله هوایی پاکستان به یک پاسگاه امنیتی در ولایت نیمروز افغانستان، سه نفر کشته و چهار تن دیگر مجروح شدند.",
+"دولت پاکستان تاکنون واکنشی به این حادثه نشان نداده است."
+],
+"fingerprint": "995638ed15e4b574e8df71ffb372acab74ab9c1a4b07d0c73b15e2b24bda3a1f"
 }
 ],
 "uncertain": [
@@ -3911,9 +3891,8 @@
 }
 ],
 "sent_times": [
-1796719548.254409,
-1796719550.7235756,
-1796719553.1910377
+1796720498.948727,
+1796720501.4940498
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
