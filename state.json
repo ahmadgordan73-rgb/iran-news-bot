@@ -1,8 +1,5 @@
 {
 "seen": {
-"e4f546cbd96a": 1796467535.006281,
-"5a59ad51c52c": 1796467535.0064352,
-"8b9db3325d1e": 1796467535.0067265,
 "18ac271541fd": 1796467541.5256414,
 "b4ecc3d92b2f": 1796467541.5256426,
 "b1523a4d98c8": 1796467541.5256433,
@@ -2870,7 +2867,16 @@
 "786f6341138f": 1796725849.8456194,
 "61d3a5ee6ada": 1796725849.84562,
 "e0700df3617e": 1796725849.8456202,
-"fc48450f5470": 1796725849.845621
+"fc48450f5470": 1796725849.845621,
+"43dd3e4eece3": 1796726733.2945552,
+"dd1b29d54c77": 1796726737.4385335,
+"781e78a3cc43": 1796726737.4385345,
+"db841375b4bb": 1796726737.438535,
+"28205777d80e": 1796726737.4385357,
+"877cc705e44a": 1796726737.438536,
+"9ac682617785": 1796726737.4385362,
+"4a06e49a107e": 1796726737.4385366,
+"e377c3309073": 1796726737.4385371
 },
 "pending": [
 {
@@ -2976,6 +2982,51 @@
 "lang": "انگلیسی",
 "added": 1796725849.8456142,
 "rank": 6,
+"priority": "normal"
+},
+{
+"id": "e377c3309073",
+"url": "https://www.haaretz.com/israel-news/israel-security/2026-12-08/ty-article-magazine/.premium/israeli-defense-firms-race-to-develop-interceptors-against-hypersonic-missiles/000001a2-5108-db98-adae-ff28860f0000",
+"title": "Israeli defense firms race to develop interceptors against hypersonic missiles",
+"summary": "Such missiles can change course mid-flight and travel at five times the speed of sound. Israel Aerospace Industries, Rafael and U.S. defense firms are stepping up efforts to counter the emerging threat",
+"ts": 1796725795,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-510b-dee8-a5be-f5af9e440000/96/38/86ebefb24611a2b14733e6286847/097352.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796726737.438526,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "db841375b4bb",
+"url": "https://www.navalnews.com/naval-news/2026/12/u-s-navy-tests-adaptable-deck-launcher-with-essm-at-china-lake/",
+"title": "U.S. Navy Tests Adaptable Deck Launcher with ESSM at China Lake",
+"summary": "The U.S. Navy tested BAE Systems’ Adaptable Deck Launcher with ESSM at China Lake to replace MK 29 launchers on aircraft carriers and amphibious ships. US Navy / PAE Munitions press release The NATO SEASPARROW Program Office (PMX-312) under Portfolio Acquisition Executive (PAE) Munitions, recently completed a series of live-fire tests of the Adaptable Deck Launcher (ADL) at Naval Air Weapons Station China Lake, California, marking an important milestone in the development of a next-generation shipboard launching capability. During the test series, the ADL successfully launched an ESSM and completed a separate restrained firing event demonstrating key aspects of launcher functionality and missile integration, generating data to inform continued design refinement and follow-on testing. “This successful test represents an important step toward delivering greater defensive capability to our Sailors and the ships they protect,” said Capt. John Bowman, PMX-312 program manager. “By doubling ESSM capacity while leveraging proven launching system technology, ADL offers a practical approach to strengthening ship self-defense. This achievement reflects the dedication and technical expertise of the government and industry team working together to deliver this capability to the fleet.” ADL is a deck-mounted launcher being developed to replace the MK 29 Guided Missile Launching System (GMLS) aboard aircraft carriers and amphibious assault ships. Designed to double ESSM magazine capacity compared with the MK 29, ADL is intended to support ESSM Block 2 and leverage established MK 41 Vertical Launching System electronics and logistics infrastructure. The Naval Air Warfare Center Weapons Division and NAWS China Lake range team led the test series, along with PMX-312, Naval Surface Warfare Center (NSWC) Indian Head Division, NSWC Port Hueneme Division, and BAE Systems, Land & Armaments L.P., who is developing the prototype under an Other Transaction Authority (OTA) agreement administered through the Defense Ordnance Technology Consortium (DOTC). The team is analyzing the data collected during the test series to inform design refinement, system integration, and follow-on development and testing. The Navy will continue coordinating with industry and fleet stakeholders as ADL advances toward future shipboard implementation. Established in 1968, the NATO SEASPARROW Project is one of NATO’s longest-running cooperative weapons programs. Its 12 member nations—Australia, Belgium, Canada, Denmark, Germany, Greece, the Netherlands, Norway, Portugal, Spain, Türkiye, and the United States—collaborate to develop, produce, and sustain interoperable ship self-defense capabilities. -End- Check out our video: BAE Systems’ Adaptable Deck Launching System at SNA 2025 The post U.S. Navy Tests Adaptable Deck Launcher with ESSM at China Lake appeared first on Naval News .",
+"ts": 1796726048,
+"date_verified": true,
+"img": "https://www.youtube.com/embed/92wflwChho0",
+"source": "Naval News",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796726737.4385304,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "877cc705e44a",
+"url": "https://www.ynetnews.com/article/bkg1ibbl7x",
+"title": "Trump’s religious freedom ambassador nominee called Islam ‘evil,’ CNN investigation finds",
+"summary": "Cissie Graham Lynch, granddaughter of evangelist Billy Graham, has a history of anti-Muslim and anti-LGBTQ remarks and promoted debunked conspiracy theories about Disney films; her nomination is advancing in the Senate despite mounting criticism",
+"ts": 1796725990,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796726737.4385324,
+"rank": 2,
 "priority": "normal"
 }
 ],
@@ -3117,7 +3168,7 @@
 ],
 "usage": {
 "day": "2026-12-08",
-"gemini-3.1-flash-lite": 12,
+"gemini-3.1-flash-lite": 13,
 "gemini-3.6-flash": 7
 },
 "exhausted": {},
