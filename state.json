@@ -1,17 +1,5 @@
 {
 "seen": {
-"3608c2b2663c": 1796486453.970361,
-"cd111d0656f8": 1796486453.970362,
-"3e902f8e6b47": 1796486453.9703624,
-"54915eae4963": 1796486453.9703627,
-"bcb3bb4a842f": 1796486453.970363,
-"e239152eb1d1": 1796486453.9703636,
-"b2d6153e617e": 1796486453.970364,
-"9af73a86a0ae": 1796486453.9703648,
-"9d91217a5d4a": 1796486453.9703648,
-"dd4ea459b858": 1796486453.9703658,
-"87d57c59dfdd": 1796486453.9703667,
-"586eaf4057c9": 1796486453.9703674,
 "eda2470930b5": 1796487330.6530464,
 "e20a8b420e5e": 1796487338.2329292,
 "b1fcf5480476": 1796487338.23293,
@@ -2977,7 +2965,13 @@
 "b8a11cf2f512": 1796744742.632498,
 "71126b47259b": 1796744742.6324987,
 "435b626a6bfa": 1796744742.632499,
-"f1ad05ff5c3a": 1796744742.6324992
+"f1ad05ff5c3a": 1796744742.6324992,
+"a9c12968086c": 1796745648.476171,
+"a908d3d02a1f": 1796745660.6905658,
+"8ef0654ab8d4": 1796745660.690567,
+"840b3a58ab9b": 1796745660.6905673,
+"8ffc1adc5c32": 1796745660.6905675,
+"9f942dbaa657": 1796745660.6905677
 },
 "pending": [
 {
@@ -3532,6 +3526,21 @@
 "added": 1796729451.293962,
 "rank": 12,
 "priority": "normal"
+},
+{
+"id": "9f942dbaa657",
+"url": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network",
+"title": "US threatens Iran with 'devastating response' as it targets oil network",
+"summary": "The US Treasury chief predicts economic collapse will force Tehran into concessions, while Iranian officials mock the treasury secretary for living in a \"hideout\".",
+"ts": 1796744744,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796745660.690563,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3699,7 +3708,7 @@
 "gemini-3.1-flash-lite": 22,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 4,
-"gemini-3.5-flash-lite": 10
+"gemini-3.5-flash-lite": 11
 },
 "exhausted": {},
 "models": {
