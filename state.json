@@ -1,9 +1,5 @@
 {
 "seen": {
-"4d7ff1ade029": 1796435131.9882414,
-"6cc117018257": 1796435137.2322087,
-"8396f2eb357b": 1796435137.23221,
-"071bd5633ad2": 1796435137.2322104,
 "70334936bbde": 1796436055.943382,
 "7e0ad7b216b2": 1796436055.9433827,
 "d9c0c1fabadc": 1796436055.943383,
@@ -2717,12 +2713,45 @@
 "16e758b502a7": 1796693447.7901518,
 "e594a00fdd5b": 1796693463.8817992,
 "ec2febc22747": 1796693463.8818,
-"e5ef9220b352": 1796693463.8818004
+"e5ef9220b352": 1796693463.8818004,
+"85c67923d89e": 1796694346.9473267,
+"95f0ba5090c8": 1796694346.947328,
+"07b331cc8180": 1796694346.947329,
+"c190ecec3e43": 1796694346.947433,
+"0c12b8854119": 1796694349.476279,
+"ed75ce3050b3": 1796694349.4762797,
+"70b50fe72d63": 1796694349.47628,
+"322c4c58138f": 1796694349.476281,
+"21400d77b8a8": 1796694349.4762814
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "ed75ce3050b3",
+"url": "https://www.ynetnews.com/article/hkyokavexe",
+"title": "UN condemns attacks on hospitals during conflicts and demands a halt; US and Russia abstain",
+"summary": "Security Council backs a Danish-led resolution after more than 17,000 attacks on healthcare since 2016, including thousands of deaths among medical workers; Denmark's ambassador singles out Gaza and Ukraine",
+"ts": 1796693473,
+"date_verified": true,
+"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/08/H173hANgXx/H173hANgXx_0_0_3000_1998_0_large.jpg",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796694349.476274,
+"rank": 0,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "تصویب قطعنامه شورای امنیت سازمان ملل برای توقف حملات به مراکز درمانی",
+"paras": [
+"شورای امنیت سازمان ملل متحد با تصویب قطعنامه‌ای، حملات به مراکز درمانی و کادر پزشکی در مناطق درگیری را به شدت محکوم کرد و خواستار توقف فوری این اقدامات شد. این قطعنامه با رای مثبت ۱۳ عضو و در حالی تصویب شد که ایالات متحده و روسیه به آن رای ممتنع دادند.",
+"دانمارک به عنوان بانی این قطعنامه اعلام کرد که از سال ۲۰۱۶ تاکنون بیش از ۱۷ هزار حمله به مراکز بهداشتی ثبت شده که منجر به کشته شدن بیش از ۳۶۰۰ نیروی درمانی شده است. این سند برای نخستین بار به تأثیر جنگ‌های مدرن، از جمله حملات سایبری، پهپادها و سامانه‌های هوش مصنوعی بر زیرساخت‌های سلامت اشاره دارد.",
+"نمایندگان آمریکا و روسیه دلیل رای ممتنع خود را مغایرت بخش‌هایی از این قطعنامه با حقوق بین‌الملل عنوان کردند. این قطعنامه همچنین از شورای امنیت خواسته است تا در صورت تداوم حملات، تدابیر تنبیهی و تحریمی علیه طرف‌های درگیر در نظر بگیرد و از همه طرف‌های جنگ خواسته است از استفاده نظامی از مراکز درمانی خودداری کنند."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"Ex-general Eisenkot forms Israeli government. What comes next?",
 "UKMTO says tanker hit by 'unknown projectile' in Hormuz",
 "Israeli blasts in southern Lebanon register as earthquakes, minister says",
 "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
@@ -2781,13 +2810,14 @@
 "Jerry Nadler, longtime Israel ally in Congress, accuses Israel of genocide",
 "Americans Observe the 85th Anniversary of Pearl Harbor Attack That Thrust the US Into WWII",
 "Pentagon is developing baseline AI training for personnel",
-"Chinese newspaper says space weapon assertions are US hype to justify defense spending"
+"Chinese newspaper says space weapon assertions are US hype to justify defense spending",
+"Board of Peace member pans US-controlled oversight panel’s handling of Gaza rebuild"
 ],
 "usage": {
 "day": "2026-12-07",
 "gemini-3.5-flash-lite": 55,
 "gemini-3.6-flash": 9,
-"gemini-3.1-flash-lite": 33,
+"gemini-3.1-flash-lite": 35,
 "gemini-3.5-flash": 1
 },
 "exhausted": {
@@ -2816,16 +2846,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "b5b01c1033d2",
-"source": "The New Arab",
-"fa_title": "اعلام تشکیل دولت جدید اسرائیل از سوی گادی آیزونکوت",
-"paras": [
-"گادی آیزونکوت، رئیس پیشین ستاد کل ارتش اسرائیل، اعلام کرد که پس از هفته‌ها مذاکرات توانسته است دولتی با حمایت ۴۷ قانون‌گذار تشکیل دهد و این موضوع را به رئیس‌جمهور و رئیس کنست اطلاع داده است.",
-"با این اقدام، دوره هفت‌روزه کنست برای برگزاری رأی اعتماد به دولت پیشنهادی آغاز شده و آیزونکوت برای کسب اکثریت به توافق با دیگر احزاب نیاز دارد."
-],
-"fingerprint": "209f7f79916acccff83d0542ed0269f76e40fdc57530ccb87869b50916fbcb0f"
-},
 {
 "id": "61abb3d7146b",
 "source": "Middle East Eye",
@@ -3439,6 +3459,15 @@
 "این نشریه با رد اتهامات مطرح شده، تأکید کرد که پکن همواره مدافع استفاده صلح‌آمیز از فضا بوده و با نظامی‌سازی آن مخالف است. مقامات چینی همچنین یادآور شدند که آمریکا تنها کشوری است که به‌طور رسمی استقرار سلاح‌های فضایی در مدار را تأیید کرده است."
 ],
 "fingerprint": "d2294b4ec622238489a31245af4e4391b2a893d215eb1d9588785adc2f791582"
+},
+{
+"id": "322c4c58138f",
+"source": "Times of Israel",
+"fa_title": "انتقاد عضو هیئت صلح از مدیریت آمریکا در بازسازی غزه",
+"paras": [
+"سیگرید کاگ، عضو هیئت صلح، در اقدامی کم‌سابقه از نحوه مدیریت هیئت نظارت تحت کنترل آمریکا بر روند بازسازی غزه انتقاد کرد. او تلاش برای جداسازی وضعیت نوار غزه از درگیری‌های گسترده‌تر را غیرمنطقی دانست و به عدم اعمال فشار کافی بر اسرائیل اعتراض کرد."
+],
+"fingerprint": "2a7aa6b995ef52e15247fb02b3e83a2ae36bfcb4d4b63f9cee524d8f67a376e6"
 }
 ],
 "uncertain": [
@@ -3770,7 +3799,8 @@
 ],
 "sent_times": [
 1796693550.3741176,
-1796693552.76659
+1796693552.76659,
+1796694379.4554167
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
