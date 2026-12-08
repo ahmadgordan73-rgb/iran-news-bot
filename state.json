@@ -2723,30 +2723,21 @@
 "f5c2d02ab674": 1796697060.052689,
 "5b5e90ada3d9": 1796697060.0526903,
 "b48982d7db75": 1796697060.0526907,
-"26e22bd44fbc": 1796697060.0526915
+"26e22bd44fbc": 1796697060.0526915,
+"0349136f1ff6": 1796697936.4328132,
+"3f758ebbc323": 1796697936.432815,
+"8568ea82ff35": 1796697936.4330153,
+"4a7e2580d734": 1796697936.4330163,
+"7e5bec583457": 1796697937.25883,
+"720333b48570": 1796697937.2588327,
+"35a2feef7d9b": 1796697937.2588334,
+"c7e5ed87edef": 1796697937.258858,
+"a38d935d5df1": 1796697937.2588582,
+"01cd62a411a6": 1796697937.2588584
 },
-"pending": [
-{
-"id": "5b5e90ada3d9",
-"url": "https://www.jpost.com/middle-east/iran-news/article-917456",
-"title": "Trump says US no longer needs to ‘deal with Iran,’ stops short of declaring end to campaign",
-"summary": "Speaking ahead of the Kennedy Center Honors, Trump said a government shutdown would affect Ukraine more than US operations involving Iran",
-"ts": 1796696192,
-"date_verified": true,
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749732",
-"source": "Jerusalem Post",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796697060.052686,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
 "Hezbollah riots likely to escalate, though civil war remains uncertain, expert tells 'Post'",
 "Eisenkot’s bid to replace Netanyahu faces new hurdle as party urges dissenting lawmakers to resign",
 "Counterterrorism police investigate suspicious package sent to UK military barracks",
@@ -2805,11 +2796,12 @@
 "Chinese newspaper says space weapon assertions are US hype to justify defense spending",
 "Board of Peace member pans US-controlled oversight panel’s handling of Gaza rebuild",
 "UN condemns attacks on hospitals during conflicts and demands a halt; US and Russia abstain",
-"US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory"
+"US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory",
+"Trump says US no longer needs to ‘deal with Iran,’ stops short of declaring end to campaign"
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 56,
+"gemini-3.5-flash-lite": 58,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 38,
 "gemini-3.5-flash": 1
@@ -2840,15 +2832,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "65bbea50f511",
-"source": "Al Jazeera",
-"fa_title": "ابراز امیدواری آنروا برای بهبود روابط با دولت اسرائیل",
-"paras": [
-"رئیس آژانس امدادرسانی و کاریابی آوارگان فلسطینی سازمان ملل (آنروا) ابراز امیدواری کرد که روابط این نهاد با دولت اسرائیل تحت نخست‌وزیری احتمالی گادی آیزونکوت بهبود یابد."
-],
-"fingerprint": "f841fffc146341328e692b562c4a25228d30daaf6f8b56e2ae4bd8bbae60ab2e"
-},
 {
 "id": "9ffcfa2e93c5",
 "source": "Jerusalem Post",
@@ -3463,6 +3446,17 @@
 "گزارش‌ها حاکی از آن است که فشارهای اقتصادی و مسدودسازی نفت‌کش‌ها در تنگه هرمز تغییری در تمایل تهران برای مذاکره ایجاد نکرده و مقامات نظامی از ادامه این روند ابراز خستگی و ناامیدی کرده‌اند."
 ],
 "fingerprint": "3cbab859c2f8d96ea61d33a9334dd5c425394d73b5f36f16ba218272fbe2eb7d"
+},
+{
+"id": "5b5e90ada3d9",
+"source": "Jerusalem Post",
+"fa_title": "ترامپ: ایالات متحده دیگر نیازی به سر و کار داشتن با ایران ندارد",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، در اظهاراتی در واشنگتن عنوان کرد که ایالات متحده دیگر نیازی به سر و کار داشتن با ایران ندارد، اما مشخص نکرد که آیا عملیات‌های نظامی این کشور پایان خواهد یافت یا خیر.",
+"ترامپ در حاشیه مراسمی در واشنگتن مدعی شد که وضعیت مالی ایران به پایان خط رسیده و ارتش، نیروی دریایی و منابع نفتی این کشور از بین رفته‌اند و به کسی حقوق پرداخت نمی‌شود.",
+"وی همچنین در بخش دیگری از سخنان خود به موضوع جنگ اوکراین، روابط پوتین و زلنسکی و برخی مسائل داخلی آمریکا پرداخت."
+],
+"fingerprint": "40676fac02a508f918747d23d5793cad912c38d9ceb7b5ecebcc4ad56008af59"
 }
 ],
 "uncertain": [
@@ -3793,7 +3787,8 @@
 }
 ],
 "sent_times": [
-1796697065.4753244
+1796697065.4753244,
+1796697939.040784
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
