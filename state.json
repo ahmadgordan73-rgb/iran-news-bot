@@ -1,10 +1,5 @@
 {
 "seen": {
-"b3d8f3125085": 1796459445.0255198,
-"8aaa85ef4b3f": 1796459445.0255215,
-"5014acf35b74": 1796459445.025522,
-"165153435507": 1796459445.025523,
-"3b29fa0c67ab": 1796459445.0255232,
 "0670e877bdab": 1796460336.6367912,
 "8059ee89369f": 1796460336.6367931,
 "b89f0cf2d2d1": 1796460336.6367936,
@@ -2832,10 +2827,37 @@
 "f426056cccef": 1796717737.14298,
 "e41db18b8e6f": 1796717737.1429803,
 "88e92fedfe62": 1796717737.1429806,
-"2053750eeabb": 1796717737.1429808
+"2053750eeabb": 1796717737.1429808,
+"3b155ecd74ab": 1796718653.1231015,
+"347b25a9b221": 1796718653.1231027,
+"83684d5b9cb7": 1796718653.1231031
 },
 "pending": [],
 "ready": [
+{
+"id": "83684d5b9cb7",
+"url": "https://www.asianmilitaryreview.com/2026/12/st-engineering-integrates-smart-training-capabilities-at-safti-city-foc/",
+"title": "ST Engineering integrates smart training capabilities at SAFTI City",
+"summary": "Opening for training in October 2024 and officially launched in March 2025, SAFTI City (Phase 1) provides a realistic built-up environment for Singapore Armed Forces (SAF) personnel to hone their urban warfare skills and tactics. Phase 2 is currently under development, with a focus on adding industrial environments such as container parks and a ferry […] The post ST Engineering integrates smart training capabilities at SAFTI City appeared first on Asian Military Review .",
+"ts": 1796714596,
+"date_verified": true,
+"img": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/SAFTI.jpg",
+"source": "Asian Military Review",
+"country": "هنگ‌کنگ",
+"lang": "انگلیسی",
+"added": 1796718653.123096,
+"rank": 0,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "یکپارچه‌سازی فناوری‌های هوشمند آموزش جنگ شهری در مرکز شهرک سافتی سنگاپور",
+"paras": [
+"مجموعه ۱۷ هکتاری شهرک سافتی (SAFTI City) با ۷۱ ساختمان از جمله ایستگاه قطار، هتل ۱۲ طبقه و مراکز خرید، محیطی واقعی را برای ارتقای تاکتیک‌های جنگ شهری نیروهای مسلح سنگاپور فراهم کرده است. حدود ۱۱ هزار حسگر در این مرکز برای ردیابی زنده سربازان و شبیه‌سازی درگیری‌های شهری نصب شده است.",
+"شرکت صنایع دفاعی ST Engineering مسئولیت یکپارچه‌سازی سیستم‌های فناوری، اهداف متحرک، افکت‌های صوتی و پروتکل‌های ارتباطی میان تجهیزات مختلف را بر عهده دارد. این شرکت همچنین یک پلتفرم داده مرکزی برای ثبت اطلاعات تمرینات و تحلیل‌های پس از عملیات طراحی کرده است.",
+"به گفته مسئولان این پروژه، قابلیت‌های مدیریت شبکه و یکپارچه‌سازی سامانه‌های هوشمند در این مرکز مورد توجه سایر ارتش‌های جهان قرار گرفته است. فاز دوم این مرکز با تمرکز بر افزودن محیط‌های صنعتی مانند پایانه‌های کانتینری و کشتیرانی در حال توسعه است."
+],
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "2edc4af4ebc2",
 "url": "https://www.arabnews.com/world/pakistan-airstrike-on-afghanistan-security-post-kills-3-and-wounds-4-official-says-3015614",
@@ -2924,7 +2946,8 @@
 ],
 "usage": {
 "day": "2026-12-08",
-"gemini-3.1-flash-lite": 3
+"gemini-3.1-flash-lite": 4,
+"gemini-3.6-flash": 1
 },
 "exhausted": {},
 "models": {
