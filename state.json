@@ -1,8 +1,5 @@
 {
 "seen": {
-"8289f1f99e94": 1796446857.9474616,
-"25aa12bcf4d7": 1796446857.9474638,
-"ac87df363d4c": 1796446857.9474642,
 "204f835fffef": 1796447731.8299785,
 "53b10a6c33ea": 1796447736.0099747,
 "a6d44ac88df4": 1796447736.0099766,
@@ -2736,39 +2733,14 @@
 "f2d4235e4327": 1796705133.4907339,
 "e77353dec63d": 1796705133.4907358,
 "22cd432d8276": 1796705133.4907367,
-"3f10dc4b88e8": 1796705133.4907372
+"3f10dc4b88e8": 1796705133.4907372,
+"9a5303866cec": 1796706048.9787862,
+"0c25774278d7": 1796706057.8040369,
+"1e9a6c27650f": 1796706057.8040383
 },
-"pending": [
-{
-"id": "e77353dec63d",
-"url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down",
-"title": "Live: Trump threatens troop, Ukraine cuts if US government shuts down",
-"summary": "US President Donald Trump threatened Monday to pull American troops from Asia and Europe and to further cut funding to Ukraine if Congress fails to avert a government shutdown over Christmas.",
-"ts": 1796703821,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796705133.4907253,
-"rank": 0,
-"priority": "normal",
-"update_of": "cff50148333d",
-"previous_post": {
-"id": "cff50148333d",
-"fa_title": "تهدید ترامپ به خروج نیروهای آمریکایی در صورت عدم تصویب بودجه",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، تهدید کرد در صورتی که دموکرات‌ها با تصویب بودجه فدرال جدید در هفته جاری مخالفت کنند، کمک‌های بین‌المللی و حضور نظامی ایالات متحده در جهان را به‌طور چشمگیری کاهش خواهد داد.",
-"ترامپ در پیامی اعلام کرد که در صورت تعطیلی دولت، نیروهای آمریکایی از آسیا، اروپا و آفریقا خارج خواهند شد و کمک‌های خارجی، از جمله به اوکراین، قطع می‌شود. این فشارها در حالی است که کنگره تا جمعه برای تصویب بودجه فرصت دارد.",
-"در همین حال، برخی قانون‌گذاران دموکرات و جمهوری‌خواه در سنا در حال بررسی اصلاحیه‌ای برای بودجه هستند که بودجه «هرگونه عملیات یا فعالیت نظامی» علیه ایران را قطع کند. سناتور تامی داک‌ورث از حامیان این طرح، هدف آن را پایان دادن به جنگ‌های انتخابی رئیس‌جمهور عنوان کرده است."
-]
-},
-"limited_access": true
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"Counterterrorism police investigate suspicious package sent to UK military barracks",
 "Iranian Foreign Ministry: 'Unprecedented' level of coordination among national institutions",
 "Israel ‘concealed’ death of Palestinian prisoner who suffered untreated scabies",
 "Eisenkot aims to swear in government Thursday as dissenting lawmakers weigh resignations",
@@ -2827,11 +2799,12 @@
 "US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory",
 "Trump says US no longer needs to ‘deal with Iran,’ stops short of declaring end to campaign",
 "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
-"CENTCOM tasked with defining victory against Iran as US strategy faces mounting criticism - report"
+"CENTCOM tasked with defining victory against Iran as US strategy faces mounting criticism - report",
+"Two years after Assad's fall, Syria's new leader faces unrest, minority tensions and Israel"
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 67,
+"gemini-3.5-flash-lite": 69,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 38,
 "gemini-3.5-flash": 1
@@ -2862,16 +2835,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "938fd8c1f0f3",
-"source": "Arab News",
-"fa_title": "تحقیقات پلیس ضدتروریسم بریتانیا درباره بسته مشکوک",
-"paras": [
-"پلیس ضدتروریسم بریتانیا در حال تحقیق درباره یک بسته مشکوک ارسال‌شده به پادگان نظامی وکسهل در انگلستان است.",
-"متخصصان خنثی‌سازی بمب در محل مداخله کردند و اعلام شد که این بسته دیگر هیچ خطری ندارد."
-],
-"fingerprint": "e74adcb9e533c308907f4bf1bfddeba17ad609b4b5993ea19cc02763ad982aa0"
-},
 {
 "id": "b94142ed6bd9",
 "source": "Middle East Eye",
@@ -3486,6 +3449,17 @@
 "در همین حال، مقامات اطلاعاتی آمریکا بر این باورند که رهبران ایران معتقدند می‌توانند در برابر فشارها مقاومت کنند و احتمال تسلیم شدن آن‌ها کم است، در حالی که دونالد ترامپ بر ادامه سیاست فشار اقتصادی تاکید دارد."
 ],
 "fingerprint": "8021d4f3849fdffba3c39af218f82ae35565cb0fb97aca1bb52e3c7ac82e2dac"
+},
+{
+"id": "0c25774278d7",
+"source": "ynet",
+"fa_title": "دو سال پس از سقوط اسد، دولت جدید سوریه با چالش‌های داخلی و تنش با اسرائیل روبه‌روست",
+"paras": [
+"دو سال پس از سقوط رژیم بشار اسد، احمد الشرع، رئیس‌جمهور سوریه، با چالش‌های قابل‌توجه داخلی، تنش با اقلیت‌ها و مناقشه با اسرائیل دست‌به‌گریبان است. دولت جدید با وجود کسب مشروعیت بین‌المللی و گشایش‌های دیپلماتیک، نتوانسته اقتدار خود را به‌طور کامل در برخی استان‌های فقیر و ناآرام، به‌ویژه در مناطق مرزی با اسرائیل، مستقر کند.",
+"الشرع در مجمع دوحه ضمن تشریح دستاوردهای دو سال گذشته از جمله بازسازی نهادهای دولتی و دریافت تاییدیه از سوی دونالد ترامپ برای دریافت کمک‌های نظامی آمریکا، به روابط با اسرائیل پرداخت. وی با اشاره به میانجی‌گری ایالات متحده با حمایت بریتانیا و روسیه، خواستار پایبندی به توافق ۱۹۷۴ و عقب‌نشینی اسرائیل از مناطق تصرف‌شده پس از سقوط اسد شد.",
+"با وجود ارزیابی مثبت برخی حامیان دولت درباره وضعیت حقوق اقلیت‌ها و آزادی‌های عمومی در سوریه پس از پایان حکومت اسد، گزارش‌ها حاکی از آن است که این کشور همچنان با چالش‌های عمیق داخلی، ناآرامی در مناطق مختلف و تنش‌های مرزی فزاینده با اسرائیل روبه‌روست."
+],
+"fingerprint": "c194aabd0e8474e8bbd06e73da5e0c0bccb5b2075610e95441c28bbeac218f20"
 }
 ],
 "uncertain": [
@@ -3815,7 +3789,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796706068.7026765
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
