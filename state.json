@@ -1,14 +1,5 @@
 {
 "seen": {
-"1462386cd0ac": 1796449542.675585,
-"231b452024b3": 1796449542.6755862,
-"e7e9e9570f51": 1796449542.6755872,
-"b5f2f6ec75cc": 1796449542.675588,
-"dae8a96950a1": 1796450457.1121805,
-"8acebf5c77cf": 1796450457.1121826,
-"fa4edc34fe84": 1796450457.112183,
-"32cc28c2261c": 1796450457.1121833,
-"49ed7aaa9bea": 1796450457.1121838,
 "e8eb33a3450e": 1796451341.4657993,
 "cfdb9dfba1d4": 1796451341.4658003,
 "98447352762a": 1796451341.4658008,
@@ -2770,9 +2761,30 @@
 "c218a53d05ce": 1796708735.6083932,
 "9248332292a8": 1796708735.608394,
 "c31e97dbe799": 1796708735.608395,
-"3fa8b267cf36": 1796708735.6083968
+"3fa8b267cf36": 1796708735.6083968,
+"0d1d714f3fc4": 1796709650.2778027,
+"6c8f41a8bcdc": 1796709650.2778037,
+"9db3503dc957": 1796709650.2778041,
+"4d4234aafe97": 1796709650.2778046
 },
-"pending": [],
+"pending": [
+{
+"id": "9db3503dc957",
+"url": "https://www.ynetnews.com/article/rj6pvzhemg",
+"title": "Israeli Navy prepares for the next war: Submarines, missile ships and C-Dome air defense",
+"summary": "From integrating C-Dome air defense systems into missile ships to preparing for new German-built submarines and adopting AI, some 1,800 specialists are modernizing Israel’s naval fleet while confronting wartime wear, arms supply restrictions and manpower shortages",
+"ts": 1796708785,
+"date_verified": true,
+"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/08/06/ry11YMQ0W8Me/ry11YMQ0W8Me_0_9_1280_721_0_large.jpg",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796709650.2777987,
+"rank": 0,
+"priority": "normal",
+"limited_access": false
+}
+],
 "ready": [],
 "posted_titles": [
 "Iranian Foreign Ministry: 'Unprecedented' level of coordination among national institutions",
@@ -2838,7 +2850,7 @@
 ],
 "usage": {
 "day": "2026-12-07",
-"gemini-3.5-flash-lite": 71,
+"gemini-3.5-flash-lite": 72,
 "gemini-3.6-flash": 9,
 "gemini-3.1-flash-lite": 38,
 "gemini-3.5-flash": 1
