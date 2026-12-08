@@ -1,17 +1,5 @@
 {
 "seen": {
-"9cd608d249ba": 1796433334.5069544,
-"40d9e45999b2": 1796433334.5073779,
-"30fccaeca123": 1796433334.5073946,
-"16e758b502a7": 1796433334.5074208,
-"481745c4cce5": 1796433342.0173047,
-"a2f5f24c202d": 1796433342.017306,
-"17037c7d0bad": 1796433342.0173066,
-"9acff62df8b9": 1796433342.0173068,
-"810ab729406f": 1796433342.0173073,
-"83f0a9e5d8d6": 1796433342.017308,
-"75631312c6fc": 1796433342.0173085,
-"3c99f04fe506": 1796433342.017309,
 "07b331cc8180": 1796434246.9265997,
 "c190ecec3e43": 1796434252.5695543,
 "61c8543cf7f5": 1796434252.5695555,
@@ -2717,28 +2705,12 @@
 "26679a7ec4c1": 1796691654.1300454,
 "fd3f656ac277": 1796691668.3515487,
 "0ef4f404cf02": 1796691668.3515506,
-"1d5c0251a919": 1796691668.3515513
+"1d5c0251a919": 1796691668.3515513,
+"28bdeea50f3c": 1796692561.8616867
 },
-"pending": [
-{
-"id": "c8665f949b2c",
-"url": "https://www.military.com/americans-observe-the-85th-anniversary-of-pearl-harbor-attack-that-thrust-the-us-into-wwii",
-"title": "Americans Observe the 85th Anniversary of Pearl Harbor Attack That Thrust the US Into WWII",
-"summary": "HONOLULU (AP) — Military veterans and other Americans on Monday marked the 85th anniversary of Japan's surprise attack on U.S. forces at Pearl Harbor and called for preserving the stories of those who fought for their country for future generations.",
-"ts": 1796678161,
-"date_verified": true,
-"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/ap26338756918051.jpg",
-"source": "Military.com",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796679049.6691108,
-"rank": 8,
-"priority": "normal"
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"Arab, Iranian leaders weigh post-Netanyahu Middle East at Doha Forum",
 "Eisenkot coalition talks: ultra-Orthodox party seeks sweeping veto over religion and state",
 "Netanyahu, Israel's longest-serving PM, looks at back seat",
 "Ex-general Eisenkot forms Israeli government. What comes next?",
@@ -2797,13 +2769,14 @@
 "From tax cuts to AI: Schumer outlines Democrats’ priorities for next Congress",
 "Bahrain and Greece launch UN group to defend maritime freedom amid Hormuz and Red Sea threats",
 "US 'nuke sniffer' plane lands in UK days after deadly explosion at Russian nuclear facility",
-"Jerry Nadler, longtime Israel ally in Congress, accuses Israel of genocide"
+"Jerry Nadler, longtime Israel ally in Congress, accuses Israel of genocide",
+"Americans Observe the 85th Anniversary of Pearl Harbor Attack That Thrust the US Into WWII"
 ],
 "usage": {
 "day": "2026-12-07",
 "gemini-3.5-flash-lite": 55,
 "gemini-3.6-flash": 9,
-"gemini-3.1-flash-lite": 29,
+"gemini-3.1-flash-lite": 31,
 "gemini-3.5-flash": 1
 },
 "exhausted": {
@@ -2832,17 +2805,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "85b32fdc113c",
-"source": "Jerusalem Post",
-"fa_title": "بررسی تحولات خاورمیانه در مجمع دوحه",
-"paras": [
-"رهبران عرب و ایرانی در مجمع دوحه درباره آینده غزه و خاورمیانه در صورت پایان احتمالی نخست‌وزیری بنیامین نتانیاهو گفتگو کردند.",
-"عباس عراقچی، وزیر خارجه ایران، اعلام کرد که برای تهران فرقی نمی‌کند چه کسی در اسرائیل قدرت را در دست داشته باشد.",
-"مقامات شرکت‌کننده در این نشست همچنین بر لزوم تغییر سیاست‌های اسرائیل و بهبود وضعیت انسانی در غزه تأکید کردند."
-],
-"fingerprint": "7c6c798f429fd70c4b972c3e8694fc21c0eb5b7fbfae4c9d172d392dcc923e0b"
-},
 {
 "id": "d877e7138005",
 "source": "ynet",
@@ -3456,6 +3418,17 @@
 "این نماینده نیویورک که دهه‌ها به عنوان یک صهیونیست شناخته می‌شد، در حالی این مواضع را مطرح کرده که پیش‌تر در آوریل ۲۰۲۴ به بسته کمک‌های ۲۶ میلیارد دلاری به اسرائیل رأی مثبت داده بود. نادلر در این مصاحبه تصریح کرد که حمایت او از موجودیت اسرائیل به معنای تأیید بی‌قید و شرط سیاست‌های دولت بنیامین نتانیاهو نیست."
 ],
 "fingerprint": "2cffb87120ef537fcd0e8df39299b99a44c94eaae61ceb3f294b14d10d2623bf"
+},
+{
+"id": "c8665f949b2c",
+"source": "Military.com",
+"fa_title": "هشتاد و پنجمین سالگرد حمله به پرل هاربر و ورود آمریکا به جنگ جهانی دوم",
+"paras": [
+"مراسم هشتاد و پنجمین سالگرد حمله غافلگیرانه ژاپن به پایگاه دریایی پرل هاربر در هاوایی برگزار شد. در این مراسم که با حضور کهنه‌سربازان و مقامات آمریکایی همراه بود، بر اهمیت حفظ یاد و خاطره جان‌باختگان این واقعه تاریخی برای نسل‌های آینده تأکید شد. داگ برگم، وزیر کشور آمریکا، با اشاره به فداکاری نیروهای نظامی در این حمله، آن را نقطه عطفی دانست که ایالات متحده را به طور رسمی وارد جنگ جهانی دوم کرد.",
+"در هفتم دسامبر ۱۹۴۱، بمب‌افکن‌های شیرجه‌رو ژاپنی به پایگاه دریایی پرل هاربر و پایگاه هوایی مجاور آن، هیکام فیلد، حمله کردند. این عملیات نظامی منجر به کشته شدن بیش از ۲۴۰۰ نظامی آمریکایی، غرق شدن پنج ناو جنگی و نابودی بیش از ۱۸۰ هواپیما شد. فردای این حمله، کنگره آمریکا به ژاپن اعلان جنگ داد و فرانکلین روزولت، رئیس‌جمهور وقت، این روز را «روزی که در بدنامی باقی خواهد ماند» توصیف کرد.",
+"امسال در حالی مراسم یادبود برگزار شد که تنها حدود ۱۰ نفر از بازماندگان این حمله در قید حیات هستند و همگی بیش از ۱۰۰ سال سن دارند. علاوه بر مراسم اصلی در هاوایی، برنامه‌های مشابهی در واشینگتن و نیواورلئان برگزار شد که در آن اسامی تمامی ۲۴۰۳ قربانی این حمله قرائت گردید. همچنین تلاش‌های آژانس حسابداری اسرا و مفقودین دفاعی آمریکا برای شناسایی بقایای ۸۶ تن از ملوانان و تفنگداران دریایی ناو یو‌اس‌اس آریزونا همچنان ادامه دارد."
+],
+"fingerprint": "1fea248fec473e6de1386c4c83920276d5bdb8f1c4a95f93a92bebac8df9fca5"
 }
 ],
 "uncertain": [
@@ -3787,7 +3760,8 @@
 ],
 "sent_times": [
 1796691679.5276418,
-1796691681.8801136
+1796691681.8801136,
+1796692574.0407531
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
