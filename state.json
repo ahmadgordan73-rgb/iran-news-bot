@@ -1,11 +1,5 @@
 {
 "seen": {
-"12b449161b78": 1796559332.5387943,
-"dad9050f1b84": 1796559336.003456,
-"8efa36d89b53": 1796559336.0034573,
-"8178e64af13d": 1796559336.003458,
-"7b4c6e8a6bdf": 1796559336.0034583,
-"18e809ae710d": 1796559336.0034585,
 "160892d4d3cd": 1796560240.7546003,
 "4c79f53cd620": 1796560240.7546823,
 "c15a82bed319": 1796560240.7548306,
@@ -3285,7 +3279,15 @@
 "04f2615068fd": 1796817671.961746,
 "623637353011": 1796817671.9617467,
 "f35f51bc509d": 1796817671.9617472,
-"694cf1351520": 1796817671.9617474
+"694cf1351520": 1796817671.9617474,
+"1f8beb95d9c7": 1796818558.104532,
+"18949a468788": 1796818558.104533,
+"b1dabe9907ab": 1796818558.1045334,
+"daa636957ed9": 1796818558.104534,
+"a9263d5b63b4": 1796818558.1045349,
+"3d4156ee1e8d": 1796818558.104535,
+"f531284f7232": 1796818558.104536,
+"ee0e9112cd6d": 1796818558.1045363
 },
 "pending": [
 {
@@ -4057,6 +4059,36 @@
 "added": 1796817671.961741,
 "rank": 3,
 "priority": "normal"
+},
+{
+"id": "a9263d5b63b4",
+"url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss",
+"title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
+"summary": "This is a breaking news story.",
+"ts": 1796816996,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796818558.104525,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "3d4156ee1e8d",
+"url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister",
+"title": "Iran ‘highly likely’ behind cyber-attack on UK company, says security minister",
+"summary": "Dan Jarvis says state actors probably carried out global campaign in July that reportedly hit British power plant UK politics live – latest updates Iran was probably behind a cyber-attack that hit a UK company in July as part of an international hacking campaign against “industrial devices”, the British government has confirmed. Dan Jarvis, the UK security minister, said it was “highly likely” that the Iranian state carried out attacks against the equipment and that a British business was affected. Continue reading...",
+"ts": 1796816711.0,
+"date_verified": true,
+"img": "",
+"source": "The Guardian",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796818558.10453,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4206,7 +4238,7 @@
 "day": "2026-12-09",
 "gemini-3.1-flash-lite": 16,
 "gemini-3.6-flash": 4,
-"gemini-3.5-flash-lite": 2
+"gemini-3.5-flash-lite": 3
 },
 "exhausted": {},
 "models": {
@@ -4225,7 +4257,7 @@
 },
 "last_alert": 1796812311.0448,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
