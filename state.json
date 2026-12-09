@@ -1,9 +1,5 @@
 {
 "seen": {
-"5d0ce8e83ad2": 1796548534.883956,
-"d0378468bced": 1796548539.8502216,
-"b55337b4e6b2": 1796548539.8502228,
-"9f233c0b5c88": 1796548539.850224,
 "83f17f68d038": 1796549458.4521797,
 "17baa9f45b67": 1796549458.4521806,
 "c63924575a76": 1796549458.452181,
@@ -3204,7 +3200,21 @@
 "da6890f6dc63": 1796806864.061378,
 "4f5527d0f4d5": 1796806864.0613782,
 "e963458094c1": 1796806864.061379,
-"5ad7abeb7fd1": 1796806864.0613797
+"5ad7abeb7fd1": 1796806864.0613797,
+"907fc7e7cd52": 1796807738.154148,
+"d4c5cb5ff90f": 1796807738.1541488,
+"9ec7b03fc28c": 1796807738.1541498,
+"0a27f48ca617": 1796807738.1541505,
+"eaaaf5936a65": 1796807738.1541507,
+"9eef86c84204": 1796807738.154151,
+"df1fd90e5809": 1796807738.1541514,
+"6e3b05c5d0f6": 1796807738.154152,
+"1b9bdbd4677e": 1796807738.1541529,
+"2ee19b140eba": 1796807738.1541538,
+"543dc0fc78c8": 1796807738.154154,
+"60cdb12dec97": 1796807738.1541545,
+"bcf0e8ee37ee": 1796807738.154155,
+"d5261d4fca28": 1796807738.154155
 },
 "pending": [
 {
@@ -3231,6 +3241,36 @@
 "این تحولات نشان‌دهنده شکاف عمیق میان حامیان حزب‌الله و نهادهای قضایی لبنان است. دولت لبنان بر پیگیری قاطعانه این پرونده تأکید دارد، در حالی که معترضان با مسدود کردن مسیرها و برگزاری تجمعات، خواستار توقف روند قضایی علیه این گروه شده‌اند."
 ]
 }
+},
+{
+"id": "eaaaf5936a65",
+"url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
+"title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
+"summary": "Ankara sees opportunity in a stronger Baghdad, while Tehran fears losing influence to Washington.",
+"ts": 1796807166,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796807738.1541448,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "5f524a07da8a",
+"url": "https://defence-blog.com/chinese-arms-seller-says-russia-hasnt-paid-for-1600-engine/",
+"title": "Chinese arms seller says Russia hasn’t paid for 1,600 engine",
+"summary": "A Chinese arms export marketer has publicly demanded that Russia “pay up” for 1,600 engines, and posted an export document for engines of the same type that power Russia’s long-range attack drones. “Pay up! Pay up,” the marketer wrote in a post, saying Russia still owed money for “1,600 engines.” The post put the bill […]",
+"ts": 1796806198,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1796806864.061371,
+"rank": 3,
+"priority": "normal"
 },
 {
 "id": "092c8b09868a",
@@ -3273,6 +3313,36 @@
 "priority": "normal"
 },
 {
+"id": "2ee19b140eba",
+"url": "https://www.navalnews.com/naval-news/2026/12/edge-ai-keeps-usv-operators-informed-under-degraded-satcom/",
+"title": "Edge AI Keeps USV Operators Informed Under Degraded SATCOM",
+"summary": "Satellite bandwidth is the weak point of remote USV operations. Processing imagery onboard, at full resolution, keeps the operator’s surface picture intact when the video feed is not. Sponsored by A remotely operated USV is only as useful as the picture its operator receives. That picture usually travels over satellite, where bandwidth is scarce and interference is common. To fit the channel, video is compressed to lower resolution and bitrate. The small, fast craft that matter most shrink to a few pixels or vanish into compression artefacts. When the link degrades further, the feed becomes unusable. The vessel can still see. The operator can no longer see what it sees. Analysing the image where it is captured This is where onboard intelligence becomes critical. SEA.AI’s edge AI systems, Sentry and Watchkeeper, process data from EO and, depending on configuration, IR sensors directly on the vessel, in real time and at full sensor resolution, before any compression takes place. They detect, classify, and track objects at the surface and fuse camera detections with AIS and radar into a single target list with live positions. “Years of training with real-world maritime data are what give our detection system its strength,” says Miguel Pedro, Portugal Country Manager at SEA.AI. “Radar and AIS remain important, but they do not provide the complete picture on their own. Machine Vision adds another layer, helping vessels detect objects that other sensors, and sometimes even the human eye, can miss.” SEA.AI picture That is what makes the system resilient. However limited the satellite bandwidth or degraded the transmitted video, the onboard processing never works on a compressed image. Through the system’s API, integrated into the USV’s control architecture, operators keep receiving the critical information: what was detected, what it is, and where it is. They maintain situational awareness and can respond to potential hazards without depending on a high-quality video feed. What changes for the operator In practice, USV operations no longer hinge on securing enough bandwidth for a high-quality video feed. That matters most where links are thin or unreliable: long transits, remote areas, or environments with heavy interference. The surface picture holds, and so does the operator’s ability to act on it. SEA.AI picture There is a second benefit. With SEA.AI building the surface picture for collision avoidance assistance, the vessel’s ISR cameras remain free for the mission they were fitted for. The AI does not replace the operator’s judgement. It makes sure that judgement still has reliable information when conditions are at their worst. Proven at REPMUS 2026 SEA.AI tested this approach during REPMUS 2026, the NATO maritime exercise in Portugal, with 12 systems deployed across shore, ship and unmanned platforms. Installations ranged from Polícia Marítima in Sesimbra to the frigate NRP Bartolomeu Dias, and USVs from several partners and manufacturers, including Syos, Maritime Robotics, Polar Mist, Seadrone, and Vantaris. On the USVs, the comparison was clear. Side by side, the full-resolution onboard view and the compressed downlink showed the same scene at the same moment. The downlink degraded. The detections did not. Bandwidth will stay scarce Uncrewed fleets are growing faster than the bandwidth that links them to shore. Systems that analyse imagery at the edge and send target data, not just pixels, let operators stay in control when the link is at its weakest. About SEA.AI SEA.AI, headquartered in Linz, Austria, develops maritime computer vision edge cameras that run AI object detection and tracking directly on board or at coastal sites, cutting bandwidth use and eliminating cloud latency. By processing optical and thermal imagery locally, its systems, including Sentry and Watchkeeper, spot hazards and vessels in real time for recreational, commercial and defence users. Learn more at defence.sea.ai. The post Edge AI Keeps USV Operators Informed Under Degraded SATCOM appeared first on Naval News .",
+"ts": 1796806929,
+"date_verified": true,
+"img": "https://www.navalnews.com/wp-content/uploads/2026/12/SEA.AI-logo.jpg",
+"source": "Naval News",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796807738.1541462,
+"rank": 4,
+"priority": "normal"
+},
+{
+"id": "da6890f6dc63",
+"url": "https://www.defenseone.com/threats/2026/12/top-space-force-officer-invokes-chinese-space-weapon-test-budget-plea-congress/417651/",
+"title": "Top Space Force officer invokes Chinese space weapon test in budget plea to Congress",
+"summary": "The general is seeking $71.1 billion for the service, as lawmakers moved to avoid a shutdown.",
+"ts": 1796806139,
+"date_verified": true,
+"img": "https://cdn.defenseone.com/media/img/cd/2026/12/09/10116791/large.jpg",
+"source": "Defense One",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796806864.061372,
+"rank": 4,
+"priority": "normal"
+},
+{
 "id": "63b029aa5910",
 "url": "https://www.newarab.com/news/100-million-voices-online-campaign-seeks-aid-gaza",
 "title": "'100 Million Voices': Online campaign seeks aid for Gaza",
@@ -3303,51 +3373,45 @@
 "priority": "normal"
 },
 {
-"id": "a051821cf78b",
-"url": "https://www.euronews.com/2026/12/09/uk-police-charge-iranian-british-man-with-spying-on-foreign-office-staff-for-iran",
-"title": "UK police charge Iranian-British man with spying on Foreign Office staff for Iran",
-"summary": "Foreign minister Ed Miliband responded by summoning the Iranian ambassador, saying he was \"appalled by the allegations.\"",
-"ts": 1796805788,
+"id": "fbb683455ae6",
+"url": "https://www.euronews.com/2026/12/09/microsoft-calls-for-ai-limits-eu-tightens-cloud-rules-what-changes",
+"title": "Microsoft calls for AI limits, EU tightens cloud rules: What changes?",
+"summary": "Fears are growing that AI could develop out of human control. Microsoft wants governments to set legal limits on how far AI models can advance, while Brussels tightens the rules for Microsoft and Amazon’s cloud services.",
+"ts": 1796806488,
 "date_verified": true,
 "img": "",
 "source": "Euronews",
 "country": "فرانسه",
 "lang": "انگلیسی",
-"added": 1796805940.6063404,
-"rank": 0,
-"priority": "normal",
-"update_of": "ff2a4fa8abe0",
-"previous_post": {
-"id": "ff2a4fa8abe0",
-"fa_title": "احضار سفیر ایران در لندن توسط وزارت خارجه بریتانیا",
-"paras": [
-"دولت بریتانیا در پی اتهام جاسوسی علیه یک فرد به نفع ایران، سفیر جمهوری اسلامی در لندن را احضار کرد.",
-"این اقدام دیپلماتیک پس از مطرح شدن اتهام جاسوسی از کارکنان دفتر امور خارجه بریتانیا صورت گرفته و نشان‌دهنده افزایش تنش‌ها میان دو کشور است."
-]
+"added": 1796806864.061374,
+"rank": 5,
+"priority": "normal"
 }
-},
+],
+"ready": [
 {
-"id": "ad349a05d28b",
-"url": "https://www.euronews.com/video/2026/12/09/video-shows-damage-to-riyadhs-landmark-kingdom-tower-after-houthi-strike",
-"title": "Video shows damage to Riyadh’s landmark Kingdom Tower after Houthi strike",
-"summary": "Images show damage to one of Saudi Arabia's tallest skyscrapers after Yemen's Houthi rebels struck Riyadh for the third time in less than a week. Saudi authorities say 13 people were injured, including six foreign nationals, as regional tensions continue to escalate.",
-"ts": 1796805017,
+"id": "6e3b05c5d0f6",
+"url": "https://defence-blog.com/houthi-missile-hits-riyadhs-kingdom-tower/",
+"title": "Houthi missile hits Riyadh’s Kingdom Tower",
+"summary": "A Houthi missile struck Riyadh’s Kingdom Tower early Wednesday, hours after the Yemeni group told people inside the 302-meter (992-foot) skyscraper to get out. Thirteen people were injured, Saudi Arabia’s Civil Defense said. The projectile hit the tower at 1:27 a.m., according to Civil Defense. The injured were seven Saudi citizens and six foreign residents […]",
+"ts": 1796807105,
 "date_verified": true,
-"img": "",
-"source": "Euronews",
-"country": "فرانسه",
+"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3951.jpg",
+"source": "Defence Blog",
+"country": "اوکراین",
 "lang": "انگلیسی",
-"added": 1796805940.6063466,
-"rank": 1,
-"priority": "normal",
-"update_of": "c83286b075f6",
-"previous_post": {
-"id": "c83286b075f6",
-"fa_title": "۱۳ مجروح در پی اصابت پرتابه به برجی در ریاض",
+"added": 1796807738.1541367,
+"rank": 0,
+"priority": "urgent",
+"limited_access": false,
+"fa_title": "اصابت موشک انصارالله یمن به برج کینگدام در ریاض",
 "paras": [
-"سازمان دفاع مدنی عربستان اعلام کرد که در پی اصابت پرتابه شلیک‌شده توسط انصارالله یمن به برجی در ریاض، ۱۳ نفر مجروح شدند. این حمله منجر به خسارات مادی به ساختمان شده و مقامات در حال بررسی نوع پرتابه استفاده شده هستند."
-]
-}
+"مقام‌های عربستان سعودی اعلام کردند در پی اصابت یک فروند موشک شلیک‌شده توسط انصارالله یمن به برج ۳۰۲ متری کینگدام در ریاض، ۱۳ نفر شامل هفت شهروند سعودی و شش پناهجو و دارنده اقامت از کشورهای دیگر مجروح شدند. این حمله بامداد چهارشنبه و پس از هشدار قبلی یحیی سریع، سخنگوی نظامی انصارالله برای تخلیه برج صورت گرفت.",
+"ائتلاف تحت رهبری عربستان مدعی شد پدافند هوایی آن، دو موشک بالستیک و دو موشک کروز را در آسمان ریاض رهگیری کرده است، اما یک پرتابه به این ساختمان ۹۹ طبقه برخورد کرد و خسارات مادی بر جای گذاشت. انصارالله یمن پیش‌تر این برج را «هدف مشروع» خوانده و مقر شرکت آرامکو در پایتخت را نیز تهدید کرده بود.",
+"در همین حال، شاهزاده ولید بن طلال، مالک شرکت کینگدام هولدینگ، از آغاز سریع عملیات بازسازی خسارات وارده خبر داد. ائتلاف سعودی نیز اعلام کرد یک سکوی پرتاب موشک بالستیک را در استان صعده در شمال یمن منهدم کرده است."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "249889996523",
@@ -3371,7 +3435,72 @@
 "دولت بریتانیا در پی اتهام جاسوسی علیه یک فرد به نفع ایران، سفیر جمهوری اسلامی در لندن را احضار کرد.",
 "این اقدام دیپلماتیک پس از مطرح شدن اتهام جاسوسی از کارکنان دفتر امور خارجه بریتانیا صورت گرفته و نشان‌دهنده افزایش تنش‌ها میان دو کشور است."
 ]
-}
+},
+"limited_access": true,
+"fa_title": "تفهیم اتهام یک تبعه ایرانی-بریتانیایی به اتهام نظارت و تحت نظر گرفتن افراد برای ایران",
+"paras": [
+"دادستان‌های بریتانیا یک مرد ۴۵ ساله به نام سیاوش راستینی‌فرد را که دارای تابعیت دوگانه ایرانی-بریتانیایی است، به انجام اقدامات نظارتی و تحت نظر داشتن افراد به نفع نفع نهادهای اطلاعاتی ایران متهم کردند.",
+"پلیس ضدتروریسم بریتانیا این فرد را در ۲ دسامبر بازداشت کرد و او روز چهارشنبه در دادگاهی در لندن حاضر خواهد شد."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "a051821cf78b",
+"url": "https://www.euronews.com/2026/12/09/uk-police-charge-iranian-british-man-with-spying-on-foreign-office-staff-for-iran",
+"title": "UK police charge Iranian-British man with spying on Foreign Office staff for Iran",
+"summary": "Foreign minister Ed Miliband responded by summoning the Iranian ambassador, saying he was \"appalled by the allegations.\"",
+"ts": 1796805788,
+"date_verified": true,
+"img": "https://images.euronews.com/articles/stories/10/02/64/95/1200x675_cmsv2_b16ddd5b-cdd5-5314-ab3f-f75bd2865cd2-10026495.jpg",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796805940.6063404,
+"rank": 0,
+"priority": "normal",
+"update_of": "ff2a4fa8abe0",
+"previous_post": {
+"id": "ff2a4fa8abe0",
+"fa_title": "احضار سفیر ایران در لندن توسط وزارت خارجه بریتانیا",
+"paras": [
+"دولت بریتانیا در پی اتهام جاسوسی علیه یک فرد به نفع ایران، سفیر جمهوری اسلامی در لندن را احضار کرد.",
+"این اقدام دیپلماتیک پس از مطرح شدن اتهام جاسوسی از کارکنان دفتر امور خارجه بریتانیا صورت گرفته و نشان‌دهنده افزایش تنش‌ها میان دو کشور است."
+]
+},
+"limited_access": false,
+"fa_title": "تفهیم اتهام امنیتی به یک ایرانی-بریتانیایی به اتهام جاسوسی از کارمندان وزارت خارجه بریتانیا",
+"paras": [
+"پلیس بریتانیا اعلام کرد سیاوش راستینی‌فرد، مرد ۴۵ ساله ایرانی-بریتانیایی ساکن بورام‌وود را به اتهام زیر نظر گرفتن کارمندان وزارت امور خارجه بریتانیا بین مه ۲۰۲۵ تا مارس سال جاری به نفع سرویس‌های اطلاعاتی ایران، تحت قانون امنیت ملی سال ۲۰۲۳ متهم کرده است. اد میلیبند، وزیر امور خارجه بریتانیا نیز در واکنش به این پرونده، سفیر ایران در لندن را احضار کرد.",
+"به گفته پلیس، در جریان همین تحقیقات یک زن ۲۸ ساله نیز بازداشت اما بعداً با وثیقه آزاد شده است. این پرونده در ادامه سلسله اتهامات امنیتی بریتانیا علیه ایران صورت می‌گیرد؛ پیش از این نیز در نوامبر گذشته دو مرد به اتهام جاسوسی برای ایران محکوم شده بودند.",
+"مقامات بریتانیایی در ماه ژوئیه سپاه پاسداران انقلاب اسلامی را به عنوان تهدیدی برای امنیت ملی ممنوع کردند و در اکتبر نیز سپاه را به نقش داشتن در حادثه پایگاه هوایی آرای‌اف فیرفورد متهم کردند؛ اتهاماتی که تهران همواره آن‌ها را رد کرده است."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "0a27f48ca617",
+"url": "https://www.ynetnews.com/article/hjah5quexg",
+"title": "Knesset repeals key Netanyahu judicial overhaul law ahead of Eisenkot government swearing-in",
+"summary": "The 65-44 vote overturns a 2025 law designed to increase political influence over judicial appointments; outgoing Justice Minister Yariv Levin denounced the repeal as ‘anti-democratic’ and ‘corrupt,’ while lawmakers defended judicial independence",
+"ts": 1796807397,
+"date_verified": true,
+"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/11/30/ryouBGoy7g/ryouBGoy7g_0_146_2560_1442_0_large.jpg",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796807738.154141,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "لغو قانون اصلاحات قضایی نتانیاهو در کنست اسرائیل",
+"paras": [
+"کنست اسرائیل با رای ۶۵ به ۴۴ در شور دوم و سوم، لغو قانون تغییر ترکیب کمیته انتصاب قضات را که بخش اصلی اصلاحات قضایی دولت بنیامین نتانیاهو بود، به تصویب نهایی رساند. این اقدام در آستانه مراسم تحلیف دولت جدید به رهبری گادی آیزنکوت انجام شد.",
+"گیلاد کاریو، رئیس کمیته ویژه بررسی این طرح، اعلام کرد این اقدام برای حفاظت از استقلال دستگاه قضایی صورت گرفته است. در مقابل، یاریو لevin، وزیر دادگستری پیشین و طراح این اصلاحات، لغو آن را اقدامی غیردموکراتیک و فاسد دانست که سیستم قبلی را بازمی‌گرداند.",
+"قانون لغو شده که در سال ۲۰۲۵ به تصویب رسیده بود، با حذف نمایندگان کانون وکلای اسرائیل و افزایش سهم نمایندگان سیاسی، وزن ائتلاف حاکم را در کمیته ۹ نفره انتصاب قضات افزایش داده بود."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "95f5e1662d80",
@@ -3380,13 +3509,46 @@
 "summary": "How Iranians view the prospect of a new Israeli prime minister Submitted by MEE correspondent on Wed, 12/09/2026 - 08:40 Iranians have welcomed the prospect of Benjamin Netanyahu leaving office, but remain divided over whether Gadi Eisenkot would take a different approach towards Tehran A banner depicting US President Donald Trump, Israeli Prime Minister Benjamin Netanyahu, Israel's National Security Minister Itamar Ben-Gvir, US Secretary of Defense Pete Hegseth and Israeli Defence Minister Israel Katz, on a street in Tehran, Iran, on 20 November 2026 (West Asia News Agency via Reuters) Off Iranians have reacted with a mixture of hope and apprehension to the prospect of Benjamin Netanyahu leaving office, with some welcoming the departure of the Israeli prime minister responsible for several ruinous wars, while others warning his potential successor could take an equally hard line towards Tehran and its allies. Gadi Eisenkot, a former Israeli military chief who leads the Yashar party, announced late on Sunday that he had formed an \"emergency government\" which he would put to a vote in the Knesset this week. The announcement came after Israel's inconclusive October election, in which neither Netanyahu's bloc nor the opposition secured a majority. So far, Eisenkot's Yashar party has signed coalition agreements with Avigdor Lieberman’s right-wing Yisrael Beiteinu, Yair Golan’s left-wing Democrats, former Prime Minister Yair Lapid’s Yesh Atid and all six members of former Prime Minister Naftali Bennett’s party. However, with his coalition only having 47 seats in the 120-member Knesset, well short of the 61 needed for a majority, he may need the support or abstentions from Arab-led parties, which hold 19 seats. Iranian Foreign Minister Abbas Araghchi has sought to play down the significance of Netanyahu's possible departure, telling Al Jazeera at the Doha Forum that Tehran \"did not care who's running Israel.\" In a subsequent interview with the US commentator Tucker Carlson, Araghchi accused Netanyahu of depending on continued conflict for his political survival. \"Everyone knows that his political survival depends on war,\" he said. Several Iranians told Middle East Eye that while they welcomed Netanyahu's possible departure they were concerned after the Yashar party said Eisenkot would support a joint US-Israeli military operation against Iran. \"If Bibi is gone, based on the information I have, we will get closer to a deal,\" a reformist politician told MEE, using the nickname for Netanyahu, \"However, we have prepared ourselves for another round of war. Things will be much different this time as we have updated our target banks. In fact, if no deal including blockade persists, triggering a war would be in our favour, and we would probably try to break the blockade.\" The US and Israel launched their war on Iran on 28 February, striking targets across the country and killing key Iranian officials, including the former supreme leader Ali Khamanei and former security chief Ali Larijani. Who is Gadi Eisenkot, the former army chief challenging Netanyahu? Read More » Following strikes on its military installations, nuclear facilities and civilian infrastructure, Iran retaliated by striking Gulf countries hosting US military bases. It has also restricted access through the Strait of Hormuz, a vital energy chokehold through which 20 percent of the world’s oil passes. A reformist analyst, who requested anonymity so he could speak freely, said Netanyahu's departure would be welcome, but cautioned that Eisenkot's leadership would not necessarily benefit Iran in every scenario. \"Getting rid of Netanyahu would be a source of satisfaction in every respect. However, the rise to power of a coalition led by Gadi Eisenkot would benefit Iran only if negotiations aimed at reaching a strong and comprehensive agreement were on the agenda,\" the analyst said. He warned that a renewed military confrontation could make Eisenkot an even more formidable adversary for Tehran. \"If the current situation leads to war, Eisenkot would be far more successful than Netanyahu in building regional and international consensus against Iran - and would therefore pose a much greater threat to Tehran,\" he argued. During his time as chief of staff between 2015 and 2019, Eisenkot oversaw an Israeli campaign of strikes against Iranian positions in Syria. And while he criticised aspects of Israel's conduct of the war in Gaza, in February 2025, he maintained that Israel would have to continue fighting Hamas for the coming years. An international relations professor at a university in Tehran offered a somewhat different assessment, suggesting that Eisenkot's security priorities could be more pragmatic than Netanyahu's. \"If Gadi Eisenkot comes to power, his approach is unlikely to involve pursuing regime change through military means, and his security priorities are likely to be more pragmatic than Netanyahu’s. In any case, everything hinges on the outcome of today'",
 "ts": 1796806209,
 "date_verified": true,
-"img": "",
+"img": "https://www.middleeasteye.net/sites/default/files/images-story/iran-tehran-billboard-us-israeli-politicians-20-nov-2026-reuters.jpg",
 "source": "Middle East Eye",
 "country": "بریتانیا",
 "lang": "انگلیسی",
 "added": 1796806864.0613682,
 "rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "واکنش‌های متفاوت در ایران به احتمال کناره‌گیری نتانیاهو و روی کار آمدن آیزنکوت",
+"paras": [
+"گزارش‌ها نشان می‌دهد که افکار عمومی و تحلیگران در ایران با ترکیبی از امید و نگرانی به احتمال کنار رفتن بنیامین نتانیاهو از قدرت می‌نگرند؛ جایی که گادی آیزنکوت، رئیس سابق ستاد کل ارتش اسرائیل و رهبر حزب یاشار، از تشکیل دولت اضطراری خبر داده است. عباس عراقچی، وزیر امور خارجه ایران در این باره اعلام کرد برای تهران اهمیتی ندارد چه کسی اسرائیل را اداره می‌کند.",
+"تحلیلگران اصلاح‌طلب در ایران معتقدند که با رفتن نتانیاهو شانس دست‌یابی به یک توافق دیپلماتیک افزایش می‌یابد، اما در صورت بروز درگیری نظامی، آیزنکوت به دلیل توانایی در ایجاد اجماع بین‌المللی می‌تواند تهدیدی جدی‌تر برای تهران باشد. در همین حال، نیروهای نظامی ایران خود را برای سناریوهای مختلف دفاعی آماده کرده‌اند.",
+"محافظه‌کاران در ایران نیز خوش‌بینی کمتری نسبت به تغییر رهبری در اسرائیل دارند و تاکید می‌کنند سیاست‌های کلی تل‌آویو علیه ایران و محور مقاومت با تغییر نخست‌وزیر دچار تغییر بنیادی نخواهد شد."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "d4c5cb5ff90f",
+"url": "https://www.euronews.com/2026/12/09/norway-tracks-russian-convoy-in-baltic-that-turned-back-after-ukrainian-strike",
+"title": "Norway tracks Russian convoy in Baltic that turned back after Ukrainian strike",
+"summary": "Two of the freighters are under EU, Norwegian and US sanctions and have previously been used to ship cargo from North Korea to Russia.",
+"ts": 1796807493,
+"date_verified": true,
+"img": "https://images.euronews.com/articles/stories/10/02/63/08/1200x675_cmsv2_629b97cf-85e8-57a6-ae56-b1812d816c06-10026308.jpg",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796807738.1541433,
+"rank": 2,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "ردگیری کاروان ناوهای روسی در دریای بالتیک توسط نیروهای نروژ",
+"paras": [
+"نیروهای مسلح نروژ اعلام کردند که در حال رصد دقیق یک کاروان نظامی روسیه شامل ناو محافظ «آدمیرال گولوفکو» و سه باربری «لدی آر»، «لدی دی» و «مایا-۱» هستند. این کاروان که قصد حمل تجهیزات نظامی به لیبی را داشت، پس از حمله نیروهای اوکراینی به شناورهای روسی در سواحل لیبی، مسیر خود را تغییر داد و به سمت بالتیک بازگشت.",
+"کشتی‌های باربری حاضر در این کاروان تحت تحریم‌های اتحادیه اروپا، نروژ و آمریکا قرار دارند و پیش از این برای حمل محموله‌های نظامی و فرستادن کانتینر از کره شمالی به روسیه استفاده می‌شدند. ناوهای کشورهای عضو ناتو نیز حرکت این کاروان را در طول مسیر در تنگه دوور زیر نظر داشتند.",
+"به گفته ناظران، این کشتی‌های باربری سیستم‌های شناسایی خودکار (AIS) خود را برای پنهان کردن موقعیت مکانی خاموش کرده‌اند. تحرکات این شناورها در تنگه اسکاگراک میان نروژ و دانمارک تحت مراقبت پیوسته نروژ و متحدان ناتو قرار دارد."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "fb315674ae05",
@@ -3395,61 +3557,23 @@
 "summary": "Reported Saudi airstrikes damaged a hospital in the Houthi-controlled capital, Sanaa, and wounded 31 workers at a gas facility in the Red Sea port of Ras Isa on 8 and 9 December 2026.",
 "ts": 1796806585,
 "date_verified": true,
-"img": "",
+"img": "https://images.euronews.com/articles/stories/10/02/64/98/1200x675_cmsv2_2f770e1c-4168-59e0-a207-2cabf08c6bff-10026498.jpg",
 "source": "Euronews",
 "country": "فرانسه",
 "lang": "انگلیسی",
 "added": 1796806864.0613704,
 "rank": 2,
-"priority": "normal"
-},
-{
-"id": "5f524a07da8a",
-"url": "https://defence-blog.com/chinese-arms-seller-says-russia-hasnt-paid-for-1600-engine/",
-"title": "Chinese arms seller says Russia hasn’t paid for 1,600 engine",
-"summary": "A Chinese arms export marketer has publicly demanded that Russia “pay up” for 1,600 engines, and posted an export document for engines of the same type that power Russia’s long-range attack drones. “Pay up! Pay up,” the marketer wrote in a post, saying Russia still owed money for “1,600 engines.” The post put the bill […]",
-"ts": 1796806198,
-"date_verified": true,
-"img": "",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1796806864.061371,
-"rank": 3,
-"priority": "normal"
-},
-{
-"id": "da6890f6dc63",
-"url": "https://www.defenseone.com/threats/2026/12/top-space-force-officer-invokes-chinese-space-weapon-test-budget-plea-congress/417651/",
-"title": "Top Space Force officer invokes Chinese space weapon test in budget plea to Congress",
-"summary": "The general is seeking $71.1 billion for the service, as lawmakers moved to avoid a shutdown.",
-"ts": 1796806139,
-"date_verified": true,
-"img": "https://cdn.defenseone.com/media/img/cd/2026/12/09/10116791/large.jpg",
-"source": "Defense One",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796806864.061372,
-"rank": 4,
-"priority": "normal"
-},
-{
-"id": "fbb683455ae6",
-"url": "https://www.euronews.com/2026/12/09/microsoft-calls-for-ai-limits-eu-tightens-cloud-rules-what-changes",
-"title": "Microsoft calls for AI limits, EU tightens cloud rules: What changes?",
-"summary": "Fears are growing that AI could develop out of human control. Microsoft wants governments to set legal limits on how far AI models can advance, while Brussels tightens the rules for Microsoft and Amazon’s cloud services.",
-"ts": 1796806488,
-"date_verified": true,
-"img": "",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796806864.061374,
-"rank": 5,
-"priority": "normal"
-}
+"priority": "normal",
+"limited_access": false,
+"fa_title": "آسیب به بیمارستانی در صنعا و زخمی شدن ۳۱ کارگر در حملات هوایی",
+"paras": [
+"شبکه المسیره گزارش داد در پی حملات هوایی به بیمارستان الخمسین در جنوب صنعا، حدود ۳۰ خودروی متعلق به بیماران و کادر پزشکی منهدم شده و این مرکز درمانی مجبور به تخلیه بیماران و تعلیق خدمات خود شد. وزارت بهداشت انصارالله تلفات جانی در این بیمارستان گزارش نکرده است.",
+"در حادثه‌ای دیگر در حدیده، ۳۱ کارگر یک تاسیسات گاز در بندر رأس عیسی که در حملات هوایی منتسب به عربستان زخمی شده بودند، به بیمارستان منتقل شدند. در مقابل، عربستان سعودی نیز اعلام کرد که چهار کارگر در اثر حمله انصارالله به یک جایگاه پمپ گاز در شهر خمیس مشیط مجروح شده‌اند.",
+"تشدید درگیری‌ها میان انصارالله یمن و ائتلاف تحت رهبری عربستان از زمان پایان آتش‌بس چهار ساله در ژوئیه ۲۰۲۶ افزایش یافته است. این حملات همچنین موجب اختلال در پروازهای فرودگاه ریاض و لغو برخی رویدادهای مهم در عربستان شده است."
 ],
-"ready": [
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "005987bb8d49",
 "url": "https://www.arabnews.com/middle-east/arab-league-mobilizes-at-un-to-address-fallout-of-houthi-attacks-on-saudi-arabia-3015752",
@@ -3580,8 +3704,8 @@
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 5,
-"gemini-3.6-flash": 1
+"gemini-3.1-flash-lite": 6,
+"gemini-3.6-flash": 2
 },
 "exhausted": {},
 "models": {
