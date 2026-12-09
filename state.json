@@ -1,31 +1,5 @@
 {
 "seen": {
-"81d992361cba": 1796515275.9876122,
-"4c7b4a9c65c8": 1796515275.987613,
-"85d68b11d3b9": 1796515275.9876134,
-"bc8e9197612b": 1796515275.9876142,
-"e4fb39f37c06": 1796515275.9876146,
-"4699b2694958": 1796515275.9876149,
-"d247cc1331c2": 1796515275.9876156,
-"85fce92ddad9": 1796516133.1437628,
-"3990db2ff131": 1796516133.1437893,
-"b4c391187d37": 1796516133.1437948,
-"4b9d57193636": 1796516133.1437984,
-"3ee568e118c7": 1796516133.1438005,
-"8b0e533c77d0": 1796516140.7591033,
-"37410cb67615": 1796516140.7591045,
-"facb8db31464": 1796516140.7591057,
-"bdca77e6277a": 1796516140.7591066,
-"d8f2254d9563": 1796516140.759107,
-"53d8b223cda0": 1796516140.7591074,
-"9ba714488889": 1796516140.759108,
-"faaa7cd45dd6": 1796516140.7591088,
-"1c8c91b1ba43": 1796516140.759109,
-"1d828b5b6bd0": 1796516140.7591093,
-"c88d3793990b": 1796516140.7591102,
-"64df9999bb08": 1796516140.7591105,
-"0c69762a2974": 1796516140.759111,
-"9db1f585c456": 1796516140.7591116,
 "e519cd2b01e1": 1796517045.6440969,
 "2829b2c2b0d8": 1796517045.6440983,
 "56de19094dd6": 1796517045.6440988,
@@ -3132,7 +3106,15 @@
 "3e1a72e0267e": 1796774454.9648757,
 "0f7b7da7da30": 1796774454.964876,
 "e13bf3308a79": 1796774454.9648767,
-"60a44cb9587c": 1796774454.9648774
+"60a44cb9587c": 1796774454.9648774,
+"b803e4c6c06b": 1796775340.9806652,
+"dc581d741684": 1796775340.980666,
+"b70937ff5196": 1796775340.9806664,
+"5886e0b7bce1": 1796775340.9806669,
+"14d3f983c938": 1796775340.980667,
+"3c720250fce4": 1796775340.9806674,
+"37cb5ade3651": 1796775340.9806676,
+"e1cff274602d": 1796775340.9806683
 },
 "pending": [
 {
@@ -3488,6 +3470,61 @@
 "added": 1796774454.9648714,
 "rank": 3,
 "priority": "normal"
+},
+{
+"id": "e1cff274602d",
+"url": "https://www.arabnews.com/saudi-arabia/tower-sustains-material-damage-as-coalition-stops-two-ballistic-missiles-in-riyadh-3015733",
+"title": "Tower sustains material damage as Coalition stops two ballistic missiles in Riyadh",
+"summary": "RIYADH: A tower in the Saudi capital sustained material damage early on Wednesday after two ballistic missiles were shot down in Riyadh, the Coalition to Restore Legitimacy in Yemen said. Maj. Gen. Turki Al-Maliki, the coalition’s spokesperson, said that authorities were assessing the damage. Shortly before that statement the Saudi Civil Defense issued an early warning alert before giving the all clear moments later. Al-Maliki said the missiles were launched by Yemen’s Houthi rebels. Earlier in",
+"ts": 1796774332.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796775340.9806554,
+"rank": 0,
+"priority": "urgent",
+"update_of": "0254be93bb96",
+"previous_post": {
+"id": "0254be93bb96",
+"fa_title": "اصابت پرتابه به برج کینگدام در ریاض",
+"paras": [
+"خبرنگاران در ریاض از اصابت یک پرتابه به برج کینگدام در مرکز پایتخت عربستان خبر دادند. این حادثه که با برخاستن ستون‌های دود از منطقه العلیا همراه بود، پس از هشدارهای قبلی انصارالله یمن مبنی بر هدف قرار دادن این ساختمان رخ داده است.",
+"تصاویر منتشر شده نشان می‌دهد که نمایشگرهای نوری نمای بیرونی برج آسیب جدی ندیده‌اند، اما شاهدان عینی از مشاهده یک موشک در حال حرکت به سمت زمین در مرکز ریاض خبر داده‌اند.",
+"این حمله در حالی صورت گرفته که انصارالله یمن پیش‌تر تهدید کرده بود که این برج نمادین را هدف قرار خواهد داد. مقامات سعودی هنوز بیانیه رسمی درباره جزئیات این حمله منتشر نکرده‌اند."
+]
+}
+},
+{
+"id": "3c720250fce4",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss",
+"title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
+"summary": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
+"ts": 1796774400,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796775340.980662,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "dc581d741684",
+"url": "https://www.twz.com/air/new-radio-frequency-guided-anti-air-interceptor-fits-into-70mm-rocket-pods",
+"title": "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
+"summary": "L3Harris has demonstrated a new anti-air interceptor with a radio frequency (RF) seeker that can be fired from 70mm rocket launchers. The seeker is designed to allow the missile to home in on targets itself and do so regardless of weather conditions. The laser-guided 70mm Advanced Precision Kill Weapon System II (APKWS II) rocket has already become a go-to counter-drone weapon , but its effectiveness is still limited by the need to ‘laze’ the target throughout the engagement. The test of the as-yet-unnamed missile took place at the U.S. Army’s Yuma Proving Ground in Arizona and was conducted in cooperation with the U.S. Navy, according to a press release L3Harris put out yesterday. The release does not say when the test occured. A four-round 70mm rocket pod used during the testing of L3Harris’ RF-guided anti-air interceptor at Yuma Proving Ground. US Army via L3Harris The “missile configured with an L3Harris RF seeker” was successfully employed “against an aerial target,” per the release. “The flight test provided insight into L3Harris’ RF seeker performance and will inform future system integration and development efforts.” At the time of writing, neither L3Harris nor the U.S. military has released a picture showing the complete RF-guided interceptor. We have only gotten a look at the seeker, as seen at the top of this story. The weapon’s general mode of operation, including how it is cued before launch, has not been disclosed. That the missile uses a small active radar seeker seems most plausible from what has been shared so far, and the engagement gap the weapon is intended to address. There is a possibility it could have a passive homing capability instead, zeroing in on the RF emissions of the target, but this seems less likely based on the design and the use case. As a point of comparison, the RIM-116 Rolling Airframe Missile (RAM) has passive RF homing as a secondary capability, allowing it to detect the active radar seekers on incoming anti-ship missiles. For a weapon intended for use against one-way attack drones and land attack missiles, this would be less relevant. Whether or not the new interceptor is in any way related to APKWS II is unknown. APKWS II leverages the existing Hydra 70 unguided rocket design , sandwiching a laser guidance section in between standard 70mm rocket motors and warheads. It is very possible that the L3Harris seeker is designed to work with standard Hydra 70 components. When asked for more information, L3Harris directed us to contact the Navy. The Navy subsequently told us that relevant responsibility had passed to the U.S. Army, and we have now reached out to that service for additional details. L3Harris has said the missile was launched from a VAMPIRE counter-drone system during the testing at Yuma. Pictures accompanying yesterday’s release show that an Arnold Defense LAND-LGR4 four-round 70mm rocket pod mounted on a pedestal on the ground was used to fire the interceptor. Whether the pod had to be modified to allow it to launch the RF-guided weapon is unknown. VAMPIRE stands for Vehicle-Agnostic Modular Palletized ISR Rocket Equipment, and is designed to be a readily reconfigurable system that can be tailored to different platforms and requirements. The most common configuration seen to date is a LAND-LGR4 pod mounted on a two-door variant of the 4×4 Humvee, together with a sensor turret on an extendable mast. The sensor turret contains electro-optical and infrared cameras, as well as a laser designator. The system uses APKWS II as its effector, and is capable of engaging air and ground targets . The Humvee-based configuration of VAMPIRE has been in operational service in Ukraine for years now. It is also now in at least limited use within the U.S. military . A Humvee-based VAMPIRE system in Ukraine. USN Last year, L3Harris rolled out plans for an expanded VAMPIRE family that included versions of the system mounted on other types of ground vehicles and in a containerized form for static point defense. The company also put forward the idea of mounting a version of VAMPIRE on an uncrewed surface vessel (USV) and said that elements of the system could be incorporated into the AH-64 Apache attack helicopter to improve its effectiveness against drones. Beyond APKWS, remote stations armed with machine guns, electronic warfare systems, and even high-power microwave directed energy weapons were included among potential options for additional effectors. Renderings showing other potential configurations of VAMPIRE on platforms well beyond ground vehicles. L3Harris At present, APKWS II still remains a key feature of VAMPIRE. The laser-guided rockets, originally developed for air-to-ground use, are found on a still-growing number of other ground-based counter-drone systems as well. A version optimized for air-to-air use , called Fixed Wing, Air Launched, Counter-Unmanned Aircraft Systems Ordnance (FALCO), which also features a proximity fuze, has been developed. The number of air",
+"ts": 1796775023,
+"date_verified": true,
+"img": "https://www.twz.com/wp-content/uploads/2026/12/l3harris-rf-guided-anti-air-interceptor.jpg?quality=85",
+"source": "The War Zone",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796775340.9806638,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3638,7 +3675,7 @@
 ],
 "usage": {
 "day": "2026-12-08",
-"gemini-3.1-flash-lite": 49,
+"gemini-3.1-flash-lite": 50,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 22
