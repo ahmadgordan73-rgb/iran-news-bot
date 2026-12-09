@@ -1,13 +1,5 @@
 {
 "seen": {
-"ee3fbf697d32": 1796599847.64406,
-"d989cbe2eb91": 1796599847.644495,
-"526eaa79410b": 1796599851.477152,
-"3c2b296eb59b": 1796599851.4771538,
-"3d141fd984a5": 1796599851.477154,
-"195dc671398a": 1796599851.4771547,
-"674e8e2dfcfe": 1796599851.477155,
-"3180316d666f": 1796599851.4771554,
 "ddd3800ad547": 1796600738.7024012,
 "d8801d8d69d8": 1796600738.7024026,
 "08df84111797": 1796600738.7024028,
@@ -3560,24 +3552,15 @@
 "4259d8ef13f5": 1796858141.7739506,
 "b78ce52acc7b": 1796858141.7739513,
 "b27af16299f8": 1796858141.7739515,
-"87a0017e8fe1": 1796858141.773952
+"87a0017e8fe1": 1796858141.773952,
+"4d3c99e6fb31": 1796859046.4049418,
+"d69e58f180e6": 1796859046.4049728,
+"e84ce5f75c1b": 1796859046.4052355,
+"a18d4d1b84fb": 1796859051.763649,
+"7264be9d677e": 1796859051.7636507,
+"acd6eb59ddec": 1796859051.7636514
 },
 "pending": [
-{
-"id": "bb183e6b69c1",
-"url": "https://www.arabnews.com/world/dutch-police-say-rotterdam-hydrogen-pipeline-fire-may-have-been-started-deliberately-3015871",
-"title": "Dutch police say Rotterdam hydrogen pipeline fire may have been started deliberately",
-"summary": "THE HAGUE: Dutch police said Wednesday they are investigating the possibility that a fire in a hydrogen pipeline in the Rotterdam port and industrial area may have been started deliberately. The blaze shut down much of the busy Maasvlakte region for hours on Monday as firefighters sealed off the high-pressure pipeline and gradually allowed the hydrogen in the pipeline to burn off, a process known as flaring. Police said in a statement that the situation was finally safe enough Wednesday for a",
-"ts": 1796851309.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796851856.5993772,
-"rank": 4,
-"priority": "normal"
-},
 {
 "id": "67929fae9c08",
 "url": "https://www.arabnews.com/middle-east/israeli-issues-demolition-orders-for-palestinian-properties-near-jerusalem-3015839",
@@ -3697,7 +3680,9 @@
 "added": 1796850055.772353,
 "rank": 9,
 "priority": "normal"
-},
+}
+],
+"ready": [
 {
 "id": "b37a12aab22c",
 "url": "https://nypost.com/2026/12/09/us-news/house-defeats-rep-al-greens-last-ditch-bid-to-impeach-trump-over-iran-war/",
@@ -3711,7 +3696,39 @@
 "lang": "انگلیسی",
 "added": 1796857261.0024605,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "شکست تلاش نماینده دمکرات برای استیضاح ترامپ به دلیل جنگ با ایران",
+"paras": [
+"مجلس نمایندگان آمریکا تلاش آل گرین، نماینده دمکرات ایالت تگزاس، برای استیضاح دونالد ترامپ به دلیل فرمان قطع جنگ با ایران را با ۲۳۲ رای مخالف در برابر ۱۴۹ رای موافق رد کرد. در این رای‌گیری ۱۸ دمکرات همراه با جمهوری‌خواهان به کنار گذاشتن طرح رای دادند و رهبری دمکرات‌ها نیز رای ممتنع داد.",
+"آل گرین در قطعنامه خود ترامپ را به سوءاستفاده از قدرت متهم کرده بود و مدعی شد که وی با آغاز عملیات نظامی علیه ایران بدون مجوز کنگره، قانون اختیارات جنگی مصوب ۱۹۷۳ را نقض کرده است. با این حال رهبری دمکرات‌ها اعلام کرد استیضاح نیازمند تحقیقات جامع‌تر است.",
+"این اقدام آخرین تلاش گرین پیش از پایان دوره‌اش در کنگره بود. حامیان وی تأکید کرده‌اند که مبارزه حقوقی و سیاسی درباره اقدامات نظامی ترامپ بدون تایید کنگره همچنان ادامه خواهد یافت."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "acd6eb59ddec",
+"url": "https://www.timesofisrael.com/idf-says-two-hamas-commanders-killed-in-gaza-strikes-winter-storm-batters-enclave/",
+"title": "IDF says two Hamas commanders killed in Gaza strikes; winter storm batters enclave",
+"summary": "Two said killed, including a child, in a separate drone strike on a tent encampment in Jabalia Wednesday; reservist detained for allegedly smuggling Captagon pills into Gaza",
+"ts": 1796857667.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796859051.7636473,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "ادعای اسرائیل درباره شهادت دو فرمانده حماس در نوار غزه",
+"paras": [
+"ارتش اسرائیل مدعی شد در جریان حملات هوایی خود به نوار غزه، دو تن از فرماندهان حماس را به شهادت رسانده است.",
+"همزمان با این حملات و بحران ناشی از طوفان زمستانی در غزه، گزارش‌ها از کشته شدن دو نفر از جمله یک کودک در حمله پهپادی به اردوگاه جبالیا و دستگیری یک نیروی احتیاط اسرائیلی به اتهام قاچاق قرص کاپتاگون خبر می‌دهند."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "ea83a7ac01cb",
@@ -3726,7 +3743,15 @@
 "lang": "انگلیسی",
 "added": 1796857261.0024645,
 "rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "نشست ترامپ با مدیران فناوری برای مقابله با حملات سایبری مبتنی بر هوش مصنوعی",
+"paras": [
+"دونالد ترامپ در نشستی با مشاوران هوش مصنوعی و مدیران ارشد شرکت‌های بزرگ فناوری، راهکارهای مقابله با خطرات سایبری ناشی از ابزارهای هوشمند را بررسی کرد.",
+"این جلسه در پی وقوع چند نفوذ امنیتی گسترده برگزار شد و تمرکز اصلی آن بر کاهش تهدیدات ناشی از ابزارهای خودکار و حملات سایبری متمرکز بود."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "3f25870f62b4",
@@ -3735,50 +3760,25 @@
 "summary": "A top official in Navy surface ship procurement on Wednesday said more Medium Landing Ship awards are impending, explained how the Navy sees getting new frigates quickly and confirmed they […]",
 "ts": 1796857170,
 "date_verified": true,
-"img": "",
+"img": "https://www.defensedaily.com/wp-content/uploads/2026/10/lsm-larger.jpg",
 "source": "Defense Daily",
 "country": "آمریکا",
 "lang": "انگلیسی",
 "added": 1796857261.0024662,
 "rank": 2,
-"priority": "normal"
-},
-{
-"id": "8137f35adc0f",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/iranian-embassy-london-slams-uk-accusations-spying",
-"title": "Iranian embassy in London slams UK accusations of spying",
-"summary": "Iranian embassy in London slams UK accusations of spying The embassy has “strongly rejected” British allegations that a British-Iranian dual national spied on the UK Foreign Office at the behest of an Iran-based handler. “It emphasises that attributing an individual’s actions to the Iranian Government or its official institutions, without providing credible evidence, is unjustified,” the diplomatic mission said on X. “Regrettably, over recent years, the British Government has pursued a confrontational policy and adopted hostile measures against the Islamic Republic of Iran, contributing to growing mistrust and undermining bilateral relations,\" the embassy said.",
-"ts": 1796857734,
-"date_verified": true,
-"img": "",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796858141.7739422,
-"rank": 0,
-"priority": "normal"
-},
-{
-"id": "4259d8ef13f5",
-"url": "https://www.defensedaily.com/house-passed-cr-sets-up-potential-plan-b-for-senates-mega-bill-uncertainty-ahead-on-dueling-ndaas/congress/",
-"title": "House-Passed CR Sets Up Potential Plan B For Senate’s Mega-Bill, Uncertainty Ahead On Dueling NDAAs",
-"summary": "The House on Wednesday passed a continuing resolution to keep the government open through March 19, setting up a backup option for the Senate to avert a shutdown if the […]",
-"ts": 1796857269,
-"date_verified": true,
-"img": "",
-"source": "Defense Daily",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796858141.7739465,
-"rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "برنامه‌ریزی نیروی دریایی آمریکا برای واگذاری قراردادهای جدید شناورهای پشتیبانی",
+"paras": [
+"یکی از مقامات ارشد خریدهای شناورهای سطحی نیروی دریایی آمریکا اعلام کرد که واگذاری قراردادهای جدید برای شناورهای فرود متوسط (LSM) به‌زودی انجام خواهد شد.",
+"این مقام نظامی با اشاره به چالش‌های زنجیره تأمین و نیروی کار میان سازندگان اصلی و تامین‌کنندگان، بر لزوم رفع موانع برای نوسازی سریع‌تر ناوگان و بهره‌گیری از الگوهای بین‌المللی ساخت ناوچه‌ها تاکید کرد.",
+"همزمان گزارش‌ها نشان می‌دهد پنتاگون برای تامین نیازهای حیاتی مهمات خود در سال‌های مالی ۲۰۲۶ و ۲۰۲۷ به بودجه تکمیلی حدود ۴۵ میلیارد دلار نیاز خواهد داشت."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
-"ready": [],
 "posted_titles": [
-"Major Sunni Hezbollah ally says Christians will pay as Lebanese riots intensify",
-"Israeli airstrike kills two in Gaza as heavy rains soak tent encampments",
-"Belgium investigating flights allegedly used by UK to deliver military supplies to Israel",
 "UK unveils cyber defence plan amid AI and Iranian hacking threats",
 "30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet",
 "Volodymyr Zelensky says ‘of course’ Trump doesn’t want Ukraine to defeat Russia",
@@ -3835,12 +3835,15 @@
 "House passes stopgap to avert shutdown as Senate stalls over Iran war limits",
 "Eisenkot seeks to defend Haredi draft deal in tense meeting with IDF service activists",
 "Rubio says Syria, Israel have seen quiet cooperation",
-"As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official"
+"As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
+"Iranian embassy in London slams UK accusations of spying",
+"Congress moves to clamp down on Nvidia chip sales to China in wake of CEO’s alleged spy scandal",
+"House-Passed CR Sets Up Potential Plan B For Senate’s Mega-Bill, Uncertainty Ahead On Dueling NDAAs"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 43,
-"gemini-3.6-flash": 8,
+"gemini-3.1-flash-lite": 44,
+"gemini-3.6-flash": 9,
 "gemini-3.5-flash-lite": 17,
 "gemini-3.5-flash": 8,
 "gemini-3.8-flash": 2
@@ -3865,41 +3868,9 @@
 "last_alert": 1796812311.0448,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.8-flash"
+"flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ab3623c764e5",
-"source": "Jerusalem Post",
-"fa_title": "هشدار متحد سنّی حزب‌الله درباره تبعات فرقه‌ای آشوب‌ها و تلاش برای خلع سلاح",
-"paras": [
-"شاکر البرجاوی، رهبر حزب جنبش عربی ناصری و از متحدان سنّی حزب‌الله لبنان، هشدار داد که ماجراجویی‌های سیاسی برخی طرف‌های داخلی، آوارگی و نابودی مابقی جمعیت مسیحیان لبنان را به همراه خواهد داشت. وی ارتش و برخی جناح‌ها را متهم کرد که مسیحیان مارونی را قربانی اختلافات داخلی می‌کنند.",
-"البرجاوی با اشاره به تظاهرات اخیر که پس از ارجاع پرونده محموله ۵۰۰ کیلوگرمی مواد منفجره به شورای عالی قضایی آغاز شد، تایید کرد که جریان مقاومت و متحدانش قصد دارند تا زمان عقب‌نشینی دولت از طرح‌های مربوط به خلع سلاح حزب‌الله، مقامات را تحت فشار و محاصره قرار دهند.",
-"این سخنان در حالی مطرح می‌شود که افزایش شعارهای فرقه‌ای در تظاهرات حامیان حزب‌الله و هدف قرار گرفتن برخی چهره‌های سیاسی و شهروندان مسیحی در بیروت، نگرانی‌ها را از تشدید شکاف‌های فرقه‌ای مشابه دوران جنگ داخلی افزایش داده است."
-],
-"fingerprint": "997ca454c3b84c8aa4e28121502eb1be7e270db06ea0a7aa70a97aef2d78ecb7"
-},
-{
-"id": "b2bb2a7d493c",
-"source": "Arab News",
-"fa_title": "شهادت دو فلسطینی در حمله هوایی اسرائیل هم‌زمان با آب‌گرفتگی اردوگاه‌های غزه",
-"paras": [
-"حمله پهپادی ارتش اسرائیل به اردوگاه آوارگان در شمال نوار غزه به شهادت دست‌کم دو فلسطینی از جمله یک دختربچه ۸ ساله منجر شد.",
-"این حمله در حالی صورت گرفت که بارش شدید باران و وزش بادهای تند، شرایط زیستی را در اردوگاه‌های آوارگان غزه بحرانی کرده است."
-],
-"fingerprint": "a27d63456d79f3e8833833be3b1958d42b7bf06ec118a0a0855d2b5e0eb05e3a"
-},
-{
-"id": "34222455acf6",
-"source": "Middle East Eye",
-"fa_title": "تحقیق بلژیک درباره پروازهای بریتانیا برای ارسال تجهیزات نظامی به اسرائیل",
-"paras": [
-"دولت بلژیک پس از انتشار گزارشی مبنی بر استفاده بریتانیا از حریم هوایی و پروازهای این کشور برای ارسال محموله‌های نظامی به اسرائیل، تحقیقاتی را درباره احتمال نقض تحریم تسلیحاتی آغاز کرده است. این گزارش نشان می‌دهد ده‌ها پرواز مظنون به حمل قطعات نظامی تحویلی به اسرائیل از پروازهای ترانزیتی بلژیک استفاده کرده‌اند.",
-"وزیر حمل‌ونقل بلژیک اعلام کرد فهرست شماره پروازهای مشکوک برای پیگیری قضایی به دادستانی ارسال شده و سفارت این کشور در لندن نیز خواهان دریافت اطلاعات رسمی از گمرک بریتانیا شده است. قانون بلژیک ترانزیت هرگونه سلاح و تجهیزات نظامی برای استفاده ارتش اسرائیل را ممنوع کرده است.",
-"طبق گزارش نهادهای غیردولتی، عمده این صادرات مربوط به شعب شرکت‌های تسلیحاتی از جمله شرکت اسرائیلی «البیت سیستمز» در بریتانیا بوده که قطعات پهپاد، سامانه‌های هدف‌گیری و تجهیزات جنگنده‌ها را شامل می‌شود. این موضوع واکنش و انتقاد شدید برخی نمایندگان پارلمان بریتانیا را نیز به همراه داشته است."
-],
-"fingerprint": "e7c410a359dc52b30953dce2d5cdab5f84561a177927173811495d535e0a62cc"
-},
 {
 "id": "0fee3259d75f",
 "source": "Euronews",
@@ -4504,6 +4475,39 @@
 "این تحول در حالی رخ می‌دهد که افسران ارتش آمریکا بر ضرورت بهره‌گیری فوری از تجربیات اوکراین در مقابله با عملیات‌های پهپادی، از جمله پهپادهای شاهد ایرانی، و خطر کاهش احتمالی نیروهای آمریکایی در اروپا در صورت عدم تصویب بودجه تأکید کرده‌اند."
 ],
 "fingerprint": "2a2350cc132c5721bf3a9d0a49ac7770dc2e7c569af1702a5eab88d560126f45"
+},
+{
+"id": "8137f35adc0f",
+"source": "Middle East Eye",
+"fa_title": "پاسخ قاطع سفارت ایران در لندن به ادعاهای جاسوسی بریتانیا",
+"paras": [
+"سفارت جمهوری اسلامی ایران در لندن اتهامات دولت بریتانیا مبنی بر جاسوسی یک دوتابعیتی ایرانی-بریتانیایی از وزارت خارجه انگلیس به دستور هدایت‌کننده‌ای در ایران را به‌شدت رد کرد.",
+"نمایندگی دیپلماتیک ایران با انتشار بیانیه‌ای تاکید کرد که نسبت دادن اقدامات یک فرد به دولت ایران یا نهادهای رسمی آن بدون ارائه مدارک معتبر، کاملاً غیرقابل توجیه است.",
+"سفارت ایران تصریح کرد که دولت بریتانیا طی سال‌های اخیر سیاست تقابلی و اقدامات خصمانه‌ای را علیه ایران در پیش گرفته که این امر به افزایش بی‌اعتمادی و تضعیف روابط دوجانبه منجر شده است."
+],
+"fingerprint": "cd0b9c1c25a06a15be7a693215b849981bbe116a0cb46a9ee688b330c28fed20"
+},
+{
+"id": "7264be9d677e",
+"source": "New York Post",
+"fa_title": "تشدید محدودیت‌های کنگره آمریکا بر صادرات تراشه‌های انویدیا به چین",
+"paras": [
+"کنگره آمریکا در پی افشای رسوایی جاسوسی مرتبط با مدیرعامل انویدیا، در حال گنجاندن محدودیت‌های جدید و سخت‌گیرانه‌ای برای صادرات تراشه‌های پیشرفته به چین در لایحه بودجه دفاعی سالانه است. این اقدام دوحزبی طرح‌هایی را شامل می‌شود که وزارت بازرگانی را ملزم به بررسی دقیق‌تر مجوزها و رد درخواست صادرات قدرتمندترین تراشه‌ها به پکن می‌کند.",
+"فشار نمایندگان پس از گزارش‌ها درباره ارتباط جنسی جنسن هوآنگ، مدیرعامل انویدیا، با فردی مظنون به جاسوسی برای چین شدت گرفت. بر اساس گزارش‌ها، برخی تراشه‌های پیشرفته انویدیا از طریق شرکتی مرتبط با این فرد به چین قاچاق شده‌اند؛ موضوعی که تحقیقات درباره آن جریان دارد و هوآنگ را به ادای توضیحات در جلسه پشت درهای بسته کمیته اطلاعات مجلس نمایندگان کشانده است.",
+"طرح‌های جدید کنگره علاوه بر الزام رد مجوز فروش تراشه‌های پیشرفته به کشورهای مورد مناقشه، سازوکارهایی برای ردیابی موقعیت مکانی و نظارت بر موجودی نیمه‌هادی‌ها جهت جلوگیری از قاچاق پیش‌بینی کرده‌اند. همچنین شرکای آمریکا موظف شده‌اند ظرف ۱۵۰ روز مقررات صادراتی خود را با قوانین جدید واشنگتن هماهنگ کنند."
+],
+"fingerprint": "27132a2eae1f974d8fd69da7a433095e45a0f40d06420ca8ac7c061d5fe895f4"
+},
+{
+"id": "4259d8ef13f5",
+"source": "Defense Daily",
+"fa_title": "تصویب بودجه موقت در مجلس نمایندگان آمریکا برای جلوگیری از تعطیلی دولت",
+"paras": [
+"مجلس نمایندگان آمریکا تداوم بودجه موقت دولت را تا ۱۹ مارس به تصویب رساند تا در صورت عدم توافق سنا بر سر طرح جامع بودجه دفاعی و تمدید مالی، از تعطیلی دستگاه‌های دولتی جلوگیری شود.",
+"این اقدام در حالی صورت می‌گیرد که بحث‌ها میان مجلس نمایندگان و سنا درباره لایحه اختیارات دفاع ملی (NDAA) و بودجه‌های تکمیلی نظامی ادامه دارد و ابهاماتی درباره شکل نهایی لایحه بودجه دفاعی باقی مانده است.",
+"بر اساس طرح پیشنهادی، میلیاردها دلار بودجه اضافی نیز برای حمایت از برنامه‌های دفاعی و تجهیزاتی در نظر گرفته شده که ناشی از افزایش نیازهای نظامی و توسعه سامانه‌های بدون سرنشین پس از تحولات اخیر بین‌المللی است."
+],
+"fingerprint": "5a1faa78bad1f0282ef8c22c3c6458bb13e5e5384951c1c3f10c4906f469ca5c"
 }
 ],
 "uncertain": [
@@ -4881,9 +4885,9 @@
 }
 ],
 "sent_times": [
-1796858142.3963213,
-1796858144.9286914,
-1796858147.5167565
+1796859088.4233384,
+1796859091.2536328,
+1796859093.806092
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
