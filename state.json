@@ -1,19 +1,5 @@
 {
 "seen": {
-"4ddf16a0fb6a": 1796555739.9874444,
-"bb6ea99b605a": 1796555739.9874458,
-"007afda87a31": 1796555739.9874463,
-"3c712caabb42": 1796555739.9874465,
-"879bf5322e55": 1796555739.987447,
-"70371ce673c2": 1796555739.9874473,
-"2e2b423cf7ed": 1796555739.9874475,
-"236b883caf83": 1796555739.9874477,
-"3201402bac5a": 1796555739.987448,
-"68879f69ad3a": 1796555739.9874482,
-"24d76e256bed": 1796556649.9462729,
-"b090f54e04f7": 1796556654.0028896,
-"ad85580ecbb1": 1796556654.002891,
-"e4dafc7d7253": 1796556654.002892,
 "29ea20510871": 1796557531.1986842,
 "21a5b244e33e": 1796557531.1986861,
 "91fff4eb3321": 1796557531.1986876,
@@ -3278,7 +3264,19 @@
 "065fd91d0554": 1796814938.138227,
 "e802831559e0": 1796814938.1382272,
 "1dd7f109a11d": 1796814938.1382277,
-"b65b22649db8": 1796814938.138228
+"b65b22649db8": 1796814938.138228,
+"76979eb67188": 1796815843.088843,
+"665c55c1840d": 1796815852.4758546,
+"9f9e401e4c7a": 1796815852.4758556,
+"b50144416be2": 1796815852.4758558,
+"a18109685b3e": 1796815852.4758563,
+"ca550d3e1fa2": 1796815852.4758565,
+"56779744be62": 1796815852.4758568,
+"c4fb95dfeff4": 1796815852.4758577,
+"ea5e9a5af6ca": 1796815852.4758582,
+"059786954e4c": 1796815852.475859,
+"20d26fb2ac68": 1796815852.4758594,
+"7638ba5449f9": 1796815852.4758599
 },
 "pending": [
 {
@@ -3950,55 +3948,167 @@
 "added": 1796814938.1382163,
 "rank": 6,
 "priority": "normal"
+},
+{
+"id": "665c55c1840d",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/eisenkots-final-coalition-deals-unveiled-before-thursday-vote-on-government/000001a2-59a0-de2c-a7f3-ddfc561c0000",
+"title": "Eisenkot's final coalition deals unveiled before Thursday vote on government",
+"summary": "Eisenkot's Yashar and United Torah Judaism reached a deal on Haredi draft exemption and signed a coalition agreement. Knesset Speaker Matan Kahana said the new government was scheduled to be sworn in at 2 P.M. Thursday",
+"ts": 1796815374,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-48d0-dbe4-a3bb-69f331b20000/0a/59/62dbe99c4c06973c8b9cd7035815/362183.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796815852.4758337,
+"rank": 0,
+"priority": "urgent",
+"update_of": "cf114b2902a6",
+"previous_post": {
+"id": "cf114b2902a6",
+"fa_title": "دولت آیزنکوت پنجشنبه در کنست سوگند یاد می‌کند",
+"paras": [
+"منابع خبری اعلام کردند که دولت گادی آیزنکوت قرار است روز پنجشنبه در کنست سوگند یاد کند. این تحول در پی توافق احتمالی حزب آیزنکوت با حزب «یهودیت توراتی متحد» برای حل مسئله معافیت سربازی طلاب مدارس دینی صورت می‌گیرد.",
+"بر اساس گزارش‌ها، حزب شاس از این ائتلاف خارج خواهد ماند. با این حال، هنوز وضعیت آرای سه نماینده در بلوک آیزنکوت مشخص نیست و این موضوع چالش نهایی پیش از مراسم تحلیف محسوب می‌شود."
+]
+}
+},
+{
+"id": "059786954e4c",
+"url": "https://www.timesofisrael.com/pro-hezbollah-protesters-riot-block-roads-as-clashes-with-troops-escalate-across-lebanon/",
+"title": "Pro-Hezbollah protesters riot, block roads, as clashes with troops escalate across Lebanon",
+"summary": "Demonstrators block Beirut airport road with burning tires in 1st coordinated, large-scale action since referral of explosives truck case to Judicial Council; army reopens roads after hours of unrest",
+"ts": 1796814239.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796815852.4758408,
+"rank": 1,
+"priority": "normal",
+"update_of": "b25be268724e",
+"previous_post": {
+"id": "b25be268724e",
+"fa_title": "تشدید بحران در لبنان؛ امضای رسمی مصوبه قضایی توسط رئیس‌جمهور",
+"paras": [
+"در نهمین روز از اعتراضات معترضان و حامیان حزب‌الله در بیروت و سایر مناطق، معترضان با ایجاد مانع و آتش زدن لاستیک، مسیرهای اصلی پایتخت از جمله بزرگراه فرودگاه را مسدود کردند. این اقدامات پس از آن شدت یافت که پرونده توقیف ۵۰۰ کیلوگرم مواد منفجره رسماً به شورای قضایی لبنان ارجاع داده شد.",
+"ژوزف عون، رئیس‌جمهور لبنان، روز سه‌شنبه فرمانی را امضا کرد که تصمیم هیئت دولت برای ارجاع پرونده به عالی‌ترین مرجع قضایی امنیتی را نهایی می‌سازد. وی تاکید کرد که هیچ عقب‌نشینی از این تصمیم وجود ندارد و حاکمیت قانون و انحصار سلاح در دست دولت باید محقق شود.",
+"نعیم قاسم، دبیرکل حزب‌الله، این اقدام دولت را «نبردی برای دفاع از وجود» خوانده است. در مقابل، مقامات دولتی تاکید دارند که مخالف فعالیت سیاسی حزب‌الله نیستند، بلکه سلاح خارج از کنترل دولت را تهدیدی برای حاکمیت ملی می‌دانند."
+]
+}
+},
+{
+"id": "ca550d3e1fa2",
+"url": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week",
+"title": "Houthis strike iconic Saudi skyscraper, second hit in less than a week",
+"summary": "An aerial attack struck one of Riyadh’s most prominent skyscrapers early Wednesday, injuring at least 13 people, according to authorities and the building’s owner. Saudi Arabia officials blamed the strike on Yemen’s Iran-backed Houthi rebels, who have repeatedly managed to hit targets in the oil-rich kingdom.",
+"ts": 1796814865,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/40a58b60-f3bf-11f1-a7a1-39135063a4e7/w:1024/p:16x9/minisaudi.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796815852.4758441,
+"rank": 2,
+"priority": "normal",
+"update_of": "6e3b05c5d0f6",
+"previous_post": {
+"id": "6e3b05c5d0f6",
+"fa_title": "اصابت موشک انصارالله یمن به برج کینگدام در ریاض",
+"paras": [
+"مقام‌های عربستان سعودی اعلام کردند در پی اصابت یک فروند موشک شلیک‌شده توسط انصارالله یمن به برج ۳۰۲ متری کینگدام در ریاض، ۱۳ نفر شامل هفت شهروند سعودی و شش پناهجو و دارنده اقامت از کشورهای دیگر مجروح شدند. این حمله بامداد چهارشنبه و پس از هشدار قبلی یحیی سریع، سخنگوی نظامی انصارالله برای تخلیه برج صورت گرفت.",
+"ائتلاف تحت رهبری عربستان مدعی شد پدافند هوایی آن، دو موشک بالستیک و دو موشک کروز را در آسمان ریاض رهگیری کرده است، اما یک پرتابه به این ساختمان ۹۹ طبقه برخورد کرد و خسارات مادی بر جای گذاشت. انصارالله یمن پیش‌تر این برج را «هدف مشروع» خوانده و مقر شرکت آرامکو در پایتخت را نیز تهدید کرده بود.",
+"در همین حال، شاهزاده ولید بن طلال، مالک شرکت کینگدام هولدینگ، از آغاز سریع عملیات بازسازی خسارات وارده خبر داد. ائتلاف سعودی نیز اعلام کرد یک سکوی پرتاب موشک بالستیک را در استان صعده در شمال یمن منهدم کرده است."
+]
+}
+},
+{
+"id": "56779744be62",
+"url": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades?traffic_source=rss",
+"title": "Netanyahu turns to the streets as his grip on power fades",
+"summary": "As Netanyahu fights to cling to power, fears grow of political violence and a destabilising street protest.",
+"ts": 1796814833,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796815852.4758472,
+"rank": 3,
+"priority": "normal",
+"update_of": "bf766bc76077",
+"previous_post": {
+"id": "bf766bc76077",
+"fa_title": "فراخوان نتانیاهو برای تظاهرات هم‌زمان با تلاش آیزنکوت برای تشکیل کابینه",
+"paras": [
+"گادی آیزنکوت در حالی برای رای اعتماد کنست به دولت جدید خود در روز پنجشنبه آماده می‌شود که خروج یک نماینده در پی توافق با حزب حریدی، موقعیت ائتلاف او را تضعیف کرده است.",
+"در همین حال، بنیامین نتانیاهو برای به شکست کشاندن تلاش رقیب خود جهت تشکیل دولت، خواستار برگزاری تظاهرات اعتراضی در روز چهارشنبه شده است."
+]
+}
+},
+{
+"id": "9f9e401e4c7a",
+"url": "https://www.euronews.com/video/2026/12/09/syria-tens-of-thousands-celebrate-second-anniversary-of-assads-fall",
+"title": "Syria: Tens of thousands celebrate second anniversary of Assad's fall",
+"summary": "Tens of thousands of Syrians gathered in Damascus to celebrate two years since the overthrow of Bashar al-Assad. Similar celebrations took place across the country, including in Homs and Aleppo.",
+"ts": 1796815362,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796815852.4758496,
+"rank": 4,
+"priority": "normal"
+},
+{
+"id": "c4fb95dfeff4",
+"url": "https://www.arabnews.com/business/us-eases-syria-export-controls-widening-access-to-commercial-goods-3015767",
+"title": "US eases Syria export controls, widening access to commercial goods",
+"summary": "RIYADH: The US Department of Commerce has eased export controls on Syria, removing broad licensing restrictions on commercial goods and technology in a move officials said would support investment, reconstruction and the modernisation of key industries. The final rule, effective Dec. 8 and scheduled for publication in the Federal Register on Dec. 10, removes Syria from country groups associated with terrorism-related restrictions and US arms embargoes. It adds the country to Group B, providing",
+"ts": 1796814826.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796815852.4758518,
+"rank": 5,
+"priority": "normal"
+},
+{
+"id": "7638ba5449f9",
+"url": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-kai-unveils-a-new-low-cost-loitering-munition-foc/",
+"title": "K-DEX 2026: KAI unveils a new low-cost loitering munition",
+"summary": "At the inaugural K-DEX 2026 exhibition in Seoul, Korea Aerospace Industries (KAI) unveiled a loitering munition that it is currently developing. It mirrors the Low-cost Uncrewed Combat Attack System that the US company SpektreWorks developed, itself a facsimile of the Iranian Shahed-136. KAI calls it the Korean Low-Cost Unmanned Combat Air System, or K-LUCAS for […] The post K-DEX 2026: KAI unveils a new low-cost loitering munition appeared first on Asian Military Review .",
+"ts": 1796812225,
+"date_verified": true,
+"img": "",
+"source": "Asian Military Review",
+"country": "هنگ‌کنگ",
+"lang": "انگلیسی",
+"added": 1796815852.4758525,
+"rank": 6,
+"priority": "normal"
+},
+{
+"id": "20d26fb2ac68",
+"url": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-hanwha-updates-its-ugv-portfolio-foc/",
+"title": "K-DEX 2026: Hanwha updates its UGV portfolio",
+"summary": "Hanwha Aerospace exhibited models of two unmanned ground vehicles (UGV) at the inaugural K-DEX 2026 exhibition in Seoul. After internecine squabbles between competing DX Korea and KADEX exhibitions, all parties agreed to create K-DEX this year. The first UGV is descriptively referred to as the GRUNT, which stands for GRound UNcrewed Transport. The 6×6 vehicle […] The post K-DEX 2026: Hanwha updates its UGV portfolio appeared first on Asian Military Review .",
+"ts": 1796813434,
+"date_verified": true,
+"img": "",
+"source": "Asian Military Review",
+"country": "هنگ‌کنگ",
+"lang": "انگلیسی",
+"added": 1796815852.4758537,
+"rank": 7,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "6a1a50f2d4c2",
-"url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-"title": "Anthropic tries to block Claude AI from being used to crack security systems",
-"summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-"ts": 1796809777,
-"date_verified": true,
-"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
-"source": "BBC News",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796813145.3078578,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "اقدام شرکت آتروپیک برای جلوگیری از سوءاستفاده از هوش مصنوعی در رمزنگاری",
-"paras": [
-"شرکت هوش مصنوعی آنتروپیک اقدامات امنیتی جدیدی را برای جلوگیری از به‌کارگیری مدل‌های Claude در نفوذ به سیستم‌های رمزنگاری و زیرساخت‌های دیجیتال آغاز کرده است. این تصمیم پس از هشدار آژانس امنیت ملی آمریکا درباره تهدیدات احتمالی هوش مصنوعی علیه سیستم‌های حاوی اطلاعات حساس اتخاذ شده است.",
-"مقام‌های ارشد آنتروپیک اعلام کردند با توجه به پیشرفت سریع توانمندی‌های هوش مصنوعی در ریاضیات و رمزنگاری، پروتکل‌های حفاظتی مدل‌های Claude Fable 5.2، Claude Opus 5.5 و Claude Mythos 5.2 ارتقا یافته‌اند تا جلوی شکستن کدهای زیرساخت‌های دیجیتال جهان گرفته شود.",
-"هم‌زمان شرکت‌های بزرگ فناوری مانند مایکروسافت، اوپن‌ای‌آی و گوگل نیز خواستار وضع قوانین و گاردریلهای محکم‌تر برای مهار خطرات هوش مصنوعی شده‌اند. آژانس امنیت ملی آمریکا نیز از اپراتورهای زیرساخت‌های حیاتی خواسته است به سیستم‌های رمزنگاری پساکوانتومی روی آورند."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "a32195b49789",
-"url": "https://www.forbes.com/sites/guneyyildiz/2026/12/09/the-us-and-azerbaijan-signed-a-framework-capital-comes-next/",
-"title": "The U.S. And Azerbaijan Signed A Framework. Capital Comes Next",
-"summary": "Trump lifted Section 907 limits on aid to Azerbaijan. A U.S.-owned firm will hold 74% of the TRIPP corridor venture in Armenia, but who pays to build it is still unknown.",
-"ts": 1796808550,
-"date_verified": true,
-"img": "https://imageio.forbes.com/specials-images/imageserve/6b191dcf6447dcc0347a2b8d/0x0.jpg?width=960&precrop=1493%2C840%2Cx0%2Cy77",
-"source": "Forbes",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796809584.356714,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "امضای چارچوب همکاری میان آمریکا و جمهوری آذربایجان",
-"paras": [
-"دولت ترامپ محدودیت‌های بند ۹۰۷ درباره کمک مالی به جمهوری آذربایجان را لغو کرده و توافق‌نامه‌ای میان دو کشور به امضا رسیده است. طبق این توافق، یک شرکت آمریکایی ۷۴ درصد از سهام پروژه کریدور TRIPP در ارمنستان را در اختیار خواهد داشت، اما هنوز تأمین‌کننده مالی ساخت آن مشخص نشده است."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "982b9334a403",
 "url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/knesset-repeals-law-that-politicizes-judicial-selection-committee/000001a2-5a08-ddd5-afe6-5bda909f0000",
@@ -4020,34 +4130,9 @@
 ],
 "format_version": 3,
 "short_format": true
-},
-{
-"id": "3aeb8ce9a352",
-"url": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
-"title": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
-"summary": "The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical federal systems, according to an announcement shared first with Axios. Why it matters: The job postings come as AI-fueled cyberattacks on critical infrastructure ramp up. Driving the news: The Office of Personnel Management is recruiting engineers through its U.S. Tech Force initiative to evaluate vulnerabilities across government systems and develop a new generation of AI-enabled cybersecurity protections. The administration is seeking candidates with experience assessing existing cyber defenses and designing and implementing new protections. What they're saying: \"Millions of Americans rely on federal services to work when they need them. Protecting those services requires engineers who understand how best to implement leading SI technologies to stay well ahead of our adversaries,\" OPM Director Scott Kupor said in a statement. The big picture: The recruitment effort underscores the administration's ambitions to make the federal government a beneficiary of AI capabilities, particularly when it comes to national security. What we're watching: Kupor has set a goal of recruiting 1,000 people from the tech sector by year's end. The ambitious hiring push comes as the federal government grapples with a shortage of technical expertise and struggles to compete with the private sector for engineering talent.",
-"ts": 1796810406,
-"date_verified": true,
-"img": "https://images.axios.com/qy5ywsxtrYQTmit5EvIpMfIB1KE=/1366x768/smart/2025/05/12/180246-1747072966257.jpg",
-"source": "Axios",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796811346.4090085,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "جذب مهندسان هوش مصنوعی توسط دولت ترامپ برای دفاع سایبری",
-"paras": [
-"دولت ترامپ در راستای مقابله با حملات سایبری مبتنی بر هوش مصنوعی، فرایند استخدام مهندسان نرم‌افزار امنیت سایبری را آغاز کرده است. اداره مدیریت پرسنل آمریکا قصد دارد تا پایان سال ۱۰۰۰ متخصص را برای ارزیابی آسیب‌پذیری‌ها و توسعه سیستم‌های دفاعی جدید در بخش‌های دولتی جذب کند."
-],
-"format_version": 3,
-"short_format": true
 }
 ],
 "posted_titles": [
-"Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
-"Houthi strike on Riyadh’s Kingdom Tower injures 13, damages site",
-"Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
 "13 wounded after projectile hits Riyadh tower",
 "In $1.1T defense policy bill, no Defense Department renaming or Iran restrictions",
 "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
@@ -4104,11 +4189,14 @@
 "Hezbollah supporters block Beirut roads after Aoun signs decree",
 "Beirut road closures widen as Hezbollah supporters keep up pressure",
 "The promises Eisenkot's bloc is breaking to oust Netanyahu",
-"Russian Su-30SM fighter crashes into Sea of Azov"
+"Russian Su-30SM fighter crashes into Sea of Azov",
+"Anthropic tries to block Claude AI from being used to crack security systems",
+"The U.S. And Azerbaijan Signed A Framework. Capital Comes Next",
+"Exclusive: The Trump administration is recruiting AI engineers to defend federal systems"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 14,
+"gemini-3.1-flash-lite": 15,
 "gemini-3.6-flash": 4
 },
 "exhausted": {},
@@ -4132,37 +4220,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "10495129b9e2",
-"source": "New York Times",
-"fa_title": "جراحت ۱۳ نفر در پی حمله انصارالله یمن به برج کینگدام ریاض",
-"paras": [
-"مقامات سعودی اعلام کردند حمله اخیر انصارالله یمن به برج کینگدام در ریاض، منجر به مجروح شدن ۱۳ نفر شده است. این حمله که در ادامه سلسله حملات به پایتخت عربستان صورت گرفته، بار دیگر توانمندی این گروه در هدف قرار دادن نقاط عمقی خاک عربستان را به نمایش گذاشته است."
-],
-"fingerprint": "1acb3c4ebeb4c5cceb3314bc368e3b3b0bab44c18b3c7a3cb8c2947c941e06b1"
-},
-{
-"id": "369c5de7936d",
-"source": "Al Jazeera",
-"fa_title": "جزئیات جدید از حمله انصارالله یمن به برج کینگدام در ریاض",
-"paras": [
-"مقامات سعودی اعلام کردند حمله موشکی انصارالله یمن به برج کینگدام در ریاض، ۱۳ مجروح بر جای گذاشته است که شامل ۷ شهروند سعودی و ۶ تبعه خارجی می‌شود. ترکی المالکی، سخنگوی ائتلاف سعودی، مدعی شد پدافند هوایی این ائتلاف دو موشک بالستیک را رهگیری و منهدم کرده است.",
-"شاهزاده ولید بن طلال، از مالکان این برج، ضمن تایید اصابت پرتابه به ساختمان، از آغاز عملیات ترمیم خسارات وارده خبر داد. خبرگزاری فرانسه و رویترز نیز گزارش دادند که نیروهای امدادی و پلیس منطقه العلیا را مسدود کرده‌اند.",
-"این حمله پس از هشدار سه‌شنبه یحیی سریع، سخنگوی نظامی انصارالله، صورت گرفت که برج کینگدام را هدفی مشروع خوانده و خواستار تخلیه آن شده بود. این حادثه در حالی رخ می‌دهد که در روزهای اخیر، برج الفیصلیه و دیگر تاسیسات عربستان نیز هدف حملات مشابه قرار گرفته بودند."
-],
-"fingerprint": "972b289222102ee7d124b8add2a041a25ee991378c939be294716a5a9f358f6f"
-},
-{
-"id": "aeff8e1b76d6",
-"source": "Al Jazeera",
-"fa_title": "واکنش ائتلاف سعودی به حملات موشکی انصارالله یمن",
-"paras": [
-"در پی شنیده شدن صدای انفجار در ریاض و برخاستن دود از نزدیکی برج کینگدام، ائتلاف تحت رهبری عربستان سعودی اعلام کرد که دو موشک شلیک‌شده توسط انصارالله یمن را رهگیری کرده است.",
-"تصاویر منتشر شده از حضور خودروهای امدادی در محل حادثه حکایت دارد. همزمان، نیروهای تحت حمایت عربستان مدعی شدند که سکوهای پرتاب موشک انصارالله را که در حملات روز سه‌شنبه به خاک عربستان نقش داشتند، هدف قرار داده‌اند.",
-"این تحولات در حالی رخ می‌دهد که تنش‌های نظامی میان انصارالله و ائتلاف سعودی در روزهای اخیر شدت یافته و پایتخت عربستان شاهد حملات متعددی به زیرساخت‌ها و برج‌های تجاری بوده است."
-],
-"fingerprint": "f338eae480876f51ad142dc1c3786d2daf9a5e0d3b795ef1460183910cb0cbb9"
-},
 {
 "id": "c83286b075f6",
 "source": "Arab News",
@@ -4762,6 +4819,35 @@
 "این حادثه در حالی رخ می‌دهد که حدود یک هفته پیش نیز گزارش‌هایی از سقوط یک فروند دیگر از همین نوع جنگنده بر روی یک ساختمان مسکونی در نزدیکی ریازان منتشر شده بود."
 ],
 "fingerprint": "4343255b46673e9bee210771bccd15695ab896bf1b1e6209540237db2e9d7f50"
+},
+{
+"id": "6a1a50f2d4c2",
+"source": "BBC News",
+"fa_title": "اقدام شرکت آتروپیک برای جلوگیری از سوءاستفاده از هوش مصنوعی در رمزنگاری",
+"paras": [
+"شرکت هوش مصنوعی آنتروپیک اقدامات امنیتی جدیدی را برای جلوگیری از به‌کارگیری مدل‌های Claude در نفوذ به سیستم‌های رمزنگاری و زیرساخت‌های دیجیتال آغاز کرده است. این تصمیم پس از هشدار آژانس امنیت ملی آمریکا درباره تهدیدات احتمالی هوش مصنوعی علیه سیستم‌های حاوی اطلاعات حساس اتخاذ شده است.",
+"مقام‌های ارشد آنتروپیک اعلام کردند با توجه به پیشرفت سریع توانمندی‌های هوش مصنوعی در ریاضیات و رمزنگاری، پروتکل‌های حفاظتی مدل‌های Claude Fable 5.2، Claude Opus 5.5 و Claude Mythos 5.2 ارتقا یافته‌اند تا جلوی شکستن کدهای زیرساخت‌های دیجیتال جهان گرفته شود.",
+"هم‌زمان شرکت‌های بزرگ فناوری مانند مایکروسافت، اوپن‌ای‌آی و گوگل نیز خواستار وضع قوانین و گاردریلهای محکم‌تر برای مهار خطرات هوش مصنوعی شده‌اند. آژانس امنیت ملی آمریکا نیز از اپراتورهای زیرساخت‌های حیاتی خواسته است به سیستم‌های رمزنگاری پساکوانتومی روی آورند."
+],
+"fingerprint": "488a0b32c86329a0e691cca123a644d32de40f9da74e927eef753c4cf9d6a4cb"
+},
+{
+"id": "a32195b49789",
+"source": "Forbes",
+"fa_title": "امضای چارچوب همکاری میان آمریکا و جمهوری آذربایجان",
+"paras": [
+"دولت ترامپ محدودیت‌های بند ۹۰۷ درباره کمک مالی به جمهوری آذربایجان را لغو کرده و توافق‌نامه‌ای میان دو کشور به امضا رسیده است. طبق این توافق، یک شرکت آمریکایی ۷۴ درصد از سهام پروژه کریدور TRIPP در ارمنستان را در اختیار خواهد داشت، اما هنوز تأمین‌کننده مالی ساخت آن مشخص نشده است."
+],
+"fingerprint": "69afcf0524409b8ca720fba87ff48b98187f4a9bceaf40ec5ebe26b071ee08f0"
+},
+{
+"id": "3aeb8ce9a352",
+"source": "Axios",
+"fa_title": "جذب مهندسان هوش مصنوعی توسط دولت ترامپ برای دفاع سایبری",
+"paras": [
+"دولت ترامپ در راستای مقابله با حملات سایبری مبتنی بر هوش مصنوعی، فرایند استخدام مهندسان نرم‌افزار امنیت سایبری را آغاز کرده است. اداره مدیریت پرسنل آمریکا قصد دارد تا پایان سال ۱۰۰۰ متخصص را برای ارزیابی آسیب‌پذیری‌ها و توسعه سیستم‌های دفاعی جدید در بخش‌های دولتی جذب کند."
+],
+"fingerprint": "fe6e17bb7bd508c26d9f73eb6b14ba7938d3a365b7f6b6b772c035153f680c83"
 }
 ],
 "uncertain": [
@@ -5116,9 +5202,9 @@
 }
 ],
 "sent_times": [
-1796814074.6393707,
-1796814077.0472257,
-1796814079.4270422
+1796815852.9354227,
+1796815855.272202,
+1796815857.6783504
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
