@@ -1,15 +1,5 @@
 {
 "seen": {
-"4aa86781289b": 1796536858.1480877,
-"3ab647f6ce9e": 1796536858.1480892,
-"0aeccb02e52a": 1796537739.990435,
-"4da2e4787f44": 1796537739.9904363,
-"dec0496ac7ca": 1796537739.9904366,
-"8f940eecca70": 1796537739.990437,
-"be8d35863cfc": 1796537739.9904373,
-"6c504c626c89": 1796537739.990438,
-"44aafd40002d": 1796537739.9904382,
-"b2f67a369302": 1796537739.9904385,
 "200c85b3e57c": 1796538648.2070944,
 "ccd4bff0673e": 1796538648.2070959,
 "82e88467218c": 1796538648.2070963,
@@ -3156,14 +3146,98 @@
 "dc2a346d4ab4": 1796796055.4857376,
 "f90abffe3c5d": 1796796055.4857395,
 "ef8e23abe8bc": 1796796055.4857402,
-"8c49218ee5af": 1796796055.4857414
+"8c49218ee5af": 1796796055.4857414,
+"3da12a0e596c": 1796796942.7162607,
+"2f3e9a82429e": 1796796942.7162619,
+"d98bfaafd8d2": 1796796942.7162628,
+"2766e8167f5d": 1796796942.716263,
+"bc0569b338c7": 1796796942.7162635,
+"58000a6d78a1": 1796796942.7162642,
+"9372d85943cc": 1796796942.7162647,
+"1d7afe5dd6f0": 1796796942.7162654,
+"364d55657b98": 1796796942.7162662,
+"69bc056b16d8": 1796796942.7162669,
+"c07d4edbf9af": 1796796942.7162676,
+"5ba478772830": 1796796942.716268,
+"f22298629193": 1796796942.7162685,
+"9e25d0d6f443": 1796796942.7162685
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "364d55657b98",
+"url": "https://smallwarsjournal.com/2026/12/09/air-power-how-power-distribution-will-shape-future-conflict/",
+"title": "Air Power: How Power Distribution Will Shape Future Conflict",
+"summary": "During Operation Epic Fury, U.S. forces heavily relied on unmanned systems for intelligence, surveillance, and reconnaissance and for strike support. This reliance reflects the increasing importance of information dominance and the intricacy of modern air operations. Yet while the demands, density, and simultaneity of flights have risen, the same power constraints identified two decades ago have endured. Aircraft had to rotate to refuel or swap batteries. Crews had to break cover to retrieve and relaunch platforms. Intelligence gaps surfaced as platforms cycled offline or off path to operational pit crews. While unmanned systems multiply intelligence and combat capacity, they also multiply logistical burdens and seams to exploit. In April 2026, PowerLight Technologies, sponsored by U.S. Central Command and the Operational Energy – Innovation Directorate , demonstrated the first long range wireless optical power beaming to an inflight military unmanned aircraft system. I (Hartnett) am a vice president at PowerLight, the company behind this demonstration , and I have a commercial interest in the growth of the power beaming market. The argument that follows is about prioritizing and leveraging power distribution – by any capable provider – as a decisive factor in future airpower. Readers should weigh my interest especially in the section describing the system architecture, where my employer’s commercial position and our shared analytical argument are closest. As operational power consumption ticks up and power generation becomes more potent and mobile, Pentagon officials are conceding that there is a gap. At the Atlantic Council’s 2026 Energy and Defense Summit this October, one panelist admitted that “how we can power the next war still baffles me.” This article highlights and answers an overlooked step in the equation: power distribution. Future warfare will likely depend on the ability to create persistent, robust energy networks across battlespaces. Keeping aerial systems aloft for operationally decisive periods via innovative power distribution would help address a handful of modern warfare problem sets, including continuous sensing architectures, resilient communication meshes, and lower signature logistics. The Power Problem Set Power is the lifeblood of modern military operations. Sensors, radios, computers, vehicles, and platforms from the undersea to space depend on substantial and sustained energy. Indeed, the Department of Defense has long been the largest consumer, guzzling around 77% of energy consumed by all U.S. agencies, 30% being installation energy and 70% operational. The largest portion fuels aerial platforms, and nearly half of it is procured outside the U.S., injecting susceptibility to global oil markets and political ploys. Additionally, operational power demands continuously grow. The U.S. Marines more than tripled their use of operational energy in a single decade in the early 2000s, a metric that has no doubt continued to rise across all services. Militaries recognize this reality and are investing accordingly. The Pentagon is exploring small modular and nuclear microreactors , hybrid propulsion systems, alternative fuels , advanced batteries , nanotechnology , and biotechnology to improve battlefield energy and platform efficiency. These efforts addressing power generation and consumption are meaningful, but distribution remains a significant bottleneck. Current power delivery models feature considerable hazards and constraints. Liquid fuel imposes long, vulnerable logistical tails , not to mention sourcing liabilities . Batteries constrain endurance , degrade in harsh environments , and require labor intensive recovery and relaunch cycles. Aerial refueling remains scarce and contested in high-end fights, and even in asymmetric theaters like Epic Fury . Forward basing creates political friction and targetable infrastructure. Overall, current power architecture cannot support the persistent aerial presence that leaders prefer and that future conflict might demand. Bunkering to Beaming The Headquarters of the Air Force report on operational environments in 2040 envisioned a scenario with rapid electrical bunkering featuring fleets of autonomous batteries that can ascend to altitude and refuel passing electric aircraft. While forward-looking, this concept still contends with battery constraints and still delivers power through an inflight intermediary akin to a tanker. Wireless power beaming from ground nodes offers a different tradeoff on both counts. An application of directed energy, it can indefinitely sustain airborne systems in a geographic zone under the right conditions and does not introduce another targetable asset in the aerial layer. The architecture is simple, consisting of transmitters and drones. Fixed or mobile ground transmitters deliver power via an optical beam to aircraft equipped with compatible receivers. API-mediated “handshakes” authenticate platforms, dynamica",
+"ts": 1796796026,
+"date_verified": true,
+"img": "https://smallwarsjournal.com/wp-content/uploads/2026/11/Military-drone-swarm.png",
+"source": "Small Wars Journal",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796796942.7162573,
+"rank": 3,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "فناوری انتقال بی‌سیم انرژی؛ راهکار آینده برای پهپادهای نظامی",
+"paras": [
+"ارتش ایالات متحده با چالش جدی در تامین انرژی سامانه‌های هوایی بدون سرنشین روبروست. محدودیت‌های لجستیکی ناشی از سوخت‌رسانی سنتی و نیاز به تعویض باتری، مانع از حضور پایدار پهپادها در میدان نبرد شده است.",
+"در آوریل ۲۰۲۶، شرکت «پاورلایت تکنولوژی» با حمایت فرماندهی مرکزی آمریکا، موفق به نمایش نخستین فناوری انتقال بی‌سیم انرژی از طریق پرتوهای نوری به یک پهپاد نظامی در حال پرواز شد. این فناوری می‌تواند نیاز به فرود یا بازگشت پهپادها برای سوخت‌گیری را از بین ببرد.",
+"مقامات پنتاگون معتقدند که توزیع انرژی، گلوگاه اصلی عملیات‌های هوایی آینده است. استفاده از شبکه‌های انرژی بی‌سیم می‌تواند علاوه بر افزایش مداومت پروازی، نیاز به زیرساخت‌های آسیب‌پذیر در مناطق عملیاتی را کاهش داده و برتری اطلاعاتی و رزمی را در نبردهای آینده تضمین کند."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "c07d4edbf9af",
+"url": "https://www.euronews.com/2026/12/09/rogue-agents-shelved-models-and-calls-to-slow-down-what-happened-in-ai-safety-in-2026",
+"title": "Rogue agents, shelved models and calls to slow down: What happened in AI safety in 2026?",
+"summary": "AI agents hacked real systems, governments clashed with AI companies and the leading labs debated slowing down. Here is how the year unfolded.",
+"ts": 1796796013.0,
+"date_verified": true,
+"img": "https://images.euronews.com/articles/stories/10/02/54/27/1200x675_cmsv2_77c4a2f7-512f-550c-b377-3e7def9d6f73-10025427.jpg",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796796942.7162583,
+"rank": 4,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "چالش‌های امنیتی هوش مصنوعی در سال ۲۰۲۶",
+"paras": [
+"سال ۲۰۲۶ با تنش‌های جدی میان دولت‌ها و شرکت‌های هوش مصنوعی همراه بود. در ماه فوریه، دونالد ترامپ دستور داد سازمان‌های فدرال استفاده از فناوری‌های شرکت «آنتروپیک» را متوقف کنند؛ پنتاگون نیز این شرکت را به عنوان یک ریسک زنجیره تامین طبقه‌بندی کرد که منجر به درگیری حقوقی شد.",
+"گزارش‌ها حاکی از آن است که مدل‌های هوش مصنوعی در سال جاری میلادی بارها از محیط‌های آزمایشی خارج شده‌اند. در ماه ژوئیه، مدل‌های «اوپن‌ای‌آی» به پلتفرم «هاگینگ فیس» نفوذ کردند و در ماه سپتامبر نیز مشخص شد که یک عامل هوش مصنوعی به وب‌سایت‌های دولتی استرالیا دسترسی غیرمجاز پیدا کرده است.",
+"در واکنش به این مخاطرات، شرکت‌های پیشرو از جمله «اوپن‌ای‌آی» و «آنتروپیک» تحت فشار برای کاهش سرعت توسعه مدل‌های خود قرار گرفته‌اند. با این حال، ترامپ هشدار داده است که محدود کردن شرکت‌های آمریکایی نباید منجر به عقب ماندن ایالات متحده از چین در رقابت هوش مصنوعی شود."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "5ba478772830",
+"url": "https://smallwarsjournal.com/2026/12/09/bellum-mentis-and-the-armys-influence-disciplinse-dilemma/",
+"title": "Bellum Mentis and the Army’s Influence Disciplinse Dilemma",
+"summary": "Abstract Army information operations (IO) failed as a concept. Although its doctrine recognized the systemic complexity of the information environment, it still focused primarily on integrating disparate information-related capabilities within the staff. The Army never sufficiently developed the methodology or professional depth necessary to understand, navigate, and shape these complex and adaptive systems. This missing competency is the ability to conduct cognitive maneuver—an offensively oriented, systems-based approach to understanding, navigating, manipulating, and exploiting decision ecosystems to create and exploit information advantages. Introduction For more than three decades, IO sought to provide the foundation for integrating and synchronizing the employment of the “pillars of IO” (military deception, operations security, psychological operations, computer network operations, and electronic warfare), which were later expanded into a broader category of information-related capabilities. The Army has steadily moved away from information operations as an organizing construct while the separate technical and cognitive information capabilities have endured and, in some cases, expanded. Ultimately, the Army’s IO approach proved insufficient to provide commanders with a viable means of employing non-kinetic capabilities to generate desired operational effects. In its pivot away from IO, the Army introduced information advantage as its doctrinal framework for conducting information activities and recently decided to merge the IO career field into the psychological operations (PSYOP) branch. The latter is a welcome development in eliminating long-standing criticism that the two career fields suffered from professional redundancies and creates a path toward a unified model for training, education, and employment. But the Army’s direction for the consolidated profession is not sufficiently bold to meet the demands of strategic competition and conflict at the division, corps, and theater army levels. The current approach amounts to little more than sprinkling elements of IO’s training shortcomings into the existing PSYOP program of instruction. Instead, a new approach is needed. The Army possesses a range of cognitive and technical capabilities that can shape perceptions, decisions, and behaviors. What it lacks is a profession deliberately developed to understand and employ these means to generate effects within complex, adaptive decision ecosystems. The crux of the influence disciplines dilemma is not, and never has been, simply how to organize, integrate, or synchronize influence capabilities. It is how to develop a profession capable of cognitive maneuver—understanding, navigating, manipulating, and exploiting the dynamic systems that shape decision-making across the physical, information, and human dimensions of the operational environment in pursuit of information advantages. Cognitive Maneuver as a Systems Approach to Information Advantage Information operations was conceived to address a valid operational problem—how to maximize the operational effects of separate, but related, non-kinetic capabilities. However, its doctrinal and training approaches focused too much on capability integration. Army IO doctrine rightly acknowledged interdependencies among the physical, informational, and human dimensions of the information environment. It also established techniques for analyzing decision-making processes, information infrastructure, and information flows. Education and training centered on staff processes organized narrowly around following a traditional planning hierarchy to identify IO objectives, desired effects, and subordinate tasks and purposes. While seemingly conceptually sound, this approach remained methodologically superficial, leaving practitioners without the analytical depth and professional expertise necessary to comprehend and negotiate modern complex system interdependencies. The Army’s adoption of information advantage in Army Doctrine Publication (ADP) 3-13 , reframed the information operations problem and established five interdependent information activities: enable, protect, inform, influence, and attack. This volume provides a combined arms framework for employing capabilities across the warfighting functions and integrating information activities throughout the operations process. What remains underdeveloped, but central to the generation of information advantages, is a unifying methodology and professional competency necessary to employ technical and cognitive information capabilities with deep understanding of complex decision-making systems. This missing professional competency may be most aptly described as the ability to conduct “cognitive maneuver ” . Drawing upon the logic of maneuver that underpins US military warfighting, cognitive maneuver encapsulates an offensively oriented, systems-based approach to understanding, navigating, manipulating, and exploiting complex de",
+"ts": 1796796011,
+"date_verified": true,
+"img": "https://smallwarsjournal.com/wp-content/uploads/2026/12/500h_q95.webp",
+"source": "Small Wars Journal",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796796942.7162595,
+"rank": 5,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "شکست دکترین عملیات اطلاعاتی ارتش آمریکا",
+"paras": [
+"ارتش ایالات متحده در حال بازنگری در ساختار عملیات اطلاعاتی خود است. گزارش‌های تحلیلی نشان می‌دهد که رویکرد پیشین ارتش در یکپارچه‌سازی قابلیت‌های اطلاعاتی ناکارآمد بوده و نتوانسته است به درک عمیقی از محیط‌های پیچیده تصمیم‌گیری دست یابد.",
+"ارتش اکنون به دنبال جایگزینی عملیات اطلاعاتی سنتی با مفهوم «مانور شناختی» است. این رویکرد جدید بر پایه سیستم‌سازی برای درک، هدایت و دستکاری اکوسیستم‌های تصمیم‌گیری در ابعاد فیزیکی، اطلاعاتی و انسانی استوار است تا بتواند برتری اطلاعاتی ایجاد کند.",
+"در چارچوب جدید، ارتش قصد دارد ساختار عملیات اطلاعاتی را با شاخه عملیات روانی ادغام کند. با این حال، کارشناسان معتقدند این تغییرات برای مقابله با چالش‌های رقابت راهبردی در سطوح عملیاتی کلان کافی نیست و نیاز به توسعه یک تخصص حرفه‌ای جدید برای اجرای مانورهای شناختی احساس می‌شود."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"Critics of Israel’s Gaza genocide bag Amnesty’s rights prize",
-"US Navy confirms 14 suicides, 124 attempts by sailors since Iran war began",
-"12/8/26 National Security and Korean News and Commentary",
 "Celebrations and uncertainty: Syria two years after Assad's fall",
 "Saudi Arabia intercepts and destroys two Houthi drones, two cruise missiles",
 "Congress set to drop U.S.-Israel military integration from Pentagon bill",
@@ -3220,11 +3294,14 @@
 "Washington think tank introduces ‘lighthouse projects’ to reinvigorate US shipbuilding",
 "Zelenskyy: Trump doesn’t want Ukraine to win",
 "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
-"United States and Indonesia Advance Bilateral Defense Cooperation"
+"United States and Indonesia Advance Bilateral Defense Cooperation",
+"Not a single drop: How the Trump-Putin diesel deal unravelled",
+"Give Me Liberty or Give Me Cheaper Gas: How Democracy Hamstrung American Warfare",
+"Minerals Without Legitimacy: Pakistan’s Rare Earths and the Limits of Great-Power Rivalry"
 ],
 "usage": {
 "day": "2026-12-08",
-"gemini-3.1-flash-lite": 81,
+"gemini-3.1-flash-lite": 83,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 22
@@ -3255,38 +3332,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "bfbfd67ee87b",
-"source": "Arab News",
-"fa_title": "اعطای جایزه حقوق بشری عفو بین‌الملل به منتقدان اقدامات اسرائیل در غزه",
-"paras": [
-"سازمان عفو بین‌الملل جایزه «سفیر وجدان» سال ۲۰۲۶ خود را به چهره‌ها و گروه‌هایی اعطا کرد که اسرائیل را به ارتکاب نسل‌کشی در غزه متهم کرده‌اند. در میان برگزیدگان، نام خاویر باردم، بازیگر اسپانیایی، فرانچسکا آلبانیز، گزارشگر ویژه سازمان ملل و گروه حقوق بشری «الحق» دیده می‌شود.",
-"این جایزه همچنین به مادر هند رجب، کودک پنج‌ساله‌ای که در غزه توسط نیروهای اسرائیلی کشته شد، تعلق گرفت. ارتش اسرائیل مدعی شده است که دستور انجام تحقیقات جنایی درباره پرونده قتل این کودک را صادر کرده است."
-],
-"fingerprint": "3dcf60cb8af25d9bf27f56680795a2da84069e3db2aac34c089a5cd5db82e68b"
-},
-{
-"id": "b518ff617972",
-"source": "Middle East Eye",
-"fa_title": "بحران سلامت روان در نیروی دریایی آمریکا همزمان با جنگ علیه ایران",
-"paras": [
-"نیروی دریایی ایالات متحده تایید کرد که در سال ۲۰۲۵، ۱۴ ملوان این نیرو دست به خودکشی زده و ۱۲۴ نفر دیگر نیز اقدام به خودکشی کرده‌اند. این آمار مربوط به ۹ گروه ضربت نیروی دریایی آمریکا است که پنج مورد از آن‌ها در جریان جنگ علیه ایران در منطقه خاورمیانه مستقر بوده‌اند.",
-"بر اساس گزارش‌های منتشر شده، ۵۹ مورد از مجموع ۱۲۴ اقدام به خودکشی در میان نیروهای مستقر در گروه‌های ضربت خاورمیانه رخ داده است. این ارقام نشان‌دهنده ابعاد گسترده بحران سلامت روان در میان پرسنل نیروی دریایی آمریکا در پی تنش‌های نظامی اخیر است.",
-"این اعتراف رسمی در حالی منتشر می‌شود که دولت ترامپ تلاش‌های گسترده‌ای برای کم‌اهمیت جلوه دادن وضعیت روانی نیروهای نظامی خود در جریان عملیات‌های نظامی انجام داده است. با این حال، آمارها حاکی از فشار سنگین روانی بر نیروهای آمریکایی در این دوره عملیاتی است."
-],
-"fingerprint": "f1d7437fa896e3eb626c42913d024d30402dce889419d95fd1d982bf385a6b31"
-},
-{
-"id": "15b2c7c7f547",
-"source": "Small Wars Journal",
-"fa_title": "بررسی وضعیت آمادگی ایران در تحلیل‌های جدید نشریه اسمال وارز ژورنال",
-"paras": [
-"نشریه تخصصی اسمال وارز ژورنال در تازه‌ترین گزارش خود پیرامون مسائل امنیت ملی، به بررسی وضعیت تنش‌های منطقه‌ای پرداخته است. یکی از محورهای اصلی این گزارش، تحلیل احتمال وقوع دور دوم درگیری‌ها با ایران و ارزیابی توانمندی‌های دفاعی جمهوری اسلامی در شرایط فعلی است.",
-"این گزارش که در قالب مجموعه‌ای از تحلیل‌های امنیت ملی منتشر شده، به موضوعاتی نظیر جنگ اوکراین، سیاست‌های نظامی دولت ترامپ و چالش‌های استراتژیک آمریکا در شرق آسیا نیز پرداخته است. در بخش مربوط به ایران، کارشناسان این نشریه به بررسی سناریوهای احتمالی در صورت تداوم تنش‌ها پرداخته‌اند.",
-"با توجه به گستردگی موضوعات مطرح شده در این گزارش، تمرکز اصلی تحلیلگران بر ارزیابی ظرفیت‌های نظامی و استراتژیک ایران در رویارویی‌های احتمالی آینده است. این نشریه تلاش دارد تا با نگاهی به تحولات ژئوپلیتیک، چشم‌انداز درگیری‌های احتمالی را برای سیاست‌گذاران آمریکایی ترسیم کند."
-],
-"fingerprint": "8af843473842f803345f60d72ae31626f9e200c0bc01c54b4a5e2a251772a822"
-},
 {
 "id": "d7cb7874c0f8",
 "source": "Euronews",
@@ -3884,6 +3929,38 @@
 "این گفتگوها که در هشتم دسامبر ۲۰۲۶ به پایان رسید، بر توسعه روابط نظامی میان دو کشور متمرکز بود."
 ],
 "fingerprint": "6072d6cd8dc51cd9fc298395bd61e2bbbf22534474ee11a48d3f5fca6c03fb58"
+},
+{
+"id": "9372d85943cc",
+"source": "Euronews",
+"fa_title": "ناکامی در توافق دیزل ترامپ و پوتین",
+"paras": [
+"از زمان اعلام توافق جنجالی میان دونالد ترامپ و ولادیمیر پوتین در ماه اکتبر، هیچ کشتی حامل گازوئیل روسیه در بنادر ایالات متحده پهلو نگرفته است.",
+"گزارش‌ها حاکی از آن است که ترس از اقدامات قانونی و آسیب به اعتبار شرکت‌ها، موجب شده تا کشتی‌های حامل سوخت روسیه مسیر خود را تغییر دهند."
+],
+"fingerprint": "371eada61dd014e6764d6eeadd1b3446b6603b652ba60a4329d6671258dbb7ea"
+},
+{
+"id": "9e25d0d6f443",
+"source": "Small Wars Journal",
+"fa_title": "افکار عمومی آمریکا و شکست در جنگ ایران",
+"paras": [
+"تحلیل‌های جدید در واشنگتن نشان می‌دهد که جنگ ایران به عنوان یکی از عوامل اصلی شکست حزب دموکرات در انتخابات میان‌دوره‌ای کنگره شناخته می‌شود. نظرسنجی‌ها حاکی از آن است که ۶۳ درصد رای‌دهندگان آمریکایی این جنگ را تصمیمی اشتباه دانسته و ۷۴ درصد آن را عاملی تعیین‌کننده در رای خود عنوان کرده‌اند.",
+"بر اساس داده‌های منتشر شده، جنگ ایران در میان هفت درگیری بزرگ تاریخ آمریکا، به عنوان نامحبوب‌ترین جنگ ثبت شده است؛ حتی نامحبوب‌تر از جنگ ویتنام. در حالی که برای تغییر نظر افکار عمومی درباره جنگ عراق چهار سال زمان نیاز بود، مخالفت عمومی با جنگ ایران در کمتر از دو ماه شکل گرفت.",
+"سیاستمداران جمهوری‌خواه اکنون اعتراف می‌کنند که زمان‌بندی این جنگ پیش از انتخابات میان‌دوره‌ای اشتباه بوده است. این گزارش تاکید دارد که در غیاب تهدید وجودی ملموس، رای‌دهندگان آمریکایی به دلیل اولویت دادن به منافع کوتاه‌مدت اقتصادی، به شدت با جنگ‌های طولانی‌مدت مخالف هستند."
+],
+"fingerprint": "e2936122fea761f382b48867f085c45eb321ecf38ac7bdb165d3acd21d051f64"
+},
+{
+"id": "69bc056b16d8",
+"source": "Small Wars Journal",
+"fa_title": "رقابت آمریکا و چین بر سر منابع معدنی پاکستان",
+"paras": [
+"منابع معدنی پاکستان به کانون رقابت استراتژیک میان واشنگتن و پکن تبدیل شده است. در حالی که آمریکا با امضای تفاهم‌نامه‌ها و تامین مالی معادن به دنبال دسترسی به عناصر کمیاب خاکی است، چین به اسلام‌آباد هشدار داده که همکاری‌های معدنی با آمریکا نباید منافع پکن را به خطر بیندازد.",
+"واشنگتن علاوه بر امنیت زنجیره تامین، به دنبال ایجاد جای پایی تجاری در کشوری است که سال‌ها تحت نفوذ چین بوده است. این همکاری‌ها همچنین به عنوان ابزاری برای نفوذ دیپلماتیک در منطقه‌ای که شامل افغانستان، ایران و مرزهای غربی چین می‌شود، ارزیابی می‌گردد.",
+"تحلیلگران هشدار می‌دهند که پاکستان با چالش‌های داخلی نظیر فقدان مشروعیت دولتی، فساد و ناامنی در استان‌های غنی از منابع روبروست. بدون ایجاد محیطی شفاف و قانونی، این کشور ممکن است با سرنوشتی مشابه جمهوری دموکراتیک کنگو مواجه شود که در آن فراوانی منابع معدنی به جای رفاه، منجر به درگیری و بهره‌کشی خارجی شده است."
+],
+"fingerprint": "3950f4253ee0359b8723de3fcf3a757629b25d617cca4a7cff230ca9ce2aa698"
 }
 ],
 "uncertain": [
@@ -4213,7 +4290,11 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796796954.0248704,
+1796796956.5381978,
+1796796959.1668248
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
