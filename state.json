@@ -1,12 +1,5 @@
 {
 "seen": {
-"c95268408b7e": 1796589954.763759,
-"76260d7a02b9": 1796589954.7637599,
-"957d7561aaf4": 1796589954.76376,
-"a72d32e9a001": 1796589954.7637608,
-"4ed90247a17c": 1796589954.7637615,
-"0720a49d05f6": 1796589954.763762,
-"cfa9abec8747": 1796590847.7378514,
 "cc5aef5ca922": 1796590873.9630246,
 "e9277b9bf557": 1796590873.9630256,
 "f2e58b86d35a": 1796590873.9630263,
@@ -3528,14 +3521,130 @@
 "00fcf79ef6a5": 1796849136.9225388,
 "dffc8a116ca6": 1796849136.9225392,
 "12eb2eb4c421": 1796849136.9225395,
-"e71850998639": 1796849136.9225397
+"e71850998639": 1796849136.9225397,
+"c2650a62aed9": 1796850045.9128504,
+"5a3f1fcd4310": 1796850055.772354,
+"8c1ea0300295": 1796850055.7723553,
+"b89f648999f3": 1796850055.7723556,
+"621d6a18454f": 1796850055.772356,
+"474395830792": 1796850055.7723565,
+"91a9147d793e": 1796850055.7723565,
+"941e61bebb60": 1796850055.7723575,
+"b96dd6c5e2e1": 1796850055.7723582,
+"26336bc6fe32": 1796850055.7723582,
+"a0741a92d0f2": 1796850055.7723587,
+"71ee2eeee0fd": 1796850055.7723591,
+"0a7cd1ac0bb3": 1796850055.7723594,
+"0015e5b50e37": 1796850055.7723596,
+"da5a4a25db20": 1796850055.7723598,
+"840856c66d6b": 1796850055.7723606,
+"f683d2c0cc8f": 1796850055.772361,
+"3cf9eb68de17": 1796850055.7723613,
+"47016963c56a": 1796850055.7723615
 },
-"pending": [],
-"ready": [],
+"pending": [
+{
+"id": "da5a4a25db20",
+"url": "https://www.arabnews.com/middle-east/jordan-upholds-death-sentence-over-deadly-amman-stabbing-3015863",
+"title": "Jordan upholds death sentence over deadly Amman stabbing",
+"summary": "AMMAN: Jordan’s highest appeals court on Wednesday upheld the death sentence of a man convicted of a terrorist attack that killed a police officer and wounded another in the capital Amman last month. The Court of Cassation upheld a ruling issued by the State Security Court on Nov. 25, making the sentence final and no longer subject to appeal, according to state news agency Petra. The defendant was convicted of killing Corporal Jawad Al-Salaytah and wounding Captain Firas Al-Ananzeh in a stabbing",
+"ts": 1796849199.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796850055.7723522,
+"rank": 8,
+"priority": "normal"
+},
+{
+"id": "f683d2c0cc8f",
+"url": "https://www.abc.net.au/news/2026-12-10/woolworths-cyber-attack-dec-10/107482302",
+"title": "Live: Woolworths investigation ongoing as cyber attacks continue",
+"summary": "Woolworths is still investigating the two cyber attacks that forced it to take its platforms offline as NAB announces it has also been targeted. Follow live.",
+"ts": 1796849135,
+"date_verified": true,
+"img": "https://live-production.wcms.abc-cdn.net.au/7b7a9205773f9c1c7f9f238200c5fb5f?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485",
+"source": "ABC News",
+"country": "استرالیا",
+"lang": "انگلیسی",
+"added": 1796850055.772353,
+"rank": 9,
+"priority": "normal"
+}
+],
+"ready": [
+{
+"id": "26336bc6fe32",
+"url": "https://nosi.org/2026/12/09/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part/",
+"title": "Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part",
+"summary": "The War Zone – Adm. Daryl Caudle says the Navy has figured out how to use USVs but not how to deploy and sustain them across an ocean.",
+"ts": 1796849604,
+"date_verified": true,
+"img": "https://2.gravatar.com/avatar/b788c136c272484654e7bee8b3787971bce7784a708e3dff6f3825ea2f5c4412?s=96&d=identicon&r=G",
+"source": "NOSI",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796850055.7723489,
+"rank": 4,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "چالش نیروی دریایی آمریکا در استقرار و پشتیبانی فراملی شناورهای بدون سرنشین",
+"paras": [
+"امیرال داریل کاودل، از فرماندهان ارشد نیروی دریایی آمریکا تأکید کرد که نحوه به‌کارگیری شناورهای بدون سرنشین مشخص شده، اما چالش اصلی این نیرو استقرار و پشتیبانی مداوم از این قایق‌های پهپادی در عرض اقیانوس‌ها است."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "b96dd6c5e2e1",
+"url": "https://nosi.org/2026/12/09/denmark-acquires-orca-usvs-as-first-step-toward-a-hybrid-naval-fleet/",
+"title": "Denmark Acquires ORCA USVs as First Step Toward a Hybrid Naval Fleet",
+"summary": "Naval News – The Danish Ministry of Defence has decided to procure domestically built ORCA unmanned surface vessels (USVs) for the Royal Danish Navy, marking an initial move toward a hybrid fleet that pairs crewed warships with autonomous maritime systems.",
+"ts": 1796849808,
+"date_verified": true,
+"img": "https://2.gravatar.com/avatar/b788c136c272484654e7bee8b3787971bce7784a708e3dff6f3825ea2f5c4412?s=96&d=identicon&r=G",
+"source": "NOSI",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796850055.7723503,
+"rank": 5,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "خرید شناورهای بدون سرنشین اورکا توسط دانمارک برای تشکیل ناوگان ترکیبی",
+"paras": [
+"وزارت دفاع دانمارک تصمیم گرفته است شناورهای سطح‌رو بدون سرنشین (USV) مدل «اورکا» ساخت داخل را برای نیروی دریایی این کشور خریداری کند. این اقدام نخستین گام دانمارک به سوی ایجاد یک ناوگان ترکیبی متشکل از شناورهای رزمی باسرنشین و سامانه‌های خودمختار دریاپایه است."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "840856c66d6b",
+"url": "https://www.al-monitor.com/originals/2026/12/ukraine-us-and-european-negotiators-discuss-further-peace-talks-security",
+"title": "Ukraine, US and European negotiators discuss further peace talks, security guarantees",
+"summary": "KYIV, Dec 9 (Reuters) - Officials from Ukraine, the US and Europe discussed how to advance talks to achieve a settlement in the war with Russia, as well as security guarantees and post-war reconstruction, the head of the Ukrainian delegation said on Wednesday. \"We have agreed positions on the future of the talks process,\" Rustem Umerov wrote on Telegram after what he described as a weekly virtual meeting of the parties.",
+"ts": 1796849192,
+"date_verified": true,
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-09T201217Z_1_LYNXMPEMB820U_RTROPTP_3_UKRAINE-CRISIS-TALKS.JPG?h=c9f93661&itok=u-b9A0Dp",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796850055.772351,
+"rank": 6,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "رایزنی اوکراین، آمریکا و اروپا درباره تضمین‌های امنیتی و مذاکرات صلح",
+"paras": [
+"رستم اومروف، رئیس هیئت مذاکره‌کننده اوکراین، از برگزاری نشست مجازی هفتگی با مقامات آمریکایی و اروپایی برای بررسی روند مذاکرات صلح با روسیه، تضمین‌های امنیتی و بازسازی پس از جنگ خبر داد. وی تأکید کرد طرفین بر سر تدوین مواضع مشترک برای ادامه گفتگوها توافق کرده‌اند.",
+"مذاکرات سه‌جانبه با میانجی‌گری آمریکا ماه گذشته در ابوظبی پس از وقفه‌ای نه ماهه از سر گرفته شد. همچنین جارد کوشنر و استیو ویتکاف، فرستادگان دونالد ترامپ، با یوری اوشاکوف دستیار کرملین درباره نهایی‌کردن تبادل بزرگ زندانیان میان روسیه و اوکراین گفتگو کردند.",
+"بر اساس اظهارات کوشنر، توافق برای تبادل زندانیان در جریان دور اخیر نشست‌های سه‌جانبه صلح به دست آمده است و تلاش‌ها برای اجرای آن ادامه دارد."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"Israel re-arrests prominent Palestinian leftist academic",
-"Israel’s Knesset overturns Netanyahu’s judicial reforms",
-"Iran negotiator says he ordered US warship strike amid high-stakes peace negotiations with JD Vance",
 "Israel re-arrests prominent Palestinian leftist academic",
 "Iran ‘highly likely’ behind cyber-attack on UK company, says security minister",
 "UK summons Iranian envoy after British-Iranian man charged with espionage",
@@ -3592,14 +3701,17 @@
 "Austria extends compulsory military service amid Russia-Ukraine war",
 "Army to test aerial jammer at Fort Bragg this spring",
 "Rubio says US will wait for Israel’s new government before assessing its approach to Iran",
-"Israel’s next security cabinet: former military chiefs, veteran politicians and three women"
+"Israel’s next security cabinet: former military chiefs, veteran politicians and three women",
+"Coalition deal indicates Eisenkot will act to rein in settler violence, settlement expansion",
+"USAF Fighter Drones Flying 1,700 Miles Unescorted Across The Country Is A Big Deal",
+"China unveils new submarine hunting capabilities as it seeks to protect aircraft carriers"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 32,
+"gemini-3.1-flash-lite": 33,
 "gemini-3.6-flash": 8,
 "gemini-3.5-flash-lite": 17,
-"gemini-3.5-flash": 7
+"gemini-3.5-flash": 8
 },
 "exhausted": {},
 "models": {
@@ -3622,37 +3734,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "ef4540533581",
-"source": "Arab News",
-"fa_title": "بازداشت مجدد استاد چپ‌گرای فلسطینی توسط اسرائیل",
-"paras": [
-"نظامیان اسرائیلی خالده جرار، استاد دانشگاه و فعال برجسته چپ‌گرای فلسطینی را در منزلش در رام‌الله دوباره بازداشت کردند. جرار پیشتر در جریان توافق آتش‌بس غزه از زندان آزاد شده بود."
-],
-"fingerprint": "2cea78be4a870d7c12f513bf77cd4d013f774aa7d48f672d75f25233594b8e03"
-},
-{
-"id": "a9263d5b63b4",
-"source": "Al Jazeera",
-"fa_title": "لغو قانون اصلاحات قضایی نتانیاهو در کنست",
-"paras": [
-"پارلمان اسرائیل در رای‌گیری روز چهارشنبه با ۶۵ رای موافق در برابر ۴۴ رای مخالف، قانون تغییر ترکیب کمیته انتصاب قضات را که در دولت بنیامین نتانیاهو تصویب شده بود، لغو کرد.",
-"این اقدام نخستین گام قانون‌گذاری بزرگ بلوک گادی آیزنکوت برای عقب‌راندن سیاست‌های دولت قبلی محسوب می‌شود و تنها یک روز پیش از رای‌گیری سرنوشت‌ساز کنست برای رای اعتماد به دولت جدید انجام شده است.",
-"لغو اصلاحات قضایی یکی از وعده‌های اصلی انتخاباتی آیزنکوت بود. این قانون که ماه گذشته به اجرا درآمد، نفوذ سیاسی در انتصاب قضات را افزایش داده و موجی از اعتراضات سراسری را در اسرائیل برانگیخته بود."
-],
-"fingerprint": ""
-},
-{
-"id": "5c1d042f4933",
-"source": "New York Post",
-"fa_title": "روایت قالیباف از دستور شلیک به ناوهای آمریکایی",
-"paras": [
-"محمدباقر قالیباف، رئیس مجلس ایران، اعلام کرد که در جریان مذاکرات فشرده فروردین‌ماه در اسلام‌آباد با جی‌دی ونس، معاون رئیس‌جمهور آمریکا، به فرماندهان نظامی دستور داده بود در صورت پیشروی ناوهای آمریکایی از یک نقطه مشخص، بلافاصله به آن‌ها شلیک کنند.",
-"به گفته قالیباف، پس از اعلام این موضوع به طرف آمریکایی در اتاق مذاکره، مقامات آمریکایی پیگیری کرده و ناوها پس از دریافت دستور عقب‌نشینی توقف کردند. وی همچنین تاکید کرد که هیئت ایرانی در آن زمان مجوز مذاکره درباره برنامه هسته‌ای را از رهبر ایران نداشت.",
-"این مذاکرات پس از اعلام آتش‌بس در آوریل ۲۰۲۶ انجام شد، اما به دلیل اختلافات شدید بر سر عبور و مرور دریایی و تحریم‌ها، گفتگوها شکست خورد و به محاصره دریایی و درگیری‌های بعدی منجر گردید."
-],
-"fingerprint": "18963c0e133528128f42be0b5d3e8bce33296cae3fe07b0ac0a989322d9f40a5"
-},
 {
 "id": "4c25c254bac8",
 "source": "Al-Monitor",
@@ -4259,6 +4340,35 @@
 "تحلیلگران درباره کارآمدی این ترکیب دچار چنددستگی هستند؛ موافقان این تنوع را ساختاری برای جلوگیری از جمود فکری و ایجاد balance میان ابعاد نظامی و غیرنظامی می‌دانند، اما منتقدان بر این باورند که اکثریت اعضا به جریان میانه-چپ گرایش دارند و ممکن است در اتخاذ تصمیمات سخت امنیتی رویکردی بیش از حد سازش‌کارانه در پیش بگیرند."
 ],
 "fingerprint": "b75085dede8577644df6b7908213b2be71b49f63a88b0860345bc991781575a2"
+},
+{
+"id": "47016963c56a",
+"source": "Times of Israel",
+"fa_title": "جزئیات توافق ائتلافی آیزنکوت برای مهار خشونت شهرک‌نشینان و توسعه شهرک‌سازی",
+"paras": [
+"اسناد منتشر شده توسط حزب «یاشار» نشان می‌دهد توافق ائتلافی گادی آیزنکوت بر اولویت دادن به ملاحظات امنیتی، حفاظت از فضای مانور دیپلماتیک اسرائیل و مقابله با جرایم ناسیونالیستی و مهار خشونت شهرک‌نشینان در کرانه باختری تأکید دارد."
+],
+"fingerprint": "e5ce9f1a1eb6ce6bba5907095e1942fef41f0148b88122224f4c28b41bd1f07d"
+},
+{
+"id": "621d6a18454f",
+"source": "The War Zone",
+"fa_title": "پرواز مستقل ۳۱۰۰ کیلومتری پهپادهای رزمی نیروی هوایی آمریکا بدون اسکورت",
+"paras": [
+"دو فروند پهپاد خودمختار YFQ-42 و دو فروند YFQ-44 متعلق به نیروی هوایی آمریکا مسافتی در حدود ۱۷۰۰ مایل دریایی (بیش از ۳۱۰۰ کیلومتر) را از پایگاه کریک در نوادا تا پایگاه تیندال در فلوریدا بدون اسکورت هواپیماهای مراقب و بدون سوخت‌گیری هوایی طی کردند تا در رزمایش Emerald Flag شرکت کنند.",
+"تروی مینک، معاون وزیر نیروی هوایی آمریکا، و ژنرال دیل وایت با تأکید بر برد عملیاتی بالای این پهپادها اعلام کردند که این پرواز طولانی‌برد و خودمختار نشان‌دهنده مقرون‌به‌صرفه بودن و قدرت کشندگی بالای این سامانه‌ها در آینده است. این پهپادها بخشی از برنامه «هواپیماهای رزمی همکاری‌کننده» (CCA) هستند.",
+"طراحی مسیر و پرواز این پهپادها در فضای هوایی غیرنظامی آمریکا با هماهنگی کامل اداره هوانوردی فدرال (FAA) و بر اساس مقررات و مجوزهای مربوطه انجام شد. هدایت‌کنندگان انسانی در طول مسیر با کنترلرهای ترافیک جوی زمین در ارتباط بودند تا امنیت پرواز تضمین شود."
+],
+"fingerprint": "ea2200cb08e3b3e37e7047f1b3f9d53b2a9c5cdb24f9d2eea53cc98b203dd2f4"
+},
+{
+"id": "474395830792",
+"source": "NOSI",
+"fa_title": "رونمایی چین از بالگرد ضدزیردریایی پایه ناو برای حفاظت از ناوهای هواپیمابر",
+"paras": [
+"چین در بزرگ‌ترین نمایشگاه جوی خود در ژوهای از یک بالگرد جدید ضدزیردریایی پایه ناو رونمایی کرد. تحلیل‌گران بر این باورند که این اقدام در راستای تامین حفاظت هوایی برای ناوگروه‌های هواپیمابر چین در برابر زیردریایی‌ها انجام شده است."
+],
+"fingerprint": "5bf075e91803b21c0c78810c3cad6a1473e9b6219ac1d6a560a4efe63809f75b"
 }
 ],
 "uncertain": [
@@ -4636,8 +4746,9 @@
 }
 ],
 "sent_times": [
-1796849147.552762,
-1796849150.1087012
+1796850064.5508096,
+1796850067.0706198,
+1796850069.5224223
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
