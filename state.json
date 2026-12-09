@@ -1,9 +1,5 @@
 {
 "seen": {
-"fc89ddd90156": 1796546734.526879,
-"9f0e83f0777e": 1796546734.527005,
-"72eda83088b3": 1796546740.0079083,
-"e41b9b1ad457": 1796546740.0079095,
 "573deb5b5258": 1796547653.876561,
 "c7992d12200f": 1796547653.8765619,
 "61980879d1a6": 1796547653.876562,
@@ -3193,7 +3189,14 @@
 "913590244a6a": 1796805065.2333302,
 "092c8b09868a": 1796805065.233331,
 "505fd00ef660": 1796805065.2333312,
-"f7c161c3abc3": 1796805065.233332
+"f7c161c3abc3": 1796805065.233332,
+"5a097e76ebb0": 1796805938.4138849,
+"a051821cf78b": 1796805940.6063492,
+"b66bece5220c": 1796805940.6063502,
+"5301c71fa6d4": 1796805940.606351,
+"ad349a05d28b": 1796805940.6063514,
+"7c3e36f4be23": 1796805940.6063519,
+"0f54dbcd30ec": 1796805940.6063526
 },
 "pending": [
 {
@@ -3290,6 +3293,53 @@
 "added": 1796802407.7901344,
 "rank": 4,
 "priority": "normal"
+},
+{
+"id": "a051821cf78b",
+"url": "https://www.euronews.com/2026/12/09/uk-police-charge-iranian-british-man-with-spying-on-foreign-office-staff-for-iran",
+"title": "UK police charge Iranian-British man with spying on Foreign Office staff for Iran",
+"summary": "Foreign minister Ed Miliband responded by summoning the Iranian ambassador, saying he was \"appalled by the allegations.\"",
+"ts": 1796805788,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796805940.6063404,
+"rank": 0,
+"priority": "normal",
+"update_of": "ff2a4fa8abe0",
+"previous_post": {
+"id": "ff2a4fa8abe0",
+"fa_title": "احضار سفیر ایران در لندن توسط وزارت خارجه بریتانیا",
+"paras": [
+"دولت بریتانیا در پی اتهام جاسوسی علیه یک فرد به نفع ایران، سفیر جمهوری اسلامی در لندن را احضار کرد.",
+"این اقدام دیپلماتیک پس از مطرح شدن اتهام جاسوسی از کارکنان دفتر امور خارجه بریتانیا صورت گرفته و نشان‌دهنده افزایش تنش‌ها میان دو کشور است."
+]
+}
+},
+{
+"id": "ad349a05d28b",
+"url": "https://www.euronews.com/video/2026/12/09/video-shows-damage-to-riyadhs-landmark-kingdom-tower-after-houthi-strike",
+"title": "Video shows damage to Riyadh’s landmark Kingdom Tower after Houthi strike",
+"summary": "Images show damage to one of Saudi Arabia's tallest skyscrapers after Yemen's Houthi rebels struck Riyadh for the third time in less than a week. Saudi authorities say 13 people were injured, including six foreign nationals, as regional tensions continue to escalate.",
+"ts": 1796805017,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796805940.6063466,
+"rank": 1,
+"priority": "normal",
+"update_of": "c83286b075f6",
+"previous_post": {
+"id": "c83286b075f6",
+"fa_title": "۱۳ مجروح در پی اصابت پرتابه به برجی در ریاض",
+"paras": [
+"سازمان دفاع مدنی عربستان اعلام کرد که در پی اصابت پرتابه شلیک‌شده توسط انصارالله یمن به برجی در ریاض، ۱۳ نفر مجروح شدند. این حمله منجر به خسارات مادی به ساختمان شده و مقامات در حال بررسی نوع پرتابه استفاده شده هستند."
+]
+}
 }
 ],
 "ready": [
@@ -3511,7 +3561,7 @@
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 3,
+"gemini-3.1-flash-lite": 4,
 "gemini-3.6-flash": 1
 },
 "exhausted": {},
