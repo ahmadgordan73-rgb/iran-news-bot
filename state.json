@@ -1,10 +1,5 @@
 {
 "seen": {
-"589924e8dce6": 1796534132.904934,
-"16ab8cc80905": 1796534132.9051154,
-"c487b7a21895": 1796534135.8937309,
-"a4d61d21eb73": 1796534135.8937323,
-"89b3e05c7c74": 1796534135.8937328,
 "e4693e74cfd3": 1796535043.678329,
 "afea22f92600": 1796535931.9208739,
 "1cffd7c0b6ee": 1796535937.6035557,
@@ -3150,24 +3145,13 @@
 "cd24628dd982": 1796792545.7046838,
 "6e60140111fa": 1796792545.704685,
 "0c6b5994255b": 1796792545.7046854,
-"8a3a065efc8f": 1796792545.704686
+"8a3a065efc8f": 1796792545.704686,
+"2a8561117057": 1796793346.3084407,
+"a74527a02469": 1796793346.3084426,
+"b30793806a02": 1796793346.308443
 },
-"pending": [
-{
-"id": "a08866a15c12",
-"url": "https://www.pacom.mil/Media/News/News-Articles/Article/4671844/united-states-and-indonesia-advance-bilateral-defense-cooperation/",
-"title": "United States and Indonesia Advance Bilateral Defense Cooperation",
-"summary": "JAKARTA, Indonesia — The United States and Indonesia advanced shared defense priorities and reaffirmed their commitment to strengthening military-to-military cooperation during the 2026 United States–Indonesia Bilateral Defense Discussions, which concluded Dec. 8, 2026.",
-"ts": 1796774940,
-"date_verified": true,
-"img": "https://media.defense.gov/2026/Dec/08/2004042199/600/400/0/261208-Z-RV808-1487.JPG",
-"source": "INDOPACOM",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796777139.9727573,
-"rank": 5,
-"priority": "normal"
-},
+"pending": [],
+"ready": [
 {
 "id": "815a63fcf25d",
 "url": "https://www.arabnews.com/middle-east/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737",
@@ -3181,35 +3165,40 @@
 "lang": "انگلیسی",
 "added": 1796791541.8946598,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "افزایش ۷۳ میلیون کیلومتری مسیر پروازها به دلیل محدودیت‌های حریم هوایی ایران",
+"paras": [
+"انجمن بین‌المللی حمل‌ونقل هوایی (IATA) اعلام کرد که تنش‌های مرتبط با ایران و محدودیت‌های حریم هوایی ناشی از آن، شرکت‌های هواپیمایی را مجبور کرده است تا ۷۳.۳ میلیون کیلومتر مسیر اضافی طی کنند.",
+"این نهاد بین‌المللی تاکید کرد که تغییر مسیر پروازها منجر به افزایش قابل توجه مصرف سوخت و انتشار گازهای گلخانه‌ای شده است."
+],
+"format_version": 3,
+"short_format": true
 },
 {
-"id": "cd24628dd982",
-"url": "https://www.timesofisrael.com/saudi-arabia-reports-13-wounded-in-houthi-missile-strike-on-iconic-riyadh-tower/",
-"title": "Saudi Arabia reports 13 wounded in Houthi missile strike on iconic Riyadh tower",
-"summary": "Saudi authorities say six foreign nationals, including a Palestinian, among those injured in attack by Iran-backed rebel group on Kingdom Centre",
-"ts": 1796791881.0,
+"id": "a08866a15c12",
+"url": "https://www.pacom.mil/Media/News/News-Articles/Article/4671844/united-states-and-indonesia-advance-bilateral-defense-cooperation/",
+"title": "United States and Indonesia Advance Bilateral Defense Cooperation",
+"summary": "JAKARTA, Indonesia — The United States and Indonesia advanced shared defense priorities and reaffirmed their commitment to strengthening military-to-military cooperation during the 2026 United States–Indonesia Bilateral Defense Discussions, which concluded Dec. 8, 2026.",
+"ts": 1796774940,
 "date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
+"img": "https://media.defense.gov/2026/Dec/08/2004042199/600/400/0/261208-Z-RV808-1487.JPG",
+"source": "INDOPACOM",
+"country": "آمریکا",
 "lang": "انگلیسی",
-"added": 1796792545.704678,
-"rank": 0,
+"added": 1796777139.9727573,
+"rank": 5,
 "priority": "normal",
-"update_of": "369c5de7936d",
-"previous_post": {
-"id": "369c5de7936d",
-"fa_title": "جزئیات جدید از حمله انصارالله یمن به برج کینگدام در ریاض",
+"limited_access": true,
+"fa_title": "تقویت همکاری‌های دفاعی و نظامی میان آمریکا و اندونزی",
 "paras": [
-"مقامات سعودی اعلام کردند حمله موشکی انصارالله یمن به برج کینگدام در ریاض، ۱۳ مجروح بر جای گذاشته است که شامل ۷ شهروند سعودی و ۶ تبعه خارجی می‌شود. ترکی المالکی، سخنگوی ائتلاف سعودی، مدعی شد پدافند هوایی این ائتلاف دو موشک بالستیک را رهگیری و منهدم کرده است.",
-"شاهزاده ولید بن طلال، از مالکان این برج، ضمن تایید اصابت پرتابه به ساختمان، از آغاز عملیات ترمیم خسارات وارده خبر داد. خبرگزاری فرانسه و رویترز نیز گزارش دادند که نیروهای امدادی و پلیس منطقه العلیا را مسدود کرده‌اند.",
-"این حمله پس از هشدار سه‌شنبه یحیی سریع، سخنگوی نظامی انصارالله، صورت گرفت که برج کینگدام را هدفی مشروع خوانده و خواستار تخلیه آن شده بود. این حادثه در حالی رخ می‌دهد که در روزهای اخیر، برج الفیصلیه و دیگر تاسیسات عربستان نیز هدف حملات مشابه قرار گرفته بودند."
-]
-}
+"ایالات متحده و اندونزی در پایان نشست‌های دوجانبه دفاعی سال ۲۰۲۶ در جاکارتا، بر تعهد خود برای تقویت همکاری‌های نظامی و پیشبرد اولویت‌های دفاعی مشترک تاکید کردند.",
+"این گفتگوها که در هشتم دسامبر ۲۰۲۶ به پایان رسید، بر توسعه روابط نظامی میان دو کشور متمرکز بود."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"ready": [],
 "posted_titles": [
 "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
 "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes",
@@ -3274,7 +3263,7 @@
 ],
 "usage": {
 "day": "2026-12-08",
-"gemini-3.1-flash-lite": 74,
+"gemini-3.1-flash-lite": 76,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 22
