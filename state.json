@@ -3508,7 +3508,19 @@
 "906d7245e745": 1796843757.8221266,
 "224a28cbb538": 1796843757.8221269,
 "13e0d491798b": 1796843757.822128,
-"3b8c76f29cee": 1796843757.822129
+"3b8c76f29cee": 1796843757.822129,
+"4c7f40f3d002": 1796844643.6340337,
+"c342cadb67a0": 1796844643.634109,
+"1cd8e9a9db15": 1796844646.5724363,
+"d9dcf3035a2c": 1796844646.5724373,
+"56a9494e825e": 1796844646.572438,
+"7543a842a539": 1796844646.572439,
+"a6d08d4f12a6": 1796844646.5724397,
+"dba81b82cba5": 1796844646.5724401,
+"ec98bef9efd7": 1796844646.5724404,
+"1a8def95950f": 1796844646.5724406,
+"60d522a483a6": 1796844646.572441,
+"841f70c33b8e": 1796844646.5724413
 },
 "pending": [
 {
@@ -4211,6 +4223,66 @@
 "added": 1796830265.681636,
 "rank": 9,
 "priority": "normal"
+},
+{
+"id": "7543a842a539",
+"url": "https://www.euronews.com/2026/12/09/austria-extends-compulsory-military-service-amid-russia-ukraine-war",
+"title": "Austria extends compulsory military service amid Russia-Ukraine war",
+"summary": "Austria’s parliament has voted to extend compulsory military service from six to nine months in the country’s most significant overhaul of its conscription system in two decades, amid growing concerns over European security.",
+"ts": 1796844255,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796844646.5724263,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "a6d08d4f12a6",
+"url": "https://breakingdefense.com/2026/12/army-to-test-aerial-jammer-at-fort-bragg-this-spring/",
+"title": "Army to test aerial jammer at Fort Bragg this spring",
+"summary": "The Long-Range Airborne Electronic Warfare is the follow-on program to the now-discontinued Multi-Function EW Air Large, a pod that was mounted on the MQ-1C Gray Eagle.",
+"ts": 1796844119,
+"date_verified": true,
+"img": "",
+"source": "Breaking Defense",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796844646.5724313,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "1a8def95950f",
+"url": "https://www.forbes.com/sites/zacharyfolk/2026/12/09/fed-unanimously-votes-to-raise-interest-rates-even-after-trumps-appeal/",
+"title": "Fed Unanimously Votes To Raise Interest Rates—Even After Trump’s Appeal",
+"summary": "The Fed’s FOMC voted to raise interest rates to 4%-4.25% on Wednesday, with a hawkish outlook for more hikes next year.",
+"ts": 1796843356,
+"date_verified": true,
+"img": "https://imageio.forbes.com/specials-images/imageserve/6b194d831bab82cdfdd8cc49/0x0.jpg?width=960&precrop=2001%2C1126%2Cx0%2Cy153",
+"source": "Forbes",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796844646.572434,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "dba81b82cba5",
+"url": "https://www.ynetnews.com/article/skeadmweqe",
+"title": "Israel’s attorney general closes investigations into Miri Regev, Eli Cohen and Gilad Kariv",
+"summary": "Ahead of the new government's swearing-in, Gali Baharav-Miara announces the closure of the diplomatic passport and classified document leak cases, citing evidentiary difficulties, and ends the investigation into Regev, citing insufficient grounds to continue",
+"ts": 1796843982,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796844646.572435,
+"rank": 3,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4385,7 +4457,7 @@
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 27,
+"gemini-3.1-flash-lite": 28,
 "gemini-3.6-flash": 8,
 "gemini-3.5-flash-lite": 17,
 "gemini-3.5-flash": 5
