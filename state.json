@@ -1,13 +1,5 @@
 {
 "seen": {
-"1fc6e9f7aff3": 1796544932.4119482,
-"ddf4b74048e2": 1796544936.6316588,
-"67c30c4a8b07": 1796544936.6316595,
-"134060c2d3a6": 1796544936.6316602,
-"d9fa6e7ecbb5": 1796544936.6316605,
-"1cc8c1bb2216": 1796544936.6316607,
-"c81180b14cc2": 1796544936.631661,
-"142cc94d4461": 1796544936.6316614,
 "5a097e76ebb0": 1796545840.9249308,
 "e078c296da0e": 1796545845.3515134,
 "451a6057c564": 1796545845.3515146,
@@ -3173,7 +3165,25 @@
 "005987bb8d49": 1796803261.3937078,
 "cd1d9f157f0b": 1796803261.3937082,
 "a5c48f946aa6": 1796803261.393709,
-"ce4e372dc790": 1796803261.39371
+"ce4e372dc790": 1796803261.39371,
+"1cbae6e400bf": 1796804155.816538,
+"61528c2055df": 1796804155.8165407,
+"916d93e81600": 1796804155.816542,
+"a19291cce365": 1796804155.8165433,
+"1143547e702d": 1796804155.8165448,
+"5fdfa2c52f98": 1796804155.8165457,
+"3e24835a7b6f": 1796804155.8165472,
+"51f486bcc12a": 1796804155.816548,
+"32d16fefcfad": 1796804161.181702,
+"8ed7163a5bee": 1796804161.1817029,
+"756e342b96c4": 1796804161.1817036,
+"c99e1b0b700c": 1796804161.1817048,
+"566bf532775b": 1796804161.1817057,
+"b5182f5a50b9": 1796804161.1817064,
+"76b325a36ebe": 1796804161.181707,
+"f7d7b6a395e7": 1796804161.1817074,
+"ba752d28db39": 1796804161.181708,
+"6f96392c8220": 1796804161.1817083
 },
 "pending": [
 {
@@ -3267,89 +3277,64 @@
 "added": 1796803261.3937013,
 "rank": 3,
 "priority": "normal"
+},
+{
+"id": "f7d7b6a395e7",
+"url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss",
+"title": "North Korea fires possible ballistic missile into the sea",
+"summary": "This is a breaking news story.",
+"ts": 1796802226,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796804161.1816883,
+"rank": 0,
+"priority": "urgent"
+},
+{
+"id": "8ed7163a5bee",
+"url": "https://www.arabnews.com/world/uk-summons-iran-ambassador-over-man-charged-with-spying-3015759",
+"title": "UK summons Iran ambassador over man charged with spying",
+"summary": "The UK government has summoned the Iranian ambassador following charges of espionage against an individual. This diplomatic move highlights tensions between the two nations.",
+"ts": 1796803673.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796804161.1816945,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "ba752d28db39",
+"url": "https://www.aljazeera.com/gallery/2026/12/9/photos-roads-blocked-in-beirut-as-hezbollah-calls-nationwide-shutdown?traffic_source=rss",
+"title": "Photos: Roads blocked in Beirut as Hezbollah calls for nationwide shutdown",
+"summary": "Roads in Beirut paralysed as the group protests against judicial scrutiny, prompting fears of wider unrest in Lebanon.",
+"ts": 1796801871,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796804161.1816978,
+"rank": 2,
+"priority": "normal",
+"update_of": "26a3a74ad902",
+"previous_post": {
+"id": "26a3a74ad902",
+"fa_title": "فراخوان حزب‌الله برای اعتصاب سراسری در لبنان",
+"paras": [
+"در پی تشدید تنش‌ها بر سر تصمیم دولت لبنان برای پیگرد قضایی ۱۳ نفر به اتهام نگهداری مواد منفجره، حزب‌الله خواستار اعتصاب عمومی و برگزاری تظاهرات گسترده از روز ۹ دسامبر شد. این فراخوان در حالی صادر می‌شود که حامیان این گروه برای هشت شب متوالی در اعتراض به اقدامات قضایی علیه اعضای خود دست به تجمع زده‌اند.",
+"اعتراضات در بیروت و مناطق دیگر لبنان در روزهای اخیر به دلیل ارجاع پرونده کشف مواد منفجره به شورای قضایی، عالی‌ترین مرجع رسیدگی به پرونده‌های امنیتی، شدت یافته است. نیروهای ارتش لبنان نیز برای کنترل وضعیت در برخی مناطق مداخله کرده‌اند.",
+"این تحولات نشان‌دهنده شکاف عمیق میان حامیان حزب‌الله و نهادهای قضایی لبنان است. دولت لبنان بر پیگیری قاطعانه این پرونده تأکید دارد، در حالی که معترضان با مسدود کردن مسیرها و برگزاری تجمعات، خواستار توقف روند قضایی علیه این گروه شده‌اند."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "2d40a0478dd2",
-"url": "https://www.euronews.com/video/2026/12/09/winter-floods-swamp-gaza-displacement-camps-14-million-at-risk",
-"title": "Winter floods swamp Gaza displacement camps, 1.4 million at risk",
-"summary": "After heavy rains flood Gaza displacement camps, 1.4 million Palestinians face ruined shelters and rising health risks, prompting urgent UN recovery calls.",
-"ts": 1796802133,
-"date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/02/63/67/1200x675_cmsv2_17ec870b-ed49-5d15-a3c0-671dc4013812-10026367.jpg",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796802407.7901318,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "بحران سیل در اردوگاه‌های آوارگان غزه",
-"paras": [
-"بارش‌های شدید زمستانی در روزهای اخیر موجب جاری شدن سیل در اردوگاه‌های آوارگان در نوار غزه شده و شرایط زندگی را برای حدود ۱.۴ میلیون فلسطینی که در پناهگاه‌های موقت به سر می‌برند، وخیم‌تر کرده است. تصاویر منتشرشده از غزه، خان‌یونس و الزوایده، صدها چادر محاصره‌شده در آب و گل‌ولای را نشان می‌دهد.",
-"سازمان ملل تخمین می‌زند که از اوایل نوامبر تاکنون حدود ۴۰ هزار پناهگاه در غزه آسیب دیده یا تخریب شده‌اند. زیرساخت‌های ضعیف و نبود سیستم‌های زهکشی مناسب، جوامع آواره را در برابر طوفان‌های زمستانی به‌شدت آسیب‌پذیر کرده است.",
-"شوکو نودا، مدیر دفتر بحران برنامه توسعه سازمان ملل، ضمن بازدید از غزه بر وضعیت اسفبار آوارگانی که بارها مجبور به جابه‌جایی شده‌اند، تأکید کرد. سازمان ملل علاوه بر کمک‌های اضطراری، خواستار ارائه راهکارهای مسکن پایدار و بازسازی خدمات ضروری برای بهبود وضعیت در غزه شده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "51449cdd154e",
-"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/united-torah-judaism-demands-housing-ministry-in-coalition-talks/000001a2-5960-dcd2-a3ee-fb6eec910000",
-"title": "UTJ demands Housing Ministry; Eisenkot wants to save it for Shas if it joins coalition",
-"summary": "According to sources, the coalition talks are now in the home stretch. Both sides believe Shas will join the government later on, following the swearing-in",
-"ts": 1796800426,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-5960-dcd2-a3ee-fb6eee5a0000/6c/8f/c954085d4c2ab41cee51df7f7801/426614-2.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796801445.92753,
-"rank": 2,
-"priority": "normal",
-"update_of": "790a8a34f8b3",
-"previous_post": {
-"id": "790a8a34f8b3",
-"fa_title": "تلاش آیزنکوت برای تغییر ائتلاف حریدی‌ها در مذاکرات سیاسی",
-"paras": [
-"گزارش‌ها از درز جزئیات توافقی میان گادی آیزنکوت و حزب «یهودیت توراتی متحد» حکایت دارد که هدف آن قانونی کردن معافیت سربازی برای طلاب مدارس دینی است. این موضوع به تنش‌های سیاسی در اسرائیل دامن زده است.",
-"این توافق که با واکنش‌های متفاوتی روبروست، تلاشی برای برهم زدن بلوک حریدی‌های حامی نتانیاهو و تغییر موازنه قدرت در مذاکرات جاری تلقی می‌شود."
-]
-},
-"limited_access": true,
-"fa_title": "اختلاف بر سر وزارت مسکن در مذاکرات ائتلافی اسرائیل",
-"paras": [
-"در جریان مذاکرات برای تشکیل دولت در اسرائیل، حزب «یهودیت توراتی متحد» خواستار تصدی وزارت مسکن شده است. در مقابل، حزب «یشار» به رهبری گادی آیزنکوت قصد دارد این وزارتخانه را برای حزب حریدی «شاس» در صورت پیوستن به ائتلاف حفظ کند.",
-"این کشمکش بر سر مناصب کلیدی در حالی رخ می‌دهد که مهلت قانونی برای تشکیل دولت رو به پایان است و رقابت میان احزاب برای سهم‌خواهی از کابینه شدت گرفته است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "d8581b97b454",
-"url": "https://www.euronews.com/2026/12/09/brussels-makes-its-move-to-rebalance-trade-with-china",
-"title": "Brussels makes its move to rebalance trade with China",
-"summary": "Good morning. Luca Bertuzzi writing your Wednesday newsletter. On today's edition: Brussels finally shows its hand on China, Donald Trump puts US troops and Ukraine aid on the table in his budget fight, and EU ambassadors may reach an agreement on a three-year extension of Russian sanctions today.",
-"ts": 1796801425,
-"date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/02/55/71/1200x675_cmsv2_12879e61-e4c7-5214-953b-18fa8df83a51-10025571.jpg",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796802407.7901332,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تهدید ترامپ به خروج نیروهای آمریکایی از اروپا",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، در جریان بن‌بست بودجه‌ای با دموکرات‌ها، تهدید کرده است که در صورت عدم توافق تا ۱۱ دسامبر، نیروهای آمریکایی را از اروپا و آسیا خارج کرده و کمک‌های مالی به اوکراین را قطع خواهد کرد. این تهدید که در شبکه اجتماعی «تروث سوشال» مطرح شد، امنیت اروپا را به ابزاری برای چانه‌زنی بودجه‌ای تبدیل کرده است.",
-"در همین حال، کمیسیون اروپا بسته تجاری جدیدی را برای کاهش وابستگی به چین رونمایی کرد. این بسته شامل ابزارهایی برای مقابله با فشارهای اقتصادی و محدود کردن دسترسی به بازار واحد در موارد خاص است. این اقدامات در حالی صورت می‌گیرد که بروکسل به دنبال بازنگری در روابط تجاری با پکن است.",
-"همزمان، دیپلمات‌های اتحادیه اروپا در حال بررسی بسته جدید تحریم‌ها علیه روسیه هستند. در واشنگتن نیز، جارد کوشنر اعلام کرد که نمایندگان نظامی آمریکا، اوکراین و متحدان غربی برای بحث درباره ترتیبات امنیتی پس از جنگ در اوکراین، در بروکسل گرد هم خواهند آمد."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "72d9253e6541",
 "url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
@@ -3386,9 +3371,6 @@
 }
 ],
 "posted_titles": [
-"$145 Million USAF Contract for Dual-Mode Variant APKWS Includes 200 Prototypes, BAE Says",
-"Yashar and UTJ reportedly aiming to finalize coalition deal overnight",
-"Smoke seen rising above the Olaya district in central Riyadh",
 "Rights group links amputation of Palestinian teen’s leg to prison scabies outbreak",
 "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
 "Space Force working to speed shift to maneuverable sats: CSO Schiess",
@@ -3445,11 +3427,14 @@
 "Oil prices inch up amid shipping risks, even as US crude stocks rise",
 "Iran declares public shutdown over flu outbreak and gas shortages",
 "Iran closely monitoring differences between Netanyahu, Eisenkot amid US pressure, expert says",
-"Hezbollah calls for nationwide strike as Lebanon protests escalate"
+"Hezbollah calls for nationwide strike as Lebanon protests escalate",
+"Winter floods swamp Gaza displacement camps, 1.4 million at risk",
+"UTJ demands Housing Ministry; Eisenkot wants to save it for Shas if it joins coalition",
+"Brussels makes its move to rebalance trade with China"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 1
+"gemini-3.1-flash-lite": 2
 },
 "exhausted": {},
 "models": {
@@ -3472,38 +3457,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ec4e854f7f3f",
-"source": "Defense Daily",
-"fa_title": "قرارداد ۱۴۵ میلیون دلاری نیروی هوایی آمریکا برای موشک‌های هدایت‌شونده",
-"paras": [
-"شرکت بی‌ای‌ئی سیستمز اعلام کرد که قراردادی به ارزش ۱۴۵ میلیون دلار برای تحویل ۲۰۰ نمونه اولیه از نسخه دوحالته سامانه تسلیحاتی دقیق «APKWS» به نیروی هوایی آمریکا منعقد کرده است.",
-"این سامانه که پیش‌تر تنها به عنوان کیت هدایت‌شونده ارائه می‌شد، اکنون به عنوان یک سیستم موشکی هوا‌به‌هوا با جستجوگر مادون قرمز پیشرفته و فیوز مجاورتی با قابلیت کشندگی بالا عرضه خواهد شد.",
-"همزمان، مقامات پنتاگون اعلام کردند که برای پوشش نیازهای حیاتی مهمات در سال‌های مالی ۲۰۲۶ و ۲۰۲۷، به حدود ۴۵ میلیارد دلار بودجه تکمیلی نیاز دارند که در حال بررسی در کنگره است."
-],
-"fingerprint": "37ca3d7e325917e743518094d40b7d86d4d91bb31ddf83614353698ea367b512"
-},
-{
-"id": "3d3f3aff062c",
-"source": "Times of Israel",
-"fa_title": "حمله موشکی به برج کینگدام در ریاض",
-"paras": [
-"گزارش‌ها حاکی از اصابت یک پرتابه به برج کینگدام در مرکز ریاض است. این حادثه همزمان با تلاش‌های سیاسی برای تشکیل دولت جدید در اسرائیل رخ داده است.",
-"منابع خبری از مشاهده دود در منطقه العلیا ریاض خبر داده‌اند. هنوز جزئیات بیشتری از ماهیت این پرتابه و خسارات احتمالی آن منتشر نشده است."
-],
-"fingerprint": "78b6d39c373537a17dc0b7e97faf11650387f237e270a25f319299f8be2560a7"
-},
-{
-"id": "0254be93bb96",
-"source": "Middle East Eye",
-"fa_title": "اصابت پرتابه به برج کینگدام در ریاض",
-"paras": [
-"خبرنگاران در ریاض از اصابت یک پرتابه به برج کینگدام در مرکز پایتخت عربستان خبر دادند. این حادثه که با برخاستن ستون‌های دود از منطقه العلیا همراه بود، پس از هشدارهای قبلی انصارالله یمن مبنی بر هدف قرار دادن این ساختمان رخ داده است.",
-"تصاویر منتشر شده نشان می‌دهد که نمایشگرهای نوری نمای بیرونی برج آسیب جدی ندیده‌اند، اما شاهدان عینی از مشاهده یک موشک در حال حرکت به سمت زمین در مرکز ریاض خبر داده‌اند.",
-"این حمله در حالی صورت گرفته که انصارالله یمن پیش‌تر تهدید کرده بود که این برج نمادین را هدف قرار خواهد داد. مقامات سعودی هنوز بیانیه رسمی درباره جزئیات این حمله منتشر نکرده‌اند."
-],
-"fingerprint": "25d6444d2fa0ff577a76af4373de328d61ea0eb3f8b31cd483e0e5121b32a839"
-},
 {
 "id": "ac376c99e2bc",
 "source": "Arab News",
@@ -4103,6 +4056,38 @@
 "این تحولات نشان‌دهنده شکاف عمیق میان حامیان حزب‌الله و نهادهای قضایی لبنان است. دولت لبنان بر پیگیری قاطعانه این پرونده تأکید دارد، در حالی که معترضان با مسدود کردن مسیرها و برگزاری تجمعات، خواستار توقف روند قضایی علیه این گروه شده‌اند."
 ],
 "fingerprint": "98f333875e081788e5cfde1a39ef1994a667046dde49181a68159bc073d9d9fb"
+},
+{
+"id": "2d40a0478dd2",
+"source": "Euronews",
+"fa_title": "بحران سیل در اردوگاه‌های آوارگان غزه",
+"paras": [
+"بارش‌های شدید زمستانی در روزهای اخیر موجب جاری شدن سیل در اردوگاه‌های آوارگان در نوار غزه شده و شرایط زندگی را برای حدود ۱.۴ میلیون فلسطینی که در پناهگاه‌های موقت به سر می‌برند، وخیم‌تر کرده است. تصاویر منتشرشده از غزه، خان‌یونس و الزوایده، صدها چادر محاصره‌شده در آب و گل‌ولای را نشان می‌دهد.",
+"سازمان ملل تخمین می‌زند که از اوایل نوامبر تاکنون حدود ۴۰ هزار پناهگاه در غزه آسیب دیده یا تخریب شده‌اند. زیرساخت‌های ضعیف و نبود سیستم‌های زهکشی مناسب، جوامع آواره را در برابر طوفان‌های زمستانی به‌شدت آسیب‌پذیر کرده است.",
+"شوکو نودا، مدیر دفتر بحران برنامه توسعه سازمان ملل، ضمن بازدید از غزه بر وضعیت اسفبار آوارگانی که بارها مجبور به جابه‌جایی شده‌اند، تأکید کرد. سازمان ملل علاوه بر کمک‌های اضطراری، خواستار ارائه راهکارهای مسکن پایدار و بازسازی خدمات ضروری برای بهبود وضعیت در غزه شده است."
+],
+"fingerprint": "b8a5a310bd15c842938cb1a0860731ab803f5d034e1e64bb56185d90c6f1370a"
+},
+{
+"id": "51449cdd154e",
+"source": "Haaretz",
+"fa_title": "اختلاف بر سر وزارت مسکن در مذاکرات ائتلافی اسرائیل",
+"paras": [
+"در جریان مذاکرات برای تشکیل دولت در اسرائیل، حزب «یهودیت توراتی متحد» خواستار تصدی وزارت مسکن شده است. در مقابل، حزب «یشار» به رهبری گادی آیزنکوت قصد دارد این وزارتخانه را برای حزب حریدی «شاس» در صورت پیوستن به ائتلاف حفظ کند.",
+"این کشمکش بر سر مناصب کلیدی در حالی رخ می‌دهد که مهلت قانونی برای تشکیل دولت رو به پایان است و رقابت میان احزاب برای سهم‌خواهی از کابینه شدت گرفته است."
+],
+"fingerprint": "61dc5940694c7c7232293ca1f3ea56527651a98a10912a349928b88b4f10c155"
+},
+{
+"id": "d8581b97b454",
+"source": "Euronews",
+"fa_title": "تهدید ترامپ به خروج نیروهای آمریکایی از اروپا",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، در جریان بن‌بست بودجه‌ای با دموکرات‌ها، تهدید کرده است که در صورت عدم توافق تا ۱۱ دسامبر، نیروهای آمریکایی را از اروپا و آسیا خارج کرده و کمک‌های مالی به اوکراین را قطع خواهد کرد. این تهدید که در شبکه اجتماعی «تروث سوشال» مطرح شد، امنیت اروپا را به ابزاری برای چانه‌زنی بودجه‌ای تبدیل کرده است.",
+"در همین حال، کمیسیون اروپا بسته تجاری جدیدی را برای کاهش وابستگی به چین رونمایی کرد. این بسته شامل ابزارهایی برای مقابله با فشارهای اقتصادی و محدود کردن دسترسی به بازار واحد در موارد خاص است. این اقدامات در حالی صورت می‌گیرد که بروکسل به دنبال بازنگری در روابط تجاری با پکن است.",
+"همزمان، دیپلمات‌های اتحادیه اروپا در حال بررسی بسته جدید تحریم‌ها علیه روسیه هستند. در واشنگتن نیز، جارد کوشنر اعلام کرد که نمایندگان نظامی آمریکا، اوکراین و متحدان غربی برای بحث درباره ترتیبات امنیتی پس از جنگ در اوکراین، در بروکسل گرد هم خواهند آمد."
+],
+"fingerprint": "383fc28aa9c0afd8fc4ad84e5e59eaea920b1fff2dbc600e818d5a4fc15f6365"
 }
 ],
 "uncertain": [
@@ -4433,9 +4418,9 @@
 }
 ],
 "sent_times": [
-1796802423.5747247,
-1796802426.0468621,
-1796802428.509515
+1796804161.7493956,
+1796804164.182703,
+1796804166.6302495
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
