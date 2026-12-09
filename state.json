@@ -1,8 +1,5 @@
 {
 "seen": {
-"4cfa0fbb62db": 1796533257.5197837,
-"62cf6d6699a7": 1796533257.5197845,
-"de1b9b3753ca": 1796533257.5197852,
 "589924e8dce6": 1796534132.904934,
 "16ab8cc80905": 1796534132.9051154,
 "c487b7a21895": 1796534135.8937309,
@@ -3147,7 +3144,13 @@
 "a693b810884d": 1796791541.894663,
 "815a63fcf25d": 1796791541.8946645,
 "1680bc512c60": 1796791541.8946648,
-"951b991bd5e8": 1796791541.894665
+"951b991bd5e8": 1796791541.894665,
+"42b1be9abe42": 1796792447.3983824,
+"550408bc1f14": 1796792447.3983865,
+"cd24628dd982": 1796792545.7046838,
+"6e60140111fa": 1796792545.704685,
+"0c6b5994255b": 1796792545.7046854,
+"8a3a065efc8f": 1796792545.704686
 },
 "pending": [
 {
@@ -3179,86 +3182,35 @@
 "added": 1796791541.8946598,
 "rank": 0,
 "priority": "normal"
-}
-],
-"ready": [
-{
-"id": "2cb6ca43253a",
-"url": "https://www.aljazeera.com/news/2026/12/8/senate-votes-on-us-iran-nuclear-deal?traffic_source=rss",
-"title": "What happens next as Senate votes not to block US-Saudi nuclear deal?",
-"summary": "Experts say questions about the US-Saudi nuclear agreement remain unanswered, leading to proliferation fears.",
-"ts": 1796773774,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18648c-1796760716.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1796774454.9648714,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "شکست طرح کنگره برای مسدودسازی توافق هسته‌ای آمریکا و عربستان",
-"paras": [
-"طرح پیشنهادی در مجلس سنای آمریکا برای جلوگیری از توافق همکاری هسته‌ای غیرنظامی با عربستان سعودی با ۴۹ رأی موافق در برابر ۵۰ رأی مخالف شکست خورد. این نتیجه راه را برای اجرای این توافق ۳۰ ساله هموار می‌کند که به عربستان اجازه می‌دهد با استفاده از فناوری و تجهیزات آمریکایی، برنامه هسته‌ای غیرنظامی خود را توسعه دهد.",
-"این توافق که شامل یک مطالعه دوساله برای غنی‌سازی اورانیوم است، به دلیل نبود پروتکل الحاقی و کاهش استانداردهای نظارتی بین‌المللی با انتقاداتی مواجه شده است. سناتور جف مرکلی هشدار داد که این توافق می‌تواند آغازگر مسابقه تسلیحات هسته‌ای در خاورمیانه باشد، اما حامیان آن معتقدند این توافق شفاف و برای منافع استراتژیک آمریکا سودمند است.",
-"با وجود تصویب این توافق در سنا، یک مقام رسمی دولت آمریکا تأکید کرد که نهایی شدن این قرارداد منوط به پیوستن عربستان سعودی به «پیمان ابراهیم» و عادی‌سازی روابط با اسرائیل است؛ شرطی که در متن توافق ارائه‌شده به کنگره ذکر نشده بود."
-],
-"format_version": 3,
-"short_format": false
 },
 {
-"id": "cc2fc5dc7095",
-"url": "https://nypost.com/2026/12/08/us-news/cia-propped-up-corrupt-and-completely-manufactured-study-to-downplay-havana-syndrome-damning-report-concludes/",
-"title": "CIA propped up ‘corrupt and completely manufactured’ study to downplay Havana Syndrome, damning report concludes",
-"summary": "Officials at the CIA have actively \"misled\" the public on the mysterious Havana Syndrome ailment that has long plagued US personnel overseas for years, a damning report found.",
-"ts": 1796771502,
+"id": "cd24628dd982",
+"url": "https://www.timesofisrael.com/saudi-arabia-reports-13-wounded-in-houthi-missile-strike-on-iconic-riyadh-tower/",
+"title": "Saudi Arabia reports 13 wounded in Houthi missile strike on iconic Riyadh tower",
+"summary": "Saudi authorities say six foreign nationals, including a Palestinian, among those injured in attack by Iran-backed rebel group on Kingdom Centre",
+"ts": 1796791881.0,
 "date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2025-fbi-director-kash-patel-150047710.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1796771740.5264802,
-"rank": 3,
+"added": 1796792545.704678,
+"rank": 0,
 "priority": "normal",
-"limited_access": false,
-"fa_title": "گزارش کمیته اطلاعات مجلس نمایندگان آمریکا درباره لاپوشانی سندرم هاوانا",
+"update_of": "369c5de7936d",
+"previous_post": {
+"id": "369c5de7936d",
+"fa_title": "جزئیات جدید از حمله انصارالله یمن به برج کینگدام در ریاض",
 "paras": [
-"گزارش جدید کمیته اطلاعات مجلس نمایندگان آمریکا حاکی از آن است که مقامات سازمان سیا و جامعه اطلاعاتی این کشور، افکار عمومی را درباره «سندرم هاوانا» گمراه کرده‌اند. جمهوری‌خواهان این کمیته اعلام کردند که نهادهای اطلاعاتی با تکیه بر یک مطالعه «ساختگی و فاسد»، تلاش کردند این عارضه و منشأ آن را کم‌اهمیت جلوه دهند.",
-"طبق این گزارش، سیا با اعمال نفوذ بر روند ارجاع بیماران به مطالعات مؤسسه ملی سلامت (NIH)، در نتایج تحقیقات مداخله کرده است. این در حالی است که بیش از ۱۴۰۰ پرسنل آمریکایی در خارج از کشور به علائمی همچون سرگیجه، کاهش شنوایی و مشکلات شناختی دچار شده‌اند و گمانه‌زنی‌ها درباره استفاده دشمنان خارجی از سلاح‌های انرژی پالسی همچنان مطرح است.",
-"ریک کرافورد، رئیس کمیته اطلاعات، ضمن انتقاد شدید از عملکرد سیا، وعده داد که در کنگره آینده برای پاسخگو کردن عاملان این دستکاری‌های اطلاعاتی تلاش کند. این گزارش پس از بررسی ۴۵ هزار صفحه سند و ۷۴ مصاحبه تهیه شده و بار دیگر بحث‌ها درباره سلامت پرسنل آمریکایی و احتمال حملات هدفمند را زنده کرده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "79efbc075651",
-"url": "https://www.defensenews.com/industry/2026/12/08/washington-think-tank-introduces-lighthouse-projects-to-reinvigorate-us-shipbuilding/",
-"title": "Washington think tank introduces ‘lighthouse projects’ to reinvigorate US shipbuilding",
-"summary": "The Navy must institute a three-pronged approach to revitalize an ailing shipbuilding industry and breathe new life into the maritime industrial base, according to a Washington think tank. The Atlantic Council’s Revitalizing US Shipbuilding Task Force released a report on Monday recommending three major initiatives: a new privately operated, government-supported shipyard to test advanced technologies, standardized modular designs across the fleet and the establishment of regional manufacturing hubs across the U.S. to boost the workforce and shore up supply chains. “The United States is struggling to build ships and submarines,” the report said. “Decades of contraction in the overall US industrial base, the growing complexity of warship and submarine designs, government regulation methods, a diminished focus on naval architecture and design within the US Navy, a belief that large-scale conflicts were no longer likely, and other factors have served to weaken overall US shipbuilding capacity and capability.” The Navy has invested billions of dollars in building new ships over the past two decades but has not increased its number of ships. The service currently has 286 battle force ships in its fleet as of Nov. 1 and aims to increase that number to 398 by 2056, according to its 2027 shipbuilding plan. A 2025 U.S. Government Accountability Office report found that the Navy’s fleet expansion goals do not align with the historical output of the industrial base it relies on. As a result, the U.S. shipbuilding industry has consistently experienced delays and run over budget. The Atlantic Council’s task force includes former Chief of Naval Operations Adm. Lisa Franchetti, former Defense Secretary Mark Esper and George Moutafis, CEO of shipbuilding manufacturer Fincantieri Marine Group, among others. The task force calls on the Navy to build a new DOD-supported shipyard by fiscal 2035 that focuses on testing new shipbuilding methods that incorporate robotics and cutting-edge technologies to manufacture ships; prioritizes uniform technology and swappable designs that allow quicker timeframes and reduced costs for maintenance and production; and invests in regional manufacturing hubs to strengthen supply chains, increase the size of the maritime workforce and test out new technology. In order to accomplish these three major “lighthouse projects,” as the task force refers to them, the Atlantic Council listed six methodology approaches that must be first implemented. Those include adopting digital and robotic manufacturing tools already used in other industries, establishing a secure internet platform to share shipbuilding data between the DoD and industry partners and improving working and housing conditions for the shipbuilding workforce to help recruit and retain shipyard workers. “Shipyards are not modern or compelling places to work, and a massive talent gap exists in Navy and US manufacturing engineering,” the report said. “The yards often date to World War II, are in economically depressed but high-cost areas, or in remote locations with few amenities for workers and their families.” The task force also advocates for the continued investment in building new ships, the reorganization and streamlining of Navy offices dedicated to shipbuilding so that clear oversight guidelines prevent overlap and a mandate that requires 100 percent functional design be completed before construction on new ships begins. The latter would help to prevent extra costs from accruing after the start of construction. Franchetti discussed the report during a live panel on Monday at the Atlantic Council’s headquarters in Washington. She offered optimism about the report’s feasibility, recalling lessons learned in the aftermath of the attack on Pearl Harbor, in which the Imperial Japanese Navy killed 2,403 Americans and sank or damaged 21 ships. She pointed to the U.S. shipbuilding industry’s rapid expansion during World War II, when 18 shipyards built 2,710 Liberty cargo ships between 1941 and 1945. Over the course of a few years, that amounted to “about three ships every two days,” Franchetti said.",
-"ts": 1796776985,
-"date_verified": true,
-"img": "https://one.sightlinemg.com/wp-content/uploads/2026/08/5596973.jpg.jpg",
-"source": "Defense News",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796777139.972755,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "پیشنهاد شورای آتلانتیک برای احیای صنعت کشتی‌سازی آمریکا",
-"paras": [
-"شورای آتلانتیک در گزارشی جدید، راهکاری سه مرحله‌ای برای احیای صنعت کشتی‌سازی آمریکا ارائه داد که شامل ایجاد یک کارخانه کشتی‌سازی خصوصی با حمایت دولت، استانداردسازی طراحی‌های ماژولار و ایجاد مراکز تولید منطقه‌ای است. این گزارش تاکید می‌کند که صنعت کشتی‌سازی آمریکا به دلیل دهه‌ها کاهش سرمایه‌گذاری و پیچیدگی‌های طراحی، در حال حاضر با چالش‌های جدی مواجه است.",
-"نیروی دریایی آمریکا قصد دارد تعداد ناوگان خود را از ۲۸۶ فروند فعلی به ۳۹۸ فروند تا سال ۲۰۵۶ برساند، اما گزارش‌ها نشان می‌دهد اهداف توسعه‌ای با توان تولید فعلی همخوانی ندارد. این طرح پیشنهادی بر استفاده از فناوری‌های رباتیک، بهبود شرایط کاری کارگران و ساده‌سازی نظارت‌های اداری برای کاهش هزینه‌ها و زمان ساخت تاکید دارد.",
-"دریاسالار لیزا فرانچتی، رئیس سابق عملیات دریایی، با اشاره به درس‌های دوران جنگ جهانی دوم، نسبت به اجرای این طرح ابراز خوش‌بینی کرد. وی یادآور شد که در آن دوره، آمریکا توانست با بسیج کارخانه‌ها، سرعت تولید کشتی را به شکل چشمگیری افزایش دهد و اکنون نیز نیاز به بازسازی زیرساخت‌های صنعتی برای رقابت‌های آینده است."
-],
-"format_version": 3,
-"short_format": false
+"مقامات سعودی اعلام کردند حمله موشکی انصارالله یمن به برج کینگدام در ریاض، ۱۳ مجروح بر جای گذاشته است که شامل ۷ شهروند سعودی و ۶ تبعه خارجی می‌شود. ترکی المالکی، سخنگوی ائتلاف سعودی، مدعی شد پدافند هوایی این ائتلاف دو موشک بالستیک را رهگیری و منهدم کرده است.",
+"شاهزاده ولید بن طلال، از مالکان این برج، ضمن تایید اصابت پرتابه به ساختمان، از آغاز عملیات ترمیم خسارات وارده خبر داد. خبرگزاری فرانسه و رویترز نیز گزارش دادند که نیروهای امدادی و پلیس منطقه العلیا را مسدود کرده‌اند.",
+"این حمله پس از هشدار سه‌شنبه یحیی سریع، سخنگوی نظامی انصارالله، صورت گرفت که برج کینگدام را هدفی مشروع خوانده و خواستار تخلیه آن شده بود. این حادثه در حالی رخ می‌دهد که در روزهای اخیر، برج الفیصلیه و دیگر تاسیسات عربستان نیز هدف حملات مشابه قرار گرفته بودند."
+]
+}
 }
 ],
+"ready": [],
 "posted_titles": [
-"Eisenkot will inherit a country 'in intensive care,' ex-Israeli national security chief warns",
-"Iraqi charged with plotting synagogue attacks in Germany, Sweden",
-"Iran strikes Qatari tanker as Gulf states project new regional security reality",
 "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
 "Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes",
 "China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns",
@@ -3315,11 +3267,14 @@
 "Masses rally in Syria to celebrate two years since Assad’s fall",
 "Eisenkot's real prize in a UTJ deal: Breaking Netanyahu's Haredi bloc",
 "US-Israel integration measures dropped from defense bill, sources say",
-"US Navy says aircraft carrier strike groups reported 14 suicides this year"
+"US Navy says aircraft carrier strike groups reported 14 suicides this year",
+"What happens next as Senate votes not to block US-Saudi nuclear deal?",
+"CIA propped up ‘corrupt and completely manufactured’ study to downplay Havana Syndrome, damning report concludes",
+"Washington think tank introduces ‘lighthouse projects’ to reinvigorate US shipbuilding"
 ],
 "usage": {
 "day": "2026-12-08",
-"gemini-3.1-flash-lite": 73,
+"gemini-3.1-flash-lite": 74,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 22
@@ -3350,38 +3305,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "b28562480171",
-"source": "ynet",
-"fa_title": "هشدار مقام سابق امنیتی اسرائیل درباره وضعیت وخیم کشور",
-"paras": [
-"ایال هولاتا، رئیس پیشین شورای امنیت داخلی رژیم صهیونیستی، در کنفرانسی با توصیف وضعیت اسرائیل به بیماری در بخش مراقبت‌های ویژه، نسبت به فرسایش مشروعیت این رژیم هشدار داد. او با وجود ادعای دستاوردهای نظامی، تأکید کرد که اسرائیل با تهدیدات امنیتی، بحران حاکمیت و کاهش مشروعیت بین‌المللی مواجه است.",
-"هولاتا با اشاره به ضربات نظامی به حماس، حزب‌الله و برنامه هسته‌ای و موشکی ایران در ژوئن ۲۰۲۵، تصریح کرد که هیچ‌کدام از این تهدیدات به‌طور کامل از بین نرفته‌اند. وی از دولت خواست برای حفظ حمایت دونالد ترامپ، اولویت‌های امنیتی را به مسیر عادی بازگرداند و از تنش‌های تاکتیکی غیرضروری پرهیز کند.",
-"این مقام سابق همچنین نسبت به خطر واقعی تحریم‌های بین‌المللی هشدار داد و گفت که اسرائیل به دلیل رفتارهای سیاسی و داخلی، جایگاه خود را در نزد جامعه جهانی از دست داده است. وی خشونت داخلی و عدم حاکمیت قانون را نیز تهدیدی جدی برای امنیت ملی اسرائیل برشمرد."
-],
-"fingerprint": "01b2bb78a8cc65b33c885d67d78afeacda76c1458cee8e8db6bb451c943e178a"
-},
-{
-"id": "e5b7faae2fed",
-"source": "Times of Israel",
-"fa_title": "متهم عراقی به طراحی حمله به کنیسه‌ها در آلمان و سوئد بازداشت شد",
-"paras": [
-"یک تبعه عراقی به اتهام برنامه‌ریزی برای حمله به کنیسه‌ها در آلمان و سوئد تحت پیگرد قرار گرفت. این فرد همچنین متهم است که به نیابت از یک گروه تروریستی مرتبط با ایران، در حال تدارک حمله به یک شهروند سوئدی با پیوندهای یهودی بوده است.",
-"طبق گزارش‌ها، این گروه تروریستی مسئولیت چندین حمله در اروپا را پس از آغاز جنگ ایران بر عهده گرفته بود."
-],
-"fingerprint": "e8b99f5533edfd27d9e03fd0ebdebd2a9bc8b7f2f06cd8fc0ea5df6b9c327f9d"
-},
-{
-"id": "0d55366dbd6d",
-"source": "Euronews",
-"fa_title": "حمله به نفتکش قطری در خلیج فارس و تداوم تنش‌های دریایی",
-"paras": [
-"نیروهای ایرانی دوشنبه شب یک نفتکش حامل گاز طبیعی مایع متعلق به شرکت حمل‌ونقل گاز قطر را در خلیج فارس هدف قرار دادند. شرکت مالک این کشتی با نام «ام صلال» اعلام کرد که این نفتکش توسط یک شیء ناشناس مورد اصابت قرار گرفته، اما این حادثه تلفات جانی در میان خدمه در پی نداشته است.",
-"وزارت خارجه قطر در واکنش به این اقدام، آن را رفتاری بی‌پروا و غیرمسئولانه خواند و از ایران خواست تا تمامی اقدامات خصمانه علیه کشورهای همسایه را متوقف کند. این حمله در حالی رخ داد که عباس عراقچی، وزیر امور خارجه ایران، اخیراً در مجمع دوحه حضور یافته و بر آمادگی ایران برای پایان دادن به جنگ و ایجاد ساختار امنیتی جدید در منطقه تأکید کرده بود.",
-"این رخداد در چارچوب تنش‌های مداوم در تنگه هرمز و در واکنش به محاصره دریایی بنادر ایران توسط ایالات متحده صورت گرفته است. سپاه پاسداران انقلاب اسلامی پیش‌تر تأکید کرده بود که در صورت عدم امکان صادرات نفت ایران، هیچ‌کس قادر به انتقال انرژی از این مسیر نخواهد بود. اسکات بسنت، وزیر خزانه‌داری آمریکا نیز همزمان بر تداوم فشار اقتصادی بر ایران تأکید کرد."
-],
-"fingerprint": "b2702006290caca05753a767d6d6864f6f76a80466d06c18b47666b753b169b2"
-},
 {
 "id": "9a6750c3cb52",
 "source": "Al Jazeera",
@@ -3978,6 +3901,39 @@
 "این آمار میان کشتی‌هایی که ماه‌ها در دریا و در وضعیت جنگی بوده‌اند و آن‌هایی که اعزام نشده‌اند، پراکندگی گسترده‌ای دارد و الگوی واحدی برای دلایل این حوادث ارائه نمی‌دهد."
 ],
 "fingerprint": "2379d69eca9b85633215b8de2aba7f3867a8ff6993853aaa563467cdf4187930"
+},
+{
+"id": "2cb6ca43253a",
+"source": "Al Jazeera",
+"fa_title": "شکست طرح کنگره برای مسدودسازی توافق هسته‌ای آمریکا و عربستان",
+"paras": [
+"طرح پیشنهادی در مجلس سنای آمریکا برای جلوگیری از توافق همکاری هسته‌ای غیرنظامی با عربستان سعودی با ۴۹ رأی موافق در برابر ۵۰ رأی مخالف شکست خورد. این نتیجه راه را برای اجرای این توافق ۳۰ ساله هموار می‌کند که به عربستان اجازه می‌دهد با استفاده از فناوری و تجهیزات آمریکایی، برنامه هسته‌ای غیرنظامی خود را توسعه دهد.",
+"این توافق که شامل یک مطالعه دوساله برای غنی‌سازی اورانیوم است، به دلیل نبود پروتکل الحاقی و کاهش استانداردهای نظارتی بین‌المللی با انتقاداتی مواجه شده است. سناتور جف مرکلی هشدار داد که این توافق می‌تواند آغازگر مسابقه تسلیحات هسته‌ای در خاورمیانه باشد، اما حامیان آن معتقدند این توافق شفاف و برای منافع استراتژیک آمریکا سودمند است.",
+"با وجود تصویب این توافق در سنا، یک مقام رسمی دولت آمریکا تأکید کرد که نهایی شدن این قرارداد منوط به پیوستن عربستان سعودی به «پیمان ابراهیم» و عادی‌سازی روابط با اسرائیل است؛ شرطی که در متن توافق ارائه‌شده به کنگره ذکر نشده بود."
+],
+"fingerprint": "cebce47f659adf806d7afdaf069045744efe8780e08a2e02a1c430685215e72a"
+},
+{
+"id": "cc2fc5dc7095",
+"source": "New York Post",
+"fa_title": "گزارش کمیته اطلاعات مجلس نمایندگان آمریکا درباره لاپوشانی سندرم هاوانا",
+"paras": [
+"گزارش جدید کمیته اطلاعات مجلس نمایندگان آمریکا حاکی از آن است که مقامات سازمان سیا و جامعه اطلاعاتی این کشور، افکار عمومی را درباره «سندرم هاوانا» گمراه کرده‌اند. جمهوری‌خواهان این کمیته اعلام کردند که نهادهای اطلاعاتی با تکیه بر یک مطالعه «ساختگی و فاسد»، تلاش کردند این عارضه و منشأ آن را کم‌اهمیت جلوه دهند.",
+"طبق این گزارش، سیا با اعمال نفوذ بر روند ارجاع بیماران به مطالعات مؤسسه ملی سلامت (NIH)، در نتایج تحقیقات مداخله کرده است. این در حالی است که بیش از ۱۴۰۰ پرسنل آمریکایی در خارج از کشور به علائمی همچون سرگیجه، کاهش شنوایی و مشکلات شناختی دچار شده‌اند و گمانه‌زنی‌ها درباره استفاده دشمنان خارجی از سلاح‌های انرژی پالسی همچنان مطرح است.",
+"ریک کرافورد، رئیس کمیته اطلاعات، ضمن انتقاد شدید از عملکرد سیا، وعده داد که در کنگره آینده برای پاسخگو کردن عاملان این دستکاری‌های اطلاعاتی تلاش کند. این گزارش پس از بررسی ۴۵ هزار صفحه سند و ۷۴ مصاحبه تهیه شده و بار دیگر بحث‌ها درباره سلامت پرسنل آمریکایی و احتمال حملات هدفمند را زنده کرده است."
+],
+"fingerprint": "8045ae23f1aadd9a5f1add3bd2426c3788a5e63860d21f354ac751e1d9a67b01"
+},
+{
+"id": "79efbc075651",
+"source": "Defense News",
+"fa_title": "پیشنهاد شورای آتلانتیک برای احیای صنعت کشتی‌سازی آمریکا",
+"paras": [
+"شورای آتلانتیک در گزارشی جدید، راهکاری سه مرحله‌ای برای احیای صنعت کشتی‌سازی آمریکا ارائه داد که شامل ایجاد یک کارخانه کشتی‌سازی خصوصی با حمایت دولت، استانداردسازی طراحی‌های ماژولار و ایجاد مراکز تولید منطقه‌ای است. این گزارش تاکید می‌کند که صنعت کشتی‌سازی آمریکا به دلیل دهه‌ها کاهش سرمایه‌گذاری و پیچیدگی‌های طراحی، در حال حاضر با چالش‌های جدی مواجه است.",
+"نیروی دریایی آمریکا قصد دارد تعداد ناوگان خود را از ۲۸۶ فروند فعلی به ۳۹۸ فروند تا سال ۲۰۵۶ برساند، اما گزارش‌ها نشان می‌دهد اهداف توسعه‌ای با توان تولید فعلی همخوانی ندارد. این طرح پیشنهادی بر استفاده از فناوری‌های رباتیک، بهبود شرایط کاری کارگران و ساده‌سازی نظارت‌های اداری برای کاهش هزینه‌ها و زمان ساخت تاکید دارد.",
+"دریاسالار لیزا فرانچتی، رئیس سابق عملیات دریایی، با اشاره به درس‌های دوران جنگ جهانی دوم، نسبت به اجرای این طرح ابراز خوش‌بینی کرد. وی یادآور شد که در آن دوره، آمریکا توانست با بسیج کارخانه‌ها، سرعت تولید کشتی را به شکل چشمگیری افزایش دهد و اکنون نیز نیاز به بازسازی زیرساخت‌های صنعتی برای رقابت‌های آینده است."
+],
+"fingerprint": "c431b7a49708eb48b03b8e1add0c78c578c686895ad4f54bb553029902f1db26"
 }
 ],
 "uncertain": [
@@ -4308,9 +4264,9 @@
 }
 ],
 "sent_times": [
-1796790649.6001585,
-1796790652.1184452,
-1796790654.6336873
+1796792546.2615147,
+1796792548.7295153,
+1796792551.1821058
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
