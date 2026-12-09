@@ -1,6 +1,5 @@
 {
 "seen": {
-"e4693e74cfd3": 1796535043.678329,
 "afea22f92600": 1796535931.9208739,
 "1cffd7c0b6ee": 1796535937.6035557,
 "d092f420929b": 1796535937.6035569,
@@ -3148,61 +3147,17 @@
 "8a3a065efc8f": 1796792545.704686,
 "2a8561117057": 1796793346.3084407,
 "a74527a02469": 1796793346.3084426,
-"b30793806a02": 1796793346.308443
+"b30793806a02": 1796793346.308443,
+"589924e8dce6": 1796794242.2359438,
+"4233d3ff07af": 1796794251.2089942,
+"b5b764ce759a": 1796794251.2089953,
+"162180d13013": 1796794251.2089956,
+"c7dc01ac33c5": 1796794251.2089963,
+"4e5330bcc348": 1796794251.208997
 },
 "pending": [],
-"ready": [
-{
-"id": "815a63fcf25d",
-"url": "https://www.arabnews.com/middle-east/iran-war-airspace-curbs-forced-airlines-to-fly-extra-733-million-kilometers-iata-says-3015737",
-"title": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
-"summary": "The Iran conflict has caused airlines to fly an additional 73.3 million kilometers, significantly increasing fuel consumption and carbon emissions, according to the International Air Transport Association (IATA).",
-"ts": 1796790718.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796791541.8946598,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "افزایش ۷۳ میلیون کیلومتری مسیر پروازها به دلیل محدودیت‌های حریم هوایی ایران",
-"paras": [
-"انجمن بین‌المللی حمل‌ونقل هوایی (IATA) اعلام کرد که تنش‌های مرتبط با ایران و محدودیت‌های حریم هوایی ناشی از آن، شرکت‌های هواپیمایی را مجبور کرده است تا ۷۳.۳ میلیون کیلومتر مسیر اضافی طی کنند.",
-"این نهاد بین‌المللی تاکید کرد که تغییر مسیر پروازها منجر به افزایش قابل توجه مصرف سوخت و انتشار گازهای گلخانه‌ای شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "a08866a15c12",
-"url": "https://www.pacom.mil/Media/News/News-Articles/Article/4671844/united-states-and-indonesia-advance-bilateral-defense-cooperation/",
-"title": "United States and Indonesia Advance Bilateral Defense Cooperation",
-"summary": "JAKARTA, Indonesia — The United States and Indonesia advanced shared defense priorities and reaffirmed their commitment to strengthening military-to-military cooperation during the 2026 United States–Indonesia Bilateral Defense Discussions, which concluded Dec. 8, 2026.",
-"ts": 1796774940,
-"date_verified": true,
-"img": "https://media.defense.gov/2026/Dec/08/2004042199/600/400/0/261208-Z-RV808-1487.JPG",
-"source": "INDOPACOM",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796777139.9727573,
-"rank": 5,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "تقویت همکاری‌های دفاعی و نظامی میان آمریکا و اندونزی",
-"paras": [
-"ایالات متحده و اندونزی در پایان نشست‌های دوجانبه دفاعی سال ۲۰۲۶ در جاکارتا، بر تعهد خود برای تقویت همکاری‌های نظامی و پیشبرد اولویت‌های دفاعی مشترک تاکید کردند.",
-"این گفتگوها که در هشتم دسامبر ۲۰۲۶ به پایان رسید، بر توسعه روابط نظامی میان دو کشور متمرکز بود."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-"Afghanistan says it struck targets in Pakistan's Balochistan in retaliation for airstrikes",
-"China’s Confidence It Can Take Taiwan Is Growing, Top U.S. Commander In The Pacific Warns",
 "Critics of Israel’s Gaza genocide bag Amnesty’s rights prize",
 "US Navy confirms 14 suicides, 124 attempts by sailors since Iran war began",
 "12/8/26 National Security and Korean News and Commentary",
@@ -3259,11 +3214,14 @@
 "US Navy says aircraft carrier strike groups reported 14 suicides this year",
 "What happens next as Senate votes not to block US-Saudi nuclear deal?",
 "CIA propped up ‘corrupt and completely manufactured’ study to downplay Havana Syndrome, damning report concludes",
-"Washington think tank introduces ‘lighthouse projects’ to reinvigorate US shipbuilding"
+"Washington think tank introduces ‘lighthouse projects’ to reinvigorate US shipbuilding",
+"Zelenskyy: Trump doesn’t want Ukraine to win",
+"Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says",
+"United States and Indonesia Advance Bilateral Defense Cooperation"
 ],
 "usage": {
 "day": "2026-12-08",
-"gemini-3.1-flash-lite": 76,
+"gemini-3.1-flash-lite": 78,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 22
@@ -3294,37 +3252,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "9a6750c3cb52",
-"source": "Al Jazeera",
-"fa_title": "تأثیر حمله به نفتکش قطری بر دیپلماسی منطقه‌ای",
-"paras": [
-"حمله اخیر به نفتکش «ام صلال» قطر در تنگه هرمز، تردیدهایی را درباره آینده نقش میانجی‌گری دوحه ایجاد کرده است. تحلیلگران معتقدند تداوم چنین حملاتی در آب‌های خلیج فارس، فضای دیپلماتیک را تضعیف کرده و موجب تقویت مواضع تندروها در تهران و واشنگتن می‌شود."
-],
-"fingerprint": "f06217b35de4097382f9204c408ecbbea9cef9dd232daff1507d29a2ec761c4d"
-},
-{
-"id": "88181f64cbcb",
-"source": "Al-Monitor",
-"fa_title": "حملات هوایی متقابل میان افغانستان و پاکستان در مناطق مرزی",
-"paras": [
-"وزارت دفاع افغانستان اعلام کرد که نیروهای این کشور در واکنش به حملات هوایی پاکستان در دوشنبه شب، اهدافی را در استان بلوچستان پاکستان هدف قرار داده‌اند. کابل مدعی است که در این عملیات تلافی‌جویانه، ۲۴ نفر از نیروهای اطلاعاتی و نظامی پاکستان کشته یا زخمی شده‌اند.",
-"این درگیری‌های جدید در حالی رخ می‌دهد که تنش‌ها میان دو همسایه پس از چندین دور درگیری‌های مرزی از سال گذشته افزایش یافته است. ارتش پاکستان هنوز واکنشی به این ادعای کابل نشان نداده است، اما پیش‌تر اعلام کرده بود که حملات هوایی‌اش به خاک افغانستان در پاسخ به حمله به یک پروژه معدنی در پاکستان بوده است.",
-"اسلام‌آباد، کابل را مسئول حمله روز شنبه به پروژه معدن ریکو دیق می‌داند که منجر به کشته شدن هشت نفر، از جمله اتباع خارجی شد. در مقابل، کابل مدعی است که حملات هوایی پاکستان به خاک افغانستان نیز تلفاتی در میان نیروهای امنیتی این کشور بر جای گذاشته است."
-],
-"fingerprint": "18a2aa735974fe144f17358e8ef4b464fcd3997d3af7b4df53ee9c7b3af61e79"
-},
-{
-"id": "7aa1b84429f9",
-"source": "NOSI",
-"fa_title": "هشدار فرمانده ارشد آمریکایی درباره افزایش توان نظامی چین برای تصرف تایوان",
-"paras": [
-"دریاسالار سم پاپارو، فرمانده ارشد نیروهای آمریکایی در منطقه اقیانوس آرام، نسبت به افزایش روزافزون اعتمادبه‌نفس چین برای اقدام نظامی علیه تایوان هشدار داد. او تأکید کرد که توانمندی‌های تهاجمی پکن به سرعت در حال گسترش است.",
-"طبق گزارش‌های منتشر شده، پاپارو به اضافه شدن صدها جنگنده جدید و موشک‌های بالستیک به زرادخانه چین تنها در مدت ۱۸ ماه اشاره کرد. این فرمانده نظامی با بیان اینکه «ساعت موعود نزدیک می‌شود»، بر آمادگی و تغییرات سریع در موازنه قدرت نظامی در منطقه تأکید کرد.",
-"این ارزیابی‌ها نشان‌دهنده نگرانی فزاینده پنتاگون از تغییرات ساختاری در توان نظامی چین است. مقامات نظامی آمریکا معتقدند که پکن با نوسازی سریع تجهیزات خود، در حال آماده‌سازی زیرساخت‌های لازم برای عملیات‌های احتمالی در تنگه تایوان است."
-],
-"fingerprint": "37cc3d1afe6f2d2ff1a3d4b418bffcc2bd4739596c06b99f541333e0386c6b14"
-},
 {
 "id": "bfbfd67ee87b",
 "source": "Arab News",
@@ -3923,6 +3850,37 @@
 "دریاسالار لیزا فرانچتی، رئیس سابق عملیات دریایی، با اشاره به درس‌های دوران جنگ جهانی دوم، نسبت به اجرای این طرح ابراز خوش‌بینی کرد. وی یادآور شد که در آن دوره، آمریکا توانست با بسیج کارخانه‌ها، سرعت تولید کشتی را به شکل چشمگیری افزایش دهد و اکنون نیز نیاز به بازسازی زیرساخت‌های صنعتی برای رقابت‌های آینده است."
 ],
 "fingerprint": "c431b7a49708eb48b03b8e1add0c78c578c686895ad4f54bb553029902f1db26"
+},
+{
+"id": "b5b764ce759a",
+"source": "Politico Europe",
+"fa_title": "زلنسکی: دولت ترامپ خواهان پیروزی اوکراین در جنگ نیست",
+"paras": [
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین در گفت‌وگویی با پولیتیکو اعلام کرد که دولت دونالد ترامپ تمایلی به پیروزی اوکراین در جنگ علیه روسیه ندارد. او هشدار داد که حمایت‌های نامتوازن کاخ سفید تاکنون منجر به تلفات غیرنظامیان شده است.",
+"زلنسکی با بیان اینکه ایالات متحده قدرت لازم برای متوقف کردن پوتین از طریق تحریم‌ها و تأمین سامانه‌های پدافند هوایی را دارد، تأکید کرد که اراده‌ای برای این کار نمی‌بیند. به گفته او، دولت آمریکا پیروزی اوکراین را به معنای شکست روسیه دانسته و آن را عاملی برای تشدید تنش‌ها تلقی می‌کند.",
+"رئیس‌جمهور اوکراین در پاسخ به پرسشی درباره تمایل دولت ترامپ برای پیروزی کی‌یف، صراحتاً پاسخ منفی داد. این اظهارات نشان‌دهنده شکاف عمیق میان انتظارات کی‌یف و رویکرد فعلی واشینگتن در قبال تداوم درگیری‌ها در شرق اروپا است."
+],
+"fingerprint": "9e4837e9adc08ddddb5617638b55ff8d4826d7e18207eb679248ccbe2b3666e4"
+},
+{
+"id": "815a63fcf25d",
+"source": "Arab News",
+"fa_title": "افزایش ۷۳ میلیون کیلومتری مسیر پروازها به دلیل محدودیت‌های حریم هوایی ایران",
+"paras": [
+"انجمن بین‌المللی حمل‌ونقل هوایی (IATA) اعلام کرد که تنش‌های مرتبط با ایران و محدودیت‌های حریم هوایی ناشی از آن، شرکت‌های هواپیمایی را مجبور کرده است تا ۷۳.۳ میلیون کیلومتر مسیر اضافی طی کنند.",
+"این نهاد بین‌المللی تاکید کرد که تغییر مسیر پروازها منجر به افزایش قابل توجه مصرف سوخت و انتشار گازهای گلخانه‌ای شده است."
+],
+"fingerprint": "e998767d79493f59fd830bcc1f40830c5e9ffd0c99b478813214cfb68eb3d5b1"
+},
+{
+"id": "a08866a15c12",
+"source": "INDOPACOM",
+"fa_title": "تقویت همکاری‌های دفاعی و نظامی میان آمریکا و اندونزی",
+"paras": [
+"ایالات متحده و اندونزی در پایان نشست‌های دوجانبه دفاعی سال ۲۰۲۶ در جاکارتا، بر تعهد خود برای تقویت همکاری‌های نظامی و پیشبرد اولویت‌های دفاعی مشترک تاکید کردند.",
+"این گفتگوها که در هشتم دسامبر ۲۰۲۶ به پایان رسید، بر توسعه روابط نظامی میان دو کشور متمرکز بود."
+],
+"fingerprint": "6072d6cd8dc51cd9fc298395bd61e2bbbf22534474ee11a48d3f5fca6c03fb58"
 }
 ],
 "uncertain": [
@@ -4253,9 +4211,9 @@
 }
 ],
 "sent_times": [
-1796792546.2615147,
-1796792548.7295153,
-1796792551.1821058
+1796794258.972686,
+1796794261.5440156,
+1796794264.1578588
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
