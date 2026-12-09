@@ -1,11 +1,5 @@
 {
 "seen": {
-"895d7ed3708e": 1796552142.1358395,
-"6b79a1276c2b": 1796552142.1358433,
-"68cd1ddd62c0": 1796552146.4994597,
-"31e96fa2db16": 1796552146.4994614,
-"1d3e0ce2a7e2": 1796552146.499462,
-"fe169781896f": 1796552146.4994626,
 "8323ebb25c1a": 1796553047.337988,
 "37ae24c3e2d4": 1796553047.3379915,
 "c78bbf24f337": 1796553051.9219697,
@@ -3240,7 +3234,21 @@
 "239f59d8d643": 1796810464.5483346,
 "6af4f5015ff1": 1796810464.548335,
 "9edf8e80261e": 1796810464.5483353,
-"cbc6a0530bfb": 1796810464.5483356
+"cbc6a0530bfb": 1796810464.5483356,
+"3daec6876d45": 1796811339.428264,
+"31d324709063": 1796811339.4298277,
+"1b05ad1493a4": 1796811346.40902,
+"5d14081aebdc": 1796811346.409021,
+"9cb46aee67ff": 1796811346.4090214,
+"629bb06bc372": 1796811346.4090216,
+"81fc782512e0": 1796811346.409022,
+"4e4e5acff57f": 1796811346.4090226,
+"3aeb8ce9a352": 1796811346.4090228,
+"cd6ab87c315b": 1796811346.409023,
+"d2101e1b94eb": 1796811346.4090235,
+"f98c5c36c9a3": 1796811346.4090242,
+"20c9b92487ca": 1796811346.4090254,
+"7b9833ba1f28": 1796811346.409026
 },
 "pending": [
 {
@@ -3548,29 +3556,6 @@
 }
 },
 {
-"id": "b13f7550225d",
-"url": "https://www.arabnews.com/middle-east/lebanese-army-reopens-beirut-roads-after-hezbollah-supporters-block-them-in-protest-3015736",
-"title": "Lebanese army reopens Beirut roads after Hezbollah supporters block them in protest",
-"summary": "Hezbollah supporters engaged in protests in Beirut following Lebanon’s president’s commitment to pursue a judicial explosives case. The situation escalated as tires were burned and clashes with police occurred.",
-"ts": 1796789661.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796809584.3567069,
-"rank": 0,
-"priority": "normal",
-"update_of": "16ea648552d1",
-"previous_post": {
-"id": "16ea648552d1",
-"fa_title": "تداوم درگیری‌ها در بیروت؛ رئیس‌جمهور لبنان بر پیگیری پرونده تسلیحاتی تأکید کرد",
-"paras": [
-"درگیری میان حامیان انصارالله لبنان و نیروهای امنیتی در بیروت در پی کشف محموله مواد منفجره ادامه دارد. در حالی که معترضان با مسدود کردن جاده‌های اصلی به تحقیقات قضایی اعتراض دارند، جوزف عون، رئیس‌جمهور لبنان، تأکید کرد که دولت در برابر سلاح‌های این گروه کوتاه نخواهد آمد و پرونده را تا انتها پیگیری خواهد کرد."
-]
-}
-},
-{
 "id": "a32195b49789",
 "url": "https://www.forbes.com/sites/guneyyildiz/2026/12/09/the-us-and-azerbaijan-signed-a-framework-capital-comes-next/",
 "title": "The U.S. And Azerbaijan Signed A Framework. Capital Comes Next",
@@ -3756,96 +3741,129 @@
 "added": 1796810464.548324,
 "rank": 8,
 "priority": "normal"
+},
+{
+"id": "4e4e5acff57f",
+"url": "https://www.military.com/hegseth-calls-1-5-trillion-military-budget-a-bare-minimum-as-iran-war-continues",
+"title": "Hegseth Calls $1.5 Trillion Military Budget a 'Bare Minimum' as Iran War Continues",
+"summary": "Defense Secretary Pete Hegseth on Saturday called President Donald Trump's $1.5 trillion military budget \"a bare minimum\" and urged Congress to approve it ahead of a Dec. 11 government funding deadline as the war with Iran continues.",
+"ts": 1796810416,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/ap26339024686770.jpg",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796811346.4090018,
+"rank": 0,
+"priority": "urgent"
+},
+{
+"id": "629bb06bc372",
+"url": "https://defence-blog.com/russian-su-30sm-fighter-crashes-into-sea-of-azov/",
+"title": "Russian Su-30SM fighter crashes into Sea of Azov",
+"summary": "A Russian Su-30SM fighter crashed into the Sea of Azov on Monday, Dec. 8, and its two-person crew has not been found, according to Ukrainian monitoring channels and Russian military bloggers who reported the loss. The Ukrainian monitoring channel eRadar first identified the aircraft as a Su-30SM, a two-seat Russian multirole fighter, and said it […]",
+"ts": 1796810848,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1796811346.4090064,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "3aeb8ce9a352",
+"url": "https://www.axios.com/2026/12/09/us-tech-force-ai-cybersecurity-engineers",
+"title": "Exclusive: The Trump administration is recruiting AI engineers to defend federal systems",
+"summary": "The Trump administration is looking to hire cybersecurity software engineers who can use AI to protect critical federal systems, according to an announcement shared first with Axios. Why it matters: The job postings come as AI-fueled cyberattacks on critical infrastructure ramp up. Driving the news: The Office of Personnel Management is recruiting engineers through its U.S. Tech Force initiative to evaluate vulnerabilities across government systems and develop a new generation of AI-enabled cybersecurity protections. The administration is seeking candidates with experience assessing existing cyber defenses and designing and implementing new protections. What they're saying: \"Millions of Americans rely on federal services to work when they need them. Protecting those services requires engineers who understand how best to implement leading SI technologies to stay well ahead of our adversaries,\" OPM Director Scott Kupor said in a statement. The big picture: The recruitment effort underscores the administration's ambitions to make the federal government a beneficiary of AI capabilities, particularly when it comes to national security. What we're watching: Kupor has set a goal of recruiting 1,000 people from the tech sector by year's end. The ambitious hiring push comes as the federal government grapples with a shortage of technical expertise and struggles to compete with the private sector for engineering talent.",
+"ts": 1796810406,
+"date_verified": true,
+"img": "https://images.axios.com/qy5ywsxtrYQTmit5EvIpMfIB1KE=/1366x768/smart/2025/05/12/180246-1747072966257.jpg",
+"source": "Axios",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796811346.4090085,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "d2101e1b94eb",
+"url": "https://www.newarab.com/news/iran-fm-urges-iraq-facilitate-trade-despite-us-pressure",
+"title": "Iran FM urges Iraq to facilitate trade despite US pressure",
+"summary": "Iran's foreign minister on Wednesday urged neighbouring Iraq to facilitate trade across their border, as the US pressures Baghdad to close crossings in a push to isolate Tehran. At a press conference with his Iraqi counterpart in Baghdad, Abbas Araghchi stressed \"the importance of our shared border crossings as a platform for developing trade (and) facilitating passenger movement\". He said talks with Iraqi officials during his trip would focus on upgrading infrastructure and \"facilitating border and customs procedures\". Iran and Iraq are bound by close political, religious, cultural and economic ties and share a border of more than 1,400 kilometres, with at least eight official crossings. Washington is waging an \"economic asphyxiation\" campaign against Iran that includes sanctions and a naval blockade of its ports in an effort to force concessions in the US-Israeli war on Iran . The US has been pressuring Baghdad to close most of its border crossings with Iran, several of which Iraq temporarily shut in recent months but later reopened. Last month, Iraqi Prime Minister Ali al-Zaidi moved to place crossings in the autonomous Kurdistan region under federal control, a step aimed at curbing oil smuggling, including into Iran, which Washington accuses of blending Iranian and Iraqi oil to evade sanctions. Iraq has long been stuck balancing the competing influence of the United States and Iran. But Zaidi has been steering his country closer to Washington and has been praised by President Donald Trump. The US Treasury recently stepped up sanctions against Iran and individuals in several other countries accused of helping Tehran evade restrictions. It has previously sanctioned Iraqi individuals and companies for blending Iraqi and Iranian oil. During the press conference, Araghchi said \"the current state of neither war nor peace is not in the interests of any country in the region, and it must come to an end\". \"It is our duty not to allow the United States, through imposing further sanctions and increasing pressure, to push this situation towards war,\" he added. His Iraqi counterpart Fuad Hussein spoke of Iraqi initiatives aimed at advancing peace, including a proposal for representatives of regional foreign ministries to visit Tehran , then Washington, with the initiative set to begin in January if approved. Another measure is for Iraq to host a meeting bringing together the Gulf states, Iran and Iraq to discuss regional security.",
+"ts": 1796810071.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796811346.4090102,
+"rank": 3,
+"priority": "normal",
+"update_of": "ab7e23576048",
+"previous_post": {
+"id": "ab7e23576048",
+"fa_title": "تاکید عراقچی بر عدم همراهی بغداد با فشارهای آمریکا برای تحریم ایران",
+"paras": [
+"عباس عراقچی، وزیر امور خارجه ایران، در جریان سفر خود به بغداد اعلام کرد که تهران اطمینان دارد دولت عراق اجازه نخواهد داد آمریکا با اعمال فشار، بغداد را به وضع تحریم‌های سخت‌تر یا محاصره اقتصادی علیه ایران وادار کند.",
+"واشنگتن در تلاش است تا با فشار بر مقامات عراقی، تجارت در مرزهای این کشور با ایران را محدود کند. این در حالی است که بغداد و اقلیم کردستان عراق نیز همچنان بر سر کنترل گذرگاه‌های مرزی و درآمدهای نفتی اختلافاتی دارند، هرچند در ماه جاری توافق کردند که سه مورد از چهار اختلاف اصلی خود را حل‌وفصل کنند.",
+"عراقچی با بیان اینکه ایران در اختلافات میان بغداد و مقامات اقلیم کردستان مداخله نخواهد کرد، تأکید کرد که تهران در صورت درخواست طرفین، آمادگی دارد تا به تقویت وحدت میان آن‌ها کمک کند."
+]
 }
-],
-"ready": [
-{
-"id": "d4c5cb5ff90f",
-"url": "https://www.euronews.com/2026/12/09/norway-tracks-russian-convoy-in-baltic-that-turned-back-after-ukrainian-strike",
-"title": "Norway tracks Russian convoy in Baltic that turned back after Ukrainian strike",
-"summary": "Two of the freighters are under EU, Norwegian and US sanctions and have previously been used to ship cargo from North Korea to Russia.",
-"ts": 1796807493,
-"date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/02/63/08/1200x675_cmsv2_629b97cf-85e8-57a6-ae56-b1812d816c06-10026308.jpg",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796807738.1541433,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "ردگیری کاروان ناوهای روسی در دریای بالتیک توسط نیروهای نروژ",
-"paras": [
-"نیروهای مسلح نروژ اعلام کردند که در حال رصد دقیق یک کاروان نظامی روسیه شامل ناو محافظ «آدمیرال گولوفکو» و سه باربری «لدی آر»، «لدی دی» و «مایا-۱» هستند. این کاروان که قصد حمل تجهیزات نظامی به لیبی را داشت، پس از حمله نیروهای اوکراینی به شناورهای روسی در سواحل لیبی، مسیر خود را تغییر داد و به سمت بالتیک بازگشت.",
-"کشتی‌های باربری حاضر در این کاروان تحت تحریم‌های اتحادیه اروپا، نروژ و آمریکا قرار دارند و پیش از این برای حمل محموله‌های نظامی و فرستادن کانتینر از کره شمالی به روسیه استفاده می‌شدند. ناوهای کشورهای عضو ناتو نیز حرکت این کاروان را در طول مسیر در تنگه دوور زیر نظر داشتند.",
-"به گفته ناظران، این کشتی‌های باربری سیستم‌های شناسایی خودکار (AIS) خود را برای پنهان کردن موقعیت مکانی خاموش کرده‌اند. تحرکات این شناورها در تنگه اسکاگراک میان نروژ و دانمارک تحت مراقبت پیوسته نروژ و متحدان ناتو قرار دارد."
-],
-"format_version": 3,
-"short_format": false
 },
 {
-"id": "fb315674ae05",
-"url": "https://www.euronews.com/video/2026/12/09/yemen-hospital-damaged-and-31-workers-wounded-in-reported-saudi-strikes",
-"title": "Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
-"summary": "Reported Saudi airstrikes damaged a hospital in the Houthi-controlled capital, Sanaa, and wounded 31 workers at a gas facility in the Red Sea port of Ras Isa on 8 and 9 December 2026.",
-"ts": 1796806585,
+"id": "f98c5c36c9a3",
+"url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss",
+"title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+"summary": "Thursday's vote could come down to a single member amid days of tense negotiations across parties.",
+"ts": 1796809891,
 "date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/02/64/98/1200x675_cmsv2_2f770e1c-4168-59e0-a207-2cabf08c6bff-10026498.jpg",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796806864.0613704,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "آسیب به بیمارستانی در صنعا و زخمی شدن ۳۱ کارگر در حملات هوایی",
-"paras": [
-"شبکه المسیره گزارش داد در پی حملات هوایی به بیمارستان الخمسین در جنوب صنعا، حدود ۳۰ خودروی متعلق به بیماران و کادر پزشکی منهدم شده و این مرکز درمانی مجبور به تخلیه بیماران و تعلیق خدمات خود شد. وزارت بهداشت انصارالله تلفات جانی در این بیمارستان گزارش نکرده است.",
-"در حادثه‌ای دیگر در حدیده، ۳۱ کارگر یک تاسیسات گاز در بندر رأس عیسی که در حملات هوایی منتسب به عربستان زخمی شده بودند، به بیمارستان منتقل شدند. در مقابل، عربستان سعودی نیز اعلام کرد که چهار کارگر در اثر حمله انصارالله به یک جایگاه پمپ گاز در شهر خمیس مشیط مجروح شده‌اند.",
-"تشدید درگیری‌ها میان انصارالله یمن و ائتلاف تحت رهبری عربستان از زمان پایان آتش‌بس چهار ساله در ژوئیه ۲۰۲۶ افزایش یافته است. این حملات همچنین موجب اختلال در پروازهای فرودگاه ریاض و لغو برخی رویدادهای مهم در عربستان شده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "72d9253e6541",
-"url": "https://www.aljazeera.com/news/2026/12/9/syrians-mark-second-anniversary-of-revolution-but-huge-challenges-remain?traffic_source=rss",
-"title": "Syrians mark second anniversary of revolution, but huge challenges remain",
-"summary": "People celebrated two years since former President Bashar al-Assad fled Syria, but major hurdles remain.",
-"ts": 1796800894,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18ebab6735-1796795307.jpg?resize=1920%2C1440",
+"img": "",
 "source": "Al Jazeera",
 "country": "قطر",
 "lang": "انگلیسی",
-"added": 1796801445.927533,
-"rank": 3,
+"added": 1796811346.409014,
+"rank": 4,
 "priority": "normal",
-"update_of": "23b923f543db",
+"update_of": "cf114b2902a6",
 "previous_post": {
-"id": "23b923f543db",
-"fa_title": "جشن‌های دومین سالگرد سقوط بشار اسد در دمشق",
+"id": "cf114b2902a6",
+"fa_title": "دولت آیزنکوت پنجشنبه در کنست سوگند یاد می‌کند",
 "paras": [
-"هزاران نفر از شهروندان سوری با تجمع در دمشق، دومین سالگرد سقوط حکومت بشار اسد را جشن گرفتند. این مراسم که پایان دهه‌ها حکومت خانواده اسد را گرامی می‌دارد، در حالی برگزار شد که مردم با وجود مشکلات اقتصادی و ویرانی‌های گسترده، امید خود را به آینده ابراز کردند.",
-"گزارش‌ها حاکی از آن است که این جشن‌ها با نورافشانی و حضور گسترده مردم در پایتخت همراه بود. این رویداد نمادی از تغییرات سیاسی در سوریه پس از دسامبر ۲۰۲۴ محسوب می‌شود.",
-"با وجود برگزاری این مراسم، سوریه همچنان با چالش‌های ساختاری و معیشتی دست‌وپنج نرم می‌کند. تحلیلگران معتقدند این تجمعات نشان‌دهنده تلاش جامعه برای گذار از دوران گذشته و بازسازی هویت ملی است."
+"منابع خبری اعلام کردند که دولت گادی آیزنکوت قرار است روز پنجشنبه در کنست سوگند یاد کند. این تحول در پی توافق احتمالی حزب آیزنکوت با حزب «یهودیت توراتی متحد» برای حل مسئله معافیت سربازی طلاب مدارس دینی صورت می‌گیرد.",
+"بر اساس گزارش‌ها، حزب شاس از این ائتلاف خارج خواهد ماند. با این حال، هنوز وضعیت آرای سه نماینده در بلوک آیزنکوت مشخص نیست و این موضوع چالش نهایی پیش از مراسم تحلیف محسوب می‌شود."
 ]
+}
 },
-"limited_access": false,
-"fa_title": "دومین سالگرد سقوط اسد و تداوم چالش‌های سوریه",
+{
+"id": "20c9b92487ca",
+"url": "https://www.newarab.com/news/iran-takes-one-day-holiday-conserve-fuel",
+"title": "Iran takes one-day holiday to conserve fuel",
+"summary": "Government offices and public facilities were closed across Iran on Wednesday after authorities declared a public holiday to conserve fuel amid energy shortages exacerbated by the war with the United States and Israel. The measure, which has been taken in previous winters, comes as officials warned of natural gas shortfalls in sanctions-hit Iran, which has long suffered shortages despite being a major gas producer. Schools and universities switched to online learning for the day, while sports facilities were closed across the country. In Tehran , the usual morning bustle was subdued, with traffic lighter than usual on the capital's typically busy streets, according to AFP journalists. Iranian officials have warned of daily gas shortfalls between 250 and 300 million cubic metres, a figure that could rise to 430 million cubic metres on the coldest days. The gas shortage has been exacerbated by the war that began in February, which saw US-Israeli strikes hit key infrastructure, including natural gas facilities. Following the initial intense phase of the fighting, Washington has shifted to a strategy of economic pressure, expanding sanctions on the Islamic republic and maintaining a naval blockade to choke off its fuel revenues.",
+"ts": 1796809279.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796811346.4090176,
+"rank": 5,
+"priority": "normal",
+"update_of": "304fa6f3a74b",
+"previous_post": {
+"id": "304fa6f3a74b",
+"fa_title": "تعطیلی سراسری در ایران به دلیل کمبود گاز و شیوع آنفولانزا",
 "paras": [
-"در دومین سالگرد سقوط حکومت بشار اسد، مردم سوریه در حالی این روز را جشن گرفتند که کشور با چالش‌های عمیق اقتصادی و امنیتی روبروست. بشار اسد که در روسیه به سر می‌برد، در ماه اوت به‌صورت غیابی به اعدام محکوم شد و تلاش‌ها برای محاکمه دیگر مقامات سابق رژیم ادامه دارد.",
-"وضعیت اقتصادی سوریه همچنان وخیم است و حدود ۹۰ درصد جمعیت در فقر به سر می‌برند. حذف یارانه‌ها توسط دولت انتقالی و کاهش ارزش پول ملی، فشار بر معیشت مردم را افزایش داده است. با وجود بازگشت نزدیک به ۴ میلیون آواره، نبود فرصت‌های شغلی و طرح ملی بازسازی، مانع از بهبود شرایط شده است.",
-"دولت انتقالی با چالش‌های ساختاری از جمله رسیدگی به پرونده‌های مفقودین و اجرای عدالت انتقالی مواجه است. اگرچه کمیسیونی برای عدالت انتقالی تشکیل شده، اما خانواده‌های قربانیان از روند کند رسیدگی‌ها ابراز نارضایتی می‌کنند. بسیاری از سوری‌ها اکنون خود به‌صورت فردی و با کمک‌های مالی بستگانشان در خارج، در حال بازسازی خانه‌هایشان هستند."
-],
-"format_version": 3,
-"short_format": false
+"دولت ایران روز چهارشنبه را به دلیل آنچه شیوع گسترده آنفولانزا و ضرورت مدیریت مصرف گاز اعلام شده، تعطیل عمومی اعلام کرد. فاطمه مهاجرانی، سخنگوی دولت، تأکید کرد که مدیریت مصرف گاز به‌ویژه در مناطق شمالی برای جلوگیری از قطعی‌های زمستانی حیاتی است.",
+"این تعطیلی شامل ادارات دولتی و مؤسسات عمومی است و دانشگاه‌ها و مدارس نیز به آموزش مجازی روی آورده‌اند. با این حال، خدمات ضروری، نظامی و انتظامی همچنان فعال خواهند بود. این وضعیت در حالی رخ می‌دهد که ایران با فشارهای اقتصادی ناشی از جنگ و تحریم‌ها دست‌وپنج نرم می‌کند.",
+"مقامات ایرانی این شرایط را بخشی از یک جنگ ترکیبی می‌دانند. در همین حال، اسکات بسنت، وزیر خزانه‌داری آمریکا، مدعی شد که عملیات موسوم به «طرد اقتصادی» علیه ایران، فشارها بر اقتصاد این کشور را تشدید کرده است. رئیس‌جمهور ایران نیز اذعان کرد که حملات به زیرساخت‌های گازی، زمستان امسال را دشوارتر کرده است."
+]
+}
 }
 ],
+"ready": [],
 "posted_titles": [
-"US Senate narrowly rejects bid to stop Trump's Saudi nuclear deal",
-"Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-"Iran has stepped up plots against US leaders, intelligence chief tells ‘Post’",
 "Trump’s communications chief Steven Cheung says he’s leaving White House",
 "The Irony of One of Trump’s Recent Pardons",
 "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
@@ -3902,11 +3920,14 @@
 "UK police charge Iranian-British man with spying on Foreign Office staff for Iran",
 "How Iranians view the prospect of a new Israeli prime minister",
 "Knesset repeals key Netanyahu judicial overhaul law ahead of Eisenkot government swearing-in",
-"Arab League mobilizes at UN to address fallout of Houthi attacks on Saudi Arabia"
+"Arab League mobilizes at UN to address fallout of Houthi attacks on Saudi Arabia",
+"Syrians mark second anniversary of revolution, but huge challenges remain",
+"Norway tracks Russian convoy in Baltic that turned back after Ukrainian strike",
+"Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 9,
+"gemini-3.1-flash-lite": 10,
 "gemini-3.6-flash": 2
 },
 "exhausted": {},
@@ -3930,39 +3951,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "1e99ea7b289d",
-"source": "Al-Monitor",
-"fa_title": "مجلس سنای آمریکا طرح توقف توافق هسته‌ای ترامپ با عربستان را رد کرد",
-"paras": [
-"مجلس سنای آمریکا با ۵۰ رأی موافق در برابر ۴۹ رأی مخالف، قطعنامه‌ای را که هدف آن مسدود کردن توافق همکاری هسته‌ای غیرنظامی دونالد ترامپ با عربستان سعودی بود، رد کرد. این توافق که به «توافق ۱۲۳» معروف است، در ماه اوت توسط رئیس‌جمهور آمریکا به کنگره ارائه شده بود.",
-"مخالفان این توافق نگرانند که عربستان سعودی در آینده از این فناوری برای ساخت سلاح هسته‌ای استفاده کند و موجب رقابت تسلیحاتی در منطقه شود. منتقدان همچنین به نبود بازرسی‌های سخت‌گیرانه در این توافق اعتراض دارند. در مقابل، حامیان دولت ترامپ مدعی‌اند این توافق برای منافع صنعتی آمریکا ضروری است و در صورت عدم همکاری، ریاض به سمت چین خواهد رفت.",
-"سناتورهای دموکرات اعلام کرده‌اند که پس از تغییر ترکیب کنگره در ماه ژانویه، دوباره این موضوع را پیگیری خواهند کرد. این توافق ۳۰ ساله شامل ساخت رآکتورهای AP1000 است و عربستان را ملزم می‌کند پیش از هرگونه غنی‌سازی اورانیوم، یک مطالعه دو ساله برای بررسی توجیه‌پذیری تجاری آن انجام دهد."
-],
-"fingerprint": "0f0a35d6e2020bfdc3526f7b9f05fbefb7d842faf70e44f29edcd755d123f4e9"
-},
-{
-"id": "3c720250fce4",
-"source": "Al Jazeera",
-"fa_title": "تشدید تحریم‌های آمریکا علیه ایران همزمان با حمله موشکی به ریاض",
-"paras": [
-"دولت آمریکا همزمان با اعلام ورود اقتصاد ایران به «فاز فروپاشی»، دور جدیدی از تحریم‌ها را علیه ده‌ها فرد، نهاد و کشتی مرتبط با ایران اعمال کرد. واشینگتن مدعی است این اقدامات در راستای فشار حداکثری برای محدود کردن توانمندی‌های تهران صورت می‌گیرد.",
-"در تحولی همزمان، ائتلاف تحت رهبری عربستان سعودی تایید کرد که در پی شلیک دو موشک بالستیک توسط انصارالله یمن به سمت ریاض، یکی از برج‌های این شهر هدف قرار گرفته است. این حمله در حالی رخ داد که تنش‌ها میان ریاض و تهران در سطوح مختلف در جریان است.",
-"این تحولات نشان‌دهنده تشدید همزمان فشارهای اقتصادی و نظامی در منطقه است. در حالی که آمریکا با ابزارهای مالی به دنبال تضعیف ایران است، متحدان منطقه‌ای این کشور نیز با چالش‌های امنیتی ناشی از حملات موشکی گروه‌های همسو با تهران مواجه هستند."
-],
-"fingerprint": "4e14029f8acb462cd0d4a3f8a6e5bfd430846b7e053dabd2d89f851409bf4c09"
-},
-{
-"id": "44eb19468ee7",
-"source": "Jerusalem Post",
-"fa_title": "هشدار مدیر اطلاعات ملی آمریکا درباره افزایش توطئه‌های ایران",
-"paras": [
-"جی کلیتون، مدیر اطلاعات ملی آمریکا، در اظهاراتی مدعی شد که ایران تلاش‌های خود را برای انجام توطئه‌های مرگبار علیه مقامات آمریکایی، از جمله اعضای کنگره، افزایش داده است. وی تاکید کرد که دولت آمریکا به دنبال تمدید مجوزهای نظارتی خود برای شناسایی این تهدیدها پیش از پایان مهلت قانونی است.",
-"کلیتون با اشاره به استفاده از بخش ۷۰۲ قانون نظارت بر اطلاعات خارجی، مدعی شد که این ابزار برای خنثی‌سازی تهدیدها حیاتی است. او به عنوان نمونه به پرونده محمد باقر الساعدی اشاره کرد که به اتهام توطئه علیه یک کنیسه در نیویورک بازداشت شده و مدعی شد این فرد با کمک اطلاعات حاصل از این قانون شناسایی شده است.",
-"مقامات ارشد دولت آمریکا اعلام کردند که اطلاعات جمع‌آوری‌شده تحت این قانون، به مقابله با فعالیت‌های ایران و حفاظت از نیروهای آمریکایی در منطقه کمک می‌کند. با این حال، گروهی از قانون‌گذاران آمریکایی نسبت به تمدید این مجوزها بدون تضمین‌های قوی‌تر برای حفظ حریم خصوصی ابراز تردید کرده‌اند."
-],
-"fingerprint": "38e042ce83e315d50be1ed0a061d0083f5cb0877ed7d2c43733757960067db54"
-},
 {
 "id": "ad4067d9a989",
 "source": "Times of Israel",
@@ -4557,6 +4545,39 @@
 "شورای وزیران گردشگری عرب در پایان نشست خود در قاهره، دبیرخانه فنی خود را مامور کرد تا با گروه عربی در نیویورک برای انعکاس آثار منفی این حملات بر توسعه انسانی و گردشگری هماهنگی کند."
 ],
 "fingerprint": "1a2aeae2e01f06f361bfbc66e7dc94e7bdac8c99c6e889b33ebcbaa3394e18e2"
+},
+{
+"id": "72d9253e6541",
+"source": "Al Jazeera",
+"fa_title": "دومین سالگرد سقوط اسد و تداوم چالش‌های سوریه",
+"paras": [
+"در دومین سالگرد سقوط حکومت بشار اسد، مردم سوریه در حالی این روز را جشن گرفتند که کشور با چالش‌های عمیق اقتصادی و امنیتی روبروست. بشار اسد که در روسیه به سر می‌برد، در ماه اوت به‌صورت غیابی به اعدام محکوم شد و تلاش‌ها برای محاکمه دیگر مقامات سابق رژیم ادامه دارد.",
+"وضعیت اقتصادی سوریه همچنان وخیم است و حدود ۹۰ درصد جمعیت در فقر به سر می‌برند. حذف یارانه‌ها توسط دولت انتقالی و کاهش ارزش پول ملی، فشار بر معیشت مردم را افزایش داده است. با وجود بازگشت نزدیک به ۴ میلیون آواره، نبود فرصت‌های شغلی و طرح ملی بازسازی، مانع از بهبود شرایط شده است.",
+"دولت انتقالی با چالش‌های ساختاری از جمله رسیدگی به پرونده‌های مفقودین و اجرای عدالت انتقالی مواجه است. اگرچه کمیسیونی برای عدالت انتقالی تشکیل شده، اما خانواده‌های قربانیان از روند کند رسیدگی‌ها ابراز نارضایتی می‌کنند. بسیاری از سوری‌ها اکنون خود به‌صورت فردی و با کمک‌های مالی بستگانشان در خارج، در حال بازسازی خانه‌هایشان هستند."
+],
+"fingerprint": "0b4ffe3a363e5ee4254635deb67887c10b6e507da36e8a6656e64141161a59d8"
+},
+{
+"id": "d4c5cb5ff90f",
+"source": "Euronews",
+"fa_title": "ردگیری کاروان ناوهای روسی در دریای بالتیک توسط نیروهای نروژ",
+"paras": [
+"نیروهای مسلح نروژ اعلام کردند که در حال رصد دقیق یک کاروان نظامی روسیه شامل ناو محافظ «آدمیرال گولوفکو» و سه باربری «لدی آر»، «لدی دی» و «مایا-۱» هستند. این کاروان که قصد حمل تجهیزات نظامی به لیبی را داشت، پس از حمله نیروهای اوکراینی به شناورهای روسی در سواحل لیبی، مسیر خود را تغییر داد و به سمت بالتیک بازگشت.",
+"کشتی‌های باربری حاضر در این کاروان تحت تحریم‌های اتحادیه اروپا، نروژ و آمریکا قرار دارند و پیش از این برای حمل محموله‌های نظامی و فرستادن کانتینر از کره شمالی به روسیه استفاده می‌شدند. ناوهای کشورهای عضو ناتو نیز حرکت این کاروان را در طول مسیر در تنگه دوور زیر نظر داشتند.",
+"به گفته ناظران، این کشتی‌های باربری سیستم‌های شناسایی خودکار (AIS) خود را برای پنهان کردن موقعیت مکانی خاموش کرده‌اند. تحرکات این شناورها در تنگه اسکاگراک میان نروژ و دانمارک تحت مراقبت پیوسته نروژ و متحدان ناتو قرار دارد."
+],
+"fingerprint": "b5490ac059fa71e49408f06203c9b46863c3ca4c7a76e9456fc93fb907f4f33d"
+},
+{
+"id": "fb315674ae05",
+"source": "Euronews",
+"fa_title": "آسیب به بیمارستانی در صنعا و زخمی شدن ۳۱ کارگر در حملات هوایی",
+"paras": [
+"شبکه المسیره گزارش داد در پی حملات هوایی به بیمارستان الخمسین در جنوب صنعا، حدود ۳۰ خودروی متعلق به بیماران و کادر پزشکی منهدم شده و این مرکز درمانی مجبور به تخلیه بیماران و تعلیق خدمات خود شد. وزارت بهداشت انصارالله تلفات جانی در این بیمارستان گزارش نکرده است.",
+"در حادثه‌ای دیگر در حدیده، ۳۱ کارگر یک تاسیسات گاز در بندر رأس عیسی که در حملات هوایی منتسب به عربستان زخمی شده بودند، به بیمارستان منتقل شدند. در مقابل، عربستان سعودی نیز اعلام کرد که چهار کارگر در اثر حمله انصارالله به یک جایگاه پمپ گاز در شهر خمیس مشیط مجروح شده‌اند.",
+"تشدید درگیری‌ها میان انصارالله یمن و ائتلاف تحت رهبری عربستان از زمان پایان آتش‌بس چهار ساله در ژوئیه ۲۰۲۶ افزایش یافته است. این حملات همچنین موجب اختلال در پروازهای فرودگاه ریاض و لغو برخی رویدادهای مهم در عربستان شده است."
+],
+"fingerprint": "f22ee030388e72894e52f19990678c30cac1811d1a788af1bf2b101b776c8856"
 }
 ],
 "uncertain": [
@@ -4887,9 +4908,9 @@
 }
 ],
 "sent_times": [
-1796809584.9231257,
-1796809587.3836057,
-1796809589.7877178
+1796811347.0395787,
+1796811349.5755005,
+1796811353.3252754
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
