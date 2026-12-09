@@ -1,11 +1,5 @@
 {
 "seen": {
-"9c6e7aeef0f9": 1796570136.2700002,
-"2e1af26c40c5": 1796570136.2700012,
-"b282470ea473": 1796570136.2700021,
-"66fd1215fe93": 1796570136.2700026,
-"757eb93aa20d": 1796570136.2700028,
-"f6966f2d985b": 1796570136.270004,
 "e7ca46fc23ef": 1796571047.5707579,
 "533b19e3bae2": 1796571047.570759,
 "50770af2078d": 1796571047.5707595,
@@ -3379,7 +3373,22 @@
 "2fc362f49e2a": 1796828462.8433485,
 "061c8f9fa13a": 1796828462.8433492,
 "7ec4051fefe6": 1796828462.84335,
-"86ea8413ae59": 1796828462.8433504
+"86ea8413ae59": 1796828462.8433504,
+"6cb762cea862": 1796829335.498529,
+"a63925bb6599": 1796829347.0284011,
+"875ffd6f2673": 1796829347.0284023,
+"35a145e3d650": 1796829347.0284033,
+"9d9de6d097a1": 1796829347.0284038,
+"2472fa1befb8": 1796829347.0284042,
+"73b50596eee5": 1796829347.0284047,
+"eb6050c08b3d": 1796829347.028405,
+"a892e7d82fcc": 1796829347.0284052,
+"ab3623c764e5": 1796829347.0284054,
+"e26bf4e28128": 1796829347.0284057,
+"e2d564bf2f28": 1796829347.028406,
+"26ff31bec71a": 1796829347.0284064,
+"54e33e984081": 1796829347.028407,
+"e12d690186b7": 1796829347.0284073
 },
 "pending": [
 {
@@ -3424,6 +3433,21 @@
 "country": "فرانسه",
 "lang": "انگلیسی",
 "added": 1796822135.2164385,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "e12d690186b7",
+"url": "https://news.sky.com/story/israels-gadi-eisenkot-seals-coalition-deal-in-major-step-towards-ousting-benjamin-netanyahu-his-party-says-13621894",
+"title": "Israel's Eisenkot seals coalition deal in major step towards ousting Netanyahu, his party says",
+"summary": "Israel's Gadi Eisenkot has sealed a coalition deal with United Torah Judaism (UTJ) for the alliance to join his emerging government, his Yashar party has said.",
+"ts": 1796821020,
+"date_verified": true,
+"img": "https://e3.365dm.com/26/12/1920x1080/skynews-gadi-eisenkot-israel_7426704.jpg?20261207013605",
+"source": "Sky News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796829347.0284,
 "rank": 2,
 "priority": "normal"
 },
@@ -3556,6 +3580,21 @@
 "country": "بلژیک",
 "lang": "انگلیسی",
 "added": 1796826656.8608522,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "2bb0e891d594",
+"url": "https://www.timesofisrael.com/prime-minister-gadi-eisenkot-almost-though-not-quite-there-yet/",
+"title": "Prime Minister Gadi Eisenkot? Almost, though not quite there yet",
+"summary": "The Yashar leader played the cards the electorate dealt him as best he could. But not even finalized coalition agreements guarantee how MKs will vote when push comes to shove",
+"ts": 1796825783.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796827553.0297306,
 "rank": 3,
 "priority": "normal"
 },
@@ -3753,21 +3792,6 @@
 "priority": "normal"
 },
 {
-"id": "eaaaf5936a65",
-"url": "https://www.aljazeera.com/opinions/2026/12/9/iraqs-push-to-reclaim-sovereignty-divides-turkiye-and-iran?traffic_source=rss",
-"title": "Iraq’s push to reclaim sovereignty divides Turkiye and Iran",
-"summary": "Ankara sees opportunity in a stronger Baghdad, while Tehran fears losing influence to Washington.",
-"ts": 1796807166,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1796807738.1541448,
-"rank": 3,
-"priority": "normal"
-},
-{
 "id": "538210ac5393",
 "url": "https://www.newarab.com/news/uae-announces-first-halal-certification-lab-grown-meat",
 "title": "UAE announces first halal certification for lab-grown meat",
@@ -3933,21 +3957,6 @@
 "country": "اسرائیل",
 "lang": "انگلیسی",
 "added": 1796808654.5713758,
-"rank": 4,
-"priority": "normal"
-},
-{
-"id": "2ee19b140eba",
-"url": "https://www.navalnews.com/naval-news/2026/12/edge-ai-keeps-usv-operators-informed-under-degraded-satcom/",
-"title": "Edge AI Keeps USV Operators Informed Under Degraded SATCOM",
-"summary": "Satellite bandwidth is the weak point of remote USV operations. Processing imagery onboard, at full resolution, keeps the operator’s surface picture intact when the video feed is not. Sponsored by A remotely operated USV is only as useful as the picture its operator receives. That picture usually travels over satellite, where bandwidth is scarce and interference is common. To fit the channel, video is compressed to lower resolution and bitrate. The small, fast craft that matter most shrink to a few pixels or vanish into compression artefacts. When the link degrades further, the feed becomes unusable. The vessel can still see. The operator can no longer see what it sees. Analysing the image where it is captured This is where onboard intelligence becomes critical. SEA.AI’s edge AI systems, Sentry and Watchkeeper, process data from EO and, depending on configuration, IR sensors directly on the vessel, in real time and at full sensor resolution, before any compression takes place. They detect, classify, and track objects at the surface and fuse camera detections with AIS and radar into a single target list with live positions. “Years of training with real-world maritime data are what give our detection system its strength,” says Miguel Pedro, Portugal Country Manager at SEA.AI. “Radar and AIS remain important, but they do not provide the complete picture on their own. Machine Vision adds another layer, helping vessels detect objects that other sensors, and sometimes even the human eye, can miss.” SEA.AI picture That is what makes the system resilient. However limited the satellite bandwidth or degraded the transmitted video, the onboard processing never works on a compressed image. Through the system’s API, integrated into the USV’s control architecture, operators keep receiving the critical information: what was detected, what it is, and where it is. They maintain situational awareness and can respond to potential hazards without depending on a high-quality video feed. What changes for the operator In practice, USV operations no longer hinge on securing enough bandwidth for a high-quality video feed. That matters most where links are thin or unreliable: long transits, remote areas, or environments with heavy interference. The surface picture holds, and so does the operator’s ability to act on it. SEA.AI picture There is a second benefit. With SEA.AI building the surface picture for collision avoidance assistance, the vessel’s ISR cameras remain free for the mission they were fitted for. The AI does not replace the operator’s judgement. It makes sure that judgement still has reliable information when conditions are at their worst. Proven at REPMUS 2026 SEA.AI tested this approach during REPMUS 2026, the NATO maritime exercise in Portugal, with 12 systems deployed across shore, ship and unmanned platforms. Installations ranged from Polícia Marítima in Sesimbra to the frigate NRP Bartolomeu Dias, and USVs from several partners and manufacturers, including Syos, Maritime Robotics, Polar Mist, Seadrone, and Vantaris. On the USVs, the comparison was clear. Side by side, the full-resolution onboard view and the compressed downlink showed the same scene at the same moment. The downlink degraded. The detections did not. Bandwidth will stay scarce Uncrewed fleets are growing faster than the bandwidth that links them to shore. Systems that analyse imagery at the edge and send target data, not just pixels, let operators stay in control when the link is at its weakest. About SEA.AI SEA.AI, headquartered in Linz, Austria, develops maritime computer vision edge cameras that run AI object detection and tracking directly on board or at coastal sites, cutting bandwidth use and eliminating cloud latency. By processing optical and thermal imagery locally, its systems, including Sentry and Watchkeeper, spot hazards and vessels in real time for recreational, commercial and defence users. Learn more at defence.sea.ai. The post Edge AI Keeps USV Operators Informed Under Degraded SATCOM appeared first on Naval News .",
-"ts": 1796806929,
-"date_verified": true,
-"img": "https://www.navalnews.com/wp-content/uploads/2026/12/SEA.AI-logo.jpg",
-"source": "Naval News",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796807738.1541462,
 "rank": 4,
 "priority": "normal"
 },
@@ -4317,7 +4326,9 @@
 "added": 1796810464.548324,
 "rank": 8,
 "priority": "normal"
-},
+}
+],
+"ready": [
 {
 "id": "b2bb2a7d493c",
 "url": "https://www.arabnews.com/middle-east/israeli-airstrike-kills-two-in-gaza-as-heavy-rains-soak-tent-encampments-3015813",
@@ -4331,67 +4342,15 @@
 "lang": "انگلیسی",
 "added": 1796827553.029721,
 "rank": 0,
-"priority": "normal"
-},
-{
-"id": "34222455acf6",
-"url": "https://www.middleeasteye.net/news/belgium-investigating-flights-allegedly-used-uk-military-supplies-israel",
-"title": "Belgium investigating flights allegedly used by UK to deliver military supplies to Israel",
-"summary": "Belgium investigating flights allegedly used by UK to deliver military supplies to Israel Submitted by Katherine Hearst on Wed, 12/09/2026 - 13:01 Belgian government looking into 'criminal' charges over flights taken from its territory in potential violation of arms embargo A handout picture from the Israeli army released in October 2024 shows an Israeli fighter jet (Israeli army handout/AFP) Off Belgium is investigating reports that the UK has been using flights from the country to send military supplies to Israel , despite an embargo. According to a new report produced by a coalition of organisations including the People’s Embargo for Palestine (PEP) and the Palestinian Youth Movement, the UK government has been facilitating military exports to Israel in violation of Belgium law. Titled \"Arms through Belgium: How UK Military Shipments to Israel Violate Belgian Law\", the report said there had been 67 confirmed and 159 possible breaches since September 2025. Belgium banned the transit of arms to Israel in May 2024, followed by a ban on military goods for Israeli use in January 2026. Belgian Transport Minister Jean-Luc Crucke said Brussels would look into “potential criminal proceedings” if the reported flights were in violation of the embargo. “After receiving two tables listing the flight numbers in question, the minister’s office forwarded them to the state’s legal counsel with instructions to notify the public prosecutor’s office as soon as possible,” the ministry said in a statement sent to Middle East Eye. “This will be done very shortly. Concurrently, the Belgian Embassy in London will request information from British customs authorities concerning the air waybills for these flights.” MEE contacted the UK Foreign Office (FCDO) for a statement, but received no response by the time of publication. 'Parliament was misled' According to the report, exports from UK subsidiaries of Israel's Elbit Systems and Moog Wolverhampton account for nearly 80 percent of all confirmed and likely breaches of the embargo, while over 36 separate UK exporters are implicated in potential breaches of Belgian law. Items exported include targeting systems, drone components, and aircraft parts used to train Israel’s fighter pilots. A number of British MPs, including former shadow employment secretary Andy McDonald and the Scottish National Party's Lara Bird, have called for a full investigation into the shipments. UK military aircraft and drone-related exports to UAE soared after start of Sudan war Read More » Bird said that “parliament was misled” by former trade minister Chris Bryant, and called for his resignation if the allegations were confirmed. The UK has largely backed Israel’s genocidal war in Gaza since October 2023, but new prime minister Andy Burnham and Foreign Secretary Ed Miliband have publicly stepped back on some previous support, suggesting the Labour Party had not been sufficiently critical of Israel. In September, Miliband announced that the UK government would crack down on British companies' involvement in the occupied West Bank and would be banning trade in goods to the UK from the Israeli settlements. However, while the government has suspended some arms export licences to Israel - with Miliband saying they would now also refuse all licence applications for arms and other exports that \"materially contribute to the occupation\" - it has continued to license equipment for export to Israel, including key components in the F-35 fighter jets that are used to attack Gaza. “Many in the Palestine movement met Ed Miliband’s supposed pro-Palestine turn with cynicism. This report proves them right,” said Nur Nabulsi, a spokesperson for the Palestinian Youth Movement. “To say one day that the government will ‘refuse all licence applications for arms and other exports that materially contribute to the occupation’ and continue to arm that very same occupation the following day is hypocrisy of the highest order and it has a grave human cost.” Arms Trade Alex MacDonald News Post Date Override 0 Update Date Mon, 05/04/2020 - 21:19 Update Date Override 0",
-"ts": 1796825803,
-"date_verified": true,
-"img": "",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796827553.029727,
-"rank": 1,
-"priority": "normal"
-},
-{
-"id": "cb6abe74c19a",
-"url": "https://www.middleeasteye.net/news/campaigners-urge-netherlands-investigate-microsoft-hosting-israeli-military-app-dutch-data",
-"title": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
-"summary": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres Submitted by Areeb Ullah on Wed, 12/09/2026 - 12:00 Whistleblower evidence links Microsoft’s Dutch data centres to Al Munasseq, an Israeli military application used by Palestinians for permits, medical treatment and movement Microsoft said it takes the allegations its and obligations under European Data protection laws 'seriously' after it was accused of facilitating Israeli app used to control the movement of Palestinians (AFP) Off Microsoft is allowing its data centres in the Netherlands to host an Israeli military application used to control the movement of Palestinians in the occupied West Bank and Gaza, a new complaint against the company has claimed. Campaign groups Eko and the Netherlands-based The Rights Forum submitted an enforcement request to the Autoriteit Persoonsgegevens (AP) regulator to investigate how Microsoft allows its Dutch data centres to host the digital infrastructure for Al Munasseq - an app designed to facilitate Israel’s permit system for Palestinians living in the West Bank and Gaza. The request, submitted on Sunday ahead of Microsoft’s annual general meeting, includes internal whistleblower evidence independently reviewed by Amnesty International’s Security Lab. Palestinians use Al Munasseq to apply for work permits, access medical treatment, pray and visit family members. The groups say Microsoft’s infrastructure helps operate the permit system through which Israel restricts Palestinian movement. According to the submission, Microsoft’s West Europe data centre in the Netherlands is used to monitor, secure and manage key components of the application. The whistleblower material includes technical components associated with a procedure requiring Palestinian permit holders to prove they have returned to the occupied West Bank by submitting a selfie with their phone’s GPS switched on. It also identifies a function that the campaigners say is likely connected to facial recognition, raising concerns that Microsoft processes Palestinians’ biometric data. Under the European Union’s General Data Protection Regulation (GDPR), biometric data used for uniquely identifying individuals is classified as specially protected personal data. Revealed: Microsoft signed $125m contract with Israel during first year of Gaza war Read More » Nimrod Adam, a technologist at Amnesty International’s Security Lab, said the organisation’s independent analysis found Microsoft’s cloud infrastructure was directly connected to the application. “Our independent analysis of the whistleblower data indicates that Microsoft’s West Europe servers are directly connected with the Al Munasseq application,” Adam said. “The data consistently show that requests referencing a range of Al Munasseq’s functions, from monitoring to authentication, are processed by Microsoft’s cloud services in the Netherlands.” Eko and The Rights Forum are asking the Dutch regulator to investigate Microsoft’s processing of Palestinians’ personal information and take enforcement action. They have also called for urgent cooperation with Ireland’s Data Protection Commission. Microsoft did not respond to Middle East Eye's request for comment but told Politico: “We take these allegations and our obligations under European data protection law seriously, and we will investigate and respond directly to any questions from regulators.” The company added that Microsoft does not monitor customers' workloads “for data protection reasons” but all customers have to comply with the company's terms of service. Growing scrutiny The request comes amid growing investor scrutiny of Microsoft’s business relationships with the Israeli military. At last year’s annual general meeting, two shareholder proposals on human rights secured 26 and 27 per cent of the vote, respectively. Both proposals were voted on again at this year's AGM on Monday, but were rejected. Norway’s sovereign wealth fund, one of the world’s largest investors, announced it would support Proposal 6, which called on Microsoft to report on the human rights risks of locating cloud data centres in countries with significant human rights concerns. The proposal’s supporting statement highlights Microsoft’s data operations in Israel and a separate but similar GDPR complaint filed in Ireland. Rewan al-Haddad, campaigns director at Eko, said Microsoft’s infrastructure in Europe was helping sustain Israel’s system of control over Palestinians. “Microsoft says it respects human rights and doesn’t facilitate mass surveillance, yet its data centres help run the app Israel uses to control where millions of Palestinians can move, work and seek medical care,” said Haddad. “Regulators have the evidence. Now they have to choose whether to act, or let Microsoft keep profiting from Israeli apartheid.” Gerard Jonkman, director of The Rights Forum, said Microsoft had an independent responsibility to ensure its technolog",
-"ts": 1796826825,
-"date_verified": true,
-"img": "",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796827553.0297291,
-"rank": 2,
-"priority": "normal"
-},
-{
-"id": "2bb0e891d594",
-"url": "https://www.timesofisrael.com/prime-minister-gadi-eisenkot-almost-though-not-quite-there-yet/",
-"title": "Prime Minister Gadi Eisenkot? Almost, though not quite there yet",
-"summary": "The Yashar leader played the cards the electorate dealt him as best he could. But not even finalized coalition agreements guarantee how MKs will vote when push comes to shove",
-"ts": 1796825783.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796827553.0297306,
-"rank": 3,
-"priority": "normal"
-},
-{
-"id": "80fa7b01cdf8",
-"url": "https://www.arabnews.com/middle-east/iran-security-chief-says-push-to-disarm-lebanons-hezbollah-destined-to-fail-3015816",
-"title": "Iran security chief says push to disarm Lebanon’s Hezbollah ‘destined to fail’",
-"summary": "Iran’s security chief, Mohsen Rezaei, declared that any attempts to disarm Hezbollah would be futile, highlighting its roots in Lebanese resistance.",
-"ts": 1796828041.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796828462.843337,
-"rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "شهادت دو فلسطینی در حمله هوایی اسرائیل هم‌زمان با آب‌گرفتگی اردوگاه‌های غزه",
+"paras": [
+"حمله پهپادی ارتش اسرائیل به اردوگاه آوارگان در شمال نوار غزه به شهادت دست‌کم دو فلسطینی از جمله یک دختربچه ۸ ساله منجر شد.",
+"این حمله در حالی صورت گرفت که بارش شدید باران و وزش بادهای تند، شرایط زیستی را در اردوگاه‌های آوارگان غزه بحرانی کرده است."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "0fee3259d75f",
@@ -4400,13 +4359,46 @@
 "summary": "The new strategy includes a ban on ransomware payments by critical infrastructure providers and investment in AI-powered cybersecurity tools.",
 "ts": 1796827987,
 "date_verified": true,
-"img": "",
+"img": "https://images.euronews.com/articles/stories/10/02/69/64/1200x675_cmsv2_3fda7574-1e9f-5d30-87f5-f82159cb740b-10026964.jpg",
 "source": "Euronews",
 "country": "فرانسه",
 "lang": "انگلیسی",
 "added": 1796828462.8433414,
 "rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "رونمایی بریتانیا از طرح دفاع سایبری جدید در برابر تهدیدات ایران و روسیه",
+"paras": [
+"دولت بریتانیا برنامه ملی اقدام سایبری خود را با هدف مقابله با تهدیدات سایبری مبتنی بر هوش مصنوعی و حملات سایبری دولتی از جمله از سوی ایران و روسیه رونمایی کرد. این طرح شامل ممنوعیت پرداخت باج به هکرها توسط ارائه‌دهندگان زیرساخت‌های حیاتی و الزام شرکت‌های بزرگ به اعلام حملات است.",
+"دان جارویس، وزیر امنیت بریتانیا، با اشاره به حمله سایبری ژوئیه گذشته که به بازیگران دولتی ایران نسبت داده شده و منجر به تعطیلی چهارروزه یک نیروگاه بریتانیایی شد، خواستار ارتقای سطح استانداردهای سایبری در سراسر این کشور شد.",
+"لندن در قالب این استراتژی جدید قصد دارد ۶۰ میلیون پوند برای توسعه «سپر سایبری» متکی بر هوش مصنوعی و احداث مرکز ویژه امنیت سایبری در منچستر سرمایه‌گذاری کند؛ اقدامی که مکمل بودجه ۲.۵ میلیارد پوندی تقویت توانمندی‌های سایبری وزارت دفاع بریتانیا خواهد بود."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "34222455acf6",
+"url": "https://www.middleeasteye.net/news/belgium-investigating-flights-allegedly-used-uk-military-supplies-israel",
+"title": "Belgium investigating flights allegedly used by UK to deliver military supplies to Israel",
+"summary": "Belgium investigating flights allegedly used by UK to deliver military supplies to Israel Submitted by Katherine Hearst on Wed, 12/09/2026 - 13:01 Belgian government looking into 'criminal' charges over flights taken from its territory in potential violation of arms embargo A handout picture from the Israeli army released in October 2024 shows an Israeli fighter jet (Israeli army handout/AFP) Off Belgium is investigating reports that the UK has been using flights from the country to send military supplies to Israel , despite an embargo. According to a new report produced by a coalition of organisations including the People’s Embargo for Palestine (PEP) and the Palestinian Youth Movement, the UK government has been facilitating military exports to Israel in violation of Belgium law. Titled \"Arms through Belgium: How UK Military Shipments to Israel Violate Belgian Law\", the report said there had been 67 confirmed and 159 possible breaches since September 2025. Belgium banned the transit of arms to Israel in May 2024, followed by a ban on military goods for Israeli use in January 2026. Belgian Transport Minister Jean-Luc Crucke said Brussels would look into “potential criminal proceedings” if the reported flights were in violation of the embargo. “After receiving two tables listing the flight numbers in question, the minister’s office forwarded them to the state’s legal counsel with instructions to notify the public prosecutor’s office as soon as possible,” the ministry said in a statement sent to Middle East Eye. “This will be done very shortly. Concurrently, the Belgian Embassy in London will request information from British customs authorities concerning the air waybills for these flights.” MEE contacted the UK Foreign Office (FCDO) for a statement, but received no response by the time of publication. 'Parliament was misled' According to the report, exports from UK subsidiaries of Israel's Elbit Systems and Moog Wolverhampton account for nearly 80 percent of all confirmed and likely breaches of the embargo, while over 36 separate UK exporters are implicated in potential breaches of Belgian law. Items exported include targeting systems, drone components, and aircraft parts used to train Israel’s fighter pilots. A number of British MPs, including former shadow employment secretary Andy McDonald and the Scottish National Party's Lara Bird, have called for a full investigation into the shipments. UK military aircraft and drone-related exports to UAE soared after start of Sudan war Read More » Bird said that “parliament was misled” by former trade minister Chris Bryant, and called for his resignation if the allegations were confirmed. The UK has largely backed Israel’s genocidal war in Gaza since October 2023, but new prime minister Andy Burnham and Foreign Secretary Ed Miliband have publicly stepped back on some previous support, suggesting the Labour Party had not been sufficiently critical of Israel. In September, Miliband announced that the UK government would crack down on British companies' involvement in the occupied West Bank and would be banning trade in goods to the UK from the Israeli settlements. However, while the government has suspended some arms export licences to Israel - with Miliband saying they would now also refuse all licence applications for arms and other exports that \"materially contribute to the occupation\" - it has continued to license equipment for export to Israel, including key components in the F-35 fighter jets that are used to attack Gaza. “Many in the Palestine movement met Ed Miliband’s supposed pro-Palestine turn with cynicism. This report proves them right,” said Nur Nabulsi, a spokesperson for the Palestinian Youth Movement. “To say one day that the government will ‘refuse all licence applications for arms and other exports that materially contribute to the occupation’ and continue to arm that very same occupation the following day is hypocrisy of the highest order and it has a grave human cost.” Arms Trade Alex MacDonald News Post Date Override 0 Update Date Mon, 05/04/2020 - 21:19 Update Date Override 0",
+"ts": 1796825803,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/images-story/AFP%20Israeli%20fighter%20jet.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796827553.029727,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "تحقیق بلژیک درباره پروازهای بریتانیا برای ارسال تجهیزات نظامی به اسرائیل",
+"paras": [
+"دولت بلژیک پس از انتشار گزارشی مبنی بر استفاده بریتانیا از حریم هوایی و پروازهای این کشور برای ارسال محموله‌های نظامی به اسرائیل، تحقیقاتی را درباره احتمال نقض تحریم تسلیحاتی آغاز کرده است. این گزارش نشان می‌دهد ده‌ها پرواز مظنون به حمل قطعات نظامی تحویلی به اسرائیل از پروازهای ترانزیتی بلژیک استفاده کرده‌اند.",
+"وزیر حمل‌ونقل بلژیک اعلام کرد فهرست شماره پروازهای مشکوک برای پیگیری قضایی به دادستانی ارسال شده و سفارت این کشور در لندن نیز خواهان دریافت اطلاعات رسمی از گمرک بریتانیا شده است. قانون بلژیک ترانزیت هرگونه سلاح و تجهیزات نظامی برای استفاده ارتش اسرائیل را ممنوع کرده است.",
+"طبق گزارش نهادهای غیردولتی، عمده این صادرات مربوط به شعب شرکت‌های تسلیحاتی از جمله شرکت اسرائیلی «البیت سیستمز» در بریتانیا بوده که قطعات پهپاد، سامانه‌های هدف‌گیری و تجهیزات جنگنده‌ها را شامل می‌شود. این موضوع واکنش و انتقاد شدید برخی نمایندگان پارلمان بریتانیا را نیز به همراه داشته است."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "2fc362f49e2a",
@@ -4415,20 +4407,49 @@
 "summary": "By Nidal al-Mughrabi and Ramadan Abed CAIRO/GAZA, Dec 9 (Reuters) - An Israeli airstrike killed at least two Palestinians, including an 8-year-old girl, in the Gaza Strip on Wednesday, medics said, as torrential rain soaked the tents of displaced families. Severe weather has caused at least 13 deaths over the past month, an official at the Gaza health ministry said. Medics said Sanaa al-Najjar, 8, and Mohammed Nabhan, 35, were killed when an Israeli drone dropped bombs on the Halawa tent encampment in Jabalia, in the north of the enclave.",
 "ts": 1796827589,
 "date_verified": true,
-"img": "",
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-09T141901Z_1_LYNXMPEMB81C6_RTROPTP_3_ISRAEL-PALESTINIANS-GAZA-WEATHER.JPG?h=048697cd&itok=wJrbjhOc",
 "source": "Al-Monitor",
 "country": "آمریکا",
 "lang": "انگلیسی",
 "added": 1796828462.8433433,
 "rank": 2,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "شهادت دو فلسطینی در غزه هم‌زمان با بحران اوضاع آوارگان بر اثر بارش شدید باران",
+"paras": [
+"در پی حمله پهپادی ارتش اسرائیل به یک اردوگاه چادری در جبالیا واقع در شمال نوار غزه، دست‌کم دو فلسطینی از جمله یک دختربچه ۸ ساله به شهادت رسیدند. ارتش اسرائیل اعلام کرد از این حادثه مطلع نیست و مدعی شد تنها شبه‌نظامیان حماس را هدف قرار می‌دهد.",
+"هم‌زمان با این حمله، ورود سامانه بارشی شدید و سیلاب باعث غرق شدن و تخریب بیش از ۱۲۰ هزار چادر آوارگان در سراسر غزه شده و بیش از ۱۰۰۰ محل اسکان آوارگان به عنوان منطقه بحران‌زده اعلام شده است. مقام‌های بهداشتی غزه از فوت ۱۳ نفر طی یک ماه گذشته بر اثر سرما و بیماری‌های تنفسی خبر دادند.",
+"با وجود اینکه اسرائیل تحت فشارهای بین‌المللی ادعا کرده مجوز ورود ده‌ها هزار چادر و اقلام زمستانی را صادر کرده است، بیش از دو میلیون ساکن غزه به دلیل عدم توافق بر سر آتش‌بس کامل و خروج نیروها، در شرایط بسیار سخت در مناطق محدود محصور مانده‌اند."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "cb6abe74c19a",
+"url": "https://www.middleeasteye.net/news/campaigners-urge-netherlands-investigate-microsoft-hosting-israeli-military-app-dutch-data",
+"title": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
+"summary": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres Submitted by Areeb Ullah on Wed, 12/09/2026 - 12:00 Whistleblower evidence links Microsoft’s Dutch data centres to Al Munasseq, an Israeli military application used by Palestinians for permits, medical treatment and movement Microsoft said it takes the allegations its and obligations under European Data protection laws 'seriously' after it was accused of facilitating Israeli app used to control the movement of Palestinians (AFP) Off Microsoft is allowing its data centres in the Netherlands to host an Israeli military application used to control the movement of Palestinians in the occupied West Bank and Gaza, a new complaint against the company has claimed. Campaign groups Eko and the Netherlands-based The Rights Forum submitted an enforcement request to the Autoriteit Persoonsgegevens (AP) regulator to investigate how Microsoft allows its Dutch data centres to host the digital infrastructure for Al Munasseq - an app designed to facilitate Israel’s permit system for Palestinians living in the West Bank and Gaza. The request, submitted on Sunday ahead of Microsoft’s annual general meeting, includes internal whistleblower evidence independently reviewed by Amnesty International’s Security Lab. Palestinians use Al Munasseq to apply for work permits, access medical treatment, pray and visit family members. The groups say Microsoft’s infrastructure helps operate the permit system through which Israel restricts Palestinian movement. According to the submission, Microsoft’s West Europe data centre in the Netherlands is used to monitor, secure and manage key components of the application. The whistleblower material includes technical components associated with a procedure requiring Palestinian permit holders to prove they have returned to the occupied West Bank by submitting a selfie with their phone’s GPS switched on. It also identifies a function that the campaigners say is likely connected to facial recognition, raising concerns that Microsoft processes Palestinians’ biometric data. Under the European Union’s General Data Protection Regulation (GDPR), biometric data used for uniquely identifying individuals is classified as specially protected personal data. Revealed: Microsoft signed $125m contract with Israel during first year of Gaza war Read More » Nimrod Adam, a technologist at Amnesty International’s Security Lab, said the organisation’s independent analysis found Microsoft’s cloud infrastructure was directly connected to the application. “Our independent analysis of the whistleblower data indicates that Microsoft’s West Europe servers are directly connected with the Al Munasseq application,” Adam said. “The data consistently show that requests referencing a range of Al Munasseq’s functions, from monitoring to authentication, are processed by Microsoft’s cloud services in the Netherlands.” Eko and The Rights Forum are asking the Dutch regulator to investigate Microsoft’s processing of Palestinians’ personal information and take enforcement action. They have also called for urgent cooperation with Ireland’s Data Protection Commission. Microsoft did not respond to Middle East Eye's request for comment but told Politico: “We take these allegations and our obligations under European data protection law seriously, and we will investigate and respond directly to any questions from regulators.” The company added that Microsoft does not monitor customers' workloads “for data protection reasons” but all customers have to comply with the company's terms of service. Growing scrutiny The request comes amid growing investor scrutiny of Microsoft’s business relationships with the Israeli military. At last year’s annual general meeting, two shareholder proposals on human rights secured 26 and 27 per cent of the vote, respectively. Both proposals were voted on again at this year's AGM on Monday, but were rejected. Norway’s sovereign wealth fund, one of the world’s largest investors, announced it would support Proposal 6, which called on Microsoft to report on the human rights risks of locating cloud data centres in countries with significant human rights concerns. The proposal’s supporting statement highlights Microsoft’s data operations in Israel and a separate but similar GDPR complaint filed in Ireland. Rewan al-Haddad, campaigns director at Eko, said Microsoft’s infrastructure in Europe was helping sustain Israel’s system of control over Palestinians. “Microsoft says it respects human rights and doesn’t facilitate mass surveillance, yet its data centres help run the app Israel uses to control where millions of Palestinians can move, work and seek medical care,” said Haddad. “Regulators have the evidence. Now they have to choose whether to act, or let Microsoft keep profiting from Israeli apartheid.” Gerard Jonkman, director of The Rights Forum, said Microsoft had an independent responsibility to ensure its technolog",
+"ts": 1796826825,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/images-story/Microsoft%20israel%20reuters.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796827553.0297291,
+"rank": 2,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "درخواست بررسی میزبانی نرم‌افزار نظامی اسرائیل در دیتاسنترهای مایکروسافت",
+"paras": [
+"گروه‌های حقوق بشری با ارائه شکایتی رسمی به نهاد تنظیم‌کننده مقررات داده‌ها در هلند، خواستار تحقیق درباره میزبانی دیتاسنترهای هلندی شرکت مایکروسافت از سامانه دیجیتال «المنسق» ارتش اسرائیل شدند. این برنامه برای کنترل تردد، صدور مجوز و محدود کردن رفت‌وآمد فلسطینیان در کرانه باختری و غزه استفاده می‌شود.",
+"بر اساس مدارک افشاشده توسط افشاگران که به تایید بخش فناوری عفو بین‌الملل رسیده، سرورهای مایکروسافت در اروپا برای پردازش اطلاعات رفت‌وآمد، تایید هویت و تصویربرداری چهره فلسطینیان جهت احراز هویت زیست‌سنجی (بیومتریک) به کار گرفته می‌شوند که نقض قوانین حریم خصوصی اتحادیه اروپا محسوب می‌شود.",
+"این شکایت در حالی مطرح می‌شود که فشارهای سهام‌داران و نهادهای بین‌المللی بر مایکروسافت جهت ارزیابی مخاطرات حقوق بشری همکاری با ارتش اسرائیل افزایش یافته است، اما مایکروسافت ادعا می‌کند که محتوای داده‌های مشتریان خود را نظارت نمی‌کند."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
-"ready": [],
 "posted_titles": [
-"Bellum Mentis and the Army’s Influence Disciplinse Dilemma",
-"Knesset speaker says Eisenkot's government is set to be sworn in Thursday",
-"Exclusive-Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now",
 "Oil prices inch up amid shipping risks, even as US crude stocks rise",
 "Iran declares public shutdown over flu outbreak and gas shortages",
 "Iran closely monitoring differences between Netanyahu, Eisenkot amid US pressure, expert says",
@@ -4485,13 +4506,16 @@
 "Yemen's Houthis say they targeted Riyadh tower and Jeddah port",
 "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
 "Is Europe on the brink of World War Three?",
-"Hormuz disruption could push 45 million into hunger, UNOPS chief tells Euronews"
+"Hormuz disruption could push 45 million into hunger, UNOPS chief tells Euronews",
+"Russian Military Claims Troops Are Closing in on a Major Ukrainian City as Putin Vows More Advances",
+"Iran security chief says push to disarm Lebanon’s Hezbollah ‘destined to fail’",
+"Major Sunni Hezbollah ally says Christians will pay as Lebanese riots intensify"
 ],
 "usage": {
 "day": "2026-12-09",
 "gemini-3.1-flash-lite": 17,
-"gemini-3.6-flash": 7,
-"gemini-3.5-flash-lite": 10
+"gemini-3.6-flash": 8,
+"gemini-3.5-flash-lite": 11
 },
 "exhausted": {},
 "models": {
@@ -4514,38 +4538,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "5ba478772830",
-"source": "Small Wars Journal",
-"fa_title": "شکست دکترین عملیات اطلاعاتی ارتش آمریکا",
-"paras": [
-"ارتش ایالات متحده در حال بازنگری در ساختار عملیات اطلاعاتی خود است. گزارش‌های تحلیلی نشان می‌دهد که رویکرد پیشین ارتش در یکپارچه‌سازی قابلیت‌های اطلاعاتی ناکارآمد بوده و نتوانسته است به درک عمیقی از محیط‌های پیچیده تصمیم‌گیری دست یابد.",
-"ارتش اکنون به دنبال جایگزینی عملیات اطلاعاتی سنتی با مفهوم «مانور شناختی» است. این رویکرد جدید بر پایه سیستم‌سازی برای درک، هدایت و دستکاری اکوسیستم‌های تصمیم‌گیری در ابعاد فیزیکی، اطلاعاتی و انسانی استوار است تا بتواند برتری اطلاعاتی ایجاد کند.",
-"در چارچوب جدید، ارتش قصد دارد ساختار عملیات اطلاعاتی را با شاخه عملیات روانی ادغام کند. با این حال، کارشناسان معتقدند این تغییرات برای مقابله با چالش‌های رقابت راهبردی در سطوح عملیاتی کلان کافی نیست و نیاز به توسعه یک تخصص حرفه‌ای جدید برای اجرای مانورهای شناختی احساس می‌شود."
-],
-"fingerprint": "2c6a216bf47620ce60e14c361529848aa189761760e88cc171ecdcaea25b037b"
-},
-{
-"id": "cf114b2902a6",
-"source": "Haaretz",
-"fa_title": "دولت آیزنکوت پنجشنبه در کنست سوگند یاد می‌کند",
-"paras": [
-"منابع خبری اعلام کردند که دولت گادی آیزنکوت قرار است روز پنجشنبه در کنست سوگند یاد کند. این تحول در پی توافق احتمالی حزب آیزنکوت با حزب «یهودیت توراتی متحد» برای حل مسئله معافیت سربازی طلاب مدارس دینی صورت می‌گیرد.",
-"بر اساس گزارش‌ها، حزب شاس از این ائتلاف خارج خواهد ماند. با این حال، هنوز وضعیت آرای سه نماینده در بلوک آیزنکوت مشخص نیست و این موضوع چالش نهایی پیش از مراسم تحلیف محسوب می‌شود."
-],
-"fingerprint": "aaa7bb4640c856d0b2759cd8db679912d4a375c028a6bd5033e5675cf09ff468"
-},
-{
-"id": "11332e0d58b1",
-"source": "Al-Monitor",
-"fa_title": "عقب‌نشینی دولت عراق از اخراج کتائب حزب‌الله از جرف الصخر",
-"paras": [
-"نخست‌وزیر عراق، علی الزیدی، با عقب‌نشینی از موضع پیشین خود برای اخراج فوری کتائب حزب‌الله از منطقه راهبردی جرف الصخر در ۶۰ کیلومتری جنوب بغداد، با باقی ماندن این نیروها تحت نظارت دولت موافقت کرد. این تصمیم با هدف جلوگیری از درگیری‌های احتمالی اتخاذ شده است.",
-"طبق گزارش‌ها، دست‌کم ۲۰۰۰ نیروی کتائب حزب‌الله همچنان در چهار موقعیت در این شهر حضور دارند و از یک مجتمع نظامی سابق که شامل پناهگاه‌های مستحکم و شبکه تونل است، استفاده می‌کنند. فرماندهان کتائب اعلام کرده‌اند که جابجایی نیروها ممکن است ماه‌ها زمان ببرد.",
-"این توافق در حالی صورت می‌گیرد که دولت عراق تحت فشار شدید آمریکا برای خلع سلاح گروه‌های مقاومت قرار دارد. با این حال، تلاش‌های الزیدی برای اعمال کنترل مرکزی بر شبه‌نظامیان و همچنین مناطق تحت کنترل اقلیم کردستان، با مقاومت‌های جدی روبرو شده است."
-],
-"fingerprint": "a3382c94b1e3114c41975e8e103edce0965a4d9093178cd33f9b917867eac78b"
-},
 {
 "id": "c9dc9c609710",
 "source": "Arab News",
@@ -5139,6 +5131,38 @@
 "اجرای این طرح منوط به تصمیم و موافقت سیاسی ایران و آمریکا است و در صورت حصول توافق، ظرف ۷ تا ۱۰ روز عملیاتی خواهد شد. مقامات سازمان ملل تاکید دارند که فصل کشت و کار کشاورزی منتظر روند دیپلماسی نمی‌ماند و طرف‌های جنگ باید سریع‌تر تصمیم‌گیری کنند."
 ],
 "fingerprint": "bd8c67121392bcde6da2768b726de8319d27bba53565216a2461d8b0f84c5284"
+},
+{
+"id": "2472fa1befb8",
+"source": "Military.com",
+"fa_title": "ادعای پیشروی ارتش روسیه در محور زاپروژیا و تاکید پوتین بر تصرف دونتسک",
+"paras": [
+"فرمانده کل ارتش روسیه اعلام کرد نیروهای این کشور به دو کیلومتری حومه شهر زاپروژیا رسیده‌اند و قصد دارند در ماه جاری وارد مناطق حاشیه‌ای آن شوند. به گفته وی، بیش از ۸۵ درصد از این استان در کنترل روسیه است و مناطقی همچون اوریخیف به تصرف درآمده‌اند. ولادیمیر پوتین نیز ضمن ابراز اطمینان از تصرف مابقی این استان، تصرف کامل دونتسک را از مهم‌ترین اولویت‌های مسکو دانست.",
+"در سوی مقابل، مقام‌های اوکراینی و غربی ادعاهای مسکو درباره پیشروی‌های میدانی را نادرست دانسته و آن را متوجه تاثیرگذاری بر مذاکرات میانجی‌گرانه آمریکا و ایجاد حامیان داخلی برای پوتین می‌دانند. رئیس سرویس اطلاعات خارجی بریتانیا نیز خطوط مقدم را در وضعیت بن‌بست راهبردی توصیف کرده است.",
+"هم‌زمان با حملات موشکی و پهپادی روسیه به زیرساخت‌های نظامی و صنعتی در اطراف کی‌یف و زاپروژیا، تلاش‌های دیپلماتیک با محوریت آمریکا برای تبادل گسترده زندانیان تا پیش از کریسمس ادامه دارد؛ اگرچه معاون وزیر خارجه روسیه اعلام کرد هنوز زمانی برای ازسرگیری گفتگوها مشخص نشده است."
+],
+"fingerprint": "e50395d54b4eca51c30f3582982dd37d02a8db355a671e9b08919fdc7c44ce2c"
+},
+{
+"id": "80fa7b01cdf8",
+"source": "Arab News",
+"fa_title": "محسن رضایی: تلاش‌ها برای خلع سلاح حزب‌الله لبنان محکوم به شکست است",
+"paras": [
+"محسن رضایی، دبیر شورای عالی هماهنگی اقتصادی سران قوا، اعلام کرد هرگونه تلاش برای خلع سلاح حزب‌الله لبنان بی‌پاسخ و بی‌نتیجه خواهد بود.",
+"وی با تاکید بر ریشه‌های حزب‌الله در مقاومت مردم لبنان، این اقدامات را محکوم به شکست دانست."
+],
+"fingerprint": "7198edec42761c9b05f7d803f803c227f5eda5fa27f456c1ecca8dd9dcaf9ffe"
+},
+{
+"id": "ab3623c764e5",
+"source": "Jerusalem Post",
+"fa_title": "هشدار متحد سنّی حزب‌الله درباره تبعات فرقه‌ای آشوب‌ها و تلاش برای خلع سلاح",
+"paras": [
+"شاکر البرجاوی، رهبر حزب جنبش عربی ناصری و از متحدان سنّی حزب‌الله لبنان، هشدار داد که ماجراجویی‌های سیاسی برخی طرف‌های داخلی، آوارگی و نابودی مابقی جمعیت مسیحیان لبنان را به همراه خواهد داشت. وی ارتش و برخی جناح‌ها را متهم کرد که مسیحیان مارونی را قربانی اختلافات داخلی می‌کنند.",
+"البرجاوی با اشاره به تظاهرات اخیر که پس از ارجاع پرونده محموله ۵۰۰ کیلوگرمی مواد منفجره به شورای عالی قضایی آغاز شد، تایید کرد که جریان مقاومت و متحدانش قصد دارند تا زمان عقب‌نشینی دولت از طرح‌های مربوط به خلع سلاح حزب‌الله، مقامات را تحت فشار و محاصره قرار دهند.",
+"این سخنان در حالی مطرح می‌شود که افزایش شعارهای فرقه‌ای در تظاهرات حامیان حزب‌الله و هدف قرار گرفتن برخی چهره‌های سیاسی و شهروندان مسیحی در بیروت، نگرانی‌ها را از تشدید شکاف‌های فرقه‌ای مشابه دوران جنگ داخلی افزایش داده است."
+],
+"fingerprint": "997ca454c3b84c8aa4e28121502eb1be7e270db06ea0a7aa70a97aef2d78ecb7"
 }
 ],
 "uncertain": [
@@ -5516,9 +5540,9 @@
 }
 ],
 "sent_times": [
-1796828463.3455956,
-1796828465.8061182,
-1796828468.2926555
+1796829374.1397595,
+1796829376.7107458,
+1796829379.2600083
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
