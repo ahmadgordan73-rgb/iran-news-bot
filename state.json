@@ -1,23 +1,5 @@
 {
 "seen": {
-"a34902b1c4db": 1796553931.247526,
-"29589dcf5e62": 1796553931.2475274,
-"a42ef7c2f35c": 1796553931.2476957,
-"9325e12812c4": 1796553931.2477484,
-"f2c3fd3ba294": 1796553931.247749,
-"4b9a2f729fac": 1796553938.3293657,
-"b5d758db8b81": 1796553938.329367,
-"1a297094f326": 1796553938.3293676,
-"352a7bcc6968": 1796553938.3293684,
-"8716fcfaf704": 1796553938.3293688,
-"22a615cebf85": 1796553938.3293695,
-"609d9f9edff2": 1796553938.3293695,
-"a044a946303f": 1796553938.3293698,
-"ef338e76eaf8": 1796553938.32937,
-"70a4aa088c8b": 1796553938.329371,
-"2a91b3e8af90": 1796553938.3293712,
-"f61f38c07d76": 1796553938.3293715,
-"62ccac043315": 1796553938.3293722,
 "7eb31350d766": 1796554846.6564536,
 "c9674729beae": 1796554846.6566129,
 "9b2bcab76e24": 1796554846.656614,
@@ -3249,7 +3231,19 @@
 "1a5cee8a505d": 1796812276.427583,
 "271e413c1ce0": 1796812276.4275832,
 "d52d723fa6c0": 1796812276.4275842,
-"aabf539e8e58": 1796812276.427585
+"aabf539e8e58": 1796812276.427585,
+"89bde1792d6b": 1796813145.3078594,
+"11f8a2e57522": 1796813145.307861,
+"e7c80c7dbc47": 1796813145.3078616,
+"6f409c5e372a": 1796813145.307862,
+"27188b1fc545": 1796813145.3078623,
+"a254cd54d989": 1796813145.3078628,
+"c8aa6a8cde46": 1796813145.307863,
+"f4ba5eb81875": 1796813145.3078632,
+"e272f4f4b359": 1796813145.307864,
+"aa1c0531910b": 1796813145.3078654,
+"6a1a50f2d4c2": 1796813145.3078659,
+"b252653255a3": 1796813145.307866
 },
 "pending": [
 {
@@ -3732,108 +3726,39 @@
 "added": 1796810464.548324,
 "rank": 8,
 "priority": "normal"
+},
+{
+"id": "aa1c0531910b",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/the-promises-eisenkots-bloc-is-giving-up-to-oust-netanyahu/000001a2-59c5-d148-a9b7-dbdf37d60000",
+"title": "The promises Eisenkot's bloc is breaking to oust Netanyahu",
+"summary": "Eisenkot's bloc was on track to replace Netanyahu and keep the cabinet smaller. Its pledges to draft all eligible Israelis, rule out a minority government and ease religious restrictions were slipping away",
+"ts": 1796811762,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-59fd-de2c-a7f3-ddfd4c840000/e2/a2/320a33924ef3995bfb265aae8159/67638283.JPG?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796813145.3078527,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "6a1a50f2d4c2",
+"url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+"title": "Anthropic tries to block Claude AI from being used to crack security systems",
+"summary": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+"ts": 1796809777,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796813145.3078578,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "bf766bc76077",
-"url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-seeks-deal-with-ultra-orthodox-party-as-netanyahu-calls-for-protests",
-"title": "Israel's Eisenkot seeks deal with ultra-Orthodox party as Netanyahu calls for protests",
-"summary": "Israel’s Gadi Eisenkot is preparing to face a vote of confidence in the Knesset for his new government on Thursday as he battles to hold his coalition together. The former army chief is on the verge of finalising a coalition agreement with an ultra-Orthodox party, a move that has prompted one lawmaker to defect, further weakening his position. This is playing into the hands of Benjamin Netanyahu, who is trying to derail his rival's bid to form the next government and has called for a demonstration on Wednesday.",
-"ts": 1796810187,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/4a50edfe-f3b4-11f1-8099-6f4f4903fd92/w:1024/p:16x9/EN-20261209-100826-101017-CS.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796810464.5483046,
-"rank": 0,
-"priority": "urgent",
-"update_of": "cf114b2902a6",
-"previous_post": {
-"id": "cf114b2902a6",
-"fa_title": "دولت آیزنکوت پنجشنبه در کنست سوگند یاد می‌کند",
-"paras": [
-"منابع خبری اعلام کردند که دولت گادی آیزنکوت قرار است روز پنجشنبه در کنست سوگند یاد کند. این تحول در پی توافق احتمالی حزب آیزنکوت با حزب «یهودیت توراتی متحد» برای حل مسئله معافیت سربازی طلاب مدارس دینی صورت می‌گیرد.",
-"بر اساس گزارش‌ها، حزب شاس از این ائتلاف خارج خواهد ماند. با این حال، هنوز وضعیت آرای سه نماینده در بلوک آیزنکوت مشخص نیست و این موضوع چالش نهایی پیش از مراسم تحلیف محسوب می‌شود."
-]
-},
-"limited_access": true,
-"fa_title": "فراخوان نتانیاهو برای تظاهرات هم‌زمان با تلاش آیزنکوت برای تشکیل کابینه",
-"paras": [
-"گادی آیزنکوت در حالی برای رای اعتماد کنست به دولت جدید خود در روز پنجشنبه آماده می‌شود که خروج یک نماینده در پی توافق با حزب حریدی، موقعیت ائتلاف او را تضعیف کرده است.",
-"در همین حال، بنیامین نتانیاهو برای به شکست کشاندن تلاش رقیب خود جهت تشکیل دولت، خواستار برگزاری تظاهرات اعتراضی در روز چهارشنبه شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "b25be268724e",
-"url": "https://www.ynetnews.com/article/rjhh009ugqe",
-"title": "Beirut under siege: Hezbollah escalates its showdown with Lebanon’s government",
-"summary": "Hezbollah supporters block major roads as President Joseph Aoun refuses to back down over an explosives smuggling investigation that could lead to the prosecution of senior members of the terrorist group, amid mounting tensions over its disarmament",
-"ts": 1796809739,
-"date_verified": true,
-"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/09/SyOvoOUlmx/SyOvoOUlmx_0_74_3000_1688_0_large.jpg",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796810464.5483112,
-"rank": 1,
-"priority": "urgent",
-"update_of": "92ed2747c938",
-"previous_post": {
-"id": "92ed2747c938",
-"fa_title": "تداوم اعتراضات در لبنان؛ ارجاع پرونده محموله مواد منفجره به شورای قضایی",
-"paras": [
-"در پی تصمیم دولت لبنان برای ارجاع پرونده کشف محموله نیم‌تنی مواد منفجره متعلق به حزب‌الله به شورای قضایی، اعتراضات در بیروت و منطقه بقاع شدت گرفت. حامیان حزب‌الله با مسدود کردن جاده‌های اصلی، به این اقدام دولت واکنش نشان دادند.",
-"شورای قضایی، عالی‌ترین مرجع قضایی لبنان برای رسیدگی به پرونده‌های امنیتی است و ارجاع این پرونده به آن، نشان‌دهنده جدیت دولت در پیگیری قضایی این موضوع است. در جریان این ناآرامی‌ها، نیروهای ارتش لبنان برای متفرق کردن معترضان از گاز اشک‌آور استفاده کردند.",
-"این تحولات در حالی رخ می‌دهد که جوزف عون، رئیس‌جمهور لبنان، پیش‌تر بر پیگیری قاطعانه پرونده تسلیحاتی تأکید کرده بود. معترضان با مسدود کردن مسیرها و برگزاری تجمعات گسترده، خواستار توقف روند قضایی علیه این گروه شده‌اند."
-]
-},
-"limited_access": false,
-"fa_title": "تشدید بحران در لبنان؛ امضای رسمی مصوبه قضایی توسط رئیس‌جمهور",
-"paras": [
-"در نهمین روز از اعتراضات معترضان و حامیان حزب‌الله در بیروت و سایر مناطق، معترضان با ایجاد مانع و آتش زدن لاستیک، مسیرهای اصلی پایتخت از جمله بزرگراه فرودگاه را مسدود کردند. این اقدامات پس از آن شدت یافت که پرونده توقیف ۵۰۰ کیلوگرم مواد منفجره رسماً به شورای قضایی لبنان ارجاع داده شد.",
-"ژوزف عون، رئیس‌جمهور لبنان، روز سه‌شنبه فرمانی را امضا کرد که تصمیم هیئت دولت برای ارجاع پرونده به عالی‌ترین مرجع قضایی امنیتی را نهایی می‌سازد. وی تاکید کرد که هیچ عقب‌نشینی از این تصمیم وجود ندارد و حاکمیت قانون و انحصار سلاح در دست دولت باید محقق شود.",
-"نعیم قاسم، دبیرکل حزب‌الله، این اقدام دولت را «نبردی برای دفاع از وجود» خوانده است. در مقابل، مقامات دولتی تاکید دارند که مخالف فعالیت سیاسی حزب‌الله نیستند، بلکه سلاح خارج از کنترل دولت را تهدیدی برای حاکمیت ملی می‌دانند."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "f411acfc4340",
-"url": "https://www.newarab.com/news/hezbollah-supporters-block-beirut-roads-after-aoun-signs-decree",
-"title": "Hezbollah supporters block Beirut roads after Aoun signs decree",
-"summary": "Hezbollah supporters blocked major roads across Beirut and its suburb on Wednesday morning, including key routes leading to Rafic Hariri International Airport, as protests escalated over a controversial government decision involving the Lebanese group. Protesters erected makeshift barricades and set tyres ablaze, sending thick plumes of black smoke across the capital, while several schools announced closures and the American University of Beirut postponed around 100 exams. Airport director Mohammad Chatila said flights were operating on schedule and no flights to Beirut had been cancelled, despite disruptions to roads leading to the airport. The escalation came after Lebanese President Joseph Aoun signed a decree on Tuesday formalising the cabinet's decision to refer a case involving explosives seized in the Dahr al-Baidar area on 5 October to the country's Judicial Council, describing the decision as \"irrevocable\". Local sources told The New Arab that roadblocks affected several major thoroughfares, including Hamra, Raouche, Mar Elias, Tayouneh, Bechara El Khoury and the Ring Bridge. Protesters also blocked roads in the eastern Bekaa Valley and southern Lebanon , while scuffles broke out between security forces and Hezbollah supporters near the Grand Serail, the government's headquarters in central Beirut. Several roads were subsequently reopened after protest organisers instructed demonstrators to end their morning mobilisation at 10am local time, a Hezbollah spokesperson told TNA. Hezbollah denies issuing shutdown call Wednesday's mobilisation followed confusion over a call circulated on Tuesday evening for a general shutdown across Lebanon . Hezbollah's media relations office denied issuing the call, saying that a statement attributed to it had circulated across media outlets and social media platforms. The group subsequently clarified that the call had originated from its supporters rather than its official bodies. Meanwhile, parliament Speaker Nabih Berri, a key political ally of Hezbollah , called Aoun on Tuesday evening to express his deep concern over the escalating unrest, warning of \"repercussions that would be difficult to contain\". Berri warned against \"ignoring the concerns and feelings of a broad and essential segment of the Lebanese people\", who he said had made considerable sacrifices for their country. He said the government's approach risked deepening Lebanon's internal crisis and jeopardising national unity and civil peace, urging Aoun to assume his constitutional responsibilities and rectify the situation. The protests come as tensions mount between Hezbollah and the Lebanese government over the group's weapons, with the Dahr al-Baidar case becoming a flashpoint in the broader confrontation over disarmament. It also comes as Israel continues to attack Lebanon , flattening homes and destroying infrastructure in the south while maintaining its occupation of Lebanese territory and preventing displaced residents from returning to their villages.",
-"ts": 1796807164.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796808654.5713656,
-"rank": 0,
-"priority": "normal",
-"update_of": "26a3a74ad902",
-"previous_post": {
-"id": "26a3a74ad902",
-"fa_title": "فراخوان حزب‌الله برای اعتصاب سراسری در لبنان",
-"paras": [
-"در پی تشدید تنش‌ها بر سر تصمیم دولت لبنان برای پیگرد قضایی ۱۳ نفر به اتهام نگهداری مواد منفجره، حزب‌الله خواستار اعتصاب عمومی و برگزاری تظاهرات گسترده از روز ۹ دسامبر شد. این فراخوان در حالی صادر می‌شود که حامیان این گروه برای هشت شب متوالی در اعتراض به اقدامات قضایی علیه اعضای خود دست به تجمع زده‌اند.",
-"اعتراضات در بیروت و مناطق دیگر لبنان در روزهای اخیر به دلیل ارجاع پرونده کشف مواد منفجره به شورای قضایی، عالی‌ترین مرجع رسیدگی به پرونده‌های امنیتی، شدت یافته است. نیروهای ارتش لبنان نیز برای کنترل وضعیت در برخی مناطق مداخله کرده‌اند.",
-"این تحولات نشان‌دهنده شکاف عمیق میان حامیان حزب‌الله و نهادهای قضایی لبنان است. دولت لبنان بر پیگیری قاطعانه این پرونده تأکید دارد، در حالی که معترضان با مسدود کردن مسیرها و برگزاری تجمعات، خواستار توقف روند قضایی علیه این گروه شده‌اند."
-]
-},
-"limited_access": true,
-"fa_title": "انسداد مسیرهای بیروت پس از امضای حکم قضایی توسط ژوزف عون",
-"paras": [
-"حامیان حزب‌الله در اعتراض به امضای رسمی حکم ارجاع پرونده محموله مواد منفجره به شورای قضایی توسط ژوزف عون، مسیرهای اصلی بیروت و راه ارتباطی فرودگاه را مسدود کردند. با این حال، مسئولان فرودگاه اعلام کردند پروازها طبق برنامه در حال انجام است.",
-"در پی این ناآرامی‌ها، نبspace بری، رئیس پارلمان لبنان، در تماس تلفنی با ژوزف عون نسبت به پیامدهای غیرقابل مهار این تصمیم هشدار داد. از سوی دیگر، دفتر روابط عمومی حزب‌الله صدور هرگونه فراخوان رسمی برای اعتصاب سراسری را تکذیب کرد و آن را اقدام خودجوش حامیان دانست."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "629bb06bc372",
 "url": "https://defence-blog.com/russian-su-30sm-fighter-crashes-into-sea-of-azov/",
@@ -3860,9 +3785,6 @@
 }
 ],
 "posted_titles": [
-"Trump’s communications chief Steven Cheung says he’s leaving White House",
-"The Irony of One of Trump’s Recent Pardons",
-"US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
 "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
 "New Radio Frequency-Guided Anti-Air Interceptor Fits Into 70mm Rocket Pods",
 "US envoy Kushner announces US-Europe military talks on Ukraine in ‘coming days’",
@@ -3919,11 +3841,14 @@
 "Arab League mobilizes at UN to address fallout of Houthi attacks on Saudi Arabia",
 "Syrians mark second anniversary of revolution, but huge challenges remain",
 "Norway tracks Russian convoy in Baltic that turned back after Ukrainian strike",
-"Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes"
+"Yemen: Hospital damaged and 31 workers wounded in reported Saudi strikes",
+"Israel's Eisenkot seeks deal with ultra-Orthodox party as Netanyahu calls for protests",
+"Beirut under siege: Hezbollah escalates its showdown with Lebanon’s government",
+"Hezbollah supporters block Beirut roads after Aoun signs decree"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 11,
+"gemini-3.1-flash-lite": 12,
 "gemini-3.6-flash": 3
 },
 "exhausted": {},
@@ -3947,33 +3872,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ad4067d9a989",
-"source": "Times of Israel",
-"fa_title": "استعفای مدیر ارتباطات کاخ سفید در دولت ترامپ",
-"paras": [
-"استیون چونگ، مدیر ارتباطات کاخ سفید و از چهره‌های نزدیک به دونالد ترامپ، اعلام کرد که این دولت را ترک می‌کند. این خروج در ادامه موجی از تغییرات و استعفاها در تیم ترامپ پس از انتخابات میان‌دوره‌ای رخ می‌دهد."
-],
-"fingerprint": "797222c7f54fc9775f838bc0d581ec186614626a52d490ca3d3aa4f28e281560"
-},
-{
-"id": "7bacf0702fbf",
-"source": "The Atlantic",
-"fa_title": "نگاهی به عفو بیلی هالیدی توسط ترامپ و تناقض‌های آن",
-"paras": [
-"دونالد ترامپ در اقدامی که با انتقادات و تحلیل‌های متفاوتی روبرو شده، بیلی هالیدی، خواننده مشهور جاز را که دهه‌ها پیش به دلیل حمل مواد مخدر محکوم شده بود، پس از مرگ عفو کرد. این اقدام در حالی صورت می‌گیرد که سیاست‌های مهاجرتی دولت ترامپ به دلیل رویکردهای سخت‌گیرانه و نظامی‌گرایانه در برخورد با مهاجران، با انتقادات گسترده حقوق بشری مواجه است."
-],
-"fingerprint": "528a16f475ee492079874cacc46067ea8cb4c0540606676367aff319aa9aa4c7"
-},
-{
-"id": "9fe1e949f44d",
-"source": "France 24",
-"fa_title": "جزئیات جدید از پرونده قاچاق تراشه‌های انویدیا به چین",
-"paras": [
-"مقامات قضایی آمریکا «شووی سم شائو»، مدیر اجرایی چینی را به اتهام همکاری با دو فرد دیگر برای دور زدن کنترل‌های صادراتی ایالات متحده و ارسال تراشه‌های پیشرفته هوش مصنوعی انویدیا به شرکت «مگاسپید» متهم کردند."
-],
-"fingerprint": "943fcf473ebf943f8593586cc6611606a3ebaf7e73dd14e4392801a8dea8515f"
-},
 {
 "id": "60a44cb9587c",
 "source": "Al-Monitor",
@@ -4574,6 +4472,37 @@
 "تشدید درگیری‌ها میان انصارالله یمن و ائتلاف تحت رهبری عربستان از زمان پایان آتش‌بس چهار ساله در ژوئیه ۲۰۲۶ افزایش یافته است. این حملات همچنین موجب اختلال در پروازهای فرودگاه ریاض و لغو برخی رویدادهای مهم در عربستان شده است."
 ],
 "fingerprint": "f22ee030388e72894e52f19990678c30cac1811d1a788af1bf2b101b776c8856"
+},
+{
+"id": "bf766bc76077",
+"source": "France 24",
+"fa_title": "فراخوان نتانیاهو برای تظاهرات هم‌زمان با تلاش آیزنکوت برای تشکیل کابینه",
+"paras": [
+"گادی آیزنکوت در حالی برای رای اعتماد کنست به دولت جدید خود در روز پنجشنبه آماده می‌شود که خروج یک نماینده در پی توافق با حزب حریدی، موقعیت ائتلاف او را تضعیف کرده است.",
+"در همین حال، بنیامین نتانیاهو برای به شکست کشاندن تلاش رقیب خود جهت تشکیل دولت، خواستار برگزاری تظاهرات اعتراضی در روز چهارشنبه شده است."
+],
+"fingerprint": "8b799304a64072761fdb585cb6cf182318d4c2a81b414a9fcc805fab3077670f"
+},
+{
+"id": "b25be268724e",
+"source": "ynet",
+"fa_title": "تشدید بحران در لبنان؛ امضای رسمی مصوبه قضایی توسط رئیس‌جمهور",
+"paras": [
+"در نهمین روز از اعتراضات معترضان و حامیان حزب‌الله در بیروت و سایر مناطق، معترضان با ایجاد مانع و آتش زدن لاستیک، مسیرهای اصلی پایتخت از جمله بزرگراه فرودگاه را مسدود کردند. این اقدامات پس از آن شدت یافت که پرونده توقیف ۵۰۰ کیلوگرم مواد منفجره رسماً به شورای قضایی لبنان ارجاع داده شد.",
+"ژوزف عون، رئیس‌جمهور لبنان، روز سه‌شنبه فرمانی را امضا کرد که تصمیم هیئت دولت برای ارجاع پرونده به عالی‌ترین مرجع قضایی امنیتی را نهایی می‌سازد. وی تاکید کرد که هیچ عقب‌نشینی از این تصمیم وجود ندارد و حاکمیت قانون و انحصار سلاح در دست دولت باید محقق شود.",
+"نعیم قاسم، دبیرکل حزب‌الله، این اقدام دولت را «نبردی برای دفاع از وجود» خوانده است. در مقابل، مقامات دولتی تاکید دارند که مخالف فعالیت سیاسی حزب‌الله نیستند، بلکه سلاح خارج از کنترل دولت را تهدیدی برای حاکمیت ملی می‌دانند."
+],
+"fingerprint": "05826aadc58f1819ed459ea64d7f7ba4097e3615d434a3421012513cfd5f7efe"
+},
+{
+"id": "f411acfc4340",
+"source": "The New Arab",
+"fa_title": "انسداد مسیرهای بیروت پس از امضای حکم قضایی توسط ژوزف عون",
+"paras": [
+"حامیان حزب‌الله در اعتراض به امضای رسمی حکم ارجاع پرونده محموله مواد منفجره به شورای قضایی توسط ژوزف عون، مسیرهای اصلی بیروت و راه ارتباطی فرودگاه را مسدود کردند. با این حال، مسئولان فرودگاه اعلام کردند پروازها طبق برنامه در حال انجام است.",
+"در پی این ناآرامی‌ها، نبspace بری، رئیس پارلمان لبنان، در تماس تلفنی با ژوزف عون نسبت به پیامدهای غیرقابل مهار این تصمیم هشدار داد. از سوی دیگر، دفتر روابط عمومی حزب‌الله صدور هرگونه فراخوان رسمی برای اعتصاب سراسری را تکذیب کرد و آن را اقدام خودجوش حامیان دانست."
+],
+"fingerprint": "cd92d64c74d2e9ab12bce62589c65964945b9b5c10346d1d9223a489b58f7c14"
 }
 ],
 "uncertain": [
@@ -4927,7 +4856,11 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796813145.8778505,
+1796813148.517644,
+1796813151.1536803
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
