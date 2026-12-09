@@ -1,19 +1,5 @@
 {
 "seen": {
-"4df3888cd67b": 1796540465.2642355,
-"66a4bbbe789e": 1796540465.2642365,
-"c1295324235b": 1796540465.2642372,
-"db6e5b738f64": 1796540465.2642376,
-"b986068c3a32": 1796540465.2642379,
-"e2b147bb88f8": 1796540465.2642388,
-"5b7d4fc0666e": 1796540465.2642395,
-"64411de9eb20": 1796541335.96054,
-"3b7e0ebbbea8": 1796541341.4232707,
-"7e3bda02f38b": 1796541341.423272,
-"3006d232c156": 1796541341.4232726,
-"dec212db05bc": 1796541341.4232736,
-"fe6c63b468cb": 1796541341.4232743,
-"459bbf691b8f": 1796541341.4232745,
 "109fe6cfcc4a": 1796542250.2764285,
 "b2ea25e9aa61": 1796542250.2764294,
 "a8d4a495cfa7": 1796542250.27643,
@@ -3171,9 +3157,47 @@
 "11332e0d58b1": 1796799655.2187457,
 "c27349d39833": 1796799655.2187462,
 "96cadd81577b": 1796799655.2187467,
-"4f4a15e0b985": 1796799655.2187474
+"4f4a15e0b985": 1796799655.2187474,
+"15e7ae8df32a": 1796800535.4410872,
+"c9dc9c609710": 1796800535.4410882,
+"df6b00ab77da": 1796800535.4410884,
+"12c1a6cc9dab": 1796800535.441089,
+"cf114b2902a6": 1796800535.4410896
 },
-"pending": [
+"pending": [],
+"ready": [
+{
+"id": "cf114b2902a6",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-09/ty-article/.premium/knesset-speaker-says-eisenkots-government-is-set-to-be-sworn-in-thursday/000001a2-5993-d619-adb3-7d9be76a0000",
+"title": "Knesset speaker says Eisenkot's government is set to be sworn in Thursday",
+"summary": "Sources said Eisenkot's party and United Torah Judaism were close to a deal. Shas was expected to stay out of the coalition, and three lawmakers in Eisenkot's bloc had yet to say how they would vote",
+"ts": 1796799383,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-4d33-dee8-a5be-edbf4aa90000/66/09/15f2e3694be8a5108ea991897c5a/408306-3.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796800535.4410784,
+"rank": 0,
+"priority": "normal",
+"update_of": "790a8a34f8b3",
+"previous_post": {
+"id": "790a8a34f8b3",
+"fa_title": "تلاش آیزنکوت برای تغییر ائتلاف حریدی‌ها در مذاکرات سیاسی",
+"paras": [
+"گزارش‌ها از درز جزئیات توافقی میان گادی آیزنکوت و حزب «یهودیت توراتی متحد» حکایت دارد که هدف آن قانونی کردن معافیت سربازی برای طلاب مدارس دینی است. این موضوع به تنش‌های سیاسی در اسرائیل دامن زده است.",
+"این توافق که با واکنش‌های متفاوتی روبروست، تلاشی برای برهم زدن بلوک حریدی‌های حامی نتانیاهو و تغییر موازنه قدرت در مذاکرات جاری تلقی می‌شود."
+]
+},
+"limited_access": true,
+"fa_title": "دولت آیزنکوت پنجشنبه در کنست سوگند یاد می‌کند",
+"paras": [
+"منابع خبری اعلام کردند که دولت گادی آیزنکوت قرار است روز پنجشنبه در کنست سوگند یاد کند. این تحول در پی توافق احتمالی حزب آیزنکوت با حزب «یهودیت توراتی متحد» برای حل مسئله معافیت سربازی طلاب مدارس دینی صورت می‌گیرد.",
+"بر اساس گزارش‌ها، حزب شاس از این ائتلاف خارج خواهد ماند. با این حال، هنوز وضعیت آرای سه نماینده در بلوک آیزنکوت مشخص نیست و این موضوع چالش نهایی پیش از مراسم تحلیف محسوب می‌شود."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "11332e0d58b1",
 "url": "https://www.al-monitor.com/originals/2026/12/exclusive-iraqi-leader-zaidi-agrees-let-iran-backed-militia-sit-tight-now",
@@ -3181,16 +3205,47 @@
 "summary": "By Ahmed Rasheed and Maha El Dahan BAGHDAD, Dec 9 (Reuters) - Iraqi Prime Minister Ali al-Zaidi has accepted that a powerful pro-Iranian militia will not immediately leave a key stronghold as he had demanded — another setback for his drive to assert central control after the semi-autonomous Kurdish region defied his threat to send troops to take charge of oil revenues.",
 "ts": 1796798788,
 "date_verified": true,
-"img": "",
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-09T060854Z_1_LYNXMPEMB80EC_RTROPTP_3_IRAQ-ZAIDI-MILITIA.JPG?h=6834cfb5&itok=vl2XKcUB",
 "source": "Al-Monitor",
 "country": "آمریکا",
 "lang": "انگلیسی",
 "added": 1796799655.2187405,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "عقب‌نشینی دولت عراق از اخراج کتائب حزب‌الله از جرف الصخر",
+"paras": [
+"نخست‌وزیر عراق، علی الزیدی، با عقب‌نشینی از موضع پیشین خود برای اخراج فوری کتائب حزب‌الله از منطقه راهبردی جرف الصخر در ۶۰ کیلومتری جنوب بغداد، با باقی ماندن این نیروها تحت نظارت دولت موافقت کرد. این تصمیم با هدف جلوگیری از درگیری‌های احتمالی اتخاذ شده است.",
+"طبق گزارش‌ها، دست‌کم ۲۰۰۰ نیروی کتائب حزب‌الله همچنان در چهار موقعیت در این شهر حضور دارند و از یک مجتمع نظامی سابق که شامل پناهگاه‌های مستحکم و شبکه تونل است، استفاده می‌کنند. فرماندهان کتائب اعلام کرده‌اند که جابجایی نیروها ممکن است ماه‌ها زمان ببرد.",
+"این توافق در حالی صورت می‌گیرد که دولت عراق تحت فشار شدید آمریکا برای خلع سلاح گروه‌های مقاومت قرار دارد. با این حال، تلاش‌های الزیدی برای اعمال کنترل مرکزی بر شبه‌نظامیان و همچنین مناطق تحت کنترل اقلیم کردستان، با مقاومت‌های جدی روبرو شده است."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "c9dc9c609710",
+"url": "https://www.arabnews.com/energy/oil-prices-inch-up-amid-shipping-risks-even-as-us-crude-stocks-rise-3015746",
+"title": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
+"summary": "RIYADH: Oil prices crawled higher on Wednesday, adding to gains in the previous session, as investors weighed continued shipping risks through the Strait of Hormuz against industry data showing bigger builds than expected in US crude and fuel stocks. Brent crude futures rose 9 cents, or 0.1 percent, to $90.84 a barrel at 07:29 a.m. Saudi time, while US West Texas Intermediate crude futures gained 6 cents, or 0.06 percent, to $82.35. Both benchmarks had slipped in early trade. On Tuesday, Brent r",
+"ts": 1796799834.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796800535.441085,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "افزایش قیمت نفت در سایه ریسک‌های کشتیرانی در تنگه هرمز",
+"paras": [
+"قیمت جهانی نفت در پی نگرانی‌ها از ریسک‌های کشتیرانی در تنگه هرمز با افزایش جزئی همراه شد. بهای نفت برنت با رشد ۰.۱ درصدی به ۹۰.۸۴ دلار و نفت وست تگزاس اینترمدیت با رشد ۰.۰۶ درصدی به ۸۲.۳۵ دلار در هر بشکه رسید.",
+"این افزایش قیمت در حالی رخ می‌دهد که داده‌های صنعتی نشان‌دهنده رشد ذخایر نفت خام و سوخت آمریکا فراتر از پیش‌بینی‌ها بوده است. معامله‌گران همچنان میان سیگنال‌های عرضه و تقاضا و تنش‌های ژئوپلیتیک در حال ارزیابی بازار هستند."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"ready": [],
 "posted_titles": [
 "Autonomous Black Hawk navigates, lands without assistance",
 "Eisenkot nears coalition deal with ultra-Orthodox party as negotiations stretch into the night",
@@ -3255,7 +3310,7 @@
 ],
 "usage": {
 "day": "2026-12-08",
-"gemini-3.1-flash-lite": 87,
+"gemini-3.1-flash-lite": 89,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 4,
 "gemini-3.5-flash-lite": 22
