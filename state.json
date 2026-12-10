@@ -1,16 +1,5 @@
 {
 "seen": {
-"bbbf93b196e8": 1796682641.7904608,
-"b7e8eaa11283": 1796682643.3992302,
-"8d567d101b89": 1796682643.3992312,
-"c3e058d4212d": 1796682643.3992321,
-"3050c5ea4ab9": 1796682643.3992326,
-"ea03bc4d3d75": 1796682643.3992333,
-"a458351b853c": 1796682643.3992333,
-"a12a888fb46b": 1796682643.399234,
-"c90d96a1cea4": 1796682643.3992343,
-"b5fdd8ebbb2f": 1796682643.3992348,
-"f90aa1033cfe": 1796682643.399235,
 "8ab6ae6c3619": 1796683534.7342913,
 "2ba598b179a2": 1796683534.7342932,
 "e1d671b204e3": 1796683534.7344217,
@@ -3688,7 +3677,21 @@
 "5aa25f66944b": 1796940944.507765,
 "c49db6522a3d": 1796940944.5077653,
 "d3ccf511cc7a": 1796940944.5077658,
-"ea04a564033a": 1796940944.5077662
+"ea04a564033a": 1796940944.5077662,
+"94745120cee3": 1796941852.7779646,
+"e34f0a0bd633": 1796941852.777984,
+"492cca61569e": 1796941852.7782075,
+"d671729ab94b": 1796941861.7686129,
+"fad8edafeb0d": 1796941861.7686136,
+"97111556f693": 1796941861.768614,
+"2fbf95c8780e": 1796941861.7686148,
+"59819c617150": 1796941861.7686155,
+"a7e2089dc06c": 1796941861.7686157,
+"1bba9b401b16": 1796941861.7686162,
+"ce89138cd59e": 1796941861.7686167,
+"5df95e82e61e": 1796941861.7686172,
+"7fd443cda7bc": 1796941861.7686179,
+"1299304ec3ad": 1796941861.7686186
 },
 "pending": [
 {
@@ -3988,76 +3991,108 @@
 "added": 1796940944.5077584,
 "rank": 9,
 "priority": "normal"
-}
-],
-"ready": [
-{
-"id": "b54b1bb5e773",
-"url": "https://www.france24.com/en/israel-s-economy-poised-for-post-netanyahu-era",
-"title": "Israel's economy poised for post-Netanyahu era",
-"summary": "Israel's economy is set for a new chapter, as new Prime Minister Gadi Eisenkot puts an end to Benjamin Netanyahu's years in power. GDP growth has proved resilient, although Eisenkot has warned the country's growing diplomatic isolation could hamper its economy. Also in the show - Nvidia CEO Jensen Huang apologizes for his 'poor judgement about security' in a third Congressional hearing, and Australia takes stock of its social media ban for teens, one year after it was introduced.",
-"ts": 1796939037,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/a984e6e4-f4e1-11f1-9bd6-efe0e62d6892/w:1024/p:16x9/capture-32b9907d.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796939140.3964612,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "اقتصاد اسرائیل در آستانه ورود به دوران پس از نتانیاهو",
-"paras": [
-"با روی کار آمدن گادی آیزنکوت و پایان دوران بنیامین نتانیاهو، اقتصاد اسرائیل وارد فصل جدیدی می‌شود. اگرچه رشد تولید ناخالص داخلی تاکنون تاب‌آوری خود را حفظ کرده است، اما آیزنکوت هشدار داده که انزوای دیپلماتیک فزاینده می‌تواند به اقتصاد این کشور آسیب بزند."
-],
-"format_version": 3,
-"short_format": true
 },
 {
-"id": "0a515f6a6f2d",
-"url": "https://www.arabnews.com/world/macron-eyes-new-chapter-in-france-israel-ties-with-eisenkot-3016042",
-"title": "Macron eyes ‘new chapter’ in France-Israel ties with Eisenkot",
-"summary": "President Emmanuel Macron congratulates Israel’s new Prime Minister Gadi Eisenkot, aiming to open a new phase in France-Israel relations after a tense period under Benjamin Netanyahu.",
-"ts": 1796938019.0,
+"id": "d671729ab94b",
+"url": "https://www.al-monitor.com/originals/2026/12/rushdie-attacker-sentenced-additional-10-years-us-prison",
+"title": "Rushdie attacker sentenced to additional 10 years in US prison",
+"summary": "The American-Lebanese man who attacked novelist Salman Rushdie with a knife in 2022 was sentenced on Thursday to an additional 10 years in prison on federal terror charges. Hadi Matar, 29, is already serving a 25-year sentence after he was convicted at the state level of attempted murder and assault for the stabbing, which left Rushdie blind in one eye.",
+"ts": 1796941835,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796941861.7685988,
+"rank": 0,
+"priority": "normal",
+"update_of": "65f8ad8c33f1",
+"previous_post": {
+"id": "65f8ad8c33f1",
+"fa_title": "محکومیت فدرال ضارب سلمان رشدی در آمریکا",
+"paras": [
+"هادی مطر، عامل حمله به سلمان رشدی، پس از محکومیت در دادگاه فدرال به اتهام کمک به یک گروه تروریستی خارجی، در انتظار صدور حکم نهایی است. دادستان‌ها اعلام کردند که این حمله با الهام از فتوای دولت ایران صورت گرفته است.",
+"مطر که هم‌اکنون در حال گذراندن حکم ۲۵ سال زندان ایالتی برای حمله سال ۲۰۲۲ است، در دادگاه فدرال با حداکثر مجازات حبس ابد روبرو است."
+]
+}
+},
+{
+"id": "59819c617150",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-congratulates-israels-eisenkot-and-seeks-progress-gaza-plan",
+"title": "US congratulates Israel's Eisenkot, seeks progress on Gaza ceasefire plan",
+"summary": "US congratulates Israel's Eisenkot, seeks progress on Gaza ceasefire plan The United States embassy in Israel congratulated Prime Minister Gadi Eisenkot and encouraged him to move forward with a ceasefire plan in Gaza. \"The United States looks forward to continuing to work closely with Israel and advancing our shared priorities and interests, including coordinating efforts to counter Iranian aggression, expanding the Abraham Accords, and implementing the President's 20-Point Peace Plan for Gaza,\" the embassy said in a statement. The Abraham Accords refer to the normalisation of relations between Israel and three Arab countries in 2020: the United Arab Emirates, Bahrain, and Morocco.",
+"ts": 1796941321,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1796941861.768606,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "fad8edafeb0d",
+"url": "https://www.al-monitor.com/originals/2026/12/eisenkot-seeks-order-west-bank-wont-upend-settlements",
+"title": "Eisenkot seeks order in West Bank, but won't upend settlements",
+"summary": "Israel's new Prime Minister Gadi Eisenkot will seek to end settler violence and anarchic land grabs that have soared in the West Bank, but he is not expected to touch Israel's overall policy of settlements in the occupied territory. Eisenkot, a former military commander, brought together a wide-ranging coalition that Thursday ousted Israel's longest serving prime minister, Benjamin Netanyahu.",
+"ts": 1796941835,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796941861.7686083,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "7fd443cda7bc",
+"url": "https://www.ynetnews.com/article/h1jkejdemg",
+"title": "Four ministers resign from Knesset, paving way for new lawmakers",
+"summary": "Israel's new cabinet appointments are already reshaping parliament, with four ministers giving up their seats under the Norwegian Law; the arrangement is expected to bring in about 20 replacement lawmakers at a cost of 180 million shekels",
+"ts": 1796940866,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796941861.7686093,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "ce89138cd59e",
+"url": "https://www.defensedaily.com/u-s-space-command-nominee-u-s-military-not-spacex-controls-access-to-starshield-provided-critical-comms/space/",
+"title": "U.S. Space Command Nominee: U.S. Military, Not SpaceX, Controls Access to Starshield-Provided Critical Comms",
+"summary": "While Ukrainian access or lack of access to SpaceX‘s [SPCX] Starlink constellation has gone through U.S. Space Force’s commercial space office and is subject to the whims of SpaceX founder […]",
+"ts": 1796941024,
+"date_verified": true,
+"img": "",
+"source": "Defense Daily",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796941861.76861,
+"rank": 4,
+"priority": "normal"
+},
+{
+"id": "a7e2089dc06c",
+"url": "https://www.arabnews.com/middle-east/syria-foils-attempt-to-smuggle-200000-captagon-pills-from-lebanon-3016041",
+"title": "Syria foils attempt to smuggle 200,000 captagon pills from Lebanon",
+"summary": "LONDON: Drug enforcement officers in Syria arrested two men in Homs province after discovering 200,000 captagon pills on a motorcycle that had entered the country from Lebanon, the Interior Ministry’s Drug Enforcement Department said on Thursday. Officers spotted the men at a security checkpoint. When the driver ignored an order to stop, members of the security forces gave chase, caught the men, arrested them and confiscated the pills. The suspects were referred for further investigation and leg",
+"ts": 1796941205.0,
 "date_verified": true,
 "img": "",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1796938256.0967078,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "مکرون به دنبال گشایش فصل جدیدی در روابط فرانسه و اسرائیل با آیزنکوت",
-"paras": [
-"امانوئل مکرون، رئیس‌جمهور فرانسه، با تبریک به گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، ابراز امیدواری کرد که این تغییر دولت، آغازی برای بهبود روابط دو کشور پس از دوره پر تنش تحت مدیریت بنیامین نتانیاهو باشد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "777859e9657c",
-"url": "https://www.war.gov/News/News-Stories/Article/Article/4673299/states-reveal-proposal-details-for-next-great-american-base/",
-"title": "States Reveal Proposal Details for Next Great American Base",
-"summary": "Eighteen states submitted self-nominations to host the Next Great American Base in one of 37 locations for up to 25,000 service members, supporting the missions of today with the capacity and flexibility to meet future needs.",
-"ts": 1796934660,
-"date_verified": true,
-"img": "https://media.defense.gov/2026/Dec/08/2004042142/825/780/0/261208-D-D0439-9001.JPG",
-"source": "Department of War",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796936466.3216286,
+"added": 1796941861.7686117,
 "rank": 5,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "رقابت ۱۸ ایالت آمریکا برای میزبانی از پایگاه نظامی جدید",
-"paras": [
-"هجده ایالت آمریکا با ارائه پیشنهادهای رسمی، برای میزبانی از پایگاه نظامی جدید این کشور اعلام آمادگی کردند. این پروژه شامل ۳۷ مکان پیشنهادی برای استقرار تا ۲۵ هزار نیروی نظامی است.",
-"هدف از ایجاد این پایگاه، تقویت توانمندی‌های دفاعی و افزایش انعطاف‌پذیری ارتش آمریکا برای پاسخگویی به نیازهای عملیاتی آینده عنوان شده است."
+"priority": "normal"
+}
 ],
-"format_version": 3,
-"short_format": true
-},
+"ready": [
 {
 "id": "771655bbbe00",
 "url": "https://www.arabnews.com/middle-east/controversy-over-ultra-orthodox-jews-military-draft-exemption-spills-into-israels-new-government-3016031",
@@ -4083,9 +4118,6 @@
 }
 ],
 "posted_titles": [
-"Italy ready to support Lebanon’s armed forces after UN mission ends",
-"Russia's war in Ukraine may spill into Libya again, UN envoy tells Euronews",
-"Hezbollah calls for day of protest against the government in Lebanon",
 "Giant snow globe mocking Trump-Epstein ties unveiled in New York",
 "Bennett will vote against Eisenkot government, says it betrayed IDF soldiers: 'Could have been different'",
 "France starts AI flight tests on modified Mirage 2000Ds",
@@ -4142,13 +4174,16 @@
 "Macron congratulates Eisenkot, hopes for ‘new chapter’ in France-Israel relations",
 "US House blocks $1.15 trillion defense bill amid Iran war dispute",
 "UN proposal confirms exit of Lebanon peacekeepers, puts off decision on future support",
-"Israel's Eisenkot enters prime minister's office"
+"Israel's Eisenkot enters prime minister's office",
+"Israel's economy poised for post-Netanyahu era",
+"Macron eyes ‘new chapter’ in France-Israel ties with Eisenkot",
+"States Reveal Proposal Details for Next Great American Base"
 ],
 "usage": {
 "day": "2026-12-10",
 "gemini-3.5-flash-lite": 45,
 "gemini-3.5-flash": 6,
-"gemini-3.1-flash-lite": 21
+"gemini-3.1-flash-lite": 22
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -4176,36 +4211,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "709d47985b2d",
-"source": "Arab News",
-"fa_title": "آمادگی ایتالیا برای حمایت از ارتش لبنان پس از پایان ماموریت سازمان ملل",
-"paras": [
-"جورجا ملونی، نخست‌وزیر ایتالیا، اعلام کرد که کشورش پس از پایان ماموریت نیروهای سازمان ملل متحد، همچنان به حمایت از نیروهای مسلح لبنان ادامه خواهد داد.",
-"نخست‌وزیر ایتالیا همچنین بر تلاش‌های جاری برای احیای روند صلح میان اسرائیل و لبنان تأکید کرد."
-],
-"fingerprint": "dec2806f5c0e571e633f2be31657472284467defed9e9d08a21ca975a8730595"
-},
-{
-"id": "2df8e74dc5cf",
-"source": "Euronews",
-"fa_title": "هشدار نماینده سازمان ملل درباره احتمال سرایت جنگ اوکراین به لیبی",
-"paras": [
-"فرستاده ویژه سازمان ملل در امور لیبی هشدار داد که حملات پهپادی نوامبر گذشته به دو کشتی در بنغازی، تنش‌هایی ایجاد کرده که گسترش جنگ اوکراین به آب‌های لیبی می‌تواند کنترل آن را از دست سازمان ملل خارج کند. هانا تته اعلام کرد این حملات شامل انفجار در یک شناور نظامی روسیه در بندر بنغازی و حمله پهپادی به یک شناور تجاری با پرچم مالتا بوده است.",
-"این مقام سازمان ملل با اشاره به تحرکات نظامی و انتقال تجهیزات روسیه از سوریه به لیبی طی یک سال گذشته، از طرف‌های درگیر خواست جنگ اروپایی را وارد این کشور شکننده در شمال آفریقا نکنند. وی همچنین از آغاز تحقیقات مستقل برای بررسی ابعاد این حادثه خبر داد.",
-"سازمان ملل متحد در تلاش است تا با حفظ بی‌طرفی، میان حکومت‌های رقیب در طرابلس و بنغازی که تحت کنترل خلیفه حفتر قرار دارد، موازنه ایجاد کرده و زمینه‌ساز برگزاری گفتگوهای ملی و انتخابات سراسری شود."
-],
-"fingerprint": "d6549dc55835ebc608ff4ceb8e7b7015680fb1c62bd8049a381df9fc76b067a3"
-},
-{
-"id": "538f670555b2",
-"source": "Al Jazeera",
-"fa_title": "فراخوان حزب‌الله برای برگزاری تظاهرات سراسری علیه دولت لبنان",
-"paras": [
-"حزب‌الله لبنان با انتشار فراخوانی از طرفداران خود خواست تا در اعتراض به مقامات دولتی، دست به تظاهرات زده و در خیابان‌های بیروت و اطراف مقر دولت تجمع کنند."
-],
-"fingerprint": ""
-},
 {
 "id": "1f35d859c81b",
 "source": "Euronews",
@@ -4812,6 +4817,34 @@
 "این استقرار در حالی صورت می‌گیرد که دولت جدید با چالش‌های داخلی و خارجی متعددی روبروست و آیزنکوت وعده داده است که برای عبور از این دوره، اقدامات لازم را در دستور کار قرار دهد."
 ],
 "fingerprint": "5acad1a54c820bbe580628ddc9acafd598d2d3ad9f728867f5438527c709057c"
+},
+{
+"id": "b54b1bb5e773",
+"source": "France 24",
+"fa_title": "اقتصاد اسرائیل در آستانه ورود به دوران پس از نتانیاهو",
+"paras": [
+"با روی کار آمدن گادی آیزنکوت و پایان دوران بنیامین نتانیاهو، اقتصاد اسرائیل وارد فصل جدیدی می‌شود. اگرچه رشد تولید ناخالص داخلی تاکنون تاب‌آوری خود را حفظ کرده است، اما آیزنکوت هشدار داده که انزوای دیپلماتیک فزاینده می‌تواند به اقتصاد این کشور آسیب بزند."
+],
+"fingerprint": "d3abce9c5e349ea8ae614aeb2fc3d1f3373ea53bdc4480e345a3680d8ca22cb3"
+},
+{
+"id": "0a515f6a6f2d",
+"source": "Arab News",
+"fa_title": "مکرون به دنبال گشایش فصل جدیدی در روابط فرانسه و اسرائیل با آیزنکوت",
+"paras": [
+"امانوئل مکرون، رئیس‌جمهور فرانسه، با تبریک به گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، ابراز امیدواری کرد که این تغییر دولت، آغازی برای بهبود روابط دو کشور پس از دوره پر تنش تحت مدیریت بنیامین نتانیاهو باشد."
+],
+"fingerprint": "c196c49e84510f00e948a31f69cc5d9653caf9622c52fdd94d105a30fcd833b1"
+},
+{
+"id": "777859e9657c",
+"source": "Department of War",
+"fa_title": "رقابت ۱۸ ایالت آمریکا برای میزبانی از پایگاه نظامی جدید",
+"paras": [
+"هجده ایالت آمریکا با ارائه پیشنهادهای رسمی، برای میزبانی از پایگاه نظامی جدید این کشور اعلام آمادگی کردند. این پروژه شامل ۳۷ مکان پیشنهادی برای استقرار تا ۲۵ هزار نیروی نظامی است.",
+"هدف از ایجاد این پایگاه، تقویت توانمندی‌های دفاعی و افزایش انعطاف‌پذیری ارتش آمریکا برای پاسخگویی به نیازهای عملیاتی آینده عنوان شده است."
+],
+"fingerprint": "b4980593a093bc694bf50d92165677b23104b681edaf95f79a0c3f1636ea0ef8"
 }
 ],
 "uncertain": [
@@ -5212,9 +5245,9 @@
 }
 ],
 "sent_times": [
-1796940058.5407329,
-1796940061.0566385,
-1796940063.565641
+1796941862.2063422,
+1796941864.6091332,
+1796941866.9856668
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
