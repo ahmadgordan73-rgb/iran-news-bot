@@ -1,7 +1,5 @@
 {
 "seen": {
-"1fd8239715cd": 1796662854.5217872,
-"d2772015f350": 1796662854.522509,
 "e515b112a7e7": 1796662864.3849843,
 "0669009fe980": 1796662864.3849857,
 "d8a4490d08ac": 1796662864.3849864,
@@ -3593,7 +3591,29 @@
 "7cdd2b5c8014": 1796921141.8049161,
 "63b61efb274c": 1796921141.8049164,
 "faabdbdc223f": 1796921141.804917,
-"5e66c9021dcd": 1796921141.8049173
+"5e66c9021dcd": 1796921141.8049173,
+"b421e77a1c91": 1796922051.3472173,
+"f6a82b4d425d": 1796922051.347522,
+"9116bc80a216": 1796922052.3504045,
+"bbe022aa3b71": 1796922052.3504064,
+"a2aa8ce181b6": 1796922052.350407,
+"fad65b7f2e31": 1796922052.3504074,
+"549f2e4baafd": 1796922052.350408,
+"a5f221e1947e": 1796922052.3504086,
+"be5d6dd19a6e": 1796922052.350409,
+"5aac1d029301": 1796922052.3504093,
+"d3b33d02af41": 1796922052.3504095,
+"4c686f7697b7": 1796922052.3504102,
+"dcb4d478e44f": 1796922052.3504105,
+"6fb81ae9c97f": 1796922052.3504112,
+"ab64f2792565": 1796922052.3504114,
+"a0f0dbca9bf9": 1796922052.3504121,
+"0b82674c7edd": 1796922052.3504128,
+"d9c32c21055e": 1796922052.350413,
+"c555bc3efa54": 1796922052.350414,
+"a2bfb68caebb": 1796922052.3504145,
+"183da69763a2": 1796922052.3504148,
+"ac3da7472578": 1796922052.3504155
 },
 "pending": [
 {
@@ -4322,21 +4342,6 @@
 "priority": "normal"
 },
 {
-"id": "a0e3f95a2343",
-"url": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-roads-in-bid-to-disrupt-lebanese-cabinet-meeting-3015945",
-"title": "Hezbollah supporters block roads in bid to disrupt Lebanese cabinet meeting",
-"summary": "BEIRUT: Hezbollah supporters blocked roads leading to Lebanon's seat of government on Thursday in an effort to stop the cabinet from meeting, as the group protests against a decision to refer some of its members to the judiciary. The Dec. 1 decision to refer 13 people to a top court over the suspected smuggling of explosives for Hezbollah has triggered daily protests by the group’s supporters and heightened political tensions between the Shi'ite group and the US-backed administration of Presiden",
-"ts": 1796899844.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796906748.7019348,
-"rank": 5,
-"priority": "normal"
-},
-{
 "id": "61bc91954d91",
 "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
 "title": "Putin says conquest of east Ukraine 'inevitable' as Russians ask when war will end",
@@ -4473,21 +4478,6 @@
 "priority": "normal"
 },
 {
-"id": "8bd17e423c1c",
-"url": "https://www.arabnews.com/middle-east/hezbollah-block-road-in-key-locations-across-beirut-as-demonstrations-continue-3015945",
-"title": "Hezbollah block road in key locations across Beirut as demonstrations continue",
-"summary": "DUBAI: Hezbollah supporters gathered in central Beirut opposite the Grand Serail - the government headquarters in Beirut - on Thursday to coincide with the afternoon’s cabinet meeting - the first since the government decided to refer the explosives case to the Judicial Council. The crowds continued to steadily increase in response to Hezbollah’s call for renwed mobilization amid security measures implemented by the army and security forces. At the start of the day protesters blocked roads in Zok",
-"ts": 1796899844,
-"date_verified": true,
-"img": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1796399713775-a6b88105ef8ea21c.jpg",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796905854.4032187,
-"rank": 8,
-"priority": "normal"
-},
-{
 "id": "f507f2ac58e7",
 "url": "https://www.timesofisrael.com/protesters-put-palestinian-flags-outside-eisenkots-home-mock-idf-coffins-at-libermans-house/",
 "title": "Protesters put Palestinian flags outside Eisenkot’s home, mock IDF coffins at Liberman’s house",
@@ -4617,7 +4607,7 @@
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 37,
+"gemini-3.5-flash-lite": 38,
 "gemini-3.5-flash": 6
 },
 "exhausted": {
@@ -5681,10 +5671,7 @@
 "short_format": true
 }
 ],
-"sent_times": [
-1796920257.0168166,
-1796921154.7552197
-],
+"sent_times": [],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
