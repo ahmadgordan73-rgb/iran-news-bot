@@ -1,10 +1,5 @@
 {
 "seen": {
-"345820ca18f7": 1796604335.6722198,
-"6e4f128cd875": 1796604335.6722565,
-"1687939fe61a": 1796604338.51961,
-"5e87d1be3f8b": 1796604338.5196111,
-"f8dae0ad45a6": 1796604338.5196116,
 "7d80e0a39dda": 1796605256.3956168,
 "e4b3d036f4f4": 1796605274.1453683,
 "c2be529a29b1": 1796605274.14537,
@@ -3567,7 +3562,12 @@
 "ad66bc384df4": 1796862651.398953,
 "a1b7513a0df9": 1796862651.3989537,
 "ec47763fd5fe": 1796862651.3989542,
-"a65049fa218b": 1796862651.3989544
+"a65049fa218b": 1796862651.3989544,
+"e31ac592497f": 1796863535.522479,
+"23f31512cc30": 1796863535.5225527,
+"32930aa81e68": 1796863541.366775,
+"5b4b2e308ea9": 1796863541.366777,
+"d2738ebae2f1": 1796863541.3667777
 },
 "pending": [
 {
@@ -3732,30 +3732,6 @@
 ],
 "ready": [
 {
-"id": "3f25870f62b4",
-"url": "https://www.defensedaily.com/pae-maritime-director-confirms-more-lsm-awards-incoming-navy-wants-frigates-quickly-working-through-finland-model-plan/navy-usmc/",
-"title": "PAE Maritime Director Confirms More LSM Awards Incoming, Navy Wants Frigates Quickly, Working Through Finland Model Plan",
-"summary": "A top official in Navy surface ship procurement on Wednesday said more Medium Landing Ship awards are impending, explained how the Navy sees getting new frigates quickly and confirmed they […]",
-"ts": 1796857170,
-"date_verified": true,
-"img": "https://www.defensedaily.com/wp-content/uploads/2026/10/lsm-larger.jpg",
-"source": "Defense Daily",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796857261.0024662,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "برنامه‌ریزی نیروی دریایی آمریکا برای واگذاری قراردادهای جدید شناورهای پشتیبانی",
-"paras": [
-"یکی از مقامات ارشد خریدهای شناورهای سطحی نیروی دریایی آمریکا اعلام کرد که واگذاری قراردادهای جدید برای شناورهای فرود متوسط (LSM) به‌زودی انجام خواهد شد.",
-"این مقام نظامی با اشاره به چالش‌های زنجیره تأمین و نیروی کار میان سازندگان اصلی و تامین‌کنندگان، بر لزوم رفع موانع برای نوسازی سریع‌تر ناوگان و بهره‌گیری از الگوهای بین‌المللی ساخت ناوچه‌ها تاکید کرد.",
-"همزمان گزارش‌ها نشان می‌دهد پنتاگون برای تامین نیازهای حیاتی مهمات خود در سال‌های مالی ۲۰۲۶ و ۲۰۲۷ به بودجه تکمیلی حدود ۴۵ میلیارد دلار نیاز خواهد داشت."
-],
-"format_version": 3,
-"short_format": false
-},
-{
 "id": "dd067dc9e5a0",
 "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike",
 "title": "Federal Reserve defies Trump with second rate hike",
@@ -3849,7 +3825,6 @@
 }
 ],
 "posted_titles": [
-"Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
 "Lawmakers strip US-Israel integration section from Pentagon funding package",
 "France starts work on ground-launched deep-strike ballistic missile for 2035",
 "Eisenkot’s coalition deals revealed: who gets what in Israel’s incoming government?",
@@ -3908,11 +3883,12 @@
 "House defeats Rep. Al Green’s last-ditch bid to impeach Trump over Iran war",
 "Meet Israel’s next government: Eisenkot reveals cabinet with record female representation",
 "The Fed Stands Alone",
-"Trump says US 'perhaps' attack Iran’s Pickaxe Mountain"
+"Trump says US 'perhaps' attack Iran’s Pickaxe Mountain",
+"PAE Maritime Director Confirms More LSM Awards Incoming, Navy Wants Frigates Quickly, Working Through Finland Model Plan"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 48,
+"gemini-3.1-flash-lite": 49,
 "gemini-3.6-flash": 10,
 "gemini-3.5-flash-lite": 17,
 "gemini-3.5-flash": 8,
@@ -3941,17 +3917,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "cb6abe74c19a",
-"source": "Middle East Eye",
-"fa_title": "درخواست بررسی میزبانی نرم‌افزار نظامی اسرائیل در دیتاسنترهای مایکروسافت",
-"paras": [
-"گروه‌های حقوق بشری با ارائه شکایتی رسمی به نهاد تنظیم‌کننده مقررات داده‌ها در هلند، خواستار تحقیق درباره میزبانی دیتاسنترهای هلندی شرکت مایکروسافت از سامانه دیجیتال «المنسق» ارتش اسرائیل شدند. این برنامه برای کنترل تردد، صدور مجوز و محدود کردن رفت‌وآمد فلسطینیان در کرانه باختری و غزه استفاده می‌شود.",
-"بر اساس مدارک افشاشده توسط افشاگران که به تایید بخش فناوری عفو بین‌الملل رسیده، سرورهای مایکروسافت در اروپا برای پردازش اطلاعات رفت‌وآمد، تایید هویت و تصویربرداری چهره فلسطینیان جهت احراز هویت زیست‌سنجی (بیومتریک) به کار گرفته می‌شوند که نقض قوانین حریم خصوصی اتحادیه اروپا محسوب می‌شود.",
-"این شکایت در حالی مطرح می‌شود که فشارهای سهام‌داران و نهادهای بین‌المللی بر مایکروسافت جهت ارزیابی مخاطرات حقوق بشری همکاری با ارتش اسرائیل افزایش یافته است، اما مایکروسافت ادعا می‌کند که محتوای داده‌های مشتریان خود را نظارت نمی‌کند."
-],
-"fingerprint": "091f1e649f6e2e28bbad32d6448f82baf1a4bbb1f050069070f9dd472bfc2f8d"
-},
 {
 "id": "ae4e48a0694a",
 "source": "Al Jazeera",
@@ -4576,6 +4541,17 @@
 "این اظهارات ترامپ در حالی مطرح می‌شود که وی بر تداوم سیاست‌های فشار و تقابل مستقیم با زیرساخت‌های هسته‌ای و نظامی ایران تاکید دارد و بار دیگر متعهد شده است که مانع از دستیابی تهران به قابلیت‌های تسلیحاتی هسته‌ای شود."
 ],
 "fingerprint": "6b4fbe7e90e16c538beae8ffdffc41f8538ec2d29d3a767bcb2e949f6220289f"
+},
+{
+"id": "3f25870f62b4",
+"source": "Defense Daily",
+"fa_title": "برنامه‌ریزی نیروی دریایی آمریکا برای واگذاری قراردادهای جدید شناورهای پشتیبانی",
+"paras": [
+"یکی از مقامات ارشد خریدهای شناورهای سطحی نیروی دریایی آمریکا اعلام کرد که واگذاری قراردادهای جدید برای شناورهای فرود متوسط (LSM) به‌زودی انجام خواهد شد.",
+"این مقام نظامی با اشاره به چالش‌های زنجیره تأمین و نیروی کار میان سازندگان اصلی و تامین‌کنندگان، بر لزوم رفع موانع برای نوسازی سریع‌تر ناوگان و بهره‌گیری از الگوهای بین‌المللی ساخت ناوچه‌ها تاکید کرد.",
+"همزمان گزارش‌ها نشان می‌دهد پنتاگون برای تامین نیازهای حیاتی مهمات خود در سال‌های مالی ۲۰۲۶ و ۲۰۲۷ به بودجه تکمیلی حدود ۴۵ میلیارد دلار نیاز خواهد داشت."
+],
+"fingerprint": "bf2e15fe934abf310e6f4d55dfa0e3289f2c9c82fb16860cd9844dd846b8f69b"
 }
 ],
 "uncertain": [
@@ -4953,9 +4929,9 @@
 }
 ],
 "sent_times": [
-1796861763.5357008,
 1796862651.8719532,
-1796862654.2965033
+1796862654.2965033,
+1796863541.8070788
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
