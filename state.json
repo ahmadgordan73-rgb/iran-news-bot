@@ -1,9 +1,5 @@
 {
 "seen": {
-"802f51de3149": 1796633135.852334,
-"0c1430bccf56": 1796633135.8523364,
-"d4fa93bb5f8f": 1796633135.852337,
-"8bdce93de343": 1796633135.8523378,
 "708ddac2b589": 1796634051.8249192,
 "8710158e3d5d": 1796634051.8249211,
 "060d814ea886": 1796634051.824922,
@@ -3584,46 +3580,38 @@
 "a9c893064a9b": 1796891440.8884475,
 "127b14330992": 1796891440.8884478,
 "623828bbd245": 1796891440.888448,
-"1012b3ec23c7": 1796891440.8884485
+"1012b3ec23c7": 1796891440.8884485,
+"16fa8f5d0fbf": 1796892345.7921786,
+"8cb8f0eed094": 1796892346.577638,
+"53e34e148634": 1796892346.5776389,
+"b2028be8a4f6": 1796892346.5776398,
+"3eb89e606501": 1796892346.5776403,
+"a51af1b3d88f": 1796892346.577641,
+"e06a90f3f11f": 1796892346.5776415,
+"ccb6d3c1cc14": 1796892346.5776422,
+"38123915b464": 1796892346.5776424,
+"a72564c53415": 1796892346.5776427
 },
-"pending": [],
-"ready": [
+"pending": [
 {
-"id": "49cc5ba855a8",
-"url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-"title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-"summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-"ts": 1796881760,
+"id": "a51af1b3d88f",
+"url": "https://www.jpost.com/middle-east/article-917725",
+"title": "Israel, Lebanon to resume talks on Hezbollah disarmament ahead of Eisenkot gov't swearing-in",
+"summary": "Thursday's US-mediated talks will focus on verifying Hezbollah's disarmament in southern Lebanon, nearly two months after the previous round of military-level negotiations.",
+"ts": 1796891654,
 "date_verified": true,
-"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
-"source": "BBC News",
-"country": "بریتانیا",
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/731738",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1796889658.29287,
-"rank": 3,
+"added": 1796892346.5776346,
+"rank": 0,
 "priority": "normal",
-"update_of": "6b555f6d74e0",
-"previous_post": {
-"id": "6b555f6d74e0",
-"fa_title": "تعیین زمان رأی اعتماد کنست به دولت جدید اسرائیل به ریاست آیزنکوت",
-"paras": [
-"پارلمان اسرائیل (کنست) روز پنج‌شنبه برای رأی اعتماد به دولت جدید به ریاست گادی آیزنکوت تشکیل جلسه می‌دهد که در صورت تصویب، به برکناری بنیامین نتانیاهو خواهد انجامید. این نشست بر اساس الزامات قانونی انتشار توافقات ائتلافی، ساعت ۱۷:۳۰ آغاز می‌شود و آیزنکوت برنامه‌ها و وزرای خود را معرفی خواهد کرد؛ سپس نتانیاهو سخنرانی ۲۰ دقیقه‌ای خواهد داشت.",
-"کابینه پیشنهادی آیزنکوت شامل ۲۵ وزیر و ۱۰ معاون وزیر خواهد بود و برای پیروزی در رأی اعتماد، تنها به اکثریت نسبی آرا (بیشتر بودن آرای موافق نسبت به مخالف) در کنست ۱۲۰ نفره نیاز دارد که در صورت کسب کمتر از ۶۱ رأی، یک دولت اقلیت تشکیل خواهد شد."
-]
-},
-"limited_access": false,
-"fa_title": "انتظار تصویب دولت ائتلافی آیزنکوت در کنست و برنامه‌های کلیدی آن",
-"paras": [
-"پارلمان اسرائیل (کنست) روز پنج‌شنبه برای رای اعتماد به دولت جدید اقلیت به ریاست گادی آیزنکوت تشکیل جلسه می‌دهد. بلوک ائتلافی آیزنکوت ۵۴ کرسی را در اختیار دارد و با اتکا به حمایت یا رای ممتنع احزاب عربی و حمایت حزب احزاب مختلف، قصد دارد به دوره نخست‌وزیری بنیامین نتانیاهو پایان دهد.",
-"یکی از تعهدات کلیدی ائتلاف آیزنکوت، تشکیل یک کمیته حقیقت‌یاب دولتی ظرف دو هفته پس از آغاز به کار برای بررسی شکست‌های امنیتی حادثه ۷ اکتبر ۲۰۲۳ است. همچنین برخورد قاطع با خشونت شهرک‌نشینان افراطی در کرانه باختری و بازنگری در روابط با متحدان بین‌المللی از اهداف این دولت عنوان شده است.",
-"در مقابل، بنیامین نتانیاهو با داشتن ۴۶ کرسی در بلوک خود، اتکای آیزنکوت به احزاب عربی را به‌شدت محکوم کرده و آن را خطری برای جامعه خوانده است؛ اتهامی که از سوی احزاب عربی رد شده و آیزنکوت نیز آن را تلاشی برای تعمیق شکاف‌ها و نفرت‌پراکنی در جامعه دانسته است."
-],
-"format_version": 3,
-"short_format": false
+"limited_access": false
 }
 ],
+"ready": [],
 "posted_titles": [
-"IDF raises alert level along Syrian border, reinforces troops over security concerns",
 "House passes stopgap to avert shutdown as Senate stalls over Iran war limits",
 "Eisenkot seeks to defend Haredi draft deal in tense meeting with IDF service activists",
 "Rubio says Syria, Israel have seen quiet cooperation",
@@ -3682,11 +3670,12 @@
 "Israel’s new government: Five key ministers and their records on Palestine",
 "Trump claims US 'winning' Iran war, fierce fighting in Yemen",
 "Leaked docs: Nvidia AI chips offered to Russian nuclear lab",
-"YPJ Kurdish women's forces begin integration into Syrian army"
+"YPJ Kurdish women's forces begin integration into Syrian army",
+"Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM"
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 3,
+"gemini-3.5-flash-lite": 4,
 "gemini-3.5-flash": 2
 },
 "exhausted": {},
@@ -3704,23 +3693,12 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1796812311.0448,
+"last_alert": 1796892382.6674345,
 "preferred_models": {
 "lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "a27a3791b0c8",
-"source": "ynet",
-"fa_title": "آماده‌باش ارتش اسرائیل و اعزام نیروهای کمکی به مرز سوریه",
-"paras": [
-"ارتش اسرائیل از افزایش سطح آماده‌باش نیروهای خود در امتداد مرز سوریه به دنبال نگرانی‌ها از وقوع رخدادی امنیتی در بلندی‌های جولان خبر داد. ارتش اعلام کرد دستورالعمل‌های ایمنی برای شهروندان بدون تغییر باقی مانده و نیروها برای رد هرگونه احتمال نفوذ در حال بازرسی منطقه هستند.",
-"بر اساس بیانیه نظامیان اسرائیلی، پس از ارزیابی وضعیت تصمیم گرفته شد تدابیر امنیتی تقویت شود که این اقدام شامل استقرار بالگرد تهاجمی و اعزام نیروهای ذخیره ستاد کل ارتش به منظور افزایش آمادگی عملیاتی است.",
-"ایال زمیر، رئیس ستاد کل ارتش اسرائیل، با اشاره به دفع حمله یک هسته شش‌نفره مسلح در روز جمعه گذشته و آسیب جزئی به یک بالگرد اسرائیلی، بر لزوم بهره‌گیری از درس‌های واقعه هفتم اکتبر، حفظ بالگردهای تهاجمی برای واکنش سریع و آمادگی در برابر تحولات غافلگیرکننده تأکید کرد."
-],
-"fingerprint": "3f5c9a9af5403eac2aaaa85d291c0ea616dae9671a3d401db5a6fde8daf7f22f"
-},
 {
 "id": "1c37a38ffa06",
 "source": "New York Post",
@@ -4340,6 +4318,17 @@
 "در همین حال، «جنبش جوانان انقلابی» اعلام کرد ساختار مستقل خود را در شمال شرقی سوریه حفظ خواهد کرد. این تحولات پس از توافق ۲۹ ژانویه ۲۰۲۶ میان دمشق و نیروهای دمکراتیک سوریه (SDF) جهت ادغام نهادهای نظامی، امنیتی و غیرنظامی در ساختارهای دولتی صورت می‌گیرد."
 ],
 "fingerprint": "9a34e065737349aa147c869a4e13c3270d2542e0e1f2c4af72112ee2b147961e"
+},
+{
+"id": "49cc5ba855a8",
+"source": "BBC News",
+"fa_title": "انتظار تصویب دولت ائتلافی آیزنکوت در کنست و برنامه‌های کلیدی آن",
+"paras": [
+"پارلمان اسرائیل (کنست) روز پنج‌شنبه برای رای اعتماد به دولت جدید اقلیت به ریاست گادی آیزنکوت تشکیل جلسه می‌دهد. بلوک ائتلافی آیزنکوت ۵۴ کرسی را در اختیار دارد و با اتکا به حمایت یا رای ممتنع احزاب عربی و حمایت حزب احزاب مختلف، قصد دارد به دوره نخست‌وزیری بنیامین نتانیاهو پایان دهد.",
+"یکی از تعهدات کلیدی ائتلاف آیزنکوت، تشکیل یک کمیته حقیقت‌یاب دولتی ظرف دو هفته پس از آغاز به کار برای بررسی شکست‌های امنیتی حادثه ۷ اکتبر ۲۰۲۳ است. همچنین برخورد قاطع با خشونت شهرک‌نشینان افراطی در کرانه باختری و بازنگری در روابط با متحدان بین‌المللی از اهداف این دولت عنوان شده است.",
+"در مقابل، بنیامین نتانیاهو با داشتن ۴۶ کرسی در بلوک خود، اتکای آیزنکوت به احزاب عربی را به‌شدت محکوم کرده و آن را خطری برای جامعه خوانده است؛ اتهامی که از سوی احزاب عربی رد شده و آیزنکوت نیز آن را تلاشی برای تعمیق شکاف‌ها و نفرت‌پراکنی در جامعه دانسته است."
+],
+"fingerprint": "24a5bd9e4624a985a30c7f544bec330be1e70134e40e8724a1973e1d664073ff"
 }
 ],
 "uncertain": [
@@ -4717,9 +4706,7 @@
 }
 ],
 "sent_times": [
-1796891468.8313541,
-1796891471.280566,
-1796891473.7112913
+1796892383.3870084
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
