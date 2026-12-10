@@ -1,7 +1,5 @@
 {
 "seen": {
-"57e6b1cf58f9": 1796601653.217739,
-"b895975dc344": 1796601653.21774,
 "3fb44c53d556": 1796602533.5108268,
 "23331104728d": 1796602533.511057,
 "71d20326da7d": 1796602533.511405,
@@ -3570,7 +3568,14 @@
 "eb41859b003f": 1796859945.64366,
 "dd067dc9e5a0": 1796859945.6436605,
 "9af014b1dc13": 1796859945.643661,
-"bc06dde47933": 1796859945.6436613
+"bc06dde47933": 1796859945.6436613,
+"39107d844361": 1796860857.028394,
+"3726951593b7": 1796860860.874695,
+"d021b94366d0": 1796860860.874697,
+"3cc832ef07fa": 1796860860.8746977,
+"55be99f44bd1": 1796860860.8746982,
+"168504687ae8": 1796860860.874699,
+"f2f2b61b248b": 1796860860.8746998
 },
 "pending": [
 {
@@ -3781,76 +3786,6 @@
 ],
 "ready": [
 {
-"id": "b37a12aab22c",
-"url": "https://nypost.com/2026/12/09/us-news/house-defeats-rep-al-greens-last-ditch-bid-to-impeach-trump-over-iran-war/",
-"title": "House defeats Rep. Al Green’s last-ditch bid to impeach Trump over Iran war",
-"summary": "The resolution was defeated in a 232-149 vote, handing Green another defeat in his yearslong campaign to remove Trump from office.",
-"ts": 1796856625,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fal-comp.jpg?quality%3D90%26strip%3Dall",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796857261.0024605,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "شکست تلاش نماینده دمکرات برای استیضاح ترامپ به دلیل جنگ با ایران",
-"paras": [
-"مجلس نمایندگان آمریکا تلاش آل گرین، نماینده دمکرات ایالت تگزاس، برای استیضاح دونالد ترامپ به دلیل فرمان قطع جنگ با ایران را با ۲۳۲ رای مخالف در برابر ۱۴۹ رای موافق رد کرد. در این رای‌گیری ۱۸ دمکرات همراه با جمهوری‌خواهان به کنار گذاشتن طرح رای دادند و رهبری دمکرات‌ها نیز رای ممتنع داد.",
-"آل گرین در قطعنامه خود ترامپ را به سوءاستفاده از قدرت متهم کرده بود و مدعی شد که وی با آغاز عملیات نظامی علیه ایران بدون مجوز کنگره، قانون اختیارات جنگی مصوب ۱۹۷۳ را نقض کرده است. با این حال رهبری دمکرات‌ها اعلام کرد استیضاح نیازمند تحقیقات جامع‌تر است.",
-"این اقدام آخرین تلاش گرین پیش از پایان دوره‌اش در کنگره بود. حامیان وی تأکید کرده‌اند که مبارزه حقوقی و سیاسی درباره اقدامات نظامی ترامپ بدون تایید کنگره همچنان ادامه خواهد یافت."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "acd6eb59ddec",
-"url": "https://www.timesofisrael.com/idf-says-two-hamas-commanders-killed-in-gaza-strikes-winter-storm-batters-enclave/",
-"title": "IDF says two Hamas commanders killed in Gaza strikes; winter storm batters enclave",
-"summary": "Two said killed, including a child, in a separate drone strike on a tent encampment in Jabalia Wednesday; reservist detained for allegedly smuggling Captagon pills into Gaza",
-"ts": 1796857667.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796859051.7636473,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "ادعای اسرائیل درباره شهادت دو فرمانده حماس در نوار غزه",
-"paras": [
-"ارتش اسرائیل مدعی شد در جریان حملات هوایی خود به نوار غزه، دو تن از فرماندهان حماس را به شهادت رسانده است.",
-"همزمان با این حملات و بحران ناشی از طوفان زمستانی در غزه، گزارش‌ها از کشته شدن دو نفر از جمله یک کودک در حمله پهپادی به اردوگاه جبالیا و دستگیری یک نیروی احتیاط اسرائیلی به اتهام قاچاق قرص کاپتاگون خبر می‌دهند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "ea83a7ac01cb",
-"url": "https://www.arabnews.com/world/trump-meets-with-ai-advisers-corporate-executives-about-ai-powered-hacks-3015881",
-"title": "Trump meets with AI advisers, corporate executives about AI-powered hacks",
-"summary": "President Trump gathered with AI advisers and executives to address AI-driven cybersecurity risks after a series of high-profile breaches. Key figures from major corporations attended, focusing on mitigating threats from automated tools.",
-"ts": 1796856192.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796857261.0024645,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "نشست ترامپ با مدیران فناوری برای مقابله با حملات سایبری مبتنی بر هوش مصنوعی",
-"paras": [
-"دونالد ترامپ در نشستی با مشاوران هوش مصنوعی و مدیران ارشد شرکت‌های بزرگ فناوری، راهکارهای مقابله با خطرات سایبری ناشی از ابزارهای هوشمند را بررسی کرد.",
-"این جلسه در پی وقوع چند نفوذ امنیتی گسترده برگزار شد و تمرکز اصلی آن بر کاهش تهدیدات ناشی از ابزارهای خودکار و حملات سایبری متمرکز بود."
-],
-"format_version": 3,
-"short_format": true
-},
-{
 "id": "3f25870f62b4",
 "url": "https://www.defensedaily.com/pae-maritime-director-confirms-more-lsm-awards-incoming-navy-wants-frigates-quickly-working-through-finland-model-plan/navy-usmc/",
 "title": "PAE Maritime Director Confirms More LSM Awards Incoming, Navy Wants Frigates Quickly, Working Through Finland Model Plan",
@@ -3876,9 +3811,6 @@
 }
 ],
 "posted_titles": [
-"UK unveils cyber defence plan amid AI and Iranian hacking threats",
-"30 Nations to Increase Efforts to Combat Russia’s Shadow Fleet",
-"Volodymyr Zelensky says ‘of course’ Trump doesn’t want Ukraine to defeat Russia",
 "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments",
 "The US is taking its war on Palestine supporters global",
 "Israeli airstrike kills two in Gaza as heavy rains soak tent encampments",
@@ -3935,11 +3867,14 @@
 "As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
 "Iranian embassy in London slams UK accusations of spying",
 "Congress moves to clamp down on Nvidia chip sales to China in wake of CEO’s alleged spy scandal",
-"House-Passed CR Sets Up Potential Plan B For Senate’s Mega-Bill, Uncertainty Ahead On Dueling NDAAs"
+"House-Passed CR Sets Up Potential Plan B For Senate’s Mega-Bill, Uncertainty Ahead On Dueling NDAAs",
+"IDF says two Hamas commanders killed in Gaza strikes; winter storm batters enclave",
+"Trump meets with AI advisers, corporate executives about AI-powered hacks",
+"House defeats Rep. Al Green’s last-ditch bid to impeach Trump over Iran war"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 45,
+"gemini-3.1-flash-lite": 46,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash-lite": 17,
 "gemini-3.5-flash": 8,
@@ -3968,38 +3903,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "0fee3259d75f",
-"source": "Euronews",
-"fa_title": "رونمایی بریتانیا از طرح دفاع سایبری جدید در برابر تهدیدات ایران و روسیه",
-"paras": [
-"دولت بریتانیا برنامه ملی اقدام سایبری خود را با هدف مقابله با تهدیدات سایبری مبتنی بر هوش مصنوعی و حملات سایبری دولتی از جمله از سوی ایران و روسیه رونمایی کرد. این طرح شامل ممنوعیت پرداخت باج به هکرها توسط ارائه‌دهندگان زیرساخت‌های حیاتی و الزام شرکت‌های بزرگ به اعلام حملات است.",
-"دان جارویس، وزیر امنیت بریتانیا، با اشاره به حمله سایبری ژوئیه گذشته که به بازیگران دولتی ایران نسبت داده شده و منجر به تعطیلی چهارروزه یک نیروگاه بریتانیایی شد، خواستار ارتقای سطح استانداردهای سایبری در سراسر این کشور شد.",
-"لندن در قالب این استراتژی جدید قصد دارد ۶۰ میلیون پوند برای توسعه «سپر سایبری» متکی بر هوش مصنوعی و احداث مرکز ویژه امنیت سایبری در منچستر سرمایه‌گذاری کند؛ اقدامی که مکمل بودجه ۲.۵ میلیارد پوندی تقویت توانمندی‌های سایبری وزارت دفاع بریتانیا خواهد بود."
-],
-"fingerprint": "cad68dedfbfafdb2f048546b2593c8af775b3ecbdba1b5e2829ceb0a853a39a1"
-},
-{
-"id": "43422edb98e6",
-"source": "USNI News",
-"fa_title": "توافق ۳۰ کشور برای تشدید بازرسی و تقابل با ناوگان سایه نفت‌کش‌های روسیه",
-"paras": [
-"سی کشور در نشستی به میزبانی بریتانیا و فرانسه در پاریس توافق کردند اقدامات خود را برای بازرسی، سوار شدن به کشتی‌ها و اعمال تحریم‌ها علیه «ناوگان سایه» نفت‌کش‌های روسیه افزایش دهند. این توافقنامه با هدف مقابله با دور زدن تحریم‌ها و کاهش درآمدهای نفتی مسکو جهت حمایت از اوکراین امضا شده است.",
-"کشورهای شرکت‌کننده اعلام کردند که با رعایت قوانین بین‌المللی و کنوانسیون حقوق دریاهای سازمان ملل، نظارت بر نفت‌کش‌های فاقد پرچم یا دارای ثبت هویت جعلی را تشدید می‌کنند. فرانسه، بریتانیا و بلژیک پیشتر بر اساس ماده ۱۱۰ این کنوانسیون اقدام به رهگیری و توقیف این نفت‌کش‌ها کرده‌اند."
-],
-"fingerprint": "5a348ba4db295fa36ba7aab229a015cef0d4a09ca6399e5a5b8f7ae38df1f7ff"
-},
-{
-"id": "3cfd24c6465c",
-"source": "New York Post",
-"fa_title": "زلنسکی: دولت ترامپ خواهان پیروزی اوکراین در برابر روسیه نیست",
-"paras": [
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، در گفتگو با نشریه پلیتیکو اعلام کرد دولت دونالد ترامپ تمایلی به پیروزی اوکراین در جنگ ندارد، زیرا مقامات آمریکایی پیروزی کی‌یف را مساوی با شکست روسیه و تشدید تنش‌ها می‌دانند. وی افزود به همین دلیل کی‌یف از طرح‌های آتش‌بس حمایت کرده است.",
-"زلنسکی تأکید کرد اوکراین برای پیروزی نیازمند افزایش چشمگیر تحریم‌ها علیه مسکو و دریافت سامانه‌های پدافند هوایی بیشتر از جمله پاتریوت است، اما اراده‌ای برای تامین این موارد در واشنگتن نمی‌بیند. این در حالی است که مارکو روبیو، وزیر خارجه آمریکا، از کمبود شدید رهگیرهای پاتریوت در سطح جهان خبر داده است.",
-"از سوی دیگر، ترامپ با تداوم تلاش‌ها برای برقراری ارتباط با پوتین، از او برای حضور در نشست آتی گروه ۲۰ در میامی دعوت کرده اما زلنسکی را دعوت نکرده است. ترامپ همچنین تهدید کرده که در صورت تعطیلی دولت توسط دمکرات‌ها، کمک‌های نظامی آمریکا به اوکراین و ناتو کاملاً متوقف خواهد شد."
-],
-"fingerprint": "674e82ce491fc8a9a4f06fb9c9c99f1d66a1d0b1daddd2a747f05033f4a7f57f"
-},
 {
 "id": "eddb5346b04d",
 "source": "Jerusalem Post",
@@ -4605,6 +4508,37 @@
 "بر اساس طرح پیشنهادی، میلیاردها دلار بودجه اضافی نیز برای حمایت از برنامه‌های دفاعی و تجهیزاتی در نظر گرفته شده که ناشی از افزایش نیازهای نظامی و توسعه سامانه‌های بدون سرنشین پس از تحولات اخیر بین‌المللی است."
 ],
 "fingerprint": "5a1faa78bad1f0282ef8c22c3c6458bb13e5e5384951c1c3f10c4906f469ca5c"
+},
+{
+"id": "acd6eb59ddec",
+"source": "Times of Israel",
+"fa_title": "ادعای اسرائیل درباره شهادت دو فرمانده حماس در نوار غزه",
+"paras": [
+"ارتش اسرائیل مدعی شد در جریان حملات هوایی خود به نوار غزه، دو تن از فرماندهان حماس را به شهادت رسانده است.",
+"همزمان با این حملات و بحران ناشی از طوفان زمستانی در غزه، گزارش‌ها از کشته شدن دو نفر از جمله یک کودک در حمله پهپادی به اردوگاه جبالیا و دستگیری یک نیروی احتیاط اسرائیلی به اتهام قاچاق قرص کاپتاگون خبر می‌دهند."
+],
+"fingerprint": "5c4a0dee7c7ae542f8f5bd07648ce68e9ffff047cc0fa0a94f381c74326314da"
+},
+{
+"id": "ea83a7ac01cb",
+"source": "Arab News",
+"fa_title": "نشست ترامپ با مدیران فناوری برای مقابله با حملات سایبری مبتنی بر هوش مصنوعی",
+"paras": [
+"دونالد ترامپ در نشستی با مشاوران هوش مصنوعی و مدیران ارشد شرکت‌های بزرگ فناوری، راهکارهای مقابله با خطرات سایبری ناشی از ابزارهای هوشمند را بررسی کرد.",
+"این جلسه در پی وقوع چند نفوذ امنیتی گسترده برگزار شد و تمرکز اصلی آن بر کاهش تهدیدات ناشی از ابزارهای خودکار و حملات سایبری متمرکز بود."
+],
+"fingerprint": "17c0452d4b9846bda7831d57964a78b6948216560b8fd6f7a42dffde9f11a033"
+},
+{
+"id": "b37a12aab22c",
+"source": "New York Post",
+"fa_title": "شکست تلاش نماینده دمکرات برای استیضاح ترامپ به دلیل جنگ با ایران",
+"paras": [
+"مجلس نمایندگان آمریکا تلاش آل گرین، نماینده دمکرات ایالت تگزاس، برای استیضاح دونالد ترامپ به دلیل فرمان قطع جنگ با ایران را با ۲۳۲ رای مخالف در برابر ۱۴۹ رای موافق رد کرد. در این رای‌گیری ۱۸ دمکرات همراه با جمهوری‌خواهان به کنار گذاشتن طرح رای دادند و رهبری دمکرات‌ها نیز رای ممتنع داد.",
+"آل گرین در قطعنامه خود ترامپ را به سوءاستفاده از قدرت متهم کرده بود و مدعی شد که وی با آغاز عملیات نظامی علیه ایران بدون مجوز کنگره، قانون اختیارات جنگی مصوب ۱۹۷۳ را نقض کرده است. با این حال رهبری دمکرات‌ها اعلام کرد استیضاح نیازمند تحقیقات جامع‌تر است.",
+"این اقدام آخرین تلاش گرین پیش از پایان دوره‌اش در کنگره بود. حامیان وی تأکید کرده‌اند که مبارزه حقوقی و سیاسی درباره اقدامات نظامی ترامپ بدون تایید کنگره همچنان ادامه خواهد یافت."
+],
+"fingerprint": "1296f2d60fa87be8f4c401d3affe757938c5f95ca9ae85dcb6cecc017acbd2da"
 }
 ],
 "uncertain": [
@@ -4982,9 +4916,9 @@
 }
 ],
 "sent_times": [
-1796859088.4233384,
-1796859091.2536328,
-1796859093.806092
+1796860861.3018923,
+1796860863.7505307,
+1796860866.2200184
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
