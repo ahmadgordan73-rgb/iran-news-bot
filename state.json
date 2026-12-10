@@ -1,7 +1,5 @@
 {
 "seen": {
-"26c041f64def": 1796608852.0765798,
-"9b173d40312c": 1796608852.0765808,
 "9e8df9a4f0c4": 1796609735.470425,
 "e248a02fd38c": 1796609735.4704294,
 "c38c9fef2c57": 1796609737.392437,
@@ -3568,7 +3566,14 @@
 "459d28678789": 1796867146.5496495,
 "bec987457df3": 1796867146.54965,
 "e03a9e047dd2": 1796867146.5496502,
-"caa5351dcd8f": 1796867146.5496504
+"caa5351dcd8f": 1796867146.5496504,
+"1aa1120b154f": 1796868050.866844,
+"4fa321f11758": 1796868050.8668988,
+"96cc3355d81f": 1796868052.9489024,
+"e429fc2036eb": 1796868052.948904,
+"d2563b58172f": 1796868052.9489045,
+"f1cf7dbfe446": 1796868052.9489048,
+"16ef8c57adb5": 1796868052.9489052
 },
 "pending": [
 {
@@ -3647,84 +3652,8 @@
 "priority": "normal"
 }
 ],
-"ready": [
-{
-"id": "ba812abd7bac",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/campaigners-urge-netherlands-investigate-microsoft-hosting-israeli",
-"title": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
-"summary": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres Microsoft is allowing its data centres in the Netherlands to host an Israeli military application used to control the movement of Palestinians in the occupied West Bank and Gaza, a new complaint against the company has claimed. Campaign groups Eko and the Netherlands-based The Rights Forum submitted an enforcement request to the Autoriteit Persoonsgegevens (AP) regulator to investigate how Microsoft allows its Dutch data centres to host the digital infrastructure for Al Munasseq - an app designed to facilitate Israel’s permit system for Palestinians living in the West Bank and Gaza. The request, submitted on Sunday ahead of Microsoft’s annual general meeting, includes internal whistleblower evidence independently reviewed by Amnesty International’s Security Lab. Read more: Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres Microsoft said it takes the allegations its and obligations under European Data protection laws 'seriously' after it was accused of facilitating Israeli app used to control the movement of Palestinians (AFP)",
-"ts": 1796859885,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/A%20Palestinian%20family%20gathers%20around%20a%20fire%20while%20sheltering%20in%20a%20tent%20set%20up%20on%20the%20rubble%20of%20their%20home%2C%20which%20was%20destroyed%20during%20the%20war%2C%20on%20a%20rainy%20day%20in%20Gaza%20City%2C%20December%209%2C%202026.%20REUTERS.JPG",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796859945.643653,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "درخواست از هلند برای بررسی میزبانی نرم‌افزار نظامی اسرائیل در دیتاسنترهای مایکروسافت",
-"paras": [
-"گروه‌های حقوق بشری از نهاد نظارتی هلند خواسته‌اند تا میزبانی اپلیکیشن نظامی اسرائیل به نام «المنسق» در مرکز داده‌های شرکت مایکروسافت در هلند را مورد بازرسی قرار دهد. این نرم‌افزار دیجیتالی برای مدیریت و کنترل صدور مجوز و رفت‌وآمد فلسطینیان در کرانه باختری و غزه استفاده می‌شود.",
-"درخواست بررسی قانونی پیش از مجمع عمومی سالانه مایکروسافت توسط نهادهای مردم‌نهاد ارائه شده و شامل اسناد افشاگری است که توسط آزمایشگاه امنیتی عفو بین‌الملل به طور مستقل ارزیابی و تایید شده است.",
-"منتقدان تاکید دارند که میزبانی زیرساخت‌های سامانه کنترلی ارتش اسرائیل در دیتاسنترهای اروپایی مایکروسافت، همدستی در محدودسازی حقوق اساسی و آزادی رفت‌وآمد مردم فلسطین در سرزمین‌های اشغالی محسوب می‌شود."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "e0196a7d5ee8",
-"url": "https://breakingdefense.com/2026/12/house-senate-lawmakers-propose-restricting-t-7-training-over-pressing-concerns/",
-"title": "House, Senate lawmakers propose restricting T-7 training over pressing concerns",
-"summary": "Breaking Defense reported in June that the Air Force’s forthcoming training jet faces a series of challenges.",
-"ts": 1796852852,
-"date_verified": true,
-"img": "https://breakingdefense.com/wp-content/uploads/sites/13/2023/11/T-7A-scaled-e1699436176928.jpg",
-"source": "Breaking Defense",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796853654.9896493,
-"rank": 7,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "طرح نمایندگان کنگره آمریکا برای تعلیق آموزش خلبانان با جت تی-۷ رد هاک",
-"paras": [
-"قانون‌گذاران مجلس نمایندگان و سنای آمریکا در پیش‌نویس لایحه سیاست‌گذاری دفاعی سال ۲۰۲۷، محدودیت‌های شدیدی را برای جلوگیری از پرواز خلبانان تازه‌کار با جت آموزشی بوئینگ تی-۷ رد هاک پیشنهاد داده‌اند. طبق این بند، پرواز هرگونه کارآموز خلبانی با این هواپیما تا زمان حل کامل نواقص کلیدی متوقف خواهد ماند.",
-"بر اساس شروط صریح کنگره، نیروی هوایی آمریکا پیش از آغاز آموزش‌ها باید نواقص درجه یک در قوانین کنترل پرواز و سامانه‌های ماموریتی را رفع کرده، گستره پروازی جنگنده را آزمایش و ارزیابی کند و سامانه آموزش زمینی آن را به تایید نهایی برساند. این اقدام در پی افشای چالش‌های جدی در زمینه قابلیت پرواز ایمن و ناتوانی جت در پرواز در هوای بارانی انجام می‌شود.",
-"جت آموزشی تی-۷ برای جایگزینی ناوگان فرسوده تی-۳۸ تالون و آماده‌سازی خلبانان برای پلتفرم‌های نسل جدید نظیر جنگنده رادارگریز اف-۴۷ طراحی شده است. با وجود تصویب آغاز تولید این پرنده و برنامه‌ریزی برای خرید ۳۵۱ فروند، این پروژه سال‌ها از برنامه اولیه عقب افتاده و متحمل زیان‌ها و تاخیرهای بودجه‌ای سنگین شده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "65ce27e1c102",
-"url": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
-"title": "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
-"summary": "Somewhere in a desert miles south of Fallujah in 2006, a volley of 155mm artillery rounds arched overhead toward their destination, a high-pitched hoooooo announcing each projectile’s safe distance from the Marines on the ground below. The fire was unlikely to provide much in the way of a response to the enemy mortars that missed us moments earlier. The shoot-and-scoot tactics of insurgent mortar operations were too fast. Rusted tubes and baseplates — and their handlers — would pack tightly into a truck and be a mile down the road by the time counter-fire missions delivered effects. This day would be a little different. To hit the enemy point of origin, which was tracked a short distance to our south and sat beyond the max range of the participating artillery guns aboard Camp Fallujah to our north, the battery fired rocket-assisted 155mm rounds, which packed just enough extra umpf to make up the distance — and fly safely over Marines in the middle. Sure enough, the modified rounds did their job, soaring overhead and impacting with distant thuds that left plumes of smoke as visual evidence for excited Marine scout observers. One of those observers, my friend and fellow NCO, was filming that day. I still have the (exceptionally grainy) clip, which later became one of my section’s favorites due to his golf commentary-like narration and milquetoast demeanor amid ensuing panic. Panic, because, as it turns out, the battery either fired one non-rocket-assisted round, or the rocket-assisted propellant itself didn’t ignite. (A gun bunny might have a more accurate assessment.) A 2006 artillery counter-fire mission in Iraq, which was directed at an enemy mortar team, was going according to plan until a friendly round fell short. (J.D. Simkins) “Oh shit. Taking cover. F—k that shit.” The scream of an incoming artillery round and impact thunderclap sent Marines scrambling. But the day would be a fortunate one. No one was hurt, and the video would go on to become a wellspring of brotherly teasing. Any questions as to whether the impact was another enemy round were quickly debunked by crater analysis and an impact site littered with shrapnel that indicated U.S. origin. “Remember when you assholes almost killed us?” would become a common exchange with battery personnel. For 20 years, I’ve considered this incident “friendly fire,” with the general understanding that the term was not referencing any particular benevolence of a 155mm shell, but the status of troops orchestrating its trajectory. This week, however, the term became the latest to be rebranded by an indefatigable cadre of language honchos. Such was the Pentagon’s directive on the immediate heels of a Dec. 4 blue-on-blue incident in which a U.S. Air Force F-16 fighter jet was shot down by U.S. forces near the Strait of Hormuz. “There is nothing ‘friendly’ about so-called friendly fire,” Chief Pentagon Spokesman Sean Parnell wrote two days later . “In consultation with the President, the Department of War will retire the term ‘friendly fire.’ The fog of conflict can be chaotic, so we owe our warfighters the most accurate terminology. Going forward, the Department will use ‘Incorrect Targeting’ to describe the engagement of U.S. or allied forces by friendly units.” Parnell’s note, which correctly uses “friendly units” while taking umbrage at “friendly fire,” echoed terminology used in a Dec. 6 U.S. Central Command post that confirmed the “U.S. Air Force F-16 pilot conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S. aircraft.” Whether the phrase “fog of conflict” ever entered the human lexicon prior to Parnell’s post is unknown, but amid a war that has now been dubbed “overseas operations” despite direct hostilities with the Islamic Republic, it appears to be another preferred term when referring to the U.S.-Iran situationship. In a newsletter shared this week by The Bulwark , retired Army Lt. Gen. Mark Hertling noted that “‘Incorrect targeting’ could describe any number of battlefield mistakes in the process of fighting, not the actions of human beings in chaotic situations.” One such mistake was the Feb. 28 missile strike on the Minab School in Iran , a shocking miscalculation that killed over 150 people, approximately 120 of them children. Bloomberg on Oct. 15 reported that the Pentagon planned to hold its internal investigation until after the November midterms, despite independent investigations already pointing to U.S. involvement in the strike . The Pentagon has yet to release its findings. The in-house retirement of “friendly fire,” meanwhile, which was one of the first discussion points provided by the Pentagon in the wake of the F-16 going down, is just the latest in a series of trivial rebrands — “artificial intelligence” to “super intelligence” being the most recent — that have enticed an administration embroiled in a war — conflict? — of which approximately two-thirds of Americans disapproved as of October. Soaring costs,",
-"ts": 1796851581,
-"date_verified": true,
-"img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/10120434.jpg",
-"source": "Defense News",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796853654.9896502,
-"rank": 8,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تغییر اصطلاح «آتش خودی» به «هدف‌گیری نادرست» در پنتاگون پس از سرنگونی F-16",
-"paras": [
-"وزارت دفاع آمریکا در پی سرنگونی یک فروند جنگنده F-16 این کشور توسط نیروهای خودی در نزدیکی تنگه هرمز، تصمیم گرفت اصطلاح قدیمی «آتش خودی» را کنار بگذارد. بر اساس دستورالعمل جدید پنتاگون، از این پس برای توصیف چنین حوادثی از عبارت «هدف‌گیری نادرست» استفاده خواهد شد.",
-"فرماندهی مرکزی ایالات متحده (سنتکام) تایید کرد که خلبان جنگنده F-16 در ۴ دسامبر به دلیل هدف‌گیری نادرست از سوی یک یگان دیگر آمریکایی مجبور به خروج اضطراری شده است. سخنگوی پنتاگون اعلام کرد که این تغییر نام پس از مشورت با رئیس‌جمهور و برای ارائه دقیق‌ترین ترمینولوژی در شرایط جنگی صورت گرفته است.",
-"این اقدام پنتاگون با انتقاد برخی از کارشناسان نظامی مواجه شده که آن را تغییر اصطلاحات در میانه درگیری‌ها و شانه خالی کردن از مسئولیت خطاهای انسانی می‌دانند. همچنین در این گزارش به حملات و اشتباهات گذشته، از جمله حمله موشکی به مدرسه‌ای در میناب ایران اشاره شده است."
-],
-"format_version": 3,
-"short_format": false
-}
-],
+"ready": [],
 "posted_titles": [
-"Turkey nears deal to sell Russian S-400s as it eyes US F-35 jets",
-"Israeli man sentenced to five years for contacting Iranian agent",
-"IDF eliminates two Hamas commanders accused of plotting attacks against troops and civilians",
 "US General to Lead 500-Troop Gaza Force, but Role of American Troops Unclear",
 "Eisenkot seals ultra-Orthodox deal, clearing path to form Israel’s next government",
 "Ramat Gan man sentenced to nearly 5 years in prison for carrying out tasks for Iran",
@@ -3781,11 +3710,14 @@
 "Space Force developing new plan to expand US launch capacity",
 "Eisenkot on course to become Israel PM, ousting Netanyahu",
 "The Space Force has a war plan for its orbital weapons, combatant commander says",
-"Rubio tears into socialism as ‘completely incompatible with America’ amid GOP debate"
+"Rubio tears into socialism as ‘completely incompatible with America’ amid GOP debate",
+"Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
+"Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
+"House, Senate lawmakers propose restricting T-7 training over pressing concerns"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 53,
+"gemini-3.1-flash-lite": 54,
 "gemini-3.6-flash": 11,
 "gemini-3.5-flash-lite": 17,
 "gemini-3.5-flash": 8,
@@ -3815,38 +3747,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "d18215a229b9",
-"source": "Middle East Eye",
-"fa_title": "ترکیه در آستانه توافق برای فروش سامانه‌های اس ۴۰۰ و بازگشت به پروژه اف ۳۵",
-"paras": [
-"ترکیه مذاکرات پیشرفته‌ای را برای فروش سامانه‌های پدافند هوایی اس-۴۰۰ ساخت روسیه به یک کشور ثالث آغاز کرده است. مقامات ترک اعلام کردند که پیش‌نویس این توافق آماده شده اما هنوز به امضا نرسیده است. آنکارا به دلیل شکست مذاکرات قبلی با امارات پس از درز اطلاعات، از افشای نام این کشور خودداری کرده و تنها تاکید داشته که کشور خریدار امارات یا عربستان نیست.",
-"یاشار گولر، وزیر دفاع ترکیه پس از سفر هفته گذشته خود به واشنگتن، به پارلمان این کشور گفت که پاسخ مثبتی در خصوص حل بحران اس-۴۰۰ دریافت کرده است. طبق قانون بودجه دفاعی آمریکا، واشنگتن پیش از واگذاری جنگنده‌های اف-۳۵ به آنکارا یا لغو تحریم‌ها، باید اطمینان حاصل کند که ترکیه دیگر صاحب سامانه‌های اس-۴۰۰ نیست.",
-"در حال حاضر ۶ فروند جنگنده اف-۳۵A ساخت آمریکا که برای ترکیه تولید شده بودند، در تحویل واشنگتن نگهداری می‌شوند. آنکارا در نظر دارد پس از تحویل گرفتن این جنگنده‌ها، تعداد آن‌ها را به ۴۰ فروند افزایش دهد. در همین حال دونالد ترامپ نیز هفته گذشته از تمایل خود برای واگذاری این جنگنده‌ها به ترکیه خبر داده است."
-],
-"fingerprint": "afc03dd81f8d62ec576bf3c9c8b89106b5e63a950adbb202c2b16668b9aa4e20"
-},
-{
-"id": "c8efee6025fa",
-"source": "Haaretz",
-"fa_title": "محکومیت یک شهروند اسرائیلی به پنج سال حبس به اتهام ارتباط با عامل ایرانی",
-"paras": [
-"دادگاه منطقه‌ای لود در اسرائیل، ادن دبس، شهروند ۳۲ ساله ساکن مرکز اسرائیل را به اتهام انجام دستورات یک عامل اطلاعاتی ایران در ازای دریافت پول، به حدود پنج سال زندان محکوم کرد.",
-"بر اساس رای دادگاه، این فرد به درخواست عامل ایرانی اقدام به نصب بنرهایی با مضمون دعوت به کودتای نظامی کرده بود و ادعای وی مبنی بر تلاش برای فریب دادن هدایت‌کننده خود رد شد."
-],
-"fingerprint": "c8458d032c4a0ac17f385e168686fbff86da16835a6c1ad8be43ab5780942b16"
-},
-{
-"id": "63e53a2fd2a3",
-"source": "ynet",
-"fa_title": "شهادت دو فرمانده حماس در حملات هوایی ارتش اسرائیل به غزه",
-"paras": [
-"ارتش اسرائیل و سازمان اطلاعات و امنیت داخلی این رژیم (شاباک) در بیانیه‌ای مشترک اعلام کردند که دو تن از فرماندهان حماس را در جریان حملات هوایی جداگانه به شهر غزه هدف قرار داده و به شهادت رسانده‌اند.",
-"بر اساس این بیانیه، یکی از این افراد محمد اسعد دیب تبیل از فرماندهان واحد اطلاعات نظامی حماس و دیگری عبداللطیف عرفات العبد ابو قمر، مسئول توسعه پهپادهای شاخه نظامی حماس در شمال غزه بوده است.",
-"مقامات امنیتی اسرائیل این دو فرمانده را به طراحی عملیات علیه نیروها و شهروندان اسرائیلی و بازسازی توان نظامی حماس و نقض توافق آتش‌بس متهم کرده‌اند. این اقدامات چند روز پس از ترور نافذ ذبیح، ارشدترین فرمانده نظامی حماس در غزه صورت می‌گیرد."
-],
-"fingerprint": "915f936420a07a544d833ba8e6c5433a0a5c98fad5cf4f340b89018d16745366"
-},
 {
 "id": "5eb40ff9f24f",
 "source": "Military.com",
@@ -4448,6 +4348,39 @@
 "وزیر خارجه ایالات متحده همچنین با اشاره به سیاست‌های کلان منطقه‌ای تصریح کرد که مردم کوبا شایسته آزادی و گذار به دموکراسی و بازار آزاد هستند. وی در پاسخ به پرسش‌هایی درباره رویکرد واشنگتن پس از تحولات منطقه‌ای اشاره کرد اگرچه جهان بدون نظام حاکم بر ایران وضعیت بهتری خواهد داشت، اما این امر لزوماً خط‌مشی رسمی اقدامات آمریکا نیست."
 ],
 "fingerprint": "1dcb3f9c0aa417894fed8af54124d3d0f239ae5ca827c410550915aebd9d5b0f"
+},
+{
+"id": "ba812abd7bac",
+"source": "Middle East Eye",
+"fa_title": "درخواست از هلند برای بررسی میزبانی نرم‌افزار نظامی اسرائیل در دیتاسنترهای مایکروسافت",
+"paras": [
+"گروه‌های حقوق بشری از نهاد نظارتی هلند خواسته‌اند تا میزبانی اپلیکیشن نظامی اسرائیل به نام «المنسق» در مرکز داده‌های شرکت مایکروسافت در هلند را مورد بازرسی قرار دهد. این نرم‌افزار دیجیتالی برای مدیریت و کنترل صدور مجوز و رفت‌وآمد فلسطینیان در کرانه باختری و غزه استفاده می‌شود.",
+"درخواست بررسی قانونی پیش از مجمع عمومی سالانه مایکروسافت توسط نهادهای مردم‌نهاد ارائه شده و شامل اسناد افشاگری است که توسط آزمایشگاه امنیتی عفو بین‌الملل به طور مستقل ارزیابی و تایید شده است.",
+"منتقدان تاکید دارند که میزبانی زیرساخت‌های سامانه کنترلی ارتش اسرائیل در دیتاسنترهای اروپایی مایکروسافت، همدستی در محدودسازی حقوق اساسی و آزادی رفت‌وآمد مردم فلسطین در سرزمین‌های اشغالی محسوب می‌شود."
+],
+"fingerprint": "f5c0b9bb4c96832b49fcc87d4f298453a80359c8488de5ab8ed87d72331182c6"
+},
+{
+"id": "65ce27e1c102",
+"source": "Defense News",
+"fa_title": "تغییر اصطلاح «آتش خودی» به «هدف‌گیری نادرست» در پنتاگون پس از سرنگونی F-16",
+"paras": [
+"وزارت دفاع آمریکا در پی سرنگونی یک فروند جنگنده F-16 این کشور توسط نیروهای خودی در نزدیکی تنگه هرمز، تصمیم گرفت اصطلاح قدیمی «آتش خودی» را کنار بگذارد. بر اساس دستورالعمل جدید پنتاگون، از این پس برای توصیف چنین حوادثی از عبارت «هدف‌گیری نادرست» استفاده خواهد شد.",
+"فرماندهی مرکزی ایالات متحده (سنتکام) تایید کرد که خلبان جنگنده F-16 در ۴ دسامبر به دلیل هدف‌گیری نادرست از سوی یک یگان دیگر آمریکایی مجبور به خروج اضطراری شده است. سخنگوی پنتاگون اعلام کرد که این تغییر نام پس از مشورت با رئیس‌جمهور و برای ارائه دقیق‌ترین ترمینولوژی در شرایط جنگی صورت گرفته است.",
+"این اقدام پنتاگون با انتقاد برخی از کارشناسان نظامی مواجه شده که آن را تغییر اصطلاحات در میانه درگیری‌ها و شانه خالی کردن از مسئولیت خطاهای انسانی می‌دانند. همچنین در این گزارش به حملات و اشتباهات گذشته، از جمله حمله موشکی به مدرسه‌ای در میناب ایران اشاره شده است."
+],
+"fingerprint": "55ef7ddd0b88184a181b53fe7a11fc05879a2cbbd7020bcd8707fe26468c4cbd"
+},
+{
+"id": "e0196a7d5ee8",
+"source": "Breaking Defense",
+"fa_title": "طرح نمایندگان کنگره آمریکا برای تعلیق آموزش خلبانان با جت تی-۷ رد هاک",
+"paras": [
+"قانون‌گذاران مجلس نمایندگان و سنای آمریکا در پیش‌نویس لایحه سیاست‌گذاری دفاعی سال ۲۰۲۷، محدودیت‌های شدیدی را برای جلوگیری از پرواز خلبانان تازه‌کار با جت آموزشی بوئینگ تی-۷ رد هاک پیشنهاد داده‌اند. طبق این بند، پرواز هرگونه کارآموز خلبانی با این هواپیما تا زمان حل کامل نواقص کلیدی متوقف خواهد ماند.",
+"بر اساس شروط صریح کنگره، نیروی هوایی آمریکا پیش از آغاز آموزش‌ها باید نواقص درجه یک در قوانین کنترل پرواز و سامانه‌های ماموریتی را رفع کرده، گستره پروازی جنگنده را آزمایش و ارزیابی کند و سامانه آموزش زمینی آن را به تایید نهایی برساند. این اقدام در پی افشای چالش‌های جدی در زمینه قابلیت پرواز ایمن و ناتوانی جت در پرواز در هوای بارانی انجام می‌شود.",
+"جت آموزشی تی-۷ برای جایگزینی ناوگان فرسوده تی-۳۸ تالون و آماده‌سازی خلبانان برای پلتفرم‌های نسل جدید نظیر جنگنده رادارگریز اف-۴۷ طراحی شده است. با وجود تصویب آغاز تولید این پرنده و برنامه‌ریزی برای خرید ۳۵۱ فروند، این پروژه سال‌ها از برنامه اولیه عقب افتاده و متحمل زیان‌ها و تاخیرهای بودجه‌ای سنگین شده است."
+],
+"fingerprint": "030fea23b4e26401b38d7b0ecf6ddfb02d90e86688ff750b495a43dabfad41e9"
 }
 ],
 "uncertain": [
@@ -4825,9 +4758,9 @@
 }
 ],
 "sent_times": [
-1796866375.533922,
-1796866377.9152405,
-1796866380.2669125
+1796868053.4496114,
+1796868055.8324974,
+1796868058.216479
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
