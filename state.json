@@ -1,18 +1,5 @@
 {
 "seen": {
-"6cd3426f6f39": 1796635842.5972533,
-"5f608c7182b2": 1796635842.5972545,
-"583a428ccf89": 1796635842.5972555,
-"cf55bbd63891": 1796635842.597256,
-"fa82141dd2bb": 1796635842.5972562,
-"60086487f167": 1796635842.5972564,
-"4fcf3ece17af": 1796635842.5972567,
-"893dd5c4a59a": 1796635842.5972576,
-"8027eb97f2bb": 1796635842.5972586,
-"958d5e7da62c": 1796635842.5972588,
-"6a32c0160346": 1796635842.597259,
-"eab0b9577a1f": 1796635842.5972595,
-"8d0b0b15c992": 1796635842.5972598,
 "a9254771b84a": 1796636734.4752963,
 "9190e679cbaf": 1796636734.4752977,
 "9e2dde0af1f1": 1796636734.4752986,
@@ -3588,12 +3575,20 @@
 "b4b4bb1e2a05": 1796894141.822054,
 "6c66e4ec31ee": 1796894141.8220544,
 "e4b33935a4f3": 1796894141.8220549,
-"7478f997a84c": 1796894141.822055
+"7478f997a84c": 1796894141.822055,
+"9a6295455974": 1796895047.1201227,
+"5996620a0d40": 1796895049.9286196,
+"f025702d229c": 1796895049.9286208,
+"d3147422f345": 1796895049.9286215,
+"2a14794e3438": 1796895049.928622,
+"f70cdffdff78": 1796895049.928623,
+"296f94da0536": 1796895049.928624,
+"cc34aedd9014": 1796895049.9286242,
+"202255db8070": 1796895049.9286249
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
 "Iranian embassy in London slams UK accusations of spying",
 "Congress moves to clamp down on Nvidia chip sales to China in wake of CEO’s alleged spy scandal",
 "House-Passed CR Sets Up Potential Plan B For Senate’s Mega-Bill, Uncertainty Ahead On Dueling NDAAs",
@@ -3652,12 +3647,13 @@
 "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
 "Israel, Lebanon to resume talks on Hezbollah disarmament ahead of Eisenkot gov't swearing-in",
 "Palestinian flags, Hamas terrorist effigy placed outside Eisenkot's home ahead of swearing-in",
-"Netanyahu's tenure set to end as Knesset prepares to approve Eisenkot government"
+"Netanyahu's tenure set to end as Knesset prepares to approve Eisenkot government",
+"Live: Macron to give 'strategic address' marking anniversary of French military academy"
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 7,
-"gemini-3.5-flash": 3
+"gemini-3.5-flash-lite": 8,
+"gemini-3.5-flash": 4
 },
 "exhausted": {},
 "models": {
@@ -3680,17 +3676,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "dfb68b5dd26a",
-"source": "Breaking Defense",
-"fa_title": "انتقال ماموریت آموزش نظامی اوکراین از ارتش آمریکا به ناتو",
-"paras": [
-"ارتش آمریکا گروه کمک امنیتی به اوکراین (SAG-U) در آلمان را منحل کرده و مسئولیت آموزش نظامی و هماهنگی ارسال تسلیحات را رسماً به ساختار جدید آموزش و کمک امنیتی ناتو (NSATU) محول ساخت تا بار هدایت این ماموریت بر دوش متحدان قرار گیرد.",
-"یک مقام آمریکایی در حاشیه کنفرانس ویزبادن اطمینان داد که پنتاگون ظرفیت‌های کلیدی نظیر اشتراک اطلاعات، تأمین مهمات و تبادل درس‌های آموخته‌شده از میدان جنگ را تحت نظارت فرماندهی اروپایی ارتش آمریکا (EUCOM) حفظ خواهد کرد.",
-"این تحول در حالی رخ می‌دهد که افسران ارتش آمریکا بر ضرورت بهره‌گیری فوری از تجربیات اوکراین در مقابله با عملیات‌های پهپادی، از جمله پهپادهای شاهد ایرانی، و خطر کاهش احتمالی نیروهای آمریکایی در اروپا در صورت عدم تصویب بودجه تأکید کرده‌اند."
-],
-"fingerprint": "2a2350cc132c5721bf3a9d0a49ac7770dc2e7c569af1702a5eab88d560126f45"
-},
 {
 "id": "8137f35adc0f",
 "source": "Middle East Eye",
@@ -4311,6 +4296,16 @@
 "همچنین موضع دو نماینده دیگر در خصوص حمایت یا مخالفت با این ائتلاف حکومتی جدید هنوز مشخص نشده است. این نشست تصمیم‌گیری نهایی را درباره جایگزینی ائتلاف راست‌گرای نتانیاهو با ائتلاف جدید به رهبری آیزنکوت رقم خواهد زد."
 ],
 "fingerprint": "80a5267bb65dfb44b70e53ea730974ce707e180e26dfbeec41b003c9fbb6c34c"
+},
+{
+"id": "2a14794e3438",
+"source": "France 24",
+"fa_title": "سخنرانی راهبردی مکرون به مناسبت سالگرد تأسیس دانشکده جنگ فرانسه",
+"paras": [
+"امانوئل مکرون، رئیس‌جمهور فرانسه، روز پنجشنبه در سخنرانی خود در دانشکده جنگ پاریس به مناسبت صد و پنجاهمین سالگرد تأسیس این مرکز نظامی، چشم‌انداز بلندمدت دفاعی فرانسه را تشریح می‌کند.",
+"این سخنرانی راهبردی بر چشم‌انداز دفاعی و نظامی فرانسه در عصر هوش مصنوعی و پهپادها تمرکز خواهد داشت."
+],
+"fingerprint": "c8ddd9ae0648b6f3845e3b44f829e4debbd677aa86594d85190d5143fc5a31bf"
 }
 ],
 "uncertain": [
@@ -4688,9 +4683,7 @@
 }
 ],
 "sent_times": [
-1796893289.7514703,
-1796894147.8543434,
-1796894150.3830578
+1796895051.9881127
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
