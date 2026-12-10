@@ -1,17 +1,5 @@
 {
 "seen": {
-"0dfdaa7afebf": 1796684486.2264047,
-"b370d1558116": 1796684486.2264063,
-"9796b7391b3c": 1796684486.2264068,
-"b3d9864494c0": 1796684486.226407,
-"c80d61a9660a": 1796684486.2264078,
-"b016ab4e324a": 1796685333.3992205,
-"b744776cea73": 1796685333.399225,
-"ddb23e301890": 1796685333.3992362,
-"50e52ce090e6": 1796685333.399319,
-"66e3aa7d1fd8": 1796685333.3993742,
-"a4a83cf22bbe": 1796685333.3995974,
-"33a8f33ee584": 1796685333.3996053,
 "42fe3013ec7c": 1796685341.644343,
 "cff50148333d": 1796685341.6443439,
 "ee4a25abef52": 1796685341.6443443,
@@ -3706,7 +3694,17 @@
 "ce864cac2d55": 1796943654.8094466,
 "92f58cae22f2": 1796943654.8094788,
 "688ee857be87": 1796943654.8094792,
-"eadb29e25510": 1796943654.8094797
+"eadb29e25510": 1796943654.8094797,
+"495f7ca02f68": 1796944536.060416,
+"cc346a62840d": 1796944536.0604353,
+"b5e449dc614f": 1796944536.060437,
+"607d35342c8a": 1796944536.060554,
+"84f5d355b4a5": 1796944539.8021088,
+"3ae3e228e3f1": 1796944539.8021095,
+"7483af91da42": 1796944539.8021104,
+"0671e4d9e04e": 1796944539.802111,
+"ada1fbc9e030": 1796944539.8021116,
+"59eab283e636": 1796944539.8021126
 },
 "pending": [
 {
@@ -4166,6 +4164,36 @@
 "added": 1796943654.8094387,
 "rank": 4,
 "priority": "normal"
+},
+{
+"id": "7483af91da42",
+"url": "https://www.axios.com/2026/12/10/eisenkot-trump-call-white-house-visit",
+"title": "Trump invites Eisenkot to White House, he tells Axios",
+"summary": "President Trump, in a brief interview Thursday, said he invited newly minted Israeli Prime Minister Gadi Eisenkot to meet with him at the White House. Why it matters: This is the first Israeli prime minister other than Benjamin Netanyahu that Trump will work with. The two will need to build a rapport quickly given their shared interest in combating Iran, implementing Trump's peace plan for Gaza and expanding the Abraham Accords. What he's saying: \"It was a great call,\" Trump told Axios after they spoke. \"I congratulated him. I think he is a really nice guy. We are gonna see each other very soon.\" No date has been set for a visit. Earlier on Thursday, before Eisenkot was sworn in, Trump said he thinks he will \"do a great job\" and \"be excellent\" as prime minister. Zoom in: Trump and Eisenkot discussed \"the importance of the strategic alliance and deep friendship between Israel and the United States, as well as their commitment to continuing to strengthen cooperation between the two countries,\" according to Eisenkot's office. Eisenkot \"emphasized that Israel views the United States as a key partner in addressing the security and diplomatic challenges in the region.\" And the two \"agreed to maintain regular and close contact and to work together in pursuit of the shared interests of both countries.\" The latest: Secretary of State Marco Rubio spoke Thursday with his Israeli counterpart, Foreign Minister Yair Lapid. It was Lapid's first call in the post.",
+"ts": 1796944140,
+"date_verified": true,
+"img": "https://images.axios.com/Ek19D9gQ0UXoEvDeB427YbxRLLA=/0x0:4054x2280/1366x768/2026/12/10/1796944002037.jpeg",
+"source": "Axios",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796944539.802101,
+"rank": 0,
+"priority": "urgent"
+},
+{
+"id": "59eab283e636",
+"url": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+"title": "Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
+"summary": "Itamar Ben-Gvir, Israel’s hard-line national security minister, did not make gains in the national elections and will sit out the next coalition. A government without him would be more moderate, experts say.",
+"ts": 1796943605,
+"date_verified": true,
+"img": "https://static01.nyt.com/images/2026/12/10/world/10israel-blog-ben-gvir-topart/10israel-blog-ben-gvir-topart-mediumSquareAt3X.jpg",
+"source": "New York Times",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796944539.8021064,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4362,7 +4390,7 @@
 "day": "2026-12-10",
 "gemini-3.5-flash-lite": 45,
 "gemini-3.5-flash": 6,
-"gemini-3.1-flash-lite": 25
+"gemini-3.1-flash-lite": 26
 },
 "exhausted": {
 "gemini-3.6-flash": true,
