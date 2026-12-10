@@ -1,13 +1,5 @@
 {
 "seen": {
-"5f5eda3312db": 1796626847.9070299,
-"f3a9aa450dd2": 1796626847.9070318,
-"9a93373d15cc": 1796626851.3237016,
-"0db68fe610c6": 1796626851.3237028,
-"1c181592245c": 1796626851.3237033,
-"847d50bad28c": 1796626851.3237042,
-"eefbfeb8c23d": 1796626851.3237047,
-"93c2a2d66450": 1796626851.3237057,
 "8b2c48a4da5e": 1796627744.008963,
 "d28ee45266a6": 1796627744.0089638,
 "a69f4090ad34": 1796627744.0089648,
@@ -3591,12 +3583,18 @@
 "19008dfb0da3": 1796886046.456411,
 "285bf1bdfd44": 1796886047.2063684,
 "19d1bd5b75b8": 1796886047.2063704,
-"b20eef5405f0": 1796886047.2063706
+"b20eef5405f0": 1796886047.2063706,
+"bb149c07a109": 1796886933.0200922,
+"9831492bb44d": 1796886933.0200934,
+"9581a56307ce": 1796886933.020094,
+"18640bb696db": 1796886933.0200944,
+"eef09d302977": 1796886933.0200946,
+"0fafcbda472e": 1796886933.0200956,
+"24377573a806": 1796886933.0200958
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Abbas Araghchi says US failed its military goals",
 "Israeli right rallies against Eisenkot’s government as Netanyahu vows political comeback",
 "Palestinian detainee shot dead after attacking Israeli soldier and fleeing military vehicle",
 "Rubio says US committed to Saudi defense after Riyadh attack",
@@ -3655,16 +3653,17 @@
 "Infantry Without Soldiers? Drones, Robots and the Transformation of Land Warfare",
 "Explainer-The challenges awaiting Israel's Eisenkot if he ousts Netanyahu",
 "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
-"Why Israel Needs a Foreign Legion, and How it Can be Built"
+"Why Israel Needs a Foreign Legion, and How it Can be Built",
+"Navi Pillay to receive Nobel at ceremony snubbed by Israel"
 ],
 "usage": {
 "day": "2026-12-09",
 "gemini-3.1-flash-lite": 73,
 "gemini-3.6-flash": 11,
-"gemini-3.5-flash-lite": 19,
+"gemini-3.5-flash-lite": 20,
 "gemini-3.5-flash": 8,
 "gemini-3.8-flash": 16,
-"gemini-3.7-flash": 1
+"gemini-3.7-flash": 2
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3691,17 +3690,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "99290af02a59",
-"source": "Middle East Eye",
-"fa_title": "وزیر امور خارجه ایران: آمریکا در دستیابی به اهداف نظامی خود شکست خورده است",
-"paras": [
-"عباس عراقچی، وزیر امور خارجه ایران، در گفت‌وگویی با شبکه عراقی «الشرقیه» اعلام کرد که ایالات متحده در دستیابی به اهداف نظامی خود در منطقه ناکام مانده است. به گفته وی، ایران در این شرایط به عنوان یک قدرت منطقه‌ای قوی‌تر ظهور کرده است.",
-"عراقچی تأکید کرد که واشنگتن نتوانسته است تهران را به تسلیم وادارد یا دولت ایران را سرنگون کند. او همچنین افزود که آمریکا در حفاظت از پایگاه‌های نظامی خود نیز ناتوان بوده است، چه برسد به اینکه بخواهد از پایگاه‌های متحدانش محافظت کند.",
-"این اظهارات وزیر امور خارجه ایران در حالی مطرح می‌شود که تنش‌های منطقه‌ای و تقابل راهبردی میان تهران و واشنگتن همچنان ادامه دارد و مقامات ایرانی بر شکست سیاست‌های فشار حداکثری آمریکا تأکید دارند."
-],
-"fingerprint": "402c5ed772692b6ccbbba92a3bce9943331bc5fe5d991e33ceeb2c27aa52a253"
-},
 {
 "id": "f8ad19763cc1",
 "source": "ynet",
@@ -4323,6 +4311,16 @@
 "ایده بهره‌گیری از نیروهای لژیون خارجی با هدف ایجاد ظرفیت عملیات برون‌مرزی بدون ایجاد بار اضافی بر منابع جمعیتی داخلی مورد بررسی قرار گرفته است؛ چرا که اتکای صرف به حملات هوایی و دریایی یا نیروهای نیابتی غیرمنسجم در خاورمیانه نتوانسته نیازهای عملیاتی اسرائیل را برطرف کند."
 ],
 "fingerprint": "520b45930fc0e8c32f9fc77c9e1ed50b4618b3f940661ea2d61985fea2178f5c"
+},
+{
+"id": "24377573a806",
+"source": "France 24",
+"fa_title": "اهدای جایزه نوبل به ناوی پیلای در مراسمی تحریم‌شده از سوی اسرائیل",
+"paras": [
+"ناوی پیلای، قاضی اهل آفریقای جنوبی، جایزه صلح نوبل خود را روز پنجشنبه در اسلو دریافت می‌کند. این جایزه به پاس سال‌ها فعالیت او در حوزه حقوق بین‌الملل اهدا می‌شود.",
+"مراسم اهدای این جایزه در شرایطی برگزار خواهد شد که نمایندگان اسرائیل در آن غایب بوده و این رویداد را تحریم کرده‌اند."
+],
+"fingerprint": "8afaa8a30b5eea7ffe3acee52bdd85238eba4c129975aa1cff939a69c2dbeb7d"
 }
 ],
 "uncertain": [
@@ -4699,7 +4697,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1796886939.4865391
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
