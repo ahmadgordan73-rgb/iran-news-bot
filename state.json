@@ -1,8 +1,5 @@
 {
 "seen": {
-"39288658d00c": 1796611534.7196808,
-"d1a94839a639": 1796611536.1687393,
-"7b6208e1d2b6": 1796611536.1687407,
 "6dc82598718c": 1796612451.3155062,
 "6683f5727400": 1796612454.9714231,
 "716b9b880d4a": 1796612454.9714246,
@@ -3573,28 +3570,13 @@
 "768dcb2db1be": 1796868939.0268226,
 "aa4bccfaa8fc": 1796869891.1593373,
 "7433c1e91bfc": 1796869891.1593385,
-"3f33f1f1a598": 1796869891.1593397
+"3f33f1f1a598": 1796869891.1593397,
+"7943b0135dbd": 1796870785.4910896,
+"d05cb4fe2bba": 1796870785.4910908
 },
-"pending": [
-{
-"id": "aa4bccfaa8fc",
-"url": "https://www.al-monitor.com/originals/2026/12/navi-pillay-receive-nobel-ceremony-snubbed-israel",
-"title": "Navi Pillay to receive Nobel at ceremony snubbed by Israel",
-"summary": "South African judge Navi Pillay will receive her Nobel Peace Prize on Thursday honouring a life devoted to international law, at a ceremony in Oslo marked by the absence of Israel. Pillay, 85, who has served on international courts and as the United Nations High Commissioner for Human Rights, chaired the UN Independent International Commission of Inquiry (COI), which accused Israel last year of committing genocide in the Gaza Strip. That has earned her sharp criticism from Israel and US President Donald Trump.",
-"ts": 1796869825,
-"date_verified": true,
-"img": "",
-"source": "Al-Monitor",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796869891.1593332,
-"rank": 0,
-"priority": "normal"
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"Rubio rips Zelensky’s ‘ungrateful’ remarks, says Ukraine wouldn’t exist without US support",
 "Houthis strike landmark tower in Saudi capital injuring 13",
 "Taiwan’s Air Force Commissions First Batch of MQ-9 Drones",
 "What awaits Palestinians under an Eisenkot government?",
@@ -3653,15 +3635,16 @@
 "Trump admin strips American bar Association’s role accrediting law schools in escalating feud",
 "Putin stages marathon year-end news conference as war drags on",
 "CNFK, ROK Fleet, and Busan Leaders Strengthen Maritime Readiness and Defense Cooperation",
-"DSCU Advising Guides Sri Lanka’s First Tabletop Disaster Response Exercise"
+"DSCU Advising Guides Sri Lanka’s First Tabletop Disaster Response Exercise",
+"Navi Pillay to receive Nobel at ceremony snubbed by Israel"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 56,
+"gemini-3.1-flash-lite": 57,
 "gemini-3.6-flash": 11,
 "gemini-3.5-flash-lite": 17,
 "gemini-3.5-flash": 8,
-"gemini-3.8-flash": 4
+"gemini-3.8-flash": 5
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3687,17 +3670,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "033477ca0fb7",
-"source": "New York Post",
-"fa_title": "انتقاد شدید مارکو روبیو از اظهارات زلنسکی درباره ترامپ و کمک‌های آمریکا",
-"paras": [
-"مارکو روبیو، وزیر امور خارجه آمریکا، اظهارات ولودیمیر زلنسکی رئیس‌جمهور اوکراین مبنی بر عدم تمایل دولت ترامپ به پیروزی کی‌یف را «قدرنشناسانه» خواند و تأکید کرد که اوکراین بدون حمایت‌های واشنگتن به عنوان یک کشور مستقل وجود نداشت.",
-"روبیو در یک کنفرانس مطبوعاتی اعلام کرد که ایالات متحده بیش از هر کشور دیگری به اوکراین کمک کرده و در حال حاضر نیز کمک‌های حیاتی و غیرعلنی خود را به این کشور ادامه می‌دهد.",
-"این موضع‌گیری تند پس از آن صورت گرفت که زلنسکی در مصاحبه با نشریه پلیتیکو اعلام کرده بود واشنگتن خواهان شکست روسیه نیست و ترامپ را دوست خود نمی‌داند."
-],
-"fingerprint": "f49298d4ef7f6ffdde6ce8e42705837dea119620ffa04a200ff79bb0eed5cad2"
-},
 {
 "id": "9475a15e71d7",
 "source": "Al-Monitor",
@@ -4317,6 +4289,17 @@
 "دانشگاه همکاری امنیت دفاعی آمریکا یک برنامه دو ساله مشاوره مدیریت دفاع راهبردی را در سریلانکا به پایان رساند. این پروژه با برگزاری نخستین مانور شبیه‌سازی امدادرسانی و پاسخ به بلایای طبیعی با عنوان «سپر مانسون» در این کشور پایان یافت."
 ],
 "fingerprint": "e274218d85c8e610648e6cd095f3960ad2cebf0b9643190958851ce6e0726727"
+},
+{
+"id": "aa4bccfaa8fc",
+"source": "Al-Monitor",
+"fa_title": "تحریم مراسم نوبل صلح توسط اسرائیل در پی اهدای جایزه به ناوی پیلای",
+"paras": [
+"ناوی پیلای، قاضی اهل آفریقای جنوبی و کمیسر عالی پیشین حقوق بشر سازمان ملل، جایزه صلح نوبل خود را در اسلو دریافت می‌کند. این مراسم در حالی برگزار می‌شود که سفارت اسرائیل اعلام کرده دعوت حضور را رد کرده است و در این مراسم غایب خواهد بود. پیلای پیشتر ریاست کمیسیون تحقیق سازمان ملل را بر عهده داشت که سال گذشته اسرائیل را به ارتکاب نسل‌کشی در نوار غزه متهم کرد.",
+"اهدای این جایزه خشم شدید مقامات تل‌آویو و دونالد ترامپ را برانگیخته است. وزارت خارجه اسرائیل با انتقادی تند به این موضوع واکنش نشان داد و یکی از وزارتخانه‌های این رژیم خواستار ممنوع‌الورود شدن پیلای شد. ترامپ نیز با انتقاد از کمیته نوبل، پیلای را فردی با انگیزه نفرت از اسرائیل خواند. در عین حال، پیلای با اشاره به احکام بازداشت بنیامین نتانیاهو و یوآو گالانت توسط دیوان کیفری بین‌المللی تاکید کرد که تحقق عدالت روندی کند دارد اما قطعی است.",
+"این رویداد با تنش‌های سیاسی داخلی در نروژ و برکناری رئیس کمیته نوبل هم‌زمان شده است. حزب حاکم کارگر نروژ برخلاف سنت‌های پیشین، دوره ریاست یورگن واتنه فریدنس را تمدید نکرد که این موضوع به انتقاد ترامپ مبنی بر سیاسی بودن کامل این کمیته انجامید. این تحولات در شرایطی رخ می‌دهد که واشنگتن پس از معرفی پیلای، تحریم‌هایی را علیه دیوان کیفری بین‌المللی با هدف فلج کردن فعالیت‌های این نهاد وضع کرده بود."
+],
+"fingerprint": "33f7c2f669fb9daa6e59ac8bfcdca250026fe705a5963ed0cb1c849fe873a080"
 }
 ],
 "uncertain": [
@@ -4694,9 +4677,7 @@
 }
 ],
 "sent_times": [
-1796869891.646143,
-1796869894.0471368,
-1796869896.4544647
+1796870910.2906883
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
