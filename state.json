@@ -1,16 +1,5 @@
 {
 "seen": {
-"18d0af0e7624": 1796669152.057166,
-"124495c98f0a": 1796669152.0571692,
-"aef424c7ec24": 1796669152.0571706,
-"d50712385d8a": 1796669152.0571718,
-"4bed87450f4d": 1796669152.0571725,
-"a328003cef2c": 1796669152.057173,
-"f4cce498edc6": 1796669152.0571733,
-"253154ca7841": 1796669152.057174,
-"19c006ade4bc": 1796669152.0571744,
-"2d6104e9b475": 1796669152.057175,
-"5cb407c095e8": 1796669152.0571759,
 "f59e5b6be7e2": 1796670057.8690805,
 "af31e4e4b279": 1796670057.8692465,
 "06f98b3c22c4": 1796670057.8692486,
@@ -3626,7 +3615,24 @@
 "335a6f7fa1a9": 1796927445.3724263,
 "2f395df33c6d": 1796927445.3724265,
 "b2665d624f87": 1796927445.3724267,
-"84eb68104288": 1796927445.3724272
+"84eb68104288": 1796927445.3724272,
+"2c861dfd0968": 1796928332.6012354,
+"2ac556c60e0e": 1796928332.6013763,
+"eb67f6bc195e": 1796928332.601387,
+"1fa203204d98": 1796928332.6014125,
+"04e0a33313fc": 1796928332.6014776,
+"3b1983aeeeed": 1796928355.4407723,
+"f0e4e939efe3": 1796928355.440773,
+"166fcc957d2f": 1796928355.4407735,
+"56710c7728e7": 1796928355.4407744,
+"51e186f7e4ee": 1796928355.4407752,
+"3fe3aa4e9dbd": 1796928355.4407754,
+"98b91a400367": 1796928355.440776,
+"b0fb1b2e8434": 1796928355.4407766,
+"32e860d9b0ba": 1796928355.4407775,
+"74341ef4c6e6": 1796928355.440778,
+"4790361e8f4f": 1796928355.4407785,
+"1150b1020316": 1796928355.4407792
 },
 "pending": [
 {
@@ -4396,6 +4402,36 @@
 "added": 1796911266.8918397,
 "rank": 11,
 "priority": "normal"
+},
+{
+"id": "1150b1020316",
+"url": "https://www.arabnews.com/middle-east/israel-fires-interceptor-at-unidentified-target-near-syria-shells-beit-jinn-outskirts-3015979",
+"title": "Israel fires interceptor at 'unidentified target' near Syria, shells Beit Jinn outskirts",
+"summary": "LONDON: Israel fired an interceptor missile at a “suspicious aerial target” over southern Syria on Thursday evening, Israeli media reported. The nature of the target has not been confirmed. Israeli security assessments, according to local media reports, suggest the interceptor, launched in the southern Golan area, was aimed at a drone fired from Iran. That claim has not been independently confirmed, and no independent account of the launch has emerged. Separately, a Syria TV correspondent report",
+"ts": 1796913564.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796928355.4407666,
+"rank": 0,
+"priority": "urgent"
+},
+{
+"id": "166fcc957d2f",
+"url": "https://www.arabnews.com/world/france-regrets-russia-continues-to-evade-engaging-in-ukraine-talks-macron-3016015",
+"title": "France regrets Russia ‘continues to evade’ engaging in Ukraine talks: Macron",
+"summary": "French President Emmanuel Macron expressed disappointment over Russia’s reluctance to engage in Ukraine talks, as Kyiv’s allies plan to convene next week. Russian President Putin did not commit to any timeline for the war’s end.",
+"ts": 1796927921.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796928355.440771,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4536,7 +4572,7 @@
 "day": "2026-12-10",
 "gemini-3.5-flash-lite": 45,
 "gemini-3.5-flash": 6,
-"gemini-3.1-flash-lite": 1
+"gemini-3.1-flash-lite": 2
 },
 "exhausted": {
 "gemini-3.6-flash": true,
