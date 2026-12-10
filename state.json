@@ -1,16 +1,5 @@
 {
 "seen": {
-"52698bb590b6": 1796640338.44944,
-"744704b2fa8c": 1796640338.449441,
-"24826cb1bb54": 1796640338.4494421,
-"249161974ead": 1796640338.4494424,
-"1335d6909c72": 1796640338.4494429,
-"663c4ce2eb10": 1796640338.4494433,
-"fbfd5485cf32": 1796640338.4494438,
-"a94ed2319b75": 1796640338.4494443,
-"09d32c839223": 1796640338.4494455,
-"c4f974cccaa5": 1796640338.4494455,
-"11eec98bea39": 1796640338.4494457,
 "80bdc67550f7": 1796641253.3589802,
 "412bbb77b266": 1796641253.3589814,
 "061ac3e6e842": 1796641253.3589861,
@@ -3608,9 +3597,36 @@
 "9e825923c9da": 1796898647.7727244,
 "25f8d2b58466": 1796898647.7727246,
 "210c59def5bf": 1796898647.7727258,
-"d0b1486ef0b9": 1796898647.7727263
+"d0b1486ef0b9": 1796898647.7727263,
+"98227ed38051": 1796899536.2115781,
+"fe0bbaa4bb2d": 1796899536.2116132,
+"3475c161bec6": 1796899536.2117348,
+"30eed5f11e9b": 1796899536.211751,
+"7be216ab5fdc": 1796899541.3640409,
+"4b103b12f2b0": 1796899541.3640428,
+"d22e75f9f756": 1796899541.3640432,
+"43e2e3ba4a66": 1796899541.3640444,
+"5ca6b24d667c": 1796899541.364045,
+"810c42795ef1": 1796899541.3640459,
+"4110c4e9a374": 1796899541.364046
 },
-"pending": [],
+"pending": [
+{
+"id": "5ca6b24d667c",
+"url": "https://www.ynetnews.com/article/b1xifgogme",
+"title": "Bennett will vote against Eisenkot government, says it betrayed IDF soldiers: 'Could have been different'",
+"summary": "The former prime minister says coalition agreements grant sweeping draft exemptions to ultra-Orthodox men and increase funding for Haredi institutions; he pledges to remain in the Knesset and support policies he believes benefit Israel",
+"ts": 1796898515,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796899541.3640375,
+"rank": 0,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "709d47985b2d",
@@ -3770,7 +3786,7 @@
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 13,
+"gemini-3.5-flash-lite": 14,
 "gemini-3.5-flash": 5
 },
 "exhausted": {},
