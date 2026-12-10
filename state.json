@@ -1,22 +1,5 @@
 {
 "seen": {
-"c6b30033065f": 1796655656.6255903,
-"85b32fdc113c": 1796655656.6256258,
-"2c467ea1e8db": 1796655656.625626,
-"a9c7781b2fc8": 1796655656.6256263,
-"c50398c4f0fc": 1796655656.6256266,
-"050243599d4f": 1796655656.6256268,
-"ee85d0d54552": 1796655656.625627,
-"85aecdacb313": 1796655656.6256273,
-"caba625bcb2f": 1796655656.6256273,
-"e2114dab4595": 1796655656.6256278,
-"7175d74d0c68": 1796655656.625628,
-"69a19c7bd6c6": 1796655656.6256282,
-"6c82c7cc50ad": 1796655656.6256282,
-"8886144c19b1": 1796655656.6256285,
-"cc7eeb6c4f84": 1796655656.6256287,
-"f26466d2d94d": 1796655656.625629,
-"0a11f9982444": 1796655656.6256292,
 "42ac5ef6c1b2": 1796656541.0428107,
 "30c37a821eab": 1796656541.042842,
 "1eca4f0dade8": 1796656541.0429425,
@@ -3599,9 +3582,39 @@
 "359c4406232a": 1796913936.628459,
 "4d99beb63f3c": 1796913936.6284597,
 "fb27e2b3ebd9": 1796913936.62846,
-"bf0a6a7d37fb": 1796913936.628461
+"bf0a6a7d37fb": 1796913936.628461,
+"bdd0e4592905": 1796914853.7088943,
+"bc9c417d36dc": 1796914853.709126,
+"d533a5e8a81e": 1796914855.484533,
+"01afdf510a34": 1796914855.4845347,
+"9efbf419d88a": 1796914855.4845352,
+"50c962daf173": 1796914855.4845362,
+"976eb0248cd7": 1796914855.4845366,
+"de697fe546a7": 1796914855.4845371,
+"21bcc75dd140": 1796914855.4845374,
+"76e7c328d7e4": 1796914855.4845376,
+"815acbc920e7": 1796914855.484538,
+"034ef447a970": 1796914855.4845386,
+"e9b6c7e56034": 1796914855.484539,
+"cd6b3e06eb14": 1796914855.4845397
 },
 "pending": [
+{
+"id": "21bcc75dd140",
+"url": "https://www.timesofisrael.com/eisenkot-readies-government-for-swearing-in-even-as-some-mks-waver-under-pressure/",
+"title": "Eisenkot readies government for swearing-in, even as some MKs waver under pressure",
+"summary": "As PM's aides said to turn up the heat, several Eisenkot bloc lawmakers said contemplating abstaining, though not enough to threaten outcome of vote; Bennett says he'll vote no",
+"ts": 1796913835.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796914855.4845273,
+"rank": 0,
+"priority": "normal",
+"limited_access": true
+},
 {
 "id": "d771c913a7c6",
 "url": "https://www.arabnews.com/middle-east/israeli-forces-pull-back-from-syrian-daraa-position-after-overnight-shelling-and-gunfire-3015979",
@@ -3691,6 +3704,22 @@
 "rank": 0,
 "priority": "normal",
 "limited_access": true
+},
+{
+"id": "815acbc920e7",
+"url": "https://www.ynetnews.com/article/ryim8vdeqe",
+"title": "Outgoing Israeli ministers refuse handover ceremonies, call Eisenkot government illegitimate",
+"summary": "Outgoing ministers Bezalel Smotrich and Orit Strock refuse to hold handover ceremonies, calling the incoming Eisenkot government illegitimate; Israel Katz blames successor Avigdor Liberman for rejecting both a ceremony and a transition briefing",
+"ts": 1796913483,
+"date_verified": true,
+"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/10/Sy6Wp700gmx/Sy6Wp700gmx_0_0_850_479_0_large.jpg",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796914855.4845314,
+"rank": 1,
+"priority": "normal",
+"limited_access": false
 },
 {
 "id": "b2572cbf3266",
@@ -4485,13 +4514,14 @@
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 29,
+"gemini-3.5-flash-lite": 30,
 "gemini-3.5-flash": 6
 },
 "exhausted": {
 "gemini-3.6-flash": true,
 "gemini-3.8-flash": true,
-"gemini-3.7-flash": true
+"gemini-3.7-flash": true,
+"gemini-3.5-flash": true
 },
 "models": {
 "day": "2026-12-10",
