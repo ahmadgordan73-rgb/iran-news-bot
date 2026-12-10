@@ -1,15 +1,5 @@
 {
 "seen": {
-"16fa8f5d0fbf": 1796632244.3549035,
-"ee5ab848c142": 1796632244.3549047,
-"873691a45fac": 1796632244.3549056,
-"312dfc1638c8": 1796632244.3549066,
-"701828885efa": 1796632244.354907,
-"229d94c13643": 1796632244.3549073,
-"080f821becd4": 1796632244.3549085,
-"70030cb93089": 1796632244.3549092,
-"a6b1a9752e21": 1796632244.3549101,
-"3de6c71b62d0": 1796632244.3549106,
 "802f51de3149": 1796633135.852334,
 "0c1430bccf56": 1796633135.8523364,
 "d4fa93bb5f8f": 1796633135.852337,
@@ -3584,40 +3574,19 @@
 "02c71e5ee2ef": 1796890536.9666953,
 "b2a533ff31d2": 1796890536.966696,
 "b08c0891faf8": 1796890536.9666967,
-"912327beb281": 1796890536.9666972
+"912327beb281": 1796890536.9666972,
+"c05faf4969e8": 1796891440.8884442,
+"f0e6fe50e92c": 1796891440.8884454,
+"05c70947bc2c": 1796891440.8884459,
+"7fae3a132106": 1796891440.8884459,
+"d24b3bc6b8e6": 1796891440.888446,
+"c1adb6cda533": 1796891440.888447,
+"a9c893064a9b": 1796891440.8884475,
+"127b14330992": 1796891440.8884478,
+"623828bbd245": 1796891440.888448,
+"1012b3ec23c7": 1796891440.8884485
 },
-"pending": [
-{
-"id": "99fa5611e48a",
-"url": "https://defence-blog.com/leaked-docs-nvidia-ai-chips-offered-to-russian-nuclear-lab/",
-"title": "Leaked docs: Nvidia AI chips offered to Russian nuclear lab",
-"summary": "Russian suppliers offered Nvidia Jetson Orin NX computers, palm-sized American AI modules built for robots and drones, to the sanctioned research center where the Soviet Union developed its first atomic bomb, according to documents published by the volunteer intelligence group InformNapalm. The group released three price quotations on Dec. 7 addressed to the Russian Federal […]",
-"ts": 1796890251,
-"date_verified": true,
-"img": "",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1796890536.9666848,
-"rank": 0,
-"priority": "normal"
-},
-{
-"id": "912327beb281",
-"url": "https://www.newarab.com/news/trump-claims-us-winning-iran-war-fierce-fighting-yemen",
-"title": "Trump claims US 'winning' Iran war, fierce fighting in Yemen",
-"summary": "Welcome, Here are the updates: US President Donald Trump claims in that the United States is in the \"process of winning the war with Iran\" and cannot \"bring home the troops, and quit\". Meanwhile, the Iranian navy reports that another oil tanker hit a mine on the \"unauthorised route\" in the Strait of Hormuz Heavy airstrikes by the Saudi-led coalition fell on Sanaa and elsewhere in Yemen as fierce battles rage between the internationally-recognised government and the Iran-backed Houthi movement As the Lebanese government doubles down on sending the seized Hezbollah explosives case to the Judicial Council, Hezbollah supporters continue to protest and cut of roads in the Lebanese capital and elsewhere in the country A cold snap and rain is creating havoc in Gaza, which is suffering immensely due to Israeli restrictions and continual Israel bombardment ​​​​ And so we continue our live coverage of the day...",
-"ts": 1796889051.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796890536.9666893,
-"rank": 1,
-"priority": "urgent"
-}
-],
+"pending": [],
 "ready": [
 {
 "id": "49cc5ba855a8",
@@ -3654,9 +3623,6 @@
 }
 ],
 "posted_titles": [
-"House, Senate Back $60B Navy Shipbuilding Budget in 2027 NDAA, CR Funds New Sub Work",
-"Next government vows to combat West Bank Jewish terror, implement Trump's Gaza plan",
-"Russia escalates global tensions by deepening ties with American adversaries, Zelenskyy says",
 "IDF raises alert level along Syrian border, reinforces troops over security concerns",
 "House passes stopgap to avert shutdown as Senate stalls over Iran war limits",
 "Eisenkot seeks to defend Haredi draft deal in tense meeting with IDF service activists",
@@ -3713,12 +3679,15 @@
 "Rubio signals opportunity for closer Israel-Syria ties as US eyes renewed diplomacy - analysis",
 "U.S. Army secures a decade of Abrams production in $5.35 billion deal",
 "ASELSAN Scales Up Serial Production of KILIÇ Autonomous Underwater Vehicles",
-"Israel’s new government: Five key ministers and their records on Palestine"
+"Israel’s new government: Five key ministers and their records on Palestine",
+"Trump claims US 'winning' Iran war, fierce fighting in Yemen",
+"Leaked docs: Nvidia AI chips offered to Russian nuclear lab",
+"YPJ Kurdish women's forces begin integration into Syrian army"
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 2,
-"gemini-3.5-flash": 1
+"gemini-3.5-flash-lite": 3,
+"gemini-3.5-flash": 2
 },
 "exhausted": {},
 "models": {
@@ -3741,37 +3710,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "766dc5cb5051",
-"source": "USNI News",
-"fa_title": "توافق کنگره آمریکا بر سر بودجه ۶۰ میلیارد دلاری ساخت شناورهای نظامی",
-"paras": [
-"مجلس نمایندگان و سنای آمریکا بر سر لایحه بودجه حدود ۶۰ میلیارد دلاری ساخت کشتی‌های جنگی نیروی دریایی در قانون اختیارات دفاعی سال ۲۰۲۷ به توافق رسیدند. این لایحه منابع مالی لازم برای ساخت ۱۲ شناور شامل دو زیردریایی تهاجمی کلاس ویرجینیا، یک زیردریایی حامل موشک‌های بالستیک کلاس کلمبیا و دو ناوشکن هدایت‌پذیر کلاس آرلی برک را تأمین می‌کند.",
-"این مصوبه همچنین شامل تأمین مالی کامل ناوهای هواپیمابر کلاس فورد و اختصاص پیش‌پرداخت خرید برای برنامه نبردناوهای کلاس ترامپ است، اما اعتبارات مربوط به شناورهای فرود متوسط و سامانه‌های بدون سرنشین را به سال آینده موکول کرده است."
-],
-"fingerprint": "db10afea94ce990620fa938486d715a34fedd0daaba9cb1d6e444d95e6e37331"
-},
-{
-"id": "86fb0c0a5000",
-"source": "Haaretz",
-"fa_title": "تعهد ائتلاف آیزنکوت برای مقابله با تروریسم یهودی در کرانه باختری",
-"paras": [
-"احزاب حاضر در ائتلاف نوظهور گادی آیزنکوت در توافقنامه خود متعهد شدند که با تروریسم یهودی در کرانه باختری مقابله کرده و از ساکنان فلسطینی محافظت کنند.",
-"این سند ائتلافی علاوه بر حفظ آزادی عمل ارتش اسرائیل در کرانه باختری، نشانه‌هایی از احتمال پایان دادن به توقیف دارایی‌های تشکیلات خودگردان فلسطین ارائه می‌دهد."
-],
-"fingerprint": "ec176986a922a6b6e629012fa6ce4cee817feac18a0ae843c1217ffd66b2f17f"
-},
-{
-"id": "32dc73616f53",
-"source": "Defense News",
-"fa_title": "هشدار زلنسکی درباره تعمیق همکاری‌های نظامی روسیه با ایران و کره شمالی",
-"paras": [
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، با متهم کردن مسکو به تشدید تنش‌های جهانی اعلام کرد روسیه در حال افزایش همکاری با رقبای ایالات متحده است. او به طرح مسکو برای اعزام ۵۰ هزار نیروی تازه از کره شمالی و تعمیق شراکت دفاعی با ایران اشاره کرد و گفت روس‌ها مقادیر زیادی سلاح و فناوری در اختیار تهران قرار داده‌اند.",
-"زلنسکی با انتقاد از کم‌عملی متحدان غربی تصریح کرد که دیگر هیچ خط قرمزی باقی نمانده و پهپادهای شناسایی یا انتحاری روسیه وارد حریم هوایی کشورهای اروپایی نظیر رومانی، مولداوی، آلمان، نروژ، لهستان و بلژیک شده‌اند.",
-"همزمان کارشناسان نظامی در کمیته روابط خارجی مجلس نمایندگان آمریکا هشدار دادند که ائتلاف ایران، کره شمالی و چین در حال تقویت ماشین جنگی روسیه و کسب تجربه در میدان اوکراین است؛ امری که آزمونی بزرگ برای بازدارندگی غرب پیش از تنش احتمالی در تنگه تایوان محسوب می‌شود."
-],
-"fingerprint": "6ad7d08d2ca73c0d1d28e65d94adf04bc4bbdadc4d444eeccbaf715c8e39f5bc"
-},
 {
 "id": "a27a3791b0c8",
 "source": "ynet",
@@ -4371,6 +4309,37 @@
 "ترکیب کابینه پیشنهادی نشان‌دهنده ائتلافی از نیروهای سیاسی ناهمگون است که هدف مشترک آن‌ها کنار زدن بنیامین نتانیاهو پس از ۱۸ سال قدرت بوده است، اما بیشتر اعضای کلیدی آن دارای دیدگاه‌ها و سوابق سخت‌گیرانه‌ای در قبال فلسطینیان هستند."
 ],
 "fingerprint": "e9858ca4167fedf3dc6635f156f1facb3d49bf4353a17c0b09576e29e29f2659"
+},
+{
+"id": "912327beb281",
+"source": "The New Arab",
+"fa_title": "ادعای ترامپ درباره پیروزی در جنگ ایران و انفجار مین در تنگه هرمز",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا ادعا کرد که ایالات متحده در مسیر پیروزی در جنگ با ایران قرار دارد و نمی‌تواند نیروهای خود را بازگردانده و خروج کند. هم‌زمان، نیروی دریایی ایران از برخورد یک نفتکش دیگر با مین در مسیر غیرمجاز در تنگه هرمز خبر داده است.",
+"در همین حال، حملات هوایی شدید ائتلاف به رهبری عربستان سعودی به صنعا و دیگر مناطق یمن ادامه دارد و درگیری‌های سنگینی میان نیروهای دولت مورد تایید بین‌المللی و انصارالله یمن در جریان است."
+],
+"fingerprint": "72afbc26437ec8eca7e17dceb058308787a161a45aed4cc250f653d14b0dc573"
+},
+{
+"id": "99fa5611e48a",
+"source": "Defence Blog",
+"fa_title": "افشای پیشنهاد تراشه‌های هوش مصنوعی انویدیا به مرکز تسلیحات هسته‌ای روسیه",
+"paras": [
+"اسناد افشاشده توسط گروه اطلاعاتی «اینفورم‌نپالم» نشان می‌دهد تامین‌کنندگان روسی، ماژول‌های هوش مصنوعی «انویدیا جتسن اورین ان‌ایکس» را به مرکز تحقیقات هسته‌ای «RFNC-VNIIEF» در ساروف پیشنهاد داده‌اند؛ مرکزی تحت تحریم که در دوران شوروی اولین بمب اتمی این کشور را ساخت.",
+"این اسناد شامل سه پیشنهاد قیمت در سال‌های ۲۰۲۵ و ۲۰۲۶ است که علاوه بر سخت‌افزارهای آمریکایی انویدیا، قطعات متعدد مربوط به سیستم‌های پهپادی را نیز ارائه کرده‌اند. این پیشنهادها نشان‌دهنده تلاش مداوم مجتمع تسلیحات هسته‌ای روسیه برای دستیابی به فناوری‌های غربی با وجود تحریم‌ها است.",
+"بر اساس این گزارش، پردازنده‌های خانواده انویدیا جتسن پیش از این در پهپادهای انتحاری V2U، موشک‌های کروز جدید S-71M و پهپادهای شرکت آلباتروس روسیه کشف شده‌اند. این در حالی است که شرکت انویدیا اعلام کرده فروش مستقیم و عملیات خود را در روسیه از سال ۲۰۲۳ متوقف کرده است."
+],
+"fingerprint": "29736b99f4eed509ae84fa3702ce0ed8ed19fc42a3d638cfdaae02c766afa28d"
+},
+{
+"id": "1012b3ec23c7",
+"source": "The New Arab",
+"fa_title": "آغاز مراحل اولیه ادغام نیروهای زن کرد ی‌پ‌ژ در ارتش سوریه",
+"paras": [
+"فرماندهی یگان‌های مدافع زنان (YPJ) اعلام کرد مراحل مقدماتی و مصاحبه با نیروهای خود را در استان حسکه جهت راستی‌آزمایی مدارک و تکمیل مراحل اداری برای ادغام در ارتش سوریه آغاز کرده است. وزارت دفاع سوریه تاکید کرده که این مصاحبه‌ها صرفاً بررسی اداری است و چارچوب نهایی ادغام هنوز تعیین نشده است.",
+"در همین حال، «جنبش جوانان انقلابی» اعلام کرد ساختار مستقل خود را در شمال شرقی سوریه حفظ خواهد کرد. این تحولات پس از توافق ۲۹ ژانویه ۲۰۲۶ میان دمشق و نیروهای دمکراتیک سوریه (SDF) جهت ادغام نهادهای نظامی، امنیتی و غیرنظامی در ساختارهای دولتی صورت می‌گیرد."
+],
+"fingerprint": "9a34e065737349aa147c869a4e13c3270d2542e0e1f2c4af72112ee2b147961e"
 }
 ],
 "uncertain": [
@@ -4748,9 +4717,9 @@
 }
 ],
 "sent_times": [
-1796889669.83214,
-1796890537.523534,
-1796890540.0509171
+1796891468.8313541,
+1796891471.280566,
+1796891473.7112913
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
