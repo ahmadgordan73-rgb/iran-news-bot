@@ -1,17 +1,5 @@
 {
 "seen": {
-"e31ac592497f": 1796603441.0582924,
-"23f31512cc30": 1796603441.058355,
-"7a55848344a5": 1796603441.0585957,
-"cbc46e56df1c": 1796603447.9876037,
-"fcbec68bc19e": 1796603447.9876053,
-"f1d245144df4": 1796603447.9876056,
-"a08a9e45c134": 1796603447.9876063,
-"5aa7bd49cec8": 1796603447.9876068,
-"01c581274e2e": 1796603447.987607,
-"525843284dcb": 1796603447.9876072,
-"360fc7a8af2e": 1796603447.9876072,
-"a0e7fa21cfcc": 1796603447.987608,
 "345820ca18f7": 1796604335.6722198,
 "6e4f128cd875": 1796604335.6722565,
 "1687939fe61a": 1796604338.51961,
@@ -3570,7 +3558,16 @@
 "91288b3257a0": 1796861739.2101572,
 "a38ee18c3226": 1796861739.2101579,
 "dca1f953bf2d": 1796861739.2101583,
-"573fe0aece84": 1796861739.210159
+"573fe0aece84": 1796861739.210159,
+"3fb44c53d556": 1796862646.5891936,
+"69283e9a16d9": 1796862651.3989499,
+"fbd0607a8825": 1796862651.398951,
+"31a7d73fffd5": 1796862651.3989518,
+"be477be25856": 1796862651.3989527,
+"ad66bc384df4": 1796862651.398953,
+"a1b7513a0df9": 1796862651.3989537,
+"ec47763fd5fe": 1796862651.3989542,
+"a65049fa218b": 1796862651.3989544
 },
 "pending": [
 {
@@ -3662,55 +3659,78 @@
 "added": 1796850055.772353,
 "rank": 9,
 "priority": "normal"
+},
+{
+"id": "ad66bc384df4",
+"url": "https://www.timesofisrael.com/eisenkot-coalition-deal-vows-to-thwart-nuclear-iran-repair-international-ties/",
+"title": "Eisenkot coalition deal vows to thwart nuclear Iran, repair international ties",
+"summary": "Policy moves away from toppling regime but commits to eliminating threats from Tehran and its proxies; pledges to implement Trump's Gaza plan, crack down on settler violence",
+"ts": 1796861614.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796862651.398938,
+"rank": 0,
+"priority": "normal",
+"update_of": "58710b8a01af",
+"previous_post": {
+"id": "58710b8a01af",
+"fa_title": "برنامه‌ها و تعهدات دولت احتمالی گادی آیزنکوت در قبال ایران و فلسطین",
+"paras": [
+"توافقات ائتلافی دولت احتمالی اسرائیل به رهبری گادی آیزنکوت نشان می‌دهد این کابینه متعهد به اجرای طرح ترامپ برای غزه، گسترش شهرک‌سازی‌ها در کرانه باختری و نابودی توانمندی‌های نظامی و حاکمینی حماس است. در حوزه منطقه‌ای نیز این توافق بر جلوگیری از دستیابی ایران به سلاح هسته‌ای و حفظ برتری نظامی بر ایران و گروه‌های هم‌پیمان آن تاکید دارد.",
+"ائتلاف جدید همچنین متعهد شده ظرف دو هفته پس از تشکیل، کمیته تحقیقات دولتی درباره شکست‌های امنیتی ۷ اکتبر ۲۰۲۳ ایجاد کند. افزایش فشارها بر تشکیلات خودگردان فلسطین برای توقف پرداخت به اسرا و تغییر سیستم آموزشی، در کنار دادن معافیت‌های خدمت نظامی به یهودیان ارتودوکس، از دیگر مفاد اصلی سند ائتلافی آیزنکوت است."
+]
+}
+},
+{
+"id": "ec47763fd5fe",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/10/iran-war-live-rubio-says-economic-pressure-against-iran-will-continue?traffic_source=rss",
+"title": "Iran war live: Rubio says economic pressure against Iran will continue",
+"summary": "The US secretary of state says economic pressure against Iran will continue for the 'foreseeable future'.",
+"ts": 1796860800,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796862651.398945,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "31a7d73fffd5",
+"url": "https://www.defenseone.com/threats/2026/12/space-force-has-war-plan-its-orbital-weapons-combatant-commander-says/417689/",
+"title": "The Space Force has a war plan for its orbital weapons, combatant commander says",
+"summary": "Project Pericles has been two years in the making, the Space Command chief said Wednesday.",
+"ts": 1796862091,
+"date_verified": true,
+"img": "https://cdn.defenseone.com/media/img/cd/2026/12/09/10146312/large.jpg",
+"source": "Defense One",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796862651.3989472,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "69283e9a16d9",
+"url": "https://nypost.com/2026/12/09/us-news/rubio-tears-into-socialism-as-completely-incompatible-with-america-amid-gop-debate/",
+"title": "Rubio tears into socialism as ‘completely incompatible with America’ amid GOP debate",
+"summary": "President Trump has suggested that the US could ramp up pressure on Cuba — and even \"stop by\" militarily on the island — after the conclusion of the Iran conflict.",
+"ts": 1796862179,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fu-s-secretary-state-marco-151577597.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796862651.3989487,
+"rank": 3,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "573fe0aece84",
-"url": "https://www.theatlantic.com/ideas/2026/12/trump-fed-interest-rates/689728/?utm_source=feed",
-"title": "The Fed Stands Alone",
-"summary": "Today, after Donald Trump demanded it immediately reduce interest rates, the Federal Reserve unanimously supported a 0.25 percentage point increase. In his second term, Trump has thoroughly corrupted the Justice Department, purged the military, and turned much of the federal government into vehicles for propaganda and self-enrichment. Yet the Federal Reserve, apparently, stands blissfully secure from his control. The Fed is designed to be insulated from politics, to guard against what Trump has been trying to do: pressuring the board to reduce interest rates and spur short-term growth at the expense of long-term inflation. In other words, promoting a president’s short-term political prospects at the expense of the American economy. The Fed’s continued independence is not for lack of trying on Trump’s part. He appointed Fed Chair Kevin Warsh earlier this year in the hope that this would yield lower interest rates. Warsh replaced Jerome Powell, whom Trump had previously appointed in his first term to replace Janet Yellen, who was known for relatively dovish (and thus Trump-friendly) views on inflation but whom Trump reportedly rejected in part because he deemed her too short to be an effective Fed chair. When the appropriately tall Powell failed to deliver satisfying results, federal prosecutors investigated him for overseeing an allegedly exorbitant renovation of the Fed headquarters, before giving up and waiting for his term to expire. [ Aaron Klein: Trump almost has a point about the Federal Reserve ] Trump seems to have invested high hopes that Warsh would do his bidding, to no avail. He has claimed that Warsh is held back by a board that maintains high rates out of a personal hatred for the president. The Trump loyalist Bill Pulte attempted to gin up criminal charges against one Federal Reserve governor, Lisa Cook, accusing her of mortgage fraud. The charges have not yet yielded a case. Even if they do, and even if the case were to succeed in forcing Cook from her job, the Senate, soon to fall under Democratic control, is highly unlikely to confirm a Trump lackey to replace her. And even if all of these unlikely events were to occur, the end result would merely change the Fed’s posture from 12–0 to 11–1. Trump’s ineffectual bullying of the Fed harkens back to his first term, when wily staffers gained Trump’s trust by appearing to endorse his goals without actually sharing them. As he did during his first term, Trump has responded to failure by posting through it. The president has reiterated his desire for lower interest rates in a series of messages on Truth Social. One of them, according to The New York Times , was recently sent by his assistant, Natalie Harp, directly to members of the Federal Reserve Board in advance of their meeting. But the message appears not to have swayed the board, for reasons that are quickly apparent to anybody who reads it. Trump began his case by arguing that, because the United States could destroy the economy of any other country, it deserves, as a matter of fairness, to have lower interest rates: These Numbers are not sustainable for the United States of America. We are the Country that grants and permits Success to all of those who pay a far lower Interest Rate than the U.S. It’s ridiculous, and very unfair! With the swipe of my pen, they would all be out of business. Their surpluses would disappear. The United States should pay the Lowest Interest Rate of any Country in the World, which used to be the case. The Federal Reserve’s mandate calls for the bank to balance low inflation and low unemployment, not to achieve interest-rate parity with other countries, so this factor is unlikely to bear on its decision making. Trump proceeded to complain that the Fed’s entire criteria for setting rates is backward. Traditionally, monetary policy is used like the gas and brakes on a car, speeding up or slowing down to maintain a safe speed. When growth slows, the Fed reduces rates to prevent a recession, and when growth gets too hot, the Fed increases rates to control inflation. Trump argued that it should do the opposite, reducing rates to reward fast growth, and raising rates to punish slow growth: Every time we announce good numbers, and create Wealth, that Wealth is immediately taken away with an increase in the Rate. It should be the opposite. When we do well, we become a better Credit, and the Rates should go down, not up. That alone would allow us to develop a major surplus, which would be used to rapidly pay down our 40 Trillion Dollars in Debt. Under present day Policy, our Success is immediately nullified. Designing monetary policy in pro-cyclical fashion rather than countercyclical fashion would be akin to instructing drivers to pump the brakes when they drive up hills and hit the gas when they go down them. [ Rogé Karma: Trump’s Fed-Chair pick is an interest-rate hawk—or is he? ] This would, to say the least, constitute a dramatic reversal of doctrine. If you wish to c",
-"ts": 1796854837,
-"date_verified": true,
-"img": "https://cdn.theatlantic.com/thumbor/Tb50WqZELwbTZGynp7uXqL0sbts=/media/img/mt/2026/12/2026_12_09_Trump_and_the_Fed_Jonathan_Chait-1/original.jpg",
-"source": "The Atlantic",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796861739.2101524,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "مقاومت بانک مرکزی آمریکا در برابر فشارهای ترامپ برای کاهش نرخ بهره",
-"paras": [
-"بانک مرکزی آمریکا (فدرال رزرو) در اقدامی متقابل و برخلاف درخواست‌های مستقیم دونالد ترامپ برای کاهش فوری نرخ بهره، به اتفاق آرا با افزایش ۰.۲۵ درصد درصدی نرخ بهره موافقت کرده است. این تصمیم نشان‌دهنده تلاش فدرال رزرو برای حفظ استقلال خود در برابر فشارهای سیاسی کاخ سفید است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "f35310cca130",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-perhaps-attack-irans-pickaxe-mountain",
-"title": "Trump says US 'perhaps' attack Iran’s Pickaxe Mountain",
-"summary": "Trump says US 'perhaps' attack Iran’s Pickaxe Mountain US President Trump has reiterated that the US could attack Iran’s Pickaxe Mountain. “We knocked out their weapons, we did sites that nobody thought were accessible”, Trump told reporters in the White House during a Hanukkah party. “We perhaps have another one to do: Pickaxe Mountain”. “I am guaranteeing you now, as president, Iran will not have a nuclear weapon”, Trump added.",
-"ts": 1796859556,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/A%20Palestinian%20family%20gathers%20around%20a%20fire%20while%20sheltering%20in%20a%20tent%20set%20up%20on%20the%20rubble%20of%20their%20home%2C%20which%20was%20destroyed%20during%20the%20war%2C%20on%20a%20rainy%20day%20in%20Gaza%20City%2C%20December%209%2C%202026.%20REUTERS.JPG",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796859945.6436489,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "ترامپ: احتمال حمله آمریکا به کوه کلنگ در ایران وجود دارد",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، در جریان سخنرانی خود در کاخ سفید اعلام کرد این کشور ممکن است به سایت موسوم به «کوه کلنگ» (Pickaxe Mountain) در ایران حمله کند. ترامپ با اشاره به حملات قبلی به تاسیساتی که کسی تصور دسترسی به آن‌ها را نداشت، تاکید کرد که تضمین می‌دهد ایران به سلاح هسته‌ای دست نخواهد یافت.",
-"رئیس‌جمهور آمریکا ادعا کرد نیروهای آمریکایی تسلیحات و سایت‌هایی را از کار انداخته‌اند که پیشتر غیرقابل دسترس تلقی می‌شدند. او با تکرار ادعاهای خود علیه برنامه هسته‌ای ایران، سایت کوه کلنگ را به عنوان هدف احتمالی بعدی ایالات متحده مطرح کرد.",
-"این اظهارات ترامپ در حالی مطرح می‌شود که وی بر تداوم سیاست‌های فشار و تقابل مستقیم با زیرساخت‌های هسته‌ای و نظامی ایران تاکید دارد و بار دیگر متعهد شده است که مانع از دستیابی تهران به قابلیت‌های تسلیحاتی هسته‌ای شود."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "3f25870f62b4",
 "url": "https://www.defensedaily.com/pae-maritime-director-confirms-more-lsm-awards-incoming-navy-wants-frigates-quickly-working-through-finland-model-plan/navy-usmc/",
@@ -3829,8 +3849,6 @@
 }
 ],
 "posted_titles": [
-"The US is taking its war on Palestine supporters global",
-"Israeli airstrike kills two in Gaza as heavy rains soak tent encampments",
 "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
 "Lawmakers strip US-Israel integration section from Pentagon funding package",
 "France starts work on ground-launched deep-strike ballistic missile for 2035",
@@ -3888,11 +3906,13 @@
 "IDF says two Hamas commanders killed in Gaza strikes; winter storm batters enclave",
 "Trump meets with AI advisers, corporate executives about AI-powered hacks",
 "House defeats Rep. Al Green’s last-ditch bid to impeach Trump over Iran war",
-"Meet Israel’s next government: Eisenkot reveals cabinet with record female representation"
+"Meet Israel’s next government: Eisenkot reveals cabinet with record female representation",
+"The Fed Stands Alone",
+"Trump says US 'perhaps' attack Iran’s Pickaxe Mountain"
 ],
 "usage": {
 "day": "2026-12-09",
-"gemini-3.1-flash-lite": 47,
+"gemini-3.1-flash-lite": 48,
 "gemini-3.6-flash": 10,
 "gemini-3.5-flash-lite": 17,
 "gemini-3.5-flash": 8,
@@ -3921,27 +3941,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2314b55a5462",
-"source": "The New Arab",
-"fa_title": "اقدام حقوقی آمریکا علیه فعالان و امدادگران حامی فلسطین در سطح بین‌المللی",
-"paras": [
-"وزارت دادگستری آمریکا با همکاری سرویس‌های اطلاعاتی اسرائیل خواستار استرداد محمد حسنه، امدادگر فلسطینی بازداشت‌شده در بریتانیا، به اتهام تامین مالی حماس شده است. در صورت استرداد و محکومیت، وی با حداکثر ۸۰ سال زندان مواجه خواهد شد.",
-"این اقدامات حقوقی که شامل درخواست استرداد سرمایه‌دار آمریکایی، فرگی چمبرز، از اسپانیا نیز می‌شود، نشان‌دهنده استفاده گسترده واشنگتن از قوانین ضدتروریسم برای جرم‌انگاری فعالیت‌های امدادی، پرداخت هزینه‌های حقوقی معترضان و حمایت از نهادهای مدنی فلسطین در سراسر جهان است."
-],
-"fingerprint": "037dd72e14893cf474cac2c3022391c1c156a182a7b58b039b357b635c9cb680"
-},
-{
-"id": "2fc362f49e2a",
-"source": "Al-Monitor",
-"fa_title": "شهادت دو فلسطینی در غزه هم‌زمان با بحران اوضاع آوارگان بر اثر بارش شدید باران",
-"paras": [
-"در پی حمله پهپادی ارتش اسرائیل به یک اردوگاه چادری در جبالیا واقع در شمال نوار غزه، دست‌کم دو فلسطینی از جمله یک دختربچه ۸ ساله به شهادت رسیدند. ارتش اسرائیل اعلام کرد از این حادثه مطلع نیست و مدعی شد تنها شبه‌نظامیان حماس را هدف قرار می‌دهد.",
-"هم‌زمان با این حمله، ورود سامانه بارشی شدید و سیلاب باعث غرق شدن و تخریب بیش از ۱۲۰ هزار چادر آوارگان در سراسر غزه شده و بیش از ۱۰۰۰ محل اسکان آوارگان به عنوان منطقه بحران‌زده اعلام شده است. مقام‌های بهداشتی غزه از فوت ۱۳ نفر طی یک ماه گذشته بر اثر سرما و بیماری‌های تنفسی خبر دادند.",
-"با وجود اینکه اسرائیل تحت فشارهای بین‌المللی ادعا کرده مجوز ورود ده‌ها هزار چادر و اقلام زمستانی را صادر کرده است، بیش از دو میلیون ساکن غزه به دلیل عدم توافق بر سر آتش‌بس کامل و خروج نیروها، در شرایط بسیار سخت در مناطق محدود محصور مانده‌اند."
-],
-"fingerprint": "7b047fd722c009668d13931fd559115c7a565417d5d64048770885e351b7861d"
-},
 {
 "id": "cb6abe74c19a",
 "source": "Middle East Eye",
@@ -4557,6 +4556,26 @@
 "با وجود نهایی شدن لیست، وضعیت برخی وزرا ناپایدار است؛ الیاکیم استارک پس از دستور رهبر مذهبی فرقه بلز برای رای دادن علیه دولت، به احتمال زیاد پست وزارتی را نخواهد پذیرفت و مئیر پوروش نیز هنوز درباره پیوستن به ائتلاف تصمیم‌گیری نکرده است. همچنین الکس کوشنیر از حزب یائیر بیتینو تنها وزیری است که عضو فعلی کنست نیست."
 ],
 "fingerprint": "b288f13ff94d3f8c9b3c9c0603f4048e8a92c53a2493c947e1610285a496db01"
+},
+{
+"id": "573fe0aece84",
+"source": "The Atlantic",
+"fa_title": "مقاومت بانک مرکزی آمریکا در برابر فشارهای ترامپ برای کاهش نرخ بهره",
+"paras": [
+"بانک مرکزی آمریکا (فدرال رزرو) در اقدامی متقابل و برخلاف درخواست‌های مستقیم دونالد ترامپ برای کاهش فوری نرخ بهره، به اتفاق آرا با افزایش ۰.۲۵ درصد درصدی نرخ بهره موافقت کرده است. این تصمیم نشان‌دهنده تلاش فدرال رزرو برای حفظ استقلال خود در برابر فشارهای سیاسی کاخ سفید است."
+],
+"fingerprint": "ca9a1b7d3f7bbd9e5c4e97235d9578545b9756e18fdbfc4e9d213b50bf58d005"
+},
+{
+"id": "f35310cca130",
+"source": "Middle East Eye",
+"fa_title": "ترامپ: احتمال حمله آمریکا به کوه کلنگ در ایران وجود دارد",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، در جریان سخنرانی خود در کاخ سفید اعلام کرد این کشور ممکن است به سایت موسوم به «کوه کلنگ» (Pickaxe Mountain) در ایران حمله کند. ترامپ با اشاره به حملات قبلی به تاسیساتی که کسی تصور دسترسی به آن‌ها را نداشت، تاکید کرد که تضمین می‌دهد ایران به سلاح هسته‌ای دست نخواهد یافت.",
+"رئیس‌جمهور آمریکا ادعا کرد نیروهای آمریکایی تسلیحات و سایت‌هایی را از کار انداخته‌اند که پیشتر غیرقابل دسترس تلقی می‌شدند. او با تکرار ادعاهای خود علیه برنامه هسته‌ای ایران، سایت کوه کلنگ را به عنوان هدف احتمالی بعدی ایالات متحده مطرح کرد.",
+"این اظهارات ترامپ در حالی مطرح می‌شود که وی بر تداوم سیاست‌های فشار و تقابل مستقیم با زیرساخت‌های هسته‌ای و نظامی ایران تاکید دارد و بار دیگر متعهد شده است که مانع از دستیابی تهران به قابلیت‌های تسلیحاتی هسته‌ای شود."
+],
+"fingerprint": "6b4fbe7e90e16c538beae8ffdffc41f8538ec2d29d3a767bcb2e949f6220289f"
 }
 ],
 "uncertain": [
@@ -4934,8 +4953,9 @@
 }
 ],
 "sent_times": [
-1796860866.2200184,
-1796861763.5357008
+1796861763.5357008,
+1796862651.8719532,
+1796862654.2965033
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
