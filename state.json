@@ -1,12 +1,5 @@
 {
 "seen": {
-"708ddac2b589": 1796634051.8249192,
-"8710158e3d5d": 1796634051.8249211,
-"060d814ea886": 1796634051.824922,
-"fa1b1cf6a2ac": 1796634051.8249228,
-"968405ef3551": 1796634051.8249233,
-"1b4baaa79ff5": 1796634051.8249238,
-"162fd918cfab": 1796634051.8249242,
 "cc1ca906322b": 1796634945.2915502,
 "9e948775377e": 1796634945.2915509,
 "bf177851f61d": 1796634945.291552,
@@ -3590,29 +3583,13 @@
 "e06a90f3f11f": 1796892346.5776415,
 "ccb6d3c1cc14": 1796892346.5776422,
 "38123915b464": 1796892346.5776424,
-"a72564c53415": 1796892346.5776427
+"a72564c53415": 1796892346.5776427,
+"f4315bacc486": 1796893284.328751,
+"3019996e8338": 1796893284.3287523
 },
-"pending": [
-{
-"id": "a51af1b3d88f",
-"url": "https://www.jpost.com/middle-east/article-917725",
-"title": "Israel, Lebanon to resume talks on Hezbollah disarmament ahead of Eisenkot gov't swearing-in",
-"summary": "Thursday's US-mediated talks will focus on verifying Hezbollah's disarmament in southern Lebanon, nearly two months after the previous round of military-level negotiations.",
-"ts": 1796891654,
-"date_verified": true,
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/731738",
-"source": "Jerusalem Post",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796892346.5776346,
-"rank": 0,
-"priority": "normal",
-"limited_access": false
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"House passes stopgap to avert shutdown as Senate stalls over Iran war limits",
 "Eisenkot seeks to defend Haredi draft deal in tense meeting with IDF service activists",
 "Rubio says Syria, Israel have seen quiet cooperation",
 "As NATO group takes over from US Army’s Ukraine outfit, allies ‘stepping up’: Official",
@@ -3671,11 +3648,12 @@
 "Trump claims US 'winning' Iran war, fierce fighting in Yemen",
 "Leaked docs: Nvidia AI chips offered to Russian nuclear lab",
 "YPJ Kurdish women's forces begin integration into Syrian army",
-"Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM"
+"Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+"Israel, Lebanon to resume talks on Hezbollah disarmament ahead of Eisenkot gov't swearing-in"
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 4,
+"gemini-3.5-flash-lite": 6,
 "gemini-3.5-flash": 2
 },
 "exhausted": {},
@@ -3699,17 +3677,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "1c37a38ffa06",
-"source": "New York Post",
-"fa_title": "تصویب بودجه موقت در مجلس نمایندگان و بن‌بست سنا بر سر محدودیت جنگ با ایران",
-"paras": [
-"مجلس نمایندگان آمریکا با رأی قاطع ۳۴۴ به ۷۴ طرح بودجه موقت دولت فدرال تا تاریخ ۱۹ مارس را تصویب کرد، اما پیشبرد بسته مالی در سنا به دلیل اختلاف بر سر اعمال محدودیت‌های ضدجنگ علیه ایران متوقف مانده است.",
-"جان تون، رهبر اکثریت سنا، رأی‌گیری مقدماتی را به علت اعتراض دموکرات‌ها به تعویق انداخت. کانون اختلاف، متمم پیشنهادی سناتور تامی داکورث است که استفاده از وجوه بودجه را برای عملیات‌های تهاجمی علیه ایران و اجرای محاصره دریایی بنادر این کشور بدون تأیید کنگره ممنوع می‌سازد.",
-"در واکنش به این متمم، مارکو روبیو وزیر امور خارجه آمریکا مخالفت کاخ سفید را با هر متنی که اختیارات قانون اساسی رئیس‌جمهور برای دفاع و حملات پیش‌دستانه را محدود کند، اعلام کرد. با پایان مهلت بودجه در نیمه‌شب جمعه، رایزنی‌ها برای مصالحه موقت ادامه دارد."
-],
-"fingerprint": "81c78306f9dcfc89673088d4baf0701c86b9d5aa9ad9835a5ab70e99965d5351"
-},
 {
 "id": "695c0a9aa2a8",
 "source": "Times of Israel",
@@ -4329,6 +4296,17 @@
 "در مقابل، بنیامین نتانیاهو با داشتن ۴۶ کرسی در بلوک خود، اتکای آیزنکوت به احزاب عربی را به‌شدت محکوم کرده و آن را خطری برای جامعه خوانده است؛ اتهامی که از سوی احزاب عربی رد شده و آیزنکوت نیز آن را تلاشی برای تعمیق شکاف‌ها و نفرت‌پراکنی در جامعه دانسته است."
 ],
 "fingerprint": "24a5bd9e4624a985a30c7f544bec330be1e70134e40e8724a1973e1d664073ff"
+},
+{
+"id": "a51af1b3d88f",
+"source": "Jerusalem Post",
+"fa_title": "از سرگیری مذاکرات نظامی مستقیم میان اسرائیل و لبنان با میانجیگری آمریکا",
+"paras": [
+"اسرائیل و لبنان روز پنج‌شنبه مذاکرات نظامی مستقیم خود را با میانجیگری ایالات متحده از سر می‌گیرند. این گفتگوها به صورت ویدیوکنفرانس و با تمرکز بر ایجاد سازوکارهایی برای جلوگیری از بازگشت حزب‌الله به مناطق تخلیه‌شده در جنوب لبنان برگزار می‌شود.",
+"ریاست هیئت نظامی لبنان را سرتیپ جورج رزق‌الله بر عهده دارد. دو طرف در این نشست که پیش از جلسه کنست برای تشکیل دولت گادی آیزنکوت انجام می‌شود، پیشرفت مناطق آزمایشی را ارزیابی کرده و چگونگی نظارت بر اجرای طرح جایگزینی ارتش لبنان به جای نیروهای اسرائیلی را بررسی می‌کنند.",
+"بیروت خواستار توقف عملیات نظامی اسرائیل و خروج از خاک لبنان است، در حالی که اسرائیل بر برداشتن گام‌های قابل راستی‌آزمایی برای خلع سلاح حزب‌الله تأکید دارد. توافق چهارچوب این مذاکرات در ماه ژوئن در واشنگتن امضا شده بود."
+],
+"fingerprint": "67f0ad5f340aac0004b1b9bb82c5bf1e2f931028663ddcf2adfe8bbdd7f4415b"
 }
 ],
 "uncertain": [
@@ -4706,7 +4684,7 @@
 }
 ],
 "sent_times": [
-1796892383.3870084
+1796893289.7514703
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
