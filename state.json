@@ -3639,7 +3639,20 @@
 "8605b2483109": 1797003047.7162647,
 "6a7a6c1a653b": 1797003047.7162657,
 "99060cc0d915": 1797003047.7162664,
-"680aa7e93e95": 1797003047.716267
+"680aa7e93e95": 1797003047.716267,
+"158d7e6c9b95": 1797003936.5767803,
+"4e3921d11b33": 1797003937.638674,
+"33c406b3ba06": 1797003937.638675,
+"0e8f217377e1": 1797003937.6386752,
+"621892202b3e": 1797003937.6386757,
+"bc8a7026ddbd": 1797003937.6386762,
+"258fcdcfe709": 1797003937.638677,
+"efd44510ba1d": 1797003937.6386778,
+"cc8ac13caee6": 1797003937.6386786,
+"70f2bbb6abd0": 1797003937.6386797,
+"1fd780c7a0bd": 1797003937.6386805,
+"e311211d0256": 1797003937.6386812,
+"b6d094dd6804": 1797003937.638682
 },
 "pending": [
 {
@@ -3936,6 +3949,36 @@
 "added": 1797003047.7162573,
 "rank": 2,
 "priority": "normal"
+},
+{
+"id": "0e8f217377e1",
+"url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/",
+"title": "Lockheed demonstrates drone swarm autonomy, guided test of potential Stinger replacement",
+"summary": "Lockheed Martin on Thursday announced two tests aimed at both sides of the drone fight. In one, a single operator directed a swarm of more than 30 small uncrewed aircraft, including defensive swarms cued by a counter-drone system. In the other, the company’s candidate to replace the U.S. Army’s FIM-92 Stinger missile completed a guided flight test. The Army wants a Stinger replacement that is better at hitting drones. The swarm demonstration used Lockheed’s Lion Swarm Autonomy software to control quadcopters and fixed-wing drones “as a connected team” across five missions, the company said in a release issued from Grand Sky, North Dakota. The swarm carried out autonomous search, target recognition, geolocation and tracking, and strikes, though Lockheed did not say whether they involved live munitions. The demonstration also included defensive swarms cued by Lockheed’s Sanctum counter-drone system. For the demo, Lockheed’s Skunk Works division supplied its Indago 4 quadcopter, several larger Group II drones and the VCSi ground control station. Six outside companies also took part, including Swarmer, which added strike capability for first-person-view drones, the kind flown through a live camera feed from the aircraft. Others contributed voice control, navigation that works without GPS, communications and additional drones. “Lion is designed to grow with the operator,” said Katie Gilmore, Lockheed’s lead program manager. “It starts with direct control and evolves to allow the operator to oversee the battlespace, approve strikes, and let the swarm autonomously task within the mission framework.” “The platforms provide the mass, reach and effects, while Lion Autonomy enables them to sense, decide and act as one coordinated force,” said Dan Valenti, Skunk Works director of uncrewed aerial vehicles and attritables. Valenti tied the demonstration to Project Agincourt, launched in September by Defense Secretary Pete Hegseth to prepare for a new four-star command for autonomous warfare. The memo creating the project set Oct. 1, 2027, as the target for that command. “We demonstrated that targeting information can be passed from a Lockheed Martin UAV directly to Swarmer’s user interface within one second, leading to accurate strikes by attack drones in a fully autonomous swarm,” said Alex Fink, president and U.S. CEO of Swarmer. Ukrainian forces have already used Swarmer’s software in combat. Fink said Swarmer and Lockheed plan to work together to bring combat technology from Ukraine to U.S. and allied troops. Lockheed said it plans more electronic warfare and strike demonstrations next year. QuadStar Separately, Lockheed said its QuadStar missile completed a three-day guided flight test at Dugway Proving Ground in Utah. QuadStar is the company’s entry in the Army’s Next-Generation Short-Range Interceptor, or NGSRI, competition to replace the Raytheon-built Stinger. The test combined launch, verification that the seeker had locked on and engagement of a target in a single mission. “This test marks an important step in demonstrating QuadStar’s capability to support the U.S. Army’s urgent need for a modern interceptor,” said Randy Crites, vice president and general manager of Lockheed Martin Advanced Programs. Lockheed claimed QuadStar strikes targets with greater accuracy and at lower cost than the Stinger, but it provided no figures. The Army awarded Lockheed and RTX’s Raytheon contracts in 2023 to develop competing designs for an interceptor that is faster than the Stinger and harder to jam. Lockheed launched QuadStar for the first time in January at White Sands Missile Range, New Mexico, followed by a seeker test in May. Raytheon fired several guided missiles from its own soldier-portable launcher at Dugway in July, the company said. In June, the Army issued a request for information seeking companies that could deliver 11,000 NGSRI missiles starting in fiscal 2028, part of a broader effort to rebuild its mobile short-range air defenses against a growing drone threat. In August, the Army opened the competition to companies beyond Lockheed and Raytheon that could offer an alternate interceptor.",
+"ts": 1797003432,
+"date_verified": true,
+"img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/1000w_q95-88.jpg",
+"source": "Defense News",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797003937.638667,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "b6d094dd6804",
+"url": "https://www.al-monitor.com/originals/2026/12/oil-plunges-nearly-6-after-iran-war-powers-vote-netanyahu-ouster",
+"title": "Oil plunges nearly 6% after Iran war powers vote, Netanyahu ouster",
+"summary": "In a rebuke to Trump, the US House of Representatives approved a resolution seeking to halt US military operations against Iran unless Congress authorizes them.",
+"ts": 1796998425,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797003937.6386719,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4105,7 +4148,7 @@
 ],
 "usage": {
 "day": "2026-12-11",
-"gemini-3.5-flash-lite": 23,
+"gemini-3.5-flash-lite": 24,
 "gemini-3.5-flash": 8,
 "gemini-3.7-flash": 1,
 "gemini-3.1-flash-lite": 8,
