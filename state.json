@@ -1,14 +1,5 @@
 {
 "seen": {
-"43acbcc36714": 1796688053.9889724,
-"c9262f5e2fc0": 1796688059.8665354,
-"e64775aae576": 1796688059.8665373,
-"88344ee52c5e": 1796688059.8665378,
-"95460a46b7d5": 1796688059.8665388,
-"76d2cc3071b3": 1796688059.866539,
-"0f4f0b9bb552": 1796688059.8665397,
-"2d66c6991824": 1796688059.8665402,
-"b4d2e71bddf7": 1796688059.8665411,
 "f3da548ec37f": 1796688935.8803372,
 "00fd7a0ee8b1": 1796688935.8803756,
 "7e67077af8ae": 1796688979.9575474,
@@ -3704,7 +3695,13 @@
 "cb2ea303fa5e": 1796946339.6976316,
 "2fbdcebfa6a6": 1796946339.6976328,
 "750273312229": 1796946339.6976333,
-"616dd88671c3": 1796946339.697634
+"616dd88671c3": 1796946339.697634,
+"8db2b1c7df2b": 1796947277.6820424,
+"6d2d6b68f65a": 1796947277.682043,
+"b602f06abfda": 1796947277.6820436,
+"8d29a445a44a": 1796947277.6820447,
+"b94a5b9fbc43": 1796947277.6820457,
+"0f2724c4617f": 1796947277.6820464
 },
 "pending": [
 {
@@ -4140,57 +4137,81 @@
 "added": 1796940944.5077584,
 "rank": 9,
 "priority": "normal"
+},
+{
+"id": "6d2d6b68f65a",
+"url": "https://www.al-monitor.com/originals/2026/12/analysis-israels-new-leader-offers-trump-openings-gaza-iran-diplomacy",
+"title": "Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
+"summary": "By Simon Lewis and Matt Spetalnick WASHINGTON, Dec 10 (Reuters) - With Gadi Eisenkot's ouster of Benjamin Netanyahu as Israel's prime minister, US President Donald Trump has lost a close personal ally but may have gained a more cooperative partner on some of the Middle East's toughest issues, from Gaza to Iran. Eisenkot, a former Israeli military chief of staff, became prime minister on Thursday, winning parliamentary approval for a fragile minority government.",
+"ts": 1796946392,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796947277.6820314,
+"rank": 0,
+"priority": "normal",
+"update_of": "a6df1ee3b55c",
+"previous_post": {
+"id": "a6df1ee3b55c",
+"fa_title": "پارلمان اسرائیل با رای اعتماد به گادی ایزنکوت، به دوران نتانیاهو پایان داد",
+"paras": [
+"پارلمان اسرائیل (کنست) روز پنجشنبه با برگزاری جلسه رای‌گیری، به دولت جدید به نخست‌وزیری گادی ایزنکوت، ژنرال پیشین ارتش، رای اعتماد داد. این تصمیم به دوران طولانی حضور بنیامین نتانیاهو در قدرت پایان داد.",
+"در این رای‌گیری، ۵۸ نماینده به کابینه ایزنکوت رای مثبت و ۵۰ نماینده رای منفی دادند، در حالی که ۱۲ نماینده نیز یا غایب بودند و یا از رای دادن خودداری کردند. ایزنکوت متعهد شده است که شکاف‌های داخلی اسرائیل را ترمیم کرده و جایگاه بین‌المللی این کشور را بازسازی کند."
+]
+}
+},
+{
+"id": "8d29a445a44a",
+"url": "https://www.al-monitor.com/originals/2026/12/trump-congratulates-israels-new-pm-eisenkot",
+"title": "Trump congratulates Israel's new PM Eisenkot",
+"summary": "Dec 10 (Reuters) - US President Donald Trump congratulatednew Israeli Prime Minister Gadi Eisenkot in a call on Thursday after the former Israeli army chief won parliamentary approval to form aminority government, according to a White House official and Israel's embassy in Washington. The Israeli embassy said in a statement that the two leaders spoke about the important strategic alliance and friendship between their two countries.",
+"ts": 1796946392,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796947277.6820385,
+"rank": 1,
+"priority": "normal",
+"update_of": "a6df1ee3b55c",
+"previous_post": {
+"id": "a6df1ee3b55c",
+"fa_title": "پارلمان اسرائیل با رای اعتماد به گادی ایزنکوت، به دوران نتانیاهو پایان داد",
+"paras": [
+"پارلمان اسرائیل (کنست) روز پنجشنبه با برگزاری جلسه رای‌گیری، به دولت جدید به نخست‌وزیری گادی ایزنکوت، ژنرال پیشین ارتش، رای اعتماد داد. این تصمیم به دوران طولانی حضور بنیامین نتانیاهو در قدرت پایان داد.",
+"در این رای‌گیری، ۵۸ نماینده به کابینه ایزنکوت رای مثبت و ۵۰ نماینده رای منفی دادند، در حالی که ۱۲ نماینده نیز یا غایب بودند و یا از رای دادن خودداری کردند. ایزنکوت متعهد شده است که شکاف‌های داخلی اسرائیل را ترمیم کرده و جایگاه بین‌المللی این کشور را بازسازی کند."
+]
+}
+},
+{
+"id": "8db2b1c7df2b",
+"url": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-palestinians-cautious-optimism.html",
+"title": "Palestinians Express Cautious Optimism for Relief Under a New Government",
+"summary": "Riwaa Abu Quta, a displaced person in Gaza, said her message to the new Israeli government would be that “Palestinians should be treated like any people deserving of life.”",
+"ts": 1796946867,
+"date_verified": true,
+"img": "https://static01.nyt.com/images/2026/12/10/multimedia/10israel-blog-palestinians-fbmt/10israel-blog-palestinians-fbmt-mediumSquareAt3X.jpg",
+"source": "New York Times",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796947277.682041,
+"rank": 2,
+"priority": "normal",
+"update_of": "a6df1ee3b55c",
+"previous_post": {
+"id": "a6df1ee3b55c",
+"fa_title": "پارلمان اسرائیل با رای اعتماد به گادی ایزنکوت، به دوران نتانیاهو پایان داد",
+"paras": [
+"پارلمان اسرائیل (کنست) روز پنجشنبه با برگزاری جلسه رای‌گیری، به دولت جدید به نخست‌وزیری گادی ایزنکوت، ژنرال پیشین ارتش، رای اعتماد داد. این تصمیم به دوران طولانی حضور بنیامین نتانیاهو در قدرت پایان داد.",
+"در این رای‌گیری، ۵۸ نماینده به کابینه ایزنکوت رای مثبت و ۵۰ نماینده رای منفی دادند، در حالی که ۱۲ نماینده نیز یا غایب بودند و یا از رای دادن خودداری کردند. ایزنکوت متعهد شده است که شکاف‌های داخلی اسرائیل را ترمیم کرده و جایگاه بین‌المللی این کشور را بازسازی کند."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "23ca301dc484",
-"url": "https://nypost.com/2026/12/10/us-news/house-passes-war-powers-resolution-directing-trump-to-pull-out-of-iran/",
-"title": "House passes war powers resolution directing Trump to pull out of Iran",
-"summary": "In its first vote on such a measure since the blue tsunami in the midterms, House lawmakers adopted the measure in a 213 to 208 vote.",
-"ts": 1796943033,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fseen-press-conference-congressman-ro-151551120.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796943654.8094234,
-"rank": 0,
-"priority": "urgent",
-"limited_access": false,
-"fa_title": "تصویب قطعنامه محدودکننده اختیارات جنگی ترامپ در مجلس نمایندگان",
-"paras": [
-"مجلس نمایندگان آمریکا با تصویب قطعنامه‌ای با ۲۱۳ رای موافق در برابر ۲۰۸ رای مخالف، گام دیگری برای محدود کردن اختیارات دونالد ترامپ در جنگ علیه ایران برداشت. چهار نماینده جمهوری‌خواه در این رای‌گیری با دموکرات‌ها همراه شدند تا بر اساس قانون اختیارات جنگی ۱۹۷۳، محدودیت‌هایی بر توانایی رئیس‌جمهور برای عملیات نظامی طولانی‌مدت بدون مجوز کنگره اعمال کنند.",
-"کاخ سفید با رد این قطعنامه، آن را تلاشی برای تضعیف اختیارات قانونی رئیس‌جمهور تحت اصل دوم قانون اساسی خواند و هشدار داد که این اقدام می‌تواند امنیت نیروهای آمریکایی را به خطر بیندازد و در شرایط بحرانی باعث فلج عملیاتی شود.",
-"در حالی که تلاش‌ها برای گنجاندن این محدودیت‌ها در یک بسته قانونی بزرگتر در سنا ناکام ماند، رهبر اکثریت سنا اعلام کرد که برای جلوگیری از تعطیلی دولت، تنها روی لایحه بودجه تمرکز خواهد شد. ترامپ همچنان بر موضع خود مبنی بر تضعیف ایران تاکید دارد."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "cb2ea303fa5e",
-"url": "https://www.twz.com/air/f-16-loss-over-may-have-involved-radar-lock-by-another-us-fighter",
-"title": "F-16 Loss Over May Have Involved Radar Lock By Another US Fighter",
-"summary": "The loss of a U.S. Air Force F-16 near the Strait of Hormuz on December 4 appears increasingly likely to have resulted from another American aircraft mistakenly targeting the fighter, according to new reporting by CNN . While yet to be confirmed by the Pentagon, the emerging account points to a potentially serious breakdown in aircraft identification in a highly complex operational environment. Air & Space Forces Magazine was first to bring up the possibility of a “ friendly fire ” incident. Now, two U.S. officials familiar with the incident have told CNN that another American pilot apparently misidentified the F-16 as hostile and locked onto it with their radar without first establishing visual identification (VID). Lack of VID is not altogether unusual, depending on the rules of engagement. At the same time, VID can be obtained at longer ranges, day or night, via the targeting pod that almost all U.S. fighters carry. The targeted F-16 subsequently maneuvered at low altitude before its pilot ejected. There was no enemy fire in the air at the time, according to the sources. A U.S. Air Force F-16 in the U.S. Central Command area of responsibility Sept. 24, 2026. U.S. Air Force photo by Tech. Sgt. Tiffany A. Emery One particularly significant detail is that the pilot who reportedly locked onto the F-16 may never have actually fired a weapon . This raises important questions about exactly what prompted the F-16 pilot to eject and whether the aircraft sustained damage, experienced some other kind of in-flight emergency, or was forced into an unrecoverable situation during the encounter. U.S. Central Command previously attributed the incident to what it described as “incorrect targeting” by another U.S. aircraft. The pilot was successfully rescued by a drone boat and was reported to be in good condition. President Trump on F-16 jet down over Strait of Hormuz: \"The pilot's fine…We don't know exactly yet, could have been hit or could have been some kind of problem with the plane itself.\" pic.twitter.com/GaQN5Q6DQ7 — CSPAN (@cspan) December 5, 2026 The specific use of the phrase “incorrect targeting,” rather than the more familiar “ friendly fire ,” led to some questions about what was actually being described. However, this description makes much more sense if it was the case that no weapons were fired. Electronic Warning Systems And Identification Failures The latest reporting raises questions about the role of the F-16’s onboard electronic warfare and radar warning equipment . The aircraft’s self-protection suite should, in theory, be capable of detecting radar emissions generated by an aircraft or other system tracking it. These systems should also help pilots assess the nature of a radar threat. In particular, the F-16 that was locked onto should have given the pilot notification that this was a “blue lock,” rather than a hostile one. However, CNN reports that investigators have not established whether the F-16’s warning equipment malfunctioned, whether the targeting pilot misinterpreted the information presented to them, or whether a combination of human and technical factors contributed to the incident. A U.S. Air Force flight chief installs the Radar Warning Receiver aft coupler on a U.S. Air Force F-16 at Misawa Air Base, Japan, Aug. 9, 2023. U.S. Air Force photo by Staff Sgt. Ericka A. Woolever Identification Friend or Foe (IFF) equipment is another important part of the equation . These systems use electronic interrogation and transponder responses to help distinguish friendly aircraft from potential adversaries. They are not infallible, however, and a missing, delayed, or ambiguous identification response does not automatically establish that an aircraft is hostile. Rules of engagement and other identification procedures are intended to provide additional safeguards when electronic identification is unavailable or inconclusive. The incident therefore raises the fundamental question of how a U.S. fighter came to be treated as a potential hostile target in airspace where U.S. and allied forces were operating together. An Increasingly Congested Combat Environment The circumstances surrounding the incident may go some way to explain what might have gone wrong. CNN ’s sources describe an operational environment characterized by frequent Iranian drone and missile threats , multiple allied air forces conducting simultaneous missions, large numbers of uncrewed aircraft, and continuing commercial aviation activity. The U.S. military has lost multiple drones over this area, and Iranian air defenses still exist, even if in a highly degraded state. Even before the latest conflict, this area was infamous for these kinds of incidents, most notably the downing of an Iranian airliner by a U.S. Navy cruiser in 1988 . Electronic warfare adds another layer of complexity. Jamming, spoofing, and other kinds of interference with communications and navigation systems make it more difficult for aircrews to maintain a reliable ",
-"ts": 1796945777,
-"date_verified": true,
-"img": "https://www.twz.com/wp-content/uploads/2026/12/F-16-CENTCOM.jpg?quality=85",
-"source": "The War Zone",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796946339.6976268,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "احتمال خطای خودی در سقوط جنگنده اف-۱۶ آمریکا بر فراز تنگه هرمز",
-"paras": [
-"گزارش‌های جدید حاکی از آن است که سقوط یک فروند جنگنده اف-۱۶ نیروی هوایی آمریکا در نزدیکی تنگه هرمز در ۴ دسامبر، احتمالاً ناشی از هدف‌گیری اشتباه توسط یک هواپیمای دیگر آمریکایی بوده است. منابع مطلع به سی‌ان‌ان گفته‌اند که خلبان دیگر بدون شناسایی بصری، جنگنده اف-۱۶ را به عنوان هدف متخاصم شناسایی کرده و روی آن قفل راداری انجام داده است.",
-"فرماندهی مرکزی آمریکا پیش‌تر این حادثه را «هدف‌گیری نادرست» توصیف کرده بود. اگرچه هیچ سلاحی شلیک نشده، اما خلبان اف-۱۶ پس از قفل راداری، در ارتفاع پایین مانور داده و سپس اقدام به خروج اضطراری کرده است. هنوز مشخص نیست که آیا تجهیزات هشداردهنده اف-۱۶ دچار نقص فنی شده یا خلبان مهاجم اطلاعات دریافتی را اشتباه تفسیر کرده است.",
-"این حادثه در محیط عملیاتی بسیار پیچیده و شلوغ منطقه رخ داده که با تهدیدات پهپادی و موشکی، حضور نیروهای متحد و فعالیت‌های تجاری همراه است. کارشناسان معتقدند پیچیدگی‌های جنگ الکترونیک و ازدحام فضای نبرد، ریسک خطاهای شناسایی را افزایش داده و این حادثه پرسش‌های جدی درباره پروتکل‌های شناسایی و قوانین درگیری ایجاد کرده است."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "320869668725",
 "url": "https://www.arabnews.com/middle-east/famine-threatens-besieged-city-of-taiz-in-yemen-amid-80-drop-in-aid-trucks-un-warns-3016050",
@@ -4327,7 +4348,6 @@
 }
 ],
 "posted_titles": [
-"Russia to deploy upgraded military ‘assets’ in Kaliningrad: Putin",
 "Putin to bolster Kaliningrad defense on the back of fake Macron-Burnham call",
 "Ohio firm’s passive drone detector joins Pentagon’s marketplace",
 "Hezbollah protesters force Lebanon cabinet to postpone session",
@@ -4386,13 +4406,14 @@
 "‘We are citizens of Israel’: Backing Eisenkot, Arab MKs assail outgoing ‘government of racism’",
 "Iran's IRGC claims it captured US underwater drone: What to know",
 "US House demands end to Iran war in fresh rebuke to Trump",
-"Trump invites Eisenkot to White House, he tells Axios"
+"Trump invites Eisenkot to White House, he tells Axios",
+"House passes war powers resolution directing Trump to pull out of Iran"
 ],
 "usage": {
 "day": "2026-12-10",
 "gemini-3.5-flash-lite": 45,
 "gemini-3.5-flash": 6,
-"gemini-3.1-flash-lite": 29
+"gemini-3.1-flash-lite": 30
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -4414,23 +4435,12 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1796921154.226785,
+"last_alert": 1796947283.651174,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "75d4767a663b",
-"source": "Al Jazeera",
-"fa_title": "پوتین بر تقویت حضور نظامی روسیه در کالینینگراد تأکید کرد",
-"paras": [
-"ولادیمیر پوتین، رئیس‌جمهور روسیه، در نشست خبری سالانه خود اعلام کرد که مسکو برای مقابله با تهدیدهای احتمالی، تجهیزات و دارایی‌های نظامی پیشرفته‌تری را در منطقه کالینینگراد مستقر خواهد کرد.",
-"او با اشاره به اتهامات مطرح شده علیه کشورهای غربی تاکید کرد که روسیه قصد حمله به اروپا را ندارد اما برای دفاع از مناق مناطق خود گام‌های قاطعی برمی‌دارد.",
-"پوتین همچنین پیشروی نیروهای روسیه در منطقه دونباس را چشمگیر خواند و بر لزوم تحقق اهداف نظامی مسکو در اوکراین پافشاری کرد."
-],
-"fingerprint": "a726f2a4e073938547867af7fab341ef5aec20515901eeb27feb2ed896e2ff7b"
-},
 {
 "id": "bc0d6a674862",
 "source": "Politico Europe",
@@ -5055,6 +5065,17 @@
 "دو طرف در این تماس بر اهمیت اتحاد استراتژیک و همکاری‌های دوجانبه برای مقابله با چالش‌های امنیتی منطقه، به‌ویژه در قبال ایران، تاکید کرده‌اند. هنوز تاریخ دقیقی برای این سفر تعیین نشده است."
 ],
 "fingerprint": "e7589d41707c74d1718c632fe05d3375a198e946bf69136bb03f6ac9c4f6ec04"
+},
+{
+"id": "23ca301dc484",
+"source": "New York Post",
+"fa_title": "تصویب قطعنامه محدودکننده اختیارات جنگی ترامپ در مجلس نمایندگان",
+"paras": [
+"مجلس نمایندگان آمریکا با تصویب قطعنامه‌ای با ۲۱۳ رای موافق در برابر ۲۰۸ رای مخالف، گام دیگری برای محدود کردن اختیارات دونالد ترامپ در جنگ علیه ایران برداشت. چهار نماینده جمهوری‌خواه در این رای‌گیری با دموکرات‌ها همراه شدند تا بر اساس قانون اختیارات جنگی ۱۹۷۳، محدودیت‌هایی بر توانایی رئیس‌جمهور برای عملیات نظامی طولانی‌مدت بدون مجوز کنگره اعمال کنند.",
+"کاخ سفید با رد این قطعنامه، آن را تلاشی برای تضعیف اختیارات قانونی رئیس‌جمهور تحت اصل دوم قانون اساسی خواند و هشدار داد که این اقدام می‌تواند امنیت نیروهای آمریکایی را به خطر بیندازد و در شرایط بحرانی باعث فلج عملیاتی شود.",
+"در حالی که تلاش‌ها برای گنجاندن این محدودیت‌ها در یک بسته قانونی بزرگتر در سنا ناکام ماند، رهبر اکثریت سنا اعلام کرد که برای جلوگیری از تعطیلی دولت، تنها روی لایحه بودجه تمرکز خواهد شد. ترامپ همچنان بر موضع خود مبنی بر تضعیف ایران تاکید دارد."
+],
+"fingerprint": "144960863ba7a7b575a537d7d5c391e81c4105ffba21d177379eae72127d48b2"
 }
 ],
 "uncertain": [
@@ -5452,11 +5473,34 @@
 ],
 "format_version": 3,
 "short_format": true
+},
+{
+"id": "cb2ea303fa5e",
+"url": "https://www.twz.com/air/f-16-loss-over-may-have-involved-radar-lock-by-another-us-fighter",
+"title": "F-16 Loss Over May Have Involved Radar Lock By Another US Fighter",
+"summary": "The loss of a U.S. Air Force F-16 near the Strait of Hormuz on December 4 appears increasingly likely to have resulted from another American aircraft mistakenly targeting the fighter, according to new reporting by CNN . While yet to be confirmed by the Pentagon, the emerging account points to a potentially serious breakdown in aircraft identification in a highly complex operational environment. Air & Space Forces Magazine was first to bring up the possibility of a “ friendly fire ” incident. Now, two U.S. officials familiar with the incident have told CNN that another American pilot apparently misidentified the F-16 as hostile and locked onto it with their radar without first establishing visual identification (VID). Lack of VID is not altogether unusual, depending on the rules of engagement. At the same time, VID can be obtained at longer ranges, day or night, via the targeting pod that almost all U.S. fighters carry. The targeted F-16 subsequently maneuvered at low altitude before its pilot ejected. There was no enemy fire in the air at the time, according to the sources. A U.S. Air Force F-16 in the U.S. Central Command area of responsibility Sept. 24, 2026. U.S. Air Force photo by Tech. Sgt. Tiffany A. Emery One particularly significant detail is that the pilot who reportedly locked onto the F-16 may never have actually fired a weapon . This raises important questions about exactly what prompted the F-16 pilot to eject and whether the aircraft sustained damage, experienced some other kind of in-flight emergency, or was forced into an unrecoverable situation during the encounter. U.S. Central Command previously attributed the incident to what it described as “incorrect targeting” by another U.S. aircraft. The pilot was successfully rescued by a drone boat and was reported to be in good condition. President Trump on F-16 jet down over Strait of Hormuz: \"The pilot's fine…We don't know exactly yet, could have been hit or could have been some kind of problem with the plane itself.\" pic.twitter.com/GaQN5Q6DQ7 — CSPAN (@cspan) December 5, 2026 The specific use of the phrase “incorrect targeting,” rather than the more familiar “ friendly fire ,” led to some questions about what was actually being described. However, this description makes much more sense if it was the case that no weapons were fired. Electronic Warning Systems And Identification Failures The latest reporting raises questions about the role of the F-16’s onboard electronic warfare and radar warning equipment . The aircraft’s self-protection suite should, in theory, be capable of detecting radar emissions generated by an aircraft or other system tracking it. These systems should also help pilots assess the nature of a radar threat. In particular, the F-16 that was locked onto should have given the pilot notification that this was a “blue lock,” rather than a hostile one. However, CNN reports that investigators have not established whether the F-16’s warning equipment malfunctioned, whether the targeting pilot misinterpreted the information presented to them, or whether a combination of human and technical factors contributed to the incident. A U.S. Air Force flight chief installs the Radar Warning Receiver aft coupler on a U.S. Air Force F-16 at Misawa Air Base, Japan, Aug. 9, 2023. U.S. Air Force photo by Staff Sgt. Ericka A. Woolever Identification Friend or Foe (IFF) equipment is another important part of the equation . These systems use electronic interrogation and transponder responses to help distinguish friendly aircraft from potential adversaries. They are not infallible, however, and a missing, delayed, or ambiguous identification response does not automatically establish that an aircraft is hostile. Rules of engagement and other identification procedures are intended to provide additional safeguards when electronic identification is unavailable or inconclusive. The incident therefore raises the fundamental question of how a U.S. fighter came to be treated as a potential hostile target in airspace where U.S. and allied forces were operating together. An Increasingly Congested Combat Environment The circumstances surrounding the incident may go some way to explain what might have gone wrong. CNN ’s sources describe an operational environment characterized by frequent Iranian drone and missile threats , multiple allied air forces conducting simultaneous missions, large numbers of uncrewed aircraft, and continuing commercial aviation activity. The U.S. military has lost multiple drones over this area, and Iranian air defenses still exist, even if in a highly degraded state. Even before the latest conflict, this area was infamous for these kinds of incidents, most notably the downing of an Iranian airliner by a U.S. Navy cruiser in 1988 . Electronic warfare adds another layer of complexity. Jamming, spoofing, and other kinds of interference with communications and navigation systems make it more difficult for aircrews to maintain a reliable ",
+"ts": 1796945777,
+"date_verified": true,
+"img": "https://www.twz.com/wp-content/uploads/2026/12/F-16-CENTCOM.jpg?quality=85",
+"source": "The War Zone",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796946339.6976268,
+"rank": 0,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "احتمال خطای خودی در سقوط جنگنده اف-۱۶ آمریکا بر فراز تنگه هرمز",
+"paras": [
+"گزارش‌های جدید حاکی از آن است که سقوط یک فروند جنگنده اف-۱۶ نیروی هوایی آمریکا در نزدیکی تنگه هرمز در ۴ دسامبر، احتمالاً ناشی از هدف‌گیری اشتباه توسط یک هواپیمای دیگر آمریکایی بوده است. منابع مطلع به سی‌ان‌ان گفته‌اند که خلبان دیگر بدون شناسایی بصری، جنگنده اف-۱۶ را به عنوان هدف متخاصم شناسایی کرده و روی آن قفل راداری انجام داده است.",
+"فرماندهی مرکزی آمریکا پیش‌تر این حادثه را «هدف‌گیری نادرست» توصیف کرده بود. اگرچه هیچ سلاحی شلیک نشده، اما خلبان اف-۱۶ پس از قفل راداری، در ارتفاع پایین مانور داده و سپس اقدام به خروج اضطراری کرده است. هنوز مشخص نیست که آیا تجهیزات هشداردهنده اف-۱۶ دچار نقص فنی شده یا خلبان مهاجم اطلاعات دریافتی را اشتباه تفسیر کرده است.",
+"این حادثه در محیط عملیاتی بسیار پیچیده و شلوغ منطقه رخ داده که با تهدیدات پهپادی و موشکی، حضور نیروهای متحد و فعالیت‌های تجاری همراه است. کارشناسان معتقدند پیچیدگی‌های جنگ الکترونیک و ازدحام فضای نبرد، ریسک خطاهای شناسایی را افزایش داده و این حادثه پرسش‌های جدی درباره پروتکل‌های شناسایی و قوانین درگیری ایجاد کرده است."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
 "sent_times": [
-1796946353.1894987,
-1796946355.7879086
+1796947278.2748039
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
