@@ -1,21 +1,5 @@
 {
 "seen": {
-"6c77bfb7a353": 1796716865.1077785,
-"8d12dc1e90a7": 1796716865.1077795,
-"95ac45765dff": 1796716865.1077805,
-"6dc2423a9588": 1796716865.1077816,
-"1c4fb3df68ed": 1796716865.1077821,
-"044fa5a338b6": 1796717737.1429763,
-"b7ce0a82d585": 1796717737.1429772,
-"7191c322bce0": 1796717737.1429777,
-"8a68d7d219fe": 1796717737.142978,
-"50414c2a1ea7": 1796717737.1429791,
-"af62108c2d25": 1796717737.1429794,
-"a9d2f1cb62e7": 1796717737.1429796,
-"f426056cccef": 1796717737.14298,
-"e41db18b8e6f": 1796717737.1429803,
-"88e92fedfe62": 1796717737.1429806,
-"2053750eeabb": 1796717737.1429808,
 "3b155ecd74ab": 1796718653.1231015,
 "347b25a9b221": 1796718653.1231027,
 "83684d5b9cb7": 1796718653.1231031,
@@ -3640,12 +3624,37 @@
 "9ffc84245267": 1796976048.4239957,
 "90c9906c7722": 1796976048.423996,
 "d653c4e35b70": 1796976048.4239967,
-"9148cbb65fba": 1796976048.4239974
+"9148cbb65fba": 1796976048.4239974,
+"14ee51a23065": 1796976935.4834313,
+"07927c94b5ea": 1796976935.4834595,
+"32a5c27b153e": 1796976937.3856916,
+"143cae1411b0": 1796976937.3856924,
+"f87291caa56a": 1796976937.385693,
+"240cbb32966c": 1796976937.3856938,
+"0b7b7de984d0": 1796976937.385694,
+"0316f304a7bf": 1796976937.3856945,
+"838261a15314": 1796976937.3856947
 },
-"pending": [],
+"pending": [
+{
+"id": "143cae1411b0",
+"url": "https://defence-blog.com/chinese-made-ly-80-air-defense-system-spotted-in-burkina-faso/",
+"title": "Chinese-made LY-80 air defense system spotted in Burkina Faso",
+"summary": "Burkina Faso has acquired a Chinese medium-range air defense system whose missiles can reach targets about 70 km (43 miles) away, according to a social media account that identified the system in new footage released by Burkinabè authorities. Dianbo Watcher, an account that follows Chinese military hardware and its foreign customers, identified the weapon as […]",
+"ts": 1796976739,
+"date_verified": true,
+"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3976.jpg",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1796976937.3856852,
+"rank": 0,
+"priority": "normal",
+"limited_access": false
+}
+],
 "ready": [],
 "posted_titles": [
-"UN proposal confirms exit of Lebanon peacekeepers, puts off decision on future support",
 "Israel's Eisenkot enters prime minister's office",
 "Israel's economy poised for post-Netanyahu era",
 "Macron eyes ‘new chapter’ in France-Israel ties with Eisenkot",
@@ -3704,12 +3713,13 @@
 "Israel: Champagne, dancing and flares as Tel Aviv celebrates Netanyahu's exit",
 "Liberman returns as defense minister after eight years, with Iran high on agenda",
 "China congratulates new Israeli leader, says ‘willing to work together’",
-"Europe signals warmer ties with Israel under Eisenkot, but sanctions remain a test"
+"Europe signals warmer ties with Israel under Eisenkot, but sanctions remain a test",
+"‘Extremely loud’ ballistic missile attack on Dnipro, Kyiv’s Southern Bridge damaged"
 ],
 "usage": {
 "day": "2026-12-11",
-"gemini-3.5-flash-lite": 1,
-"gemini-3.5-flash": 1
+"gemini-3.5-flash-lite": 2,
+"gemini-3.5-flash": 2
 },
 "exhausted": {},
 "models": {
@@ -3732,16 +3742,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "9c5910dab01a",
-"source": "Arab News",
-"fa_title": "پیش‌نویس شورای امنیت سازمان ملل برای پایان ماموریت یونیفل در لبنان",
-"paras": [
-"پیش‌نویس قطعنامه شورای امنیت سازمان ملل متحد، پایان ماموریت نیروهای حافظ صلح در لبنان (یونیفل) را تا ۳۱ دسامبر تایید کرده و تصمیم‌گیری درباره حمایت‌های آتی را به تعویق انداخته است.",
-"لبنان که در پی افزایش حضور ارتش خود در مناطق مرزی است، خواستار تمدید این ماموریت شده بود؛ موضوعی که مستقیماً بر امنیت مرزهای لبنان و اسرائیل تاثیرگذار است."
-],
-"fingerprint": "d1cd91dcf09d33bac46c6d448020f798d0cb3a01945898c2add181caf5b596de"
-},
 {
 "id": "06cb79ee2843",
 "source": "Middle East Eye",
@@ -4355,6 +4355,16 @@
 "در خارج از اروپا نیز نخست‌وزیران استرالیا، کانادا و هند بر آمادگی خود برای همکاری با آیزنکوت تاکید کردند. با این وجود، رهبران جهان اعلام کرده‌اند عملکرد دولت جدید را زیر نظر دارند و در صورت عدم تغییر سیاست‌های کلیدی، رژیم تحریم‌ها می‌تواند دوباره به دستور کار بین‌المللی بازگردد."
 ],
 "fingerprint": "4ffb861b2ab10dce3454a202efb682c053814188f78c739f73348490621973cd"
+},
+{
+"id": "0b7b7de984d0",
+"source": "France 24",
+"fa_title": "حمله موشکی بالستیک روسیه به دنیپرو و آسیب به پل جنوبی کی‌یف",
+"paras": [
+"روسیه در جریان حملات شبانه خود، مناطقی از اوکراین از جمله شهرهای دنیپرو و کی‌یف را هدف حملات شدید موشک‌های بالستیک قرار داد. بر اساس گزارش‌های منتشر شده، این حملات موجی از انفجارهای بسیار شدید را در شهر دنیپرو به همراه داشته است.",
+"در جریان این حملات بالستیک، پل جنوبی شهر کی‌یف دچار خسارت شد و به همین دلیل در طول شب مسدود گردید. این پل پس از بازرسی‌های اولیه در صبح روز جمعه تنها در یک مسیر برای تردد خودروها بازگشایی شد."
+],
+"fingerprint": "f9d7a9efe77e42a0e025e56cb5e25748097b06c18d281a63e07e6bd967a83e7a"
 }
 ],
 "uncertain": [
@@ -4779,7 +4789,8 @@
 }
 ],
 "sent_times": [
-1796976056.9656
+1796976056.9656,
+1796976954.1298654
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
