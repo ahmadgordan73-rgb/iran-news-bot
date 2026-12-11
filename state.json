@@ -1,14 +1,5 @@
 {
 "seen": {
-"568f12cd9457": 1796696161.214312,
-"07c5af60869b": 1796696161.214314,
-"56423aec954c": 1796697047.4552026,
-"551f68c83839": 1796697047.4552162,
-"995ec0635205": 1796697060.0526881,
-"f5c2d02ab674": 1796697060.052689,
-"5b5e90ada3d9": 1796697060.0526903,
-"b48982d7db75": 1796697060.0526907,
-"26e22bd44fbc": 1796697060.0526915,
 "0349136f1ff6": 1796697936.4328132,
 "3f758ebbc323": 1796697936.432815,
 "8568ea82ff35": 1796697936.4330153,
@@ -3713,7 +3704,14 @@
 "89082f13174b": 1796955339.7592556,
 "05d4f51dd1de": 1796955339.759256,
 "1e1dbb174ab2": 1796955339.7592568,
-"70dc759c26c9": 1796955339.7592576
+"70dc759c26c9": 1796955339.7592576,
+"cb1cedaa2bfe": 1796956257.228561,
+"d2fba59cc440": 1796956257.2285616,
+"8e2d7c0be2e6": 1796956257.228562,
+"5c37c407116c": 1796956257.2285635,
+"f5b520ca466b": 1796956257.2285638,
+"587dae742dbb": 1796956257.2285647,
+"33bbc1f104f2": 1796956257.228565
 },
 "pending": [
 {
@@ -4115,6 +4113,36 @@
 "added": 1796940944.5077584,
 "rank": 9,
 "priority": "normal"
+},
+{
+"id": "d2fba59cc440",
+"url": "https://www.wavy.com/news/military/navy/head-of-fleet-forces-looks-to-pull-more-ship-maintenance-outside-of-shipyards/",
+"title": "Head of Fleet Forces looks to pull more ship maintenance outside of shipyards",
+"summary": "NORFOLK, Va. (WAVY) -- The head of U.S. Fleet Forces Command is exploring the possibility of Navy sailors conducting more heavy ship maintenance work outside of shipyards in order to help climb out of a maintenance divot and improve mission readiness. Adm. Karl Thomas, who took command last December, made the remarks during a discussion [...]",
+"ts": 1796955727,
+"date_verified": true,
+"img": "https://www.wavy.com/wp-content/uploads/sites/3/2026/12/BAE-Shipyard.jpg?w=900",
+"source": "WAVY",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1796956257.2285545,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "f5b520ca466b",
+"url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+"title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+"summary": "US and South Korea agree to revive stalled nuclear talks, six months after the first round of negotiations in Seoul.",
+"ts": 1796954698,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1796956257.228559,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4143,63 +4171,6 @@
 "short_format": false
 },
 {
-"id": "0018904240ed",
-"url": "https://www.arabnews.com/world/us-air-force-restricts-software-delivery-platform-after-chinese-code-discovery-sources-say-3016059",
-"title": "US Air Force restricts software delivery platform after Chinese code discovery, sources say",
-"summary": "The US Air Force has restricted access to its software delivery platform, Platform One, after an AI firm discovered Chinese-made code in its programs, raising cybersecurity concerns. This restriction follows a similar lockdown of the Cloud One platform due to previous security issues, as the Air Force continues to address vulnerabilities that could allow foreign adversaries to exploit its systems.",
-"ts": 1796951080.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1796951741.5135055,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "محدودیت دسترسی به پلتفرم نرم‌افزاری نیروی هوایی آمریکا پس از کشف کد چینی",
-"paras": [
-"نیروی هوایی ایالات متحده دسترسی به پلتفرم تحویل نرم‌افزار خود موسوم به «پلتفرم وان» را پس از کشف کدهای ساخت چین در برنامه‌های آن محدود کرد. این اقدام در پی نگرانی‌های امنیتی و پس از آن صورت گرفت که یک شرکت هوش مصنوعی از وجود این کدها خبر داد.",
-"این محدودیت در ادامه اقدامات امنیتی مشابه برای پلتفرم «کلود وان» اعمال شده است. نیروی هوایی آمریکا در حال رسیدگی به آسیب‌پذیری‌هایی است که می‌تواند به دشمنان خارجی اجازه دهد از سیستم‌های نرم‌افزاری این نیرو سوءاستفاده کنند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "8d29a445a44a",
-"url": "https://www.al-monitor.com/originals/2026/12/trump-congratulates-israels-new-pm-eisenkot",
-"title": "Trump congratulates Israel's new PM Eisenkot",
-"summary": "Dec 10 (Reuters) - US President Donald Trump congratulatednew Israeli Prime Minister Gadi Eisenkot in a call on Thursday after the former Israeli army chief won parliamentary approval to form aminority government, according to a White House official and Israel's embassy in Washington. The Israeli embassy said in a statement that the two leaders spoke about the important strategic alliance and friendship between their two countries.",
-"ts": 1796946392,
-"date_verified": true,
-"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-10T233806Z_2_LYNXMPEMB92KY_RTROPTP_3_USA-TRUMP.JPG?h=c9f93661&itok=8geCxdvW",
-"source": "Al-Monitor",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796947277.6820385,
-"rank": 1,
-"priority": "normal",
-"update_of": "a6df1ee3b55c",
-"previous_post": {
-"id": "a6df1ee3b55c",
-"fa_title": "پارلمان اسرائیل با رای اعتماد به گادی ایزنکوت، به دوران نتانیاهو پایان داد",
-"paras": [
-"پارلمان اسرائیل (کنست) روز پنجشنبه با برگزاری جلسه رای‌گیری، به دولت جدید به نخست‌وزیری گادی ایزنکوت، ژنرال پیشین ارتش، رای اعتماد داد. این تصمیم به دوران طولانی حضور بنیامین نتانیاهو در قدرت پایان داد.",
-"در این رای‌گیری، ۵۸ نماینده به کابینه ایزنکوت رای مثبت و ۵۰ نماینده رای منفی دادند، در حالی که ۱۲ نماینده نیز یا غایب بودند و یا از رای دادن خودداری کردند. ایزنکوت متعهد شده است که شکاف‌های داخلی اسرائیل را ترمیم کرده و جایگاه بین‌المللی این کشور را بازسازی کند."
-]
-},
-"limited_access": false,
-"format_retries": 1,
-"fa_title": "تماس تلفنی ترامپ با نخست‌وزیر جدید اسرائیل درباره همکاری‌های امنیتی",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، در تماس تلفنی با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، تشکیل دولت او را تبریک گفت. این گفتگو پس از آن انجام شد که آیزنکوت موفق به کسب رای اعتماد پارلمان برای تشکیل دولت اقلیت شد.",
-"سفارت اسرائیل در واشینگتن اعلام کرد که دو طرف درباره اتحاد استراتژیک و دوستی میان دو کشور گفتگو کردند. آیزنکوت در این تماس از تعهد ترامپ به امنیت اسرائیل قدردانی کرد و ایالات متحده را شریک کلیدی در مقابله با چالش‌های امنیتی و دیپلماتیک منطقه خواند.",
-"علاوه بر این، مارکو روبیو، وزیر خارجه آمریکا، نیز در پیامی از گفتگو با یائیر لاپید، وزیر خارجه جدید اسرائیل، درباره مسائل منطقه‌ای و تقویت همکاری‌های دوجانبه خبر داد. گزارش‌ها حاکی از آن است که ترامپ از آیزنکوت برای دیدار از کاخ سفید دعوت کرده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
 "id": "a63cc5dc174a",
 "url": "https://www.ynetnews.com/article/r100omadlmg",
 "title": "Eisenkot and Netanyahu expected to meet for handover without formal transition ceremony",
@@ -4219,31 +4190,6 @@
 "مراسم انتقال قدرت میان گادی آیزنکات، نخست‌وزیر جدید و بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، قرار است روز جمعه در دفتر نخست‌وزیری بدون برگزاری مراسم رسمی برگزار شود. در دوره قبلی انتقال قدرت در سال ۲۰۲۱ نیز مراسم رسمی یا عکس یادگاری مشترک میان نتانیاهو و نفتالی بنت انجام نشد.",
 "تنش میان این دو چهره سیاسی در جلسه ویژه کنست برای تحلیف دولت جدید کاملاً مشهود بود. آیزنکات بر لزوم تشکیل کمیته تحقیق درباره حوادث هفتم اکتبر تأکید کرد، در حالی که نتانیاهو دولت جدید را به دلیل اتکا به آرای احزاب عرب، به شدت مورد انتقاد قرار داد و آن را دولتی ناپایدار خواند.",
 "نتانیاهو در سخنان خود مدعی شد که دولت آیزنکات بدون حمایت احزاب حامی تروریسم حتی یک هفته نیز دوام نخواهد آورد و عملکرد آیزنکات را اقدامی توصیف کرد که بن‌گوریون هرگز انجام نمی‌داد."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "3416e4ea1235",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-says-new-government-doesnt-change-israels-settler-colonial-nature",
-"title": "Hamas says new government doesn’t change Israel’s ‘settler-colonial nature'",
-"summary": "Hamas says new government doesn’t change Israel’s ‘settler-colonial nature' Hamas said that the formation of a new Israeli government \"does not change Israel’s settler-colonial nature or absolve its leaders of responsibility for crimes”. “The steadfastness of the Palestinian people has thwarted the plans of the previous Israeli government and will defeat any schemes that infringe on their rights and national principles”, the group said in a statement. “The new government is required to fully comply with the requirements of the ceasefire, withdrawal and the entry of aid into Gaza.” Displaced Palestinian girls attempt to divert rainwater away from their shelter tent in a flooded alley in Nuseirat, in the central Gaza amid Israel's ongoing blockade on winter shelter supplies into the Strip, on 7 December 2026 (Reuters)",
-"ts": 1796942050,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-10T204936Z_504152809_RC275PAHRSK3_RTRMADP_3_ISRAEL-POLITICS.JPG",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796942743.819018,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1,
-"fa_title": "حماس: تشکیل دولت جدید اسرائیل ماهیت استعمارگرانه آن را تغییر نمی‌دهد",
-"paras": [
-"جنبش حماس در واکنش به تشکیل دولت جدید اسرائیل اعلام کرد که این تغییرات سیاسی، ماهیت استعمارگرانه اسرائیل را دگرگون نمی‌کند و مسئولیت رهبران این رژیم در قبال جنایات ارتکابی را از بین نمی‌برد.",
-"این جنبش در بیانیه‌ای تأکید کرد که ایستادگی مردم فلسطین نقشه‌های دولت‌های پیشین اسرائیل را خنثی کرده و هرگونه طرحی را که حقوق و اصول ملی فلسطینیان را نقض کند، شکست خواهد داد.",
-"حماس همچنین از دولت جدید اسرائیل خواست تا به طور کامل به تعهدات خود در زمینه آتش‌بس، عقب‌نشینی نیروها و تسهیل ورود کمک‌های بشردوستانه به نوار غزه پایبند باشد."
 ],
 "format_version": 3,
 "short_format": false
@@ -4307,9 +4253,6 @@
 }
 ],
 "posted_titles": [
-"Iranian provinces close schools, universities to save energy",
-"Air Force aims to slash EW update time in half with new AI, ‘Anubis’",
-"Nir Barkat calls on Netanyahu to resign as Likud leader hours before Eisenkot takes office",
 "US pushes for Hormuz traffic increase at industry meeting, sources say",
 "British AH-64 Apaches To Get Anduril’s Autonomous Wingmen: Reports",
 "Eisenkot vows to stop Iran from acquiring nuclear capabilities",
@@ -4366,11 +4309,14 @@
 "Reactions pour in as Eisenkot becomes PM, Hamas vows resistance",
 "Eisenkot speaks with Trump as congratulations from world leaders on new government pour in",
 "UN nuclear watchdog chief calls war with Iran a ‘waste of time’",
-"Nvidia's Huang pledges new safeguards to prevent chip smuggling to China"
+"Nvidia's Huang pledges new safeguards to prevent chip smuggling to China",
+"US Air Force restricts software delivery platform after Chinese code discovery, sources say",
+"Trump congratulates Israel's new PM Eisenkot",
+"Hamas says new government doesn’t change Israel’s ‘settler-colonial nature'"
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 47,
+"gemini-3.5-flash-lite": 48,
 "gemini-3.5-flash": 6,
 "gemini-3.1-flash-lite": 40
 },
@@ -4400,38 +4346,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "217dd67e6318",
-"source": "Arab News",
-"fa_title": "تعطیلی مدارس و دانشگاه‌ها در استان‌های ایران",
-"paras": [
-"ایران برای صرفه‌جویی در مصرف انرژی، مدارس و دانشگاه‌ها را در استان‌های غربی برای بیش از یک هفته تعطیل کرد.",
-"این اقدام در ادامه تعطیلی سراسری با هدف کاهش مصرف منابع انرژی انجام شده است."
-],
-"fingerprint": "db7da24ea8d50bb7d449e936a9172b75bddd81765d391b5acff536b71b82ffaa"
-},
-{
-"id": "86ea7aa30a99",
-"source": "Breaking Defense",
-"fa_title": "به‌کارگیری ابزار هوش مصنوعی جدید در نیروی هوایی آمریکا",
-"paras": [
-"نیروی هوایی ایالات متحده از ابزار هوش مصنوعی جدیدی با نام «آنوبیس» رونمایی کرد که می‌تواند زمان تحلیل سیگنال‌های راداری و به‌روزرسانی نرم‌افزارهای دفاعی هواپیماها را تا ۵۰ درصد کاهش دهد.",
-"این ابزار با خودکارسازی فرآیندهای سنتی، امکان بررسی سریع ناهنجاری‌های راداری را برای تحلیلگران فراهم می‌کند و بخشی از تلاش‌های چندساله بال جنگ الکترونیک برای تسریع تولید فایل‌های داده مأموریت است.",
-"افسران ارتش آمریکا اعلام کردند هدف نهایی این پروژه، به‌روزرسانی در زمان واقعی در طول پرواز است، هرچند خروجی‌های این هوش مصنوعی پیش از آزمایش‌های پروازی، در آزمایشگاه ارزیابی می‌شوند."
-],
-"fingerprint": "30ca15e2a810bd53e500abbb4e9132f79b6858f22fb2284703e952352f4bfa06"
-},
-{
-"id": "b2572cbf3266",
-"source": "ynet",
-"fa_title": "درگیری لفظی در نشست لیکود پس از درخواست استعفای نتانیاهو",
-"paras": [
-"نیر برکات، وزیر حزب لیکود، در نشست پارلمانی این حزب از بنیامین نتانیاهو خواست برای فراهم شدن امکان تشکیل دولت وحدت، از رهبری لیکود استعفا دهد.",
-"این درخواست با واکنش تند و خشمگین سایر نمایندگان لیکود مواجه شد و برکات پس از متهم کردن رهبری حزب به ناکامی در تشکیل دولت، جلسه را ترک کرد.",
-"نمایندگان هوادار نتانیاهو ضمن رد این درخواست، برکات را به غیبت و دنبال کردن منافع شخصی متهم کرده و حمایت قاطع خود را از نتانیاهو ابراز داشتند."
-],
-"fingerprint": "6e627e0f1a2591cb98285bb346eb54ec4d0fb494d058549ea7a2ffaa2f2dc8d9"
-},
 {
 "id": "742f2090e7bf",
 "source": "Middle East Eye",
@@ -5030,6 +4944,38 @@
 "این اقدام در پی اعتراف پیشین هوانگ به نشت تراشه‌ها به چین صورت می‌گیرد. نمایندگان مجلس آمریکا علاوه بر بررسی مدل‌های امنیتی جدید انویدیا، هوانگ را بابت مدیریت ریسک‌های امنیت ملی و قصور در نظارت بر مشتریان خارجی مورد بازخواست قرار دادند."
 ],
 "fingerprint": "58882ae60a50e9125366c430791d5f51ea0f0f2d8808f51b61006bc9e39c91bd"
+},
+{
+"id": "0018904240ed",
+"source": "Arab News",
+"fa_title": "محدودیت دسترسی به پلتفرم نرم‌افزاری نیروی هوایی آمریکا پس از کشف کد چینی",
+"paras": [
+"نیروی هوایی ایالات متحده دسترسی به پلتفرم تحویل نرم‌افزار خود موسوم به «پلتفرم وان» را پس از کشف کدهای ساخت چین در برنامه‌های آن محدود کرد. این اقدام در پی نگرانی‌های امنیتی و پس از آن صورت گرفت که یک شرکت هوش مصنوعی از وجود این کدها خبر داد.",
+"این محدودیت در ادامه اقدامات امنیتی مشابه برای پلتفرم «کلود وان» اعمال شده است. نیروی هوایی آمریکا در حال رسیدگی به آسیب‌پذیری‌هایی است که می‌تواند به دشمنان خارجی اجازه دهد از سیستم‌های نرم‌افزاری این نیرو سوءاستفاده کنند."
+],
+"fingerprint": "3e210e03aaad32c0b812f7475a02571cb05ebee175de7c74a1442363dbcc977e"
+},
+{
+"id": "8d29a445a44a",
+"source": "Al-Monitor",
+"fa_title": "تماس تلفنی ترامپ با نخست‌وزیر جدید اسرائیل درباره همکاری‌های امنیتی",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، در تماس تلفنی با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، تشکیل دولت او را تبریک گفت. این گفتگو پس از آن انجام شد که آیزنکوت موفق به کسب رای اعتماد پارلمان برای تشکیل دولت اقلیت شد.",
+"سفارت اسرائیل در واشینگتن اعلام کرد که دو طرف درباره اتحاد استراتژیک و دوستی میان دو کشور گفتگو کردند. آیزنکوت در این تماس از تعهد ترامپ به امنیت اسرائیل قدردانی کرد و ایالات متحده را شریک کلیدی در مقابله با چالش‌های امنیتی و دیپلماتیک منطقه خواند.",
+"علاوه بر این، مارکو روبیو، وزیر خارجه آمریکا، نیز در پیامی از گفتگو با یائیر لاپید، وزیر خارجه جدید اسرائیل، درباره مسائل منطقه‌ای و تقویت همکاری‌های دوجانبه خبر داد. گزارش‌ها حاکی از آن است که ترامپ از آیزنکوت برای دیدار از کاخ سفید دعوت کرده است."
+],
+"fingerprint": "62d492f885cbd5e0c21ac736601a4e02755f01d12e4568e8cda3e7d86d8d7a31"
+},
+{
+"id": "3416e4ea1235",
+"source": "Middle East Eye",
+"fa_title": "حماس: تشکیل دولت جدید اسرائیل ماهیت استعمارگرانه آن را تغییر نمی‌دهد",
+"paras": [
+"جنبش حماس در واکنش به تشکیل دولت جدید اسرائیل اعلام کرد که این تغییرات سیاسی، ماهیت استعمارگرانه اسرائیل را دگرگون نمی‌کند و مسئولیت رهبران این رژیم در قبال جنایات ارتکابی را از بین نمی‌برد.",
+"این جنبش در بیانیه‌ای تأکید کرد که ایستادگی مردم فلسطین نقشه‌های دولت‌های پیشین اسرائیل را خنثی کرده و هرگونه طرحی را که حقوق و اصول ملی فلسطینیان را نقض کند، شکست خواهد داد.",
+"حماس همچنین از دولت جدید اسرائیل خواست تا به طور کامل به تعهدات خود در زمینه آتش‌بس، عقب‌نشینی نیروها و تسهیل ورود کمک‌های بشردوستانه به نوار غزه پایبند باشد."
+],
+"fingerprint": "1bc2b135160a6167c0c2779303f8dbac1dbe9a0915e212218dcb1c5bbeb92702"
 }
 ],
 "uncertain": [
@@ -5454,9 +5400,9 @@
 }
 ],
 "sent_times": [
-1796954460.633018,
-1796954463.1391797,
-1796954465.6436396
+1796956257.7858992,
+1796956261.4566572,
+1796956264.0008307
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
