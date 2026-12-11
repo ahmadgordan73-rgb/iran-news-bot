@@ -1,8 +1,5 @@
 {
 "seen": {
-"a36e0711aa49": 1796712337.4812598,
-"d642f032249e": 1796712337.4812615,
-"0338b8cd1a81": 1796712337.481262,
 "45c29a3560d4": 1796713256.6784177,
 "16538f115c12": 1796713256.6784186,
 "477d178267b7": 1796713256.6784194,
@@ -3684,12 +3681,22 @@
 "a3ad75f5c742": 1796970654.0986135,
 "c3e1043d6e54": 1796970654.098614,
 "13ce2eb84b94": 1796970654.0986147,
-"e0d9ddcbfd20": 1796970654.0986154
+"e0d9ddcbfd20": 1796970654.0986154,
+"5200d44ceed5": 1796971553.9819298,
+"c1718cb7c323": 1796971553.9820735,
+"892dd4be5e63": 1796971553.9820752,
+"c070e61c4fa3": 1796971553.9820764,
+"0ed8579b87e6": 1796971553.982091,
+"e994c7d73120": 1796971553.9820929,
+"24d76e256bed": 1796971553.9820936,
+"46dd324a2859": 1796971553.982184,
+"d8ef470322b8": 1796971553.982435,
+"6ec13b2359dd": 1796971553.9824367,
+"fbdb7e0a2faa": 1796971555.9178734
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"EU lawmakers reach agreement to create a military Schengen zone in case of war",
 "GOP revolt stymies Mike Johnson's final legislative push",
 "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
 "Zelenskyy on losing faith in Trump, arguing with Kushner and resisting Putin",
@@ -3748,11 +3755,12 @@
 "Trump’s plan to fund DC projects with TikTok settlement shortchanges national parks, advocates say",
 "Can a government-backed telecoms company weaken Yemen’s Houthis?",
 "China teases with “pentamaran” strike USV concept in Zhuhai show",
-"Russian strikes kill four in Ukraine"
+"Russian strikes kill four in Ukraine",
+"Salman Rushdie’s attacker praises for Hezbollah before 10 extra years tacked onto prison sentence"
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 53,
+"gemini-3.5-flash-lite": 55,
 "gemini-3.5-flash": 6,
 "gemini-3.1-flash-lite": 57
 },
@@ -3782,17 +3790,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "54378849e24c",
-"source": "Breaking Defense",
-"fa_title": "توافق اولیه اتحادیه اروپا برای ایجاد منطقه شنگن نظامی",
-"paras": [
-"نهادهای تصمیم‌گیر اتحادیه اروپا به توافقی اولیه برای ایجاد یک منطقه شنگن نظامی دست یافتند. هدف از این طرح، تسهیل جابه‌جایی سریع نیروها و تجهیزات نظامی میان کشورهای اروپایی بدون نیاز به مجوزهای مرزی طولانی‌مدت است.",
-"بر اساس این توافق، کشورهای عضو موظف خواهند شد مجوزهای حمل‌ونقل نظامی فرامرزی را ظرف پنج روز کاری صادر کنند که تغییری چشمگیر نسبت به رویه‌های فعلی با زمان انتظار تا ۴۵ روز محسوب می‌شود.",
-"این اقدام در پاسخ به تهدیدات روسیه و نیاز به واکنش سریع ناتو طراحی شده است. مقامات اروپایی اعلام کرده‌اند که این چارچوب می‌تواند در آینده به کشورهای غیرعضو از جمله اوکراین و مولداوی نیز گسترش یابد."
-],
-"fingerprint": "65e325c4499626ae838b0ba9eb1fd76126922dbbff7a10785d245d76e4b6e247"
-},
 {
 "id": "05c6fac8c2a8",
 "source": "Axios",
@@ -4403,6 +4400,17 @@
 "ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، مسکو را به شلیک ۱۶ موشک بالستیک طی یک ساعت به کی‌یف و دنیپرو متهم کرد و خواستار رویارویی با روسیه در نشست آتی گروه ۲۰ شد."
 ],
 "fingerprint": "cae1e5a2c904864285992c9ed1faeade11478c668695a8ddf0536ab75559e77b"
+},
+{
+"id": "fbdb7e0a2faa",
+"source": "New York Post",
+"fa_title": "افزایش ۱۰ سال حبس فدرال برای ضارب سلمان رشدی پس از تمجید از حزب‌الله",
+"paras": [
+"هادی مطر، مهاجم ۲۹ ساله آمریکایی-لبنانی که پیش‌تر به خاطر حمله به سلمان رشدی به ۲۵ سال زندان محکوم شده بود، در دادگاه فدرال نیویورک به ۱۰ سال حبس اضافی محکوم شد.",
+"او پیش از صدور حکم، ضمن تمجید از حزب‌الله لبنان، مدعی شد که این گروه برای آزادی و عدالت می‌جنگد و خود را برای این عقاید آماده مجازات دانست.",
+"قاضی فدرال با اشاره به عدم پشیمانی متهم، حکم ۳۶۰ ماه زندان را صادر کرد که ۱۰ سال آن پس از پایان محکومیت ایالتی او اجرا خواهد شد."
+],
+"fingerprint": "09c2d50cedeee7e7ff4cac9f1b8ef1d122eb88a4367d5a7a3d6101254e547069"
 }
 ],
 "uncertain": [
@@ -4827,8 +4835,8 @@
 }
 ],
 "sent_times": [
-1796970656.5702214,
-1796970660.230041
+1796970660.230041,
+1796971557.7444901
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
