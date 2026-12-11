@@ -1,12 +1,5 @@
 {
 "seen": {
-"0babf4da2994": 1796720469.5674028,
-"d26e42d8dc13": 1796720469.5674038,
-"c517e80a594e": 1796720469.5674045,
-"0653f2cd72fb": 1796720469.5674047,
-"5e2187f16f38": 1796720469.567405,
-"8a767f0e2304": 1796720469.5674052,
-"090cc8279699": 1796720469.5674062,
 "62ca6a357410": 1796721347.7720034,
 "202d345ab34b": 1796721347.7720044,
 "8532412461e5": 1796721347.7720046,
@@ -3639,12 +3632,53 @@
 "c970f1d38844": 1796979655.2209718,
 "3bb33a05607f": 1796979655.2209723,
 "2e6aaad2a746": 1796979655.220973,
-"b76ee042d4e0": 1796979655.2209735
+"b76ee042d4e0": 1796979655.2209735,
+"ead4cebe0a73": 1796980533.0282364,
+"a9709e11d1fb": 1796980533.0282378,
+"ac6ee922c21f": 1796980533.028238,
+"9056c651f5a2": 1796980533.0282383,
+"367e88341760": 1796980533.028239,
+"2d7f229aaeae": 1796980533.02824,
+"42c6c3a513c0": 1796980533.0282407,
+"2a7d6d4f593b": 1796980533.0282414,
+"cc28f0785a97": 1796980533.0282416,
+"3795c7955223": 1796980533.0282419
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "2a7d6d4f593b",
+"url": "https://www.timesofisrael.com/eisenkots-first-day-as-pm-takes-him-from-western-wall-to-a-memorial-for-his-fallen-son/",
+"title": "Eisenkot’s first day as PM takes him from Western Wall to a memorial for his fallen son",
+"summary": "Ceremony for Gal Eisenkot at Herzliya military cemetery marks 3 years since his death in battle in Gaza; Defense Ministry director resigns; Liberman meets Zamir; Golan to meet police chief Levy",
+"ts": 1796979230.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796980533.0282338,
+"rank": 1,
+"priority": "normal",
+"update_of": "be9a1084fc8f",
+"previous_post": {
+"id": "be9a1084fc8f",
+"fa_title": "تغییر در راس هرم قدرت اسرائیل؛ آیزنکوت جایگزین نتانیاهو شد",
+"paras": [
+"گادی آیزنکوت، رئیس پیشین ستاد کل ارتش اسرائیل، به عنوان نخست‌وزیر جدید این رژیم جایگزین بنیامین نتانیاهو شد. این تغییر در ساختار سیاسی اسرائیل در حالی رخ می‌دهد که پرسش‌های بسیاری درباره رویکرد دولت جدید در قبال فلسطینیان در کرانه باختری و غزه مطرح است."
+]
+},
+"limited_access": true,
+"fa_title": "برنامه‌های نخستین روز کاری آیزنکوت در مقام نخست‌وزیری اسرائیل",
+"paras": [
+"گادی آیزنکوت نخستین روز کاری خود را در مقام نخست‌وزیر با حضور در دیوار ندبه و سپس شرکت در مراسم یادبود پسرش گال آیزنکوت در گورستان نظامی هرتزلیا گذراند؛ پادگانی که به مناسبت سومین سالگرد کشته شدن او در جنگ غزه برگزار شد.",
+"هم‌زمان با این تحولات، مدیرکل وزارت دفاع اسرائیل از سمت خود استعفا داد. همچنین لیبرمان با زامیر دیدار کرد و گولان نیز قرار است با لوی، رئیس پلیس دیدار داشته باشد."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"Nvidia unveils AI chip supply overhaul to stop China diversion",
 "US congratulates Israel's Eisenkot, seeks progress on Gaza ceasefire plan",
 "Netanyahu Is No Longer Israel’s Leader. His Campaign to Return Has Already Started.",
 "‘We are citizens of Israel’: Backing Eisenkot, Arab MKs assail outgoing ‘government of racism’",
@@ -3703,12 +3737,13 @@
 "U.S. drone maker tests landings on boat moving at 12 knots",
 "'The end of the king's reign': How Arab media reacted to Eisenkot replacing Netanyahu",
 "David Daoud: Lebanon has once-in-lifetime chance to stop Hezbollah",
-"Firepower, Signature, Endurance: Primary Factors in Naval Platform Design"
+"Firepower, Signature, Endurance: Primary Factors in Naval Platform Design",
+"Eisenkot's government gets to work with handover meetings, appointments"
 ],
 "usage": {
 "day": "2026-12-11",
-"gemini-3.5-flash-lite": 5,
-"gemini-3.5-flash": 5
+"gemini-3.5-flash-lite": 6,
+"gemini-3.5-flash": 6
 },
 "exhausted": {},
 "models": {
@@ -3731,16 +3766,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "88708d16a8b8",
-"source": "France 24",
-"fa_title": "طرح جدید انویدیا برای جلوگیری از دسترسی چین به تراشه‌های هوش مصنوعی",
-"paras": [
-"جنسن هوانگ، مدیرعامل انویدیا، اعلام کرد این شرکت برای جلوگیری از نشت فناوری‌های حساس به چین، نظارت بر تجهیزات خود را تشدید می‌کند. این طرح شامل بازرسی‌های فیزیکی از محل استقرار تجهیزات و الزام ارائه‌دهندگان خدمات ابری به شناسایی دقیق کاربران نهایی است.",
-"هوانگ تأکید کرد که رعایت قوانین صادراتی به تنهایی کافی نیست و انویدیا با اجرای این رژیم نظارتی جدید، قصد دارد از انحراف تراشه‌های پیشرفته هوش مصنوعی به مقاصد غیرمجاز جلوگیری کند."
-],
-"fingerprint": "77cf03dabdfd3d207d57525997654c5b868e75709598658658c9950f1d5c9069"
-},
 {
 "id": "59819c617150",
 "source": "Middle East Eye",
@@ -4358,6 +4383,16 @@
 "بر اساس این تحلیل، سه فاکتور کلیدی و تاثیرگذار در قدرت فاز تاکتیکی شناورهای رزمی امروزی (اعم از سطحی، زیرسطحی، باسرنشین یا پهپادی) عبارتند از قدرت آتش، امضای راداری/محیطی و تداوم عملیاتی. فرماندهان باید ناوها را ابزاری برای حمل سلاح دانسته و ارزیابی شناورها را بر اساس قدرت آتش تهاجمی آن‌ها تنظیم کنند."
 ],
 "fingerprint": "610fdfd45eb07080daf424c3c5ab60b228059a72fdcfbfdd17924ecb2f3055a1"
+},
+{
+"id": "a9709e11d1fb",
+"source": "Haaretz",
+"fa_title": "آغاز به کار دولت آیزنکوت با دیدارهای تحویل مسئولیت و انتصابات جدید",
+"paras": [
+"یک روز پس از اداء سوگند دولت اقلیت گادی آیزنکوت، وی قرار است روز جمعه با بنیامین نتانیاهو دیدار کند. همچنین با آغاز به کار رسمی دولت جدید، دیدارهای کاری و روند انتصابات در وزارتخانه‌های مختلف آغاز شده است.",
+"آویگدور لیبرمان، وزیر دفاع جدید، با رئیس ستاد کل ارتش اسرائیل دیدار کرده است. هم‌زمان وزرای امور خارجه و ارتباطات نیز مدیران کل جدید خود را منصوب کردند."
+],
+"fingerprint": "1a4c87dcefe012dec58771e2aec8bcb48ebcdbb4c8e5c804cef1a68b8e8c3487"
 }
 ],
 "uncertain": [
@@ -4783,7 +4818,8 @@
 ],
 "sent_times": [
 1796979657.2825549,
-1796979659.8398924
+1796979659.8398924,
+1796980536.6771414
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
