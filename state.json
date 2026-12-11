@@ -1,24 +1,5 @@
 {
 "seen": {
-"28bdeea50f3c": 1796692561.8616867,
-"89d1ee1d338a": 1796693447.7898161,
-"481745c4cce5": 1796693447.7900767,
-"40d9e45999b2": 1796693447.7901118,
-"2c7a2e17a40c": 1796693447.7901125,
-"805ba34eb3a6": 1796693447.7901134,
-"5e5b38d1af0e": 1796693447.7901144,
-"f56298435819": 1796693447.790115,
-"3d85f8f73878": 1796693447.7901158,
-"6b1ad8ee70b7": 1796693447.7901165,
-"01e15aff4738": 1796693447.7901173,
-"304f8815e876": 1796693447.790118,
-"8d31acc5850f": 1796693447.7901187,
-"118087549dbe": 1796693447.7901194,
-"9416b6870f46": 1796693447.7901201,
-"16e758b502a7": 1796693447.7901518,
-"e594a00fdd5b": 1796693463.8817992,
-"ec2febc22747": 1796693463.8818,
-"e5ef9220b352": 1796693463.8818004,
 "85c67923d89e": 1796694346.9473267,
 "95f0ba5090c8": 1796694346.947328,
 "07b331cc8180": 1796694346.947329,
@@ -3711,7 +3692,20 @@
 "dff0d3f9cf92": 1796951737.308948,
 "aa778dab3c83": 1796951737.3091867,
 "0018904240ed": 1796951741.5135071,
-"e547ad2f2545": 1796951741.5135083
+"e547ad2f2545": 1796951741.5135083,
+"683b8993ca06": 1796952657.2421384,
+"6bdb2949f33e": 1796952657.2421424,
+"e4aae618b18f": 1796952665.987916,
+"842eae7cafa3": 1796952665.9879167,
+"408285398a5f": 1796952665.987917,
+"de9d957634b7": 1796952665.9879181,
+"c9bd20fe7251": 1796952665.9879186,
+"7ca9c41fd049": 1796952665.9879193,
+"285fc4852e37": 1796952665.9879196,
+"6c1b7e8eb4c7": 1796952665.9879196,
+"b96c85e862a7": 1796952665.9879198,
+"48e2d01a3197": 1796952665.9879203,
+"e3f0ef1742b5": 1796952665.9879205
 },
 "pending": [
 {
@@ -4154,57 +4148,49 @@
 "added": 1796940944.5077584,
 "rank": 9,
 "priority": "normal"
+},
+{
+"id": "6c1b7e8eb4c7",
+"url": "https://www.ynetnews.com/article/bk8hapolqg",
+"title": "UN nuclear watchdog chief calls war with Iran a ‘waste of time’",
+"summary": "Rafael Grossi, head of the IAEA, tells The New York Times that the June 2025 Israeli and US strikes significantly set back Iran’s nuclear program, but the current war has had no meaningful impact and talks over enriched uranium appear to have stalled",
+"ts": 1796951682,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796952665.9879074,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "b96c85e862a7",
+"url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china",
+"title": "Nvidia's Huang pledges new safeguards to prevent chip smuggling to China",
+"summary": "Nvidia chief Jensen Huang pledged Thursday to overhaul the company's supply chain to prevent advanced AI chips from reaching China illegally, as lawmakers scrutinised his relationship with a woman suspected of links to Chinese intelligence and questioned his handling of national security risks.",
+"ts": 1796951674,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/ad00195a-f4d3-11f1-8965-f7e012e49acf/w:1024/p:16x9/6698a4b01151bed0736e8b97752caf5f8b130b65.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1796952665.987912,
+"rank": 1,
+"priority": "normal",
+"update_of": "7e0f60d0ffb4",
+"previous_post": {
+"id": "7e0f60d0ffb4",
+"fa_title": "اعتراف مدیرعامل انویدیا به نشت تراشه‌های پیشرفته به چین",
+"paras": [
+"جنسن هوانگ، مدیرعامل شرکت انویدیا، در جلسه غیرعلنی کمیته اطلاعات مجلس نمایندگان آمریکا اعتراف کرد که تراشه‌های این شرکت به چین منحرف شده‌اند. وی با تأیید این نشت، اظهار داشت که پیچیدگی زنجیره تأمین تراشه‌ها باعث بروز این اتفاق شده اما این موضوع توجیه‌پذیر نیست و امنیت ملی آمریکا را به خطر می‌اندازد.",
+"هوانگ در اظهارات خود تأکید کرد که انویدیا با قوانین کنترل صادرات مطابقت دارد و با وزارت دادگستری همکاری کامل داشته است. با این حال، وی اذعان کرد که انطباق با قوانین به تنهایی کافی نیست و شرکت در حال اتخاذ یک مدل امنیتی جدید است که می‌توانست از نگرانی‌های مربوط به انحراف تراشه‌ها جلوگیری کند.",
+"مدیرعامل انویدیا همچنین به روابط شخصی خود با مدیرعامل یک شرکت سنگاپوری که از مشتریان انویدیا بوده اشاره کرد و آن را یک اشتباه شخصی و قضاوت نادرست امنیتی خواند. این جلسه در حالی برگزار شد که نگرانی‌ها درباره دسترسی چین به فناوری‌های پیشرفته آمریکایی در کانون توجه کمیته‌های نظارتی قرار دارد."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "e547ad2f2545",
-"url": "https://www.defenseone.com/threats/2026/12/cyber-command-defense-hackers/417726/",
-"title": "Foreign hackers targeted Cyber Command: sources",
-"summary": "Some intrusion attempts appear to have used a modified version of Artex, an AI hacking tool linked to a Chinese engineer.",
-"ts": 1796950800,
-"date_verified": true,
-"img": "https://cdn.defenseone.com/media/img/cd/2026/12/10/GettyImages_2300322205-1/large.jpg",
-"source": "Defense One",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796951741.513501,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "حمله هکری به فرماندهی سایبری آمریکا با ابزارهای مبتنی بر هوش مصنوعی",
-"paras": [
-"منابع آگاه گزارش داده‌اند که فرماندهی سایبری ایالات متحده هدف حملات هکرهای خارجی قرار گرفته است. به گفته این منابع، مهاجمان احتمالا از نسخه‌ای تغییریافته از «آرتکس» (Artex)، یک ابزار تست امنیت سایبری مبتنی بر هوش مصنوعی، برای نفوذ به شبکه‌های این فرماندهی استفاده کرده‌اند.",
-"گمانه‌زنی‌ها حاکی از آن است که هکرهای مرتبط با دولت چین عامل این نفوذ بوده‌اند. ابزار آرتکس که تابستان گذشته توسط یک مهندس چینی منتشر شد، اگرچه از دسترس خارج شده، اما پیش از آن هزاران بار کپی و توسط هکرهای تحت حمایت دولت‌ها و مجرمان سایبری برای حملات دیجیتال تسلیحاتی شده است.",
-"هنوز مشخص نیست چه میزان از داده‌های فرماندهی سایبری در این نفوذ در معرض دسترسی قرار گرفته است. در رویدادی جداگانه، وزارت دفاع آمریکا نیز دستور داده است برخی پلتفرم‌های مهندسی نرم‌افزار خود را به دلیل تلاش‌های هکری برای نفوذ به زنجیره تأمین نرم‌افزار پنتاگون، آفلاین کنند."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "fb6e9f9d9ed0",
-"url": "https://www.twz.com/air/f-15s-could-carry-a-whopping-70-laser-guided-rockets-with-new-adapters",
-"title": "F-15s Could Carry A Whopping 70 Laser-Guided Rockets With New Adapters",
-"summary": "The U.S. Air Force has shown off an adapter that allows seven-shot 70mm rocket pods to be loaded onto fighters via launch rails originally designed to fire air-to-air missiles like the AIM-9 and AIM-120 . This opens up options for even larger loads of laser-guided Advanced Precision Kill Weapon System II (APKWS II) rockets, which could be especially valuable for drone-hunting missions . For instance, with the adapters, an F-15 could be able to carry up to 10 pods, five under each wing, for a total of 70 rockets. Rocket pods with the adapters are seen in a picture, seen in part at the top of this story and below, released today through Chief of Staff of the Air Force Gen. Kenneth S. Wilsbach’s official account on X . USAF “Very important test missions are being done at Eglin [Air Force Base in Florida] to support our warfighters!” an accompanying post on X reads. “I appreciate Airmen taking measured risk and moving fast.” The picture shows one LAU-131-series rocket pod with the adapter on display on a stand. Another adapter-equipped pod is seen in the background, loaded on a missile rail under the right wing of an F-15C Eagle fighter. The jet also has at least two more LAU-131s on a triple ejector rack (TER) on the main pylon under its right wing. The pods can be attached to TERs and other standard bomb racks using their integrated lugs. A closer look at the pod on the stand, offering a better view of the adapter. USAF Whether there are plans to integrate the rockets on the F-15C, specifically, is unknown. The Air Force continues to move ahead with the phased retirement of the entire F-15C fleet, but a number of them remain in service, including in the test and evaluation community. At least one of these jets is still flying with the 96th Test Wing , which is based at Eglin. TWZ has reached out for more details about this adapter and the status of its development. The 96th, as well as other entities at Eglin, has been deeply involved in expanding the number of Air Force aircraft capable of employing APKWS II rockets in the air-to-air role in recent years. Urgent demands for additional capacity to respond to drone threats in the Middle East have been a key driver. Longer-range one-way attack drones are often employed in that region, and a growing number of other hotspots globally, in large waves to overwhelm defenders. The Air Force’s F-16C Vipers were the first to receive the air-to-air APKWS II capability, but the F-15E Strike Eagle subsequently became a particular focal point for those efforts. TWZ was first to report on both of these developments last year , and has been closely following the growing use of APKWS II as an anti-drone weapon in the air and on the ground . Ukraine was actually first to use APKWS II against drones in combat, but in the surface-to-air mode . U.S. Air Force F-16Cs on patrol somewhere in the Middle East in February 2025. The jet in front carries AIM-9M and AIM-9X Sidewinders, as well as AIM-120s. The one behind has a load of AIM-9Xs, AIM-120s, and APKWS II rockets. USAF In the specific context of the F-15 family, Strike Eagles have been flying operational missions in the Middle East loaded down with APKWS II rockets for more than a year now. The typical drone-hunting loadout that has been seen to date includes six seven-shot pods, three on the pylon under each wing, for a total of 42 rockets. The jets also carry up to four more traditional air-to-air missiles, a mixture of AIM-9 Sidewinders and AIM-120 Advanced Medium Range Air-to-Air Missiles (AMRAAM), on a pair of launch rails mounted on either side of each of those pylons. Four additional AIM-120s can be loaded on stations on the Strike Eagle’s conformal fuel tanks. This already gives the F-15E a whopping 50 opportunities, in total, to engage aerial targets. An F-15E Strike Eagle forward-deployed in the Middle East with a drone-hunting loadout that includes six seven-shot 70mm rocket pods, four AIM-9X Sidewinders, and four AIM-120 AMRAAMs. CENTCOM If the F-15E is cleared to carry additional rocket pods on the launch rails on both sides of its underwing pylons, this would enable a new loadout that trades four AIM-9s and/or AIM-120s for 28 more rockets per sortie. The total number of engagement opportunities would rise to 74. The underwing launch rails used on the F-15E (and the F-15C) are part of the larger Missile Rail Launcher (MRL) family , versions of which are used on other tactical jets across the U.S. military. This also now includes the Air Force’s new F-15EX Eagle IIs , which come with two more underwing stations compared to the Strike Eagle, and each one can be configured with two launch rails. If the outer wing stations can support the weight and aerodynamics of the pods, this might translate to a total load of up to 14 seven-shot pods, or 98 rockets. An F-15EX carrying a full load of inert AIM-120s during a test flight. USAF Other members of the MRL family are found on F-16 Vipers , as well as F/A-18C/D Hornets, F/",
-"ts": 1796950179,
-"date_verified": true,
-"img": "https://www.twz.com/wp-content/uploads/2026/12/F-15-rocket-pods-missile-rail-adapter.jpg?quality=85",
-"source": "The War Zone",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1796950857.472963,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "افزایش توان رزمی اف-۱۵ با حمل ۷۰ راکت هدایت‌شونده",
-"paras": [
-"نیروی هوایی ایالات متحده آداپتور جدیدی را آزمایش کرده که امکان نصب غلاف‌های هفت‌تایی راکت ۷۰ میلی‌متری را بر روی ریل‌های پرتاب موشک‌های هوا‌به‌هوا فراهم می‌کند. این فناوری به جنگنده‌های اف-۱۵ اجازه می‌دهد تا ۷۰ راکت هدایت‌شونده «ای‌پی‌کی‌دبلیواس ۲» را حمل کنند که قابلیتی کلیدی برای مقابله با پهپادها محسوب می‌شود.",
-"این آزمایش‌ها در پایگاه نیروی هوایی اگلین انجام شده و هدف آن پاسخ به نیاز فوری برای مقابله با تهدیدات پهپادی در خاورمیانه است. پیش از این، جنگنده‌های اف-۱۵ئی استرایک ایگل با حمل ۴۲ راکت در شش غلاف، در ماموریت‌های ضدپهپادی در منطقه عملیاتی بوده‌اند که با این آداپتور جدید، ظرفیت درگیری آن‌ها به ۷۴ هدف افزایش می‌یابد.",
-"طراحی این آداپتورها به گونه‌ای است که می‌تواند بر روی انواع ریل‌های پرتاب موشک در جنگنده‌های اف-۱۶، اف/ای-۱۸ و حتی اف-۱۵ئی‌اکس نیز نصب شود. این توسعه نظامی، عمق زرادخانه جنگنده‌های تاکتیکی آمریکا را در ماموریت‌های ضدپهپادی به شکل قابل توجهی افزایش می‌دهد."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "0018904240ed",
 "url": "https://www.arabnews.com/world/us-air-force-restricts-software-delivery-platform-after-chinese-code-discovery-sources-say-3016059",
@@ -4224,38 +4210,6 @@
 "paras": [
 "نیروی هوایی ایالات متحده دسترسی به پلتفرم تحویل نرم‌افزار خود موسوم به «پلتفرم وان» را پس از کشف کدهای ساخت چین در برنامه‌های آن محدود کرد. این اقدام در پی نگرانی‌های امنیتی و پس از آن صورت گرفت که یک شرکت هوش مصنوعی از وجود این کدها خبر داد.",
 "این محدودیت در ادامه اقدامات امنیتی مشابه برای پلتفرم «کلود وان» اعمال شده است. نیروی هوایی آمریکا در حال رسیدگی به آسیب‌پذیری‌هایی است که می‌تواند به دشمنان خارجی اجازه دهد از سیستم‌های نرم‌افزاری این نیرو سوءاستفاده کنند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "e0cc9ffd9de5",
-"url": "https://www.newarab.com/news/reactions-pour-eisenkot-becomes-pm-hamas-vows-resistance",
-"title": "Reactions pour in as Eisenkot becomes PM, Hamas vows resistance",
-"summary": "Reactions have poured in from around the world as new Israeli Prime Minister Gadi Eisenkot won a key Knesset vote ousting former Prime Minister Benjamin Netanyahu, with Hamas vowing to continue its \"resistance\" against Israel. In a statement issued on Tuesday, Hamas wrote that \"our Palestinian people will continue their resistance, holding fast to their full national rights\". \"Changing faces or governments within the Zionist entity does not alter its reality as a settler-colonial replacement project.\" The Ramallah-based Palestinian Authority said that it hoped new Israeli Prime Minister Gadi Eisenkot would be a \"genuine partner\" for peace between Israelis and Palestinians based on a two-state solution. \"We look forward to having a genuine partner in Israel with whom we can forge a 'peace of the brave,' based on the two-state solution,\" PA vice president Hussein al-Sheikh said on X. Meanwhile, Israel's new Foreign Minister Yair Lapid spoke to Emirati top diplomat Abdullah bin Zayed Al Nahyan, writing on X: \"The minister invited me to visit the United Arab Emirates soon, and I will do so.\" Lapid also spoke with his Bahraini counterpart. European reactions In Europe, several heads of state as well as EU officials offered their congratulations, including British Prime Minister Andy Burnham, who said he hoped for a \"new phase\" in relations after tensions over the war in Gaza. \"Now is the time for change and the beginning of a new phase in UK-Israel relations and I will reach out to the new prime minister in that spirit,\" Burnham said in a statement. \"I hope this can be a moment that helps to reinvigorate the two-state solution, end the humanitarian crisis in Gaza and secure peace and security for both Israelis and Palestinians.\" German Chancellor Frederich Merz wrote on X: \"I look forward to working with you to open a promising new chapter in German-Israeli relations,\" while French President Emmanuel Macron also took to X, writing \"I wish for a new chapter in relations between France and Israel, in the service of peace and security for all.\" Ursula von der Leyen offered her congratulations on X, writing: \"Congratulations to Gadi Eisenkot on becoming Israel's new Prime Minister. Let's seize this opportunity to reset relations between Europe and Israel.\" \"You can count on Europe's continued commitment to Israel's security.\" She was echoed by European Council President Antonio Costa, who said he looked forward to discussing regional security with Eisenkot. \"The European Union is committed to lasting peace and stability in the Middle East, which can only be achieved through dialogue and diplomacy,\" Costa wrote on social media. \"I look forward to engaging with PM Eisenkot soon to discuss EU-Israel relations and the broader regional security situation.\" US, India and elsewhere Elsewhere around the world, US President Donald Trump offered his own congratulations to Eisenkot, according to the Israeli embassy in Washington. \"Prime Minister Eisenkot thanked President Trump for his commitment to Israel's security, and stressed that Israel views the United States as a key partner in addressing the security and diplomatic challenges in the region,\" the embassy statement said. Eisenkot and Trump agreed to stay in contact, the embassy said. The call was first reported by Axios. The US embassy in Israel also issued congratulations, saying: \"The United States looks forward to continuing our close partnership with Israel and advancing our shared priorities and interests, including coordination on countering Iranian aggression, expanding the Abraham Accords and implementing the president's 20-point Gaza Peace Plan.\" Alongside the US, Indian PM Narendra Modi took to X to offer his congratulations, writing: \"I look forward to working with him to take our Special Strategic Partnership to new heights for the benefit of our peoples and for regional peace and stability.\" Meanwhile, Australian PM Anthony Albanese said that he looked forward to working with Eisenkot's government.",
-"ts": 1796946690.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796949048.6677048,
-"rank": 1,
-"priority": "normal",
-"update_of": "a6df1ee3b55c",
-"previous_post": {
-"id": "a6df1ee3b55c",
-"fa_title": "پارلمان اسرائیل با رای اعتماد به گادی ایزنکوت، به دوران نتانیاهو پایان داد",
-"paras": [
-"پارلمان اسرائیل (کنست) روز پنجشنبه با برگزاری جلسه رای‌گیری، به دولت جدید به نخست‌وزیری گادی ایزنکوت، ژنرال پیشین ارتش، رای اعتماد داد. این تصمیم به دوران طولانی حضور بنیامین نتانیاهو در قدرت پایان داد.",
-"در این رای‌گیری، ۵۸ نماینده به کابینه ایزنکوت رای مثبت و ۵۰ نماینده رای منفی دادند، در حالی که ۱۲ نماینده نیز یا غایب بودند و یا از رای دادن خودداری کردند. ایزنکوت متعهد شده است که شکاف‌های داخلی اسرائیل را ترمیم کرده و جایگاه بین‌المللی این کشور را بازسازی کند."
-]
-},
-"limited_access": true,
-"fa_title": "واکنش‌ها به نخست‌وزیری ایزنکوت: از تبریک ترامپ تا تأکید حماس بر ادامه مقاومت",
-"paras": [
-"در حالی که دونالد ترامپ و مقامات اروپایی پیروزی گادی ایزنکوت در پارلمان اسرائیل را تبریک گفتند، حماس با رد تغییر دولت در اسرائیل، بر تداوم «مقاومت» تأکید کرد.",
-"ترامپ در تماس تلفنی با ایزنکوت بر تعهد خود به امنیت اسرائیل تأکید کرد و دو طرف توافق کردند که در ارتباط باقی بمانند. در همین حال، تشکیلات خودگردان فلسطین ابراز امیدواری کرد که ایزنکوت شریکی برای راهکار دو دولتی باشد."
 ],
 "format_version": 3,
 "short_format": true
@@ -4296,9 +4250,6 @@
 }
 ],
 "posted_titles": [
-"Israeli gunfire kills Palestinian child in northern Gaza",
-"USAF ‘Nuclear Sniffer’ aircraft was spotted near Russia’s coast during 13-hour flight from UK",
-"CENTCOM says blockade cost Iran over $35b. in oil revenue, Iran may enter 2027 with none",
 "Trump welcomes Gadi Eisenkot as Israel's next prime minister: 'He'll be excellent'",
 "Outgoing Israeli ministers refuse handover ceremonies, call Eisenkot government illegitimate",
 "Qatar budget deficit balloons as Iran war weighs on finances",
@@ -4355,13 +4306,16 @@
 "Controversy over ultra-Orthodox Jews’ military draft exemption spills into Israel’s new government",
 "Iran war live: Tehran closes some schools to save energy as shortages hit",
 "Analysis-Israel's new leader offers Trump openings on Gaza, Iran diplomacy",
-"Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details"
+"Defense policy bill would block Trump’s ‘Department of War’ rebranding and push for Iran war details",
+"Foreign hackers targeted Cyber Command: sources",
+"F-15s Could Carry A Whopping 70 Laser-Guided Rockets With New Adapters",
+"Reactions pour in as Eisenkot becomes PM, Hamas vows resistance"
 ],
 "usage": {
 "day": "2026-12-10",
 "gemini-3.5-flash-lite": 45,
 "gemini-3.5-flash": 6,
-"gemini-3.1-flash-lite": 37
+"gemini-3.1-flash-lite": 38
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -4389,38 +4343,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "e5182e16f5a2",
-"source": "Arab News",
-"fa_title": "شهادت یک کودک فلسطینی در شمال غزه بر اثر تیراندازی اسرائیل",
-"paras": [
-"منابع فلسطینی اعلام کردند که نظامیان ارتش اسرائیل روز پنج‌شنبه در شهر بیت‌لاهیا واقع در شمال نوار غزه، یک کودک فلسطینی را به ضرب گلوله به شهادت رساندند.",
-"این رویداد در جریان آتش‌بس شکننده‌ای رخ داد که از اکتبر ۲۰۲۵ به اجرا درآمده است. از زمان آغاز این آتش‌بس، مقامات بهداشتی غزه جان باختن شمار زیادی از فلسطینیان را ثبت کرده‌اند."
-],
-"fingerprint": "351b40dedadcdccd08cae4a05f0c8ab8a2be95ac3fecea80689f3a280a4b0ad2"
-},
-{
-"id": "5fa2f0ae276a",
-"source": "AIRLIVE",
-"fa_title": "پرواز نادر هواپیمای شناسایی اتمی آمریکا در نزدیکی سواحل روسیه",
-"paras": [
-"یک فروند هواپیمای ویژه تشخیص تشعشعات اتمی نیروی هوایی ایالات متحده روز چهارشنبه در مأموریتی ۱۳ ساعته بر فراز دریای بارنتز در نزدیکی سواحل شمالی روسیه به پرواز درآمد. این پرواز چند روز پس از انفجار مرگبار در یک مرکز تحقیقات تسلیحات هسته‌ای روسیه انجام شد.",
-"این هواپیمای بوئینگ WC-135R موسوم به «استشمام‌کننده اتمی»، پایگاه میدن‌هال بریتانیا را به مقصد آب‌های قطبی شمال روسیه ترک کرد و در ارتفاع پایین اقدام به نمونه‌برداری جوی برای کشف ذرات رادیواکتیو و ایزوتوپ‌ها نمود.",
-"این پرواز در حالی انجام شد که اخیراً در پی انفجاری در تأسیسات تحقیقات فیزیک تجربی در ساروف روسیه، چندین نفر از جمله چند پژوهشگر کشته شدند. مقامات آمریکایی هنوز درباره هدف دقیق این پرواز اظهارنظری نکرده‌اند."
-],
-"fingerprint": "6d85b4e10ca2f4b7c550e7cdf5ef8cee95d27d08a2471616c5c19ed62cf4e92a"
-},
-{
-"id": "c845a1d4653e",
-"source": "Jerusalem Post",
-"fa_title": "سنتکام: بلوکای دریایی بیش از ۳۵ میلیارد دلار درآمد نفتی را از ایران سلب کرد",
-"paras": [
-"فرماندهی مرکزی ایالات متحده (سنتکام) اعلام کرد که محاصره دریایی آمریکا بیش از ۳۵ میلیارد دلار درآمد نفتی را از ایران دریغ کرده و تهران ممکن است سال ۲۰۲۷ را بدون هیچ‌گونه درآمد نفتی آغاز کند.",
-"در حالی که واشنگتن به فشارها و عملیات خود برای جلوگیری از انتقال پول و تسلیحات به ایران ادامه می‌دهد، مقامات آمریکایی از تداوم حفاظت از کشتی‌ها در تنگه هرمز و کمک به شرکای منطقه‌ای برای صادرات نفت خبر دادند.",
-"بر اساس ارزیابی‌های وزارت خزانه‌داری آمریکا، از اواخر اوت محموله جدیدی روی نفتکش‌ها بارگیری نشده و فروش نفت ایران به شدت تحت تأثیر تحریم‌ها و اقدامات نظارتی قرار گرفته است."
-],
-"fingerprint": "47de11ce265c9044889af1265f02eae6e24736f9ca066422f2627f417de252d2"
-},
 {
 "id": "b9bc4f2df800",
 "source": "ynet",
@@ -5020,6 +4942,38 @@
 "این لایحه همچنین دولت را ملزم می‌کند تا جزئیات دقیق هزینه‌های مربوط به جنگ با ایران را ارائه دهد."
 ],
 "fingerprint": "f5959bece1abfaf3ada7216b7a78f2539257197e918b7c70d1a813e966970853"
+},
+{
+"id": "e547ad2f2545",
+"source": "Defense One",
+"fa_title": "حمله هکری به فرماندهی سایبری آمریکا با ابزارهای مبتنی بر هوش مصنوعی",
+"paras": [
+"منابع آگاه گزارش داده‌اند که فرماندهی سایبری ایالات متحده هدف حملات هکرهای خارجی قرار گرفته است. به گفته این منابع، مهاجمان احتمالا از نسخه‌ای تغییریافته از «آرتکس» (Artex)، یک ابزار تست امنیت سایبری مبتنی بر هوش مصنوعی، برای نفوذ به شبکه‌های این فرماندهی استفاده کرده‌اند.",
+"گمانه‌زنی‌ها حاکی از آن است که هکرهای مرتبط با دولت چین عامل این نفوذ بوده‌اند. ابزار آرتکس که تابستان گذشته توسط یک مهندس چینی منتشر شد، اگرچه از دسترس خارج شده، اما پیش از آن هزاران بار کپی و توسط هکرهای تحت حمایت دولت‌ها و مجرمان سایبری برای حملات دیجیتال تسلیحاتی شده است.",
+"هنوز مشخص نیست چه میزان از داده‌های فرماندهی سایبری در این نفوذ در معرض دسترسی قرار گرفته است. در رویدادی جداگانه، وزارت دفاع آمریکا نیز دستور داده است برخی پلتفرم‌های مهندسی نرم‌افزار خود را به دلیل تلاش‌های هکری برای نفوذ به زنجیره تأمین نرم‌افزار پنتاگون، آفلاین کنند."
+],
+"fingerprint": "dfee26e4ae08c926fe90b68d290fe770116ce6547f9c9227d0c263fb58aa8510"
+},
+{
+"id": "fb6e9f9d9ed0",
+"source": "The War Zone",
+"fa_title": "افزایش توان رزمی اف-۱۵ با حمل ۷۰ راکت هدایت‌شونده",
+"paras": [
+"نیروی هوایی ایالات متحده آداپتور جدیدی را آزمایش کرده که امکان نصب غلاف‌های هفت‌تایی راکت ۷۰ میلی‌متری را بر روی ریل‌های پرتاب موشک‌های هوا‌به‌هوا فراهم می‌کند. این فناوری به جنگنده‌های اف-۱۵ اجازه می‌دهد تا ۷۰ راکت هدایت‌شونده «ای‌پی‌کی‌دبلیواس ۲» را حمل کنند که قابلیتی کلیدی برای مقابله با پهپادها محسوب می‌شود.",
+"این آزمایش‌ها در پایگاه نیروی هوایی اگلین انجام شده و هدف آن پاسخ به نیاز فوری برای مقابله با تهدیدات پهپادی در خاورمیانه است. پیش از این، جنگنده‌های اف-۱۵ئی استرایک ایگل با حمل ۴۲ راکت در شش غلاف، در ماموریت‌های ضدپهپادی در منطقه عملیاتی بوده‌اند که با این آداپتور جدید، ظرفیت درگیری آن‌ها به ۷۴ هدف افزایش می‌یابد.",
+"طراحی این آداپتورها به گونه‌ای است که می‌تواند بر روی انواع ریل‌های پرتاب موشک در جنگنده‌های اف-۱۶، اف/ای-۱۸ و حتی اف-۱۵ئی‌اکس نیز نصب شود. این توسعه نظامی، عمق زرادخانه جنگنده‌های تاکتیکی آمریکا را در ماموریت‌های ضدپهپادی به شکل قابل توجهی افزایش می‌دهد."
+],
+"fingerprint": "50ef791d7723650fbb298c7573a8932bc67c24e81bbaf5fad3c6ab54853a0bad"
+},
+{
+"id": "e0cc9ffd9de5",
+"source": "The New Arab",
+"fa_title": "واکنش‌ها به نخست‌وزیری ایزنکوت: از تبریک ترامپ تا تأکید حماس بر ادامه مقاومت",
+"paras": [
+"در حالی که دونالد ترامپ و مقامات اروپایی پیروزی گادی ایزنکوت در پارلمان اسرائیل را تبریک گفتند، حماس با رد تغییر دولت در اسرائیل، بر تداوم «مقاومت» تأکید کرد.",
+"ترامپ در تماس تلفنی با ایزنکوت بر تعهد خود به امنیت اسرائیل تأکید کرد و دو طرف توافق کردند که در ارتباط باقی بمانند. در همین حال، تشکیلات خودگردان فلسطین ابراز امیدواری کرد که ایزنکوت شریکی برای راهکار دو دولتی باشد."
+],
+"fingerprint": "4e8cc54b8adeb2f756feaa8d56be5ae752015e595d4a019c6a924feb6fe17be1"
 }
 ],
 "uncertain": [
@@ -5444,9 +5398,9 @@
 }
 ],
 "sent_times": [
-1796950857.8850036,
-1796950860.3301497,
-1796950862.7182715
+1796952666.6507802,
+1796952669.2195733,
+1796952671.7793548
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
