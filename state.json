@@ -1,10 +1,5 @@
 {
 "seen": {
-"8e90a0d03ffa": 1796772660.8944857,
-"44eb19468ee7": 1796772660.8944862,
-"296c6597e880": 1796772660.8944874,
-"ad4067d9a989": 1796772660.8944876,
-"32836a5c706f": 1796772660.8944883,
 "093fb8327f38": 1796773541.2085407,
 "0b613254e93d": 1796773541.2085419,
 "9419b77005a6": 1796773541.2085423,
@@ -3607,7 +3602,11 @@
 "02a8b19d53de": 1797031848.932196,
 "807be34a61cf": 1797031848.932197,
 "6eade842df45": 1797031848.9321976,
-"264f6f24689d": 1797031848.9321983
+"264f6f24689d": 1797031848.9321983,
+"4608be81fa91": 1797032740.9481819,
+"f8f465e4dfb5": 1797032740.9481828,
+"ee4916066539": 1797032740.9481833,
+"ac2148dbb16f": 1797032740.948184
 },
 "pending": [
 {
@@ -3719,6 +3718,31 @@
 "added": 1797031848.932192,
 "rank": 2,
 "priority": "normal"
+},
+{
+"id": "f8f465e4dfb5",
+"url": "https://www.arabnews.com/world/us-gunman-wearing-swastika-armor-kills-one-in-targeted-attack-on-milwaukee-mosque-3016161",
+"title": "US gunman wearing swastika armor kills one in targeted attack on Milwaukee mosque",
+"summary": "A 19-year-old gunman wearing swastika-emblazoned armor fatally shot one person and wounded another outside the Milwaukee Islamic Dawah Center in a targeted attack on the Muslim community. The suspect was subsequently shot by an individual at the scene, preventing further harm, but later succumbed to his injuries. Local authorities, including the FBI, are investigating the incident, which has drawn widespread condemnation from community leaders and officials.",
+"ts": 1797032211.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797032740.9481761,
+"rank": 0,
+"priority": "normal",
+"update_of": "4eaf40ac4eef",
+"previous_post": {
+"id": "4eaf40ac4eef",
+"fa_title": "حمله مسلحانه به مرکز اسلامی در میلواکی آمریکا با دو کشته",
+"paras": [
+"در پی تیراندازی روز جمعه در مرکز اسلامی «دعوه» در شهر میلواکی ایالت ویسکانسین، دست‌کم دو نفر از جمله فرزند امام جماعت این مرکز کشته شدند. ویدیوهای منتشر شده از صحنه جرم، فرد ضارب را نشان می‌دهد که توسط حاضران مهار شده است.",
+"ضارب که هنوز هویتش توسط پلیس اعلام نشده، پیش از حمله اقدام به پخش زنده اینترنتی کرده بود. وی مانیفستی ۱۲ صفحه‌ای با عنوان «خورشید دوباره طلوع خواهد کرد» منتشر کرده که در آن با ادبیات نژادپرستانه، انگیزه‌های خود را «دفاع از نژاد سفید» و مخالفت با مهاجرت عنوان کرده است.",
+"این حادثه در حالی رخ داد که گروه‌های حقوق بشری نسبت به افزایش لفاظی‌های ضداسلامی در فضای سیاسی آمریکا هشدار داده بودند. مقامات محلی از جمله شهردار میلواکی و سناتورهای ایالتی ضمن محکوم کردن این حمله، بر حمایت از جامعه مسلمانان و همکاری با نهادهای امنیتی برای بررسی ابعاد این حادثه تأکید کردند."
+]
+}
 }
 ],
 "ready": [
@@ -3929,7 +3953,7 @@
 "gemini-3.5-flash-lite": 27,
 "gemini-3.5-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 46,
+"gemini-3.1-flash-lite": 47,
 "gemini-3.6-flash": 4
 },
 "exhausted": {
