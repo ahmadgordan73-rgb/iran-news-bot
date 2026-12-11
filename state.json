@@ -1,7 +1,5 @@
 {
 "seen": {
-"e359ec6336ee": 1796748334.0171916,
-"9f47f35a7eae": 1796748334.0179079,
 "57811650bace": 1796748345.4646945,
 "8a22214d5902": 1796748345.4646962,
 "eb4c067c5f2a": 1796748345.4646964,
@@ -3635,7 +3633,18 @@
 "5f576914117e": 1797006647.297578,
 "6dbcaca435f0": 1797006647.2975783,
 "e872dc8b480f": 1797006647.2975786,
-"96767bb0683c": 1797006647.2975793
+"96767bb0683c": 1797006647.2975793,
+"be57acdd14e6": 1797007531.8617656,
+"eda2470930b5": 1797007531.8621771,
+"eda2224f78c2": 1797007539.0841708,
+"25d0871cead6": 1797007539.084172,
+"37bebe5bebc3": 1797007539.0841722,
+"909a51adee14": 1797007539.0841725,
+"3f592057cb80": 1797007539.0841727,
+"a32f4e58a4f8": 1797007539.0841737,
+"6d91a12aa660": 1797007539.084174,
+"3f991e834c8d": 1797007539.0841742,
+"2b9dc954c639": 1797007539.0841749
 },
 "pending": [
 {
@@ -3928,6 +3937,46 @@
 "added": 1797000347.9538782,
 "rank": 6,
 "priority": "normal"
+},
+{
+"id": "eda2224f78c2",
+"url": "https://www.politico.eu/article/ukrainian-general-among-4-dead-in-central-kyiv-car-blast/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+"title": "Ukrainian general among 4 dead in central Kyiv car blast",
+"summary": "A car bombing in Kyiv on Friday killed four people including a Ukrainian general, a lieutenant colonel and a major. Authorities identified Brigadier General Serhii Sirchenko, Lieutenant Colonel Bohdan Kalyniuk and Major Viktor Romaniuk and former National Guard member Serhii Ohii, according to a law enforcement official speaking to POLITICO on condition of anonymity. “A passenger car has exploded in the center of the capital. This is not connected to an attack on the city,” Kyiv Mayor Vitali Klitschko wrote on Telegram. Sirchenko, who was awarded the title of Hero of Ukraine in 2023, was a senior commander in Ukraine’s military leadership. As deputy head of the Northern Operational Command, he helped oversee the defense of northern Ukraine, including the region around Kyiv. Ukraine’s Prosecutor General’s Office is treating the explosion as a “terrorist attack” and has opened an investigation. The blast echoes similar attacks on high-ranking Russian military officials, for which investigators suspected Kyiv . In December 2025, a car bomb in Moscow killed Russian Lieutenant General Fanil Sarvarov. Since then, several other Russian servicemen, including a colonel , have been killed in similar explosions. Authorities have not established a motive or identified any suspects in the attack.",
+"ts": 1797007299,
+"date_verified": true,
+"img": "",
+"source": "Politico Europe",
+"country": "بلژیک",
+"lang": "انگلیسی",
+"added": 1797007539.0841622,
+"rank": 0,
+"priority": "normal",
+"update_of": "19e27a755716",
+"previous_post": {
+"id": "19e27a755716",
+"fa_title": "شناسایی هویت فرماندهان ارشد نظامی در انفجار خودرو در کی‌یف",
+"paras": [
+"گزارش‌های تکمیلی از انفجار خودرو در مرکز کی‌یف حاکی از آن است که سه تن از کشته‌شدگان، از فرماندهان ارشد ارتش اوکراین بوده‌اند. این افراد شامل سرتیپ سرهی سیرچنکو، معاون فرمانده عملیاتی شمال، سرهنگ دوم بوگدان کالینیوک و سرگرد ویکتور بوریسوویچ رومانیوک هستند.",
+"این حادثه در حالی رخ داد که روسیه حملات موشکی گسترده‌ای را با استفاده از ۱۶ موشک بالستیک در شبانه‌روز گذشته به مناطق مختلف اوکراین انجام داده است. دادستانی کل اوکراین این انفجار را یک اقدام تروریستی خوانده و تحقیقات در این زمینه آغاز شده است.",
+"هم‌زمان با این حملات، سفارت ایالات متحده در کی‌یف هشدار امنیتی صادر کرده و فعالیت‌های خود را به حالت تعلیق درآورده است. طبق گزارش‌ها، در حملات اخیر روسیه به مناطق مسکونی و زیرساخت‌های اوکراین، تلفات غیرنظامیان در ماه‌های اخیر افزایش چشمگیری داشته است."
+]
+}
+},
+{
+"id": "2b9dc954c639",
+"url": "https://www.al-monitor.com/originals/2026/12/uae-courts-israels-new-government-iran-cheers-region-reacts-netanyahu-exit",
+"title": "UAE courts Israel’s new government, Iran cheers as region reacts to Netanyahu exit",
+"summary": "The Palestinian Authority expressed hope for progress toward a two-state solution, while Hamas called on the new government to implement the Gaza ceasefire.",
+"ts": 1796997961,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797007539.0841691,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4071,7 +4120,7 @@
 "gemini-3.5-flash-lite": 27,
 "gemini-3.5-flash": 8,
 "gemini-3.7-flash": 1,
-"gemini-3.1-flash-lite": 8,
+"gemini-3.1-flash-lite": 9,
 "gemini-3.6-flash": 4
 },
 "exhausted": {
@@ -4093,7 +4142,7 @@
 },
 "last_alert": 1797004858.010747,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
