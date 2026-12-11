@@ -1,20 +1,5 @@
 {
 "seen": {
-"d8ecb36fc493": 1796724939.837881,
-"3de2a6056851": 1796724939.8386762,
-"40945f7ebcfa": 1796724941.1381748,
-"21a7da330478": 1796724941.1381755,
-"9d0cb881041e": 1796724941.1381757,
-"6bf813497b68": 1796724941.1381762,
-"17f72c0fe2c9": 1796724941.1381764,
-"44dfc83bf5ad": 1796724941.1381767,
-"8453a9c4409e": 1796724941.138178,
-"5d5b7858e76e": 1796724941.1381786,
-"a3f70f6e80f8": 1796724941.1381793,
-"75b788317ec2": 1796724941.13818,
-"19aefd33d0fe": 1796724941.138181,
-"e905a0380468": 1796724941.1381812,
-"1fa0fb316a63": 1796724941.1381817,
 "aa005fb33d97": 1796725844.127841,
 "028185b6b4fe": 1796725844.1278803,
 "f0098d0f1ea1": 1796725844.128445,
@@ -3612,40 +3597,31 @@
 "b188c4fca2d0": 1796983262.680459,
 "7234a35784a7": 1796983262.6804597,
 "f2f2bd9eff55": 1796983262.68046,
-"d88737fee6c5": 1796983262.6804602
+"d88737fee6c5": 1796983262.6804602,
+"8cdf8ef37787": 1796984139.609506,
+"11a219aefbfb": 1796984139.6095097,
+"b478381ff73d": 1796984139.609513,
+"04fbeeb97cd9": 1796984139.6095414,
+"bcfd6d9e2350": 1796984139.6095579,
+"aa96a035f4c9": 1796984139.6095588,
+"095935d12d15": 1796984139.6095598,
+"7590459df05f": 1796984140.938032,
+"b33eff8b9505": 1796984140.9380329,
+"22a929fea689": 1796984140.9380333,
+"515968ee8656": 1796984140.9380345,
+"21b6b266296b": 1796984140.9380348,
+"bcb167fb9630": 1796984140.938035,
+"4a7d43e7ccd3": 1796984140.9380355,
+"e44f2781e335": 1796984140.9380357,
+"5a522de3149c": 1796984140.9380362,
+"b7ebedfe168f": 1796984140.938037,
+"95425609cdda": 1796984140.9380372,
+"6913d4c497f1": 1796984140.9380379,
+"eb54d9c13157": 1796984140.9380386,
+"ef977e889ccf": 1796984140.938039,
+"09ad83bcf10b": 1796984140.9380395
 },
-"pending": [
-{
-"id": "7234a35784a7",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/putin-congratulates-new-israeli-pm-eisenkot-hopes-constructive-ties",
-"title": "Putin congratulates new Israeli PM Eisenkot, hopes for constructive ties",
-"summary": "Putin congratulates new Israeli PM Eisenkot, hopes for constructive ties Russian President Vladimir Putin has congratulated Gadi Eisenkot on becoming the prime minister of Israel, the Kremlin said on Friday. Russia always advocates for peace and stability in the Middle East, and hopes the constructive aspects of its relationship with Israel will continue, Kremlin spokesman Dmitry Peskov told reporters at a daily briefing. Russia cultivated close ties with Israel in the decades following the 1991 collapse of the Soviet Union, but relations have been strained by Israel's actions in Gaza, which Putin has criticised, and by Moscow's increasingly close partnership with Iran. Reporting by Reuters",
-"ts": 1796982713,
-"date_verified": true,
-"img": "",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1796983262.6804502,
-"rank": 0,
-"priority": "normal"
-},
-{
-"id": "b188c4fca2d0",
-"url": "https://www.euronews.com/2026/12/11/israels-new-foreign-minister-lapid-says-he-will-meet-kallas-after-months-of-diplomatic-fre",
-"title": "Israel's new foreign minister Lapid says he will meet Kallas after months of diplomatic freeze",
-"summary": "Repairing strained relations with Europe is likely to be a priority for Gadi Eisenkot's government, Israel's Foreign Ministry Special Envoy Fleur Hassan-Nahoum told Euronews, as the EU's top diplomat held her first talks with Israel's new foreign minister.",
-"ts": 1796982836,
-"date_verified": true,
-"img": "",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1796983262.6804545,
-"rank": 1,
-"priority": "normal"
-}
-],
+"pending": [],
 "ready": [
 {
 "id": "e4340a935610",
@@ -3673,9 +3649,6 @@
 }
 ],
 "posted_titles": [
-"House passes war powers resolution directing Trump to pull out of Iran",
-"Famine threatens besieged city of Taiz in Yemen amid 80% drop in aid trucks, UN warns",
-"Itamar Ben-Gvir pulled Israel to the far right. He’s out, but his influence lingers.",
 "Eisenkot ousts Netanyahu from PM as new Israeli govt takes helm",
 "Nvidia case a 'counterintelligence catastrophe': US lawmaker",
 "Controversy over ultra-Orthodox Jews’ military draft exemption spills into Israel’s new government",
@@ -3732,13 +3705,17 @@
 "Eisenkot’s first day as PM takes him from Western Wall to a memorial for his fallen son",
 "Canada’s MQ-9B drone program adds $54.4M in U.S.-supplied hardware",
 "Israel enshrines 'slow killing' of Palestinian prisoners in law",
-"Carnegie Robotics wins $605.7M deal for U.S. Army autonomous convoy trucks"
+"Carnegie Robotics wins $605.7M deal for U.S. Army autonomous convoy trucks",
+"Putin congratulates new Israeli PM Eisenkot, hopes for constructive ties",
+"Israel's new foreign minister Lapid says he will meet Kallas after months of diplomatic freeze",
+"Latvia’s new drone-hunter platoon holds first live-fire drills"
 ],
 "usage": {
 "day": "2026-12-11",
-"gemini-3.5-flash-lite": 8,
+"gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 6,
-"gemini-3.7-flash": 1
+"gemini-3.7-flash": 1,
+"gemini-3.1-flash-lite": 1
 },
 "exhausted": {},
 "models": {
@@ -3757,41 +3734,10 @@
 },
 "last_alert": 1796947283.651174,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "23ca301dc484",
-"source": "New York Post",
-"fa_title": "تصویب قطعنامه محدودکننده اختیارات جنگی ترامپ در مجلس نمایندگان",
-"paras": [
-"مجلس نمایندگان آمریکا با تصویب قطعنامه‌ای با ۲۱۳ رای موافق در برابر ۲۰۸ رای مخالف، گام دیگری برای محدود کردن اختیارات دونالد ترامپ در جنگ علیه ایران برداشت. چهار نماینده جمهوری‌خواه در این رای‌گیری با دموکرات‌ها همراه شدند تا بر اساس قانون اختیارات جنگی ۱۹۷۳، محدودیت‌هایی بر توانایی رئیس‌جمهور برای عملیات نظامی طولانی‌مدت بدون مجوز کنگره اعمال کنند.",
-"کاخ سفید با رد این قطعنامه، آن را تلاشی برای تضعیف اختیارات قانونی رئیس‌جمهور تحت اصل دوم قانون اساسی خواند و هشدار داد که این اقدام می‌تواند امنیت نیروهای آمریکایی را به خطر بیندازد و در شرایط بحرانی باعث فلج عملیاتی شود.",
-"در حالی که تلاش‌ها برای گنجاندن این محدودیت‌ها در یک بسته قانونی بزرگتر در سنا ناکام ماند، رهبر اکثریت سنا اعلام کرد که برای جلوگیری از تعطیلی دولت، تنها روی لایحه بودجه تمرکز خواهد شد. ترامپ همچنان بر موضع خود مبنی بر تضعیف ایران تاکید دارد."
-],
-"fingerprint": "144960863ba7a7b575a537d7d5c391e81c4105ffba21d177379eae72127d48b2"
-},
-{
-"id": "320869668725",
-"source": "Arab News",
-"fa_title": "هشدار سازمان ملل درباره خطر قحطی در شهر تعز یمن",
-"paras": [
-"سازمان ملل متحد هشدار داد که به دلیل محدودیت‌های اعمال‌شده توسط انصارالله یمن بر دسترسی‌های بشردوستانه و تجاری، ورود کامیون‌های حامل کالا به شهر محاصره‌شده تعز ۸۰ درصد کاهش یافته است.",
-"این محدودیت‌ها باعث افزایش ۱۵۰ درصدی هزینه‌های حمل‌ونقل کالا از بندر عدن به این شهر شده و قیمت مواد غذایی اساسی را به شدت افزایش داده است که خطر قحطی را برای ساکنان این منطقه تشدید می‌کند."
-],
-"fingerprint": "967f9045fdbdcccfbe1132b884ee48ac9cf80aa9bde64734e0e185ee6770f06c"
-},
-{
-"id": "59eab283e636",
-"source": "New York Times",
-"fa_title": "ایتمار بن‌گویر از کابینه جدید اسرائیل کنار رفت",
-"paras": [
-"ایتمار بن‌گویر، وزیر امنیت ملی تندرو اسرائیل، در پی نتایج انتخابات ملی از ائتلاف جدید کنار گذاشته شد. کارشناسان معتقدند تشکیل دولت بدون حضور او، رویکردی میانه‌روتر برای اسرائیل به همراه خواهد داشت.",
-"اگرچه بن‌گویر از قدرت خارج شده، اما تحلیلگران بر این باورند که نفوذ سیاسی و ایدئولوژیک او همچنان در فضای سیاسی اسرائیل باقی خواهد ماند."
-],
-"fingerprint": "e65371a34ead7752698ee84c02879c2ec0fac47af071ae91cd214875152085f1"
-},
 {
 "id": "688ee857be87",
 "source": "The New Arab",
@@ -4389,6 +4335,39 @@
 "به‌کارگیری این سامانه با هدف حذف خستگی رانندگان و کاهش خطرات برای خدمه انجام می‌شود و فرماندهان انتظار دارند ظرفیت جابه‌جایی پیوسته آماد را تا ۵۰ درصد افزایش دهد. ارتش آمریکا قصد دارد نخستین واحدهای عملیاتی مجهز به این سامانه ترابری را تا سه‌ماهه دوم سال مالی ۲۰۲۷ تجهیز کند."
 ],
 "fingerprint": "bcbc151bbc3b97f9e13d783bd01e9b554b5cfd2d6c5f9d389ea68c862c648692"
+},
+{
+"id": "7234a35784a7",
+"source": "Middle East Eye",
+"fa_title": "پیام تبریک پوتین به آیزنکوت و ابراز امیدواری برای روابط سازنده",
+"paras": [
+"ولادیمیر پوتین، رئیس‌جمهور روسیه، در پیامی انتخاب گادی آیزنکوت به عنوان نخست‌وزیر جدید اسرائیل را تبریک گفت. کرملین اعلام کرد که مسکو همواره بر صلح و ثبات در خاورمیانه تأکید دارد.",
+"دیمیتری پسکوف، سخنگوی کرملین، ابراز امیدواری کرد که جنبه‌های سازنده در روابط روسیه و اسرائیل تداوم یابد. این در حالی است که روابط دو طرف در سال‌های اخیر به دلیل تحولات غزه و همکاری‌های نزدیک مسکو با ایران دچار تنش شده است.",
+"روسیه پس از فروپاشی شوروی روابط نزدیکی با اسرائیل برقرار کرده بود، اما اقدامات اخیر اسرائیل در غزه و نزدیکی راهبردی روسیه به ایران، این مناسبات را با چالش‌های جدی مواجه کرده است."
+],
+"fingerprint": "a683e6f2fdad6b9b4da646d3549fcf088f3fe5b5e3979aefefb5dcf71fec3408"
+},
+{
+"id": "b188c4fca2d0",
+"source": "Euronews",
+"fa_title": "آغاز رایزنی‌های دیپلماتیک اسرائیل و اتحادیه اروپا با روی کار آمدن دولت جدید",
+"paras": [
+"یائیر لاپید، وزیر خارجه جدید اسرائیل، در تماس تلفنی با کایا کالاس، مسئول سیاست خارجی اتحادیه اروپا، بر اهمیت همکاری‌های دوجانبه تأکید کرد. این گفتگو به شش ماه انجماد دیپلماتیک میان دفتر وزیر خارجه اسرائیل و اتحادیه اروپا پایان داد.",
+"فلور حسن‌ناهوم، فرستاده ویژه وزارت خارجه اسرائیل، اعلام کرد که دولت گادی آیزنکوت اولویت خود را ترمیم روابط با اروپا قرار داده است، هرچند انتظار تغییر بنیادین در سیاست‌های کلان اسرائیل وجود ندارد. وی تأکید کرد که اجماع داخلی در اسرائیل بر سر تهدیدات ایران و خلع سلاح حماس همچنان پابرجاست.",
+"در این گفتگوها، موضوعاتی نظیر تحولات ایران، غزه، کرانه باختری، سوریه و لبنان مورد توجه قرار گرفت. همچنین احتمال تشدید اقدامات دولت جدید اسرائیل علیه شهرک‌نشینان متخلف در کرانه باختری به عنوان راهکاری برای کاهش تنش‌ها با اروپا مطرح شده است."
+],
+"fingerprint": "c9a908322e2b1ef140ae26d648b27a1d1c1d756e2801b8b75d574207a28c2724"
+},
+{
+"id": "22a929fea689",
+"source": "Defence Blog",
+"fa_title": "تمرینات عملیاتی یگان شکارچی پهپاد لتونی با استفاده از سامانه‌های بومی",
+"paras": [
+"یگان تخصصی گارد ملی لتونی برای نخستین بار تمرینات تیراندازی زنده علیه اهداف هوایی را با استفاده از پهپادهای رهگیر ساخت داخل به نام ERASER E8 در میدان تیر سِلیا برگزار کرد. این یگان که بخشی از گردان پشتیبانی رزمی است، برای حفاظت از ریگا و مناطق مرزی در برابر تهدیدات پهپادی تشکیل شده است.",
+"در این تمرینات سه روزه، اپراتورها پهپادهای رهگیر مجهز به مواد منفجره را به صورت دستی هدایت کردند. طبق گزارش وزارت دفاع لتونی، اگرچه امکان پرواز خودکار وجود دارد، اما تمرکز بر مهارت‌های دستی اپراتورها در شرایط جوی سرد و محدودیت زمانی بوده است.",
+"شرکت‌های سازنده از جمله ERASER و Origin Robotics در این تمرینات حضور داشتند تا فناوری خود را برای شرایط رزمی بهبود بخشند. طبق اعلام ERASER، نسل فعلی این رهگیرها توانایی شکار پهپادهای انتحاری مشابه شاهد و گران را تا سرعت ۲۰۰ کیلومتر بر ساعت دارند و مدل‌های جدید برای مقابله با اهداف جت‌پرنده در حال توسعه هستند."
+],
+"fingerprint": "68d82a6cffb5d3335a77838583fe41282d0277435514112d23aa382cc719058c"
 }
 ],
 "uncertain": [
@@ -4813,9 +4792,9 @@
 }
 ],
 "sent_times": [
-1796983263.308161,
-1796983265.8614452,
-1796983268.3891063
+1796984181.6930227,
+1796984184.228219,
+1796984186.8243997
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
