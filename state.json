@@ -1,11 +1,5 @@
 {
 "seen": {
-"14ee51a23065": 1796716858.4177477,
-"07927c94b5ea": 1796716858.4177656,
-"a25e294a98f6": 1796716858.4178526,
-"b52c4ee2aa3e": 1796716858.4178536,
-"3cdca7bbeeb3": 1796716858.4178545,
-"337a431dbc8c": 1796716858.4178565,
 "6c77bfb7a353": 1796716865.1077785,
 "8d12dc1e90a7": 1796716865.1077795,
 "95ac45765dff": 1796716865.1077805,
@@ -3637,12 +3631,20 @@
 "be5438d9a189": 1796975135.7447855,
 "3ea00d33a992": 1796975135.744786,
 "cee9e03f7333": 1796975135.7447867,
-"e70b87ca5dbd": 1796975135.7447875
+"e70b87ca5dbd": 1796975135.7447875,
+"4609c7948fdd": 1796976047.6057405,
+"87470f18ff4b": 1796976048.4239926,
+"40e24d46bc13": 1796976048.4239936,
+"92c0f3e6ba28": 1796976048.423994,
+"f9885eb7828d": 1796976048.4239948,
+"9ffc84245267": 1796976048.4239957,
+"90c9906c7722": 1796976048.423996,
+"d653c4e35b70": 1796976048.4239967,
+"9148cbb65fba": 1796976048.4239974
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"US House blocks $1.15 trillion defense bill amid Iran war dispute",
 "UN proposal confirms exit of Lebanon peacekeepers, puts off decision on future support",
 "Israel's Eisenkot enters prime minister's office",
 "Israel's economy poised for post-Netanyahu era",
@@ -3701,22 +3703,17 @@
 "Exclusive-China institute accused of spy links funds research across US, Europe",
 "Israel: Champagne, dancing and flares as Tel Aviv celebrates Netanyahu's exit",
 "Liberman returns as defense minister after eight years, with Iran high on agenda",
-"China congratulates new Israeli leader, says ‘willing to work together’"
+"China congratulates new Israeli leader, says ‘willing to work together’",
+"Europe signals warmer ties with Israel under Eisenkot, but sanctions remain a test"
 ],
 "usage": {
-"day": "2026-12-10",
-"gemini-3.5-flash-lite": 62,
-"gemini-3.5-flash": 6,
-"gemini-3.1-flash-lite": 57
+"day": "2026-12-11",
+"gemini-3.5-flash-lite": 1,
+"gemini-3.5-flash": 1
 },
-"exhausted": {
-"gemini-3.6-flash": true,
-"gemini-3.8-flash": true,
-"gemini-3.7-flash": true,
-"gemini-3.5-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-12-10",
+"day": "2026-12-11",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
@@ -3735,16 +3732,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "9f792cb2fed6",
-"source": "Arab News",
-"fa_title": "مجلس نمایندگان آمریکا لایحه بودجه دفاعی ۱.۱۵ تریلیون دلاری را مسدود کرد",
-"paras": [
-"مجلس نمایندگان آمریکا با مخالفت دموکرات‌ها و برخی از جمهوری‌خواهان، لایحه سیاست نظامی ۱.۱۵ تریلیون دلاری را مسدود کرد.",
-"این تصمیم در شرایطی اتخاذ شده که تنش‌های فزاینده با ایران، وضعیت بودجه وزارت دفاع آمریکا را با پیچیدگی‌های بیشتری مواجه کرده است."
-],
-"fingerprint": "e2332bb1f68b2ac0b16ce79ec8550faef1411e1b6f2c7f118ec52eeed059db61"
-},
 {
 "id": "9c5910dab01a",
 "source": "Arab News",
@@ -4357,6 +4344,17 @@
 "پکن همچنین آمادگی خود را برای تقویت روابط دوجانبه با اسرائیل پس از این تغییرات اعلام کرد."
 ],
 "fingerprint": "a9d73ec76b58bc776b8f4eb16dd497649cd7063d05484001d35a3eb61d2e6ff7"
+},
+{
+"id": "9ffc84245267",
+"source": "ynet",
+"fa_title": "چراغ سبز اروپا به دولت جدید اسرائیل و احتمال به تعویق افتادن تحریم‌ها",
+"paras": [
+"پس از تحلیف دولت جدید اسرائیل به نخست‌وزیری گادی آیزنکوت، رهبران کشورهای مختلف از جمله بریتانیا، فرانسه و مسئول سیاست خارجی اتحادیه اروپا از بهبود روابط استقبال کردند. تغییرات سیاسی در اسپانیا و سوئد نیز می‌تواند موقعیت دیپلماتیک تل‌آویو را در قاره اروپا تقویت کند.",
+"این تغییر فضای سیاسی ممکن است پیشنهاد تعلیق توافق‌نامه شراکت اتحادیه اروپا و اسرائیل را فعلاً متوقف کرده و حضور تل‌آویو را در برنامه پژوهشی «هورایزن اروپا» حفظ کند. با این حال، وزرای خارجه کشورهایی نظیر بلژیک تاکید کرده‌اند که توسعه روابط مشروط به رعایت حقوق بین‌الملل و راه‌حل دو دولتی است.",
+"در خارج از اروپا نیز نخست‌وزیران استرالیا، کانادا و هند بر آمادگی خود برای همکاری با آیزنکوت تاکید کردند. با این وجود، رهبران جهان اعلام کرده‌اند عملکرد دولت جدید را زیر نظر دارند و در صورت عدم تغییر سیاست‌های کلیدی، رژیم تحریم‌ها می‌تواند دوباره به دستور کار بین‌المللی بازگردد."
+],
+"fingerprint": "4ffb861b2ab10dce3454a202efb682c053814188f78c739f73348490621973cd"
 }
 ],
 "uncertain": [
@@ -4781,8 +4779,7 @@
 }
 ],
 "sent_times": [
-1796975138.223293,
-1796975140.7016673
+1796976056.9656
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
