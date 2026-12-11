@@ -3654,7 +3654,13 @@
 "fe03c40d77de": 1796987736.8597164,
 "adf3f131f04b": 1796987736.8597167,
 "f93d9758d7f0": 1796987736.8597171,
-"e9e0deda4601": 1796987736.8597176
+"e9e0deda4601": 1796987736.8597176,
+"d21caa68b3f4": 1796988643.7394829,
+"d64c0f5a2b27": 1796988643.739485,
+"eb135dd7c9b9": 1796988645.0354095,
+"f3b1dd43f7bd": 1796988645.0354102,
+"aec25c407489": 1796988645.0354106,
+"503a0bb6810a": 1796988645.035411
 },
 "pending": [
 {
@@ -3702,6 +3708,21 @@
 "lang": "انگلیسی",
 "added": 1796986863.4222069,
 "rank": 4,
+"priority": "normal"
+},
+{
+"id": "aec25c407489",
+"url": "https://www.arabnews.com/middle-east/israeli-forces-kill-newlywed-palestinian-in-west-bank-raid-3016104",
+"title": "Israeli forces kill newlywed Palestinian in West Bank raid",
+"summary": "A newlywed Palestinian man was killed during an Israeli military raid in the West Bank. The incident occurred shortly after Gadi Eisenkot took office as Israel’s prime minister.",
+"ts": 1796987648.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1796988645.0354075,
+"rank": 0,
 "priority": "normal"
 }
 ],
@@ -3843,7 +3864,7 @@
 ],
 "usage": {
 "day": "2026-12-11",
-"gemini-3.5-flash-lite": 12,
+"gemini-3.5-flash-lite": 13,
 "gemini-3.5-flash": 7,
 "gemini-3.7-flash": 1,
 "gemini-3.1-flash-lite": 1
