@@ -1,26 +1,5 @@
 {
 "seen": {
-"d273902a7c6c": 1796744741.3288903,
-"50c31c1a4704": 1796744741.3290675,
-"f48d8fd8492e": 1796744742.632489,
-"6476edf1ab30": 1796744742.6324897,
-"2fdca54f4361": 1796744742.6324906,
-"f4e7b51e1909": 1796744742.6324914,
-"32b0294f4c24": 1796744742.6324916,
-"3009dc600cfc": 1796744742.6324925,
-"91b3a17ad984": 1796744742.6324928,
-"b53cb26c5ba7": 1796744742.6324933,
-"bdd9c8c41cb7": 1796744742.6324935,
-"3a93cb824ddb": 1796744742.6324944,
-"cf8c0ed0780d": 1796744742.6324954,
-"c3d7ed961fc5": 1796744742.632496,
-"6b659cd63d3d": 1796744742.6324966,
-"772f4732533a": 1796744742.6324973,
-"b8a11cf2f512": 1796744742.632498,
-"71126b47259b": 1796744742.6324987,
-"435b626a6bfa": 1796744742.632499,
-"f1ad05ff5c3a": 1796744742.6324992,
-"a9c12968086c": 1796745648.476171,
 "a908d3d02a1f": 1796745660.6905658,
 "8ef0654ab8d4": 1796745660.690567,
 "840b3a58ab9b": 1796745660.6905673,
@@ -3652,7 +3631,19 @@
 "70f2bbb6abd0": 1797003937.6386797,
 "1fd780c7a0bd": 1797003937.6386805,
 "e311211d0256": 1797003937.6386812,
-"b6d094dd6804": 1797003937.638682
+"b6d094dd6804": 1797003937.638682,
+"66ca5b360093": 1797004855.79412,
+"185bd1260f71": 1797004855.7941215,
+"01137d469ce7": 1797004855.7941225,
+"443e0afea54a": 1797004855.794123,
+"4f5ed1e559c3": 1797004855.7941232,
+"afa17d6ef3cd": 1797004855.7941241,
+"b2e19a1a8707": 1797004855.7941244,
+"418b92f447c7": 1797004855.7941246,
+"02cb65de0a18": 1797004855.794125,
+"8389ac2cce3a": 1797004855.794126,
+"ac472261b5bc": 1797004855.7941265,
+"2e318adec71b": 1797004855.7941267
 },
 "pending": [
 {
@@ -3979,6 +3970,21 @@
 "added": 1797003937.6386719,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "443e0afea54a",
+"url": "https://defence-blog.com/northrop-tests-new-missile-made-to-hit-mobile-air-defenses/",
+"title": "Northrop tests new missile made to hit mobile air defenses",
+"summary": "Northrop Grumman and the U.S. Air Force have flight-tested the Stand-In Attack Weapon, a new air-to-ground missile being developed for the F-35A, in a developmental test that validated “critical guidance, navigation and mission execution functions,” the company said Friday. The flight also demonstrated the weapon’s “integrated performance,” according to Northrop Grumman, which called the test […]",
+"ts": 1797004121,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797004855.7941165,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4005,28 +4011,6 @@
 ],
 "format_version": 3,
 "short_format": false
-},
-{
-"id": "36c290e051df",
-"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-11/ty-article/.premium/israels-ambassador-to-washington-offers-eisenkot-his-resignation/000001a2-6559-d148-a9b7-e7db1c010000",
-"title": "Israel's ambassador to Washington says he will step down in coming weeks",
-"summary": "",
-"ts": 1796997050,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-655c-d148-a9b7-e7de19c10000/07/bd/4a3d8def48dfa699b23a770179ec/468459.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1796997714.7251847,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "استعفای سفیر اسرائیل در واشنگتن در هفته‌های آینده",
-"paras": [
-"یحیی‌ئیل لایتر، سفیر اسرائیل در واشنگتن، روز جمعه به گادی آیزنکوت، نخست‌وزیر جدید، اطلاع داد که قصد دارد ظرف هفته‌های آینده از سمت خود کناره‌گیری کند."
-],
-"format_version": 3,
-"short_format": true
 },
 {
 "id": "a3b6fbcf9fb4",
@@ -4148,7 +4132,7 @@
 ],
 "usage": {
 "day": "2026-12-11",
-"gemini-3.5-flash-lite": 24,
+"gemini-3.5-flash-lite": 25,
 "gemini-3.5-flash": 8,
 "gemini-3.7-flash": 1,
 "gemini-3.1-flash-lite": 8,
@@ -4171,7 +4155,7 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1796985057.468749,
+"last_alert": 1797004858.010747,
 "preferred_models": {
 "lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
@@ -5254,13 +5238,31 @@
 ],
 "format_version": 3,
 "short_format": true
+},
+{
+"id": "36c290e051df",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-11/ty-article/.premium/israels-ambassador-to-washington-offers-eisenkot-his-resignation/000001a2-6559-d148-a9b7-e7db1c010000",
+"title": "Israel's ambassador to Washington says he will step down in coming weeks",
+"summary": "",
+"ts": 1796997050,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-655c-d148-a9b7-e7de19c10000/07/bd/4a3d8def48dfa699b23a770179ec/468459.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1796997714.7251847,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "استعفای سفیر اسرائیل در واشنگتن در هفته‌های آینده",
+"paras": [
+"یحیی‌ئیل لایتر، سفیر اسرائیل در واشنگتن، روز جمعه به گادی آیزنکوت، نخست‌وزیر جدید، اطلاع داد که قصد دارد ظرف هفته‌های آینده از سمت خود کناره‌گیری کند."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"sent_times": [
-1797003048.0796764,
-1797003050.4322479,
-1797003052.8354506
-],
+"sent_times": [],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
