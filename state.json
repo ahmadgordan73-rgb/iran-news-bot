@@ -3692,12 +3692,15 @@
 "46dd324a2859": 1796971553.982184,
 "d8ef470322b8": 1796971553.982435,
 "6ec13b2359dd": 1796971553.9824367,
-"fbdb7e0a2faa": 1796971555.9178734
+"fbdb7e0a2faa": 1796971555.9178734,
+"79d77982a636": 1796972452.9385426,
+"eb602b8de54b": 1796972452.9385448,
+"c0ef971b7c4e": 1796972452.9385452,
+"7827e9159ec3": 1796972452.9385455
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"GOP revolt stymies Mike Johnson's final legislative push",
 "Israel parliament approves Eisenkot as prime minister, ousting Netanyahu",
 "Zelenskyy on losing faith in Trump, arguing with Kushner and resisting Putin",
 "Macron congratulates Eisenkot, hopes for ‘new chapter’ in France-Israel relations",
@@ -3756,11 +3759,12 @@
 "Can a government-backed telecoms company weaken Yemen’s Houthis?",
 "China teases with “pentamaran” strike USV concept in Zhuhai show",
 "Russian strikes kill four in Ukraine",
-"Salman Rushdie’s attacker praises for Hezbollah before 10 extra years tacked onto prison sentence"
+"Salman Rushdie’s attacker praises for Hezbollah before 10 extra years tacked onto prison sentence",
+"Exclusive-China institute accused of spy links funds research across US, Europe"
 ],
 "usage": {
 "day": "2026-12-10",
-"gemini-3.5-flash-lite": 55,
+"gemini-3.5-flash-lite": 57,
 "gemini-3.5-flash": 6,
 "gemini-3.1-flash-lite": 57
 },
@@ -3790,16 +3794,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "05c6fac8c2a8",
-"source": "Axios",
-"fa_title": "بن‌بست در مجلس نمایندگان آمریکا؛ ناکامی جانسون در پیشبرد لوایح دفاعی",
-"paras": [
-"تلاش‌های مایک جانسون، رئیس مجلس نمایندگان آمریکا، برای تصویب لوایح کلیدی پایان سال با شورش جمهوری‌خواهان و شکست در رای‌گیری‌های رویه‌ای متوقف شد. این لوایح شامل قانون مجوز دفاع ملی (NDAA) و تمدید بخش ۷۰۲ قانون نظارت بر اطلاعات خارجی است.",
-"جانسون که در پی تصویب جداگانه لوایح سیاستی از بودجه است، با مخالفت محافظه‌کاران روبروست. این در حالی است که سنا به دنبال بسته‌ای شامل بودجه پنتاگون در ازای محدودیت عملیات تهاجمی علیه ایران بود."
-],
-"fingerprint": "9c3d540930c39e5cbbe94995880fefbc0de68b2a2ff69976c9a33892ecd336ed"
-},
 {
 "id": "a6df1ee3b55c",
 "source": "France 24",
@@ -4411,6 +4405,17 @@
 "قاضی فدرال با اشاره به عدم پشیمانی متهم، حکم ۳۶۰ ماه زندان را صادر کرد که ۱۰ سال آن پس از پایان محکومیت ایالتی او اجرا خواهد شد."
 ],
 "fingerprint": "09c2d50cedeee7e7ff4cac9f1b8ef1d122eb88a4367d5a7a3d6101254e547069"
+},
+{
+"id": "eb602b8de54b",
+"source": "Al-Monitor",
+"fa_title": "تأمین مالی پژوهش‌های غربی توسط نهاد چینی متهم به جاسوسی",
+"paras": [
+"بر اساس بررسی پایگاه‌های داده دانشگاهی، یک مؤسسه چینی که به داشتن ارتباط با سرویس اطلاعاتی چین متهم شده، پژوهش‌هایی را در حوزه‌های مختلف از جمله رمزنگاری و فناوری رادارگریزی در آمریکا، اروپا و سایر مناطق تأمین مالی کرده است.",
+"سازمان امنیت داخلی بریتانیا پیش‌تر اعلام کرده بود که مؤسسه عمومی فناوری چین پیوندهای قوی با سرویس اطلاعاتی پکن دارد و هدف اصلی آن تأمین مالی پژوهش‌ها برای ارتقای توانمندی‌های جاسوسی فنی است.",
+"یافته‌های جدید نشان می‌دهد بیش از ۲۶۰ مقاله پژوهشی بین‌المللی با حمایت این مؤسسه منتشر شده که ده‌ها مورد آن شامل دانشگاه‌های ایالات متحده و کشورهای مختلف اروپایی و آسیایی می‌شود."
+],
+"fingerprint": "286dfb89185278a6e3487bcf9b13463ef5997fe63511ca20d3c77329d47462a3"
 }
 ],
 "uncertain": [
@@ -4835,8 +4840,8 @@
 }
 ],
 "sent_times": [
-1796970660.230041,
-1796971557.7444901
+1796971557.7444901,
+1796972454.6545923
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
