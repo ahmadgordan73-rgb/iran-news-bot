@@ -3371,7 +3371,16 @@
 "04a2d02cd25f": 1797085849.4659965,
 "159deaa0b700": 1797085851.982796,
 "14e5890bea49": 1797085851.9827974,
-"866da6cd0250": 1797085851.9827976
+"866da6cd0250": 1797085851.9827976,
+"9c4a86b32614": 1797086730.4048204,
+"1e2fd6bca59c": 1797086730.4048219,
+"ee9aa2dd2ab7": 1797086730.4048314,
+"b902bd793561": 1797086737.0142148,
+"369a842b7cd9": 1797086737.0142157,
+"9dcc8b068550": 1797086737.0142162,
+"f0dc9da9c855": 1797086737.0142171,
+"e24f53b7c693": 1797086737.0142183,
+"52721e034a5f": 1797086737.0142186
 },
 "pending": [
 {
@@ -3387,6 +3396,60 @@
 "lang": "انگلیسی",
 "added": 1797085851.9827929,
 "rank": 0,
+"priority": "normal"
+},
+{
+"id": "369a842b7cd9",
+"url": "https://www.newarab.com/news/houthis-say-55-killed-prison-strike-yemen",
+"title": "Houthis say 55 killed in prison strike in Yemen",
+"summary": "Yemen's Houthis on Saturday reported a Saudi strike on Sanaa and raised the toll from another airstrike on a prison a day earlier to 55, as emergency workers searched for survivors. An AFP journalist in Sanaa heard an explosion and saw a plume of smoke rise as the Iran-backed Houthis' Al-Masirah TV reported a Saudi strike on a poultry slaughterhouse that killed one person. The Houthis and Saudi Arabia, which supports Yemen's internationally recognised government, have exchanged intensifying attacks with the group, recently hitting two skyscrapers in the heart of Riyadh, months after a four-year truce unravelled. \"Fifty-five bodies were recovered and 27 wounded were treated as a result of the Saudi enemy's air strikes on the security and intelligence correctional facility\" in Saada, the Houthis' Saba news agency said, quoting a security source. Al-Masirah TV said rescuers were still looking for survivors in the rubble on Saturday morning. On Friday, the Houthis issued evacuation warnings for Riyadh's financial district and Jeddah port, after the group and its official media reported deadly air raids on Sanaa, Hodeida and Saada, where the prison was struck. Al-Masirah TV had released footage of the attack in Saada, birthplace of the group, showing a small, concrete building that had partly collapsed into rubble and twisted metal. Rescuers could be seen helping a man, injured and covered in dust, rise from the rubble and carrying him on a stretcher, while bodies were being recovered and trucked away. Early on Saturday, the Saudi-led coalition fighting the Houthis said its forces intercepted several ballistic missiles and drones fired by the group at Riyadh, along with a drone over western Saudi Arabia. The coalition intervened in Yemen in early 2015, months after the Houthis seized the capital Sanaa, forcing out the internationally recognised government. The war, which claimed hundreds of thousands of lives and sparked a major humanitarian crisis, reignited in July after four years of relative peace following a truce in 2022.",
+"ts": 1797086141.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797086737.0142062,
+"rank": 0,
+"priority": "normal",
+"update_of": "6317c0b4f7d1",
+"previous_post": {
+"id": "6317c0b4f7d1",
+"fa_title": "ده‌ها کشته در حمله به زندانی در یمن",
+"paras": [
+"وزارت بهداشت انصارالله یمن اعلام کرد در پی حمله به زندانی در این کشور، ده‌ها نفر جان خود را از دست داده‌اند.",
+"انصارالله یمن مسئولیت این حمله مرگبار را متوجه عربستان سعودی دانسته است؛ این حادثه چند روز پس از حمله این گروه به یک برج آسمان‌خراش مهم در قلب پایتخت عربستان رخ می‌دهد."
+]
+}
+},
+{
+"id": "b902bd793561",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/west-bank-hospitals-doctors-and-patients-are-paying-price-austerity",
+"title": "In West Bank hospitals, doctors and patients are paying the price of austerity",
+"summary": "In West Bank hospitals, doctors and patients are paying the price of austerity In his latest article for Middle East Eye, Dr Hazim Faisal Abusondos, a physician who works in the emergency room and oncology ward at Dura Hospital in the occupied West Bank, writes that doctors are working amid a financial and operational crisis that tests their ability to deliver safe care every day. \"The financial crisis facing the Palestinian Authority cannot be understood without acknowledging Israel's withholding and deductions of Palestinian clearance revenues, known as maqasa, a major source of public income,\" Abusondos argues, adding that \"the continued withholding of these revenues has severely constrained the government's ability to meet its financial obligations.\" Read more: In West Bank hospitals, doctors and patients are paying the price of austerity Palestinian refugees protest in Nablus, in the occupied West Bank, on 29 November 2026 against the closure of an Unrwa hospital in Qalqilya and cuts to health services and staff (Nasser Ishtayeh/SOPA Images via Reuters Connect)",
+"ts": 1797086620,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797086737.0142121,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "e24f53b7c693",
+"url": "https://www.arabnews.com/world/uganda-pulls-air-force-personnel-from-somalia-after-fatal-crash-3016212",
+"title": "Uganda pulls air force personnel from Somalia after fatal crash",
+"summary": "KAMPALA: Uganda’s military said on Saturday it was withdrawing its air force personnel from Somalia a day after two Ugandan pilots died in a helicopter crash in the Horn of Africa country. The crash of the Somali military helicopter killed a total of 11 people, including the pilots. Somalia’s defense minister said an “engine malfunction” was to blame. The helicopter went down near the southwestern city of Baidoa, most of which was captured less than a week ago by forces loyal to an ousted",
+"ts": 1797085898.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797086737.0142136,
+"rank": 2,
 "priority": "normal"
 }
 ],
@@ -3528,7 +3591,7 @@
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 27,
+"gemini-3.1-flash-lite": 28,
 "gemini-3.7-flash": 3,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 8,
