@@ -1,19 +1,5 @@
 {
 "seen": {
-"bb6ea99b605a": 1796816732.1562662,
-"d16fc8c6b003": 1796816751.549611,
-"acc8b9c847a4": 1796816751.5496123,
-"cd85a515d2f9": 1796816751.549613,
-"ac9ec9dc8513": 1796816751.5496142,
-"343f9e5965da": 1796816751.5496147,
-"7465da22485f": 1796816751.5496151,
-"4af62ab24092": 1796816751.5496159,
-"865864d034e7": 1796816751.549616,
-"42c747150229": 1796816751.5496163,
-"3ba9d4d8197d": 1796816751.5496168,
-"a2f241c60656": 1796816751.549617,
-"b66b781a1bdc": 1796816751.549618,
-"27d5bb279437": 1796816751.5496185,
 "97dcb70362b1": 1796817671.9617422,
 "6a3b4e464603": 1796817671.961743,
 "63f1c53afe34": 1796817671.9617436,
@@ -3455,13 +3441,46 @@
 "88f50e94ead3": 1797074143.488784,
 "b69f32106459": 1797075042.3100204,
 "c09ac696c142": 1797075045.3988686,
-"a478b03685e3": 1797075045.39887
+"a478b03685e3": 1797075045.39887,
+"20d26fb2ac68": 1797075938.1153867,
+"7638ba5449f9": 1797075938.1153886,
+"89e0d82c7710": 1797075943.8441334,
+"6dc8d0078c0e": 1797075943.8441348,
+"f4318b321487": 1797075943.8441355,
+"19d800bd8e42": 1797075943.8441358,
+"6317c0b4f7d1": 1797075943.844136,
+"2c24a87895a6": 1797075943.8441372,
+"d313888bbfb4": 1797075943.8441374,
+"a1dc3d08dc06": 1797075943.8441377,
+"11fa03b33c97": 1797075943.8441381
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "6317c0b4f7d1",
+"url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+"title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
+"summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
+"ts": 1797075282,
+"date_verified": true,
+"img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Yemen-prison-btpc/12int-Yemen-prison-btpc-mediumSquareAt3X.jpg",
+"source": "New York Times",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797075943.8441322,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "ده‌ها کشته در حمله به زندانی در یمن",
+"paras": [
+"وزارت بهداشت انصارالله یمن اعلام کرد در پی حمله به زندانی در این کشور، ده‌ها نفر جان خود را از دست داده‌اند.",
+"انصارالله یمن مسئولیت این حمله مرگبار را متوجه عربستان سعودی دانسته است؛ این حادثه چند روز پس از حمله این گروه به یک برج آسمان‌خراش مهم در قلب پایتخت عربستان رخ می‌دهد."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"Saudi FM condemns Israeli incursion into Syria",
-"Israel’s reservists are furious over the ultra-Orthodox draft bill, so why is the IDF chief silent?",
 "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
 "Iranian dual citizen living the high life in ritzy LA enclave learns fate for scheme to send millions to Tehran",
 "Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says",
@@ -3519,15 +3538,17 @@
 "Syria’s new regime faces an old problem as jihadists within its ranks threaten Israel",
 "Everyone gets promoted: Israel's career army is falling apart",
 "Russia-Ukraine War Persists Despite Nearly Two Years Of U.S.-Led Talks",
-"Egypt's Sisi congratulates Eisenkot on election victory, reaffirms commitment to peace in Middle East"
+"Egypt's Sisi congratulates Eisenkot on election victory, reaffirms commitment to peace in Middle East",
+"Trump wants Poland in the G20. Russia is standing in the way.",
+"Sisi reaffirms Egypt's 'enduring commitment' to peace in Middle East as Eisenkot takes office"
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 15,
+"gemini-3.1-flash-lite": 16,
 "gemini-3.7-flash": 3,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 8,
-"gemini-3.5-flash": 1
+"gemini-3.5-flash": 2
 },
 "exhausted": {},
 "models": {
@@ -3550,27 +3571,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "ecdc19ccc2d3",
-"source": "Arab News",
-"fa_title": "محکومیت ورود نظامی اسرائیل به سوریه توسط وزیر خارجه عربستان",
-"paras": [
-"وزارت خارجه عربستان سعودی اعلام کرد فیصل بن فرحان، وزیر خارجه این کشور، در گفت‌وگوی تلفنی با اسعد الشیبانی، همتای سوری خود، ورود نظامی اسرائیل به خاک سوریه را محکوم کرده است.",
-"وزیر خارجه عربستان ضمن ابراز مخالفت با هرگونه نقض حاکمیت و تمامیت ارضی سوریه، بر حمایت ریاض از امنیت و ثبات این کشور و محکومیت حملات علیه غیرنظامیان تأکید کرد."
-],
-"fingerprint": "6c11bd49abe9f94b2b34b049641ffda527ab6732ec90618531af5ccd2d05ddc8"
-},
-{
-"id": "54a272254699",
-"source": "ynet",
-"fa_title": "بحران نیروی انسانی در ارتش اسرائیل و سکوت رئیس ستاد کل",
-"paras": [
-"ارتش اسرائیل با کمبود شدید ۷۵۰۰ سرباز رزمی و ۵۰۰۰ نیروی پشتیبانی رزمی مواجه است. با وجود گذشت بیش از ۱۱۰۰ روز از آغاز جنگ، فشارهای ناشی از خدمت سربازی و فقدان طرحی برای گسترش دایره سربازگیری، خشم نیروهای ذخیره و خانواده‌های نظامیان را برانگیخته است.",
-"طرح پیشنهادی دولت برای سربازگیری، با انتقاد شدید مواجه شده است؛ چرا که منتقدان آن را نه یک قانون سربازی، بلکه «قانون فرار از خدمت» می‌دانند که معافیت‌های گسترده‌ای برای طلاب مدارس مذهبی یهودی در نظر گرفته و فاقد مکانیزم اجرایی یا ضمانت‌های قانونی برای جذب نیرو است.",
-"در حالی که نیازهای عملیاتی ارتش تغییری نکرده، سکوت «ایال زمیر»، رئیس ستاد کل ارتش اسرائیل، در برابر این قانون بحث‌برانگیز، به نگرانی‌ها دامن زده است. منتقدان معتقدند او باید با صراحت از نیاز ارتش به نیروی انسانی دفاع کند و در کنار سربازانی بایستد که بار اصلی جنگ را به دوش می‌کشند."
-],
-"fingerprint": "2ddfffc07297e9b7d250b07e49e94c20634723a77058acc1544f52136e94eac1"
-},
 {
 "id": "5e3e02d41f16",
 "source": "Breaking Defense",
@@ -4186,6 +4186,28 @@
 "رئیس‌جمهور مصر همچنین بر لزوم اجرای مفاد طرح دونالد ترامپ، رئیس‌جمهور آمریکا در رابطه با غزه، از جمله برقراری آتش‌بس و افزایش کمک‌های بشردوستانه تاکید کرد."
 ],
 "fingerprint": "f0a7e02ec4cc1fddd4bb7a93d73d9d9fd0286c0d7585953852229c75330c956e"
+},
+{
+"id": "6dc8d0078c0e",
+"source": "Politico Europe",
+"fa_title": "مخالفت روسیه با طرح ترامپ برای عضویت دائمی لهستان در گروه ۲۰",
+"paras": [
+"دونالد ترامپ جایگاهی برای لهستان در نشست گروه ۲۰ در نظر گرفته است، اما این کشور برای دائمی کردن عضویت خود در این گروه با چالش‌های جدی مواجه است.",
+"مارچین پشیداچ، مسئول سیاست خارجی دفتر رئیس‌جمهور لهستان، اعلام کرد وارشو در تلاش است تا در نشست هفته آینده میامی حمایت‌ها را برای عضویت دائمی جلب کند، اما این تلاش‌ها با مقاومت روسیه و برخی دیگر از کشورهای بلوک بریکس روبرو شده است.",
+"به گفته این مقام لهستانی، اگرچه مخالفت برخی کشورهای تردیدکننده کاهش یافته، اما روسیه همچنان استثنای اصلی و مخالف سرسخت این پیوستن است."
+],
+"fingerprint": "4fff649ea87c32c62960035651f70e5a47449b0287eb20f2b345ff0578c6a12e"
+},
+{
+"id": "19d800bd8e42",
+"source": "Jerusalem Post",
+"fa_title": "تاکید مجدد السیسی بر پایبندی مصر به پیمان صلح با آغاز به کار آیزنکوت",
+"paras": [
+"عبدالفتاح السیسی، رئیس‌جمهور مصر، هم‌زمان با آغاز به کار گادی آیزنکوت در مقام نخست‌وزیری، در پیامی در شبکه اجتماعی ایکس بار دیگر بر پایبندی قاهره به دستیابی به صلح و ثبات در خاورمیانه تاکید کرد.",
+"رئیس‌جمهور مصر در این پیام بر تعهد کشورش به پیمان صلح مصر و اسرائیل که در سال ۱۹۷۹ امضا شده است تاکید نمود و خواستار تلاش برای دست‌یابی به تسویه عادلانه مسئله فلسطین شد.",
+"السیسی همچنین بر لزوم اجرای مفاد طرح دونالد ترامپ، رئیس‌جمهور آمریکا در رابطه با غزه تاکید کرد و خواستار برقراری آتش‌بس، ارسال کمک‌های بشردوستانه بیشتر و آغاز تلاش‌ها برای بازسازی این منطقه شد."
+],
+"fingerprint": "348290801f2adf13707092dfc657bf55f9cb7716a19f6c908c0591aff55c90bc"
 }
 ],
 "uncertain": [
@@ -4703,7 +4725,9 @@
 }
 ],
 "sent_times": [
-1797075068.0967646
+1797075068.0967646,
+1797075948.7199855,
+1797075951.3291323
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
