@@ -1,6 +1,5 @@
 {
 "seen": {
-"6c504c626c89": 1796797851.2559686,
 "d44eca6acd41": 1796797856.82041,
 "6b4348c812da": 1796797856.8204112,
 "ab7e23576048": 1796797856.8204117,
@@ -3561,12 +3560,15 @@
 "f5205b537b47": 1797056140.5150652,
 "1904f7ef17c6": 1797056140.5150664,
 "311bd8f0b606": 1797056140.515067,
-"0f3bda636251": 1797056140.5150676
+"0f3bda636251": 1797056140.5150676,
+"7551e0f5c65a": 1797057047.8676267,
+"5610f453aeff": 1797057047.8676286,
+"07ba191bf869": 1797057047.8676295,
+"5d7924f1106b": 1797057047.8676305
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Lebanese security forces clash with Hezbollah supporters in Beirut",
 "US lashes out at Russia on Sudan, despite apparent alignment on UAE UN bid",
 "Adversary drone cooperation expands amid new, higher casualty numbers",
 "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
@@ -3625,14 +3627,15 @@
 "Washington distributes draft of ‘Lebanon Sovereignty Initiative’ to garner support for limiting weapons",
 "Death toll from Israeli strikes on Gaza rises to four",
 "How October 7 reshaped the IDF’s Artillery Corps: From training base to combat brigade",
-"EU to test Israel's new government over potential reset"
+"EU to test Israel's new government over potential reset",
+"Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says"
 ],
 "usage": {
 "day": "2026-12-11",
 "gemini-3.5-flash-lite": 27,
 "gemini-3.5-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 82,
+"gemini-3.1-flash-lite": 84,
 "gemini-3.6-flash": 4
 },
 "exhausted": {
@@ -3661,16 +3664,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "202c000e2339",
-"source": "Arab News",
-"fa_title": "درگیری نیروهای امنیتی لبنان با حامیان حزب‌الله در بیروت",
-"paras": [
-"در پی تداوم تنش‌ها میان دولت لبنان و حزب‌الله بر سر توقیف محموله مواد منفجره، حامیان این گروه در حومه‌های مختلف بیروت دست به تظاهرات زدند. این اعتراضات با دخالت نیروهای امنیتی لبنان به درگیری کشیده شد.",
-"این ناآرامی‌ها در حالی تشدید شده است که پیش‌تر حزب‌الله با همراهی جنبش امل، مسیرهای منتهی به مرکز بیروت را مسدود کرده بودند تا مانع برگزاری جلسه کابینه دولت برای رسیدگی به پرونده این محموله شوند. دولت نجیب میقاتی بر پیگیری قضایی این پرونده تأکید دارد."
-],
-"fingerprint": "6898e7880397dc32d8ac627d7ac4a9e6ef5c5414daa035fe888b47b66eaa6279"
-},
 {
 "id": "c722d27d9a1d",
 "source": "Al-Monitor",
@@ -4297,6 +4290,17 @@
 "با این حال، تحلیلگران و برخی دیپلمات‌های اروپایی نسبت به تغییر سیاست‌های کلان اسرائیل تردید دارند. فلور حسن‌ناحوم، فرستاده ویژه اسرائیل در امور تجارت و نوآوری، تأکید کرده است که اجماع داخلی در اسرائیل همچنان بر خلع سلاح حماس و مقابله با جمهوری اسلامی ایران استوار است و انتظار نمی‌رود تغییرات عمده‌ای در راهبرد امنیتی تل‌آویو رخ دهد."
 ],
 "fingerprint": "68da082df8bc431b6c2ae052f05e9688a2e3f1261a9c2507b94db73ce72fab6c"
+},
+{
+"id": "5610f453aeff",
+"source": "Jerusalem Post",
+"fa_title": "وقوع حادثه مشابه برای نفتکش دوم در نزدیکی تنگه هرمز",
+"paras": [
+"سازمان عملیات تجارت دریایی بریتانیا (UKMTO) از وقوع یک حادثه جدید برای نفتکش در نزدیکی تنگه هرمز خبر داد. این کشتی در حین عبور از این منطقه در ۱۵ مایلی شمال شرقی شهر خصب عمان، مورد اصابت یک پرتابه ناشناس قرار گرفت و تمامی خدمه آن در سلامت هستند.",
+"این نهاد دریایی همچنین اعلام کرد که اوایل هفته جاری، یک نفتکش حامل گاز مایع (LNG) نیز در موقعیتی مشابه، در ۹ مایلی شمال شرقی خصب هدف پرتابه ناشناس قرار گرفته و دچار آتش‌سوزی شده بود که در آن حادثه نیز به خدمه آسیبی نرسید.",
+"در همین حال، سپاه پاسداران با تأکید بر کنترل کامل بر تنگه هرمز، به کشتی‌ها هشدار داد برای جلوگیری از خطرات احتمالی، مسیر تردد خود را با نیروهای ایرانی هماهنگ کنند. سخنگوی نظامی ایران نیز از استقرار سامانه‌های جدید برای تقویت نظارت بر این آبراه استراتژیک خبر داد."
+],
+"fingerprint": "ed9b3cc980efe7d66d6c88ed22676bbb90791e925d41869a0d0f86002006e688"
 }
 ],
 "uncertain": [
@@ -4790,9 +4794,7 @@
 }
 ],
 "sent_times": [
-1797055265.6418533,
-1797055268.0947776,
-1797056142.6750998
+1797057054.009037
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
