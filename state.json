@@ -1,10 +1,5 @@
 {
 "seen": {
-"15e7ae8df32a": 1796800535.4410872,
-"c9dc9c609710": 1796800535.4410882,
-"df6b00ab77da": 1796800535.4410884,
-"12c1a6cc9dab": 1796800535.441089,
-"cf114b2902a6": 1796800535.4410896,
 "dec212db05bc": 1796801444.5727787,
 "c1295324235b": 1796801444.5730822,
 "459bbf691b8f": 1796801444.5734863,
@@ -3555,13 +3550,68 @@
 "c88a192b4964": 1797058859.8782053,
 "6e1fdfee4002": 1797058859.8782055,
 "334c89095641": 1797058859.8782058,
-"c9fc7abeb8c1": 1797058859.8782072
+"c9fc7abeb8c1": 1797058859.8782072,
+"be9f6418eb2d": 1797059733.3978486,
+"cee093d75350": 1797059736.2501545,
+"66a1112ccee2": 1797059736.2501554,
+"85e5317a48bc": 1797059736.2501557,
+"d37e715b33cc": 1797059736.2501569,
+"f03b6c5af879": 1797059736.2501574,
+"91f1dee0f28f": 1797059736.2501576,
+"079c6d239f6b": 1797059736.250158,
+"e1403b30a0b7": 1797059736.2501585,
+"5392add6a2ef": 1797059736.2501588
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "5392add6a2ef",
+"url": "https://news.sky.com/story/blast-at-explosives-factory-causes-multiple-injuries-13622884",
+"title": "Blast at explosives factory causes multiple injuries",
+"summary": "Smoke and fire rising from the site of an explosion at an area housing a chemical industrial compound in Baric, Belgrade. Pic: Reuters",
+"ts": 1797055680,
+"date_verified": true,
+"img": "https://e3.365dm.com/26/12/1920x1080/skynews-fire-belgrade_7430974.jpg?20261212071319",
+"source": "Sky News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797059736.2501523,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "انفجار در کارخانه مواد منفجره در بلگراد",
+"paras": [
+"گزارش‌ها حاکی از وقوع انفجار در یک مجتمع صنعتی شیمیایی در منطقه باریک در بلگراد است که منجر به بروز آتش‌سوزی و مجروح شدن تعدادی از افراد شده است."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "66a1112ccee2",
+"url": "https://www.euronews.com/2026/12/12/moroccan-tunisian-and-libyan-jewish-heritage-in-israels-new-government",
+"title": "Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new government",
+"summary": "References to this heritage do not imply that these figures identify as Arab or that their political views are linked to their families’ countries of origin. They refer solely to ancestral ties to Jewish communities that lived in the region before emigrating to Israel.",
+"ts": 1797058956,
+"date_verified": true,
+"img": "https://images.euronews.com/articles/stories/10/03/08/96/1200x675_cmsv2_f1043645-6e8a-541a-9b94-dcf000b9e02c-10030896.jpg",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797059736.2501535,
+"rank": 3,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "نگاهی به ترکیب کابینه جدید اسرائیل و ریشه‌های خاورمیانه‌ای اعضای آن",
+"paras": [
+"با کسب رای اعتماد دولت گادی آیزنکوت در کنست، ترکیب کابینه جدید اسرائیل مورد توجه قرار گرفته است. آیزنکوت، رئیس پیشین ستاد کل ارتش، به عنوان نخست‌وزیر جدید، نخستین فرد با تبار مراکشی است که به این مقام می‌رسد.",
+"علاوه بر آیزنکوت، سایر اعضای کابینه نیز دارای ریشه‌های یهودی از کشورهای خاورمیانه و شمال آفریقا هستند. لیران آویسار بن‌هورین، وزیر دارایی، دارای اصالت مراکشی و تونسی است و مراو بن آری، وزیر گردشگری، نیز ریشه‌های ایرانی و لیبیایی دارد.",
+"این تغییرات در بدنه سیاسی اسرائیل نشان‌دهنده تغییر در ترکیب نخبگان حاکم است که پیش از این عمدتاً در اختیار سیاستمداران با تبار اروپایی بود. این افراد بر اساس پیوندهای اجدادی خود با جوامع یهودی پیش از مهاجرت به اسرائیل معرفی شده‌اند."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"UK prepared to block UAE’s Lana Nusseibeh over Manchester City and Sudan",
-"Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
 "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
 "Israel after Netanyahu: A warm global welcome, but no blank check",
 "U.S. Forces Kill 2 in Strike on Suspected Narco Boat in Eastern Pacific",
@@ -3619,14 +3669,16 @@
 "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says",
 "Trump says Putin agreed to 2 holiday ceasefires with Ukraine, finalized prisoner exchange",
 "Hamas accuses new Israeli government of escalating Gaza attacks 'significantly'",
-"Gaza doctors deliver baby from mother killed in Israeli strike, report says"
+"Gaza doctors deliver baby from mother killed in Israeli strike, report says",
+"Oil prices fall as new Israeli government eases risk of unilateral Iran attack",
+"Palestinian basketball player Musa killed in Israeli attack on Gaza"
 ],
 "usage": {
 "day": "2026-12-11",
 "gemini-3.5-flash-lite": 27,
 "gemini-3.5-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 88,
+"gemini-3.1-flash-lite": 90,
 "gemini-3.6-flash": 4
 },
 "exhausted": {
@@ -3655,28 +3707,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "879adc003772",
-"source": "Middle East Eye",
-"fa_title": "مخالفت بریتانیا با نامزدی دیپلمات اماراتی برای دبیرکلی سازمان ملل",
-"paras": [
-"منابع دولتی بریتانیا اعلام کردند که لندن همچنان با نامزدی لانا نسیبه، دیپلمات اماراتی، برای تصدی پست دبیرکلی سازمان ملل مخالفت می‌کند. این موضع‌گیری با وجود فشارهای دیپلماتیک و مالی امارات و ایالات متحده همچنان پابرجاست.",
-"اد میلیبند، وزیر امور خارجه بریتانیا، به دلیل نقش امارات در تأمین تسلیحات و اعزام مزدور برای نیروهای پشتیبانی سریع در جنگ سودان، قویاً با این انتصاب مخالف است. لندن این اقدامات را زمینه‌ساز جنایات در دارفور می‌داند.",
-"علاوه بر مسائل سودان، گزارش‌ها حاکی از آن است که نخست‌وزیر اندی برنهام نیز به دلیل جنجال‌های پیرامون باشگاه فوتبال منچستر سیتی و تأثیر منفی آن بر اعتبار سیاسی‌اش، نسبت به این نامزدی رویکردی منفی دارد."
-],
-"fingerprint": "b818c538f1df0816bbb9d17b529c3f87081ebf63a610d6da5f98a8bd4557cd54"
-},
-{
-"id": "0a57b018ff2f",
-"source": "Al-Monitor",
-"fa_title": "تهدید انصارالله یمن به حمله به منطقه مالی ریاض و بندر جده",
-"paras": [
-"انصارالله یمن با صدور هشداری فوری، از ساکنان برج‌های منطقه مالی ریاض و بندر جده خواستند تا پیش از آغاز عملیات نظامی، این مناطق را تخلیه کنند. یحیی سریع، سخنگوی نظامی انصارالله، بندر جده را در واکنش به حملات ائتلاف سعودی به بندر حدیده، هدفی مشروع برای نیروهای یمنی اعلام کرد.",
-"در پی این هشدارها، ائتلاف تحت رهبری عربستان سعودی مدعی شد که یک پهپاد انصارالله را در نزدیکی منطقه غربی عربستان رهگیری و منهدم کرده است. همچنین گزارش‌ها حاکی از آن است که این ائتلاف دو موشک بالستیک شلیک‌شده به سمت ریاض را نیز در نیمه‌شب رهگیری کرده است. این تحولات در حالی رخ می‌دهد که تنش‌های مرزی و حملات متقابل میان طرفین در هفته‌های اخیر شدت یافته است.",
-"این تنش‌ها در پی پیشروی‌های انصارالله در سواحل دریای سرخ و نزدیکی به تنگه باب‌المندب و همچنین درگیری‌های منطقه‌ای پس از حملات آمریکا و اسرائیل به ایران، تشدید شده است. بندر جده و منطقه مالی ملک عبدالله در ریاض پیش از این نیز هدف حملات پهپادی و موشکی قرار گرفته بودند که منجر به اختلال در زیرساخت‌های تجاری و انرژی عربستان شده بود."
-],
-"fingerprint": "e9b91950f4fff69ed4a79584dfaed3176cde30bc003003b91967ba7b74cf2ab4"
-},
 {
 "id": "5e3623f69890",
 "source": "France 24",
@@ -4292,6 +4322,27 @@
 "گزارش‌ها حاکی از آن است که این حادثه در جریان بمباران مناطق اسکان آوارگان در جنوب نوار غزه رخ داده است. تاکنون جزئیات بیشتری از وضعیت جسمانی این نوزاد پس از تولد منتشر نشده است."
 ],
 "fingerprint": "a9ec4ace357d835ec052d91f2b361754ee2ab0a54e3c32cae711c8143e1dbea5"
+},
+{
+"id": "079c6d239f6b",
+"source": "Haaretz",
+"fa_title": "کاهش قیمت نفت در پی کاهش تنش‌ها میان ایران و اسرائیل",
+"paras": [
+"قیمت نفت برنت با کاهش ۶ درصدی مواجه شد که تحلیلگران آن را ناشی از مصوبه مجلس نمایندگان آمریکا برای لزوم تایید کنگره جهت ورود به جنگ با ایران و همچنین تغییرات سیاسی در اسرائیل می‌دانند.",
+"با وجود ادامه حملات به کشتی‌رانی در منطقه، تحولات سیاسی اخیر در واشینگتن و تل‌آویو، بازارها را نسبت به کاهش احتمالی تنش‌ها با ایران امیدوار کرده است."
+],
+"fingerprint": "4d4082d6f205a35fa13e72a387c337599515555aba2423b35849e4cd4d45df47"
+},
+{
+"id": "85e5317a48bc",
+"source": "Al Jazeera",
+"fa_title": "کشته شدن بازیکن سابق تیم ملی بسکتبال فلسطین در حملات اسرائیل به غزه",
+"paras": [
+"فدراسیون بسکتبال فلسطین اعلام کرد که موسی خالد موسی، بازیکن سابق تیم ملی بسکتبال این کشور و کاپیتان باشگاه خدمات المغازی، در جریان حملات هوایی ارتش اسرائیل به نوار غزه جان خود را از دست داده است.",
+"این ورزشکار ۳۹ ساله که در پناهگاهی در اردوگاه المغازی حضور داشت، یکی از ۱۰ نفری است که در حملات روز جمعه اسرائیل به نقاط مختلف غزه کشته شدند. او سابقه درخشانی در لیگ‌های بسکتبال غزه و حضور در مسابقات بین‌المللی با تیم ملی فلسطین داشت.",
+"کمیته المپیک فلسطین اعلام کرده است که با شهادت موسی، شمار جان‌باختگان جامعه ورزشی و جوانان غزه از آغاز جنگ به ۱۰۲۳ نفر رسیده است. ارتش اسرائیل تاکنون واکنشی به این گزارش‌ها نشان نداده است."
+],
+"fingerprint": "209c583ec2b232216cef971f2efa5ab7eccb2de4d0bda0fa5a0044598094f1c3"
 }
 ],
 "uncertain": [
@@ -4809,7 +4860,9 @@
 }
 ],
 "sent_times": [
-1797058864.3701642
+1797058864.3701642,
+1797059745.0894313,
+1797059747.529495
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
