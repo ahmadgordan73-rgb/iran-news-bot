@@ -1,17 +1,5 @@
 {
 "seen": {
-"76979eb67188": 1796815843.088843,
-"665c55c1840d": 1796815852.4758546,
-"9f9e401e4c7a": 1796815852.4758556,
-"b50144416be2": 1796815852.4758558,
-"a18109685b3e": 1796815852.4758563,
-"ca550d3e1fa2": 1796815852.4758565,
-"56779744be62": 1796815852.4758568,
-"c4fb95dfeff4": 1796815852.4758577,
-"ea5e9a5af6ca": 1796815852.4758582,
-"059786954e4c": 1796815852.475859,
-"20d26fb2ac68": 1796815852.4758594,
-"7638ba5449f9": 1796815852.4758599,
 "bb6ea99b605a": 1796816732.1562662,
 "d16fc8c6b003": 1796816751.549611,
 "acc8b9c847a4": 1796816751.5496123,
@@ -3464,12 +3452,14 @@
 "59c4fbd29004": 1797074143.4887824,
 "63d5fe544e40": 1797074143.4887826,
 "745058004cc5": 1797074143.488783,
-"88f50e94ead3": 1797074143.488784
+"88f50e94ead3": 1797074143.488784,
+"b69f32106459": 1797075042.3100204,
+"c09ac696c142": 1797075045.3988686,
+"a478b03685e3": 1797075045.39887
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Shooter in swastika body armor kills one person, injures another at Milwaukee mosque",
 "Saudi FM condemns Israeli incursion into Syria",
 "Israel’s reservists are furious over the ultra-Orthodox draft bill, so why is the IDF chief silent?",
 "Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
@@ -3528,14 +3518,16 @@
 "Israel ambassador to US quits after Netanyahu fall",
 "Syria’s new regime faces an old problem as jihadists within its ranks threaten Israel",
 "Everyone gets promoted: Israel's career army is falling apart",
-"Russia-Ukraine War Persists Despite Nearly Two Years Of U.S.-Led Talks"
+"Russia-Ukraine War Persists Despite Nearly Two Years Of U.S.-Led Talks",
+"Egypt's Sisi congratulates Eisenkot on election victory, reaffirms commitment to peace in Middle East"
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 14,
+"gemini-3.1-flash-lite": 15,
 "gemini-3.7-flash": 3,
 "gemini-3.8-flash": 1,
-"gemini-3.6-flash": 8
+"gemini-3.6-flash": 8,
+"gemini-3.5-flash": 1
 },
 "exhausted": {},
 "models": {
@@ -3555,19 +3547,9 @@
 "last_alert": 1797058867.5891879,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.6-flash"
+"flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "04f235abb7d9",
-"source": "Times of Israel",
-"fa_title": "جزئیات جدید از حمله به مرکز اسلامی میلواکی؛ ضارب با جلیقه ضدگلوله نازی بود",
-"paras": [
-"پلیس شهر میلواکی در ایالت ویسکانسین آمریکا اعلام کرد ضارب ۱۹ ساله‌ای که به مرکز اسلامی «دعوه» حمله کرد، با جلیقه ضدگلوله‌ای که نشان «صلیب شکسته» (سواستیکا) روی آن نقش بسته بود، اقدام به تیراندازی کرده است.",
-"بر اساس گزارش‌های تکمیلی، در این حمله هدفمند یک نفر کشته و یک نفر دیگر زخمی شده است. ضارب نیز در جریان درگیری با یکی از حاضران مسلح در محل حادثه، هدف گلوله قرار گرفت و کشته شد."
-],
-"fingerprint": "32f4b5042ec058638b8dc2ee33dcf05cadcb0404cfb2c137d560233203d85b6a"
-},
 {
 "id": "ecdc19ccc2d3",
 "source": "Arab News",
@@ -4194,6 +4176,16 @@
 "این آمارها نشان‌دهنده ناکامی تلاش‌های دیپلماتیک برای کاهش درگیری‌ها و تشدید تلفات انسانی در مناطق جنگی است."
 ],
 "fingerprint": "0a1c3c5a0fe079b04907477327e23737061903662380f90448dd1485019b646c"
+},
+{
+"id": "a478b03685e3",
+"source": "Arab News",
+"fa_title": "تاکید السیسی بر پایبندی مصر به صلح با اسرائیل در پیام تبریک به آیزنکوت",
+"paras": [
+"عبدالفتاح السیسی، رئیس‌جمهور مصر، در پیامی پیروزی گادی آیزنکوت در انتخابات را تبریک گفت و بر پایبندی قاهره به صلح و ثبات در خاورمیانه تاکید کرد. السیسی تصریح کرد که مصر همچنان به اصول پیمان صلح مصر و اسرائیل که نزدیک به ۵۰ سال پیش امضا شده، و همچنین پیشبرد تسویه عادلانه مسئله فلسطین متعهد است.",
+"رئیس‌جمهور مصر همچنین بر لزوم اجرای مفاد طرح دونالد ترامپ، رئیس‌جمهور آمریکا در رابطه با غزه، از جمله برقراری آتش‌بس و افزایش کمک‌های بشردوستانه تاکید کرد."
+],
+"fingerprint": "f0a7e02ec4cc1fddd4bb7a93d73d9d9fd0286c0d7585953852229c75330c956e"
 }
 ],
 "uncertain": [
@@ -4711,9 +4703,7 @@
 }
 ],
 "sent_times": [
-1797073277.8544295,
-1797074163.154782,
-1797074165.634958
+1797075068.0967646
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
