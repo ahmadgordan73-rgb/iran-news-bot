@@ -1,16 +1,5 @@
 {
 "seen": {
-"be9f6418eb2d": 1796799650.3569272,
-"a6839e7534d4": 1796799650.3571568,
-"e98447cbd215": 1796799655.2187436,
-"2f14062f53ca": 1796799655.2187445,
-"70a6f0e14ea8": 1796799655.2187448,
-"0561695bfe22": 1796799655.218745,
-"fbbc329f9614": 1796799655.2187452,
-"11332e0d58b1": 1796799655.2187457,
-"c27349d39833": 1796799655.2187462,
-"96cadd81577b": 1796799655.2187467,
-"4f4a15e0b985": 1796799655.2187474,
 "15e7ae8df32a": 1796800535.4410872,
 "c9dc9c609710": 1796800535.4410882,
 "df6b00ab77da": 1796800535.4410884,
@@ -3560,12 +3549,17 @@
 "d61b8d45a5b9": 1797057938.5710928,
 "992b344dcabf": 1797057938.5710936,
 "ff678f5106d8": 1797057938.5710938,
-"76cec7a69f59": 1797057938.5710943
+"76cec7a69f59": 1797057938.5710943,
+"840f464dca4e": 1797058859.8782039,
+"b515fe052433": 1797058859.8782048,
+"c88a192b4964": 1797058859.8782053,
+"6e1fdfee4002": 1797058859.8782055,
+"334c89095641": 1797058859.8782058,
+"c9fc7abeb8c1": 1797058859.8782072
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
 "UK prepared to block UAE’s Lana Nusseibeh over Manchester City and Sudan",
 "Yemen's Houthis threaten attacks on Riyadh financial district, Jeddah port",
 "Zelensky says proposed holiday ceasefires an opportunity to 'negotiate a lasting peace'",
@@ -3624,14 +3618,15 @@
 "EU to test Israel's new government over potential reset",
 "Oil tanker struck by unknown projectile near entrance to Strait of Hormuz, UKMTO says",
 "Trump says Putin agreed to 2 holiday ceasefires with Ukraine, finalized prisoner exchange",
-"Hamas accuses new Israeli government of escalating Gaza attacks 'significantly'"
+"Hamas accuses new Israeli government of escalating Gaza attacks 'significantly'",
+"Gaza doctors deliver baby from mother killed in Israeli strike, report says"
 ],
 "usage": {
 "day": "2026-12-11",
 "gemini-3.5-flash-lite": 27,
 "gemini-3.5-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 86,
+"gemini-3.1-flash-lite": 88,
 "gemini-3.6-flash": 4
 },
 "exhausted": {
@@ -3654,21 +3649,12 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1797004858.010747,
+"last_alert": 1797058867.5891879,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "b4e7ffbbaa78",
-"source": "Al Jazeera",
-"fa_title": "استقبال شهردار نیویورک از پایان دوران نتانیاهو",
-"paras": [
-"زهران ممدانی، شهردار نیویورک، ضمن استقبال از پایان دوران نخست‌وزیری بنیامین نتانیاهو، تأکید کرد که اولویت اصلی همچنان پایان دادن به جنگ در غزه و پایبندی به قوانین بین‌المللی است."
-],
-"fingerprint": "a55c5395c4bd00d77c7a712013cc6fc7c23f21ec4d14a41ac6ae40e18e67e407"
-},
 {
 "id": "879adc003772",
 "source": "Middle East Eye",
@@ -4295,6 +4281,17 @@
 "سخنگوی حماس همچنین خواستار اقدام فوری برای اجرای توافق آتش‌بس و فعال‌سازی کمیسیون بین‌المللی مسئول نظارت بر نقض‌های صورت گرفته در این منطقه شد. این در حالی است که پیش‌تر آمار شهدا چهار نفر گزارش شده بود که با آمار جدید ۱۳ نفر، افزایش چشمگیری را نشان می‌دهد."
 ],
 "fingerprint": "9e127a5aa9a58456fddbebcccdc86f11deb25b34a34a96ebebfd1a3f2f7f7881"
+},
+{
+"id": "840f464dca4e",
+"source": "Middle East Eye",
+"fa_title": "تولد نوزاد فلسطینی از مادر شهید در پی حمله هوایی اسرائیل به خان‌یونس",
+"paras": [
+"منابع خبری فلسطینی گزارش دادند که در پی حمله هوایی ارتش اسرائیل به چادر آوارگان در منطقه المواسی در غرب خان‌یونس، یک زوج فلسطینی به شهادت رسیدند. در این حمله، راویه عبدالرحمن ابوموسی ۳۷ ساله و همسرش توفیق ابوموسی ۳۸ ساله جان خود را از دست دادند.",
+"تیم‌های پزشکی مستقر در غزه بلافاصله پس از این حادثه، عملیات اورژانسی انجام دادند و موفق شدند نوزاد را از رحم مادر جان‌باخته خارج کنند. این نوزاد زنده به دنیا آمده و برای مراقبت‌های ویژه به دستگاه انکوباتور منتقل شده است.",
+"گزارش‌ها حاکی از آن است که این حادثه در جریان بمباران مناطق اسکان آوارگان در جنوب نوار غزه رخ داده است. تاکنون جزئیات بیشتری از وضعیت جسمانی این نوزاد پس از تولد منتشر نشده است."
+],
+"fingerprint": "a9ec4ace357d835ec052d91f2b361754ee2ab0a54e3c32cae711c8143e1dbea5"
 }
 ],
 "uncertain": [
@@ -4785,12 +4782,34 @@
 ],
 "format_version": 3,
 "short_format": false
+},
+{
+"id": "c88a192b4964",
+"url": "https://www.ynetnews.com/article/r1wetd9x7l",
+"title": "Massive explosion near Serbia’s capital Belgrade leaves hundreds injured",
+"summary": "A powerful explosion at an industrial complex housing chemical plants and an explosives factory was heard kilometers away; hundreds sought medical treatment, authorities ordered evacuations and declared a local emergency, with no deaths reported so far",
+"ts": 1797058288,
+"date_verified": true,
+"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/12/B1x2cP9gQl/B1x2cP9gQl_0_0_405_228_0_large.gif",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797058859.878202,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "انفجار مهیب در مجتمع صنایع دفاعی صربستان",
+"paras": [
+"وقوع انفجاری مهیب در یک مجتمع صنعتی در منطقه باریچ در جنوب غربی بلگراد، پایتخت صربستان، منجر به مجروح شدن صدها نفر شد. این مجتمع شامل کارخانه‌های شیمیایی و یک واحد تولید مواد منفجره برای صنایع دفاعی است که شدت انفجار در آن تا کیلومترها دورتر شنیده شد.",
+"مقامات صربستان ضمن اعلام وضعیت اضطراری در منطقه، دستور تخلیه برخی مناطق مسکونی را به دلیل احتمال وقوع انفجارهای ثانویه صادر کردند. ایویتسا داچیچ، وزیر کشور صربستان، با تأیید خسارات گسترده به ساختمان‌های اطراف، اعلام کرد که تیم‌های امدادی و بیش از ۶۰ گروه آتش‌نشانی برای مهار آتش‌سوزی در محل حضور دارند.",
+"گزارش‌های بیمارستانی در بلگراد حاکی از مراجعه صدها مجروح برای دریافت خدمات درمانی است، هرچند تاکنون گزارشی از تلفات جانی مستقیم در داخل محوطه کارخانه منتشر نشده است. عملیات امداد و نجات برای بررسی وضعیت در محل حادثه همچنان ادامه دارد."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
 "sent_times": [
-1797057054.009037,
-1797057940.7736807,
-1797057943.1724226
+1797058864.3701642
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
