@@ -1,13 +1,5 @@
 {
 "seen": {
-"b803e4c6c06b": 1796775340.9806652,
-"dc581d741684": 1796775340.980666,
-"b70937ff5196": 1796775340.9806664,
-"5886e0b7bce1": 1796775340.9806669,
-"14d3f983c938": 1796775340.980667,
-"3c720250fce4": 1796775340.9806674,
-"37cb5ade3651": 1796775340.9806676,
-"e1cff274602d": 1796775340.9806683,
 "85fce92ddad9": 1796776244.968853,
 "3990db2ff131": 1796776244.9688787,
 "b4c391187d37": 1796776244.9688852,
@@ -3593,9 +3585,35 @@
 "cfa75b634c1e": 1797033659.2031953,
 "53f8e70e6037": 1797033659.2031958,
 "61ad55cf7536": 1797033659.2031968,
-"3ce0f6c4ea05": 1797033659.2031975
+"3ce0f6c4ea05": 1797033659.2031975,
+"e13bf3308a79": 1797034532.4689262,
+"c3fc1796b603": 1797034532.468963,
+"3e1a72e0267e": 1797034532.4696538,
+"0d1e0da20bf5": 1797034537.133813,
+"bac84174cfa0": 1797034537.133814,
+"560a7ca4caf5": 1797034537.1338148,
+"7658b6c5bac4": 1797034537.1338153,
+"5b418581e5a2": 1797034537.1338158,
+"9740d2ec2de2": 1797034537.1338162,
+"043de64379b2": 1797034537.1338167,
+"88ca519a80d2": 1797034537.1338172
 },
 "pending": [
+{
+"id": "5b418581e5a2",
+"url": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
+"title": "Somali military helicopter crash kills 13",
+"summary": "Defence Ministry says aircraft crashed returning to Mogadishu from Baidoa, where military is fighting rebel forces.",
+"ts": 1797033640,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797034537.133812,
+"rank": 3,
+"priority": "normal"
+},
 {
 "id": "6ad2b0d5c70a",
 "url": "https://www.defensedaily.com/marines-select-oshkosh-defense-to-return-to-jltv-program-as-second-source-supplier/navy-usmc/",
@@ -3650,7 +3668,9 @@
 "added": 1797028254.1695862,
 "rank": 4,
 "priority": "normal"
-},
+}
+],
+"ready": [
 {
 "id": "264f6f24689d",
 "url": "https://www.theatlantic.com/national-security/2026/12/cuba-regime-venezuela-trump/689758/?utm_source=feed",
@@ -3664,47 +3684,48 @@
 "lang": "انگلیسی",
 "added": 1797031848.9321833,
 "rank": 0,
-"priority": "urgent"
-},
-{
-"id": "6831a4880106",
-"url": "https://nypost.com/2026/12/11/us-news/hegseth-vows-to-appeal-decision-blocking-pentagon-from-punishing-mark-kelly-over-illegal-orders-video-sedition-is-sedition/",
-"title": "Hegseth vows to appeal decision blocking Pentagon from punishing Mark Kelly over ‘illegal orders’ video: ‘Sedition is sedition’",
-"summary": "“See you at the Supreme Court,\" Hegseth posted after an appeals court ruled in Kelly's favor.",
-"ts": 1797031605,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fdefense-secretary-pete-hegseth-attends-151035499.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797031848.9321878,
-"rank": 1,
-"priority": "normal",
-"update_of": "2e8203642270",
-"previous_post": {
-"id": "2e8203642270",
-"fa_title": "دادگاه استیناف آمریکا مانع از توبیخ سناتور مارک کلی توسط پنتاگون شد",
+"priority": "urgent",
+"limited_access": true,
+"fa_title": "طرح دولت ترامپ برای اقدام نظامی علیه کوبا",
 "paras": [
-"یک دادگاه استیناف در واشینگتن با صدور حکمی، پنتاگون را از توبیخ و تنزل رتبه مارک کلی، سناتور دموکرات، منع کرد. این دادگاه اعلام کرد اقدامات دولت ترامپ علیه این سناتور به احتمال زیاد ناقض حق آزادی بیان او بوده است.",
-"این پرونده به ویدئویی در نوامبر ۲۰۲۵ بازمی‌گردد که در آن کلی و پنج قانون‌گذار دیگر، به نیروهای نظامی یادآوری کردند که ملزم به اجرای دستورات غیرقانونی نیستند. این اظهارات در واکنش به استقرار گارد ملی در شهرهای آمریکا و حملات مرگبار علیه قایق‌های مشکوک به قاچاق مطرح شده بود.",
-"ترامپ پیش‌تر این اقدام را «شورش» خوانده و تهدید به مجازات کرده بود. با این حال، قضات دادگاه استیناف استدلال دولت را از نظر حقوقی غیرقابل‌دفاع دانستند. مارک کلی این پرونده را نبردی برای حفظ حقوق نظامیان بازنشسته در مشارکت در بحث‌های عمومی توصیف کرده است."
-]
-}
+"گزارش‌ها حاکی از آن است که دولت دونالد ترامپ در حال بررسی طرح‌های عملیات نظامی برای تغییر رهبری کوبا است. این برنامه‌ها که با هدایت مارکو روبیو، وزیر امور خارجه، پیش می‌رود، در انتظار تایید نهایی است و ممکن است پیش از آغاز به کار کنگره جدید در ژانویه اجرایی شود.",
+"این اقدام در حالی مطرح می‌شود که تلاش‌های یک‌ساله دولت برای مذاکره جهت انتقال قدرت در هاوانا و اعمال فشار اقتصادی بی‌نتیجه بوده است. مقامات پنتاگون و وزارت خارجه نسبت به ابعاد قانونی و پیامدهای این عملیات نظامی ابراز نگرانی کرده‌اند."
+],
+"format_version": 3,
+"short_format": true
 },
 {
-"id": "6eade842df45",
-"url": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
-"title": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
-"summary": "It’s not known whether a public version of the strategy, the first overhaul since 2023, will be released.",
-"ts": 1797028020,
+"id": "bac84174cfa0",
+"url": "https://www.ynetnews.com/article/rksfa115exx",
+"title": "Ukrainian general killed in Kyiv bombing, at least 20 dead in bus strike as Trump announces truces",
+"summary": "A senior Ukrainian general and two officers are among four killed in a Kyiv bombing, while a Russian strike on a civilian bus kills at least 20; Trump announces two holiday ceasefires as Putin vows to seize all of Donetsk",
+"ts": 1797033768,
 "date_verified": true,
-"img": "https://cdn.defenseone.com/media/img/cd/2026/12/11/121126PentagonNG-1/large.jpg",
-"source": "Defense One",
-"country": "آمریکا",
+"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/08/18/HyQvrslYlg/HyQvrslYlg_0_0_850_479_0_large.jpg",
+"source": "ynet",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797031848.932192,
-"rank": 2,
-"priority": "normal"
+"added": 1797034537.1338,
+"rank": 0,
+"priority": "normal",
+"update_of": "fb655c6770e0",
+"previous_post": {
+"id": "fb655c6770e0",
+"fa_title": "انفجار خودرو در کی‌یف و کشته شدن فرمانده ارشد نظامی",
+"paras": [
+"در پی انفجار یک خودرو در مرکز کی‌یف، چهار نفر از جمله یک فرمانده ارشد نظامی جان خود را از دست دادند. این حادثه که به عنوان یکی از برجسته‌ترین حملات تروریستی اخیر در پایتخت اوکراین توصیف شده، در شرایطی رخ داد که ولادیمیر پوتین، رئیس‌جمهور روسیه، بر ادامه تهاجم نظامی تأکید کرده است.",
+"علاوه بر این انفجار، حمله هوایی روسیه به یک اتوبوس منجر به کشته شدن ۲۰ نفر شد که ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، این اقدام را «کاملاً جنون‌آمیز» خواند. بازرسان در حال بررسی ابعاد این حملات هستند."
+]
+},
+"limited_access": false,
+"fa_title": "آتش‌بس‌های اعلامی ترامپ همزمان با تشدید حملات در اوکراین",
+"paras": [
+"دونالد ترامپ از توافق با ولادیمیر پوتین برای برقراری دو دوره آتش‌بس موقت در جنگ اوکراین خبر داد؛ این آتش‌بس‌ها برای بازه‌های زمانی ۳۱ دسامبر تا ۲ ژانویه و ۶ تا ۸ ژانویه ۲۰۲۷ تعیین شده‌اند. همچنین توافقی برای تبادل ۱۷۰۲ اسیر جنگی میان روسیه و اوکراین صورت گرفته است.",
+"این اعلامیه در حالی منتشر شد که یک فرمانده ارشد نظامی اوکراین به نام سرتیپ سرهی سیرچنکو در انفجار خودرو در کی‌یف کشته شد. مقامات اوکراینی این حادثه را یک عملیات تروریستی خوانده‌اند که احتمالاً در تلافی ترورهای پیشین روسیه صورت گرفته است.",
+"همزمان، حمله روسیه به یک اتوبوس غیرنظامی در زاپروژیا دست‌کم ۲۰ کشته بر جای گذاشت که ولودیمیر زلنسکی آن را اقدامی «جنون‌آمیز» توصیف کرد. زلنسکی ضمن استقبال از آتش‌بس، بر لزوم توقف درگیری‌ها در بازه ۲۴ تا ۲۶ دسامبر نیز تأکید کرده است."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "f8f465e4dfb5",
@@ -3729,35 +3750,105 @@
 "ضارب که هنوز هویتش توسط پلیس اعلام نشده، پیش از حمله اقدام به پخش زنده اینترنتی کرده بود. وی مانیفستی ۱۲ صفحه‌ای با عنوان «خورشید دوباره طلوع خواهد کرد» منتشر کرده که در آن با ادبیات نژادپرستانه، انگیزه‌های خود را «دفاع از نژاد سفید» و مخالفت با مهاجرت عنوان کرده است.",
 "این حادثه در حالی رخ داد که گروه‌های حقوق بشری نسبت به افزایش لفاظی‌های ضداسلامی در فضای سیاسی آمریکا هشدار داده بودند. مقامات محلی از جمله شهردار میلواکی و سناتورهای ایالتی ضمن محکوم کردن این حمله، بر حمایت از جامعه مسلمانان و همکاری با نهادهای امنیتی برای بررسی ابعاد این حادثه تأکید کردند."
 ]
-}
+},
+"limited_access": true,
+"fa_title": "جزئیات جدید از حمله تروریستی به مسجد میلواکی",
+"paras": [
+"گزارش‌های جدید نشان می‌دهد مهاجم ۱۹ ساله در حمله به مرکز اسلامی میلواکی، از زرهی با نشان صلیب شکسته استفاده کرده بود. این فرد در جریان تیراندازی یک نفر را کشت و یک تن دیگر را مجروح کرد، اما خود نیز در محل حادثه توسط یکی از حاضران هدف قرار گرفت و کشته شد."
+],
+"format_version": 3,
+"short_format": true
 },
 {
-"id": "3ce0f6c4ea05",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss",
-"title": "Scene inside mosque moments after Milwaukee shooter stopped",
-"summary": "Video from inside the Milwaukee Islamic Dawah Center shows the moments after a gunman was taken down.",
-"ts": 1797032320,
+"id": "560a7ca4caf5",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-claims-170-vessels-redirected-during-iran-naval-blockade",
+"title": "Centcom claims 170 vessels redirected during Iran naval blockade",
+"summary": "Centcom claims 170 vessels redirected during Iran naval blockade The United States Central Command (Centcom) has claimed that it has redirected 170 commercial vessels since reimposing its naval blockade of Iran on 14 July. As of December 3, Centcom said it had turned back 163 commercial vessels, indicating it has redirected about one a day over the past week. An MH-60 Sea Hawk helicopter takes off from the flight deck of USS Decatur (DDG 73) while the ship sails in the Arabian Sea. CENTCOM forces continue to strictly enforce the ironclad blockade against Iran and have redirected 170 commercial vessels as of Dec. 11 to ensure compliance. — U.S. Central Command (@CENTCOM) December 11, 2026",
+"ts": 1797033678,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261211__E29Y3HL__v3__MidRes__PalestinianIsraelConflictGaza.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797034537.133807,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "سنتکام مدعی تغییر مسیر ۱۷۰ کشتی تجاری در جریان محاصره دریایی ایران شد",
+"paras": [
+"فرماندهی مرکزی ایالات متحده (سنتکام) اعلام کرد که از زمان آغاز مجدد محاصره دریایی ایران در ۱۴ ژوئیه، مسیر ۱۷۰ کشتی تجاری را تغییر داده است. طبق آخرین آمار تا ۱۱ دسامبر، این نیروها برای اطمینان از اجرای کامل محاصره، این شناورها را بازگردانده‌اند.",
+"داده‌های سنتکام نشان می‌دهد که تا سوم دسامبر، ۱۶۳ کشتی تغییر مسیر داده بودند که این آمار حاکی از بازگرداندن حدود یک کشتی در روز طی هفته گذشته است. این اقدامات در راستای سیاست‌های فشار حداکثری واشنگتن علیه ایران صورت می‌گیرد.",
+"ناوهای آمریکایی از جمله یو‌اس‌اس دیکیتر در دریای عرب، با استقرار در مناطق کلیدی، به طور مستمر بر اجرای این محاصره نظارت دارند. مقامات نظامی آمریکا هدف از این عملیات را تضمین انطباق با تحریم‌های دریایی علیه ایران عنوان کرده‌اند."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "6831a4880106",
+"url": "https://nypost.com/2026/12/11/us-news/hegseth-vows-to-appeal-decision-blocking-pentagon-from-punishing-mark-kelly-over-illegal-orders-video-sedition-is-sedition/",
+"title": "Hegseth vows to appeal decision blocking Pentagon from punishing Mark Kelly over ‘illegal orders’ video: ‘Sedition is sedition’",
+"summary": "“See you at the Supreme Court,\" Hegseth posted after an appeals court ruled in Kelly's favor.",
+"ts": 1797031605,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fdefense-secretary-pete-hegseth-attends-151035499.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797031848.9321878,
+"rank": 1,
+"priority": "normal",
+"update_of": "2e8203642270",
+"previous_post": {
+"id": "2e8203642270",
+"fa_title": "دادگاه استیناف آمریکا مانع از توبیخ سناتور مارک کلی توسط پنتاگون شد",
+"paras": [
+"یک دادگاه استیناف در واشینگتن با صدور حکمی، پنتاگون را از توبیخ و تنزل رتبه مارک کلی، سناتور دموکرات، منع کرد. این دادگاه اعلام کرد اقدامات دولت ترامپ علیه این سناتور به احتمال زیاد ناقض حق آزادی بیان او بوده است.",
+"این پرونده به ویدئویی در نوامبر ۲۰۲۵ بازمی‌گردد که در آن کلی و پنج قانون‌گذار دیگر، به نیروهای نظامی یادآوری کردند که ملزم به اجرای دستورات غیرقانونی نیستند. این اظهارات در واکنش به استقرار گارد ملی در شهرهای آمریکا و حملات مرگبار علیه قایق‌های مشکوک به قاچاق مطرح شده بود.",
+"ترامپ پیش‌تر این اقدام را «شورش» خوانده و تهدید به مجازات کرده بود. با این حال، قضات دادگاه استیناف استدلال دولت را از نظر حقوقی غیرقابل‌دفاع دانستند. مارک کلی این پرونده را نبردی برای حفظ حقوق نظامیان بازنشسته در مشارکت در بحث‌های عمومی توصیف کرده است."
+]
+},
+"limited_access": false,
+"fa_title": "پنتاگون به حکم دادگاه درباره سناتور مارک کلی اعتراض می‌کند",
+"paras": [
+"پیت هگست، وزیر جنگ آمریکا، اعلام کرد که دولت علیه حکم دادگاه استیناف که پنتاگون را از توبیخ سناتور مارک کلی منع کرده بود، درخواست تجدیدنظر خواهد کرد. این دادگاه پیش‌تر اقدام پنتاگون علیه کلی را ناقض آزادی بیان دانسته بود.",
+"این پرونده مربوط به ویدیویی است که در آن کلی و پنج قانون‌گذار دیگر از نیروهای نظامی خواسته بودند از «دستورات غیرقانونی» تبعیت نکنند. دونالد ترامپ پیش‌تر این اقدام را «شورش» خوانده و خواستار مجازات آن‌ها شده بود.",
+"هگست در واکنش به این حکم در شبکه اجتماعی ایکس نوشت که پرونده را به دیوان عالی خواهد کشاند و تأکید کرد که «شورش، شورش است». مارک کلی این حکم را پیروزی برای حقوق قانونی کهنه‌سربازان و آزادی بیان توصیف کرده است."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "7658b6c5bac4",
+"url": "https://news.usni.org/2026/12/11/uss-george-washington-returns-to-japan-after-nearly-7-month-patrol",
+"title": "USS George Washington Returns to Japan After Nearly 7-month Patrol",
+"summary": "Aircraft from Carrier Airwing (CVW) 5, attached to Nimitz-class aircraft carrier USS George Washington (CVN-73), fly in formation in the South China Sea, Dec. 2, 2026. US Navy photo USS George Washington (CVN-73) returned to Yokosuka, Japan, following a nearly seven-month patrol that saw the forward-deployed carrier spend three months in the Middle East. George Washington came into Yokosuka late Friday Eastern Standard Time, according to local ship spotters. The carrier, which is homeported in Japan, initially departed in May for its Spring patrol. The time underway was unprecedented. Historically, forward-deployed carriers typically conduct two patrols that are about 90 days in the Western Pacific a year. “What this crew just proved in 7th Fleet and in 5th Fleet should reassure our allies and partners: when called, we can fight, we can sustain, and we can come home ready to support whatever tasking is next,” Capt. Nicholas DeLeo, commanding officer of GW , said in a written statement. After departing for its spring patrol, GW drilled with the Japan Maritime Self-Defense Force in the Western Pacific and made a port call to Guam, USNI News previously reported . The carrier then sailed to the South China Sea following clashes between China and the Philippines across several disputed maritime features. In late July, GW pulled into Da Nang for a scheduled port visit, marking the first American aircraft carrier to visit Vietnam since 2023. GW arrived in the Middle East in August, relieving the Abraham Lincoln Carrier Strike Group. In the Arabian Sea, GW supported the U.S. offensive against Iran and a naval blockade. The carrier departed the Middle East in mid-November. The crew executed almost 9,000 sorties, completed more than 30 replenishments-at-sea and transferred 17 million gallons of jet fuel and 5,000 pallets of cargo, according to the GW news release. “I am immensely proud of the hard work, the dedication, and the pure strength these Sailors put in over these last seven months away from home. That thanks belongs to the men and women of George Washington and all embarked staff and escort ships that kept us safe,” DeLeo said. “You kept this ship in the fight in two fleets. You kept each other in the fight.” U.S. Navy Arleigh Burke-class guided-missile destroyer USS Milius (DDG-69) returns to Commander, Fleet Activities Yokosuka, Japan, following a 10-month deployment in support of Operation Epic Fury, Dec. 11, 2026. US Navy photo Components of George Washington’s strike group arrived ahead of the carrier. USS Milius (DDG-69) arrived in Yokosuka on Friday, concluding a 305-day deployment. Milius , USS John Finn (DDG-113) and USS Higgins (DDG-76) escorted GW out of the Arabian Sea and across the Western Pacific. George Washington initially departed Japan with cruiser USS Robert Smalls (CG-62) and destroyer USS Shoup (DDG-86). Robert Smalls has since shifted homeports to San Diego ahead of its decommissioning. Shoup remains in the Middle East with a build up of independently deployed warships, as well as two carrier strike groups and the Makin Island Amphibious Ready Group. Milius, John Finn and Higgins were each independently deployed throughout 2026. John Finn was in the Arabian Sea on Feb. 23, ahead of the U.S.-Israel offensive against Iran, according to the USNI News Fleet and Marine tracker . Milius was in the Arabian Sea on March 2, and Higgins was in the Arabian Sea on May 26. “The crew of Milius demonstrated absolute professionalism, resilience, and lethality over 305 challenging days at sea,” said Cmdr. Graham Van Hook, commanding officer of Milius. “From launching precision strikes during the opening phase of Operation Epic Fury and enforcing a historic blockade our crew proved ready to meet every challenge.” Milius was part of a stronghold within the Strait of Hormuz enforcing a maritime blockade that denied the flow of Iranian oil and material, ensuring that U.S. leadership could engage in diplomatic negotiations from a position of strength, according to a U.S. Navy news release. In response to Iran’s attacks on commercial shipping in the Strait of Hormuz in July, Milius joined the George H.W. Bush Carrier Strike Group to conduct strikes against Iran’s coastal defense systems and cruise missile storage and launch sites.",
+"ts": 1797033666,
 "date_verified": true,
 "img": "",
-"source": "Al Jazeera",
-"country": "قطر",
+"source": "USNI News",
+"country": "آمریکا",
 "lang": "انگلیسی",
-"added": 1797033659.2031884,
-"rank": 0,
+"added": 1797034537.1338093,
+"rank": 2,
 "priority": "normal",
-"update_of": "4eaf40ac4eef",
+"update_of": "c749e829f978",
 "previous_post": {
-"id": "4eaf40ac4eef",
-"fa_title": "حمله مسلحانه به مرکز اسلامی در میلواکی آمریکا با دو کشته",
+"id": "c749e829f978",
+"fa_title": "گزارش تحرکات دریایی آمریکا و رزمایش‌های مشترک در غرب اقیانوس آرام",
 "paras": [
-"در پی تیراندازی روز جمعه در مرکز اسلامی «دعوه» در شهر میلواکی ایالت ویسکانسین، دست‌کم دو نفر از جمله فرزند امام جماعت این مرکز کشته شدند. ویدیوهای منتشر شده از صحنه جرم، فرد ضارب را نشان می‌دهد که توسط حاضران مهار شده است.",
-"ضارب که هنوز هویتش توسط پلیس اعلام نشده، پیش از حمله اقدام به پخش زنده اینترنتی کرده بود. وی مانیفستی ۱۲ صفحه‌ای با عنوان «خورشید دوباره طلوع خواهد کرد» منتشر کرده که در آن با ادبیات نژادپرستانه، انگیزه‌های خود را «دفاع از نژاد سفید» و مخالفت با مهاجرت عنوان کرده است.",
-"این حادثه در حالی رخ داد که گروه‌های حقوق بشری نسبت به افزایش لفاظی‌های ضداسلامی در فضای سیاسی آمریکا هشدار داده بودند. مقامات محلی از جمله شهردار میلواکی و سناتورهای ایالتی ضمن محکوم کردن این حمله، بر حمایت از جامعه مسلمانان و همکاری با نهادهای امنیتی برای بررسی ابعاد این حادثه تأکید کردند."
+"ناوگروه هواپیمابر یواس‌اس جورج واشنگتن پس از یک استقرار هفت‌ماهه و اجرای تمرینات تاکتیکی مشترک با ناوشکن‌های نیروی دریایی ژاپن در نزدیکی اوکیناوا و جنوب کانتو، در مسیر بازگشت به پایگاه یوکوسوکا قرار گرفته است.",
+"هم‌زمان ناوشکن میلیوس پس از یک مأموریت ۱۰ ماهه در ناوگان‌های پنجم و هفتم آمریکا و پشتیبانی از عملیات تهاجمی به ژاپن بازگشت و دیگر شناورها و یگان‌های تفنگداران دریایی آمریکا نیز مانورهای فشرده‌ای را در آب‌های منطقه اجرا کردند."
 ]
-}
-}
+},
+"limited_access": true,
+"fa_title": "بازگشت ناو هواپیمابر یواس‌اس جورج واشنگتن به ژاپن پس از مأموریت ۷ ماهه",
+"paras": [
+"ناو هواپیمابر یواس‌اس جورج واشنگتن پس از یک گشت‌زنی بی‌سابقه هفت‌ماهه به پایگاه خود در یوکوسوکای ژاپن بازگشت. این ناو که از ماه مه اعزام شده بود، سه ماه از این دوره را در خاورمیانه و دریای عرب برای پشتیبانی از عملیات تهاجمی آمریکا علیه ایران و اجرای محاصره دریایی سپری کرد.",
+"در این مأموریت، یواس‌اس جورج واشنگتن حدود ۹ هزار سورتی پرواز انجام داد و با همراهی ناوشکن‌هایی نظیر یواس‌اس میلیوس، در عملیات‌های رزمی و پشتیبانی از محاصره دریایی مشارکت داشت."
 ],
-"ready": [
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "821537ebe603",
 "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-araghchi-says-bessent-committed-causing-human-suffering",
@@ -3778,6 +3869,30 @@
 "عباس عراقچی، وزیر امور خارجه ایران، به اظهارات اخیر اسکات بسنت، وزیر خزانه‌داری آمریکا، مبنی بر تعطیلی کارخانه‌های ایرانی از طریق محدود کردن دسترسی به سرمایه و مواد اولیه واکنش نشان داد.",
 "عراقچی در شبکه اجتماعی ایکس، تعهد بسنت به ایجاد رنج برای مردم ایران را «دروغین» خواند و آن را برای همگان آشکار دانست. وی با انتقاد از پست‌های بسنت در شبکه‌های اجتماعی، او را فردی «کوچک» توصیف کرد که همچنان تصور می‌کند می‌تواند به اهدافی دست یابد که دونالد ترامپ، رئیس‌جمهور آمریکا، در دستیابی به آن‌ها ناکام مانده است.",
 "این تبادل کلامی در حالی صورت می‌گیرد که فشارهای اقتصادی آمریکا علیه ایران همچنان به عنوان بخشی از سیاست‌های تقابلی واشنگتن دنبال می‌شود و مقامات ایرانی بارها این اقدامات را مصداق تروریسم اقتصادی علیه مردم ایران دانسته‌اند."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "6eade842df45",
+"url": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
+"title": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
+"summary": "It’s not known whether a public version of the strategy, the first overhaul since 2023, will be released.",
+"ts": 1797028020,
+"date_verified": true,
+"img": "https://cdn.defenseone.com/media/img/cd/2026/12/11/121126PentagonNG-1/large.jpg",
+"source": "Defense One",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797031848.932192,
+"rank": 2,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "تصویب راهبرد جدید سایبری پنتاگون با تمرکز بر ادغام عملیات دیجیتال",
+"paras": [
+"پنتاگون اخیراً نسخه طبقه‌بندی‌شده راهبرد جدید سایبری خود را که نخستین بازنگری اساسی از سال ۲۰۲۳ محسوب می‌شود، تصویب کرد. جزئیات این سند برای متحدان در ائتلاف «پنج چشم» ارسال شده و مشخص نیست که آیا نسخه عمومی آن منتشر خواهد شد یا خیر.",
+"این راهبرد چارچوبی برای ادغام عمیق‌تر عملیات‌های دیجیتال در کمپین‌های نظامی آمریکا ایجاد می‌کند. مقامات پنتاگون از عملیات‌های اخیر در ونزوئلا و ایران به عنوان نمونه‌هایی از این یکپارچه‌سازی یاد کرده‌اند که هدف آن افزایش توان بازدارندگی و شکست دشمنان با ابزارهای سایبری است.",
+"بهره‌گیری از هوش مصنوعی و سازماندهی مجدد نیروهای سایبری تحت طرح «سایبرکام ۲.۰» از محورهای اصلی این راهبرد است. این سند بر ایجاد نیروی سایبری چابک و مرگبار تأکید دارد، هرچند نگرانی‌هایی درباره خطرات استفاده از هوش مصنوعی در عملیات‌های نظامی مطرح شده است."
 ],
 "format_version": 3,
 "short_format": false
@@ -3874,7 +3989,7 @@
 "gemini-3.5-flash-lite": 27,
 "gemini-3.5-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 48,
+"gemini-3.1-flash-lite": 50,
 "gemini-3.6-flash": 4
 },
 "exhausted": {
