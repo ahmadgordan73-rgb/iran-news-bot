@@ -1,16 +1,5 @@
 {
 "seen": {
-"97dcb70362b1": 1796817671.9617422,
-"6a3b4e464603": 1796817671.961743,
-"63f1c53afe34": 1796817671.9617436,
-"492076bd994f": 1796817671.9617443,
-"e53b834d2136": 1796817671.9617448,
-"1dbdf19b56f8": 1796817671.9617455,
-"cc7fc0ab1e5c": 1796817671.9617457,
-"04f2615068fd": 1796817671.961746,
-"623637353011": 1796817671.9617467,
-"f35f51bc509d": 1796817671.9617472,
-"694cf1351520": 1796817671.9617474,
 "1f8beb95d9c7": 1796818558.104532,
 "18949a468788": 1796818558.104533,
 "b1dabe9907ab": 1796818558.1045334,
@@ -3452,38 +3441,16 @@
 "2c24a87895a6": 1797075943.8441372,
 "d313888bbfb4": 1797075943.8441374,
 "a1dc3d08dc06": 1797075943.8441377,
-"11fa03b33c97": 1797075943.8441381
+"11fa03b33c97": 1797075943.8441381,
+"a383eb42a5e3": 1797076855.70608,
+"58dd3af5b5c2": 1797076855.7060814,
+"0a7c2f5bcae0": 1797076855.7060816,
+"16593c551181": 1797076855.706082,
+"42e70008f412": 1797076855.7060823
 },
 "pending": [],
-"ready": [
-{
-"id": "6317c0b4f7d1",
-"url": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-"title": "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
-"summary": "The Houthis blamed Saudi Arabia for the deadly attack, which occurred days after the Iran-backed group struck a major skyscraper in the heart of the Saudi capital.",
-"ts": 1797075282,
-"date_verified": true,
-"img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Yemen-prison-btpc/12int-Yemen-prison-btpc-mediumSquareAt3X.jpg",
-"source": "New York Times",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797075943.8441322,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "ده‌ها کشته در حمله به زندانی در یمن",
-"paras": [
-"وزارت بهداشت انصارالله یمن اعلام کرد در پی حمله به زندانی در این کشور، ده‌ها نفر جان خود را از دست داده‌اند.",
-"انصارالله یمن مسئولیت این حمله مرگبار را متوجه عربستان سعودی دانسته است؛ این حادثه چند روز پس از حمله این گروه به یک برج آسمان‌خراش مهم در قلب پایتخت عربستان رخ می‌دهد."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Senate averts shutdown, passes funding stopgap with money for DoD AI, shipbuilding",
-"Iranian dual citizen living the high life in ritzy LA enclave learns fate for scheme to send millions to Tehran",
-"Tanker struck by unknown projectile near Strait of Hormuz, UKMTO says",
 "Four civilians killed, several wounded in Houthi attacks on Taiz",
 "Saudi Arabia voices support for Syria as Israeli military incursions continue",
 "Somali military helicopter crash kills 13",
@@ -3540,15 +3507,18 @@
 "Russia-Ukraine War Persists Despite Nearly Two Years Of U.S.-Led Talks",
 "Egypt's Sisi congratulates Eisenkot on election victory, reaffirms commitment to peace in Middle East",
 "Trump wants Poland in the G20. Russia is standing in the way.",
-"Sisi reaffirms Egypt's 'enduring commitment' to peace in Middle East as Eisenkot takes office"
+"Sisi reaffirms Egypt's 'enduring commitment' to peace in Middle East as Eisenkot takes office",
+"Strikes in Gaza said to kill 15, including girl; IDF says terror operatives targeted",
+"New foreign minister Lapid speaks with Arab peers as Egypt urges Israel to implement Gaza plan",
+"Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says"
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 16,
+"gemini-3.1-flash-lite": 17,
 "gemini-3.7-flash": 3,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 8,
-"gemini-3.5-flash": 2
+"gemini-3.5-flash": 3
 },
 "exhausted": {},
 "models": {
@@ -3571,39 +3541,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "5e3e02d41f16",
-"source": "Breaking Defense",
-"fa_title": "تصویب بودجه اضطراری در سنای آمریکا؛ تزریق میلیاردها دلار به پروژه‌های نظامی",
-"paras": [
-"سنای آمریکا با تصویب یک لایحه بودجه اضطراری، از تعطیلی دولت در لحظات پایانی جلوگیری کرد. این لایحه که با ۸۲ رأی موافق در برابر ۱۴ رأی مخالف به تصویب رسید، اکنون برای امضای دونالد ترامپ به کاخ سفید ارسال می‌شود.",
-"این مصوبه شامل میلیاردها دلار بودجه برای پنتاگون است که صرف حوزه‌های کلیدی نظیر هوش مصنوعی، امنیت سایبری و نوسازی ناوگان دریایی می‌شود. همچنین بودجه‌های قابل‌توجهی برای تولید موشک‌های دوربرد ضدکشتی و سیستم‌های هوشمند ارتش در نظر گرفته شده است.",
-"در جریان بررسی این لایحه، برخی سناتورهای دموکرات تلاش کردند محدودیت‌هایی برای تأمین مالی عملیات‌های تهاجمی علیه ایران اعمال کنند که با مخالفت رهبران جمهوری‌خواه مواجه شد. با این حال، رهبران دموکرات اعلام کردند که در نشست‌های آتی کنگره، پیگیر محدودسازی بودجه‌های مرتبط با ایران خواهند بود."
-],
-"fingerprint": "6ca0c1978aab6d1f7e69291e2b7a4c69bd07fadcaa03201e64668695ead16c68"
-},
-{
-"id": "3da6c0b70810",
-"source": "New York Post",
-"fa_title": "محکومیت شهروند ایرانی-آمریکایی به جرم دور زدن تحریم‌های ایران",
-"paras": [
-"کامبیز اقبالی، شهروند دوتابعیتی ایرانی-آمریکایی، به جرم مشارکت در طرحی برای انتقال غیرقانونی بیش از ۲.۳ میلیون دلار به ایران و دور زدن تحریم‌های ایالات متحده، به یک سال زندان فدرال محکوم شد.",
-"بر اساس اسناد دادگاه، وی از طریق یک شبکه پیچیده و استفاده از کارت‌های هدیه دیجیتال و فیزیکی، مبالغ کلانی را برای شرکای تجاری خود در ایران ارسال می‌کرد. این فعالیت‌ها که بین سال‌های ۲۰۱۴ تا ۲۰۱۹ انجام شده، نقض قوانین اضطراری اقتصادی بین‌المللی محسوب می‌شود.",
-"علاوه بر حبس، دادگاه وی را به پرداخت ۱۰۰ هزار دلار جریمه نقدی و استرداد ۳۰۰ هزار دلار از عواید حاصل از این فعالیت غیرقانونی محکوم کرد. دو همدست دیگر او در این پرونده همچنان متواری هستند."
-],
-"fingerprint": "66e0d15a87ccb1f4b71c9228577a44bb12b4102f73212a8800c103d80aa5f616"
-},
-{
-"id": "cb9a8823d759",
-"source": "Middle East Eye",
-"fa_title": "برخورد پرتابه ناشناس به یک نفتکش در نزدیکی تنگه هرمز",
-"paras": [
-"سازمان عملیات تجارت دریایی بریتانیا (UKMTO) از وقوع حادثه برای یک نفتکش در نزدیکی تنگه هرمز خبر داد. طبق گزارش‌ها، این کشتی در حین عبور از این منطقه مورد اصابت یک پرتابه ناشناس قرار گرفته است.",
-"این حادثه در ۱۵ مایل دریایی شمال شرقی شهر خصب در شبه‌جزیره مسندم عمان رخ داده است.",
-"مقامات دریایی اعلام کردند که تمامی خدمه کشتی در سلامت کامل هستند و تاکنون گزارشی مبنی بر آسیب‌های زیست‌محیطی یا نشت مواد نفتی در پی این برخورد منتشر نشده است."
-],
-"fingerprint": "fcb082e733f335c7ce5969ded03fed07cd97b17d4f2d594b3aa2271631743d13"
-},
 {
 "id": "deaaed38c125",
 "source": "Middle East Eye",
@@ -4208,6 +4145,36 @@
 "السیسی همچنین بر لزوم اجرای مفاد طرح دونالد ترامپ، رئیس‌جمهور آمریکا در رابطه با غزه تاکید کرد و خواستار برقراری آتش‌بس، ارسال کمک‌های بشردوستانه بیشتر و آغاز تلاش‌ها برای بازسازی این منطقه شد."
 ],
 "fingerprint": "348290801f2adf13707092dfc657bf55f9cb7716a19f6c908c0591aff55c90bc"
+},
+{
+"id": "16593c551181",
+"source": "Times of Israel",
+"fa_title": "افزایش آمار کشته‌شدگان حملات اسرائیل به غزه به ۱۵ نفر",
+"paras": [
+"رسانه‌های محلی از افزایش تلفات حملات جدید اسرائیل به نوار غزه به ۱۵ کشته، از جمله یک دختربچه خبر دادند. ارتش اسرائیل اعلام کرده که در این عملیات‌ها عناصر نظامی را هدف قرار داده و یکی از کشته‌شدگان را که بازیکن بسکتبال بوده، به عنوان یکی از فرماندهان جهاد اسلامی شناسایی کرده است.",
+"این حملات نشان می‌دهد که دولت جدید اسرائیل به سیاست هدف قرار دادن نیروهای نظامی در نوار غزه ادامه می‌دهد."
+],
+"fingerprint": "c4aa345b9e0e1f53e18b6876098434557a238092ce78d0c5cf2ab645140b1f17"
+},
+{
+"id": "0a7c2f5bcae0",
+"source": "Haaretz",
+"fa_title": "رایزنی وزیر خارجه جدید اسرائیل با همتایان عرب خود",
+"paras": [
+"یائیر لاپید، وزیر امور خارجه جدید اسرائیل، در نخستین روز کاری خود با همتایان خود در کشورهای مصر، امارات متحده عربی، مراکش و بحرین و همچنین نیکلای ملادنوف، دبیرکل شورای صلح ناظر بر غزه، تلفنی گفتگو کرد.",
+"هم‌زمان، رؤسای جمهور مصر و امارات انتصاب گادی آیزنکوت به عنوان نخست‌وزیر جدید اسرائیل را تبریک گفتند و رئیس‌جمهور مصر بر پایبندی به پیمان صلح و اجرای طرح غزه تاکید کرد."
+],
+"fingerprint": "28e531d5948a03aa11578f9edb642e3dfd77be5ce59397d9c9237276364c14e0"
+},
+{
+"id": "6317c0b4f7d1",
+"source": "New York Times",
+"fa_title": "ده‌ها کشته در حمله به زندانی در یمن",
+"paras": [
+"وزارت بهداشت انصارالله یمن اعلام کرد در پی حمله به زندانی در این کشور، ده‌ها نفر جان خود را از دست داده‌اند.",
+"انصارالله یمن مسئولیت این حمله مرگبار را متوجه عربستان سعودی دانسته است؛ این حادثه چند روز پس از حمله این گروه به یک برج آسمان‌خراش مهم در قلب پایتخت عربستان رخ می‌دهد."
+],
+"fingerprint": "5a367cbbabf19e708070e8b407f6aa506232d8c5bb773601863ebf89b1b86007"
 }
 ],
 "uncertain": [
@@ -4725,9 +4692,9 @@
 }
 ],
 "sent_times": [
-1797075068.0967646,
-1797075948.7199855,
-1797075951.3291323
+1797076942.771465,
+1797076945.167079,
+1797076947.6108224
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
