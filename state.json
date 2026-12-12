@@ -1,20 +1,5 @@
 {
 "seen": {
-"dcf61d1fcead": 1796809584.356716,
-"a3fb9f01fa49": 1796809584.356717,
-"2fe74dd6e799": 1796809584.3567173,
-"172a79f22bcd": 1796809584.3567183,
-"a32195b49789": 1796809584.3567185,
-"101dfe097fef": 1796809584.356719,
-"a9003e563d59": 1796809584.3567193,
-"f4acf80cde5e": 1796809584.3567197,
-"9648f3af9a7d": 1796809584.35672,
-"b13f7550225d": 1796809584.3567204,
-"cadf0ec380c4": 1796810449.8159575,
-"0452146731e1": 1796810449.8166237,
-"3409c22403d0": 1796810449.8166246,
-"d06cd22e8ad9": 1796810449.8166258,
-"658cc0996d09": 1796810449.8166268,
 "e6afdb0b7c9c": 1796810464.548325,
 "0b2b53d57fe7": 1796810464.5483258,
 "37e6e56381e3": 1796810464.5483267,
@@ -3527,88 +3512,17 @@
 "860bc7aeed17": 1797068736.7924714,
 "cd883a71f068": 1797068736.7924716,
 "dc8c22623d20": 1797068736.7924721,
-"597c85c95091": 1797068736.7924728
+"597c85c95091": 1797068736.7924728,
+"dad4e7b12fb5": 1797069645.695976,
+"cf3533a8ce88": 1797069645.695978,
+"5fb8690c9d2b": 1797069645.69598,
+"5e4da63ffd70": 1797069645.6959817,
+"1b35da2395a1": 1797069647.8728096,
+"8d4611246d25": 1797069647.8728113,
+"40145dd400e7": 1797069647.8728118
 },
 "pending": [],
 "ready": [
-{
-"id": "cd883a71f068",
-"url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire",
-"title": "Putin agrees to holiday ceasefire",
-"summary": "Ukraine says it is ready for a ceasefire over Christmas and the New Year, although Kyiv and Moscow have yet to agree on the exact dates. French President Emmanuel Macron is urging Donald Trump to invite Volodymyr Zelensky to next week’s G20 summit in Miami, hoping the meeting could pave the way for a truce. Jack Pownall has more.",
-"ts": 1797067294,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/2c392ae4-f60b-11f1-b760-79671445f994/w:1024/p:16x9/EN-20261212-090603-090746-CS.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797068736.792461,
-"rank": 1,
-"priority": "normal",
-"update_of": "76cec7a69f59",
-"previous_post": {
-"id": "76cec7a69f59",
-"fa_title": "توافق ترامپ و پوتین برای آزادی یک روزنامه‌نگار روس در حاشیه آتش‌بس اوکراین",
-"paras": [
-"در حالی که دونالد ترامپ از توافق با ولادیمیر پوتین برای برقراری دو دوره آتش‌بس موقت در جنگ اوکراین خبر داده است، جزئیات جدیدی از این گفتگوها منتشر شده است. رئیس‌جمهور روسیه اعلام کرد که در تماس تلفنی با ترامپ، تعهدی برای آزادی یک روزنامه‌نگار روس که توسط وزارت امنیت داخلی آمریکا بازداشت شده بود، دریافت کرده است."
-]
-},
-"limited_access": true,
-"fa_title": "اعلام آمادگی اوکراین برای آتش‌بس سال نو و درخواست مکرون از ترامپ",
-"paras": [
-"اوکراین اعلام کرده که برای برقرار آتش‌بس در ایام کریسمس و سال نو میلادی آماده است، هرچند کی‌یف و مسکو هنوز درباره تاریخ‌های دقیق آن به توافق نرسیده‌اند.",
-"هم‌زمان، امانوئل مکرون، رئیس‌جمهور فرانسه، از دونالد ترامپ خواسته است تا ولودیمیر زلنسکی را به نشست هفته آینده گروه ۲۰ در میامی دعوت کند، به این امید که این دیدار زمینه را برای دستیابی به آتش‌بس هموار سازد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "a1acd6d914c9",
-"url": "https://defence-blog.com/u-s-marine-corps-moves-logistics-to-the-cloud/",
-"title": "U.S. Marine Corps moves logistics to the cloud",
-"summary": "The U.S. Marine Corps is getting ready to switch off the Global Combat Support System – Marine Corps, the logistics system it finished fielding in 2015, and move its supply and maintenance records to a new cloud-hosted commercial service. To manage the changeover, the service has added $150 million to CACI’s contract for the system, […]",
-"ts": 1797067837,
-"date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3997.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1797067846.333996,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "افزایش ۱۵۰ میلیون دلاری بودجه تفنگداران دریایی آمریکا برای انتقال داده‌ها به ابر",
-"paras": [
-"تفنگداران دریایی آمریکا سقف قرارداد پشتیبانی با شرکت CACI را ۱۵۰ میلیون دلار افزایش دادند و مجموع ارزش آن را به ۴۶۲.۵ میلیون دلار رساندند. این اقدام با هدف نگهداری سیستم قدیمی پشتیبانی رزمی (GCSS-MC) و آماده‌سازی داده‌های آمادی برای انتقال به سامانه جدید مبتنی بر ابر انجام می‌شود.",
-"بر اساس اصلاحیه جدید، زمان سفارش این قرارداد ۳۶ ماه تمدید شده و انتظار می‌رود عملیات انتقال داده‌ها تا دسامبر ۲۰۲۹ نهایی شود. شرکت CACI موظف است ضمن ارتقا و پاک‌سازی داده‌های لجستیکی قدیمی، تداوم فعالیت شبانه‌روزی سامانه فعلی را که بیش از ۲۲ هزار کاربر در سراسر جهان دارد تضمین کند.",
-"نیاز به مدرن‌سازی سامانه مدیریت زنجیره آماد و تکیه بیشتر بر کنترل‌های داخلی خودکار، با هدف حفظ نتایج حسابرسی مالی تفنگداران دریایی صورت می‌گیرد. این سامانه قدیمی که در سال ۲۰۱۵ مستقر شده بود، تمامی رکوردهای مربوط به قطعات، تجهیزات و نگهداری نیروها را ثبت و بازخوانی می‌کند."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "f844f7cb3e74",
-"url": "https://www.france24.com/en/eu-agrees-22nd-sanctions-package-against-russia-targeting-athletes-and-shipping",
-"title": "EU agrees 22nd sanctions package against Russia, targeting athletes and shipping",
-"summary": "The EU has reached a preliminary agreement on its 22nd package of sanctions against Russia. The proposed measures include visa bans on Russian combatants, as well as restrictions preventing Russian athletes and cultural officials from representing the country internationally. EU foreign ministers still need to formally approve the package on Monday before it can come into force. Peter O’Brien has more.",
-"ts": 1797067536,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/b65062a0-f60c-11f1-85b5-2733bb4eb9ba/w:1024/p:16x9/EN-20261212-100533-100705-CS.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797068736.7924645,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "توافق اولیه اتحادیه اروپا بر سر بیست و دومین بسته تحریمی ضد روسیه",
-"paras": [
-"اتحادیه اروپا به توافقی اولیه درباره بیست و دومین بسته تحریمی خود علیه روسیه دست یافت. تدابیر پیشنهادی شامل ممنوعیت صدور ویزا برای نظامیان روس و محدودیت‌هایی برای جلوگیری از نمایندگی ورزشکاران و مقامات فرهنگی روسیه در سطح بین‌المللی است.",
-"وزیران امور خارجه اتحادیه اروپا باید روز دوشنبه این بسته تحریمی را به‌طور رسمی تصویب کنند تا پس از آن اجرایی شود."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "6cfd34d5607c",
 "url": "https://defence-blog.com/u-s-army-awards-university-of-kansas-27-8m-for-mimo-radar-research/",
@@ -3635,9 +3549,6 @@
 }
 ],
 "posted_titles": [
-"Israeli defence minister restores detention without trial for West Bank settlers",
-"Saudi-led coalition says missiles intercepted near Riyadh",
-"A Cuban Coup for the Holidays",
 "Ukrainian general killed in Kyiv bombing, at least 20 dead in bus strike as Trump announces truces",
 "US gunman wearing swastika armor kills one in targeted attack on Milwaukee mosque",
 "Hegseth vows to appeal decision blocking Pentagon from punishing Mark Kelly over ‘illegal orders’ video: ‘Sedition is sedition’",
@@ -3694,11 +3605,14 @@
 "Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?",
 "Israel faces economic hit unless new PM tackles settler violence",
 "Japan Completes Type 12 Anti-Ship Missile Firing Tests Near Iwo Jima",
-"Northrop Grumman gets $86.9M for Columbia, Dreadnought missile launchers"
+"Northrop Grumman gets $86.9M for Columbia, Dreadnought missile launchers",
+"Putin agrees to holiday ceasefire",
+"U.S. Marine Corps moves logistics to the cloud",
+"EU agrees 22nd sanctions package against Russia, targeting athletes and shipping"
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 8,
+"gemini-3.1-flash-lite": 9,
 "gemini-3.7-flash": 3,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3
@@ -3724,37 +3638,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2382ca583f8e",
-"source": "Middle East Eye",
-"fa_title": "بازگشت بازداشت اداری شهرک‌نشینان در کرانه باختری توسط وزیر دفاع جدید اسرائیل",
-"paras": [
-"آویگدور لیبرمن، وزیر دفاع جدید اسرائیل، اعلام کرد که استفاده از احکام «بازداشت اداری» علیه شهرک‌نشینان خشن در کرانه باختری اشغالی را از سر می‌گیرد. این سیاست که به مقامات اجازه می‌دهد افراد را بدون تفهیم اتهام یا محاکمه و صرفاً با دلایل امنیتی در بازداشت نگه دارند، در دوران وزیر پیشین متوقف شده بود.",
-"اسرائیل کاتز، وزیر دفاع سابق اسرائیل، در نوامبر ۲۰۲۴ استفاده از این ابزار قانونی علیه یهودیان را متوقف کرده بود. اکنون با تغییر در بدنه وزارت دفاع، لیبرمن با هدف آنچه کنترل خشونت شهرک‌نشینان خوانده، مجدداً این رویه بحث‌برانگیز را احیا کرده است.",
-"بازداشت اداری همواره به عنوان ابزاری برای سرکوب فلسطینیان مورد استفاده قرار می‌گرفت، اما اعمال آن علیه شهرک‌نشینان همواره با واکنش‌های تند جریان‌های تندرو در کابینه اسرائیل مواجه شده است. این تصمیم لیبرمن نشان‌دهنده تغییر رویکرد در مدیریت تنش‌های داخلی در کرانه باختری است."
-],
-"fingerprint": "b91b260df65eb802b3ef1826b3b5476ca0a29134a582e799cf30923182e4c36b"
-},
-{
-"id": "1458a2b5c1eb",
-"source": "Middle East Eye",
-"fa_title": "ائتلاف سعودی از رهگیری دو موشک بالستیک انصارالله در نزدیکی ریاض خبر داد",
-"paras": [
-"سخنگوی ائتلاف تحت رهبری عربستان سعودی اعلام کرد که سامانه‌های پدافند هوایی این ائتلاف موفق شده‌اند دو فروند موشک بالستیک شلیک‌شده توسط انصارالله یمن را در آسمان نزدیکی ریاض، پایتخت عربستان، رهگیری و منهدم کنند.",
-"این در حالی است که پیش‌تر انصارالله یمن با صدور هشداری فوری، از ساکنان منطقه مالی ریاض و بندر جده خواسته بود تا پیش از آغاز عملیات نظامی، این مناطق را تخلیه کنند. یحیی سریع، سخنگوی نظامی انصارالله، این حملات را واکنشی به تداوم حملات ائتلاف به بندر حدیده اعلام کرده است."
-],
-"fingerprint": "b3f70f34a2bc078984868efc19a685f89f20b862f29c31f6c717d5afca311a9f"
-},
-{
-"id": "264f6f24689d",
-"source": "The Atlantic",
-"fa_title": "طرح دولت ترامپ برای اقدام نظامی علیه کوبا",
-"paras": [
-"گزارش‌ها حاکی از آن است که دولت دونالد ترامپ در حال بررسی طرح‌های عملیات نظامی برای تغییر رهبری کوبا است. این برنامه‌ها که با هدایت مارکو روبیو، وزیر امور خارجه، پیش می‌رود، در انتظار تایید نهایی است و ممکن است پیش از آغاز به کار کنگره جدید در ژانویه اجرایی شود.",
-"این اقدام در حالی مطرح می‌شود که تلاش‌های یک‌ساله دولت برای مذاکره جهت انتقال قدرت در هاوانا و اعمال فشار اقتصادی بی‌نتیجه بوده است. مقامات پنتاگون و وزارت خارجه نسبت به ابعاد قانونی و پیامدهای این عملیات نظامی ابراز نگرانی کرده‌اند."
-],
-"fingerprint": "57c0fb22a69788d35f0f540354cbf8409f44964a306ea0db41cdd86e4b5ce12c"
-},
 {
 "id": "bac84174cfa0",
 "source": "ynet",
@@ -4360,6 +4243,37 @@
 "زیردریایی‌های جدید کلمبیا و دردنوت از محفظه موشکی مشترکی بهره می‌برند که برای شلیک موشک‌های بالستیک ترایدنت ۲ طراحی شده است. بر اساس برنامه‌ریزی نیروی دریایی آمریکا، نخستین زیردریایی کلاس کلمبیا قرار است تا سال ۲۰۲۸ تحویل داده شده و نخستین گشت بازدارندگی خود را در سال ۲۰۳۰ آغاز کند."
 ],
 "fingerprint": "e3193c78f055bf1ea0195503f0002e313cebce476e8b09762bd5ffca6ffa953f"
+},
+{
+"id": "cd883a71f068",
+"source": "France 24",
+"fa_title": "اعلام آمادگی اوکراین برای آتش‌بس سال نو و درخواست مکرون از ترامپ",
+"paras": [
+"اوکراین اعلام کرده که برای برقرار آتش‌بس در ایام کریسمس و سال نو میلادی آماده است، هرچند کی‌یف و مسکو هنوز درباره تاریخ‌های دقیق آن به توافق نرسیده‌اند.",
+"هم‌زمان، امانوئل مکرون، رئیس‌جمهور فرانسه، از دونالد ترامپ خواسته است تا ولودیمیر زلنسکی را به نشست هفته آینده گروه ۲۰ در میامی دعوت کند، به این امید که این دیدار زمینه را برای دستیابی به آتش‌بس هموار سازد."
+],
+"fingerprint": "cc91e201be76afe44a3c9a6a6ff795ea55dc3a6180cce0d5aac206d03695a94d"
+},
+{
+"id": "a1acd6d914c9",
+"source": "Defence Blog",
+"fa_title": "افزایش ۱۵۰ میلیون دلاری بودجه تفنگداران دریایی آمریکا برای انتقال داده‌ها به ابر",
+"paras": [
+"تفنگداران دریایی آمریکا سقف قرارداد پشتیبانی با شرکت CACI را ۱۵۰ میلیون دلار افزایش دادند و مجموع ارزش آن را به ۴۶۲.۵ میلیون دلار رساندند. این اقدام با هدف نگهداری سیستم قدیمی پشتیبانی رزمی (GCSS-MC) و آماده‌سازی داده‌های آمادی برای انتقال به سامانه جدید مبتنی بر ابر انجام می‌شود.",
+"بر اساس اصلاحیه جدید، زمان سفارش این قرارداد ۳۶ ماه تمدید شده و انتظار می‌رود عملیات انتقال داده‌ها تا دسامبر ۲۰۲۹ نهایی شود. شرکت CACI موظف است ضمن ارتقا و پاک‌سازی داده‌های لجستیکی قدیمی، تداوم فعالیت شبانه‌روزی سامانه فعلی را که بیش از ۲۲ هزار کاربر در سراسر جهان دارد تضمین کند.",
+"نیاز به مدرن‌سازی سامانه مدیریت زنجیره آماد و تکیه بیشتر بر کنترل‌های داخلی خودکار، با هدف حفظ نتایج حسابرسی مالی تفنگداران دریایی صورت می‌گیرد. این سامانه قدیمی که در سال ۲۰۱۵ مستقر شده بود، تمامی رکوردهای مربوط به قطعات، تجهیزات و نگهداری نیروها را ثبت و بازخوانی می‌کند."
+],
+"fingerprint": "cdd66b0391afbe54a585a44fe22e67f75b4b864f0153d02668323391e0775be9"
+},
+{
+"id": "f844f7cb3e74",
+"source": "France 24",
+"fa_title": "توافق اولیه اتحادیه اروپا بر سر بیست و دومین بسته تحریمی ضد روسیه",
+"paras": [
+"اتحادیه اروپا به توافقی اولیه درباره بیست و دومین بسته تحریمی خود علیه روسیه دست یافت. تدابیر پیشنهادی شامل ممنوعیت صدور ویزا برای نظامیان روس و محدودیت‌هایی برای جلوگیری از نمایندگی ورزشکاران و مقامات فرهنگی روسیه در سطح بین‌المللی است.",
+"وزیران امور خارجه اتحادیه اروپا باید روز دوشنبه این بسته تحریمی را به‌طور رسمی تصویب کنند تا پس از آن اجرایی شود."
+],
+"fingerprint": "80dcfc5cc6db6c274f18db12ec1154ceb2e3cd278374b3cf8caaa26cdf1b2d7b"
 }
 ],
 "uncertain": [
@@ -4877,9 +4791,9 @@
 }
 ],
 "sent_times": [
-1797067868.2201371,
-1797067870.6480327,
-1797067873.145546
+1797069648.3184009,
+1797069650.7528617,
+1797069653.142822
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
