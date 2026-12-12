@@ -1,8 +1,5 @@
 {
 "seen": {
-"c0e0f5fea11d": 1796851844.3572698,
-"6a6f0f0eb955": 1796851844.3572876,
-"126735c088ff": 1796851844.3573172,
 "e0fa566c2e84": 1796851856.599381,
 "b5dcc5d8c2af": 1796851856.5993817,
 "64ce718d7eb3": 1796851856.5993822,
@@ -3201,38 +3198,23 @@
 "594809255705": 1797110132.9366817,
 "ec151eb55ae0": 1797110132.936682,
 "67db6a976112": 1797110132.9366827,
-"bcfc5cf5e485": 1797110132.9366834
+"bcfc5cf5e485": 1797110132.9366834,
+"a72d32e9a001": 1797111042.094584,
+"c635f3641872": 1797111042.0946832,
+"c434a0f5607b": 1797111042.094685,
+"3a3013f039aa": 1797111042.0949004,
+"c96ea1d4c53d": 1797111048.0123024,
+"5e4bdd10de98": 1797111048.0123038,
+"aa7831de7158": 1797111048.0123043,
+"ec3f44009547": 1797111048.0123045,
+"18a935d8fe1e": 1797111048.0123053,
+"425f27b42af6": 1797111048.0123053,
+"2684e82aae9c": 1797111048.012306,
+"bb91fda0fb35": 1797111048.0123062
 },
 "pending": [],
-"ready": [
-{
-"id": "594809255705",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-claim-attacks-jeddah-port-and-saudi-oil-pipeline",
-"title": "Yemen's Houthis claim attacks on Jeddah port and Saudi oil pipeline",
-"summary": "Yemen's Houthis claim attacks on Jeddah port and Saudi oil pipeline Yemen's Houthis said on Saturday they had carried out five operations against Saudi targets, including Jeddah's port, a financial centre in Riyadh and a pumping station on the kingdom's East-West oil pipeline, the Houthi-run Saba news agency reported. According to the statement, which was issued by the Houthi military, another of the operations targeted the Gasco gas plant, which it said supplies the Saudi capital. The strike was \"precise\" and caused a fire, the statement added. There was no immediate comment from Saudi Arabia. The Houthis have previously claimed attacks on Saudi infrastructure amid escalating tit-for-tat strikes. The East-West pipeline carries crude oil from Saudi Arabia's eastern oilfields to the Red Sea port of Yanbu, bypassing the Strait of Hormuz.",
-"ts": 1797109333,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/yemen-houthi-saudi-attack.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797110132.9366739,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "حملات گسترده انصارالله یمن به اهداف حیاتی و خط لوله نفت عربستان",
-"paras": [
-"نیروهای مسلح انصارالله یمن روز شنبه اعلام کردند که پنج عملیات نظامی علیه اهداف راهبردی در عربستان سعودی به انجام رسانده‌اند. بر اساس گزارش خبرگزاری سبأ، این اهداف شامل بندر جده، یک مرکز مالی در ریاض و یک ایستگاه پمپاژ در خط لوله نفت شرق به غرب عربستان بوده است.",
-"طبق بیانیه صادرشده از سوی ارتش یمن، تأسیسات گاز «گاسکو» که گاز پایتخت عربستان را تأمین می‌کند نیز هدف قرار گرفته است. این بیانیه اعلام کرد که حمله با دقت بالا انجام شده و به وقوع آتش‌سوزی در این تأسیسات انجامیده است؛ با این حال ریاض هنوز واکنشی به این ادعا نشان نداده است.",
-"خط لوله راهبردی شرق به غرب، نفت خام را از میدان‌های نفتی شرق عربستان سعودی به بندر ینبع در دریای سرخ منتقل می‌کند و هدف از آن دور زدن تنگه هرمز است. انصارالله یمن پیش از این نیز در چارچوب تبادل حملات متقابل، تأسیسات زیربنایی این کشور را هدف قرار داده بود."
-],
-"format_version": 3,
-"short_format": false
-}
-],
+"ready": [],
 "posted_titles": [
-"Trump wants Poland in the G20. Russia is standing in the way.",
-"Sisi reaffirms Egypt's 'enduring commitment' to peace in Middle East as Eisenkot takes office",
 "Strikes in Gaza said to kill 15, including girl; IDF says terror operatives targeted",
 "New foreign minister Lapid speaks with Arab peers as Egypt urges Israel to implement Gaza plan",
 "Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says",
@@ -3290,7 +3272,9 @@
 "Saudi defense minister meets Erdogan, Turkish counterpart to discuss regional security",
 "USS Montana Operates Torpedo-Tube Launched TETRA ROV in Western Pacific",
 "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
-"Lapid eyes diplomatic shake-up, weighs removing Netanyahu-appointed ambassadors"
+"Lapid eyes diplomatic shake-up, weighs removing Netanyahu-appointed ambassadors",
+"Iran's Mojtaba Khamenei declines title of top religious authority",
+"Yemen's Houthis claim attacks on Jeddah port and Saudi oil pipeline"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3298,11 +3282,13 @@
 "gemini-3.7-flash": 4,
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
-"gemini-3.5-flash": 8,
-"gemini-3.5-flash-lite": 21
+"gemini-3.5-flash": 9,
+"gemini-3.5-flash-lite": 22
 },
 "exhausted": {
-"gemini-3.6-flash": true
+"gemini-3.6-flash": true,
+"gemini-3.8-flash": true,
+"gemini-3.7-flash": true
 },
 "models": {
 "day": "2026-12-12",
@@ -3321,31 +3307,9 @@
 "last_alert": 1797058867.5891879,
 "preferred_models": {
 "lite": "gemini-3.5-flash-lite",
-"flash": "gemini-3.8-flash"
+"flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "6dc8d0078c0e",
-"source": "Politico Europe",
-"fa_title": "مخالفت روسیه با طرح ترامپ برای عضویت دائمی لهستان در گروه ۲۰",
-"paras": [
-"دونالد ترامپ جایگاهی برای لهستان در نشست گروه ۲۰ در نظر گرفته است، اما این کشور برای دائمی کردن عضویت خود در این گروه با چالش‌های جدی مواجه است.",
-"مارچین پشیداچ، مسئول سیاست خارجی دفتر رئیس‌جمهور لهستان، اعلام کرد وارشو در تلاش است تا در نشست هفته آینده میامی حمایت‌ها را برای عضویت دائمی جلب کند، اما این تلاش‌ها با مقاومت روسیه و برخی دیگر از کشورهای بلوک بریکس روبرو شده است.",
-"به گفته این مقام لهستانی، اگرچه مخالفت برخی کشورهای تردیدکننده کاهش یافته، اما روسیه همچنان استثنای اصلی و مخالف سرسخت این پیوستن است."
-],
-"fingerprint": "4fff649ea87c32c62960035651f70e5a47449b0287eb20f2b345ff0578c6a12e"
-},
-{
-"id": "19d800bd8e42",
-"source": "Jerusalem Post",
-"fa_title": "تاکید مجدد السیسی بر پایبندی مصر به پیمان صلح با آغاز به کار آیزنکوت",
-"paras": [
-"عبدالفتاح السیسی، رئیس‌جمهور مصر، هم‌زمان با آغاز به کار گادی آیزنکوت در مقام نخست‌وزیری، در پیامی در شبکه اجتماعی ایکس بار دیگر بر پایبندی قاهره به دستیابی به صلح و ثبات در خاورمیانه تاکید کرد.",
-"رئیس‌جمهور مصر در این پیام بر تعهد کشورش به پیمان صلح مصر و اسرائیل که در سال ۱۹۷۹ امضا شده است تاکید نمود و خواستار تلاش برای دست‌یابی به تسویه عادلانه مسئله فلسطین شد.",
-"السیسی همچنین بر لزوم اجرای مفاد طرح دونالد ترامپ، رئیس‌جمهور آمریکا در رابطه با غزه تاکید کرد و خواستار برقراری آتش‌بس، ارسال کمک‌های بشردوستانه بیشتر و آغاز تلاش‌ها برای بازسازی این منطقه شد."
-],
-"fingerprint": "348290801f2adf13707092dfc657bf55f9cb7716a19f6c908c0591aff55c90bc"
-},
 {
 "id": "16593c551181",
 "source": "Times of Israel",
@@ -3953,6 +3917,27 @@
 "علاوه بر این، بازنگری در مأموریت سفرای اسرائیل در اتیوپی، امارات، مراکش، ژاپن، یونان، سرکنسول در نیویورک و دنی دانون، نماینده اسرائیل در سازمان ملل که تا سال ۲۰۲۷ دوره خدمتش باقی است، در فهرست بررسی‌های وزارت خارجه این رژیم قرار گرفته است."
 ],
 "fingerprint": "694d009250f62605eca9fff39f7015c4e8bd3e841802592b33cb2beb908b3f26"
+},
+{
+"id": "aa7831de7158",
+"source": "France 24",
+"fa_title": "مجتبی خامنه‌ای عنوان مرجعیت دینی را نپذیرفت",
+"paras": [
+"بر اساس گزارش رسانه‌های دولتی ایران، آیت‌الله مجتبی خامنه‌ای درخواست‌های برخی از روحانیون و طرفداران خود را برای پذیرش عنوان مرجعیت، که بالاترین مقام مذهبی در مذهب شیعه محسوب می‌شود، رد کرده است.",
+"وی از زمان انتصاب به عنوان رهبر جدید در انظار عمومی ظاهر نشده و ارتباطات خود را تنها از طریق پیام‌های مكتوب منتشر شده در تلویزیون دولتی انجام می‌دهد."
+],
+"fingerprint": "676a9b58b0fcd1026f86ed8bbeaa1aa76075cfb3cf7b3bb35a12f01012f7149b"
+},
+{
+"id": "594809255705",
+"source": "Middle East Eye",
+"fa_title": "حملات گسترده انصارالله یمن به اهداف حیاتی و خط لوله نفت عربستان",
+"paras": [
+"نیروهای مسلح انصارالله یمن روز شنبه اعلام کردند که پنج عملیات نظامی علیه اهداف راهبردی در عربستان سعودی به انجام رسانده‌اند. بر اساس گزارش خبرگزاری سبأ، این اهداف شامل بندر جده، یک مرکز مالی در ریاض و یک ایستگاه پمپاژ در خط لوله نفت شرق به غرب عربستان بوده است.",
+"طبق بیانیه صادرشده از سوی ارتش یمن، تأسیسات گاز «گاسکو» که گاز پایتخت عربستان را تأمین می‌کند نیز هدف قرار گرفته است. این بیانیه اعلام کرد که حمله با دقت بالا انجام شده و به وقوع آتش‌سوزی در این تأسیسات انجامیده است؛ با این حال ریاض هنوز واکنشی به این ادعا نشان نداده است.",
+"خط لوله راهبردی شرق به غرب، نفت خام را از میدان‌های نفتی شرق عربستان سعودی به بندر ینبع در دریای سرخ منتقل می‌کند و هدف از آن دور زدن تنگه هرمز است. انصارالله یمن پیش از این نیز در چارچوب تبادل حملات متقابل، تأسیسات زیربنایی این کشور را هدف قرار داده بود."
+],
+"fingerprint": "9f5f77bcfb5b2eca194a3c1bcd677cc82ba78c504ee108502453af2a7e4e28da"
 }
 ],
 "uncertain": [
@@ -4470,9 +4455,8 @@
 }
 ],
 "sent_times": [
-1797109267.8126888,
-1797109270.270374,
-1797110143.5225549
+1797111049.9712756,
+1797111052.4019034
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
