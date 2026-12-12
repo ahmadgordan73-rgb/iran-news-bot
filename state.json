@@ -1,10 +1,5 @@
 {
 "seen": {
-"4233d3ff07af": 1796794251.2089942,
-"b5b764ce759a": 1796794251.2089953,
-"162180d13013": 1796794251.2089956,
-"c7dc01ac33c5": 1796794251.2089963,
-"4e5330bcc348": 1796794251.208997,
 "54cb6969b3df": 1796795149.1782742,
 "e53f8cf754e1": 1796795149.178297,
 "e82c2d4b4372": 1796795149.1782978,
@@ -3573,7 +3568,12 @@
 "072ea5e9294f": 1797052530.9268794,
 "7e54f47f4792": 1797052530.9268796,
 "7dfb800c6307": 1797052530.9268806,
-"a5e9440eba77": 1797052530.9268808
+"a5e9440eba77": 1797052530.9268808,
+"589924e8dce6": 1797054340.8278658,
+"f6554d7f10a6": 1797054341.8100386,
+"a2f2414378ac": 1797054341.8100393,
+"3118c92fc671": 1797054341.8100395,
+"25113a944b47": 1797054341.810041
 },
 "pending": [],
 "ready": [
@@ -3603,7 +3603,6 @@
 }
 ],
 "posted_titles": [
-"US Dems make last-minute push to stop Iran war funding in shutdown standoff",
 "IAEA chief calls Iran war 'mistake,' says had little effect on nuclear program - report",
 "Can Gadi Eisenkot deliver political change in Israel?",
 "Saudi Arabia Is “Sweeping Everything” Off The Artillery Shell Marketplace, Ukrainian Arms Maker Warns",
@@ -3662,14 +3661,15 @@
 "UN warns Israel's actions in Syria could reignite conflict",
 "Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.",
 "Brazil ready to resume dialogue with Israel, backs two-state solution",
-"Why Israel’s closure of UNRWA schools continues despite UN demands"
+"Why Israel’s closure of UNRWA schools continues despite UN demands",
+"Washington distributes draft of ‘Lebanon Sovereignty Initiative’ to garner support for limiting weapons"
 ],
 "usage": {
 "day": "2026-12-11",
 "gemini-3.5-flash-lite": 27,
 "gemini-3.5-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 76,
+"gemini-3.1-flash-lite": 78,
 "gemini-3.6-flash": 4
 },
 "exhausted": {
@@ -3698,17 +3698,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "b74d3117cafe",
-"source": "Al Jazeera",
-"fa_title": "شکست تلاش دموکرات‌های سنا برای توقف بودجه عملیات نظامی علیه ایران",
-"paras": [
-"تلاش دموکرات‌های سنای آمریکا برای گنجاندن بندی در لایحه بودجه جهت توقف تأمین مالی عملیات تهاجمی علیه ایران ناکام ماند. سناتور تمی داک‌ورث با ارائه اصلاحیه‌ای خواستار قطع بودجه برای حملات تهاجمی و محاصره دریایی ایران شده بود، اما این طرح با مخالفت سناتور جان باراسو رد شد.",
-"این شکست در حالی رخ داد که کنگره برای جلوگیری از تعطیلی دولت، در حال بررسی یک لایحه بودجه موقت است. این لایحه که پیش‌تر در مجلس نمایندگان تصویب شده بود، تأمین مالی عملیات نظامی جاری آمریکا و اسرائیل علیه ایران را تا ماه مارس تضمین می‌کند.",
-"چاک شومر، رهبر دموکرات‌های سنا، تصویب این لایحه موقت را تنها راه جلوگیری از تعطیلی دولت دانست. دموکرات‌ها وعده داده‌اند که پس از آغاز به کار کنگره جدید در ژانویه، از تمام ابزارهای خود برای مقابله با سیاست‌های دولت ترامپ در قبال ایران استفاده کنند."
-],
-"fingerprint": "5c064afd965b8e74363fd3ce9f977238c375c72abedf071616c10bf7e310119c"
-},
 {
 "id": "6559bbc33ee9",
 "source": "Jerusalem Post",
@@ -4336,6 +4325,16 @@
 "اسرائیل با تداوم اتهام‌زنی علیه آنروا و ادعای ارتباط این نهاد با حماس، از اجرای تعهدات بین‌المللی خود سر باز می‌زند. دیوان بین‌المللی دادگستری در نظر مشورتی خود بر لزوم همکاری اسرائیل با نهادهای سازمان ملل تأکید کرده، اما این حکم غیرالزام‌آور مانع از اقدامات یک‌جانبه تل‌آویو در مسدودسازی فعالیت‌های آموزشی آنروا نشده است."
 ],
 "fingerprint": "eb4a8021561a05a52ea545be55bcdd351420a050cfe9fa2746b3b1f83cf2cd3d"
+},
+{
+"id": "a2f2414378ac",
+"source": "Arab News",
+"fa_title": "تلاش واشنگتن برای محدودسازی تسلیحات در لبنان با طرح جدید حاکمیتی",
+"paras": [
+"دولت آمریکا در حال تدوین طرحی با عنوان «ابتکار حاکمیت لبنان» است و پیش‌نویس آن را برای جلب حمایت کشورهای دیگر توزیع کرده است. انتظار می‌رود مراسم امضای این طرح طی دو هفته آینده برگزار شود.",
+"هدف اصلی این ابتکار، بسیج حمایت‌های بین‌المللی برای دولت و ارتش لبنان جهت اجرای تصمیمات مربوط به محدود کردن تسلیحات به نهادهای دولتی و همچنین کمک به بازسازی این کشور اعلام شده است."
+],
+"fingerprint": "540723c78ed5ed180bd90864116059e5aa9eccc72ff0bfafb22f3e960a19e34d"
 }
 ],
 "uncertain": [
@@ -4829,9 +4828,8 @@
 }
 ],
 "sent_times": [
-1797053443.7026365,
-1797053446.0659022,
-1797053448.4171312
+1797053448.4171312,
+1797054344.497323
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
