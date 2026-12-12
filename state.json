@@ -3244,12 +3244,43 @@
 "d73457df608b": 1797104734.0399084,
 "fc24a0c0596b": 1797104734.0399086,
 "77b748312b4e": 1797104734.0399096,
-"25d6a677a906": 1797104734.0399098
+"25d6a677a906": 1797104734.0399098,
+"8a83b6b24701": 1797105605.217189,
+"17ef4b8fa400": 1797105606.2188838,
+"f464054dc169": 1797105606.2188847,
+"06fa3b4d83ea": 1797105606.2188854,
+"e5a74cbbd3b1": 1797105606.2188857,
+"c7808a499a8b": 1797105606.218886,
+"1c4f89f6cc22": 1797105606.2188866,
+"992fd2b4cec3": 1797105606.2188869
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "1c4f89f6cc22",
+"url": "https://www.newarab.com/news/israel-lieberman-says-looks-forward-deepening-us-cooperation",
+"title": "Israel: Lieberman says looks forward to deepening US cooperation",
+"summary": "Israel's new defence minister , Avigdor Lieberman, said he looked forward to deepening ties with Israel's key ally the United States during a call with Vice President JD Vance, his ministry said on Saturday. Liebermanis part of the left-to-right coalition government headed by former military chief Gadi Eisenkot, who was sworn in as Israel's prime minister late on Thursday, ousting veteran leader Benjamin Netanyahu. Eisenkot has promised to make an early priority of rehabilitating Israel's international standing which has hit new lows, even in the United States, over the devastating Gaza war and rampant settler attacks against Palestinians in the occupied West Bank. Lieberman's ministry said Vance had called to congratulate him on taking office and on the formation of a new government. \"The Defence Minister thanked the Vice President for America's support for Israel's security during this challenging period, and said he looks forward to deepening cooperation in the face of the security and diplomatic challenges shared by both countries,\" it added in a statement. On Saturday, Eisenkot's office said he had decided to appoint a veteran diplomat as Israel's new ambassador to Washington after the previous one resigned following Netanyahu's fall from power. Ron Prosor, 68, has around four decades of experience and has previously served as Israel's ambassador to Germany, the United Nations and the United Kingdom, the prime minister's office said. \"The strategic alliance with the United States is a central pillar of the State of Israel's national security,\" Eisenkot was quoted as saying in the statement. \"Deepening our bonds with the American people, expanding regional partnerships through the Abraham Accords, and working together to advance peace, security and prosperity across the Middle East are national priorities of the highest order,\" he added. Prosor replaces Yechiel Leiter, an American-born advocate for West Bank settlements who was appointed when President Donald Trump returned to the White House in 2025. Leiter had focused on reaching out to Christian conservatives and had aggressively rebutted criticism of Israel's genocidal war in Gaza.",
+"ts": 1797104527.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797105606.2188816,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "گفت‌وگوی وزیر جنگ جدید اسرائیل با جی‌دی ونس درباره تعمیق همکاری‌ها",
+"paras": [
+"آویگدور لیبرمن، وزیر جنگ جدید اسرائیل در دولت ائتلافی گادی آیزنکوت، طی گفت‌وگویی تلفنی با جی‌دی ونس، معاون رئیس‌جمهور آمریکا، بر تعمیق همکاری‌های امنیتی و راهبردی میان تل‌آویو و واشنگتن تأکید کرد. ونس در این تماس تشکیل دولت جدید را تبریک گفت.",
+"هم‌زمان دفتر آیزنکوت، ران پروسور دیپلمات باسابقه را به‌عنوان سفیر جدید اسرائیل در واشنگتن منصوب کرد تا جایگزین یحیئل لایتر شود؛ اقدامی که با هدف ترمیم جایگاه بین‌المللی تل‌آویو پس از جنگ غزه صورت گرفته است."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"U.S. Army awards University of Kansas $27.8M for MIMO radar research",
 "Exclusive interview: Low-profile Ukrainian drone company produces weapons in Germany",
 "Israel ambassador to US quits after Netanyahu fall",
 "Syria’s new regime faces an old problem as jihadists within its ranks threaten Israel",
@@ -3308,16 +3339,17 @@
 "Normalisation with Israel not part of US nuclear deal, Saudi source says",
 "Eisenkot government set to approve state commission of inquiry into October 7 massacre",
 "Eisenkot appoints Ron Prosor as Israel's new U.S. ambassador",
-"Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?"
+"Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+"US hands Lebanon plan to disarm Hezbollah"
 ],
 "usage": {
 "day": "2026-12-12",
 "gemini-3.1-flash-lite": 32,
 "gemini-3.7-flash": 4,
-"gemini-3.8-flash": 4,
+"gemini-3.8-flash": 5,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 8,
-"gemini-3.5-flash-lite": 16
+"gemini-3.5-flash-lite": 17
 },
 "exhausted": {
 "gemini-3.6-flash": true
@@ -3342,17 +3374,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "6cfd34d5607c",
-"source": "Defence Blog",
-"fa_title": "قرارداد ۲۷.۸ میلیون دلاری ارتش آمریکا برای تحقیقات راداری پیشرفته",
-"paras": [
-"ارتش آمریکا قراردادی پنج‌ساله به ارزش ۲۷.۸ میلیون دلار با مرکز تحقیقات دانشگاه کانزاس به امضا رساند. این قرارداد که تا دسامبر ۲۰۳۱ اعتبار دارد، بر تحقیقات پایه و توسعه فناوری‌های سنجش طیف الکترومغناطیسی، جهت‌یابی رادیویی و رادارهای چندورودی-چندخروجی (MIMO) تمرکز دارد.",
-"این پروژه تحقیقاتی هدف پیدا کردن، شناسایی و بهره‌برداری از سیگنال‌ها در محیط‌های مخابراتی شلوغ و نبرد نبرد الکترونیک را دنبال می‌کند. فناوری رادار MIMO با ارسال هم‌زمان موج‌های مختلف از چند آنتن، تفکیک‌پذیری و دقت موقعیت‌یابی اهداف را به‌طور چشمگیری افزایش می‌دهد.",
-"آزمایشگاه سیستم‌های راداری دانشگاه کانزاس پیش از این نیز در پروژه‌های راداری ارتش حضور داشته است. دستاوردهای این تحقیقات به ارتش آمریکا کمک می‌کند تا حسگرها و رادارهای نظامی خود را در برابر اخلال‌گری و تداخل سیگنال‌های تجاری مقاوم‌سازی کند."
-],
-"fingerprint": "8dcf167520d059f963bcd4e9adc9881d52fc03ab2d24d0d39f3b6755abda3fbb"
-},
 {
 "id": "0215fce8fac1",
 "source": "Euronews",
@@ -3971,6 +3992,17 @@
 "این دیپلمات کهنه‌کار در سال‌های ۲۰۱۴ و پس از هفتم اکتبر ۲۰۲۳ مواضع شدیدی علیه حماس اتخاذ کرد و از موضع برلین به تصمیم فریدریش مرتس، صدراعظم آلمان، برای تعلیق برخی صادرات نظامی به اسرائیل در پی جنگ غزه به تندی انتقاد کرده بود."
 ],
 "fingerprint": "72d75886ce7534f953d0a66cc5398521ea05505c9fd0a3496bba4a73d5c224bc"
+},
+{
+"id": "06fa3b4d83ea",
+"source": "Middle East Eye",
+"fa_title": "تحویل طرح واشنگتن به بیروت برای خلع سلاح حزب‌الله لبنان",
+"paras": [
+"یک مقام ارشد لبنانی اعلام کرد واشنگتن سندی را با عنوان «ابتکار عمل تمامیت ارضی لبنان» به بیروت تحویل داده است که هدف آن حمایت از دولت و ارتش این کشور برای خلع سلاح حزب‌الله و کمک به بازسازی لبنان است. از کشورهای حامی این طرح خواسته خواهد شد شاخه نظامی حزب‌الله را سازمان تروریستی اعلام کنند.",
+"این مقام لبنانی تصریح کرد که این طرح ارتباطی به چارچوب سه‌جانبه توافق‌شده در ژوئن برای تسهیل خروج اسرائیل از لبنان ندارد. این ابتکار در شرایطی ارائه می‌شود که هواداران حزب‌الله برای دوازدهمین روز متوالی در اعتراض به عملکرد دولت در پرونده توقیف یک محموله مواد منفجره دست به تظاهرات زده‌اند.",
+"دولت لبنان پرونده کامیون حامل مواد منفجره توقیف‌شده در ضهر البیدر را به شورای قضایی ارجاع داده است. حزب‌الله با رد این اقدام و درخواست آزادی اعضای بازداشتی خود، این روند را بخشی از تصمیم منطقه‌ای و آمریکایی برای حذف این جنبش و تداوم محدودسازی فعالیت‌های آن ارزیابی می‌کند."
+],
+"fingerprint": "39a9f8d80d5c6ac09404d8c43e57821252f8471bda5e01aa04e16056f9ae77a1"
 }
 ],
 "uncertain": [
@@ -4489,7 +4521,8 @@
 ],
 "sent_times": [
 1797104770.3940713,
-1797104772.8282204
+1797104772.8282204,
+1797105630.4359727
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
