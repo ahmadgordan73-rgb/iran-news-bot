@@ -1,19 +1,5 @@
 {
 "seen": {
-"907fc7e7cd52": 1796807738.154148,
-"d4c5cb5ff90f": 1796807738.1541488,
-"9ec7b03fc28c": 1796807738.1541498,
-"0a27f48ca617": 1796807738.1541505,
-"eaaaf5936a65": 1796807738.1541507,
-"9eef86c84204": 1796807738.154151,
-"df1fd90e5809": 1796807738.1541514,
-"6e3b05c5d0f6": 1796807738.154152,
-"1b9bdbd4677e": 1796807738.1541529,
-"2ee19b140eba": 1796807738.1541538,
-"543dc0fc78c8": 1796807738.154154,
-"60cdb12dec97": 1796807738.1541545,
-"bcf0e8ee37ee": 1796807738.154155,
-"d5261d4fca28": 1796807738.154155,
 "5d0ce8e83ad2": 1796808641.991824,
 "071bf1b7428b": 1796808654.5713825,
 "36014e4fc67d": 1796808654.5713832,
@@ -3527,12 +3513,45 @@
 "970e641fdfb3": 1797066053.656392,
 "c817ff107eb5": 1797066053.656394,
 "2312d73fb314": 1797066053.6563945,
-"d93717a7edae": 1797066053.6563947
+"d93717a7edae": 1797066053.6563947,
+"fc89ddd90156": 1797066932.3215299,
+"da6890f6dc63": 1797066932.3216283,
+"de115331086a": 1797066932.321869,
+"8814c8174444": 1797066935.3394065,
+"d668aa5d5027": 1797066935.3394077,
+"aede3c443cec": 1797066935.3394084,
+"770126805384": 1797066935.3394094,
+"07c75b2b66f8": 1797066935.3394096,
+"34c6c15c447b": 1797066935.33941
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "d668aa5d5027",
+"url": "https://defence-blog.com/northrop-grumman-gets-86-9m-for-columbia-dreadnought-missile-launchers/",
+"title": "Northrop Grumman gets $86.9M for Columbia, Dreadnought missile launchers",
+"summary": "The U.S. Navy has awarded Northrop Grumman $86.9 million to keep building missile launcher hardware for the U.S. Columbia-class and British Dreadnought-class ballistic missile submarines, with work running through Jan. 8, 2032. The modification covers the “U.S., Columbia, and United Kingdom Dreadnought Launcher Production programs,” according to the U.S. Department of War’s Dec. 11 contract […]",
+"ts": 1797066746,
+"date_verified": true,
+"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_3995.jpg",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797066935.3394046,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "قرارداد ۸۶.۹ میلیون دلاری نیروی دریایی آمریکا برای ساخت پرتابگرهای موشکی زیردریایی",
+"paras": [
+"نیروی دریایی ایالات متحده اصلاحیه‌ای به ارزش ۸۶.۹ میلیون دلار به شرکت نورثروپ گرومن واگذار کرد تا تولید تجهیزات پرتابگر موشک برای زیردریایی‌های حامل موشک بالستیک کلاس کلمبیا آمریکا و کلاس دردنوت بریتانیا را ادامه دهد. اجرای این قرارداد تا ژانویه ۲۰۳۲ برنامه‌ریزی شده است.",
+"این قرارداد در قالب برنامه فروش نظامی خارجی به بریتانیا نیز خدمات‌رسانی می‌کند و با احتساب گزینه‌های اختیاری ۱۹.۴ میلیون دلاری، ارزش کلی آن می‌تواند به ۱۰۶.۳ میلیون دلار برسد. حدود ۷۸ درصد از مراحل ساخت این پرتابگرها در پادگان سانی‌ویل ایالت کالیفرنیا انجام خواهد شد.",
+"زیردریایی‌های جدید کلمبیا و دردنوت از محفظه موشکی مشترکی بهره می‌برند که برای شلیک موشک‌های بالستیک ترایدنت ۲ طراحی شده است. بر اساس برنامه‌ریزی نیروی دریایی آمریکا، نخستین زیردریایی کلاس کلمبیا قرار است تا سال ۲۰۲۸ تحویل داده شده و نخستین گشت بازدارندگی خود را در سال ۲۰۳۰ آغاز کند."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"IRGC says it downed US drones in southern Iran",
 "Commerce Secretary Lutnick calling GOP senators to accuse Bessent of letting China get AI chips: report",
 "Lockheed Details IFPC Inc. 2 Second Interceptor Test Updates, Guided Test For Stinger Replacement Offering",
 "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
@@ -3591,13 +3610,15 @@
 "After helping oust Netanyahu, Israel’s Arab parties face a new test under Eisenkot",
 "Serbian authorities confirm fatalities in explosives factory blast, including 1 firefighter, and at least 600 injured",
 "U.S. Army awards D-Fend $200 million for drone-hijacking defense tech",
-"Eisenkot’s 15 billion shekel pledge to northern Israel disappears from coalition agreement"
+"Eisenkot’s 15 billion shekel pledge to northern Israel disappears from coalition agreement",
+"Houthis cut Taiz communications: What’s happening in Yemen’s besieged city?"
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 5,
+"gemini-3.1-flash-lite": 6,
 "gemini-3.7-flash": 3,
-"gemini-3.8-flash": 1
+"gemini-3.8-flash": 1,
+"gemini-3.6-flash": 1
 },
 "exhausted": {},
 "models": {
@@ -3617,20 +3638,9 @@
 "last_alert": 1797058867.5891879,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.8-flash"
+"flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "0109c7300437",
-"source": "Middle East Eye",
-"fa_title": "سپاه پاسداران از سرنگونی سه پهپاد پیشرفته آمریکایی در جنوب ایران خبر داد",
-"paras": [
-"روابط عمومی سپاه پاسداران انقلاب اسلامی در بیانیه‌ای اعلام کرد که سه فروند پهپاد تهاجمی پیشرفته آمریکایی موسوم به «اژدهای سرخ» در مناطق جنوبی ایران سرنگون شده‌اند. این خبر توسط خبرگزاری رسمی جمهوری اسلامی ایران (ایرنا) بازتاب یافته است.",
-"طبق اعلام سپاه پاسداران، این پهپادهای تهاجمی از قابلیت انجام عملیات‌های ضربتی به صورت خودمختار برخوردار هستند. این تجهیزات برای محیط‌های عملیاتی پیچیده طراحی شده‌اند و بر اساس بیانیه رسمی، سیستم‌های ناوبری آن‌ها به گونه‌ای است که حتی در صورت اختلال در سیگنال‌های موقعیت‌یابی ماهواره‌ای، قادر به ادامه ماموریت هستند.",
-"جزئیات بیشتری از نحوه رهگیری و سرنگونی این پرنده‌های بدون سرنشین توسط پدافند هوایی سپاه منتشر نشده است. این اقدام در حالی صورت می‌گیرد که تنش‌های نظامی در منطقه خلیج فارس و حریم هوایی ایران همواره یکی از محورهای اصلی رصد پدافندی نیروهای مسلح کشور بوده است."
-],
-"fingerprint": "382f6a5a14fd858b14c0683fbe4a2c165febbe8e92d8842a747bbcb54248dec7"
-},
 {
 "id": "516c0a6cab85",
 "source": "New York Post",
@@ -4256,6 +4266,17 @@
 "همچنین وعده انتصاب موشه داویدوویچ، رئیس شورای منطقه‌ای ماته آشر، به عنوان وزیر بازسازی مناطق شمالی و جنوبی زیر پا گذاشته شد و آیزنکوت به دلیل آنچه محدودیت‌های سیاسی نامیده، اوشرات گانی گونن را به این مقام منصوب کرده است. داویدوویچ ضمن تأیید عذرخواهی نخست‌وزیر جدید، بر پیگیری مطالبات ساکنان این مناطق تأکید کرده است."
 ],
 "fingerprint": "2650be69cccc1beb5955f12e516cdd98a72f5a913e9f7df6c70057c9d2916970"
+},
+{
+"id": "8814c8174444",
+"source": "Al Jazeera",
+"fa_title": "قطع کامل خطوط ارتباطی و اینترنت تعز توسط نیروهای انصارالله یمن",
+"paras": [
+"وزارت اداره محلی دولت مورد پذیرش بین‌المللی یمن اعلام کرد نیروهای انصارالله یمن خطوط ارتباطی و خدمات اینترنت را در شهر محاصره‌شده تعز به‌طور کامل قطع کرده‌اند. همچنین با مسدود شدن گذرگاه الحنجر، به‌عنوان آخرین مسیر دسترسی به این شهر، محاصره تعز وارد هفتادمین روز خود شده است.",
+"کنترل شبکه مخابراتی یمن حتی در مناطقی مانند شهر تعز که تحت مدیریت انصارالله نیست، همچنان در اختیار این جنبش قرار دارد. کارشناسان نظامی و ارتباطات اعلام کرده‌اند انصارالله از این دسترسی برای رصد مخالفان و اختلال در خطوط ارتباطی مناطق درگیری بهره می‌برد.",
+"بر اساس آمارهای محلی، از اوایل اوت تا پایان نوامبر بیش از ۱۷۳ نفر در تعز کشته و ۴۹۸ نفر زخمی شده‌اند. همزمان با این تحولات، نیروهای دولتی یمن و ائتلاف تحت رهبری عربستان حملات هوایی گسترده‌ای را علیه مواضع انصارالله در اطراف این شهر انجام داده‌اند."
+],
+"fingerprint": "03d0de88cf27b3629f8036590b3bf669a7b5e658736b840c903816796b06ee9e"
 }
 ],
 "uncertain": [
@@ -4774,7 +4795,8 @@
 ],
 "sent_times": [
 1797066166.9287236,
-1797066169.5762494
+1797066169.5762494,
+1797066950.1574214
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
