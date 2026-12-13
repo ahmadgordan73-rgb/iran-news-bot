@@ -1,16 +1,5 @@
 {
 "seen": {
-"5dbd41e32d0c": 1796897732.7525659,
-"f9e0c5f17d23": 1796897732.7531674,
-"aec6fd72b50f": 1796897733.7701037,
-"6dc3e8860f4f": 1796897733.7701046,
-"1b5c0d9e4daa": 1796897733.7701051,
-"ffd14d3e9b1d": 1796897733.7701058,
-"5098f587ffae": 1796897733.7701063,
-"b6c470dd04c7": 1796897733.7701066,
-"660c47b21418": 1796897733.7701068,
-"b43aa700610d": 1796897733.7701068,
-"1abf92879265": 1796897733.770107,
 "9e8df9a4f0c4": 1796898646.4499836,
 "e248a02fd38c": 1796898646.4499853,
 "20e6ca1cf186": 1796898646.4499874,
@@ -3116,10 +3105,44 @@
 "a25239f47526": 1797156050.5354514,
 "cd428b47b0ec": 1797156050.535452,
 "90f9cd88b9ba": 1797156050.5354524,
-"3ab4a58b3046": 1797156050.5354526
+"3ab4a58b3046": 1797156050.5354526,
+"625a03cb84af": 1797156945.1904173,
+"caeace39eac0": 1797156951.1559916,
+"8140bb76fa92": 1797156951.1559927,
+"87db4f9612f3": 1797156951.155993,
+"735804af3041": 1797156951.1559942,
+"b6c707554188": 1797156951.1559944,
+"132c6c741fe9": 1797156951.1559951,
+"3ebdbb272553": 1797156951.1559956,
+"19c47be7a61a": 1797156951.1559963
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "87db4f9612f3",
+"url": "https://www.ynetnews.com/article/b1l4nj2xxe",
+"title": "Eisenkot tells chief justice: October 7 state commission of inquiry to be established Monday",
+"summary": "Chief Justice Isaac Amit will appoint the members of the proposed five-person panel, which is expected to examine political, military and intelligence failures dating back to 2014, as well as wartime decision-making and efforts to free the hostages",
+"ts": 1797156140,
+"date_verified": true,
+"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/11/rJWUP11hdlQl/rJWUP11hdlQl_0_38_1280_721_0_large.jpg",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797156951.1559885,
+"rank": 0,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "تصمیم کابینه اسرائیل برای تشکیل کمیته حقیقت‌یاب دولتی درباره واقعه ۷ اکتبر",
+"paras": [
+"گادی آیزنکوت نخست‌وزیر اسرائیل در گفتگو با اسحاق آمیت رئیس دیوان عالی از قصد کابینه برای تصویب و تشکیل کمیته حقیقت‌یاب دولتی درباره وقایع ۷ اکتبر ۲۰۲۳ در جلسه روز دوشنبه خبر داد. این اقدام طبق تعهدات ائتلافی دولت جدید و بر اساس قوانین اسرائیل صورت می‌گیرد و رئیس دیوان عالی مسئولیت انتصاب رئیس و چهار عضو این کمیته را بر عهده خواهد داشت.",
+"تشکیل این کمیته مستقل که در زمان بنیامین نتانیاهو با مخالفت روبه‌رو شده بود، اختیارات گسترده‌ای برای احضار شهود، بررسی اسناد و ارائه توصیه‌های فردی و نهادی خواهد داشت. بر اساس طرح پیشنهادی، بودجه‌ای ۲۵ میلیون شکلی و ۲۵ پست سازمانی موقت برای پیشبرد اختیارات تحقیقاتی در اختیار مدیریت دادگاه‌ها قرار می‌گیرد.",
+"دامنه تحقیقات این کمیته بازه زمانی یک دهه قبل از واقعه ۷ اکتبر از پایان عملیات ۲۰۱۴ تا تصمیمات نظامی و سیاسی در طول جنگ را شامل می‌شود. کمیته موظف است ظرف یک سال گزارش میان‌دوره‌ای خود را با تمرکز بر ارتقای توانمندی‌های اطلاعاتی و فرایند تصمیم‌گیری‌های دولتی ارائه دهد."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
 "US hands Lebanon plan to disarm Hezbollah",
 "Saudi defense minister meets Erdogan, Turkish counterpart to discuss regional security",
@@ -3185,8 +3208,9 @@
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
-"gemini-3.5-flash": 3,
-"gemini-3.8-flash": 2
+"gemini-3.5-flash": 4,
+"gemini-3.8-flash": 2,
+"gemini-3.1-flash-lite": 1
 },
 "exhausted": {},
 "models": {
@@ -3205,8 +3229,8 @@
 },
 "last_alert": 1797058867.5891879,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
-"flash": "gemini-3.8-flash"
+"lite": "gemini-3.1-flash-lite",
+"flash": "gemini-3.5-flash"
 },
 "posted_events": [
 {
