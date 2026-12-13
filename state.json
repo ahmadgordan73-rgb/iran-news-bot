@@ -3143,7 +3143,9 @@
 "94d9752d2392": 1797147937.3228972,
 "ab6a55f79553": 1797147937.3228974,
 "c700cb459b87": 1797147937.3228984,
-"e0eb7bcdcacf": 1797147937.3228986
+"e0eb7bcdcacf": 1797147937.3228986,
+"7d76a6d22c0d": 1797148852.39332,
+"577fd5db84db": 1797148852.3933215
 },
 "pending": [],
 "ready": [],
@@ -3210,22 +3212,12 @@
 "PA ready to discuss security, stability with Eisenkot government, official says"
 ],
 "usage": {
-"day": "2026-12-12",
-"gemini-3.1-flash-lite": 44,
-"gemini-3.7-flash": 4,
-"gemini-3.8-flash": 9,
-"gemini-3.6-flash": 16,
-"gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 72
+"day": "2026-12-13",
+"gemini-3.5-flash-lite": 1
 },
-"exhausted": {
-"gemini-3.6-flash": true,
-"gemini-3.8-flash": true,
-"gemini-3.7-flash": true,
-"gemini-3.5-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-12-12",
+"day": "2026-12-13",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
@@ -4392,10 +4384,7 @@
 "short_format": false
 }
 ],
-"sent_times": [
-1797147048.6066978,
-1797147939.0121167
-],
+"sent_times": [],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
