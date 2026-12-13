@@ -1,18 +1,5 @@
 {
 "seen": {
-"74b826d973f0": 1796878858.3164616,
-"acbe7d647253": 1796878858.316464,
-"aee5a7fd713b": 1796878858.3164647,
-"fe5260695bb7": 1796878858.3164651,
-"303907eb65ee": 1796879735.344818,
-"c18dc48cc94e": 1796879735.3448188,
-"2d45d2100b1a": 1796879735.3448193,
-"052ef68a68e4": 1796879735.3448198,
-"781a57089ea7": 1796879735.3448207,
-"c4391af15ef6": 1796879735.344821,
-"f727f3ba9e2c": 1796879735.3448212,
-"8ca86a46e9ef": 1796879735.3448217,
-"8ab44924ebeb": 1796879735.344823,
 "fce53754f02a": 1796880646.3141098,
 "0e8ada236dc1": 1796880646.3141108,
 "233234b47eef": 1796880646.314111,
@@ -3163,12 +3150,14 @@
 "e7c98a171ce9": 1797137134.9453495,
 "f0dee5f1a90c": 1797137134.94535,
 "e22db4233880": 1797138054.2229927,
-"d9124c20c65b": 1797138054.2229948
+"d9124c20c65b": 1797138054.2229948,
+"931e3313f33e": 1797138943.9730525,
+"f2dc68ae188e": 1797138944.8610013,
+"68f1afbfd230": 1797138944.8610024
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israeli strikes kill four in Gaza: emergency workers",
 "His family says it witnessed his execution. The IDF called it 'neutralizing a terrorist'",
 "Yemen's coastguard seizes another another tanker in Gulf of Aden after four killed in Houthi attack",
 "Saudi Arabia broadening repression despite 'reforms': experts",
@@ -3227,7 +3216,8 @@
 "Three days under fire: IDF tank crews recount deadly battle in southern Lebanon",
 "Yemeni government forces take control of new positions in Taiz, report says",
 "Israel faces economic hit unless new PM Eisenkot tackles settler violence",
-"Israeli military to begin 'large-scale exercise' in Galilee, southern Lebanon"
+"Israeli military to begin 'large-scale exercise' in Galilee, southern Lebanon",
+"Website tracks Palestinian casualties since Eisenkot took office"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3236,7 +3226,7 @@
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 65
+"gemini-3.5-flash-lite": 67
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3264,17 +3254,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "7f82ccb1119e",
-"source": "Al-Monitor",
-"fa_title": "شهادت ۴ فلسطینی در حملات جدید اسرائیل به غزه",
-"paras": [
-"در جریان حملات بامداد شنبه ارتش اسرائیل به غرب خان‌یونس و یکی از تقاطع‌های مرکز غزه، دست‌کم ۴ فلسطینی از جمله یک زن باردار و همسرش به شهادت رسیدند. پزشکان موفق شدند نوزاد این زن را زنده به دنیا آورند اما وضعیت او حیاتی است.",
-"سازمان دفاع مدنی غزه اعلام کرد که از زمان آغاز روز جمعه دست‌کم ۱۵ نفر در حملات اسرائیل جان باخته‌اند. ارتش اسرائیل نیز مدعی شد که در ۲۴ ساعت گذشته ۱۲ عضو حماس و یک فرمانده جهاد اسلامی را هدف قرار داده است.",
-"این حملات در دومین روز نخست‌وزیری گادی آیزنکوت در اسرائیل رخ می‌دهد؛ وی بر ادامه حملات به غزه تاکید کرده است. از زمان اجرای آتش‌بس در اکتبر سال گذشته تاکنون بیش از ۱۷۲۰ فلسطینی به شهادت رسیده‌اند."
-],
-"fingerprint": "c3affdb018493c8b4ac674513ba41cef78e695e6495d15353d8f72f91d9eae0d"
-},
 {
 "id": "317260d533bd",
 "source": "Haaretz",
@@ -3891,6 +3870,17 @@
 "ارتش اسرائیل اعلام کرد این رزمایش با بررسی درس‌های آموخته‌شده از رویدادهای هفتم اکتبر و در چارچوب برنامه آموزشی سال ۲۰۲۶ از پیش برنامه‌ریزی شده است و طی آن صدای انفجار و تحرکات گسترده تجهیزات شنیده و دیده خواهد شد."
 ],
 "fingerprint": "b8f175f7cf1d3d7f7909d46e096a352086e85cd168fbdb469eb4de8ad6acbaa8"
+},
+{
+"id": "f2dc68ae188e",
+"source": "Middle East Eye",
+"fa_title": "راه اندازی وب سایتی برای رصد تلفات فلسطینیان با روی کار آمدن آیزنکوت",
+"paras": [
+"یک وب سایت جدید به نام eisenkot.website برای ثبت و رصد آمار شهدا و مجروحان فلسطینی در پی حملات ارتش اسرائیل همزمان با آغاز به کار گادی آیزنکوت به عنوان نخست وزیر جدید این رژیم راه اندازی شد.",
+"این تارنما اعلام کرده که آمار خود را بر اساس گزارش های میدانی خبرگزاری ها و خبرنگاران تهیه می کند و پس از حذف موارد تکراری، آن را با داده های وزارت بهداشت فلسطین در غزه تطبیق می دهد.",
+"آیزنکوت پس از رای پارلمان و پایان دوران نخست وزیری بنیامین نتانیاهو قدرت را در دست گرفت و در نخستین روز کاری اش در روز جمعه، حملات ارتش اسرائیل به مناطق مختلف غزه دستکم ۱۰ شهید برجای گذاشت."
+],
+"fingerprint": "d50e984601e27010b1685b6c6cfad7d0b4a1387816f6e4a8d9b5ec0448583fd3"
 }
 ],
 "uncertain": [
@@ -4407,7 +4397,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797138947.2830446
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
