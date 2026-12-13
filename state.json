@@ -3116,12 +3116,20 @@
 "67c02c30c72e": 1797150640.905608,
 "7e45ce191ba6": 1797150641.5814807,
 "acf5e59b6678": 1797150641.581482,
-"fe207e5cdc24": 1797150641.5814826
+"fe207e5cdc24": 1797150641.5814826,
+"52b867026bfc": 1797151531.6249378,
+"8e5d3db34286": 1797151531.624943,
+"f93be9ce3f4f": 1797151531.624952,
+"53bdb42f3aac": 1797151531.6249526,
+"c22ab5e8ca2d": 1797151531.6249533,
+"f0e6fe50e92c": 1797151531.624984,
+"b04c335a93a8": 1797151532.38902,
+"adc5a3e83827": 1797151532.389021,
+"7d50510114f4": 1797151532.3890216
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Turkey expands regional influence through electricity supplies to Iraq, Syria - analysis",
 "Netanyahu’s sons could lose Shin Bet protection after his departure from office",
 "Egypt urges Israel's Eisenkot to implement Gaza peace plan",
 "Iraq plans military courts for Popular Mobilisation Forces",
@@ -3180,11 +3188,13 @@
 "Israeli fire wounds Palestinian in Gaza as eight detained in West Bank",
 "Hezbollah turns to old allies to offset Amal’s absence from protests",
 "Palestinian injured in Israeli gunfire in Gaza succumbs",
-"PA ready to discuss security, stability with Eisenkot government, official says"
+"PA ready to discuss security, stability with Eisenkot government, official says",
+"Iran says three tankers hit naval mines in Strait of Hormuz"
 ],
 "usage": {
 "day": "2026-12-13",
-"gemini-3.5-flash-lite": 3
+"gemini-3.5-flash-lite": 4,
+"gemini-3.5-flash": 1
 },
 "exhausted": {},
 "models": {
@@ -3207,17 +3217,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "09bc7b2b04b4",
-"source": "Jerusalem Post",
-"fa_title": "توسعه نفوذ منطقه‌ای ترکیه با صادرات برق به عراق و سوریه",
-"paras": [
-"ترکیه با راه‌اندازی خطوط جدید انتقال برق به سوریه و عراق، در حال گسترش نقش خود به عنوان شریک انرژی و افزایش نفوذ منطقه‌ای است. فرستاده ویژه آمریکا در امور عراق و سوریه از راه‌اندازی خط انتقال برق ۵۰۰ مگاواتی از بیرجک ترکیه به حلب سوریه استقبال کرد.",
-"همزمان، وزارت برق عراق از آغاز بهره‌برداری از خط پیوند برقی با ترکیه از طریق استان نینوا با ظرفیت ۶۰۰ مگاوات خبر داد. این طرح که ناشی از توافق بغداد و آنکارا است، به منظور ارتقای پایداری شبکه و افزایش ساعات برق‌رسانی به مناطق مختلف عراق اجرا شده است.",
-"مقامات آمریکایی این اقدام ترکیه را گامی مهم در جهت تقویت ثبات و همکاری‌های منطقه‌ای بدون اتکای خارجی ارزیابی کرده‌اند. خط انتقال برق به عراق از طریق خط ۴۰۰ کیلوولتی کسک در غرب موصل و از منطقه اقلیم کردستان عبور می‌کند."
-],
-"fingerprint": "e1d5ed5c3f1303c8be764ddc689cbff2431b6809f147ca5e77b2eba3a29419e7"
-},
 {
 "id": "d5d47d7b8163",
 "source": "ynet",
@@ -3839,6 +3838,17 @@
 "وی ابراز امیدواری کرد که دولتی به رهبری گادی آیزنکات سیاست‌های دولت قبلی را کنار بگذارد و به توافقات بین‌المللی امضا شده میان سازمان آزادی‌بخش فلسطین و ائتلاف‌های پیشین پایبند باشد."
 ],
 "fingerprint": "cf1114fab3dbf367e07605a25d754651a0bb09f4451ea564bac4015fd539b452"
+},
+{
+"id": "b04c335a93a8",
+"source": "Jerusalem Post",
+"fa_title": "سپاه از برخورد سه نفتکش با مین‌های دریایی در تنگه هرمز خبر داد",
+"paras": [
+"نیروی دریایی سپاه پاسداران انقلاب اسلامی روز یکشنبه اعلام کرد که از شب شنبه تا کنون سه نفتکش در تنگه هرمز با مین‌های دریایی برخورد کرده و دچار آتش‌سوزی شده‌اند. به گفته سپاه، این حوادث در حالی رخ داده که هواپیماهای نظامی آمریکا در حال اسکورت این شناورها بوده‌اند.",
+"بر اساس این گزارش، یکی از نفتکش‌ها در بخش شرقی تنگه هرمز و دو نفتکش دیگر در شمال جزیره غنام در نزدیکی شبه‌جزیره مسندم عمان دچار حادثه شده‌اند. سپاه اعلام کرده که این نفتکش‌ها در حال عبور از مسیرهایی بودند که ایران آن‌ها را غیرمجاز می‌داند.",
+"سپاه پاسداران همچنین از سرنگونی یک فروند پهپاد MQ-9 دیگر متعلق به ارتش آمریکا در طول شب خبر داد و هشدار داد شناورهایی که دستورالعمل‌های دریانوردی ایران را نادیده بگیرند، با اقدام مواجه خواهند شد."
+],
+"fingerprint": "ebade61a78e171ad7dea523a6030bbb9c16854a94bc74f78e278576fbfeddd23"
 }
 ],
 "uncertain": [
@@ -4355,7 +4365,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797151540.1414702
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
