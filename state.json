@@ -1,8 +1,5 @@
 {
 "seen": {
-"d17e74c8764a": 1796868939.0268216,
-"b2f913221478": 1796868939.0268223,
-"768dcb2db1be": 1796868939.0268226,
 "aa4bccfaa8fc": 1796869891.1593373,
 "7433c1e91bfc": 1796869891.1593385,
 "3f33f1f1a598": 1796869891.1593397,
@@ -3173,12 +3170,16 @@
 "dbb9064dfdcd": 1797128136.2765627,
 "6b2abfc1ae22": 1797128136.2765634,
 "1cf3918ba46e": 1797128136.2765641,
-"219710cfc40d": 1797128136.2765646
+"219710cfc40d": 1797128136.2765646,
+"1aa1120b154f": 1797129047.090132,
+"cad0879efa6d": 1797129047.9687867,
+"910d4840a190": 1797129047.9687884,
+"df2b3aa2a1f2": 1797129047.968789,
+"6a4282ec28bc": 1797129047.9687893
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Houthis say 55 killed in prison strike",
 "Two Aircraft Carriers Have Returned Home For The Holidays",
 "Iraq denies it is seeking to buy Russian S-400 air defences",
 "UK downplays China’s suggestions of new military ties: What that means",
@@ -3237,7 +3238,8 @@
 "Iran war live: Tehran says air defences rebuilt; Israel kills 9 in Gaza",
 "Inside Jenin: How the former terrorism capital of the West Bank is changing after IDF intervention",
 "Saudi Arabia and Turkey discuss strengthening defence, industrial ties",
-"Netanyahu says 'we have only begun' as police arrest 30 protesters"
+"Netanyahu says 'we have only begun' as police arrest 30 protesters",
+"Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success'"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3246,7 +3248,7 @@
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 46
+"gemini-3.5-flash-lite": 48
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3274,15 +3276,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "257ae1b49f14",
-"source": "France 24",
-"fa_title": "افزایش آمار تلفات حمله به زندانی در یمن به ۵۵ کشته",
-"paras": [
-"انصارالله یمن اعلام کرد که شمار کشته‌شدگان حمله هوایی ائتلاف به رهبری عربستان سعودی به یک زندان به ۵۵ نفر رسیده است. این در حالی است که سه انفجار شدید نیز در شهر عدن در جنوب یمن گزارش شده است."
-],
-"fingerprint": "8ab8cb2f1f70f623d0895505a6d446b9fcc964004ad5c5f2851dadfbf5eecd13"
-},
 {
 "id": "96cd9ab210fe",
 "source": "Forbes",
@@ -3897,6 +3890,17 @@
 "گزارش‌ها حاکی از آن است که این تجمع با فراخوان بلوک نتانیاهو و ایتامار بن‌گفیر برگزار شده و شرکت‌کنندگان که عمدتاً شهرک‌نشینان کرانه باختری بودند، شعارهای ضدعربی سر دادند. این اعتراضات در حالی انجام شد که راست‌گرایان خواستار سرنگونی دولت جدید هستند."
 ],
 "fingerprint": "72db3f8ab96184e01aa86e118d71886b1c2841b7faea00ff5ba1ebf7be3b65e2"
+},
+{
+"id": "df2b3aa2a1f2",
+"source": "Middle East Eye",
+"fa_title": "واکنش تند ایران به توصیف حملات به تأسیسات هسته‌ای از سوی گروسی",
+"paras": [
+"جمهوری اسلامی ایران اظهارات رافائل گروسی، مدیرکل آژانس بین‌المللی انرژی اتمی، را که حملات آمریکا و اسرائیل به تأسیسات هسته‌ای ایران را «موفقیت نظامی» توصیف کرده بود، به‌شدت محکوم کرد.",
+"سید عباس عراقچی، وزیر امور خارجه ایران، در شبکه اجتماعی ایکس نوشت که اشتیاق گروسی برای دفاع از اثربخشی یک تجاوز نظامی، خیانتی نفرت‌انگیز به مأموریت اوست و افزود که خویشتن‌داری دیپلماتیک ایران پایان یافته و آژانس مجازات خواهد شد.",
+"نمایندگی ایران در وین نیز اعلام کرد که توصیف تخریب تأسیسات هسته‌ای به عنوان موفقیت نظامی، نقض آشکار وظایف قانونی و تضعیف‌کننده اعتبار آژانس است. همزمان، آژانس بین‌المللی انرژی اتمی سخنان منتسب به گروسی درباره «اتلاف وقت» خواندن جنگ را رد کرد."
+],
+"fingerprint": "d0af8faaa59d3d687edb0dfdc51a725ebfa0d9d30a16b2a421306f306ba2943d"
 }
 ],
 "uncertain": [
@@ -4413,7 +4417,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797129049.8361938
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
