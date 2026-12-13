@@ -1,23 +1,5 @@
 {
 "seen": {
-"7516dbb3d68f": 1796915733.3140996,
-"1aeb95d98935": 1796915733.3141003,
-"3a14c22eee67": 1796915733.3141015,
-"5fa2f0ae276a": 1796915733.314102,
-"11ec97e7b56b": 1796915733.314103,
-"f392d6d1f1a4": 1796915733.3141034,
-"dab4f5287c7c": 1796915733.3141036,
-"28b6611d66de": 1796915733.3141046,
-"b9bc4f2df800": 1796915733.3141046,
-"6ac3fe4af63c": 1796915733.314105,
-"dabe4acf0d95": 1796915733.3141057,
-"51eb865bb90a": 1796915733.3141065,
-"eaec91d1f47f": 1796915733.314107,
-"017354936aa5": 1796915733.3141072,
-"af700b32d9c6": 1796915733.3141074,
-"26436943a880": 1796915733.3141081,
-"330101810f12": 1796915733.3141088,
-"3dc6b875ed83": 1796915733.314109,
 "42ac5ef6c1b2": 1796916647.3634193,
 "e5182e16f5a2": 1796916659.1844206,
 "1784cefc482a": 1796916659.1844215,
@@ -3007,9 +2989,49 @@
 "3e7e080b881f": 1797174057.2144463,
 "a23835105eb5": 1797174057.2144465,
 "4afcccc1a4dd": 1797174057.214447,
-"08f252204728": 1797174057.2144475
+"08f252204728": 1797174057.2144475,
+"bdd0e4592905": 1797174937.1751297,
+"bc9c417d36dc": 1797174937.175246,
+"135918798990": 1797174937.17529,
+"d15e9dbff816": 1797174944.6524327,
+"6bfa398f8fc6": 1797174944.6524336,
+"0660cf4dadba": 1797174944.652434,
+"05d4a5ad5bb4": 1797174944.6524348,
+"0d4181aa965b": 1797174944.6524353,
+"aab7adfd524e": 1797174944.6524358
 },
-"pending": [],
+"pending": [
+{
+"id": "aab7adfd524e",
+"url": "https://www.forbes.com/sites/zacharyfolk/2026/12/13/judge-blocks-trumps-planned-closure-of-dc-golf-course/",
+"title": "Judge Block’s Trump’s Planned Closure Of D.C. Golf Course",
+"summary": "President Donald Trump has been trying to close the municipal golf course to remodel it for championship level events.",
+"ts": 1797172886,
+"date_verified": true,
+"img": "https://imageio.forbes.com/specials-images/imageserve/6b1eae3649e309622ee49900/0x0.jpg?width=960&precrop=2669%2C1501%2Cx0%2Cy227",
+"source": "Forbes",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797174944.6524265,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "6bfa398f8fc6",
+"url": "https://www.arabnews.com/middle-east/syrian-security-force-member-killed-in-operation-against-daesh-in-aleppo-3016334",
+"title": "Syrian security force member killed in operation against Daesh in Aleppo",
+"summary": "A Syrian special security forces member was killed during an operation targeting a Daesh hideout in Aleppo.",
+"ts": 1797174573.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797174944.6524308,
+"rank": 1,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "3e7e080b881f",
@@ -3158,7 +3180,7 @@
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 5,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 20
+"gemini-3.1-flash-lite": 21
 },
 "exhausted": {},
 "models": {
