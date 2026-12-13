@@ -3160,12 +3160,16 @@
 "e95614eb331a": 1797136248.2603865,
 "e89fe60ed47f": 1797136251.912351,
 "7fc3568033ae": 1797136251.912352,
-"4468899cc050": 1797136251.9123526
+"4468899cc050": 1797136251.9123526,
+"0d2392059664": 1797137133.0819767,
+"eb189a509c8d": 1797137133.082052,
+"c30d5c70aae0": 1797137134.945348,
+"e7c98a171ce9": 1797137134.9453495,
+"f0dee5f1a90c": 1797137134.94535
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"'Family could hear his screams': Israeli forces kill Palestinian groom hours after engagement",
 "Israeli strikes kill four in Gaza: emergency workers",
 "His family says it witnessed his execution. The IDF called it 'neutralizing a terrorist'",
 "Yemen's coastguard seizes another another tanker in Gulf of Aden after four killed in Houthi attack",
@@ -3224,7 +3228,8 @@
 "Respect right to protest but 'Death to Arabs' calls red line, Israeli deputy PM says",
 "Three days under fire: IDF tank crews recount deadly battle in southern Lebanon",
 "Yemeni government forces take control of new positions in Taiz, report says",
-"Israel faces economic hit unless new PM Eisenkot tackles settler violence"
+"Israel faces economic hit unless new PM Eisenkot tackles settler violence",
+"Israeli military to begin 'large-scale exercise' in Galilee, southern Lebanon"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3233,7 +3238,7 @@
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 62
+"gemini-3.5-flash-lite": 64
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3261,17 +3266,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "0afe16a00cad",
-"source": "Middle East Eye",
-"fa_title": "کشته شدن یک جوان فلسطینی به دست نظامیان اسرائیلی در رام‌الله",
-"paras": [
-"منیر رامی قادح، جوان ۲۲ ساله فلسطینی، تنها چند ساعت پس از برگزاری مراسم نامزدی خود، در جریان حمله نظامیان ارتش اسرائیل به روستای شقبا در شمال غربی رام‌الله به شهادت رسید.",
-"پدر این قربانی اعلام کرد که نیروهای اسرائیلی پس از یورش به خانه نامزد فرزندش، حاضران را در یک اتاق محبوس کرده و منیر را به اتاق دیگری منتقل کردند و او را مورد ضرب و شتم قرار دادند.",
-"به گفته وی، اعضای خانواده صدای فریادهای منیر زیر ضرب و شتم را می‌شنیدند تا اینکه ناگهان صدای تیراندازی بلند شد و نظامیان اسرائیلی او را به تیر مستقیم به شهادت رساندند."
-],
-"fingerprint": "81042734ae0bc1d90167a345586a64bb2aef8f165519e30ba0fb9839c9354e1f"
-},
 {
 "id": "7f82ccb1119e",
 "source": "Al-Monitor",
@@ -3888,6 +3882,17 @@
 "دولت آیزنکوت در نخستین روز کاری خود بازداشت نظامی در کرانه باختری را برای اعمال درباره افراط‌گرایان اسرائیلی احیا کرد؛ اقدامی که پیش‌تر تنها برای فلسطینیان اعمال می‌شد."
 ],
 "fingerprint": "b5719d7b7b6c7fea4c51776c675d97f26dbd97b52d96cc8dcd396cf5e66555a8"
+},
+{
+"id": "c30d5c70aae0",
+"source": "Middle East Eye",
+"fa_title": "آغاز رزمایش بزرگ ارتش اسرائیل در جلیل و جنوب لبنان",
+"paras": [
+"لشکر ۹۱ ارتش اسرائیل از روز یکشنبه رزمایش نظامی در مقیاس بزرگ را در مناطق جلیل غربی و شرقی و همچنین جنوب لبنان آغاز می‌کند که چند روز به طول خواهد انجامید.",
+"در جریان این رزمایش، نیروهای ارتش سناریوهای حمله و نفوذ به خاک اسرائیل از طریق هوا، دریا و زمین را تمرین کرده و برای نخستین بار میزان آمادگی خود را در برابر تهدیدات پهپادی و موشکی می‌آسمایند.",
+"ارتش اسرائیل اعلام کرد این رزمایش با بررسی درس‌های آموخته‌شده از رویدادهای هفتم اکتبر و در چارچوب برنامه آموزشی سال ۲۰۲۶ از پیش برنامه‌ریزی شده است و طی آن صدای انفجار و تحرکات گسترده تجهیزات شنیده و دیده خواهد شد."
+],
+"fingerprint": "b8f175f7cf1d3d7f7909d46e096a352086e85cd168fbdb469eb4de8ad6acbaa8"
 }
 ],
 "uncertain": [
@@ -4405,7 +4410,8 @@
 }
 ],
 "sent_times": [
-1797136259.0787876
+1797136259.0787876,
+1797137136.8836837
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
