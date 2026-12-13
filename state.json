@@ -1,11 +1,5 @@
 {
 "seen": {
-"0d2392059664": 1796877042.2865207,
-"385102c3fe37": 1796877047.573586,
-"c233ee3ef305": 1796877047.573587,
-"38f841ed9f59": 1796877047.5735874,
-"0cb0c72125d9": 1796877047.573588,
-"eb189a509c8d": 1796877047.5735881,
 "1ca928e7baf5": 1796877945.4651754,
 "eb5bbfb4c71d": 1796877945.4651766,
 "bf72ee12a840": 1796878849.8709073,
@@ -3161,12 +3155,16 @@
 "0a12128fac1c": 1797135341.2980306,
 "2a0cb012eb9b": 1797135341.2981734,
 "999679ba67b0": 1797135342.846841,
-"b40089ab3f1b": 1797135342.8468425
+"b40089ab3f1b": 1797135342.8468425,
+"157834bff1c5": 1797136248.2601347,
+"e95614eb331a": 1797136248.2603865,
+"e89fe60ed47f": 1797136251.912351,
+"7fc3568033ae": 1797136251.912352,
+"4468899cc050": 1797136251.9123526
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran no longer exporting oil to China, says US treasury secretary",
 "'Family could hear his screams': Israeli forces kill Palestinian groom hours after engagement",
 "Israeli strikes kill four in Gaza: emergency workers",
 "His family says it witnessed his execution. The IDF called it 'neutralizing a terrorist'",
@@ -3225,7 +3223,8 @@
 "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
 "Respect right to protest but 'Death to Arabs' calls red line, Israeli deputy PM says",
 "Three days under fire: IDF tank crews recount deadly battle in southern Lebanon",
-"Yemeni government forces take control of new positions in Taiz, report says"
+"Yemeni government forces take control of new positions in Taiz, report says",
+"Israel faces economic hit unless new PM Eisenkot tackles settler violence"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3234,7 +3233,7 @@
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 60
+"gemini-3.5-flash-lite": 62
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3262,17 +3261,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "e97cc6e1bf77",
-"source": "Middle East Eye",
-"fa_title": "ادعای وزیر خزانه‌داری آمریکا درباره توقف صادرات نفت ایران به چین",
-"paras": [
-"اسکات بست، وزیر خزانه‌داری آمریکا مدعی شد که محاصره دریایی ایران توسط ایالات متحده، صادرات نفت ایران به چین به عنوان بزرگ‌ترین خریدار نفت کشور را به طور کامل قطع کرده است.",
-"وزیر خزانه‌داری آمریکا با انتشار پیامی در شبکه اجتماعی اکس اعلام کرد که هم‌زمان با این محاصره، واردات نفت خام چین در ماه نوامبر با رشد ۲۰ درصدی به بالاترین سطح خود در سال جاری رسیده است.",
-"وی در ادامه ادعاهای خود افزود که تهران در حال پی بردن به این موضوع است که نفت آن تا چه حد قابل جایگزینی در بازار جهانی است."
-],
-"fingerprint": "c26a7b9cf80a033910ebcfc217f5e28e45c02ba02e0f660ee184e867502c6a0c"
-},
 {
 "id": "0afe16a00cad",
 "source": "Middle East Eye",
@@ -3890,6 +3878,16 @@
 "همچنین در عدن، ابراهیم حیدان وزیر کشور یمن اعلام کرد که انصارالله یمن با سه فروند پهپاد انتحاری مقر گارد ساحلی را هدف قرار داده‌اند که این حمله به کشته شدن پنج نفر و زخمی شدن سه تن دیگر انجامید."
 ],
 "fingerprint": "5d26a155930f36d355ac771534623e5cd17ab35a54b6b6d0925e6e68149a52a3"
+},
+{
+"id": "4468899cc050",
+"source": "Arab News",
+"fa_title": "هشدار کارشناسان درباره پیامدهای اقتصادی خشونت شهرک‌نشینان برای اسرائیل",
+"paras": [
+"کارشناسان هشدار دادند دولت جدید اسرائیل بهنخست‌وزیری گادی آیزنکوت باید برای مقابله با خشونت شهرک‌نشینان و پایان دادن به انزوای این کشور سریعاً اقدام کند تا از تحریم‌های بیشتر و پیامدهای اقتصادی ویرانگر جلوگیری شود.",
+"دولت آیزنکوت در نخستین روز کاری خود بازداشت نظامی در کرانه باختری را برای اعمال درباره افراط‌گرایان اسرائیلی احیا کرد؛ اقدامی که پیش‌تر تنها برای فلسطینیان اعمال می‌شد."
+],
+"fingerprint": "b5719d7b7b6c7fea4c51776c675d97f26dbd97b52d96cc8dcd396cf5e66555a8"
 }
 ],
 "uncertain": [
@@ -4407,7 +4405,7 @@
 }
 ],
 "sent_times": [
-1797135344.6367476
+1797136259.0787876
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
