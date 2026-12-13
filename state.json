@@ -1,12 +1,5 @@
 {
 "seen": {
-"bb149c07a109": 1796886933.0200922,
-"9831492bb44d": 1796886933.0200934,
-"9581a56307ce": 1796886933.020094,
-"18640bb696db": 1796886933.0200944,
-"eef09d302977": 1796886933.0200946,
-"0fafcbda472e": 1796886933.0200956,
-"24377573a806": 1796886933.0200958,
 "c491da0b0b17": 1796887844.751986,
 "4e4a873143e5": 1796887844.7519872,
 "c302f6d5ca3d": 1796887844.7519877,
@@ -3147,13 +3140,52 @@
 "9dacc191d445": 1797144344.8039882,
 "b757b2a88fb0": 1797144344.803989,
 "9458c326dfc4": 1797145252.868889,
-"bfdbeadf90a9": 1797145254.758113
+"bfdbeadf90a9": 1797145254.758113,
+"19008dfb0da3": 1797146141.3165088,
+"c2626ccb6ace": 1797146146.7771263,
+"b2080faa9812": 1797146146.7771275,
+"d03bf1c566c4": 1797146146.777128,
+"e7b55ff26107": 1797146146.7771282,
+"181f87a4d19a": 1797146146.7771285
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "c2626ccb6ace",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-injured-israeli-gunfire-gaza-succumbs",
+"title": "Palestinian injured in Israeli gunfire in Gaza succumbs",
+"summary": "Palestinian injured in Israeli gunfire in Gaza succumbs A Palestinian person injured in Israeli gunfire in al-Mawasi area of Gaza on Sunday morning succumbed to his wounds, Al Jazeera reported, citing officials at the Nasser Medical Complex. Separately, the Al Aqsa Martyrs Hospital says two others have been wounded by Israeli gunfire in central Gaza, the report said. The casualties came a day after 11 Palestinians were killed and several others injured, including a pregnant woman and her husband, in Israeli strikes on Gaza.",
+"ts": 1797145938,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/yemen-houthi-saudi-attack.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797146146.7771218,
+"rank": 1,
+"priority": "normal",
+"update_of": "7625f67e0ca2",
+"previous_post": {
+"id": "7625f67e0ca2",
+"fa_title": "کشته‌شدن یک فلسطینی در پی شلیک نیروی دریایی اسرائیل در سواحل رفح",
+"paras": [
+"به گزارش خبرگزاری‌های وفا و قدس پرس، شامگاه شنبه یک مرد فلسطینی بر اثر شلیک قایق‌های نظامی نیروی دریایی اسرائیل در سواحل منطقه المواصی واقع در رفح در جنوب نوار غزه جان باخت.",
+"با کشته‌شدن این فرد، شمار تلفات ناشی از حملات روز شنبه ارتش اسرائیل در مناطق مختلف نوار غزه به ۱۱ نفر رسید.",
+"حملات نظامی و تیراندازی نیروهای اسرائیلی در مناطق ساحلی غزه در حالی ادامه دارد که اوضاع انسانی و امنیتی در جنوب این نوار همچنان بحرانی گزارش می‌شود."
+]
+},
+"limited_access": false,
+"fa_title": "شهادت مجروح فلسطینی در غزه و زخمی شدن دو نفر دیگر",
+"paras": [
+"منابع بیمارستانی در مجتمع پزشکی ناصر اعلام کردند که یک شهروند فلسطینی که صبح یکشنبه در منطقه المواصی غزه هدف تیراندازی نیروهای اسرائیلی قرار گرفته بود، به دلیل شدت جراحات وارده به شهادت رسیده است.",
+"هم‌زمان، بیمارستان شهدای الاقصی گزارش داد که دو فلسطینی دیگر نیز در پی تیراندازی نیروهای اسرائیلی در مرکز نوار غزه زخمی شده‌اند.",
+"این تحولات در حالی رخ می‌دهد که روز گذشته نیز حملات ارتش اسرائیل به مناطق مختلف غزه منجر به شهادت ۱۱ فلسطینی و مجروح شدن تعدادی دیگر، از جمله یک زن باردار و همسرش شده بود."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"Yemeni military repels Houthi assault on Al-Arish, reports 854 operations against militia",
-"Eisenkot names veteran diplomat Ron Prosor as Israel’s next ambassador to the US",
 "Eisenkot names Ron Prosor as Israel's new ambassador to the United States",
 "Iran shuts down schools, offices as energy shortage bites",
 "Turkey expands regional influence through electricity supplies to Iraq, Syria - analysis",
@@ -3211,11 +3243,13 @@
 "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
 "Eisenkot’s government takes office as outgoing ministers refuse traditional handover ceremonies",
 "'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests",
-"Hezbollah supporters protest in Lebanon for 12th straight day"
+"Hezbollah supporters protest in Lebanon for 12th straight day",
+"Israeli fire wounds Palestinian in Gaza as eight detained in West Bank",
+"Hezbollah turns to old allies to offset Amal’s absence from protests"
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 42,
+"gemini-3.1-flash-lite": 44,
 "gemini-3.7-flash": 4,
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
@@ -3248,27 +3282,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "d628faa4c925",
-"source": "Arab News",
-"fa_title": "ارتش یمن از دفع حملات انصارالله یمن و انجام ۸۵۴ عملیات خبر داد",
-"paras": [
-"نیروهای مسلح وابسته به دولت یمن اعلام کردند که ۸۵۴ عملیات را در خطوط مختلف جبهه ضد انصارالله یمن انجام داده‌اند که منجر به کشته و زخمی شدن ۳۸۴ تن از نیروها و فرماندهان این گروه شده است.",
-"بر اساس این گزارش، نیروهای دولتی زنجیره‌ای از حملات انصارالله یمن از جمله هجوم به العریش در جبهه صبر و چندین نقطه در محورهای غربی و شمال‌شرقی تعز را دفع کردند. این اقدامات در قالب عملیات «فجر یمن» شامل ۸۱ حمله هوایی صورت گرفته است."
-],
-"fingerprint": "2d598ea98a5f0d673cce24803ed92f2a5c4587b64b453913b53cc9f5f4acda21"
-},
-{
-"id": "64b53face64f",
-"source": "ynet",
-"fa_title": "رون پروسور به عنوان سفیر جدید اسرائیل در آمریکا انتخاب شد",
-"paras": [
-"آیزنکوت، رون پروسور دیپلمات پیشکسوت ۶۸ ساله را به عنوان سفیر جدید اسرائیل در ایالات متحده منصوب کرد. پروسور که از سال ۲۰۲۲ سفیر اسرائیل در آلمان بوده، نزدیک به چهار دهه تجربه در دستگاه دیپلماسی اسرائیل دارد و پیش از این سفیر در سازمان ملل و بریتانیا و مدیرکل وزارت امور خارجه بوده است.",
-"آیزنکوت هنگام اعلام این انتصاب، اتحاد استراتژیک با آمریکا را سنگ بنای امنیت ملی اسرائیل خواند و از خدمات یحیی لئیتر، سفیر پیشین، قدردانی کرد. پروسور نیز تقویت و تعمیق روابط با واشنگتن را اولویت اول ملی و ماموریت اصلی زندگی حرفه‌ای خود دانست.",
-"پروسور علاوه بر سوابق دیپلماتیک و تاسیس موسسه دیپلماسی ابا ایبان، دارای مدرک ارشد علوم سیاسی از دانشگاه عبری اورشلیم و سرگرد ذخیره در توپخانه ارتش اسرائیل است. وی همچنین از اعتماد آیزنکوت و یائیر لاپید وزیر امور خارجه تشکر کرد."
-],
-"fingerprint": "32d3078a218e5751137013b82555ada03ae7a17b39987b01929dcb10ce74b2ad"
-},
 {
 "id": "4b5fb7c6725f",
 "source": "Haaretz",
@@ -3878,6 +3891,27 @@
 "تنش‌ها در لبنان پس از آن بالا گرفت که دستگاه قضایی تصمیم گرفت پرونده مربوط به کشف مواد منفجره را در مسیرهای قانونی خاصی پیگیری کند که با واکنش اعتراضی هواداران این جنبش مواجه شد."
 ],
 "fingerprint": "52ad41a1d34af2b5622753de380a084fe609fb800d408c810c0b86ce7a6b5fde"
+},
+{
+"id": "181f87a4d19a",
+"source": "Middle East Eye",
+"fa_title": "زخمی شدن یک فلسطینی در خان‌یونس و بازداشت ۸ نفر در کرانه باختری",
+"paras": [
+"نیروهای ارتش اسرائیل در جدیدترین تحولات میدانی، یک شهروند فلسطینی را در منطقه خان‌یونس واقع در نوار غزه هدف تیراندازی قرار داده و زخمی کردند. این گزارش به نقل از منابع پزشکی منتشر شده است.",
+"در همین حال، گزارش‌های رسیده از کرانه باختری حاکی از آن است که نظامیان اسرائیلی در یورش‌های بامداد یکشنبه به شهر قلقیلیه و شهرک‌های عزون و کفر ثلث، هشت فلسطینی را بازداشت کرده‌اند.",
+"این بازداشت‌ها در چارچوب عملیات‌های نظامی مستمر ارتش اسرائیل در مناطق مختلف کرانه باختری صورت گرفته و وضعیت امنیتی در این مناطق همچنان ملتهب گزارش می‌شود."
+],
+"fingerprint": "2f5f2dd5a8d70986993ef1c355cf92a9d2a5de29b96de4333c56c2bff044c794"
+},
+{
+"id": "d03bf1c566c4",
+"source": "Arab News",
+"fa_title": "تلاش حزب‌الله برای جلب حمایت متحدان قدیمی در اعتراضات لبنان",
+"paras": [
+"حزب‌الله لبنان در پی عدم همراهی جنبش امل در اعتراضات اخیر، در حال رایزنی با متحدان قدیمی خود است تا با ایجاد یک جبهه متحد، مانع از تضعیف تجمعات شود. این اقدام در شرایطی صورت می‌گیرد که حزب‌الله با چالش‌هایی در بسیج عمومی مواجه است.",
+"این راهبرد با هدف نمایش وحدت و بازتعریف اعتراضات به عنوان یک نبرد فرقه‌ای گسترده‌تر دنبال می‌شود، هرچند گزارش‌ها از مشارکت پایین و شکاف‌های داخلی در میان حامیان این جریان حکایت دارد."
+],
+"fingerprint": "10e727b062a673e1be6a3bbf794008680f8abdcf0ec08233e9bfaff63edf192e"
 }
 ],
 "uncertain": [
@@ -4395,7 +4429,9 @@
 }
 ],
 "sent_times": [
-1797145255.207339
+1797145255.207339,
+1797146149.8074255,
+1797146152.3492897
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
