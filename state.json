@@ -1,12 +1,5 @@
 {
 "seen": {
-"9b8e453594d0": 1796888731.9157636,
-"2388e630c16c": 1796888731.9157646,
-"36304542d54a": 1796888731.9157648,
-"e0a0f8e55949": 1796888731.9157653,
-"b5e260da2de8": 1796888731.915766,
-"271bb38becad": 1796888731.9157667,
-"fd2023c228dd": 1796888731.915767,
 "67c02c30c72e": 1796889657.149643,
 "8b62632d4737": 1796889658.2928743,
 "2aedae6c4b55": 1796889658.2928753,
@@ -3144,12 +3137,17 @@
 "0fab18eac38c": 1797147048.1318383,
 "54f09f7306ce": 1797147048.1318386,
 "9ee3bac18334": 1797147048.1318388,
-"9d9d5ea27649": 1797147048.1318393
+"9d9d5ea27649": 1797147048.1318393,
+"c3d663f9436d": 1797147937.3228955,
+"4c0e16a3b22d": 1797147937.3228967,
+"94d9752d2392": 1797147937.3228972,
+"ab6a55f79553": 1797147937.3228974,
+"c700cb459b87": 1797147937.3228984,
+"e0eb7bcdcacf": 1797147937.3228986
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran shuts down schools, offices as energy shortage bites",
 "Turkey expands regional influence through electricity supplies to Iraq, Syria - analysis",
 "Netanyahu’s sons could lose Shin Bet protection after his departure from office",
 "Egypt urges Israel's Eisenkot to implement Gaza peace plan",
@@ -3208,7 +3206,8 @@
 "Hezbollah supporters protest in Lebanon for 12th straight day",
 "Israeli fire wounds Palestinian in Gaza as eight detained in West Bank",
 "Hezbollah turns to old allies to offset Amal’s absence from protests",
-"Palestinian injured in Israeli gunfire in Gaza succumbs"
+"Palestinian injured in Israeli gunfire in Gaza succumbs",
+"PA ready to discuss security, stability with Eisenkot government, official says"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3217,7 +3216,7 @@
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 70
+"gemini-3.5-flash-lite": 72
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3245,16 +3244,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "729866a906ab",
-"source": "Al Jazeera",
-"fa_title": "تعطیلی مدارس و ادارات در ایران در پی بحران کمبود انرژی",
-"paras": [
-"مقامات در ایران برای دومین بار در طول یک هفته، مدارس و ادارات دولتی را به دلیل تشدید بحران کمبود انرژی تعطیل کردند.",
-"این تصمیم در میان زمستان سخت و به منظور صرفه‌جویی در مصرف انرژی در شرایطی اتخاذ شده که بحران انرژی با جنگ آمریکا و اسرائیل وخیم‌تر شده است."
-],
-"fingerprint": "40026e6b6507dc3a23de0a8edec38100a3323f7013f7984beabdd175809400a5"
-},
 {
 "id": "09bc7b2b04b4",
 "source": "Jerusalem Post",
@@ -3876,6 +3865,17 @@
 "این تحولات در حالی رخ می‌دهد که روز گذشته نیز حملات ارتش اسرائیل به مناطق مختلف غزه منجر به شهادت ۱۱ فلسطینی و مجروح شدن تعدادی دیگر، از جمله یک زن باردار و همسرش شده بود."
 ],
 "fingerprint": "44d7a7d06ddbc83531a204f21fdb2da23317d1b2fc3043956ce47c1360fd81b9"
+},
+{
+"id": "4c0e16a3b22d",
+"source": "Middle East Eye",
+"fa_title": "آمادگی تشکیلات خودگردان برای گفتگو با دولت احتمالی آیزنکات",
+"paras": [
+"محمود الهباش، مشاور رئیس تشکیلات خودگردان فلسطین، اعلام کرد که این نهاد آماده است تا برای دستیابی به تفاهماتی پیرامون امنیت و ثبات، با دولت جدید اسرائیل وارد گفتگو شود.",
+"الهباش در گفتگو با اسکای نیوز عربی اظهار داشت که دولت بنیامین نتانیاهو درهای گفتگو و ارتباط با طرف فلسطینی را بسته بود، اما دست تشکیلات خودگردان همچنان برای مذاکره دراز است.",
+"وی ابراز امیدواری کرد که دولتی به رهبری گادی آیزنکات سیاست‌های دولت قبلی را کنار بگذارد و به توافقات بین‌المللی امضا شده میان سازمان آزادی‌بخش فلسطین و ائتلاف‌های پیشین پایبند باشد."
+],
+"fingerprint": "cf1114fab3dbf367e07605a25d754651a0bb09f4451ea564bac4015fd539b452"
 }
 ],
 "uncertain": [
@@ -4393,8 +4393,8 @@
 }
 ],
 "sent_times": [
-1797146152.3492897,
-1797147048.6066978
+1797147048.6066978,
+1797147939.0121167
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
