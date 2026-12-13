@@ -1,20 +1,5 @@
 {
 "seen": {
-"ba812abd7bac": 1796859945.6436543,
-"49866ff4d6aa": 1796859945.6436558,
-"1fbc93b1f08f": 1796859945.6436567,
-"f35310cca130": 1796859945.6436572,
-"f748479003ad": 1796859945.6436577,
-"4b5d7978f9d1": 1796859945.6436584,
-"32cf1b0cddd9": 1796859945.6436586,
-"65fd1d8969bd": 1796859945.643659,
-"a4c9947f598f": 1796859945.6436596,
-"44e3166954da": 1796859945.6436598,
-"eb41859b003f": 1796859945.64366,
-"dd067dc9e5a0": 1796859945.6436605,
-"9af014b1dc13": 1796859945.643661,
-"bc06dde47933": 1796859945.6436613,
-"39107d844361": 1796860857.028394,
 "3726951593b7": 1796860860.874695,
 "d021b94366d0": 1796860860.874697,
 "3cc832ef07fa": 1796860860.8746977,
@@ -3146,13 +3131,23 @@
 "75785c3f140b": 1797119139.6677425,
 "3a421628a4cf": 1797119139.667743,
 "02ecface52ef": 1797119139.6677432,
-"561bc33965ea": 1797119139.6677437
+"561bc33965ea": 1797119139.6677437,
+"4d3c99e6fb31": 1797120051.8837776,
+"3d141fd984a5": 1797120051.8838089,
+"a18d4d1b84fb": 1797120051.8838694,
+"96a8b59dbf31": 1797120052.6049602,
+"06e6ef79765a": 1797120052.604961,
+"dabe63aac3fa": 1797120052.604962,
+"89491458ecce": 1797120052.6049626,
+"11a5bd6b585f": 1797120052.6049628,
+"affdd2df8c93": 1797120052.604963,
+"5eff9d9d8056": 1797120052.6049635,
+"2ad84677033c": 1797120052.6049638,
+"149b4ff61bd1": 1797120052.604964
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"11 people killed in air strikes on Sanaa’s Artel neighbourhood, Houthis say",
-"What we know: The Serbian factory blast devastating an entire town",
 "Fifty percent of Iran's gas production capacity restored after damage during war, says official",
 "Tehran hits back after US taunts Iran over energy shortages and blackouts",
 "Elderly Palestinian man injured in Israeli gunfire south of Nablus",
@@ -3210,7 +3205,9 @@
 "West Bank: Israeli forces choke village access as settlers attack Palestinian homes",
 "Israel faces economic hit unless new PM tackles settler violence",
 "Iran’s Khamenei rejects calls to act as top Shiite Muslim authority",
-"UN warns Gaza flooding threatens displaced Palestinians amid Israeli aid restrictions"
+"UN warns Gaza flooding threatens displaced Palestinians amid Israeli aid restrictions",
+"Israeli settlers attack Palestinians in several West Bank communities over weekend",
+"Israel's new foreign minister wants to 'repair' ties with UK"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3219,12 +3216,13 @@
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 31
+"gemini-3.5-flash-lite": 33
 },
 "exhausted": {
 "gemini-3.6-flash": true,
 "gemini-3.8-flash": true,
-"gemini-3.7-flash": true
+"gemini-3.7-flash": true,
+"gemini-3.5-flash": true
 },
 "models": {
 "day": "2026-12-12",
@@ -3246,26 +3244,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "bcd581e137cb",
-"source": "Middle East Eye",
-"fa_title": "حملات هوایی به صنعا و کشته شدن ۱۱ نفر در محله ارتل",
-"paras": [
-"انصارالله یمن اعلام کرد در پی سلسله حملات هوایی به محله ارتل در صنعا، پایتخت یمن، ۱۱ نفر جان باختند.",
-"شبکه الجزیره نیز به نقل از مقامات محلی گزارش داد که حملات هوایی دیگری بازاری در منطقه مناخه در غرب صنعا را هدف قرار داده که به کشته شدن ۵ نفر دیگر منجر شده است."
-],
-"fingerprint": "724d60c540e0cc39f1d15e16f4a9b56b7addc71f483fc485f4a90fe212051696"
-},
-{
-"id": "3ffd7c1a2ef4",
-"source": "France 24",
-"fa_title": "افزایش تلفات انفجار کارخانه مواد منفجره در صربستان به ۱۱ کشته",
-"paras": [
-"انفجار مهیب روز شنبه در یک کارخانه تولید مواد منفجره در حومه جنوب غربی بلگراد، خسارات سنگینی به شهر مجاور وارد کرد. آمارهای اولیه از کشته شدن ۱۱ نفر و زخمی شدن بیش از ۱۶۰۰ نفر خبر می‌دهند.",
-"مقامات صربستان دستور تخلیه کامل شهر را صادر کرده‌اند و اعلام داشتند که احتمال خرابکاری را به عنوان عامل این حادثه رد نمی‌کنند."
-],
-"fingerprint": "2aa5b6bf7f0fe704fb3bc4fd68f473259f3971d2407a150c33c5493b76d2c359"
-},
 {
 "id": "245c8608988c",
 "source": "Middle East Eye",
@@ -3868,6 +3846,27 @@
 "محدودیت‌های اعمال شده از سوی اسرائیل مانع ورود کمک‌های حیاتی شده و خطر بیماری و سرمازدگی را افزایش داده است؛ هم‌زمان ترکیه نیز حملات اسرائیل را که تلاش‌های آتش‌بس را به خطر می‌اندازد محکوم کرد."
 ],
 "fingerprint": "2ccab282ccd339ff98299ba2dddc2ec7f5e80dabbe7bc4651e8d564f00f21dcc"
+},
+{
+"id": "dabe63aac3fa",
+"source": "Haaretz",
+"fa_title": "حمله شهرک‌نشینان صهیونیست به فلسطینیان در کرانه باختری",
+"paras": [
+"طی آخر هفته گذشته، موجی از حملات، تیراندازی‌ها و یورش‌های شهرک‌نشینان صهیونیست به جوامع فلسطینی در مناطق مختلف کرانه باختری انجام شد.",
+"تصاویر منتشر شده نشان می‌دهد که نیروهای نظامی اسرائیل در جریان این آزار و اذیت‌ها و تیراندازی‌ها نظاره‌گر بوده و اغلب مانع از بازداشت مهاجمان شده‌اند."
+],
+"fingerprint": "5e77aad68d65a9f44b2b7604885babfb5c2cbed5b12c51950e5ed60c79219c26"
+},
+{
+"id": "affdd2df8c93",
+"source": "Middle East Eye",
+"fa_title": "تلاش وزیر خارجه جدید اسرائیل برای ترمیم روابط با بریتانیا",
+"paras": [
+"یائیر لاپید، وزیر خارجه جدید اسرائیل، از گفتگوی تلفنی خود با اد میلیبند، همبستای بریتانیایی‌اش، خبر داد و بر ضرورت ترمیم روابط تنش‌زده دو کشور تاکید کرد.",
+"لاپید در پیامی اعلام کرد که شراکت میان تل‌آویو و لندن راهبردی است و دو طرف باید برای تقویت مناسبات و پیشبرد منافع مشترک تلاش کنند.",
+"این در حالی است که بریتانیا در ماه نوامبر تحریم‌هایی را علیه شرکت‌های صهیونیست فعال در ساخت شهرک‌ها در کرانه باختری اعمال کرده بود."
+],
+"fingerprint": "f4de28cf537df85cbe436724db210b80e7f7738abca01254caa94e6094a78568"
 }
 ],
 "uncertain": [
@@ -4385,8 +4384,8 @@
 }
 ],
 "sent_times": [
-1797119140.227492,
-1797119142.7412286
+1797120054.95666,
+1797120057.365148
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
