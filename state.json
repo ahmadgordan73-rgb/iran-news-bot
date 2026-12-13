@@ -1,13 +1,5 @@
 {
 "seen": {
-"c491da0b0b17": 1796887844.751986,
-"4e4a873143e5": 1796887844.7519872,
-"c302f6d5ca3d": 1796887844.7519877,
-"81afc7b1032a": 1796887844.7519882,
-"7ee9898fc6af": 1796887844.751989,
-"e2aa82b74fa3": 1796887844.7519896,
-"76c7bb1a7362": 1796887844.75199,
-"d32664e78708": 1796887844.7519906,
 "9b8e453594d0": 1796888731.9157636,
 "2388e630c16c": 1796888731.9157646,
 "36304542d54a": 1796888731.9157648,
@@ -3146,47 +3138,17 @@
 "b2080faa9812": 1797146146.7771275,
 "d03bf1c566c4": 1797146146.777128,
 "e7b55ff26107": 1797146146.7771282,
-"181f87a4d19a": 1797146146.7771285
+"181f87a4d19a": 1797146146.7771285,
+"3f68579da2ba": 1797147048.1318362,
+"e927b90f9a2a": 1797147048.1318376,
+"0fab18eac38c": 1797147048.1318383,
+"54f09f7306ce": 1797147048.1318386,
+"9ee3bac18334": 1797147048.1318388,
+"9d9d5ea27649": 1797147048.1318393
 },
 "pending": [],
-"ready": [
-{
-"id": "c2626ccb6ace",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-injured-israeli-gunfire-gaza-succumbs",
-"title": "Palestinian injured in Israeli gunfire in Gaza succumbs",
-"summary": "Palestinian injured in Israeli gunfire in Gaza succumbs A Palestinian person injured in Israeli gunfire in al-Mawasi area of Gaza on Sunday morning succumbed to his wounds, Al Jazeera reported, citing officials at the Nasser Medical Complex. Separately, the Al Aqsa Martyrs Hospital says two others have been wounded by Israeli gunfire in central Gaza, the report said. The casualties came a day after 11 Palestinians were killed and several others injured, including a pregnant woman and her husband, in Israeli strikes on Gaza.",
-"ts": 1797145938,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/yemen-houthi-saudi-attack.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797146146.7771218,
-"rank": 1,
-"priority": "normal",
-"update_of": "7625f67e0ca2",
-"previous_post": {
-"id": "7625f67e0ca2",
-"fa_title": "کشته‌شدن یک فلسطینی در پی شلیک نیروی دریایی اسرائیل در سواحل رفح",
-"paras": [
-"به گزارش خبرگزاری‌های وفا و قدس پرس، شامگاه شنبه یک مرد فلسطینی بر اثر شلیک قایق‌های نظامی نیروی دریایی اسرائیل در سواحل منطقه المواصی واقع در رفح در جنوب نوار غزه جان باخت.",
-"با کشته‌شدن این فرد، شمار تلفات ناشی از حملات روز شنبه ارتش اسرائیل در مناطق مختلف نوار غزه به ۱۱ نفر رسید.",
-"حملات نظامی و تیراندازی نیروهای اسرائیلی در مناطق ساحلی غزه در حالی ادامه دارد که اوضاع انسانی و امنیتی در جنوب این نوار همچنان بحرانی گزارش می‌شود."
-]
-},
-"limited_access": false,
-"fa_title": "شهادت مجروح فلسطینی در غزه و زخمی شدن دو نفر دیگر",
-"paras": [
-"منابع بیمارستانی در مجتمع پزشکی ناصر اعلام کردند که یک شهروند فلسطینی که صبح یکشنبه در منطقه المواصی غزه هدف تیراندازی نیروهای اسرائیلی قرار گرفته بود، به دلیل شدت جراحات وارده به شهادت رسیده است.",
-"هم‌زمان، بیمارستان شهدای الاقصی گزارش داد که دو فلسطینی دیگر نیز در پی تیراندازی نیروهای اسرائیلی در مرکز نوار غزه زخمی شده‌اند.",
-"این تحولات در حالی رخ می‌دهد که روز گذشته نیز حملات ارتش اسرائیل به مناطق مختلف غزه منجر به شهادت ۱۱ فلسطینی و مجروح شدن تعدادی دیگر، از جمله یک زن باردار و همسرش شده بود."
-],
-"format_version": 3,
-"short_format": false
-}
-],
+"ready": [],
 "posted_titles": [
-"Eisenkot names Ron Prosor as Israel's new ambassador to the United States",
 "Iran shuts down schools, offices as energy shortage bites",
 "Turkey expands regional influence through electricity supplies to Iraq, Syria - analysis",
 "Netanyahu’s sons could lose Shin Bet protection after his departure from office",
@@ -3245,7 +3207,8 @@
 "'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests",
 "Hezbollah supporters protest in Lebanon for 12th straight day",
 "Israeli fire wounds Palestinian in Gaza as eight detained in West Bank",
-"Hezbollah turns to old allies to offset Amal’s absence from protests"
+"Hezbollah turns to old allies to offset Amal’s absence from protests",
+"Palestinian injured in Israeli gunfire in Gaza succumbs"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3254,7 +3217,7 @@
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 69
+"gemini-3.5-flash-lite": 70
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3278,20 +3241,10 @@
 },
 "last_alert": 1797058867.5891879,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "4b5fb7c6725f",
-"source": "Haaretz",
-"fa_title": "انتصاب رون پروسور به عنوان سفیر جدید اسرائیل در آمریکا توسط ایزنکوت",
-"paras": [
-"گادی ایزنکوت، نخست‌وزیر اسرائیل، روز شنبه اعلام کرد که دیپلمات باتجربه رون پروسور را به عنوان سفیر جدید اسرائیل در ایالات متحده منصوب کرده است.",
-"این انتصاب پس از آن صورت می‌گیرد که یحیئيل لایتر، از متحدان نزدیک بنیامین نتانیاهو، روز جمعه ایزنکوت را از تصمیم خود برای استعفا در هفته‌های آینده مطلع کرد."
-],
-"fingerprint": "4ad4823de212995a3846fd8a26b9c2ffe4c3edbc9a1d5281de144d80a14629f6"
-},
 {
 "id": "729866a906ab",
 "source": "Al Jazeera",
@@ -3912,6 +3865,17 @@
 "این راهبرد با هدف نمایش وحدت و بازتعریف اعتراضات به عنوان یک نبرد فرقه‌ای گسترده‌تر دنبال می‌شود، هرچند گزارش‌ها از مشارکت پایین و شکاف‌های داخلی در میان حامیان این جریان حکایت دارد."
 ],
 "fingerprint": "10e727b062a673e1be6a3bbf794008680f8abdcf0ec08233e9bfaff63edf192e"
+},
+{
+"id": "c2626ccb6ace",
+"source": "Middle East Eye",
+"fa_title": "شهادت مجروح فلسطینی در غزه و زخمی شدن دو نفر دیگر",
+"paras": [
+"منابع بیمارستانی در مجتمع پزشکی ناصر اعلام کردند که یک شهروند فلسطینی که صبح یکشنبه در منطقه المواصی غزه هدف تیراندازی نیروهای اسرائیلی قرار گرفته بود، به دلیل شدت جراحات وارده به شهادت رسیده است.",
+"هم‌زمان، بیمارستان شهدای الاقصی گزارش داد که دو فلسطینی دیگر نیز در پی تیراندازی نیروهای اسرائیلی در مرکز نوار غزه زخمی شده‌اند.",
+"این تحولات در حالی رخ می‌دهد که روز گذشته نیز حملات ارتش اسرائیل به مناطق مختلف غزه منجر به شهادت ۱۱ فلسطینی و مجروح شدن تعدادی دیگر، از جمله یک زن باردار و همسرش شده بود."
+],
+"fingerprint": "44d7a7d06ddbc83531a204f21fdb2da23317d1b2fc3043956ce47c1360fd81b9"
 }
 ],
 "uncertain": [
@@ -4429,9 +4393,8 @@
 }
 ],
 "sent_times": [
-1797145255.207339,
-1797146149.8074255,
-1797146152.3492897
+1797146152.3492897,
+1797147048.6066978
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
