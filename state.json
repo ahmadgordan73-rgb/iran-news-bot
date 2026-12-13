@@ -1,13 +1,5 @@
 {
 "seen": {
-"157834bff1c5": 1796876132.6671948,
-"e873910ef026": 1796876138.9425972,
-"e95614eb331a": 1796876138.9425983,
-"6b555f6d74e0": 1796876138.942599,
-"79e36abe7565": 1796876138.9425995,
-"43828ff98db5": 1796876138.9425998,
-"a6a8d1ce5b3b": 1796876138.9426003,
-"29e39f82c2e7": 1796876138.9426007,
 "0d2392059664": 1796877042.2865207,
 "385102c3fe37": 1796877047.573586,
 "c233ee3ef305": 1796877047.573587,
@@ -3164,12 +3156,16 @@
 "a6619b9b7a88": 1797134456.1377969,
 "02e4ac2eaad1": 1797134456.1377974,
 "43ff19ea6603": 1797134456.1377976,
-"e4575e25ea13": 1797134456.137798
+"e4575e25ea13": 1797134456.137798,
+"fafb40bccb96": 1797135341.2980242,
+"0a12128fac1c": 1797135341.2980306,
+"2a0cb012eb9b": 1797135341.2981734,
+"999679ba67b0": 1797135342.846841,
+"b40089ab3f1b": 1797135342.8468425
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Uganda pulls air force personnel from Somalia after fatal crash",
 "Iran no longer exporting oil to China, says US treasury secretary",
 "'Family could hear his screams': Israeli forces kill Palestinian groom hours after engagement",
 "Israeli strikes kill four in Gaza: emergency workers",
@@ -3228,7 +3224,8 @@
 "Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success'",
 "Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
 "Respect right to protest but 'Death to Arabs' calls red line, Israeli deputy PM says",
-"Three days under fire: IDF tank crews recount deadly battle in southern Lebanon"
+"Three days under fire: IDF tank crews recount deadly battle in southern Lebanon",
+"Yemeni government forces take control of new positions in Taiz, report says"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3237,7 +3234,7 @@
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 58
+"gemini-3.5-flash-lite": 60
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3265,15 +3262,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "e24f53b7c693",
-"source": "Arab News",
-"fa_title": "خروج پرسنل نیروی هوایی اوگاندا از سومالی پس از سقوط مرگبار بالگرد",
-"paras": [
-"ارتش اوگاندا اعلام کرد پرسنل نیروی هوایی خود را پس از کشته شدن دو خلبان اوگاندایی در حادثه سقوط بالگرد در سومالی، از این کشور خارج می‌کند. این حادثه بر اثر نقص فنی رخ داد و در مجموع ۱۱ کشته برجای گذاشت."
-],
-"fingerprint": "27d80f42eb8fd1260aff4db3900a596a2549af15c321b27fddfae75e798e1468"
-},
 {
 "id": "e97cc6e1bf77",
 "source": "Middle East Eye",
@@ -3891,6 +3879,17 @@
 "نیروهای حاضر در صحنه ناچار شدند هم‌زمان با ادامه نبرد در محیطی دودزده و زیر آتش شدید، به عملیات امداد و نجات و تخلیه مجروحان بپردازند. فرماندهان و افسران زخمی‌شده تأکید کردند که با وجود خستگی مفرط و ادامه تهدیدها، یگان‌ها به ماموریت خود ادامه دادند."
 ],
 "fingerprint": "4b389d3114dd2207300bb007986b8b9c62c07b461707ecb60d3dd3cbd0aed274"
+},
+{
+"id": "999679ba67b0",
+"source": "Middle East Eye",
+"fa_title": "پیشروی نیروهای دولتی یمن در تعز و حمله پهپادی به گارد ساحلی عدن",
+"paras": [
+"نیروهای دولتی یمن اعلام کردند که پس از درگیری‌های سنگین با انصارالله یمن در جبهه صبر واقع در استان تعز، موفق شده‌اند کنترل مواضع جدیدی را به دست گیرند. در این درگیری‌ها جنگنده‌ها و پهپادها نیز به کار گرفته شدند.",
+"به گفته منابع، نیروهای انصارالله یمن هنگام عقب‌نشینی از مناطق مختلف، مناطق مسکونی را به‌طور بی‌رویه گلوله‌باران کردند.",
+"همچنین در عدن، ابراهیم حیدان وزیر کشور یمن اعلام کرد که انصارالله یمن با سه فروند پهپاد انتحاری مقر گارد ساحلی را هدف قرار داده‌اند که این حمله به کشته شدن پنج نفر و زخمی شدن سه تن دیگر انجامید."
+],
+"fingerprint": "5d26a155930f36d355ac771534623e5cd17ab35a54b6b6d0925e6e68149a52a3"
 }
 ],
 "uncertain": [
@@ -4407,7 +4406,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797135344.6367476
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
