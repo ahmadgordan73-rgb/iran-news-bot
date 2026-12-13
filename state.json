@@ -1,16 +1,5 @@
 {
 "seen": {
-"49ffd4b356fd": 1796907672.447711,
-"c6a2868259ec": 1796907680.677981,
-"2bba715d5e6c": 1796907680.6779828,
-"6445f6068cd8": 1796907680.6779833,
-"203470f86cff": 1796907680.677984,
-"6abebb7491b6": 1796907680.6779847,
-"591b1e663b84": 1796907680.677985,
-"7141250c9573": 1796907680.6779864,
-"5ecf194d0947": 1796907680.6779866,
-"1b4dadf0aa12": 1796907680.6779876,
-"867f0d379007": 1796907680.677988,
 "4777de588470": 1796908549.4454052,
 "86ea7aa30a99": 1796908549.4454064,
 "8425ca67acbf": 1796908549.445407,
@@ -3044,33 +3033,22 @@
 "971b56c8901b": 1797165059.1922626,
 "f7359e8fecfb": 1797165935.5423007,
 "4fecd5e8e7c5": 1797165938.353058,
-"f94b68470a16": 1797165938.353059
+"f94b68470a16": 1797165938.353059,
+"3294508ad26c": 1797166846.4856675,
+"56035575456e": 1797166850.8374667,
+"f483ee217598": 1797166850.8374674,
+"83a0a73137b2": 1797166850.8374684,
+"d53719495aa7": 1797166850.8374689,
+"81f0e238b4a5": 1797166850.8374693,
+"b3886abdc435": 1797166850.8374696,
+"7d89835cfca3": 1797166850.8374705,
+"5ef52f6c9d65": 1797166850.8374708,
+"5b78657a8cf6": 1797166850.8374712,
+"ad5be514f40f": 1797166850.8374715,
+"026ae325638f": 1797166850.8374717
 },
 "pending": [],
 "ready": [
-{
-"id": "f94b68470a16",
-"url": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
-"title": "2024 pagers explosives victims turn to theatre",
-"summary": "Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and features ten non-professional actors, seven of whom are Hezbollah fighters wounded in the blasts. In September 2024, explosions involving communication devices used by Hezbollah members across Lebanon killed 39 people and injured nearly 3,000. Meanwhile, Hezbollah supporters have been protesting in Beirut for a twelfth consecutive day against the government’s decision to outlaw the group’s weapons and its commitment to disarming it. Hezbollah has refused to surrender its arsenal, and the demonstrations have left dozens of security personnel injured. Ophelie Jacobson reports.",
-"ts": 1797165152,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/0c1c399a-f6f1-11f1-b74f-250d84a13695/w:1024/p:16x9/EN-20261213-110645-110839-CS-01.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797165938.3530517,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "روایت مجروحان انفجار پیجرها روی صحنه تئاتر بیروت",
-"paras": [
-"شماری از بازماندگان حملات انفجاری سال ۲۰۲۴ اسرائیل از طریق پیجرها، تجربیات خود را در قالب یک تئاتر در بیروت به روی صحنه برده‌اند. این نمایش با نام «Regardless» با تلفیق درام و کمدی سیاه اجرا می‌شود و ۱۰ بازیگر غیرحرفه‌ای دارد که ۷ نفر از آن‌ها از نیروهای حزب‌الله لبنان هستند که در این انفجارها مجروح شده‌اند؛ حملاتی که در سپتامبر ۲۰۲۴ به شهادت ۳۹ نفر و جراحت نزدیک به ۳۰۰۰ نفر انجامید.",
-"هم‌زمان با این رویداد هنری، هواداران حزب‌الله برای دوازدهمین روز متوالی در بیروت علیه تصمیم دولت برای غیرقانونی اعلام کردن سلاح این جنبش دست به تظاهرات زدند. حزب‌الله از تحویل تسلیحات خود خودداری کرده و درگیری‌ها در این اعتراضات به زخمی شدن ده‌ها تن از نیروهای امنیتی منجر شده است."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "4fecd5e8e7c5",
 "url": "https://defence-blog.com/record-russian-airlift-hits-kaliningrad-days-after-putins-vow/",
@@ -3097,9 +3075,6 @@
 }
 ],
 "posted_titles": [
-"Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
-"West Bank: Israeli forces choke village access as settlers attack Palestinian homes",
-"Israel faces economic hit unless new PM tackles settler violence",
 "Iran’s Khamenei rejects calls to act as top Shiite Muslim authority",
 "UN warns Gaza flooding threatens displaced Palestinians amid Israeli aid restrictions",
 "Israeli settlers attack Palestinians in several West Bank communities over weekend",
@@ -3156,14 +3131,17 @@
 "In occupied West Bank, Google Maps takes Palestinians to wall, checkpoints",
 "U.S. Air Force airlift from Ramstein to Middle East continues",
 "A USAF intelligence aircraft was possibly not welcome to fly over France",
-"France denied U.S. spy plane flight near nuclear sub base"
+"France denied U.S. spy plane flight near nuclear sub base",
+"2024 pagers explosives victims turn to theatre",
+"Germany prepares record €7 billion Israeli arms deal",
+"Aston Martin F1 staff quit over partnership with Israeli drone maker: British newspaper"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 4,
-"gemini-3.8-flash": 10,
-"gemini-3.1-flash-lite": 11
+"gemini-3.8-flash": 11,
+"gemini-3.1-flash-lite": 12
 },
 "exhausted": {},
 "models": {
@@ -3186,36 +3164,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "dd26502f3bc8",
-"source": "Al Jazeera",
-"fa_title": "هدف قرار گرفتن بن گویر با آب‌پاش در تظاهرات علیه دولت آیزنکوت",
-"paras": [
-"ایتامار بن گویر، وزیر سابق امنیت داخلی اسرائیل، ویدیویی منتشر کرد که نشان می‌دهد در جریان تظاهرات علیه دولت آیزنکوت، هدف آب‌پاش قرار گرفته و با فاضلاب رش‌خورده است."
-],
-"fingerprint": "96726ea0ee65243326bb628a3841075c8b0b70f80d4836d894ed3b954621b55f"
-},
-{
-"id": "2917419e5954",
-"source": "Middle East Eye",
-"fa_title": "تشدید محدودیت‌های نظامی اسرائیل در کرانه باختری و حمله شهرک‌نشینان",
-"paras": [
-"نیروهای اسرائیلی برای دومین روز متوالی محدودیت‌های نظامی را در ایست بازرسی بیت إکسا در شمال غربی قدس اشغالی تشدید کردند. این اقدام باعث مسدود شدن تنها مسیر دسترسی روستاییان و معطل شدن چند ساعته خودروها و بازرسی هویت شهروندان فلسطینی شد.",
-"هم‌زمان در شمال شرقی رام‌الله، شهرک‌نشینان اسرائیلی تحت حمایت نیروهای نظامی به سمت منازل فلسطینیان در منطقه شعب اللوز در غرب روستای المغیر سنگ‌پراکن کردند.",
-"در رویدادهایی مرتبط در همان روز، نیروهای اسرائیلی یک مرد فلسطینی و پسرش را در روستای المغیر بازداشت کرده و به روستاهای مجاور از جمله سلواد و ابو فلاح نیز یورش بردند."
-],
-"fingerprint": "dc3ac6e61274a80304c6fce4d4cde96629713e4aea44ffe1f6f7882c61f2e7ac"
-},
-{
-"id": "b6b93a227c0f",
-"source": "Arab News",
-"fa_title": "هشدار کارشناسان درباره عواقب اقتصادی خشونت شهرک‌نشینان برای اسرائیل",
-"paras": [
-"کارشناسان هشدار می‌دهند دولت جدید اسرائیل به نخست‌وزیری گادی آیزنکوت باید سریعاً برای مهار خشونت شهرک‌نشینان و کاهش انزوای کشور اقدام کند تا از تحریم‌های جدید با عواقب سنگین اقتصادی جلوگیری شود.",
-"دولت آیزنکوت در نخستین روز کاری خود بازداشت نظامی در کرانه باختری اشغالی را علاوه بر فلسطینیان برای افراط‌گرایان اسرائیلی نیز اعمال کرد تا اوضاع بحرانی به ارث رسیده از نتانیاهو را مدیریت کند."
-],
-"fingerprint": "1b9c4fb47137c373e48173da56b807fc77f313a28b5df0304618260e1c7eca54"
-},
 {
 "id": "5609f9df7a08",
 "source": "Arab News",
@@ -3819,6 +3767,36 @@
 "سامانه‌های پیشرفته RC-135 برای شناسایی و رهگیری امواج راداری و مخابراتی طراحی شده‌اند. مقامات واشنگتن و پاریس تاکنون در خصوص این حادثه توضیحی ارائه نداده‌اند، اما این هواپیمای آمریکایی پس از توقفی کوتاه‌مدت در پایگاه رامشتاین، مسیر خود را به سوی مقصد نهایی در یونان ادامه داد."
 ],
 "fingerprint": "c6191440cb2ed4fa01e1defd795288ed4ffa8959d14bf584b4464763eaf53b9b"
+},
+{
+"id": "f94b68470a16",
+"source": "France 24",
+"fa_title": "روایت مجروحان انفجار پیجرها روی صحنه تئاتر بیروت",
+"paras": [
+"شماری از بازماندگان حملات انفجاری سال ۲۰۲۴ اسرائیل از طریق پیجرها، تجربیات خود را در قالب یک تئاتر در بیروت به روی صحنه برده‌اند. این نمایش با نام «Regardless» با تلفیق درام و کمدی سیاه اجرا می‌شود و ۱۰ بازیگر غیرحرفه‌ای دارد که ۷ نفر از آن‌ها از نیروهای حزب‌الله لبنان هستند که در این انفجارها مجروح شده‌اند؛ حملاتی که در سپتامبر ۲۰۲۴ به شهادت ۳۹ نفر و جراحت نزدیک به ۳۰۰۰ نفر انجامید.",
+"هم‌زمان با این رویداد هنری، هواداران حزب‌الله برای دوازدهمین روز متوالی در بیروت علیه تصمیم دولت برای غیرقانونی اعلام کردن سلاح این جنبش دست به تظاهرات زدند. حزب‌الله از تحویل تسلیحات خود خودداری کرده و درگیری‌ها در این اعتراضات به زخمی شدن ده‌ها تن از نیروهای امنیتی منجر شده است."
+],
+"fingerprint": "d9a774dcbbb97105095c050eb9ecb6d10b601ea18f860a51570e673bd8bf0942"
+},
+{
+"id": "7d89835cfca3",
+"source": "The New Arab",
+"fa_title": "توافق تسلیحاتی بی‌سابقه ۷ میلیارد یورویی میان آلمان و رژیم صهیونیستی",
+"paras": [
+"آلمان در حال نهایی‌سازی بزرگ‌ترین قرارداد نظامی تاریخ خود با رژیم صهیونیستی به ارزش حدود ۷ میلیارد یورو برای خرید راکت‌های ساخت شرکت البیت سیستمز است. بر اساس این طرح، در مرحله اول برلین حدود یک میلیارد یورو راکت را بین سال‌های ۲۰۲۷ تا ۲۰۳۰ دریافت می‌کند.",
+"مرحله دوم این توافق شامل تولید راکت‌های اسرائیلی در داخل آلمان از طریق همکاری البیت سیستمز و شرکت دیل دیفنس به ارزش بیش از ۶ میلیارد یورو خواهد بود. این برنامه بخشی از طرح گسترده آلمان برای ارتقای ذخایر مهمات خود به ارزش بیش از ۸ میلیارد یورو به شمار می‌رود."
+],
+"fingerprint": "6202848ad5b9b257368719bcc339a467d06c464d77ac0eb69b4681ab287d03c0"
+},
+{
+"id": "81f0e238b4a5",
+"source": "Arab News",
+"fa_title": "استعفای کارکنان تیم استون مارتین به دلیل همکاری با سازنده پهپاد اسرائیلی",
+"paras": [
+"شماری از کارکنان تیم فرمول یک استون مارتین پس از الزام به تبلیغ شریک تجاری جدید این تیم، شرکت فناوری «اونداس»، استعفا دادند. این شرکت قراردادی چند میلیون دلاری با وزارت جنگ اسرائیل برای تولید پهپاد دارد.",
+"اونداس پیش از گرندپری ماه گذشته لاس‌وگاس، از شراکت بازاریابی سه سال و نیمه خود با استون مارتین خبر داد و لوگوی آن روی خودروهای این تیم نقش بست."
+],
+"fingerprint": "8a47bf7680546eb106968462f440ae1bbdb20e9f3560aa5a0656e38a8e297ffb"
 }
 ],
 "uncertain": [
@@ -4336,9 +4314,9 @@
 }
 ],
 "sent_times": [
-1797165096.7704942,
-1797165099.375128,
-1797165101.9575422
+1797166876.9661388,
+1797166879.3302014,
+1797166881.6587756
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
