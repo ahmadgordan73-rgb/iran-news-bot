@@ -1,9 +1,5 @@
 {
 "seen": {
-"19008dfb0da3": 1796886046.456411,
-"285bf1bdfd44": 1796886047.2063684,
-"19d1bd5b75b8": 1796886047.2063704,
-"b20eef5405f0": 1796886047.2063706,
 "bb149c07a109": 1796886933.0200922,
 "9831492bb44d": 1796886933.0200934,
 "9581a56307ce": 1796886933.020094,
@@ -3149,36 +3145,13 @@
 "28046050d678": 1797144344.8039877,
 "66826358e699": 1797144344.803988,
 "9dacc191d445": 1797144344.8039882,
-"b757b2a88fb0": 1797144344.803989
+"b757b2a88fb0": 1797144344.803989,
+"9458c326dfc4": 1797145252.868889,
+"bfdbeadf90a9": 1797145254.758113
 },
 "pending": [],
-"ready": [
-{
-"id": "9dacc191d445",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/hezbollah-supporters-protest-in-lebanon-for-12th-straight-day?traffic_source=rss",
-"title": "Hezbollah supporters protest in Lebanon for 12th straight day",
-"summary": "Hezbollah supporters staged protests in Lebanon for a 12th consecutive day, clashing with security forces.",
-"ts": 1797143130,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-hezbollah-1212-1797143034.png?resize=1920%2C1080&quality=80",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797144344.8039834,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "تداوم اعتراضات حامیان حزب‌الله در لبنان برای دوازدهمین روز",
-"paras": [
-"حامیان حزب‌الله لبنان برای دوازدهمین روز متوالی در اعتراض به تصمیم دولت مبنی بر ارجاع پرونده کامیون حامل مواد منفجره به دادگاه ویژه کیفری، به خیابان‌ها آمدند. این تجمعات در برخی نقاط به درگیری با نیروهای امنیتی منجر شده است.",
-"تنش‌ها در لبنان پس از آن بالا گرفت که دستگاه قضایی تصمیم گرفت پرونده مربوط به کشف مواد منفجره را در مسیرهای قانونی خاصی پیگیری کند که با واکنش اعتراضی هواداران این جنبش مواجه شد."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"No final Saudi nuclear power deal until Riyadh recognizes Israel, US says",
 "Yemeni military repels Houthi assault on Al-Arish, reports 854 operations against militia",
 "Eisenkot names veteran diplomat Ron Prosor as Israel’s next ambassador to the US",
 "Eisenkot names Ron Prosor as Israel's new ambassador to the United States",
@@ -3237,11 +3210,12 @@
 "Weapons, explosives and food: inside Hezbollah’s underground stronghold ignored by the UN",
 "Huckabee: Palestinians cause more violence than Israelis in the West Bank",
 "Eisenkot’s government takes office as outgoing ministers refuse traditional handover ceremonies",
-"'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests"
+"'Dangerous atmosphere': Joint List condemns racist slogans at Israel protests",
+"Hezbollah supporters protest in Lebanon for 12th straight day"
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 41,
+"gemini-3.1-flash-lite": 42,
 "gemini-3.7-flash": 4,
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
@@ -3274,17 +3248,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "6e64d516e815",
-"source": "Al-Monitor",
-"fa_title": "شرط دولت ترامپ برای توافق هسته‌ای با عربستان به رسمیت شناختن اسرائیل است",
-"paras": [
-"مقام‌های دولت ترامپ تاکید کردند که توافق به اشتراک‌گذاری فناوری انرژی هسته‌ای با عربستان سعودی تا زمانی که این کشور اسرائیل را به رسمیت نناسد، نهایی نخواهد شد. این در حالی است که سنای آمریکا روز سه‌شنبه قطعی‌نامه‌ای را که قصد داشت مانع این توافق شود، رد کرد.",
-"به گفته یک مقام آمریکایی، گام پایانی توافق موسوم به بند ۱۲۳ مشروط به پیوستن ریاض به توافق‌نامه ابراهیم است. با این حال، عربستان سعودی اعلام کرده که پیش از عادی‌سازی روابط با اسرائیل، خواستار ایجاد مسیری بازگشت‌ناپذیر برای تشکیل دولت مستقل فلسطینی است.",
-"این توافق چند ده میلیارد دلاری شامل ساخت راکتورهای AP1000 توسط شرکت وستینگهاوس است. در همین حال، سناتورهای دموکرات هشدار داده‌اند که این توافق می‌تواند مسابقه تسلیحات هسته‌ای در منطقه ایجاد کند و محمد بن سلمان نیز پیش‌تر گفته بود در صورت دستیابی ایران به سلاح هسته‌ای، ریاض نیز آن را دنبال خواهد کرد."
-],
-"fingerprint": "c4c8bfb9016146b2283305eb0551db0938af0c5e271feb4899210ea54d2712af"
-},
 {
 "id": "d628faa4c925",
 "source": "Arab News",
@@ -3905,6 +3868,16 @@
 "این واکنش در حالی صورت می‌گیرد که پیش‌تر تجمعات گسترده‌ای در حمایت و مخالفت با دولت جدید آیزنکوت در تل‌آویو برگزار شده بود. در حالی که حامیان نتانیاهو با مسدود کردن بزرگراه‌ها به دولت جدید اعتراض داشتند، لیست مشترک هشدار داد که این تحریکات خشونت‌آمیز، امنیت و همزیستی سیاسی را به شدت تهدید می‌کند."
 ],
 "fingerprint": "a3617a2bc421dce752def5bd14e31fd376b08d279fb0ec53ea2be844ccbd458a"
+},
+{
+"id": "9dacc191d445",
+"source": "Al Jazeera",
+"fa_title": "تداوم اعتراضات حامیان حزب‌الله در لبنان برای دوازدهمین روز",
+"paras": [
+"حامیان حزب‌الله لبنان برای دوازدهمین روز متوالی در اعتراض به تصمیم دولت مبنی بر ارجاع پرونده کامیون حامل مواد منفجره به دادگاه ویژه کیفری، به خیابان‌ها آمدند. این تجمعات در برخی نقاط به درگیری با نیروهای امنیتی منجر شده است.",
+"تنش‌ها در لبنان پس از آن بالا گرفت که دستگاه قضایی تصمیم گرفت پرونده مربوط به کشف مواد منفجره را در مسیرهای قانونی خاصی پیگیری کند که با واکنش اعتراضی هواداران این جنبش مواجه شد."
+],
+"fingerprint": "52ad41a1d34af2b5622753de380a084fe609fb800d408c810c0b86ce7a6b5fde"
 }
 ],
 "uncertain": [
@@ -4422,9 +4395,7 @@
 }
 ],
 "sent_times": [
-1797143459.4950123,
-1797144351.0439868,
-1797144353.5507128
+1797145255.207339
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
