@@ -1,11 +1,5 @@
 {
 "seen": {
-"ecad5c8869ca": 1796881543.272307,
-"1fd84a9fb0c1": 1796881543.2723086,
-"862e0f50f357": 1796881543.272309,
-"994660ac3baf": 1796881543.2723098,
-"dbaf363dc6f7": 1796881543.2723103,
-"97079e137cc3": 1796881543.2723105,
 "8b9d48e24511": 1796882450.9019792,
 "b5d66989a0bc": 1796882450.902381,
 "a42e9c537184": 1796882450.9023829,
@@ -3156,12 +3150,13 @@
 "b93c467d51ef": 1797139846.9492297,
 "ddddc5447023": 1797139846.9492304,
 "ca761eea8cd0": 1797139846.949231,
-"4572850654a4": 1797139846.9492314
+"4572850654a4": 1797139846.9492314,
+"231ec643c017": 1797140747.4106812,
+"41b0977aabee": 1797140747.4106824
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"His family says it witnessed his execution. The IDF called it 'neutralizing a terrorist'",
 "Yemen's coastguard seizes another another tanker in Gulf of Aden after four killed in Houthi attack",
 "Saudi Arabia broadening repression despite 'reforms': experts",
 "Turkey snubs Eisenkot as Erdogan maintains hard line against Israel ahead of Trump meeting",
@@ -3220,16 +3215,17 @@
 "Yemeni government forces take control of new positions in Taiz, report says",
 "Israel faces economic hit unless new PM Eisenkot tackles settler violence",
 "Israeli military to begin 'large-scale exercise' in Galilee, southern Lebanon",
-"Website tracks Palestinian casualties since Eisenkot took office"
+"Website tracks Palestinian casualties since Eisenkot took office",
+"Drone fired by Houthis towards Riyadh intercepted, Saudi-led coalition says"
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 32,
+"gemini-3.1-flash-lite": 33,
 "gemini-3.7-flash": 4,
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 68
+"gemini-3.5-flash-lite": 69
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3253,20 +3249,10 @@
 },
 "last_alert": 1797058867.5891879,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "317260d533bd",
-"source": "Haaretz",
-"fa_title": "شهادت یک غیرنظامی ۶۳ ساله فلسطینی در حمله نظامیان اسرائیلی به نابلس",
-"paras": [
-"بر اساس گزارش روزنامه هآرتس، حکمت قط، شهروند ۶۳ ساله و بیمار فلسطینی، در جریان یورش نیروهای ارتش اسرائیل به خانه‌اش، از فاصله نزدیک و در برابر دیدگان خانواده‌اش هدف گلوله قرار گرفت و به‌شهادت رسید. این در حالی است که ارتش اسرائیل ادعا کرده این فرد اقدام به سنگ‌پراکنی کرده و هدف «خنثی‌سازی» قرار گرفته است.",
-"به گفته خانواده وی، یورش نظامیان زمانی آغاز شد که یک گلوله به‌صورت تصادفی از اسلحه یک سرباز شلیک شد و صاحب‌خانه و یک افسر را زخمی کرد؛ اما دقایقی بعد، نظامیان اسرائیلی این مرد ۶۳ ساله را که بیش از ۳۰ سال در یک فروشگاه مصالح ساختمانی کار می‌کرد، از فاصله نزدیک هدف قرار دادند."
-],
-"fingerprint": "29370ef6c46440cff0201b29a1d9e6c51cb31b856691f1561356cec1382b156b"
-},
 {
 "id": "11b4f88181c9",
 "source": "Middle East Eye",
@@ -3884,6 +3870,17 @@
 "آیزنکوت پس از رای پارلمان و پایان دوران نخست وزیری بنیامین نتانیاهو قدرت را در دست گرفت و در نخستین روز کاری اش در روز جمعه، حملات ارتش اسرائیل به مناطق مختلف غزه دستکم ۱۰ شهید برجای گذاشت."
 ],
 "fingerprint": "d50e984601e27010b1685b6c6cfad7d0b4a1387816f6e4a8d9b5ec0448583fd3"
+},
+{
+"id": "41b0977aabee",
+"source": "Middle East Eye",
+"fa_title": "رهگیری پهپاد انصارالله یمن در آسمان ریاض",
+"paras": [
+"ائتلاف تحت رهبری عربستان سعودی اعلام کرد که پدافند هوایی این ائتلاف موفق به رهگیری و انهدام یک فروند پهپاد شده است که از سوی نیروهای انصارالله یمن به سمت منطقه ریاض شلیک شده بود.",
+"ترکی المالکی، سخنگوی ائتلاف سعودی، با انتشار پیامی در شبکه اجتماعی ایکس، ضمن تأیید این خبر، جزئیات مربوط به این عملیات رهگیری را اعلام کرد.",
+"این اقدام در حالی صورت می‌گیرد که تنش‌ها در منطقه همچنان ادامه دارد و حملات پهپادی به عنوان یکی از ابزارهای عملیاتی انصارالله یمن در تقابل با ائتلاف سعودی گزارش می‌شود."
+],
+"fingerprint": "2a26d0a8d5e831a38103e069fdf36ee73cde5e9c9a95e3f5f2dbe5c1a87b11b8"
 }
 ],
 "uncertain": [
@@ -4401,7 +4398,7 @@
 }
 ],
 "sent_times": [
-1797138947.2830446
+1797140751.9844773
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
