@@ -1,8 +1,5 @@
 {
 "seen": {
-"8b9d48e24511": 1796882450.9019792,
-"b5d66989a0bc": 1796882450.902381,
-"a42e9c537184": 1796882450.9023829,
 "85c2d8045b30": 1796882463.4463844,
 "ed67e753fb6f": 1796882463.4463854,
 "83babeea7960": 1796882463.4463856,
@@ -3152,12 +3149,17 @@
 "ca761eea8cd0": 1797139846.949231,
 "4572850654a4": 1797139846.9492314,
 "231ec643c017": 1797140747.4106812,
-"41b0977aabee": 1797140747.4106824
+"41b0977aabee": 1797140747.4106824,
+"793f560ca8a3": 1797141653.6641471,
+"e732edbfef18": 1797141653.6641486,
+"670b541a53d4": 1797141653.664149,
+"468f942a954a": 1797141653.66415,
+"2b97febf0d0e": 1797141653.6641505,
+"8d4b49f619f0": 1797141653.6641512
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Yemen's coastguard seizes another another tanker in Gulf of Aden after four killed in Houthi attack",
 "Saudi Arabia broadening repression despite 'reforms': experts",
 "Turkey snubs Eisenkot as Erdogan maintains hard line against Israel ahead of Trump meeting",
 "Trump tying Saudi nuclear deal to Israel normalisation: report",
@@ -3216,11 +3218,12 @@
 "Israel faces economic hit unless new PM Eisenkot tackles settler violence",
 "Israeli military to begin 'large-scale exercise' in Galilee, southern Lebanon",
 "Website tracks Palestinian casualties since Eisenkot took office",
-"Drone fired by Houthis towards Riyadh intercepted, Saudi-led coalition says"
+"Drone fired by Houthis towards Riyadh intercepted, Saudi-led coalition says",
+"Robots will rule the battlefield, says Ukraine’s former defense minister"
 ],
 "usage": {
 "day": "2026-12-12",
-"gemini-3.1-flash-lite": 33,
+"gemini-3.1-flash-lite": 35,
 "gemini-3.7-flash": 4,
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
@@ -3253,17 +3256,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "11b4f88181c9",
-"source": "Middle East Eye",
-"fa_title": "توثیف یک نفتکش در خلیج عدن توسط گارد ساحلی یمن",
-"paras": [
-"گارد ساحلی یمن از توقیف یک فروند نفتکش حامل مشتقات نفتی در خلیج عدن به اتهام دخالت در شبکه‌های قاچاق دریایی خبر داد و اعلام کرد که این شناور به مکانی امن منتقل شده است.",
-"بر اساس این گزارش، گارد ساحلی حین رهگیری این نفتکش با تهدیدات هوایی از سوی انصارالله یمن مواجه شده است. این اقدام پس از توقیف کشتی دیگری به اتهام قاچاق سلاح انجام می‌گیرد.",
-"هم‌زمان، نیروهای وابسته به دولت یمن اعلام کردند که در حمله پهپادی انصارالله یمن به مقر گارد ساحلی در عدن، دست‌کم ۴ نفر کشته، ۳ نفر زخمی و ۲ نفر مفقود شده‌اند."
-],
-"fingerprint": "b0b5cf39bc08bb3f1ce8a03902297b03d7c995d614b1ab940389da83c28e431c"
-},
 {
 "id": "65413f554282",
 "source": "The New Arab",
@@ -3881,6 +3873,17 @@
 "این اقدام در حالی صورت می‌گیرد که تنش‌ها در منطقه همچنان ادامه دارد و حملات پهپادی به عنوان یکی از ابزارهای عملیاتی انصارالله یمن در تقابل با ائتلاف سعودی گزارش می‌شود."
 ],
 "fingerprint": "2a26d0a8d5e831a38103e069fdf36ee73cde5e9c9a95e3f5f2dbe5c1a87b11b8"
+},
+{
+"id": "2b97febf0d0e",
+"source": "Politico Europe",
+"fa_title": "وزیر دفاع پیشین اوکراین: ربات‌ها میدان نبرد آینده را متحول می‌کنند",
+"paras": [
+"میخائیلو فدوروف، وزیر دفاع پیشین اوکراین، با تأکید بر لزوم تسریع در پیشرفت‌های فناورانه توسط شرکت‌های غربی، اعلام کرد که ربات‌ها در آستانه ایجاد انقلابی در عرصه نبردهای نظامی هستند.",
+"فدوروف در گفت‌وگویی با شبکه خبری اکسل اشپرینگر اظهار داشت که استفاده از ربات‌های لجستیک بدون سرنشین تاکنون موفق شده است تلفات انسانی نیروهای اوکراینی را بین یک‌سوم تا یک‌دوم کاهش دهد.",
+"وی با اشاره به فاز بعدی جنگ، پیش‌بینی کرد که استقرار انبوه ربات‌ها در میدان نبرد به زودی محقق خواهد شد. به گفته او، این تجهیزات لزوماً ربات‌های انسان‌نمای پیشرفته نیستند، بلکه ممکن است ساختارهایی ساده و کاربردی مجهز به دوربین و پایانه‌های استارلینک باشند."
+],
+"fingerprint": "eb871afa4f3d80c878cc05e198b1bfa99065c126fe42c2027a0b20928325579f"
 }
 ],
 "uncertain": [
@@ -4398,7 +4401,7 @@
 }
 ],
 "sent_times": [
-1797140751.9844773
+1797141659.6595876
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
