@@ -1,14 +1,5 @@
 {
 "seen": {
-"7943b0135dbd": 1796870785.4910896,
-"d05cb4fe2bba": 1796870785.4910908,
-"27827b0a3f2e": 1796871655.2189481,
-"eba72d4c1aa8": 1796871655.2189498,
-"eb9b57404d6c": 1796871655.2189512,
-"ceeb33d7e73e": 1796871655.2189515,
-"c70d9e37328a": 1796871655.218952,
-"1dfec36926a6": 1796871655.2189527,
-"5af99cb0fe1d": 1796871655.2189534,
 "1f4e18f40334": 1796872535.821803,
 "54336567ddd7": 1796872554.3113787,
 "cae82ee0afec": 1796872554.31138,
@@ -3175,12 +3166,16 @@
 "6a4282ec28bc": 1797129047.9687893,
 "16ee9b103a16": 1797129936.4418664,
 "39f2fe30f804": 1797129936.4418676,
-"0d7d54787201": 1797129936.4418683
+"0d7d54787201": 1797129936.4418683,
+"1549ff9c77e1": 1797130855.2997046,
+"ad25e79b8afa": 1797130855.2997062,
+"6ac3f191ec4b": 1797130855.299707,
+"fe1816aaf04c": 1797130855.2997081,
+"d8f946bae8c0": 1797130855.2997086
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iraq denies it is seeking to buy Russian S-400 air defences",
 "UK downplays China’s suggestions of new military ties: What that means",
 "Uganda pulls air force personnel from Somalia after fatal crash",
 "Iran no longer exporting oil to China, says US treasury secretary",
@@ -3239,7 +3234,8 @@
 "Saudi Arabia and Turkey discuss strengthening defence, industrial ties",
 "Netanyahu says 'we have only begun' as police arrest 30 protesters",
 "Iran slams IAEA chief for describing US-Israel attacks on nuclear sites 'military success'",
-"Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike"
+"Doctors save baby in Gaza by C-section after mother killed in Israeli airstrike",
+"Respect right to protest but 'Death to Arabs' calls red line, Israeli deputy PM says"
 ],
 "usage": {
 "day": "2026-12-12",
@@ -3248,7 +3244,7 @@
 "gemini-3.8-flash": 9,
 "gemini-3.6-flash": 16,
 "gemini-3.5-flash": 14,
-"gemini-3.5-flash-lite": 50
+"gemini-3.5-flash-lite": 52
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3276,17 +3272,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "5d17619421f5",
-"source": "Al Jazeera",
-"fa_title": "تکذیب تلاش عراق برای خرید سامانه‌های پدافندی اس-۴۰۰ روسیه",
-"paras": [
-"عراق گزارش‌ها درباره تلاش برای خرید سامانه پدافند هوایی اس-۴۰۰ ساخت روسیه را رد کرد. این تکذیب پس از آن صورت گرفت که دونالد ترامپ، رئیس‌جمهور آمریکا، مدعی شده بود بغداد در حال بررسی خرید این سامانه‌ها از ترکیه است.",
-"صباح النعمان، سخنگوی فرمانده کل نیروهای مسلح عراق، اعلام کرد گزارش‌های مربوط به درخواست خرید یا هرگونه دستیابی به این سامانه‌ها بر پایه تفاهم‌های سیاسی کاملاً بی‌اساس است. وی تأکید کرد ارتقای پدافند هوایی عراق از طریق برنامه‌های رسمی و با تأمین مالی مشخص در حال پیگیری است.",
-"ترامپ پیش‌تر احتمال بررسی معافیت تحریمی برای خرید اس-۴۰۰ از ترکیه توسط عراق را مطرح کرده بود. ترکیه پس از خرید این سامانه روسی در سال ۲۰۱۹ از برنامه جنگنده‌های اف-۳۵ آمریکا کنار گذاشته شد و اکنون به دنبال راهکاری برای واگذاری آن است."
-],
-"fingerprint": "f265a43bed260d563dd342691458958963fb9c125b483d0971aa9b2abbe94791"
-},
 {
 "id": "14e5890bea49",
 "source": "Al Jazeera",
@@ -3902,6 +3887,17 @@
 "این عمل جراحی در طول شب گذشته انجام گرفت و تیم پزشکی توانست نوزاد را از رحم مادر جان‌باخته خارج کند."
 ],
 "fingerprint": "dafb98b979ee490cf60cfd216a153bcbd0c34fc5bcf844a3d5615b352dc35a80"
+},
+{
+"id": "1549ff9c77e1",
+"source": "Middle East Eye",
+"fa_title": "واکنش مقام ارشد اسرائیلی به شعارهای نژادپرستانه در تظاهرات تل‌آویو",
+"paras": [
+"یائیر گولان، معاون نخست‌وزیر اسرائیل اعلام کرد که آزادی اعتراض یک ارزش اساسی در دموکراسی این کشور است و وزارت امنیت ملی از حق تظاهرات شهروندان حتی علیه دولت حفاظت خواهد کرد.",
+"با این حال، وی شعارهایی نظیر «مرگ بر عرب‌ها» و تهدید مقام‌های منتخب را خط قرمز خواند و تأکید کرد که آزادی اعتراض مجوزی برای تحریک به خشونت نیست و قاطعانه با آن برخورد خواهد شد.",
+"این موضع‌گیری پس از آن صورت گرفت که شنبه شب ده‌ها هزار نفر از حامیران و مخالفان دولت در تل‌آویو دست به تجمع زدند و در جریان این تظاهرات‌ها حدود ۳۰ معترض بازداشت شدند."
+],
+"fingerprint": "4f02726645fb5906e36627857d40dbb9dee9f0c1ad97cd5926a7fdfffe7a5915"
 }
 ],
 "uncertain": [
@@ -4419,8 +4415,7 @@
 }
 ],
 "sent_times": [
-1797129049.8361938,
-1797129938.1942995
+1797130857.36429
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
