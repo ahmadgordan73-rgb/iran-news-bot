@@ -1,7 +1,5 @@
 {
 "seen": {
-"6f748cf48762": 1796918453.8020139,
-"5241e436974f": 1796918453.8022132,
 "4876b4c9021e": 1796918472.0893388,
 "8993b4d98918": 1796918472.08934,
 "608a2c9d2e98": 1796918472.0893402,
@@ -3000,9 +2998,47 @@
 "7763260742ab": 1797176750.029777,
 "5c34c183b051": 1797176750.0297775,
 "d92aa791ad48": 1797176750.029778,
-"64f26982bfae": 1797176750.0297787
+"64f26982bfae": 1797176750.0297787,
+"d9676571bccd": 1797177654.1450257,
+"ce8b07834ba5": 1797177654.1452978,
+"5e95c5a5252f": 1797177657.72378,
+"2122eea241b1": 1797177657.7237806,
+"780b86e1cd6c": 1797177657.7237809,
+"3b9a13061e9f": 1797177657.7237813,
+"cc671469cd5d": 1797177657.7237816
 },
-"pending": [],
+"pending": [
+{
+"id": "3b9a13061e9f",
+"url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+"title": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+"summary": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
+"ts": 1797176515,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797177657.723774,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "5e95c5a5252f",
+"url": "https://www.arabnews.com/middle-east/palestinian-detainee-dies-from-scabies-in-israeli-prison-report-says-3016337",
+"title": "Palestinian detainee dies from scabies in Israeli prison, report says",
+"summary": "A Palestinian detainee, Basel Emer, 32, died from complications related to scabies in Naqab prison, as reported by the Palestinian Commission of Detainees. Emer experienced severe infections and received no medical treatment despite multiple requests, leading to allegations of negligence by Israeli authorities, who delayed notifying his family and rights groups about his death.",
+"ts": 1797177184,
+"date_verified": true,
+"img": "https://assets.maestronewsroom.com/media/shared/wires/ap/20260904/7980b87f0ff7-Israel_Palestinians_West_Bank_53777--9e645.jpg",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797177657.7237782,
+"rank": 1,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "e09d3083ba57",
@@ -3197,7 +3233,7 @@
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 5,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 24
+"gemini-3.1-flash-lite": 25
 },
 "exhausted": {
 "gemini-3.7-flash": true
