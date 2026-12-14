@@ -1,12 +1,5 @@
 {
 "seen": {
-"8db2b1c7df2b": 1796947277.6820424,
-"6d2d6b68f65a": 1796947277.682043,
-"b602f06abfda": 1796947277.6820436,
-"8d29a445a44a": 1796947277.6820447,
-"b94a5b9fbc43": 1796947277.6820457,
-"0f2724c4617f": 1796947277.6820464,
-"b4d2e71bddf7": 1796948135.75286,
 "4e31cc30375d": 1796948141.068502,
 "d93e07b4342f": 1796948141.0685036,
 "82ea577cab82": 1796948141.0685046,
@@ -2838,24 +2831,16 @@
 "15d39a5db8af": 1797206457.000153,
 "bf9271d97c17": 1797206457.0001538,
 "07d941c432d1": 1797206457.0001543,
-"a285ed312813": 1797206457.0001552
+"a285ed312813": 1797206457.0001552,
+"a854d74b3d19": 1797207334.2669585,
+"19f1765c2beb": 1797207334.2671173,
+"99a3248b28b1": 1797207334.2671916,
+"cb2ea303fa5e": 1797207334.267261,
+"4b2b9c023ba9": 1797207335.1443825,
+"25c1253500c5": 1797207335.1443834
 },
-"pending": [
-{
-"id": "2e1798596fd7",
-"url": "https://www.france24.com/en/asia-pacific/20261213-australia-antisemitism-deadly-bondi-beach-shooting",
-"title": "Australia vows to ‘stamp out’ antisemitism a year after deadly Bondi Beach shooting",
-"summary": "Australia must “stamp out” antisemitism, the acting prime minister said on Monday, a year after gunmen opened fire at a Hanukkah celebration at Sydney’s Bondi Beach, killing 16 people. Flags flew at half-mast as rescuers gathered there at dawn to honour the victims of Australia’s worst mass shooting in decades.",
-"ts": 1797205032,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/73e29bf8-f734-11f1-945a-2733bb4eb9ba/w:1024/p:16x9/c8251e3cf35bb5c6b2614c72eef2cb07db8f544f.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797205535.2865012,
-"rank": 0,
-"priority": "normal"
-},
+"pending": [],
+"ready": [
 {
 "id": "4009237c62d2",
 "url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-houthi-ballistic-missiles-target-yemens-marib-city",
@@ -2863,13 +2848,44 @@
 "summary": "Four Houthi ballistic missiles target Yemen's Marib city Four ballistic missiles fired by Houthi forces have struck Yemen’s Marib city, the Marib media office reported on Sunday. This comes after Yemen’s Saudi-backed government forces said that they killed or wounded at least 271 Houthi commanders and fighters in 1,057 “precision” operations in recent hours.",
 "ts": 1797205991,
 "date_verified": true,
-"img": "",
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
 "source": "Middle East Eye",
 "country": "بریتانیا",
 "lang": "انگلیسی",
 "added": 1797206457.0001426,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "حمله موشکی انصارالله یمن به شهر مأرب",
+"paras": [
+"دفتر رسانه‌ای مأرب گزارش داد که چهار فروند موشک بالستیک شلیک‌شده توسط نیروهای انصارالله یمن به این شهر اصابت کرده است.",
+"این حمله در حالی صورت می‌گیرد که نیروهای دولت مستعفی یمن، مورد حمایت عربستان، مدعی شده‌اند در عملیات‌های اخیر خود علیه انصارالله، تلفات سنگینی به نیروهای این جنبش وارد کرده‌اند.",
+"طبق ادعای منابع وابسته به دولت مستعفی، در جریان ۱۰۵۷ عملیات دقیق در ساعات گذشته، دست‌کم ۲۷۱ تن از فرماندهان و نیروهای انصارالله کشته یا زخمی شده‌اند."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "25c1253500c5",
+"url": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
+"title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
+"summary": "Russia is \"highly likely\" to intensify its war in Ukraine next year and will \"probably\" launch increasingly aggressive cyber hacks, sabotage and other attacks against the UK and fellow NATO allies, according to newly declassified British intelligence.",
+"ts": 1797200400,
+"date_verified": true,
+"img": "https://e3.365dm.com/26/12/1920x1080/skynews-russia-moscow-red-square_7432561.jpg?20261213224809",
+"source": "Sky News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797207335.144378,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "هشدار اطلاعاتی انگلیس درباره تشدید حملات روسیه",
+"paras": [
+"بر اساس اسناد اطلاعاتی تازه منتشر شده بریتانیا، به احتمال بسیار زیاد روسیه در سال آینده جنگ در اوکراین را تشدید خواهد کرد. این گزارش همچنین پیش‌بینی می‌کند که مسکو احتمالاً حملات سایبری و اقدامات خرابکارانه خود را علیه بریتانیا و سایر متحدان ناتو افزایش خواهد داد."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "bf9271d97c17",
@@ -2884,10 +2900,17 @@
 "lang": "انگلیسی",
 "added": 1797206457.0001473,
 "rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "چالش احتمالی نخست‌وزیر کانادا با ترامپ در نشست گروه ۲۰",
+"paras": [
+"مارک کارنی، نخست‌وزیر کانادا، در حالی برای شرکت در نشست گروه ۲۰ در فلوریدا آماده می‌شود که روابط واشنگتن و اتاوا با تنش همراه است. کارنی قصد دارد ضمن دفاع از توافق‌های تجاری اخیر کانادا، در زمینه وضع قوانین بین‌المللی برای هوش مصنوعی تلاش کند.",
+"گفته می‌شود کارنی که پیش‌تر در برابر سیاست‌های ترامپ ایستادگی کرده بود، اکنون با تکیه بر جایگاه جهانی خود، در این نشست به دنبال توازن میان انتظارات داخلی برای مقابله با خواسته‌های آمریکا و دیپلماسی بین‌المللی است."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"ready": [],
 "posted_titles": [
 "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
 "Eisenkot coalition MK calls to include Abbas' United Arab List in government",
@@ -2955,7 +2978,7 @@
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 59,
+"gemini-3.1-flash-lite": 61,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
