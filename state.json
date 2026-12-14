@@ -2814,12 +2814,17 @@
 "70547a8f8527": 1797229845.2335434,
 "f5ebb3639beb": 1797229854.7593102,
 "b750b85305b6": 1797229854.7593114,
-"e304cb1f7321": 1797229854.7593122
+"e304cb1f7321": 1797229854.7593122,
+"13ce2eb84b94": 1797230730.1483228,
+"e321b63a00d4": 1797230734.3654008,
+"58e0215d9aa6": 1797230734.3654017,
+"224d99e787cb": 1797230734.3654027,
+"b744d41af6aa": 1797230734.365403,
+"75ad00e4fb6a": 1797230734.3654037
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Smotrich, Ben-Gvir attack Lapid for working on shabbat, seek to turn Haredi party against him",
 "Israeli gunfire kills 7-year-old girl in central Gaza, hospital says",
 "5 reported killed, including child, as IDF targets terror operatives in Gaza",
 "Eisenkot and Trump working on first meeting next week, to be held at Mar-a-Lago",
@@ -2878,14 +2883,15 @@
 "Small States, New Strategic Roles: How Drone War in Ukraine Is Redefining the Baltic States’ Role in NATO",
 "Taipei: One Country, Two Systems – Who Gets to Decide?",
 "Trump and Kim both 'feel the need' to meet again, South Korea's Lee says",
-"Asymmetric Integration: The DHS, Drug Cartels, and How Interagency Cooperation is Key to the Future of Irregular Warfare"
+"Asymmetric Integration: The DHS, Drug Cartels, and How Interagency Cooperation is Key to the Future of Irregular Warfare",
+"Three tankers ablaze after hitting naval mines in Strait of Hormuz, Iran's navy says"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 106,
+"gemini-3.1-flash-lite": 108,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -2914,16 +2920,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2182d261365d",
-"source": "Haaretz",
-"fa_title": "حمله اسموتریچ و بن‌گویر به لاپید به دلیل فعالیت در روز شنبه",
-"paras": [
-"به دنبال انتشار ۱۴ پست در شبکه اجتماعی توسط یائیر لاپید در روز سبت (شنبه)، بتسلئیل اسموتریچ و ایتامار بن‌گویر او را به نقض حرمت این روز مقدس متهم کردند.",
-"قانون‌گذاران اپوزیسیون با این اقدام تلاش می‌کنند از این موضوع برای ایجاد اختلاف و تحریک حزب ارتدوکس «یهودیت متحد توراتی» علیه لاپید در ائتلاف حاکم بهره‌برداری کنند."
-],
-"fingerprint": "6e622f9873fab1595221bb27f40bde8b2dfac7273f468f4b3f355c85d0b1d87d"
-},
 {
 "id": "afcceab3996e",
 "source": "Arab News",
@@ -3539,6 +3535,17 @@
 "تقویت همکاری‌های بین‌سازمانی به ارتش آمریکا اجازه می‌دهد تا بدون غفلت از آمادگی برای جنگ‌های بزرگ، مهارت‌های مقابله با تهدیدات نامنظم را حفظ کند. این راهبرد به نیروهای نظامی کمک می‌کند تا با ترکیب تجربیات میدانی کسب‌شده در خاورمیانه با داده‌های روزانه وزارت امنیت داخلی از فعالیت‌های جنایی سازمان‌یافته، برای درگیری‌های احتمالی آینده آماده بمانند."
 ],
 "fingerprint": "8611b774bccfc26c8b7132db912a5e6831808758fe730f0d8e5bb2b623dacc35"
+},
+{
+"id": "58e0215d9aa6",
+"source": "Jerusalem Post",
+"fa_title": "نیروی دریایی سپاه: سه نفتکش در تنگه هرمز با مین دریایی برخورد کردند",
+"paras": [
+"نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد که سه نفتکش در روز دوشنبه پس از برخورد با مین‌های دریایی در منطقه‌ای محدود در شرق تنگه هرمز دچار آتش‌سوزی شده و متوقف شدند. به گفته سپاه، این شناورها در زمان عبور از این منطقه، سیستم‌های راداری خود را خاموش کرده بودند.",
+"طبق گزارش سپاه، این حوادث در حالی رخ داده که برخی از این کشتی‌ها توسط هواپیماهای نظامی آمریکا اسکورت می‌شدند. بر اساس بیانیه اولیه، یکی از این نفتکش‌ها در بخش شرقی تنگه و دو کشتی دیگر در شمال جزیره غنام در نزدیکی شبه‌جزیره مسندم عمان، در مسیرهایی که ایران آن‌ها را غیرمجاز می‌داند، دچار حادثه شده‌اند.",
+"این در حالی است که فرماندهی مرکزی آمریکا (سنتکام) با رد ادعای برخورد کشتی‌ها با مین، اعلام کرد هیچ کشتی در مسیرهای بین‌المللی تنگه هرمز با مین برخورد نکرده است. آمریکا مدعی است که تمامی مسیرهای اصلی تردد در این تنگه پیش‌تر توسط نیروهای این کشور پاکسازی شده و همچنان امن هستند."
+],
+"fingerprint": "db37ff9f8d231d33a5cb133e603a80c236e2d636f564f363a214819621181b9b"
 }
 ],
 "uncertain": [
@@ -4057,7 +4064,8 @@
 ],
 "sent_times": [
 1797229856.9074259,
-1797229859.322937
+1797229859.322937,
+1797230737.707975
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
