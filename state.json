@@ -1,20 +1,5 @@
 {
 "seen": {
-"b36541b61f7a": 1796987734.602969,
-"6cbf468ee7c5": 1796987736.8597114,
-"90c5e39f4b50": 1796987736.8597124,
-"2028585d70ed": 1796987736.8597128,
-"df38cdb12140": 1796987736.8597136,
-"beddb4b0923e": 1796987736.8597138,
-"2268246d12f9": 1796987736.859714,
-"c108feb52a70": 1796987736.8597143,
-"41c4a98091b4": 1796987736.8597145,
-"c2bf0802be7b": 1796987736.859715,
-"2ed004aecd5b": 1796987736.8597152,
-"fe03c40d77de": 1796987736.8597164,
-"adf3f131f04b": 1796987736.8597167,
-"f93d9758d7f0": 1796987736.8597171,
-"e9e0deda4601": 1796987736.8597176,
 "d21caa68b3f4": 1796988643.7394829,
 "d64c0f5a2b27": 1796988643.739485,
 "eb135dd7c9b9": 1796988645.0354095,
@@ -2811,7 +2796,17 @@
 "ceeb5f99aa5e": 1797246070.0704596,
 "8feaa7594b58": 1797246070.0704598,
 "cc6d95b2bcc4": 1797246070.07046,
-"380ef4ad690f": 1797246070.070461
+"380ef4ad690f": 1797246070.070461,
+"c312cacaeaaf": 1797246945.3372958,
+"65a5714f735e": 1797246945.3372972,
+"d5c20400ff62": 1797246945.337298,
+"351b9654d53d": 1797246945.3372984,
+"3e42d6148056": 1797246945.3372989,
+"adbf72a02120": 1797246945.3372993,
+"e5e51f0297d7": 1797246945.3373,
+"46d510a9cc74": 1797246945.3373003,
+"369d2855de47": 1797246945.3373008,
+"6f8d68c1a0c5": 1797246945.3373013
 },
 "pending": [
 {
@@ -2903,6 +2898,30 @@
 "added": 1797237948.7542841,
 "rank": 5,
 "priority": "normal"
+},
+{
+"id": "6f8d68c1a0c5",
+"url": "https://www.euronews.com/video/2026/12/14/eisenkot-vows-to-destroy-or-disarm-hamas-within-18-months-as-group-dismisses-collapse",
+"title": "Eisenkot vows to destroy or disarm Hamas within 18 months as group dismisses collapse",
+"summary": "Israel's new Prime Minister Gadi Eisenkot has vowed to destroy or disarm Hamas within 18 months, reiterating a key campaign promise after taking office and replacing Benjamin Netanyahu. Hamas leader Khalil al-Hayya has rejected claims that the Palestinian group is nearing defeat.",
+"ts": 1797240659,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797246945.3372886,
+"rank": 0,
+"priority": "normal",
+"update_of": "e94f80056a17",
+"previous_post": {
+"id": "e94f80056a17",
+"fa_title": "تعهد آیزنکات برای نابودی یا خلع سلاح حماس طی ۱۸ ماه",
+"paras": [
+"گادی آیزنکات، نخست‌وزیر اسرائیل، متعهد شده است که ظرف ۱۸ ماه توانمندی‌های حماس را نابود یا این گروه را خلع سلاح کند.",
+"این اقدام که از وعده‌های اصلی کارزار انتخاباتی وی بوده، هم‌زمان با آغاز بکار او به عنوان جانشین بنیامین نتانیاهو، نشان‌دهنده موضع‌گیری سیاستی مهم کابینه جدید است."
+]
+}
 }
 ],
 "ready": [
@@ -3125,7 +3144,7 @@
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 16,
+"gemini-3.1-flash-lite": 17,
 "gemini-3.6-flash": 2
 },
 "exhausted": {},
