@@ -1,14 +1,5 @@
 {
 "seen": {
-"83684d5b9cb7": 1796978734.7346613,
-"7bdedccb3cb7": 1796978735.4579697,
-"4fbccede7dac": 1796978735.4579706,
-"04ab76d6af2f": 1796978735.457971,
-"bf14c2bba3e1": 1796978735.457972,
-"b686276e0a4f": 1796978735.4579723,
-"b427393c530e": 1796978735.4579725,
-"e0028eb3486a": 1796978735.457973,
-"4a4c46486731": 1796978735.4579737,
 "e8d45d0d9673": 1796979655.2209697,
 "aaf65db96113": 1796979655.2209709,
 "3e705c9039c5": 1796979655.2209713,
@@ -2822,7 +2813,16 @@
 "b435a2222b66": 1797237053.3453765,
 "bb60979c1a40": 1797237053.3453777,
 "9669949f623d": 1797237053.3453786,
-"3678e6b52ef3": 1797237053.3453789
+"3678e6b52ef3": 1797237053.3453789,
+"b8202a2a850c": 1797237948.754285,
+"2017dafcd764": 1797237948.7542858,
+"dc0dae71232b": 1797237948.7542863,
+"c2c903711873": 1797237948.7542868,
+"12a651be60c5": 1797237948.754287,
+"e918667b35e5": 1797237948.7542877,
+"4373aa94f89a": 1797237948.7542882,
+"c75d2a49c951": 1797237948.7542884,
+"15c5da44eaba": 1797237948.7542892
 },
 "pending": [
 {
@@ -2854,56 +2854,118 @@
 "added": 1797237053.345374,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "b8202a2a850c",
+"url": "https://www.ynetnews.com/article/byjg97tlxx",
+"title": "Gadi Eisenkot vows to dismantle Hamas within 18 months, pledges October 7 inquiry",
+"summary": "At his first regular cabinet meeting as prime minister, Gadi Eisenkot renewed his election pledge to dismantle Hamas within 18 months and said a state commission of inquiry would examine failures dating back to 2014; bereaved families were invited to attend the meeting",
+"ts": 1797237489,
+"date_verified": true,
+"img": "",
+"source": "ynet",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797237948.7542698,
+"rank": 0,
+"priority": "normal",
+"update_of": "e94f80056a17",
+"previous_post": {
+"id": "e94f80056a17",
+"fa_title": "تعهد آیزنکات برای نابودی یا خلع سلاح حماس طی ۱۸ ماه",
+"paras": [
+"گادی آیزنکات، نخست‌وزیر اسرائیل، متعهد شده است که ظرف ۱۸ ماه توانمندی‌های حماس را نابود یا این گروه را خلع سلاح کند.",
+"این اقدام که از وعده‌های اصلی کارزار انتخاباتی وی بوده، هم‌زمان با آغاز بکار او به عنوان جانشین بنیامین نتانیاهو، نشان‌دهنده موضع‌گیری سیاستی مهم کابینه جدید است."
+]
+}
+},
+{
+"id": "12a651be60c5",
+"url": "https://www.timesofisrael.com/trump-says-eisenkot-government-boosts-chances-of-saudis-joining-abraham-accords/",
+"title": "Trump says Eisenkot government boosts chances of Saudis joining Abraham Accords",
+"summary": "In meeting with Saudi defense chief, US president says Riyadh will be 'coming in at the right time,' declines to publicly condition nuclear deal on normalization with Israel",
+"ts": 1797236274.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797237948.7542775,
+"rank": 1,
+"priority": "normal",
+"update_of": "cc39a14980ea",
+"previous_post": {
+"id": "cc39a14980ea",
+"fa_title": "دیدار وزیر دفاع عربستان با ترامپ در سایه تنش‌های یمن و توافق ابراهیم",
+"paras": [
+"دونالد ترامپ در حاشیه اجلاس گروه ۲۰ در فلوریدا با خالد بن سلمان، وزیر دفاع عربستان دیدار کرد. در این نشست، ولیعهد عربستان به دلیل درگیری‌های جاری با انصارالله یمن و پیشروی‌های این گروه، از سفر به آمریکا انصراف داد. ترامپ در این دیدار بار دیگر بر لزوم پیوستن ریاض به توافق ابراهیم و عادی‌سازی روابط با اسرائیل تأکید کرد.",
+"موضوع عادی‌سازی روابط در حالی مطرح می‌شود که عربستان بر شرط تشکیل کشور مستقل فلسطینی تأکید دارد، اما مقامات ارشد اسرائیل با این راهکار مخالف هستند. ترامپ در پاسخ به پرسشی درباره احتمال توقف توافق هسته‌ای با عربستان در صورت عدم پیوستن به توافق ابراهیم، موضعی مبهم اتخاذ کرد و از تهدید مستقیم خودداری نمود.",
+"ترامپ با اشاره به حملات اخیر انصارالله یمن به برج کینگدام تاور، مدعی شد که سرنوشت این گروه به سیاست‌های ایران گره خورده است. ریاض با فشار بر واشنگتن، خواستار مشارکت مستقیم‌تر آمریکا در مقابله با انصارالله است، هرچند همزمان از ترامپ می‌خواهد که عملیات نظامی گسترده علیه ایران را آغاز نکند."
+]
+}
+},
+{
+"id": "dc0dae71232b",
+"url": "https://warontherocks.com/ais-biggest-impact-on-cyberwarfare-could-go-unnoticed/",
+"title": "AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed",
+"summary": "In recent months, the cyber risks posed by frontier artificial intelligence models have become impossible to ignore. Just two years ago, the world’s most powerful AI models were inferior to a high-school-level hacker on cybersecurity tasks. Today, top models are finding critical vulnerabilities that have eluded professional experts for years and autonomously hacking major companies and governments. AI has now reportedly aided cyber intrusions into systems used across the CIA, FBI, Department of Agriculture, National Geospatial-Intelligence Agency, and Office of the Director of National Intelligence. And AI-driven mathematical breakthroughs may now make it possible to break a cryptography method undergirding The post AI’s Biggest Impact on Cyberwarfare Could Go Unnoticed appeared first on War on the Rocks .",
+"ts": 1797237012,
+"date_verified": true,
+"img": "",
+"source": "War on the Rocks",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797237948.7542806,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "4373aa94f89a",
+"url": "https://www.asianmilitaryreview.com/2026/12/avic-eyes-emerging-market-for-affordable-stealth-fighters-foc/",
+"title": "AVIC eyes emerging market for affordable stealth fighters",
+"summary": "Aviation Industry Corporation of China (AVIC) unveiled concept models of its Light Dual Mode Fighter (LDMF) at Airshow China in Zhuhai in December 2026, showcasing both crewed and uncrewed variants. Displayed at the AVIC exhibition pavilion, the LDMF features a compact, single-engine airframe with trapezoidal swept wings, side-mounted diverterless supersonic inlet intakes, and twin outward-canted […] The post AVIC eyes emerging market for affordable stealth fighters appeared first on Asian Military Review .",
+"ts": 1797234595,
+"date_verified": true,
+"img": "",
+"source": "Asian Military Review",
+"country": "هنگ‌کنگ",
+"lang": "انگلیسی",
+"added": 1797237948.7542818,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "e918667b35e5",
+"url": "https://www.asianmilitaryreview.com/2026/12/videx-2026-kia-gauges-demand-for-its-kltv-in-vietnam-foc/",
+"title": "VIDEX 2026: Kia gauges demand for its KLTV in Vietnam",
+"summary": "The Special Vehicle Division of the South Korean automotive manufacturer Kia Motors showcased its Kia Light Tactical Vehicle (KLTV) at the third edition of the Vietnam International Defence Expo (VIDEX) in December 2026. A company official told Asian Military Review at the Hanoi event that Kia is gauging market demand in Vietnam for the KLTV. […] The post VIDEX 2026: Kia gauges demand for its KLTV in Vietnam appeared first on Asian Military Review .",
+"ts": 1797235320,
+"date_verified": true,
+"img": "",
+"source": "Asian Military Review",
+"country": "هنگ‌کنگ",
+"lang": "انگلیسی",
+"added": 1797237948.7542827,
+"rank": 4,
+"priority": "normal"
+},
+{
+"id": "c75d2a49c951",
+"url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+"title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+"summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+"ts": 1797230281,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797237948.7542841,
+"rank": 5,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "41d5925342e3",
-"url": "https://www.arabnews.com/middle-east/gcc-denounces-houthi-assaults-in-taiz-amid-escalating-humanitarian-crisis-3016363",
-"title": "GCC denounces Houthi assaults in Taiz amid escalating humanitarian crisis",
-"summary": "Jasem Mohamed Al-Budaiwi, secretary-general of the Gulf Cooperation Council, condemned the Houthi militias’ military escalation in Taiz, Yemen, highlighting attacks on civilians and blockade of the city as humanitarian crimes that violate international law. He urged the international community to pressure the Houthis to lift the siege and allow humanitarian aid, reaffirming the GCC’s commitment to Yemen’s security and sovereignty.",
-"ts": 1797235672.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797236152.7745354,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "محکومیت حملات انصارالله یمن در تعز از سوی شورای همکاری خلیج فارس",
-"paras": [
-"جاسم محمد البدیوی، دبیرکل شورای همکاری خلیج فارس، تشدید تصاعد نظامی نیروهای انصارالله یمن در تعز و حملات به غیرنظامیان و محاصره این شهر را محکوم کرد و آن را جنایت انسانی و نقض حقوق بین‌الملل دانست.",
-"وی از جامعه بین‌المللی خواست تا برای رفع محاصره و ورود کمک‌های بشردوستانه فشار بیاورند و بر پایبندی شورای همکاری خلیج فارس به امنیت و حاکمیت یمن تأکید کرد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "b2b210a4f8f6",
-"url": "https://www.euronews.com/2026/12/14/putin-peace-and-a-prickly-photo-op-at-trumps-miami-golf-course",
-"title": "Putin, peace and a prickly photo-op at Trump's Miami golf course",
-"summary": "Good morning. Angela Skujins on newsletter duties for the final working week of 2026. On today’s docket: Trump's golf-course diplomacy collides with an awkward G20 photo-op, Brussels' pines to reset relations with Jerusalem and the bloc's latest efforts to loosen Beijing's economic grip. Let’s go.",
-"ts": 1797233488,
-"date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/03/32/22/1200x675_cmsv2_ae70b72d-b1e6-5fad-aee5-0afc4fb8c8da-10033222.jpg",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797234336.259129,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "حواشی نشست گروه ۲۰ در میامی و تلاش اروپا برای بازتعریف روابط با اسرائیل",
-"paras": [
-"نشست سران گروه ۲۰ در اقامتگاه گلف دونالد ترامپ در میامی در حالی آغاز شد که موضوع تهاجم روسیه به اوکراین در دستور کار رسمی قرار ندارد. ولادیمیر پوتین در این نشست شرکت نکرده و سرگئی لاوروف، وزیر خارجه روسیه، هیئت این کشور را رهبری می‌کند؛ موضوعی که باعث نارضایتی برخی مقامات اروپایی از احتمال ثبت تصاویر مشترک با دیپلمات ارشد روسیه شده است.",
-"در حاشیه این نشست، موضوع روابط اروپا و چین و همچنین تغییرات سیاسی در اسرائیل مورد توجه قرار گرفت. اورسولا فون در لاین، رئیس کمیسیون اروپا، از تمایل اتحادیه اروپا برای «باز کردن فصل جدیدی» در روابط با دولت جدید گادی آیزنکوت در اسرائیل خبر داد.",
-"دیپلمات‌های اروپایی اعلام کرده‌اند که با وجود تغییر دولت در اسرائیل، اتحادیه اروپا همچنان بر خلع سلاح حماس و بهبود دسترسی‌های بشردوستانه به غزه تأکید دارد. همچنین انتظار می‌رود یائیر لاپید، وزیر خارجه جدید اسرائیل، برای گفتگو درباره مسائل امنیتی منطقه، از جمله وضعیت جنوب لبنان، به نشست آینده وزرای خارجه اتحادیه اروپا دعوت شود."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "133bc7d4c951",
 "url": "https://www.arabnews.com/energy/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks-3016393",
@@ -2929,8 +2991,6 @@
 }
 ],
 "posted_titles": [
-"Defense officials suspect drone shot down last week over Syria was fired by Iran",
-"16 right-wing protesters arrested in renewed attempt to block Tel Aviv highway",
 "Foreign Press Association calls on Eisenkot to allow foreign journalists into Gaza",
 "Syrian forces arrest suspects in deadly Daesh attack in Hasakah, seize weapons cache in Raqqa",
 "Hearings in Netanyahu’s corruption trial canceled again for upcoming week",
@@ -2988,11 +3048,13 @@
 "Syrian, Iraqi security forces carry out counterterrorism operations against ISIS cells",
 "Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand",
 "Eisenkot vows Hamas to be ‘destroyed or disarmed’ within year-and-half",
-"Israel marks a decade of F-35I operations as it seeks to preserve its military edge"
+"Israel marks a decade of F-35I operations as it seeks to preserve its military edge",
+"Putin, peace and a prickly photo-op at Trump's Miami golf course",
+"GCC denounces Houthi assaults in Taiz amid escalating humanitarian crisis"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 3,
+"gemini-3.1-flash-lite": 4,
 "gemini-3.6-flash": 1
 },
 "exhausted": {},
@@ -3016,27 +3078,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "215011247b2d",
-"source": "Times of Israel",
-"fa_title": "گمانه‌زنی مقامات دفاعی درباره انهدام پهپاد ایرانی بر فراز سوریه",
-"paras": [
-"مقامات دفاعی مشکوک هستند پهپادی که هفته گذشته بر فراز سوریه سرنگون شد، از سوی ایران شلیک شده باشد. این هدف هوایی مشکوک چند ساعت پیش از مراسم ادای سوگند آیزنکوت به عنوان نخست‌وزیر رهگیری شد.",
-"ایران گزارش‌های منتشرشده مبنی بر مسئولیت خود در پرتاب این پهپاد را تکذیب کرده است."
-],
-"fingerprint": "a1c5566ebf0f541db078fefa8843608ed938c739e9f5b2769f9c09aeb3fdee10"
-},
-{
-"id": "4f7bce5949bc",
-"source": "ynet",
-"fa_title": "بازداشت ۱۶ معترض راست‌گرا در تل‌آویو پس از تلاش برای مسدود کردن بزرگراه اصلی",
-"paras": [
-"پلیس اسرائیل شامگاه یکشنبه ۱۶ معترض راست‌گرا را در جریان تظاهرات غیرقانونی در تقاطع خیابان کاپلان تل‌آویو بازداشت کرد. این افراد متهم هستند که با تکرار تلاش برای مسدود کردن بزرگراه آیالون، نظم عمومی را برهم زده و ایمنی تردد را به خطر انداخته‌اند.",
-"این تظاهرات در ادامه تجمع بزرگ روز شنبه رخ داد؛ جایی که هزاران نفر از معترضان راست‌گرا به دعوت بنیامین نتانیاهو، رهبر اپوزیسیون، علیه کابینه جدید به ریاست گادی آیزنکوت دست به تظاهرات زدند و بزرگراه آیالون را برای ساعت‌ها مسدود کردند.",
-"پلیس اعلام کرده است که اگرچه حق تجمع قانونی را محترم می‌شمارد، اما با برهم‌زدن نظم عمومی و مسدود کردن راه‌ها به شدت برخورد خواهد کرد. در جریان درگیری‌های شدید شنبه‌شب نیز حداقل پنج نیروی پلیس مجروح شده بودند."
-],
-"fingerprint": "7fa80936b4d04c5bdbcf0bebb984000176f7890d0860e4345cb3ecdf69815dee"
-},
 {
 "id": "055e7b935861",
 "source": "Middle East Eye",
@@ -3644,6 +3685,27 @@
 "چالش اصلی نیروی هوایی اسرائیل در دهه پیش رو، حفظ برتری تکنولوژیک، توسعه قابلیت‌های جدید بر اساس تجربیات عملیاتی و جلوگیری از دستیابی کشورهای متخاصم به جنگنده‌های مشابه نسل پنجم عنوان شده است."
 ],
 "fingerprint": "34ce21ba0315af67eb38f004acd3426b2fc890ecdaed7b5b145fd808824f0fa6"
+},
+{
+"id": "b2b210a4f8f6",
+"source": "Euronews",
+"fa_title": "حواشی نشست گروه ۲۰ در میامی و تلاش اروپا برای بازتعریف روابط با اسرائیل",
+"paras": [
+"نشست سران گروه ۲۰ در اقامتگاه گلف دونالد ترامپ در میامی در حالی آغاز شد که موضوع تهاجم روسیه به اوکراین در دستور کار رسمی قرار ندارد. ولادیمیر پوتین در این نشست شرکت نکرده و سرگئی لاوروف، وزیر خارجه روسیه، هیئت این کشور را رهبری می‌کند؛ موضوعی که باعث نارضایتی برخی مقامات اروپایی از احتمال ثبت تصاویر مشترک با دیپلمات ارشد روسیه شده است.",
+"در حاشیه این نشست، موضوع روابط اروپا و چین و همچنین تغییرات سیاسی در اسرائیل مورد توجه قرار گرفت. اورسولا فون در لاین، رئیس کمیسیون اروپا، از تمایل اتحادیه اروپا برای «باز کردن فصل جدیدی» در روابط با دولت جدید گادی آیزنکوت در اسرائیل خبر داد.",
+"دیپلمات‌های اروپایی اعلام کرده‌اند که با وجود تغییر دولت در اسرائیل، اتحادیه اروپا همچنان بر خلع سلاح حماس و بهبود دسترسی‌های بشردوستانه به غزه تأکید دارد. همچنین انتظار می‌رود یائیر لاپید، وزیر خارجه جدید اسرائیل، برای گفتگو درباره مسائل امنیتی منطقه، از جمله وضعیت جنوب لبنان، به نشست آینده وزرای خارجه اتحادیه اروپا دعوت شود."
+],
+"fingerprint": "3c2d650a2eaf5426fbac4810c2fa4b743e51133cd24da59b642b2b3f369624b7"
+},
+{
+"id": "41d5925342e3",
+"source": "Arab News",
+"fa_title": "محکومیت حملات انصارالله یمن در تعز از سوی شورای همکاری خلیج فارس",
+"paras": [
+"جاسم محمد البدیوی، دبیرکل شورای همکاری خلیج فارس، تشدید تصاعد نظامی نیروهای انصارالله یمن در تعز و حملات به غیرنظامیان و محاصره این شهر را محکوم کرد و آن را جنایت انسانی و نقض حقوق بین‌الملل دانست.",
+"وی از جامعه بین‌المللی خواست تا برای رفع محاصره و ورود کمک‌های بشردوستانه فشار بیاورند و بر پایبندی شورای همکاری خلیج فارس به امنیت و حاکمیت یمن تأکید کرد."
+],
+"fingerprint": "57e2c831264edfa89a151a4f5bed8aa7a9b0e8b1c959e2936c039522b01b043a"
 }
 ],
 "uncertain": [
@@ -4161,9 +4223,9 @@
 }
 ],
 "sent_times": [
-1797236160.5727925,
-1797236163.1148021,
-1797237054.0108879
+1797237054.0108879,
+1797237949.3962395,
+1797237951.9706302
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
