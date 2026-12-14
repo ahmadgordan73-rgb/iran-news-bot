@@ -1,14 +1,5 @@
 {
 "seen": {
-"a63cc5dc174a": 1796953539.580146,
-"e1ebc61b55bc": 1796953539.5801477,
-"519960703422": 1796953539.5801485,
-"ba7f021b646f": 1796953539.5801492,
-"64f1bfebb7a1": 1796953539.5801501,
-"ab3173bdede2": 1796953539.5801506,
-"85c67923d89e": 1796954455.265637,
-"95f0ba5090c8": 1796954455.2656403,
-"07b331cc8180": 1796954455.2656417,
 "ba18d5c931af": 1796954460.0800397,
 "a31d1ae29dda": 1796954460.080042,
 "4d7ff1ade029": 1796955339.0487585,
@@ -2826,13 +2817,19 @@
 "c1eb543a7246": 1797211842.4289737,
 "0429217851bc": 1797211842.428974,
 "e547ad2f2545": 1797212732.6401906,
-"52e6a7ca7238": 1797212735.672065
+"52e6a7ca7238": 1797212735.672065,
+"683b8993ca06": 1797213648.1780524,
+"6bdb2949f33e": 1797213648.1780589,
+"e5ef9220b352": 1797213648.178255,
+"f53b4315e9ea": 1797213651.7540162,
+"c1100007e024": 1797213651.7540178,
+"d89b6f8b8205": 1797213651.7540183,
+"22752a61be3d": 1797213651.7540188,
+"092d291d7720": 1797213651.7540193
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Palestinian detainee dies from scabies in Israeli prison, report says",
-"Jerusalem city council members said to ask to remove road barriers at Netanyahu’s home",
 "Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
 "Eisenkot taps former hostage czar Nitzan Alon as national security chief",
 "IRGC says five oil tankers exploded after hitting Hormuz naval mines today",
@@ -2890,14 +2887,16 @@
 "Iran war live: Araghchi says Tehran will never surrender to US pressure",
 "Trump urges respect for Putin as UK vows to confront Russia over Ukraine at G20",
 "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister",
-"Jewish candidate for UN secretary-general challenges claims of genocide in Gaza"
+"Jewish candidate for UN secretary-general challenges claims of genocide in Gaza",
+"Trump: ‘I believe’ Saudi Arabia will join Abraham Accords, hopefully soon",
+"Netanyahu vows to fight government ‘without violence,’ toning down rhetoric as protests go on"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 70,
+"gemini-3.1-flash-lite": 72,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -2926,25 +2925,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "5e95c5a5252f",
-"source": "Arab News",
-"fa_title": "مرگ یک اسیر فلسطینی در زندان‌های اسرائیل بر اثر بیماری",
-"paras": [
-"کمیته امور اسرا و آزادگان فلسطینی گزارش داد که باسل عمر، اسیر ۳۲ ساله فلسطینی، به دلیل عوارض ناشی از بیماری گال در زندان نقب جان باخته است. بر اساس این گزارش، وی با وجود درخواست‌های مکرر برای دریافت مراقبت‌های پزشکی، از درمان محروم مانده بود.",
-"این نهاد فلسطینی، مقامات زندان‌های اسرائیل را به اهمال پزشکی متهم کرده و اعلام کرد که صهیونیست‌ها علاوه بر عدم رسیدگی به وضعیت این اسیر، در اطلاع‌رسانی خبر مرگ او به خانواده و گروه‌های حقوق بشری تعلل کرده‌اند."
-],
-"fingerprint": "4ce9600fc32aa191e6f26797b2562e75e923e0eadd5e764b1991e01d4cceb452"
-},
-{
-"id": "33dee22dfa78",
-"source": "Times of Israel",
-"fa_title": "درخواست برای جمع‌آوری موانع امنیتی از اطراف اقامتگاه نتانیاهو",
-"paras": [
-"اعضای شورای شهر قدس از بخش امنیتی شاباک خواسته‌اند تا موانع و دروازه‌های مسدودکننده خیابان «عزه» در نزدیکی محل سکونت بنیامین نتانیاهو را جمع‌آوری کنند. به گفته این اعضا، با توجه به پایان دوره نخست‌وزیری نتانیاهو، دیگر نیازی به این تدابیر امنیتی سخت‌گیرانه در این منطقه وجود ندارد."
-],
-"fingerprint": "278764b2e9816d5e086815bfbdb44b048e4c20e862d17edf4628d977b564bc91"
-},
 {
 "id": "4d486be0c393",
 "source": "Al Jazeera",
@@ -3551,6 +3531,26 @@
 "در حالی که گرینسپن در آخرین رأی‌گیری شورای امنیت بیشترین آرا را کسب کرده، با مخالفت برخی اعضای دائم مواجه است. در همین حال، نام لانا نصیبه، سفیر پیشین امارات در سازمان ملل، نیز به عنوان رقیب جدی مطرح شده است. گزارش‌ها حاکی از آن است که ترامپ قصد دارد در نشست گروه ۲۰ در فلوریدا، درباره این انتخاب با نخست‌وزیر بریتانیا گفتگو کند."
 ],
 "fingerprint": "456d7f7dd7726a665ece989390350f76a2402127630f5e38a0946b15771e5507"
+},
+{
+"id": "d89b6f8b8205",
+"source": "Times of Israel",
+"fa_title": "ترامپ: امیدوارم عربستان سعودی به توافق ابراهیم بپیوندد",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، در حاشیه اجلاس گروه ۲۰ اعلام کرد که معتقد است عربستان سعودی در آینده نزدیک به توافق ابراهیم برای عادی‌سازی روابط با اسرائیل خواهد پیوست.",
+"ترامپ همچنین در پاسخ به پرسشی درباره احتمال حمله اسرائیل به ایران، تصمیم‌گیری در این زمینه را بر عهده مقامات اسرائیل دانست و مدعی شد که رویکرد گادی آیزنکوت در این باره مشابه بنیامین نتانیاهو است."
+],
+"fingerprint": "96412636f0699104ceaefc43bc1cbb1e5b08b56dee364f27b831be80388c1651"
+},
+{
+"id": "22752a61be3d",
+"source": "Times of Israel",
+"fa_title": "عقب‌نشینی لفظی نتانیاهو؛ وعده مبارزه با دولت بدون خشونت",
+"paras": [
+"بنیامین نتانیاهو، رهبر اپوزیسیون اسرائیل، در چرخشی آشکار نسبت به مواضع پیشین خود، وعده داد که مبارزه علیه دولت فعلی را «بدون خشونت» پیش ببرد. این اظهارات در حالی مطرح می‌شود که تظاهرات گروه‌های راست‌گرا در تل‌آویو همچنان ادامه دارد.",
+"در پی تداوم این اعتراضات، ۱۶ نفر دیگر از معترضان راست‌گرا به دلیل مسدود کردن جاده‌ها بازداشت شدند. این بازداشت‌ها یک روز پس از آن صورت گرفت که ده‌ها نفر دیگر در جریان تظاهرات مشابه دستگیر شده بودند."
+],
+"fingerprint": "aaa3a20e6025fedd4203fd1283efd0ac4bee745abb965d85576e90e5965cf056"
 }
 ],
 "uncertain": [
@@ -4068,8 +4068,8 @@
 }
 ],
 "sent_times": [
-1797211845.291752,
-1797211847.7181854
+1797213654.9634192,
+1797213657.422326
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
