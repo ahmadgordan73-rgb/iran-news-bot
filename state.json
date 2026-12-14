@@ -1,16 +1,5 @@
 {
 "seen": {
-"8d7540b41081": 1796949933.51918,
-"3dca7f3cb0de": 1796949933.5192564,
-"1299cfc1e4f4": 1796949933.5192885,
-"8191a7916953": 1796949933.5192895,
-"5e39a2162c42": 1796949933.5192904,
-"823956b5b872": 1796949933.5192914,
-"8de40e3d4565": 1796949933.519292,
-"d35e1972c1d2": 1796949933.5192926,
-"464675038b26": 1796949939.5304167,
-"5cdff9be2e8a": 1796949939.5304184,
-"2ca931a6a6d8": 1796949939.5304189,
 "f6fa24c1c001": 1796950852.6684422,
 "18644ba61d91": 1796950852.668478,
 "3b7ece2ccc95": 1796950857.4729671,
@@ -2827,9 +2816,41 @@
 "252707e76a05": 1797208248.6748705,
 "14a8d104c2a6": 1797208248.674871,
 "454c9374804d": 1797208248.6748722,
-"cd9ffc6ed950": 1797208248.6748726
+"cd9ffc6ed950": 1797208248.6748726,
+"c8e84246f6dc": 1797209134.321186,
+"0a1766fa6d93": 1797209134.321284,
+"82ea577cab82": 1797209134.3213038,
+"f3da548ec37f": 1797209134.3213375,
+"981321b52a31": 1797209134.3213665,
+"4b5fc1425208": 1797209140.0852802,
+"1172fb83f1de": 1797209140.0852814,
+"731e11314be9": 1797209140.0852818
 },
-"pending": [
+"pending": [],
+"ready": [
+{
+"id": "1172fb83f1de",
+"url": "https://www.arabnews.com/world/trump-urges-respect-for-putin-as-uk-vows-to-confront-russia-over-ukraine-at-g20-3016376",
+"title": "Trump urges respect for Putin as UK vows to confront Russia over Ukraine at G20",
+"summary": "At the G20 summit, President Trump emphasized the need for world leaders to be respectful towards Russian President Putin, who will join remotely, while British Prime Minister Andy Burnham vowed to confront Russia over its invasion of Ukraine and call for an immediate ceasefire. Burnham also expressed strong British support for Ukraine, asserting that he would not welcome Putin at next year's G20 in Manchester.",
+"ts": 1797208310.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797209140.0852761,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "درخواست ترامپ برای احترام به پوتین در اجلاس گروه ۲۰",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا در آستانه برگزاری اجلاس گروه ۲۰ در نزدیکی میامی، از رهبران جهان خواست تا در جریان حضور مجازی ولادیمیر پوتین در این نشست، رفتاری محترمانه داشته باشند.",
+"در مقابل، اندی برنهام، نخست‌وزیر بریتانیا اعلام کرد که قصد دارد در این اجلاس نسبت به تهاجم روسیه به اوکراین موضع‌گیری کرده و خواستار آتش‌بس فوری شود. وی همچنین تاکید کرد که از حضور پوتین در اجلاس سال آینده در منچستر استقبال نخواهد کرد."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "cb1cb982cc56",
 "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20",
@@ -2843,7 +2864,15 @@
 "lang": "انگلیسی",
 "added": 1797208248.6748595,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "تاکید ترامپ بر لزوم احترام به پوتین در اجلاس گروه ۲۰",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا که میزبانی اجلاس گروه ۲۰ در نزدیکی میامی را بر عهده دارد، از رهبران جهان خواست هنگام سخنرانی مجازی ولادیمیر پوتین، رفتاری محترمانه نشان دهند.",
+"این در حالی است که اندی برنهام، نخست‌وزیر بریتانیا پیش‌تر اعلام کرده بود قصد دارد در این نشست، رئیس‌جمهور روسیه را به دلیل جنگ در اوکراین مورد انتقاد قرار دهد."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "454c9374804d",
@@ -2852,16 +2881,24 @@
 "summary": "Top diplomat says 'there is no military solution' to disputes as fighting rages in Yemen and Israel kills nine in Gaza.",
 "ts": 1797206400,
 "date_verified": true,
-"img": "",
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261212__E2BK6G9__v1__HighRes__IranUsIsraelWarDailyLife-1797205605.jpg?resize=1920%2C1440",
 "source": "Al Jazeera",
 "country": "قطر",
 "lang": "انگلیسی",
 "added": 1797208248.674865,
 "rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "عراقچی: تهران هرگز تسلیم فشار اقتصادی آمریکا نخواهد شد",
+"paras": [
+"سید عباس عراقچی، وزیر امور خارجه ایران تاکید کرد که تهران هرگز در برابر کارزار فشار اقتصادی ایالات متحده تسلیم نخواهد شد. وی همچنین خواستار برقراری گفتگوهایی مبتنی بر عدالت و انصاف با طرف‌های بین‌المللی شد.",
+"در تحولی دیگر در منطقه، درگیری‌ها در یمن همچنان ادامه دارد. نیروهای دولت مستقر در یمن، انصارالله را به حملات موشکی بالستیک به مأرب و گلوله‌باران شهر محاصره‌شده تعز متهم کرده‌اند.",
+"این تنش‌ها در حالی گزارش می‌شود که وضعیت میدانی در یمن همچنان ناپایدار است و اتهامات متقابل میان طرف‌های درگیر در جبهه‌های مختلف، از جمله در مناطق استراتژیک مأرب و تعز، شدت یافته است."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
-"ready": [],
 "posted_titles": [
 "EU foreign policy chief, snubbed by Netanyahu government, to visit Israel this week",
 "Syrian security force member killed in operation against IS",
@@ -2929,7 +2966,7 @@
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 62,
+"gemini-3.1-flash-lite": 64,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
