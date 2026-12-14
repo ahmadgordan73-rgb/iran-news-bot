@@ -1,18 +1,5 @@
 {
 "seen": {
-"35a2feef7d9b": 1796958059.0268874,
-"c7e5ed87edef": 1796958059.0268934,
-"a38d935d5df1": 1796958059.0268955,
-"01cd62a411a6": 1796958059.0268972,
-"0349136f1ff6": 1796958059.026899,
-"3f758ebbc323": 1796958059.0269012,
-"8568ea82ff35": 1796958059.0271285,
-"4a7e2580d734": 1796958059.02713,
-"d38e3dbd708e": 1796958060.0895572,
-"4813fde48521": 1796958060.0895586,
-"111c17174eba": 1796958060.089559,
-"c09293a5eea0": 1796958060.0895593,
-"f2b10bbad9aa": 1796958060.0895598,
 "c3d585b8e8ec": 1796958943.1253648,
 "c6129a2b6705": 1796958943.125366,
 "9fffc3894371": 1796958943.1253667,
@@ -2835,12 +2822,21 @@
 "d2fba59cc440": 1797217250.0418243,
 "551f68c83839": 1797217250.0418317,
 "1fc25bacb078": 1797217251.9789479,
-"3b6cb5ddda47": 1797217251.9789488
+"3b6cb5ddda47": 1797217251.9789488,
+"f48699bbd3e9": 1797218133.0333235,
+"2c8f0164a7da": 1797218134.9282737,
+"3d3ef5eea36e": 1797218134.9282746,
+"4c0b9de18277": 1797218134.928275,
+"026f6a4f1e0a": 1797218134.9282753,
+"572750150731": 1797218134.9282758,
+"25765a0eba88": 1797218134.9282768,
+"4489f2482e30": 1797218134.928277,
+"0d5c54438ac3": 1797218134.9282775,
+"e8baa6c0eab1": 1797218134.9282777
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran’s FM makes historic Libya visit in push for African ties",
 "Jerusalem advances East Jerusalem light rail line despite Palestinian objections",
 "Six Palestinians killed in Gaza since Sunday morning, including a young girl",
 "Jordan tells Israel positive change requires addressing previous government’s policies",
@@ -2899,14 +2895,15 @@
 "Trump hits back at Chicago’s bid to strip Andrew Jackson’s name from historic park",
 "Israel's security forces step up crackdown on Jewish nationalist crime in West Bank",
 "286,000 displaced families return home as Syria closes 549 camps",
-"Trump says he may veto defense spending bill if it restricts military action in Iran"
+"Trump says he may veto defense spending bill if it restricts military action in Iran",
+"Tanker struck in Hormuz as Kuwait responds to hostile drone attacks"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 80,
+"gemini-3.1-flash-lite": 82,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -2935,17 +2932,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "b07290c3abfc",
-"source": "Al Jazeera",
-"fa_title": "سفر وزیر امور خارجه ایران به لیبی در راستای گسترش روابط با آفریقا",
-"paras": [
-"عباس عراقچی، وزیر امور خارجه ایران، در سفری دیپلماتیک وارد لیبی شد. این سفر در حالی انجام می‌شود که تهران در تلاش است با وجود تحریم‌های اقتصادی و محاصره دریایی آمریکا، بازارهای جدیدی برای همکاری‌های اقتصادی و سیاسی در قاره آفریقا ایجاد کند.",
-"عراقچی پس از لیبی، به نیجر نیز سفر خواهد کرد. محور اصلی این رایزنی‌ها، تقویت مناسبات دوجانبه و بررسی فرصت‌های همکاری با کشورهایی است که به دنبال کاهش نفوذ غرب در منطقه خود هستند.",
-"در این سفر، وزیر امور خارجه ایران با نمایندگان سه کشور عضو سابق جامعه اقتصادی کشورهای غرب آفریقا (اکوواس) نیز دیدار خواهد کرد تا راهکارهای مقابله با فشارهای بین‌المللی و توسعه همکاری‌های منطقه‌ای را بررسی کنند."
-],
-"fingerprint": "33cfd9e00d4e98b01ee1c90fbb7d7176c9f13081a04bf3f84878cee016f06287"
-},
 {
 "id": "9992db10a22d",
 "source": "Times of Israel",
@@ -3561,6 +3547,16 @@
 "ترامپ در حاشیه دیدار با وزیر دفاع عربستان سعودی در باشگاه گلف خود در دورال فلوریدا، دلیل احتمالی این وتو را حفظ دست باز برای عملیات تهاجمی عنوان کرد و گفت که ممکن است برای پایان دادن به وضعیت، به گزینه نظامی روی بیاورد. این اظهارات در آستانه نشست گروه ۲۰ بیان شده که انتظار می‌رود موضوع ایران یکی از محورهای گفتگوهای آن باشد."
 ],
 "fingerprint": "fc461c75c47b1edcd12602375d9fa82a2c350cb9703ce1a04c1e222370b04839"
+},
+{
+"id": "3d3ef5eea36e",
+"source": "Arab News",
+"fa_title": "وقوع انفجار در نفتکش عبوری از تنگه هرمز و مقابله پدافند کویت با پهپادهای مهاجم",
+"paras": [
+"یک نفتکش در حال عبور از تنگه هرمز هدف اصابت یک پرتابه ناشناس قرار گرفت. این حادثه منجر به وقوع آتش‌سوزی در عرشه کشتی شده است، اما تاکنون گزارشی از تلفات جانی منتشر نشده است.",
+"همزمان با این رویداد، سامانه‌های پدافند هوایی کویت نیز با آنچه حملات پهپادی خصمانه خوانده شده، مقابله کردند. این تحولات در حالی رخ می‌دهد که نگرانی‌ها نسبت به امنیت مسیرهای حیاتی انرژی در منطقه افزایش یافته است."
+],
+"fingerprint": "1c605ce7193ec27e4ec8679fdb7e00f14c43d6d345ef898563ecf0f565d3792a"
 }
 ],
 "uncertain": [
@@ -4078,7 +4074,8 @@
 }
 ],
 "sent_times": [
-1797217254.4633346
+1797217254.4633346,
+1797218137.3019705
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
