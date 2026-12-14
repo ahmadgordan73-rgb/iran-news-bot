@@ -1,15 +1,5 @@
 {
 "seen": {
-"49940477563a": 1797028252.7678442,
-"6c2ee9ed85a3": 1797028252.7679765,
-"821537ebe603": 1797028254.1695879,
-"ca23c5eaf400": 1797028254.169589,
-"5fabad6a610c": 1797028254.1695893,
-"40fc4151e6ed": 1797028254.1695898,
-"0109c7300437": 1797028254.16959,
-"5beeae0827af": 1797028254.1695905,
-"e8b5b48c6257": 1797028254.1695917,
-"85cd401033ac": 1797028254.169592,
 "b3d269801733": 1797029133.2444065,
 "3db3fd0f1c01": 1797029133.2444077,
 "ff69e4a4fa35": 1797029133.2444088,
@@ -2850,7 +2840,23 @@
 "9acd1c3f914a": 1797286539.6179066,
 "0ceaf7125441": 1797286539.6179075,
 "702d2868e612": 1797286539.617908,
-"f416e8f72596": 1797286539.6179082
+"f416e8f72596": 1797286539.6179082,
+"1e27e70e6504": 1797287439.1337836,
+"f79e035424ba": 1797287439.1337845,
+"810160c833c9": 1797287439.1337855,
+"d703a882c72a": 1797287439.1338289,
+"750189664e3d": 1797287439.1338444,
+"1f66195d3cf8": 1797287439.1340127,
+"b68517c60942": 1797287439.1340184,
+"8d2582812a38": 1797287451.2130806,
+"bce8a4cabbc0": 1797287451.2130814,
+"2dae91d87261": 1797287451.2130818,
+"b1790da9ea71": 1797287451.213082,
+"5b6715df42e2": 1797287451.2130823,
+"4b77837f6626": 1797287451.2130826,
+"a6acdc64a33c": 1797287451.213083,
+"d6402785a28c": 1797287451.213084,
+"b3b7c70635bd": 1797287451.213084
 },
 "pending": [
 {
@@ -2990,80 +2996,54 @@
 "added": 1797286539.6179025,
 "rank": 3,
 "priority": "normal"
+},
+{
+"id": "5b6715df42e2",
+"url": "https://www.abc.net.au/news/2026-12-15/federal-politics-live-blog-albanese-trump/107500250",
+"title": "Live: PM meets Donald Trump at G20 meeting in Florida",
+"summary": "Prime Minister Anthony Albanese has posted a video of him speaking to US President Donald Trump at the G20 summit in Miami on his X account.",
+"ts": 1797286580,
+"date_verified": true,
+"img": "https://live-production.wcms.abc-cdn.net.au/3410ff1cba4825c372e830cbebb41af7?impolicy=wcms_crop_resize&cropH=608&cropW=1080&xPos=0&yPos=209&width=862&height=485",
+"source": "ABC News",
+"country": "استرالیا",
+"lang": "انگلیسی",
+"added": 1797287451.2130735,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "8d2582812a38",
+"url": "https://www.defensedaily.com/final-fy-27-ndaa-backs-armys-ah-64-cut-includes-uh-60m-ch-47f-block-ii-plus-ups/army/",
+"title": "Final FY ‘27 NDAA Backs Army’s AH-64 Cut, Includes UH-60M, CH-47F Block II Plus-Ups",
+"summary": "Lawmakers have backed the Army’s proposed plan to reduce procurement of AH-64 Apache helicopters in the final version of the fiscal year 2027 National Defense Authorization Act, while authorizing a […]",
+"ts": 1797287332,
+"date_verified": true,
+"img": "",
+"source": "Defense Daily",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797287451.2130775,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "2dae91d87261",
+"url": "https://www.defensedaily.com/marine-corps-selects-anduril-heaviside-and-teledyne-for-organic-precision-fires-medium/navy-usmc/",
+"title": "Marine Corps Selects Anduril, Heaviside And Teledyne For Organic Precision Fires-Medium",
+"summary": "The Marine Corps recently awarded contracts to Anduril Industries, Heaviside Industries and Teledyne Technologies [TDY] to provide loitering munitions for design reviews and testing under the Organic Precision Fires-Medium (OPF-M). […]",
+"ts": 1797286956,
+"date_verified": true,
+"img": "",
+"source": "Defense Daily",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797287451.2130792,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "4f882b5b4042",
-"url": "https://www.arabnews.com/middle-east/the-houthi-siege-of-taiz-in-yemen-could-be-a-war-crime-in-the-making-3016414",
-"title": "The Houthi siege of Taiz in Yemen could be a war crime in the making",
-"summary": "For the residents of Taiz, there has been little respite from the long-running civil war in Yemen. The city, tucked among rugged highlands and surrounded by mountains, has become a strategic prize in a conflict that has repeatedly left its residents trapped between opposing forces. A blockade has now expanded into what Yemeni authorities described as a “siege.” The city has been under a de facto encirclement by the Iran-backed Houthis since October that has now surpassed the 70-day mark. The pro",
-"ts": 1797284340.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797284743.6546004,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "محاصره ۷۰ روزه شهر تعز توسط انصارالله یمن",
-"paras": [
-"مقامات یمنی از تداوم محاصره شهر تعز توسط نیروهای انصارالله یمن خبر دادند. این شهر که در مناطق کوهستانی واقع شده، بیش از ۷۰ روز است که در محاصره کامل قرار دارد و وضعیت ساکنان آن به دلیل درگیری‌های طولانی‌مدت وخیم گزارش شده است.",
-"این محاصره که از ماه اکتبر آغاز شده، اکنون به عنوان یکی از نقاط بحرانی در جنگ داخلی یمن شناخته می‌شود و نگرانی‌ها درباره وقوع جنایات جنگی علیه غیرنظامیان را افزایش داده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "cb118b888327",
-"url": "https://www.defenseone.com/threats/2026/12/cisa-test-cybersecurity-tools/417777/",
-"title": "CISA installed partially-untested cybersecurity tools at 96 agencies, watchdog finds",
-"summary": "DHS's inspector general said this risks \"leaving critical systems vulnerable\" and \"requiring costly corrective actions.\"",
-"ts": 1797282000,
-"date_verified": true,
-"img": "https://cdn.defenseone.com/media/img/cd/2026/12/14/121426CISANG-2/large.jpg",
-"source": "Defense One",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797284743.654603,
-"rank": 5,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "انتقاد از نصب ابزارهای امنیتی آزمایش‌نشده توسط سازمان امنیت سایبری آمریکا",
-"paras": [
-"بازرس کل وزارت امنیت داخلی آمریکا در گزارشی اعلام کرد که سازمان امنیت سایبری و زیرساخت (CISA) ابزارهای امنیتی را بدون آزمایش کامل در ۹۶ آژانس فدرال نصب کرده است. این اقدام می‌تواند سیستم‌های حیاتی دولت را در برابر تهدیدات سایبری آسیب‌پذیر کند.",
-"طبق این گزارش، CISA به دلیل تغییر اولویت‌ها و محدودیت دسترسی به پایگاه‌های داده، از فرآیند ارزیابی عملیاتی برای سه حوزه از چهار حوزه توانمندی خود صرف‌نظر کرده است. این سازمان اکنون موظف به تعیین یک ناظر مستقل برای تست‌های عملیاتی شده است.",
-"سازمان امنیت سایبری آمریکا ضمن پذیرش توصیه‌های بازرس کل، متعهد شد که تا ژانویه ۲۰۲۷ برنامه‌ای برای تست و ارزیابی کامل قابلیت‌های مستقر شده اجرا کند. این سازمان پیش‌تر یک ناظر مستقل را برای نظارت بر این فرآیند انتخاب کرده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "2a6db78d6355",
-"url": "https://www.aljazeera.com/news/2026/12/14/lebanon-judge-acts-on-beirut-port-blast-who-could-be-held-responsible?traffic_source=rss",
-"title": "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
-"summary": "Embattled judge has issued multiple summonses in the highly sensitive case, six years after the devastating blast.",
-"ts": 1797283834,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2021/09/AP20218324621823.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797284743.6546037,
-"rank": 6,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "احضار ۳۰ مقام لبنانی در پرونده انفجار بندر بیروت",
-"paras": [
-"طارق بیطار، قاضی پرونده انفجار بندر بیروت، ۳۰ تن از مقامات سیاسی، نظامی و امنیتی از جمله حسان دیاب، نخست‌وزیر وقت را احضار کرد. این انفجار که در سال ۲۰۲۰ رخ داد، دست‌کم ۲۲۰ کشته و ۶۵۰۰ مجروح بر جای گذاشت.",
-"جزئیات دقیق این احضاریه‌ها به دلیل حساسیت سیاسی بالا و مصونیت‌های قضایی مقامات لبنانی، به طور رسمی تأیید نشده است. گزارش‌ها حاکی از آن است که افرادی نظیر نهاد مشنوق، وزیر کشور وقت، و رؤسای سابق امنیت عمومی و امنیت کشور در میان احضارشدگان هستند.",
-"تحقیقات در این پرونده به دلیل چالش‌های حقوقی و فشارهای سیاسی سال‌ها متوقف بود. در حالی که حزب‌الله و متحدانش با این روند قضایی مخالفند، وکلای قربانیان تأکید دارند که شواهدی مبنی بر آگاهی مقامات از وجود نیترات آمونیوم در بندر و کوتاهی آن‌ها در حفاظت از جان مردم وجود دارد."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "c36b802f56e1",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/how-do-the-houthis-keep-attacking-saudi-arabia?traffic_source=rss",
@@ -3088,9 +3068,6 @@
 }
 ],
 "posted_titles": [
-"Israel foreign minister rules out Palestinian state as settlement expansion continues",
-"Israel’s New Government Approves Official Inquiry Into Security Failures Around the Oct. 7 Attack",
-"LIVE: Trump hosts world leaders near Miami for G20 summit",
 "Netanyahu slams October 7 state inquiry as ‘political cover-up’ with predetermined outcome",
 "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people",
 "Who is Nitzan Alon, Eisenkot's new national security adviser?",
@@ -3147,11 +3124,14 @@
 "'Disappointment': Saudi Arabia wants help against Houthis as Trump presses Israel normalisation",
 "Ministers push for swift October 7 inquiry, warn broad mandate could delay findings for decades",
 "US seeks to deport Iraqi man accused of leading attacks on US forces during war there",
-"EU backs visa ban for foreign personnel who served with Russian military"
+"EU backs visa ban for foreign personnel who served with Russian military",
+"The Houthi siege of Taiz in Yemen could be a war crime in the making",
+"CISA installed partially-untested cybersecurity tools at 96 agencies, watchdog finds",
+"Lebanon judge acts on Beirut port blast: Who could be held responsible?"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 63,
+"gemini-3.1-flash-lite": 64,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
@@ -3183,38 +3163,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "bbcae36016b6",
-"source": "Middle East Eye",
-"fa_title": "یائیر لاپید: تشکیل کشور فلسطین در سال‌های آینده امکان‌پذیر نیست",
-"paras": [
-"یائیر لاپید، وزیر خارجه جدید اسرائیل، در مراسم معارفه خود اعلام کرد که تشکیل کشور مستقل فلسطینی در سال‌های پیش رو «امکان‌پذیر» نیست. وی با استناد به حملات هفتم اکتبر و مخالفت گسترده افکار عمومی اسرائیل با راهکار دو دولتی، تأکید کرد که این موضوع از دیدگاه امنیتی قابل اجرا نیست.",
-"لاپید ضمن محکوم کردن خشونت شهرک‌نشینان و توصیف آن به عنوان «تروریسم یهودی»، وعده برخورد با عاملان این حملات را داد. با این حال، دولت گادی آیزنکات همچنان به سیاست‌های خود برای تقویت و گسترش شهرک‌سازی‌ها در کرانه باختری ادامه می‌دهد و توافق ائتلافی بر تثبیت حضور اسرائیل در این مناطق تأکید دارد.",
-"حماس با رد اظهارات لاپید، آن را تلاشی برای سرپوش گذاشتن بر اقدامات نظامی اسرائیل در غزه دانست. در حالی که لاپید خواستار خلع سلاح حماس در غزه شده، دولت جدید اسرائیل هیچ برنامه‌ای برای توقف شهرک‌سازی‌ها یا تخلیه آن‌ها ندارد و بر تداوم سلطه نظامی بر کرانه باختری تأکید دارد."
-],
-"fingerprint": "de554815dbfad33b574fed5a945bb0883af8ed4fc62382cdbc9b04376edc396a"
-},
-{
-"id": "4ab24775be99",
-"source": "Military.com",
-"fa_title": "تشکیل کمیته تحقیق دولتی اسرائیل درباره شکست‌های امنیتی هفتم اکتبر",
-"paras": [
-"دولت جدید اسرائیل به نخست‌وزیری گادی آیزنکات، تشکیل یک کمیته تحقیق دولتی برای بررسی شکست‌های امنیتی پیرامون حملات هفتم اکتبر را تصویب کرد. این کمیته پنج‌نفره که با مشورت رئیس دیوان عالی تشکیل می‌شود، موظف است نتایج تحقیقات خود را ظرف دو سال منتشر کند.",
-"این کمیته قرار است بازه‌ای ده‌ساله منتهی به حملات را بررسی کند که شامل دوران خدمت آیزنکات به عنوان رئیس ستاد کل ارتش و همچنین سیاست‌های نتانیاهو برای ایجاد آرامش در غزه از طریق کاهش محاصره می‌شود. آیزنکات هدف از این اقدام را پذیرش مسئولیت در قبال گذشته و آینده عنوان کرد.",
-"در مقابل، بنیامین نتانیاهو و حزب لیکود این کمیته را «سیاسی و جانبدارانه» خوانده و نتایج آن را از پیش تعیین‌شده دانستند. این در حالی است که خانواده‌های قربانیان و بازماندگان، این تحقیقات را فرصتی برای پاسخگویی و التیام زخم‌های باز می‌دانند."
-],
-"fingerprint": "a2363b0c1fabc8829f856e518f2df12ba1f91fd4214788b633e713e260110cd0"
-},
-{
-"id": "565c60e28fd8",
-"source": "Al Jazeera",
-"fa_title": "میزبانی ترامپ از رهبران جهان در نشست گروه ۲۰ در فلوریدا",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، در حال آماده‌سازی برای میزبانی از رهبران جهان در اقامتگاه خود در دورال فلوریدا برای برگزاری نشست دو روزه گروه ۲۰ است. شی جین‌پینگ، رئیس‌جمهور چین، از جمله رهبران حاضر در این اجلاس است.",
-"محورهای اصلی این نشست بر سیاست‌های اقتصادی جهانی، تجارت و ثبات مالی متمرکز است. به ابتکار دولت ترامپ، موضوعات مربوط به مسائل اجتماعی و تغییرات اقلیمی از دستور کار این اجلاس کنار گذاشته شده‌اند."
-],
-"fingerprint": "29c1e597c5dc2167a06c9a52ad0c35185919521bee48678966dc7162f2ff82d1"
-},
 {
 "id": "54853f918af1",
 "source": "ynet",
@@ -3817,6 +3765,38 @@
 "این تصمیم در حالی اتخاذ شده که نگرانی‌ها در اروپا نسبت به افزایش عملیات‌های خرابکارانه افزایش یافته است. اتحادیه اروپا اخیراً چندین حادثه امنیتی از جمله تلاش برای خرابکاری در زیرساخت‌های دفاعی و پهپادی را به روسیه نسبت داده است."
 ],
 "fingerprint": "1eb48e54ae7a47f6c073b2f11b8420b3df839c9d8584123072e06faa1ec4d16f"
+},
+{
+"id": "4f882b5b4042",
+"source": "Arab News",
+"fa_title": "محاصره ۷۰ روزه شهر تعز توسط انصارالله یمن",
+"paras": [
+"مقامات یمنی از تداوم محاصره شهر تعز توسط نیروهای انصارالله یمن خبر دادند. این شهر که در مناطق کوهستانی واقع شده، بیش از ۷۰ روز است که در محاصره کامل قرار دارد و وضعیت ساکنان آن به دلیل درگیری‌های طولانی‌مدت وخیم گزارش شده است.",
+"این محاصره که از ماه اکتبر آغاز شده، اکنون به عنوان یکی از نقاط بحرانی در جنگ داخلی یمن شناخته می‌شود و نگرانی‌ها درباره وقوع جنایات جنگی علیه غیرنظامیان را افزایش داده است."
+],
+"fingerprint": "35faf00bcaf930b87f620e1622e32bb64c3f848ee608669bb0c49d02b4b73726"
+},
+{
+"id": "cb118b888327",
+"source": "Defense One",
+"fa_title": "انتقاد از نصب ابزارهای امنیتی آزمایش‌نشده توسط سازمان امنیت سایبری آمریکا",
+"paras": [
+"بازرس کل وزارت امنیت داخلی آمریکا در گزارشی اعلام کرد که سازمان امنیت سایبری و زیرساخت (CISA) ابزارهای امنیتی را بدون آزمایش کامل در ۹۶ آژانس فدرال نصب کرده است. این اقدام می‌تواند سیستم‌های حیاتی دولت را در برابر تهدیدات سایبری آسیب‌پذیر کند.",
+"طبق این گزارش، CISA به دلیل تغییر اولویت‌ها و محدودیت دسترسی به پایگاه‌های داده، از فرآیند ارزیابی عملیاتی برای سه حوزه از چهار حوزه توانمندی خود صرف‌نظر کرده است. این سازمان اکنون موظف به تعیین یک ناظر مستقل برای تست‌های عملیاتی شده است.",
+"سازمان امنیت سایبری آمریکا ضمن پذیرش توصیه‌های بازرس کل، متعهد شد که تا ژانویه ۲۰۲۷ برنامه‌ای برای تست و ارزیابی کامل قابلیت‌های مستقر شده اجرا کند. این سازمان پیش‌تر یک ناظر مستقل را برای نظارت بر این فرآیند انتخاب کرده است."
+],
+"fingerprint": "e9120aa8b2e7f538c34418dd50d78b928f6f1519456682967ba9d6a4d97b74f1"
+},
+{
+"id": "2a6db78d6355",
+"source": "Al Jazeera",
+"fa_title": "احضار ۳۰ مقام لبنانی در پرونده انفجار بندر بیروت",
+"paras": [
+"طارق بیطار، قاضی پرونده انفجار بندر بیروت، ۳۰ تن از مقامات سیاسی، نظامی و امنیتی از جمله حسان دیاب، نخست‌وزیر وقت را احضار کرد. این انفجار که در سال ۲۰۲۰ رخ داد، دست‌کم ۲۲۰ کشته و ۶۵۰۰ مجروح بر جای گذاشت.",
+"جزئیات دقیق این احضاریه‌ها به دلیل حساسیت سیاسی بالا و مصونیت‌های قضایی مقامات لبنانی، به طور رسمی تأیید نشده است. گزارش‌ها حاکی از آن است که افرادی نظیر نهاد مشنوق، وزیر کشور وقت، و رؤسای سابق امنیت عمومی و امنیت کشور در میان احضارشدگان هستند.",
+"تحقیقات در این پرونده به دلیل چالش‌های حقوقی و فشارهای سیاسی سال‌ها متوقف بود. در حالی که حزب‌الله و متحدانش با این روند قضایی مخالفند، وکلای قربانیان تأکید دارند که شواهدی مبنی بر آگاهی مقامات از وجود نیترات آمونیوم در بندر و کوتاهی آن‌ها در حفاظت از جان مردم وجود دارد."
+],
+"fingerprint": "71a22ec6966520276163ec2a62eda58a5b465b8f5e759c18d4bd2c0ba026132c"
 }
 ],
 "uncertain": [
@@ -4380,9 +4360,9 @@
 }
 ],
 "sent_times": [
-1797285661.374044,
-1797286540.04107,
-1797286542.4259744
+1797287451.66957,
+1797287454.0839596,
+1797287456.473682
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
