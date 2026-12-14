@@ -1,7 +1,5 @@
 {
 "seen": {
-"64820429ad88": 1796962538.23261,
-"77f288bda22a": 1796962538.2326636,
 "9c030bcffba2": 1796962556.9271872,
 "de20ee921a6d": 1796962556.9271889,
 "8f301dea79d1": 1796962556.9271898,
@@ -2818,13 +2816,42 @@
 "ce9b9fe9a7cc": 1797219940.5018501,
 "5fb00744d9ab": 1797219940.5018513,
 "8718636847d4": 1797219940.5018528,
-"dd05abf22f12": 1797220865.9881666
+"dd05abf22f12": 1797220865.9881666,
+"326f2f4006f2": 1797221737.7300944,
+"69dbe4d2ca5b": 1797221737.7300966,
+"33bde7062a5b": 1797221741.8847008,
+"2f1e72652be9": 1797221741.8847015,
+"254a73bda3c0": 1797221741.8847022,
+"cf27ed2485fa": 1797221741.8847024,
+"9d523dd5f1ec": 1797221741.884703
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "9d523dd5f1ec",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-not-happy-with-houthi-targeting-of-saudi-arabia?traffic_source=rss",
+"title": "Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+"summary": "US President Donald Trump said he was ‘not happy’ with Houthi attacks on Saudi Arabia.",
+"ts": 1797220329,
+"date_verified": true,
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797220298.jpg?resize=1920%2C1080&quality=80",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797221741.884699,
+"rank": 3,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "واکنش ترامپ به حملات انصارالله یمن علیه عربستان سعودی",
+"paras": [
+"دونالد ترامپ در دیدار با خالد بن سلمان، وزیر دفاع عربستان، نارضایتی خود را از حملات انصارالله یمن به خاک عربستان اعلام کرد.",
+"رئیس‌جمهور آمریکا در این نشست همچنین مدعی شد که این گروه یمنی دیگر تمایلی به رویارویی با ایالات متحده ندارد."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"IRGC says it captured ‘intact’ US drone south of Qeshm Island",
-"Trump envoy sees opening for Israel-Turkey reconciliation, Syria deal under Eisenkot",
 "Eisenkot is expected to meet with Trump in Florida next week",
 "Eisenkot set to meet Trump at Mar-a-Lago next week",
 "Saudi air strikes target Yemen’s Houthis in Taiz",
@@ -2882,14 +2909,16 @@
 "Tanker struck in Hormuz as Kuwait responds to hostile drone attacks",
 "Eisenkot asks EU to scrap planned sanctions on Israel, as bloc says ‘ready to reset’ ties",
 "Home Front Command overhauls emergency alert system after lessons learned from Iran missile attacks",
-"Iran's IRGC claims to have targeted US drone communication center in Kuwait - report"
+"Iran's IRGC claims to have targeted US drone communication center in Kuwait - report",
+"Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
+"Revealed: How an L.A. firm supplied phone-hacking ammo to an Israeli spyware maker"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 88,
+"gemini-3.1-flash-lite": 90,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -2918,28 +2947,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "eba307eb4aa4",
-"source": "Middle East Eye",
-"fa_title": "به‌غنیمت گرفتن پهپاد سالم آمریکایی در جنوب جزیره قشم توسط سپاه",
-"paras": [
-"روابط عمومی سپاه پاسداران انقلاب اسلامی روز یکشنبه اعلام کرد نیروهایش دوازدهمین پهپاد MQM-170 آمریکایی را در آسمان جنوب جزیره قشم به صورت کاملاً سالم و با استفاده از سامانه‌های مدرن جنگ الکترونیک به غنیمت گرفته‌اند.",
-"به گزارش خبرگزاری تسنیم، سپاه پاسداران در بیانیه‌ای تاکید کرد که به دام افتادن این پهپادها نشان‌دهنده هزینه‌های سنگین تحمیل‌شده به فرماندهان آمریکایی و ناکارآمدی تجهیزات آن‌ها در برابر دانش و ابتکار افسران جوان ایرانی است.",
-"گزارش‌های منتشره نشان می‌دهد که این اقدام توسط سامانه‌های پیشرفته جنگ الکترونیک سپاه و در رصد کامل هوایی منطقه جنوب کشور صورت گرفته است."
-],
-"fingerprint": "fc41ade3a45277c53fcc762b727e8379f0d801ba0d74d2572c38a64f934a6879"
-},
-{
-"id": "70018bec23c7",
-"source": "ynet",
-"fa_title": "ابراز امیدواری فرستاده ترامپ به عادی‌سازی روابط اسرائیل با ترکیه و سوریه",
-"paras": [
-"تام باراک، سفیر آمریکا در ترکیه و فرستاده ویژه دونالد ترامپ در امور سوریه و عراق، در گفت‌وگو با رسانه یدیعوت احرونوت نسبت به سازش میان اسرائیل و ترکیه و همچنین دستیابی به توافق با سوریه در دولت جدید گادی آیزنکوت ابراز بهینه‌بینی کرد.",
-"باراک با اشاره به اینکه ایجاد پل‌های ارتباطی منطقه‌ای از اولویت‌های اصلی کاخ سفید است، تاکید کرد که زمان کاهش تنش‌ها و افزایش مدارا فرا رسیده است. این اظهارات در حالی مطرح می‌شود که آنکارا پس از روی کار آمدن آیزنکوت نیز دو بیانیه در محکومیت اقدامات تل‌آویو صادر کرده است.",
-"در همین حال، یائیر لاپید وزیر خارجه جدید اسرائیل از تغییر در سیاست دیپلماتیک خبر داده و ضمن بازگرداندن سفرای اسرائیل به اسپانیا و ایرلند، گفت‌وگوهای تلفنی با وزرای خارجه کشورهای عربی از جمله ایمن الصفدی وزیر خارجه اردن را برای تثبیت اوضاع منطقه آغاز کرده است."
-],
-"fingerprint": "271908251796c19a7c253f20946c4c1282fd130f215833c6123b5383c8290096"
-},
 {
 "id": "3b16a27834c0",
 "source": "Haaretz",
@@ -3545,6 +3552,26 @@
 "سپاه پاسداران همچنین مدعی شد که ایالات متحده اواخر یکشنبه شب یک حمله هوایی «ناموفق» علیه یک دکل مخابراتی در جزیره هنگام ایران انجام داده است. سپاه این اقدام را نقض حریم هوایی ایران توصیف کرده است."
 ],
 "fingerprint": "e3a78988e6a898b034ed315e3e7da06f4ac03f713957b2d5bd6c00f3fd98f70b"
+},
+{
+"id": "254a73bda3c0",
+"source": "Arab News",
+"fa_title": "دیدار ترامپ و نخست‌وزیر جدید اسرائیل در فلوریدا با محوریت ایران و غزه",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، قرار است در ایالت فلوریدا میزبان گادی آیزنکوت، نخست‌وزیر جدید اسرائیل باشد.",
+"طبق اعلام مقامات رسمی، محور اصلی این دیدار گفتگو درباره مسائل مربوط به ایران و وضعیت نوار غزه خواهد بود."
+],
+"fingerprint": "27df6138091139553e99a6e4ad87cb9572aa5014ce02c0ea615b4af7eb273cff"
+},
+{
+"id": "cf27ed2485fa",
+"source": "Haaretz",
+"fa_title": "افشای همکاری یک شرکت آمریکایی با سازنده بدافزار جاسوسی اسرائیلی",
+"paras": [
+"تحقیقات مشترک رسانه‌ای نشان می‌دهد که یک شرکت ناشناس در لس‌آنجلس، با بهره‌گیری از نقص‌های امنیتی در فیلترهای شبکه‌های اجتماعی، ابزارهای هک گوشی را به شرکت جاسوسی اسرائیلی «اینتلکسا» عرضه کرده است.",
+"اینتلکسا که به دلیل نفوذ به تلفن‌های همراه سیاستمداران و روزنامه‌نگاران شناخته شده است، از این ابزارها برای مقاصد جاسوسی استفاده می‌کرده است."
+],
+"fingerprint": "97222391223d439a7aaf4d65a25c705d4612e36915b4f656760e85fa465b2d5b"
 }
 ],
 "uncertain": [
@@ -4062,7 +4089,9 @@
 }
 ],
 "sent_times": [
-1797220867.9338694
+1797220867.9338694,
+1797221746.391358,
+1797221748.8648658
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
