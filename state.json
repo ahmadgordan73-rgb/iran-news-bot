@@ -1,16 +1,5 @@
 {
 "seen": {
-"9f617823fab2": 1797022849.9448705,
-"26760fb83b60": 1797022854.8137772,
-"1cbafa80f4c7": 1797022854.8137782,
-"b7fe469c4bf7": 1797022854.8137784,
-"202c000e2339": 1797022854.813779,
-"c69c366e481a": 1797022854.8137798,
-"c722d27d9a1d": 1797022854.8137803,
-"879adc003772": 1797022854.813781,
-"1511e900475e": 1797022854.8137813,
-"d61d0fa452b8": 1797022854.8137815,
-"2b69aab62f76": 1797022854.8137822,
 "972c1d67fcf3": 1797023735.054139,
 "41c1c082d957": 1797023735.0542152,
 "7aa1b84429f9": 1797023735.0542707,
@@ -2852,12 +2841,26 @@
 "455c4e526233": 1797281133.347031,
 "c400eb9d0032": 1797281133.3470314,
 "f1164d158654": 1797281133.3470318,
-"fa5ac21b83e6": 1797281133.3470323
+"fa5ac21b83e6": 1797281133.3470323,
+"a583533a6708": 1797282053.8231866,
+"25a836add16a": 1797282053.823257,
+"89a6397c8a31": 1797282053.8233778,
+"6559bbc33ee9": 1797282053.8234127,
+"540f9fc4135d": 1797282053.823414,
+"f845b1074662": 1797282053.8237925,
+"9fa3a11c7df2": 1797282053.8237932,
+"45c8cf9d9ec4": 1797282055.3022366,
+"3b095c8d4c3c": 1797282055.3022377,
+"de701a8ae18f": 1797282055.3022382,
+"878ebd12a7dc": 1797282055.3022387,
+"54ef016221b4": 1797282055.3022394,
+"1992da72c095": 1797282055.3022404,
+"126c22e47806": 1797282055.3022406,
+"9c88456a4578": 1797282055.302241
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Eisenkot holds first meeting with AG, who had bitter ties with last government",
 "Eisenkot vows to destroy or disarm Hamas within 18 months as group dismisses collapse",
 "Aston Martin ends sponsorship with drone maker linked to Israel",
 "Eisenkot's cabinet narrows October 7 inquiry at last minute, excludes Qatar’s involvement",
@@ -2916,19 +2919,22 @@
 "Iran not optimistic regarding US negotiations",
 "JIATF-401 Awards D-Fend Solutions Potential $200 Million Counter-Drone Contract",
 "Top Vatican cardinal holds call with Iranian president, urges dialogue for peace",
-"Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals'"
+"Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals'",
+"Iran issues orders aimed at breaking the US naval blockade, top security official says"
 ],
 "usage": {
 "day": "2026-12-14",
 "gemini-3.1-flash-lite": 56,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
-"gemini-3.5-flash-lite": 3,
+"gemini-3.5-flash-lite": 5,
 "gemini-3.5-flash": 2
 },
 "exhausted": {
 "gemini-3.6-flash": true,
-"gemini-3.7-flash": true
+"gemini-3.7-flash": true,
+"gemini-3.5-flash": true,
+"gemini-3.8-flash": true
 },
 "models": {
 "day": "2026-12-14",
@@ -2950,16 +2956,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "6718e11e3423",
-"source": "Times of Israel",
-"fa_title": "نخستین دیدار آیزنکات با دادستان کل اسرائیل و تغییرات در کابینه",
-"paras": [
-"گادی آیزنکات، نخست‌وزیر جدید اسرائیل، نخستین جلسه رسمی خود را با دادستان کل این رژیم که با کابینه پیشین روابط تیره‌ای داشت، برگزار کرد.",
-"هم‌زمان کابینه اسرائیل انتصاب هفت معاون وزیر شامل دو نماینده دروز را تصویب کرد و وزیر حمل‌ونقل نیز با استعفا از کنست، مدیرکل پیشین این وزارتخانه را برکنار کرد."
-],
-"fingerprint": "ef335c7dfdfd89da7ab48882f240b31da1612cfabacd1703a3761d2ab2210cef"
-},
 {
 "id": "6f8d68c1a0c5",
 "source": "Euronews",
@@ -3581,6 +3577,17 @@
 "این دیپلمات ۶۸ ساله پیش از این سابقه سفارت در سازمان ملل و بریتانیا را نیز در کارنامه دارد. وی همچنین در زمان حضورش در آلمان نقش مهمی در نهایی کردن قرارداد ۳.۵ میلیارد دلاری فروش سیستم دفاعی آرو ۳ به آلمان ایفا کرده بود."
 ],
 "fingerprint": "e7e3d3ffc55e7dfe299c24bbb402c8841684349e8cb0c85251d4f213bdfa816f"
+},
+{
+"id": "9c88456a4578",
+"source": "Al-Monitor",
+"fa_title": "صدور دستورات نظامی ایران برای شکستن محاصره دریایی آمریکا",
+"paras": [
+"محسن رضایی، دبیر شورای عالی امنیت ملی ایران، در مصاحبه با تلویزیون دولتی اعلام کرد که ستاد کل نیروهای مسلح دستوراتی را با هدف شکستن محاصره دریایی ایالات متحده صادر کرده است.",
+"وی هشدار داد که اگر ناوهای آمریکایی برای کنترل کشتی‌های ایرانی از حد مشخصی نزدیک‌تر شوند، نیروهای مسلح ایران بدون تردید به آن‌ها حمله خواهند کرد، هرچند به فاصله دقیق این محدوده اشاره نکرد.",
+"به گفته وی، این نخستین دستور برای شکستن محاصره است و مراحل بعدی نیز اجرا خواهد شد. صادرات نفت ایران به دلیل محاصره در ماه‌های اخیر کاهش یافته و تهران تأکید کرده تنها در صورت توقف خصومت‌ها و لغو تحریم‌ها تنگه هرمز را بازگشایی می‌کند."
+],
+"fingerprint": "5dc00494f2d6a75a91deaa66a680d71622a48eb6a0e6a7eaf789228e109462dd"
 }
 ],
 "uncertain": [
@@ -4144,7 +4151,7 @@
 }
 ],
 "sent_times": [
-1797281159.0482166
+1797282123.6305125
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
