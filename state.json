@@ -1,11 +1,5 @@
 {
 "seen": {
-"0c35644f8044": 1796996736.32892,
-"c3f6057a9ecd": 1796996739.8864982,
-"93940e3a6d4c": 1796996739.8864994,
-"edb954232fb7": 1796996739.8865,
-"78d8d7fc629f": 1796996739.8865006,
-"a3b6fbcf9fb4": 1796996739.8865008,
 "23b80edbf058": 1796997657.7993405,
 "f4684f609be5": 1796997657.7993426,
 "ec6e5c92e147": 1796997657.799344,
@@ -2828,7 +2822,20 @@
 "db30428e17bc": 1797255060.7209983,
 "4d7f0ac23581": 1797255060.720999,
 "f890dc7c030e": 1797255060.7209992,
-"4eb00bdaa289": 1797255060.721
+"4eb00bdaa289": 1797255060.721,
+"64c68965234f": 1797255933.1812053,
+"c5e5880e4621": 1797255933.1812398,
+"a0a29aae0339": 1797255933.1813073,
+"d044e56d88c3": 1797255933.181309,
+"bead0b725e38": 1797255933.18131,
+"62117ec34748": 1797255941.9250202,
+"df3df932a8c2": 1797255941.925022,
+"0c132902e3aa": 1797255941.9250224,
+"d61236a0818f": 1797255941.9250236,
+"c87484af1eaa": 1797255941.9250238,
+"9515dd98f83b": 1797255941.9250247,
+"6dc83af09631": 1797255941.925025,
+"591aaa3ba0d9": 1797255941.9250252
 },
 "pending": [
 {
@@ -3488,6 +3495,51 @@
 "added": 1797255060.7209928,
 "rank": 2,
 "priority": "normal"
+},
+{
+"id": "591aaa3ba0d9",
+"url": "https://www.jpost.com/middle-east/article-918153",
+"title": "Yemen's Houthis say Saudi strike on Hodeidah hospital kills seven people",
+"summary": "The incident comes two days after the Houthis said Saudi airstrikes killed at least 55 ​people at a detention facility in the northern city of Saada.",
+"ts": 1797254942,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797255941.9250114,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "d61236a0818f",
+"url": "https://www.haaretz.com/israel-news/israel-security/2026-12-14/ty-article/.premium/who-is-nitzan-alon-eisenkots-new-national-security-adviser/000001a2-749b-d04e-adbf-759b5d580000",
+"title": "Who is Nitzan Alon, Eisenkot's new national security adviser?",
+"summary": "From a senior IDF commander who confronted settler violence to the last hope for hostage families – meet the man set to become one of Gadi Eisenkot's closest aides and his diplomatic point man",
+"ts": 1797255234,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/00000190-9c12-d328-a9d1-9df3fcf10000/49/c4/c65ae5a74c01a043a41c9202b0d1/838347.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797255941.9250166,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "6dc83af09631",
+"url": "https://breakingdefense.com/2026/12/defense-tech-industry-bracing-for-funding-contraction/",
+"title": "Defense tech industry bracing for funding contraction",
+"summary": "“There’s going to be massive consolidation,” Jordan Blashek, a general partner with Overmatch Ventures, told Breaking Defense during the recent Reagan National Defense Forum.",
+"ts": 1797255000,
+"date_verified": true,
+"img": "",
+"source": "Breaking Defense",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797255941.9250185,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3626,7 +3678,7 @@
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 26,
+"gemini-3.1-flash-lite": 27,
 "gemini-3.6-flash": 2,
 "gemini-3.8-flash": 1
 },
