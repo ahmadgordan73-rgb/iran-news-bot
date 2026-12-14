@@ -1,10 +1,5 @@
 {
 "seen": {
-"d41f4600260a": 1796975135.7447844,
-"be5438d9a189": 1796975135.7447855,
-"3ea00d33a992": 1796975135.744786,
-"cee9e03f7333": 1796975135.7447867,
-"e70b87ca5dbd": 1796975135.7447875,
 "4609c7948fdd": 1796976047.6057405,
 "87470f18ff4b": 1796976048.4239926,
 "40e24d46bc13": 1796976048.4239936,
@@ -2819,9 +2814,19 @@
 "5ffaf8904cc7": 1797233445.405638,
 "fdde75c13c83": 1797233445.4056385,
 "f255bb4688b7": 1797233445.405639,
-"e0bbcfea287e": 1797233445.4056394
+"e0bbcfea287e": 1797233445.4056394,
+"567e001eed7a": 1797234336.2591307,
+"1f4a8046d8b2": 1797234336.2591314,
+"3e6791796aaa": 1797234336.2591321,
+"c8f4f34f3097": 1797234336.2591326,
+"b2b210a4f8f6": 1797234336.2591329,
+"578c39aa64be": 1797234336.259133,
+"8bdb0ff903e5": 1797234336.2591333,
+"5dbc036a7201": 1797234336.2591336,
+"2b1d6d46112f": 1797234336.259134
 },
-"pending": [
+"pending": [],
+"ready": [
 {
 "id": "654ad205e196",
 "url": "https://www.arabnews.com/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-as-rallies-expand-3016396",
@@ -2835,7 +2840,39 @@
 "lang": "انگلیسی",
 "added": 1797233445.4056296,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "گسترش اعتراضات حامیان حزب‌الله در بیروت",
+"paras": [
+"اعتراضات حامیان حزب‌الله لبنان در بیروت گسترش یافته و معترضان با مسدود کردن مسیرهای منتهی به بانک مرکزی و وزارت کشور، خشم خود را نسبت به پرونده قضایی مرتبط با قاچاق سلاح نشان دادند.",
+"این تجمعات در واکنش به پیگیری‌های قضایی درباره کشف محموله‌های تسلیحاتی منتسب به این گروه صورت گرفته و فضای امنیتی پایتخت لبنان را تحت تأثیر قرار داده است."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "c8f4f34f3097",
+"url": "https://www.aljazeera.com/opinions/2026/12/14/is-the-trump-administration-abandoning-lebanon?traffic_source=rss",
+"title": "Is the Trump administration abandoning Lebanon?",
+"summary": "Amid shifting US policy priorities, Washington seems to be disengaging at a crucial moment for Beirut.",
+"ts": 1797233554,
+"date_verified": true,
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/07/reuters_6a47e843-1783097411.jpg?resize=1920%2C1440",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797234336.259127,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "ابهام در راهبرد دولت ترامپ نسبت به لبنان و نفوذ ایران",
+"paras": [
+"تحلیل‌ها نشان می‌دهد با وجود تلاش‌های اولیه دولت دونالد ترامپ برای میانجی‌گری میان لبنان و اسرائیل، اکنون به نظر می‌رسد اولویت‌های واشنگتن در قبال لبنان به حاشیه رفته است. خروج برخی مشاوران کلیدی و کاهش تمرکز وزارت خارجه آمریکا، نگرانی‌هایی را درباره خلأ قدرت در برابر نفوذ ایران ایجاد کرده است.",
+"در همین حال، حزب‌الله لبنان با افزایش تنش‌های خیابانی و درگیری با ارتش، تلاش می‌کند دولت میشل عون را وادار به عقب‌نشینی از پیگیری پرونده‌های قضایی مربوط به کشف مواد منفجره در مرزها کند؛ اقدامی که از سوی تهران حمایت می‌شود و چالش‌های امنیتی جدیدی برای حاکمیت لبنان ایجاد کرده است.",
+"در واشنگتن، برخی نمایندگان جمهوری‌خواه و دموکرات کنگره با انتقاد از وضعیت موجود، خواستار مشروط کردن کمک‌های نظامی به ارتش لبنان به خلع سلاح حزب‌الله شده‌اند. با این حال، هنوز نشانه‌ای از برنامه عملیاتی مشخص دولت ترامپ برای مقابله با نفوذ گروه‌های تحت حمایت ایران در لبنان دیده نمی‌شود."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "5ffaf8904cc7",
@@ -2844,16 +2881,47 @@
 "summary": "Security forces across Syria and Iraq carried out a wave of raids targeting Islamic State hideouts and senior operatives over the weekend, leaving a Syrian special forces member dead.",
 "ts": 1797232719,
 "date_verified": true,
-"img": "",
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750636",
 "source": "Jerusalem Post",
 "country": "اسرائیل",
 "lang": "انگلیسی",
 "added": 1797233445.4056342,
 "rank": 1,
-"priority": "normal"
-}
+"priority": "normal",
+"limited_access": false,
+"fa_title": "عملیات گسترده نیروهای امنیتی سوریه و عراق علیه هسته‌های داعش",
+"paras": [
+"نیروهای امنیتی سوریه و عراق در روزهای اخیر عملیات‌های متعددی را برای شناسایی و انهدام هسته‌های باقی‌مانده گروه تروریستی داعش در مناطق مختلف انجام دادند. این عملیات‌ها در سوریه استان‌های حلب، حسکه و رقه و در عراق استان دیاله را هدف قرار داده است.",
+"در جریان درگیری‌های اخیر در حلب، یکی از اعضای نیروهای ویژه سوریه در پی انفجار انتحاری یک تروریست کشته شد. همچنین گزارش‌ها از بازداشت چندین سرکرده و عضو کلیدی داعش در شمال شرق سوریه و کشف مقادیر قابل توجهی سلاح و مواد منفجره حکایت دارد که گفته می‌شود برای حملات علیه نیروهای نظامی و غیرنظامیان تدارک دیده شده بود.",
+"همزمان در عراق، نیروهای حشدالشعبی از هلاکت یکی از سرکردگان داعش به نام ابوحمزه اللیبی در استان دیاله خبر دادند. این تحرکات امنیتی در حالی صورت می‌گیرد که دمشق و بغداد بر ضرورت همکاری برای جلوگیری از بازسازی شبکه‌های تروریستی تأکید دارند و دیدارهایی میان مقامات نظامی سوریه و فرماندهان ائتلاف بین‌المللی برای هماهنگی در این زمینه برگزار شده است."
 ],
-"ready": [
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "b2b210a4f8f6",
+"url": "https://www.euronews.com/2026/12/14/putin-peace-and-a-prickly-photo-op-at-trumps-miami-golf-course",
+"title": "Putin, peace and a prickly photo-op at Trump's Miami golf course",
+"summary": "Good morning. Angela Skujins on newsletter duties for the final working week of 2026. On today’s docket: Trump's golf-course diplomacy collides with an awkward G20 photo-op, Brussels' pines to reset relations with Jerusalem and the bloc's latest efforts to loosen Beijing's economic grip. Let’s go.",
+"ts": 1797233488,
+"date_verified": true,
+"img": "https://images.euronews.com/articles/stories/10/03/32/22/1200x675_cmsv2_ae70b72d-b1e6-5fad-aee5-0afc4fb8c8da-10033222.jpg",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797234336.259129,
+"rank": 2,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "حواشی نشست گروه ۲۰ در میامی و تلاش اروپا برای بازتعریف روابط با اسرائیل",
+"paras": [
+"نشست سران گروه ۲۰ در اقامتگاه گلف دونالد ترامپ در میامی در حالی آغاز شد که موضوع تهاجم روسیه به اوکراین در دستور کار رسمی قرار ندارد. ولادیمیر پوتین در این نشست شرکت نکرده و سرگئی لاوروف، وزیر خارجه روسیه، هیئت این کشور را رهبری می‌کند؛ موضوعی که باعث نارضایتی برخی مقامات اروپایی از احتمال ثبت تصاویر مشترک با دیپلمات ارشد روسیه شده است.",
+"در حاشیه این نشست، موضوع روابط اروپا و چین و همچنین تغییرات سیاسی در اسرائیل مورد توجه قرار گرفت. اورسولا فون در لاین، رئیس کمیسیون اروپا، از تمایل اتحادیه اروپا برای «باز کردن فصل جدیدی» در روابط با دولت جدید گادی آیزنکوت در اسرائیل خبر داد.",
+"دیپلمات‌های اروپایی اعلام کرده‌اند که با وجود تغییر دولت در اسرائیل، اتحادیه اروپا همچنان بر خلع سلاح حماس و بهبود دسترسی‌های بشردوستانه به غزه تأکید دارد. همچنین انتظار می‌رود یائیر لاپید، وزیر خارجه جدید اسرائیل، برای گفتگو درباره مسائل امنیتی منطقه، از جمله وضعیت جنوب لبنان، به نشست آینده وزرای خارجه اتحادیه اروپا دعوت شود."
+],
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "133bc7d4c951",
 "url": "https://www.arabnews.com/energy/oil-rebounds-from-four-month-lows-on-fear-of-more-houthi-attacks-3016393",
@@ -2879,7 +2947,6 @@
 }
 ],
 "posted_titles": [
-"Senate passes the Take Care of America’s Veterans Act, without disability cuts",
 "Eisenkot taps ex-IDF hostage point man Nitzan Alon as his national security adviser",
 "Drone intercepted by Israel over southern Syria believed to have been launched from Iran",
 "Two Palestinians killed, others injured in Israeli strike on Jabalia in northern Gaza",
@@ -2938,14 +3005,15 @@
 "Trump to host new Israeli PM in Florida next week",
 "Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks",
 "Britain concludes Russian intelligence conducted cyberattack on UK energy sector",
-"Europe Today: Serbia tightens security after deadly factory blast"
+"Europe Today: Serbia tightens security after deadly factory blast",
+"After Iran hits Kuwait, Trump warns will 'finish' the war"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 113,
+"gemini-3.1-flash-lite": 115,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -2974,17 +3042,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "bca17e6affe5",
-"source": "Task & Purpose",
-"fa_title": "تصویب طرح حمایت از دامپزشکان و ایثارگران در سنای آمریکا بدون کاهش مزایا",
-"paras": [
-"سنای آمریکا طرح جامع حمایت از ایثارگران و نظامیان سابق را پس از توافق دو حزب برای حذف بخش جنجالی مربوط به کاهش مزایای ازکارافتادگی به تصویب رساند. نسخه قبلی مجلس نمایندگان شامل کاهش مزایای مربوط به عوارض شنوایی و اختلالات خواب بود.",
-"در نسخه نهایی سنا، بخش ۱۰۸ که شامل کاهش بودجه این مزایا می‌شد کاملاً حذف شد. رهبران سازمان‌های حمایت از ایثارگران این تصمیم را پیروزی بزرگی خواندند و تاکید کردند که بودجه سایر برنامه‌ها نباید از محل قطع مزایای آسیب‌دیدگان تامین شود.",
-"این طرح همچنین شامل قانون «میجر ریچارد استار» است که به حدود ۵۰ هزار نظامی بازنشسته پزشکی اجازه می‌دهد هم‌زمان از حقوق بازنشستگی و مزایای ازکارافتادگی بهره‌مند شوند. طرح تصویب‌شده در سنا اکنون برای بررسی نهایی به مجلس نمایندگان بازمی‌گردد."
-],
-"fingerprint": "ec464c361736d18f92d565098bae2aadaf91252354561788828713a52489d6b9"
-},
 {
 "id": "2695921b61f2",
 "source": "Times of Israel",
@@ -3602,6 +3659,16 @@
 "این حادثه در حالی رخ می‌دهد که وزرای خارجه اتحادیه اروپا نیز در بروکسل برای بررسی مسائل امنیتی و تلاش برای تنظیم مجدد روابط با دولت جدید اسرائیل و دسترسی‌های بشردوستانه به غزه گرد هم آمده‌اند."
 ],
 "fingerprint": "6e9113f174ab0d306c1ecb1508a18a8b7dc35d23fcdb60fa8caf62288d5fe76f"
+},
+{
+"id": "5dbc036a7201",
+"source": "The New Arab",
+"fa_title": "واکنش ترامپ به حمله ایران به پایگاه کویت: جنگ را تمام می‌کنیم",
+"paras": [
+"در پی ادعای جمهوری اسلامی ایران مبنی بر هدف قرار دادن یک مرکز هدایت پهپادهای آمریکایی در پایگاه هوایی علی‌السالم کویت، دونالد ترامپ، رئیس‌جمهور آمریکا، با لحنی تهدیدآمیز اعلام کرد که واشنگتن ممکن است برای «پایان دادن» به این جنگ، دست به اقدام نظامی مجدد علیه ایران بزند.",
+"این اظهارات ترامپ در حالی مطرح می‌شود که تنش‌ها در منطقه خلیج فارس به دلیل ادعای ایران مبنی بر مقابله با «قاچاق نفت» در هرمز افزایش یافته است. پیش‌تر سپاه پاسداران مسئولیت حمله به این پایگاه در کویت را بر عهده گرفته بود."
+],
+"fingerprint": "8d2498e0dd61f5ff5bfa8bccc03cdf857ba2945c83237f0e47ff8eb2a28bb1c1"
 }
 ],
 "uncertain": [
@@ -4119,9 +4186,8 @@
 }
 ],
 "sent_times": [
-1797233445.8631814,
-1797233448.2579,
-1797233450.664614
+1797233450.664614,
+1797234348.2992835
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
