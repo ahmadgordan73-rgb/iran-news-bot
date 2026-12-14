@@ -1,17 +1,5 @@
 {
 "seen": {
-"d8ecb36fc493": 1796985041.5142505,
-"3de2a6056851": 1796985041.514422,
-"640124d89607": 1796985043.057129,
-"be0600d4ae6a": 1796985043.0571296,
-"397cfaeef46f": 1796985043.0571306,
-"8ad421ba4d70": 1796985043.0571315,
-"3d4ed78b3964": 1796985043.0571322,
-"88b103a8acc8": 1796985043.0571325,
-"03b35274985c": 1796985043.0571337,
-"ae9af868267a": 1796985043.057134,
-"8aa1e39c87dd": 1796985043.0571342,
-"e0be8d476cfc": 1796985043.0571346,
 "aa005fb33d97": 1796985930.9259465,
 "028185b6b4fe": 1796985930.9259753,
 "f0098d0f1ea1": 1796985930.927094,
@@ -2827,9 +2815,44 @@
 "1a1202e554d1": 1797243337.244007,
 "e02feedbdc68": 1797243337.2440073,
 "b0a7b517d190": 1797243337.2440085,
-"2d2ab7efcc30": 1797243337.2440088
+"2d2ab7efcc30": 1797243337.2440088,
+"6913d4c497f1": 1797244241.757417,
+"d2c0ac08bb53": 1797244241.7574224,
+"8cdf8ef37787": 1797244241.7574828,
+"11a219aefbfb": 1797244241.7574852,
+"b478381ff73d": 1797244241.7574887,
+"04fbeeb97cd9": 1797244241.75752,
+"bcfd6d9e2350": 1797244241.7575388,
+"aa96a035f4c9": 1797244241.7575395,
+"095935d12d15": 1797244241.7575407,
+"13928587b26e": 1797244250.3624723,
+"6b90f41bfdad": 1797244250.3624732,
+"29296c0ee7b1": 1797244250.3624737,
+"ac55cf1a1870": 1797244250.362475,
+"53f8df126d90": 1797244250.3624752,
+"9e46d5dd4dd4": 1797244250.3624756,
+"af40ed90d090": 1797244250.3624763,
+"5edf7ae7dd99": 1797244250.3624766,
+"c762fc4ec0e4": 1797244250.3624766,
+"bce53743d3d6": 1797244250.3624768,
+"66c6a29edc94": 1797244250.3624775
 },
 "pending": [
+{
+"id": "5edf7ae7dd99",
+"url": "https://defence-blog.com/german-drone-maker-quantum-systems-enters-polish-market/",
+"title": "German drone maker Quantum Systems enters Polish market",
+"summary": "Poland’s military will receive several dozen Vector AI reconnaissance drones from German manufacturer Quantum Systems before the end of the year, under a contract signed with the country’s Armament Agency, the company said Monday, in what it called its entry into the Polish defense market. The Armament Agency announced the signing on Saturday, saying the […]",
+"ts": 1797243402,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797244250.3624704,
+"rank": 3,
+"priority": "normal"
+},
 {
 "id": "646fbac83ba4",
 "url": "https://defence-blog.com/china-shows-off-copy-of-andurils-roadrunner-interceptor/",
@@ -2949,52 +2972,9 @@
 "added": 1797237948.7542841,
 "rank": 5,
 "priority": "normal"
-},
-{
-"id": "f3756e806e74",
-"url": "https://www.arabnews.com/middle-east/lebanon-judge-summons-30-over-port-blast-including-former-pm-ministers-3016412",
-"title": "Lebanon judge summons 30 over port blast including former PM, ministers",
-"summary": "A Lebanese judge has summoned 30 individuals, including a former prime minister and ex-ministers, over their roles in the 2020 Beirut port explosion. The blast caused extensive casualties and property damage, yet no one has been held accountable.",
-"ts": 1797241508.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797242459.2703214,
-"rank": 0,
-"priority": "normal"
-},
-{
-"id": "b2c86fbfd4e6",
-"url": "https://www.jpost.com/middle-east/article-918110",
-"title": "Iraq’s prime minister shores up political support as he seeks to extend state authority",
-"summary": "Following talks with Kurdish officials, Iraqi Prime Minister Ali al-Zaidi held meetings with key Sunni and Shi'ite figures, including Iranian-backed figures, to consolidate security.",
-"ts": 1797241422,
-"date_verified": true,
-"img": "",
-"source": "Jerusalem Post",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797242459.270326,
-"rank": 1,
-"priority": "normal"
-},
-{
-"id": "539a6d8d4af0",
-"url": "https://defence-blog.com/u-s-navy-lines-up-small-business-to-upgrade-marine-ch-53-helicopters/",
-"title": "U.S. Navy lines up small business to upgrade Marine CH-53 helicopters",
-"summary": "The U.S. Navy is preparing to hire a small business to install upgrades on the U.S. Marine Corps’ fleet of CH-53E Super Stallion and CH-53K King Stallion heavy-lift helicopters, according to a presolicitation notice that Naval Air Systems Command posted on Dec. 11. Acting on behalf of the H-53 Heavy Lift Helicopters Program Office, known […]",
-"ts": 1797242260,
-"date_verified": true,
-"img": "",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1797242459.2703278,
-"rank": 2,
-"priority": "normal"
-},
+}
+],
+"ready": [
 {
 "id": "a5dc5fb7d53b",
 "url": "https://www.newarab.com/news/trump-again-insists-saudi-arabia-normalise-relations-israel",
@@ -3018,35 +2998,88 @@
 "موضوع عادی‌سازی روابط در حالی مطرح می‌شود که عربستان بر شرط تشکیل کشور مستقل فلسطینی تأکید دارد، اما مقامات ارشد اسرائیل با این راهکار مخالف هستند. ترامپ در پاسخ به پرسشی درباره احتمال توقف توافق هسته‌ای با عربستان در صورت عدم پیوستن به توافق ابراهیم، موضعی مبهم اتخاذ کرد و از تهدید مستقیم خودداری نمود.",
 "ترامپ با اشاره به حملات اخیر انصارالله یمن به برج کینگدام تاور، مدعی شد که سرنوشت این گروه به سیاست‌های ایران گره خورده است. ریاض با فشار بر واشنگتن، خواستار مشارکت مستقیم‌تر آمریکا در مقابله با انصارالله است، هرچند همزمان از ترامپ می‌خواهد که عملیات نظامی گسترده علیه ایران را آغاز نکند."
 ]
-}
+},
+"limited_access": true,
+"fa_title": "فشار مجدد ترامپ بر عربستان برای عادی‌سازی روابط با اسرائیل",
+"paras": [
+"دونالد ترامپ در حاشیه اجلاس گروه ۲۰ در فلوریدا، در دیدار با خالد بن سلمان، وزیر دفاع عربستان، بار دیگر بر لزوم پیوستن ریاض به توافق ابراهیم و عادی‌سازی روابط با اسرائیل تأکید کرد. ترامپ در پاسخ به پرسشی درباره احتمال توقف توافق هسته‌ای با عربستان در صورت عدم همراهی با این خواسته، از تهدید مستقیم خودداری کرد و موضعی مبهم گرفت.",
+"وزیر دفاع عربستان که به نمایندگی از ولیعهد در این نشست حضور داشت، در حالی تحت فشار برای عادی‌سازی است که ریاض پیش‌تر شرط آن را ایجاد مسیر روشن برای تشکیل کشور فلسطینی اعلام کرده بود؛ موضوعی که مقامات اسرائیلی با آن مخالف‌اند. ترامپ همچنین با اشاره به حملات انصارالله یمن، مدعی شد سرنوشت این گروه به سیاست‌های ایران گره خورده است."
+],
+"format_version": 3,
+"short_format": true
 },
 {
-"id": "1a1202e554d1",
-"url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
-"title": "UK accuses Russia of cyberattack on energy sector",
-"summary": "London sanctions a unit of Russia's intelligence service that is dedicated to cyber-operations in response.",
-"ts": 1797242085,
+"id": "b2c86fbfd4e6",
+"url": "https://www.jpost.com/middle-east/article-918110",
+"title": "Iraq’s prime minister shores up political support as he seeks to extend state authority",
+"summary": "Following talks with Kurdish officials, Iraqi Prime Minister Ali al-Zaidi held meetings with key Sunni and Shi'ite figures, including Iranian-backed figures, to consolidate security.",
+"ts": 1797241422,
 "date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750665",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797243337.2439995,
+"added": 1797242459.270326,
 "rank": 1,
 "priority": "normal",
-"update_of": "0137a6c0863c",
-"previous_post": {
-"id": "0137a6c0863c",
-"fa_title": "بریتانیا روسیه را عامل حمله سایبری به زیرساخت‌های انرژی خود معرفی کرد",
+"limited_access": false,
+"fa_title": "تلاش نخست‌وزیر عراق برای تحکیم قدرت دولت و مهار گروه‌های مسلح",
 "paras": [
-"دولت بریتانیا اعلام کرد که سازمان اطلاعات دولتی روسیه مسئول حمله سایبری به بخش انرژی این کشور در ماه ژوئن ۲۰۲۶ بوده است. این دومین حمله از این نوع است که به یک واحد سایبری روسیه نسبت داده می‌شود.",
-"اندی برنهام، نخست‌وزیر بریتانیا، با اشاره به اینکه لندن «تقریباً اطمینان» دارد این اقدام توسط «مرکز ۱۶»، واحد جاسوسی سایبری سرویس امنیت فدرال روسیه (FSB) انجام شده، آن را نخستین حمله دولتی روسیه به زیرساخت‌های انرژی بریتانیا خواند.",
-"این افشاگری در حالی صورت می‌گیرد که پیش‌تر اسناد اطلاعاتی بریتانیا نسبت به تشدید اقدامات خرابکارانه و حملات سایبری روسیه علیه متحدان ناتو هشدار داده بودند. این حمله سایبری مشابه حادثه‌ای است که پیش‌تر در لهستان رخ داده بود."
-]
-}
+"علی الزیدی، نخست‌وزیر عراق، در حال رایزنی با رهبران سیاسی و گروه‌های مختلف از جمله جریان‌های نزدیک به ایران است تا حمایت لازم برای گسترش اقتدار دولت، مبارزه با فساد و انحصار سلاح را جلب کند.",
+"در دیدارهای اخیر، مقامات عراقی از جمله رئیس پارلمان و رهبران گروه‌هایی مانند عصائب اهل‌الحق، بر لزوم پایبندی به قانون اساسی و حمایت از تلاش‌های فرمانده کل قوا برای حفظ حاکمیت ملی و بازگشت آوارگان تأکید کردند.",
+"چالش اصلی الزیدی تبدیل این حمایت‌های سیاسی به اقدامات عملی در میدان است، به‌ویژه در مناطقی که پیش‌تر تحت کنترل گروه‌های مسلح بوده و دولت اکنون در حال استقرار نیروهای نظامی در آن‌هاست."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "af40ed90d090",
+"url": "https://www.arabnews.com/world/malaysia-warns-neighbors-of-growing-israeli-intelligence-activity-3016385",
+"title": "Malaysia warns neighbors of growing Israeli intelligence activity",
+"summary": "KUALA LUMPUR: Prime Minister Anwar Ibrahim’s repeated warnings about increased Israeli intelligence operations in Southeast Asia reflect an urgent need to strengthen preparedness across the region, Malaysian security analysts say, citing growing vulnerability amid escalating tensions in the Middle East. In late November, Anwar said during an event in Penang that he had “asked the National Security Council to inform the public that the activities of Israel’s Mossad from bases in neighboring count",
+"ts": 1797243485.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797244250.3624694,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "هشدار مالزی نسبت به افزایش فعالیت‌های اطلاعاتی اسرائیل در منطقه",
+"paras": [
+"انور ابراهیم، نخست‌وزیر مالزی، با اشاره به افزایش فعالیت‌های موساد در کشورهای همسایه، نسبت به آسیب‌پذیری منطقه جنوب شرق آسیا در سایه تنش‌های خاورمیانه هشدار داد.",
+"تحلیلگران امنیتی مالزی معتقدند این هشدارها نشان‌دهنده نیاز فوری به تقویت آمادگی‌های امنیتی در سراسر منطقه است."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "539a6d8d4af0",
+"url": "https://defence-blog.com/u-s-navy-lines-up-small-business-to-upgrade-marine-ch-53-helicopters/",
+"title": "U.S. Navy lines up small business to upgrade Marine CH-53 helicopters",
+"summary": "The U.S. Navy is preparing to hire a small business to install upgrades on the U.S. Marine Corps’ fleet of CH-53E Super Stallion and CH-53K King Stallion heavy-lift helicopters, according to a presolicitation notice that Naval Air Systems Command posted on Dec. 11. Acting on behalf of the H-53 Heavy Lift Helicopters Program Office, known […]",
+"ts": 1797242260,
+"date_verified": true,
+"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4024.jpg",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797242459.2703278,
+"rank": 2,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "برنامه نیروی دریایی آمریکا برای ارتقای بالگردهای سنگین CH-53",
+"paras": [
+"نیروی دریایی آمریکا قصد دارد قراردادی را با یک شرکت کوچک برای نصب تجهیزات ارتقایی بر روی ناوگان بالگردهای سنگین CH-53E و CH-53K تفنگداران دریایی منعقد کند.",
+"این قرارداد شامل نصب کیت‌های تغییرات در سطح انبار، سیم‌کشی دائمی و تقویت‌های ساختاری برای تجهیز بالگردها به قابلیت‌های جدید است. انتظار می‌رود درخواست پیشنهادات در سال ۲۰۲۷ منتشر و قرارداد در همان سال منعقد شود.",
+"این اقدام در حالی صورت می‌گیرد که تفنگداران دریایی آمریکا در حال گذار از مدل قدیمی CH-53E به مدل جدید CH-53K هستند که از سال ۲۰۲۲ وارد تولید انبوه شده است."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
-"ready": [],
 "posted_titles": [
 "Trump urges ‘respect’ for Putin as UK vows to confront Russian leader at G20",
 "Iran war live: Araghchi says Tehran will never surrender to US pressure",
@@ -3111,7 +3144,7 @@
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 11,
+"gemini-3.1-flash-lite": 13,
 "gemini-3.6-flash": 2
 },
 "exhausted": {},
@@ -3129,7 +3162,7 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1797058867.5891879,
+"last_alert": 1797244336.0368626,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.6-flash"
@@ -4281,13 +4314,31 @@
 ],
 "format_version": 3,
 "short_format": false
+},
+{
+"id": "ac55cf1a1870",
+"url": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+"title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+"summary": "Prime Minister Gadi Eisenkot of Israel has advised taking a more circumspect approach on Iran than his predecessor, while recognizing that it poses a major threat.",
+"ts": 1797243898,
+"date_verified": true,
+"img": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg",
+"source": "New York Times",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797244250.3624678,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "رویکرد متفاوت آیزنکات نسبت به نتانیاهو در قبال پرونده ایران",
+"paras": [
+"گادی آیزنکات، نخست‌وزیر اسرائیل، با وجود اذعان به تهدیدات ایران، رویکردی محتاطانه‌تر و متفاوت از بنیامین نتانیاهو، نخست‌وزیر پیشین، در قبال این پرونده در پیش گرفته است."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"sent_times": [
-1797243337.6411045,
-1797243340.0466712,
-1797243342.404933
-],
+"sent_times": [],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
