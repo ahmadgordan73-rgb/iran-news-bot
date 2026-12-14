@@ -1,7 +1,5 @@
 {
 "seen": {
-"ba18d5c931af": 1796954460.0800397,
-"a31d1ae29dda": 1796954460.080042,
 "4d7ff1ade029": 1796955339.0487585,
 "599c8723b157": 1796955339.7592523,
 "15180578cbf2": 1796955339.7592537,
@@ -2825,12 +2823,20 @@
 "c1100007e024": 1797213651.7540178,
 "d89b6f8b8205": 1797213651.7540183,
 "22752a61be3d": 1797213651.7540188,
-"092d291d7720": 1797213651.7540193
+"092d291d7720": 1797213651.7540193,
+"519960703422": 1797214530.1528246,
+"85c67923d89e": 1797214530.1528778,
+"95f0ba5090c8": 1797214530.1528788,
+"07b331cc8180": 1797214530.1528797,
+"9bfcdf1d6f96": 1797214534.4548867,
+"c5cccba28228": 1797214534.454904,
+"77774f89e0a1": 1797214534.4549046,
+"686124bf3ff9": 1797214534.4549048,
+"48fc7bf0d334": 1797214534.4549053
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iraqi foreign minister: ‘Decision-making is coming back into Iraqi hands’",
 "Eisenkot taps former hostage czar Nitzan Alon as national security chief",
 "IRGC says five oil tankers exploded after hitting Hormuz naval mines today",
 "South Lebanon 'truce' could collapse any moment: Israel military",
@@ -2889,14 +2895,15 @@
 "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister",
 "Jewish candidate for UN secretary-general challenges claims of genocide in Gaza",
 "Trump: ‘I believe’ Saudi Arabia will join Abraham Accords, hopefully soon",
-"Netanyahu vows to fight government ‘without violence,’ toning down rhetoric as protests go on"
+"Netanyahu vows to fight government ‘without violence,’ toning down rhetoric as protests go on",
+"White House counsel clears Grenell of wrongdoing in pay-for-play Kennedy Center case"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 72,
+"gemini-3.1-flash-lite": 74,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -2925,17 +2932,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "4d486be0c393",
-"source": "Al Jazeera",
-"fa_title": "وزیر خارجه عراق: تصمیم‌گیری‌ها باید در دست عراقی‌ها باشد",
-"paras": [
-"فواد حسین، وزیر خارجه عراق، سیاست خارجی بغداد را مبتنی بر توازن دانست و تأکید کرد که حفظ روابط حسنه با ایالات متحده و ایران، حتی در زمان جنگ، به نفع تمامی عراقی‌ها و برای ثبات منطقه ضروری است.",
-"وی با اشاره به جایگاه اقتصادی و نظامی آمریکا و همسایگی ایران، تصریح کرد که عراق نباید ابزاری برای هیچ کشور خارجی باشد. به گفته او، حاکمیت ملی عراق در گرو حفظ استقلال در تصمیم‌گیری‌های سیاسی است.",
-"وزیر خارجه عراق تأکید کرد که بغداد برای حفظ ثبات منطقه‌ای، به دنبال حفظ موازنه میان این دو قدرت است و از تبدیل شدن به زمین بازی یا ابزار قدرت‌های خارجی خودداری خواهد کرد."
-],
-"fingerprint": "3d07c679f80c33ff128827198973219d57b9451ebb6e1068bac52d33003fa34e"
-},
 {
 "id": "d3360db8e6b0",
 "source": "ynet",
@@ -3551,6 +3547,16 @@
 "در پی تداوم این اعتراضات، ۱۶ نفر دیگر از معترضان راست‌گرا به دلیل مسدود کردن جاده‌ها بازداشت شدند. این بازداشت‌ها یک روز پس از آن صورت گرفت که ده‌ها نفر دیگر در جریان تظاهرات مشابه دستگیر شده بودند."
 ],
 "fingerprint": "aaa3a20e6025fedd4203fd1283efd0ac4bee745abb965d85576e90e5965cf056"
+},
+{
+"id": "9bfcdf1d6f96",
+"source": "Axios",
+"fa_title": "تبرئه ریک گرنل از اتهام فساد مالی در پرونده مرکز کندی",
+"paras": [
+"دفتر مشاور حقوقی کاخ سفید پس از بررسی اتهامات مطرح‌شده علیه ریک گرنل، سرپرست پیشین اطلاعات ملی آمریکا، اعلام کرد که ادعای «پرداخت در ازای نفوذ» در پرونده مرکز هنرهای نمایشی کندی قابل اثبات نیست. آلینا هبا، وکیل پیشین ترامپ، مدعی شده بود که گرنل مبلغی را که قرار بوده به عنوان کمک مالی از سوی همسرش به این مرکز اهدا شود، تصاحب کرده است.",
+"بررسی‌های ویل شارف، مشاور حقوقی کاخ سفید، نشان داد که انتقال ۱۷.۶ میلیون دلاری مورد بحث، مربوط به یک قرارداد تجاری قانونی میان دولت کنگو و یک شرکت دفاعی در تگزاس بوده و هیچ شواهدی مبنی بر انحراف این منابع مالی به سمت مرکز کندی یافت نشد. تیم حقوقی گرنل نیز اصالت پیامک‌های استنادی هبا را زیر سوال برده بود."
+],
+"fingerprint": "371eea275a15be4dc995ca28c4bc07eda5b73258a97ae09b0fc522d69c9daaf8"
 }
 ],
 "uncertain": [
@@ -4069,7 +4075,8 @@
 ],
 "sent_times": [
 1797213654.9634192,
-1797213657.422326
+1797213657.422326,
+1797214536.5332634
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
