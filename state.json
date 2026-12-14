@@ -1,19 +1,5 @@
 {
 "seen": {
-"676494ae6e32": 1796990451.615403,
-"17f757d1b68b": 1796990451.6154587,
-"40b54937bac0": 1796990451.6154597,
-"6c661ad28668": 1796990451.615461,
-"5a46d5cbda56": 1796990451.6154618,
-"51a2c157874e": 1796990452.6768043,
-"de1185e26610": 1796990452.676805,
-"bf56f2d1720d": 1796990452.6768053,
-"6d1a746b0ee0": 1796990452.676806,
-"9b8430dbd082": 1796990452.6768062,
-"76a809e171ef": 1796990452.6768064,
-"6dad49ea9c3b": 1796990452.6768072,
-"cba1604ecb4d": 1796990452.6768076,
-"b103665dece1": 1796990452.676808,
 "5e55de3dafc4": 1796991335.0182476,
 "d623b2c3e4ae": 1796991335.0188468,
 "25f4140081c9": 1796991335.9381294,
@@ -2822,7 +2808,24 @@
 "700df69d92ff": 1797248742.4120119,
 "f6170376c98f": 1797248742.412013,
 "6718e11e3423": 1797248742.4120135,
-"a4073f17ff42": 1797248742.4120138
+"a4073f17ff42": 1797248742.4120138,
+"967da7216050": 1797249649.82027,
+"2c5e3a9ae43f": 1797249649.8205447,
+"cceb44dd9d0f": 1797249649.8205457,
+"d500f8f6e304": 1797249649.8205469,
+"1610632d93f2": 1797249649.8205483,
+"0b24ef655316": 1797249649.820572,
+"d075c9e7dfaf": 1797249655.474662,
+"0002d48ad750": 1797249655.4746637,
+"72042ad7a79d": 1797249655.4746644,
+"fa30f624d08a": 1797249655.474665,
+"289c4a695c99": 1797249655.4746652,
+"a9d94e7dc1e9": 1797249655.4746659,
+"51bb2308fff8": 1797249655.4746664,
+"4fe97168f210": 1797249655.4746666,
+"d52fc95d9c69": 1797249655.474667,
+"5839aae08e95": 1797249655.4746675,
+"b9bcb13941cb": 1797249655.474668
 },
 "pending": [
 {
@@ -3157,86 +3160,95 @@
 "added": 1797248742.4120054,
 "rank": 3,
 "priority": "normal"
+},
+{
+"id": "72042ad7a79d",
+"url": "https://www.al-monitor.com/originals/2026/12/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines",
+"title": "Four tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+"summary": "DUBAI, Dec 14 (Reuters) - Four tankers caught fire in the eastern Strait of Hormuz on Monday, Iran's navy said in a statement cited by the semi-official Tasnim news agency, which blamed the incidents on naval mines. The fourth tanker had switched off its identification systems in an attempt to conceal its position before striking a mine, the navy's public relations office said. The navy said the Strait of Hormuz remained mined and closed to vessels it considers to be violating its restrictions, despite a statement by the US Central Command to the contrary.",
+"ts": 1797248792,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797249655.4746497,
+"rank": 0,
+"priority": "urgent",
+"update_of": "58e0215d9aa6",
+"previous_post": {
+"id": "58e0215d9aa6",
+"fa_title": "نیروی دریایی سپاه: سه نفتکش در تنگه هرمز با مین دریایی برخورد کردند",
+"paras": [
+"نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد که سه نفتکش در روز دوشنبه پس از برخورد با مین‌های دریایی در منطقه‌ای محدود در شرق تنگه هرمز دچار آتش‌سوزی شده و متوقف شدند. به گفته سپاه، این شناورها در زمان عبور از این منطقه، سیستم‌های راداری خود را خاموش کرده بودند.",
+"طبق گزارش سپاه، این حوادث در حالی رخ داده که برخی از این کشتی‌ها توسط هواپیماهای نظامی آمریکا اسکورت می‌شدند. بر اساس بیانیه اولیه، یکی از این نفتکش‌ها در بخش شرقی تنگه و دو کشتی دیگر در شمال جزیره غنام در نزدیکی شبه‌جزیره مسندم عمان، در مسیرهایی که ایران آن‌ها را غیرمجاز می‌داند، دچار حادثه شده‌اند.",
+"این در حالی است که فرماندهی مرکزی آمریکا (سنتکام) با رد ادعای برخورد کشتی‌ها با مین، اعلام کرد هیچ کشتی در مسیرهای بین‌المللی تنگه هرمز با مین برخورد نکرده است. آمریکا مدعی است که تمامی مسیرهای اصلی تردد در این تنگه پیش‌تر توسط نیروهای این کشور پاکسازی شده و همچنان امن هستند."
+]
 }
-],
-"ready": [
-{
-"id": "5edf7ae7dd99",
-"url": "https://defence-blog.com/german-drone-maker-quantum-systems-enters-polish-market/",
-"title": "German drone maker Quantum Systems enters Polish market",
-"summary": "Poland’s military will receive several dozen Vector AI reconnaissance drones from German manufacturer Quantum Systems before the end of the year, under a contract signed with the country’s Armament Agency, the company said Monday, in what it called its entry into the Polish defense market. The Armament Agency announced the signing on Saturday, saying the […]",
-"ts": 1797243402,
-"date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4026.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1797244250.3624704,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "ورود پهپادهای شناسایی آلمانی به ناوگان نظامی لهستان",
-"paras": [
-"آژانس تسلیحاتی لهستان قراردادی را برای خرید چندین پهپاد شناسایی «وکتور» از شرکت آلمانی «کوانتوم سیستمز» امضا کرد. این پهپادها که مجهز به هوش مصنوعی هستند، تا پیش از پایان سال ۲۰۲۶ تحویل نیروهای مسلح لهستان خواهند شد تا توانمندی‌های اطلاعاتی و نظارتی این کشور تقویت شود.",
-"این قرارداد شامل آموزش، پشتیبانی فنی و نرم‌افزار «موزاییک» برای یکپارچه‌سازی پهپادها با سیستم‌های فرماندهی ارتش لهستان است. شرکت کوانتوم سیستمز اعلام کرد که این پهپادها پیش‌تر در اوکراین عملیاتی شده‌اند و خرید آن توسط لهستان، بخشی از تلاش‌های ورشو برای مدرن‌سازی ارتش در برابر تهدیدات مرزی است.",
-"استفاده از این پهپادها با توجه به افزایش پروازهای غیرمجاز در حریم هوایی لهستان در مرز با روسیه و بلاروس اهمیت یافته است. این شرکت آلمانی پیش‌تر نیز قراردادهایی با ارتش آمریکا و استرالیا برای تأمین این پهپادهای عمودپرواز منعقد کرده بود."
-],
-"format_version": 3,
-"short_format": false
 },
 {
-"id": "646fbac83ba4",
-"url": "https://defence-blog.com/china-shows-off-copy-of-andurils-roadrunner-interceptor/",
-"title": "China shows off copy of Anduril’s Roadrunner interceptor",
-"summary": "China’s state-owned aircraft maker AVIC put a reusable drone interceptor called the PLFR-1 on display at Airshow China in Zhuhai this month, and images from the company’s stand show a design that looks almost exactly like Anduril’s Roadrunner, the American jet-powered interceptor unveiled three years ago. The PLFR-1 presented by the Aviation Industry Corporation of […]",
-"ts": 1797240923,
+"id": "5839aae08e95",
+"url": "https://www.timesofisrael.com/eu-sanctions-iran-guards-cyber-unit-over-october-cyberattacks-on-supermarkets/",
+"title": "EU sanctions Iran Guards cyber unit over October cyberattacks on supermarkets",
+"summary": "Sanctions target IRGC commanders and unit tasked with identifying targets for attacks that crippled refrigerators and caused several fires in France",
+"ts": 1797248022.0,
 "date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4020.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797241539.897107,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "رونمایی چین از پهپاد رهگیر مشابه مدل آمریکایی «رودرانر»",
-"paras": [
-"شرکت صنایع هوانوردی چین (AVIC) در نمایشگاه هوایی ژوهای از پهپاد رهگیر جدیدی با نام «PLFR-1» رونمایی کرد که شباهت ظاهری و فنی بسیاری به پهپاد رهگیر «رودرانر» ساخت شرکت آمریکایی «آندوریل» دارد. این سامانه چینی نیز مانند نمونه آمریکایی، قابلیت پرتاب عمودی و استفاده مجدد را دارد.",
-"پهپاد رودرانر که در سال ۲۰۲۳ توسط آندوریل معرفی شد، یک رهگیر جت‌موتور ارزان‌قیمت است که می‌تواند در صورت عدم برخورد با هدف، به پایگاه بازگشته و دوباره سوخت‌گیری کند. چین با معرفی این نسخه، به دنبال کاهش هزینه‌های پدافندی در برابر حملات پهپادی گسترده است.",
-"نمایشگاه هوایی ژوهای امسال شاهد نمایش بیش از ۱۰۰ سامانه ضدپهپادی بود که نشان‌دهنده تمرکز چین بر این حوزه است. پیش از این نیز طراحی‌های نظامی چین بارها با نمونه‌های غربی مقایسه شده بود، اما این بار کپی‌برداری از یک فناوری نوین رهگیری، توجه کارشناسان نظامی را به خود جلب کرده است."
-],
-"format_version": 3,
-"short_format": false
+"added": 1797249655.4746563,
+"rank": 1,
+"priority": "normal"
 },
 {
-"id": "900161825ebc",
-"url": "https://www.euronews.com/2026/12/14/rheinmetall-says-bundeswehr-rejected-10-ready-skyranger-air-defence-systems",
-"title": "Rheinmetall says Bundeswehr rejected 10 ready Skyranger air-defence systems",
-"summary": "According to the arms manufacturer, it could already have supplied 10 drone defence systems to the Bundeswehr. The ministry declined and maintains higher technical requirements.",
-"ts": 1797238981,
+"id": "51bb2308fff8",
+"url": "https://www.euronews.com/2026/12/14/us-saudi-nuclear-deal-faces-uncertainty-over-washingtons-demand-for-israel-recognition",
+"title": "US-Saudi nuclear deal faces uncertainty over Washington's demand for Israel recognition",
+"summary": "Washington wants Riyadh to recognise Israel before the 30-year nuclear agreement signed in July moves forward, while Saudi Arabia insists on a path to Palestinian statehood before establishing diplomatic ties.",
+"ts": 1797248707,
 "date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/03/33/37/1200x675_cmsv2_7b29f31a-0c50-541f-8c7f-1479c5fe447a-10033337.jpg",
+"img": "",
 "source": "Euronews",
 "country": "فرانسه",
 "lang": "انگلیسی",
-"added": 1797239740.039603,
+"added": 1797249655.474658,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "fa30f624d08a",
+"url": "https://www.al-monitor.com/originals/2026/12/eus-kallas-visit-israel-suggests-priorities-engagement",
+"title": "EU's Kallas to visit Israel, suggests priorities for engagement",
+"summary": "BRUSSELS, Dec 14 (Reuters) - European Union foreign policy chief Kaja Kallas said on Monday she plansto travel to Israel very soon, as the EU considers a reset with the new Israeli government. New Israeli Prime Minister Gadi Eisenkot and his government were sworn in last week, signaling a possible shift in the country's foreign policy. The new government \"gives a chance for a change in the region,\" Kallas told reporters ahead of a gathering of EU foreign ministers in Brussels, where Israel and the broader Middle East were on the agenda.",
+"ts": 1797248792,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797249655.4746594,
 "rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "امتناع ارتش آلمان از تحویل سامانه‌های پدافندی اسکای‌رنجر",
-"paras": [
-"ارتش آلمان از پذیرش ۱۰ سامانه پدافندی «اسکای‌رنجر» تولید شرکت راین‌متال که آماده تحویل بودند، خودداری کرد. مدیرعامل راین‌متال اعلام کرد که این سامانه‌ها از ماه اوت آماده استفاده بودند، اما وزارت دفاع آلمان به دلیل عدم انطباق کامل با الزامات فنی و وجود گزینه‌های جایگزین، این پیشنهاد را رد کرد.",
-"این تأخیر در حالی رخ می‌دهد که آلمان برای تجهیز تیپ ۴۵ خود در لیتوانی به سامانه‌های دفاع در برابر پهپاد نیاز مبرم دارد. وزارت دفاع آلمان مدعی است که سامانه‌های پیشنهادی محدودیت‌های عملکردی داشته‌اند و تحویل آن‌ها مزیت زمانی اندکی ایجاد می‌کرد، بنابراین ترجیح داده شد تا نسخه نهایی و منطبق با استانداردهای جدید ساخته شود.",
-"راین‌متال پیش‌تر متعهد شده بود که تحویل سری این سامانه‌ها را برای سال ۲۰۲۷ آغاز کند. با این حال، تغییر در الزامات فنی از جمله شاسی خودرو، نوع رادار و موشک‌های یکپارچه، روند توسعه را طولانی‌تر کرده است. ارتش آلمان همچنان به دنبال راهکاری برای پر کردن شکاف پدافندی خود تا زمان تحویل نهایی است."
-],
-"format_version": 3,
-"short_format": false
+"priority": "normal"
+},
+{
+"id": "b9bcb13941cb",
+"url": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+"title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+"summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+"ts": 1797245744,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797249655.4746606,
+"rank": 4,
+"priority": "normal"
 }
 ],
+"ready": [],
 "posted_titles": [
-"Trump hits back at Chicago’s bid to strip Andrew Jackson’s name from historic park",
-"Israel's security forces step up crackdown on Jewish nationalist crime in West Bank",
-"286,000 displaced families return home as Syria closes 549 camps",
 "Trump says he may veto defense spending bill if it restricts military action in Iran",
 "Tanker struck in Hormuz as Kuwait responds to hostile drone attacks",
 "Eisenkot asks EU to scrap planned sanctions on Israel, as bloc says ‘ready to reset’ ties",
@@ -3293,11 +3305,14 @@
 "Israel awards Elbit $500 million contract for aircraft-mounted laser system",
 "U.S. Navy lines up small business to upgrade Marine CH-53 helicopters",
 "IDF launches sweeping review of three years of war across six fronts, from Gaza to Iran",
-"Why has Iran struck Kuwait’s airbase again?"
+"Why has Iran struck Kuwait’s airbase again?",
+"Rheinmetall says Bundeswehr rejected 10 ready Skyranger air-defence systems",
+"German drone maker Quantum Systems enters Polish market",
+"China shows off copy of Anduril’s Roadrunner interceptor"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 19,
+"gemini-3.1-flash-lite": 20,
 "gemini-3.6-flash": 2
 },
 "exhausted": {},
@@ -3321,37 +3336,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "624b6d3b7c2b",
-"source": "New York Post",
-"fa_title": "واکنش تند ترامپ به تصمیم شیکاگو برای تغییر نام پارک اندرو جکسون",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، با انتقاد شدید از تصمیم مقامات شیکاگو برای حذف نام اندرو جکسون، هفتمین رئیس‌جمهور آمریکا، از یک پارک تاریخی، اعلام کرد که این اقدام با مخالفت خودِ جسی جکسون، فعال حقوق مدنی که قرار است نامش جایگزین شود، مواجه می‌شد. ترامپ ضمن دفاع از اندرو جکسون به عنوان یک قهرمان نظامی و رئیس‌جمهوری میهن‌پرست، این اقدام را زیر سوال برد.",
-"مقامات منطقه پارک‌های شیکاگو با استناد به برده‌داری اندرو جکسون و نقش او در جابجایی اجباری بومیان آمریکا، قصد دارند نام این پارک ۵۵۰ هکتاری را تغییر دهند. ترامپ که پیش‌تر نیز با تغییر نام‌های تاریخی مخالفت کرده بود، این اقدام را بخشی از تلاش‌های سیاسی دانست و تأکید کرد که می‌توان به شیوه‌های بهتری از جسی جکسون تجلیل کرد و نباید نام‌های نمادین تاریخی را از اماکن عمومی حذف کرد.",
-"در حالی که کمیسیون‌های مربوطه در حال بررسی این پیشنهاد هستند، ترامپ با به اشتراک‌گذاری گزارش‌ها در شبکه اجتماعی خود، این تغییر نام را غیرمنطقی خواند. این در حالی است که بنیاد اوباما و شهردار شیکاگو از این پیشنهاد حمایت کرده‌اند و قرار است رأی‌گیری نهایی در ماه فوریه انجام شود."
-],
-"fingerprint": "41c79c1138b8b51927a783d3d70bee87fe4d1d460ba463e83b1984df8fd1d4f0"
-},
-{
-"id": "0346881751e5",
-"source": "ynet",
-"fa_title": "تلاش نهادهای امنیتی اسرائیل برای مهار جرم و جنایت ملی‌گرایانه در کرانه باختری",
-"paras": [
-"نهادهای امنیتی اسرائیل از کاهش نسبی حوادث مرتبط با جرم و جنایت ملی‌گرایانه در کرانه باختری خبر دادند. این کاهش پس از استقرار نیروهای گارد مرزی در مناطق پرخطر و تشدید فعالیت‌های یک ستاد بین‌سازمانی جدید رخ داده است. با این حال، مقامات امنیتی تأکید دارند که هنوز برای قضاوت درباره پایدار بودن این روند زود است و آزمون اصلی، تداوم این کاهش در طول زمان خواهد بود.",
-"داده‌های منتشر شده نشان می‌دهد که پرونده‌های مربوط به جرایم ملی‌گرایانه در منطقه یهودا و سامره، از ۹۲۴ مورد در سال ۲۰۲۵ به ۲۳۷۳ مورد در سال ۲۰۲۶ افزایش یافته که رشدی ۱۵۷ درصدی را نشان می‌دهد. در مقابل، اقدامات قانونی نیز تشدید شده و تعداد کیفرخواست‌ها ۲۱۰ درصد و شمار بازداشت‌شدگان ۱۹۳ درصد رشد داشته است.",
-"در همین حال، تحقیقات درباره آتش‌سوزی کلیساها در روستاهای طیبه و عبود در جریان است. مقامات امنیتی اعلام کرده‌اند که در صورت عدم موفقیت در پیگیری‌های کیفری برای نگه داشتن مظنونان در بازداشت، استفاده از بازداشت اداری به عنوان یک گزینه روی میز قرار دارد؛ اقدامی که می‌تواند بحث‌های حقوقی و عمومی گسترده‌ای را در اسرائیل برانگیزد."
-],
-"fingerprint": "bfd42ad578d4e214ca52688f2a80fca7190d2993f4ed38b1bd0938893db178b1"
-},
-{
-"id": "f46531288246",
-"source": "Arab News",
-"fa_title": "بازگشت ۲۸۶ هزار خانواده سوری به خانه‌های خود با اجرای طرح سوریه بدون اردوگاه",
-"paras": [
-"دولت سوریه اعلام کرد در راستای طرح «سوریه بدون اردوگاه»، ۵۴۹ اردوگاه آوارگان تعطیل شده و ۲۸۶ هزار خانواده به مناطق اصلی زندگی خود بازگشته‌اند. این طرح با بودجه ۱.۹ میلیارد دلاری و با هدف پایان دادن به بحران آوارگی تا سال ۲۰۲۷، بر بازسازی زیرساخت‌ها و احیای خدمات عمومی متمرکز است و از سرمایه‌گذاری‌های دولتی و بین‌المللی بهره می‌برد."
-],
-"fingerprint": "e3c2d13e559f01dd9164794f688b9c3b0c4994989462a323668a61a65e94a667"
-},
 {
 "id": "3b6cb5ddda47",
 "source": "Al-Monitor",
@@ -3954,6 +3938,39 @@
 "پایگاه علی‌السالم که میزبان نیروهای آمریکایی است، از ابتدای درگیری‌ها در فوریه بارها هدف قرار گرفته است. در حالی که واشنگتن محاصره دریایی بنادر ایران را برای قطع درآمدهای نفتی ادامه می‌دهد، مقامات ایرانی تأکید کرده‌اند که در برابر فشارهای اقتصادی تسلیم نخواهند شد."
 ],
 "fingerprint": "6a6c4f8f2cd01e2d17e473f4392d7f17e3ab86272bb7af8e771b950ed057c927"
+},
+{
+"id": "900161825ebc",
+"source": "Euronews",
+"fa_title": "امتناع ارتش آلمان از تحویل سامانه‌های پدافندی اسکای‌رنجر",
+"paras": [
+"ارتش آلمان از پذیرش ۱۰ سامانه پدافندی «اسکای‌رنجر» تولید شرکت راین‌متال که آماده تحویل بودند، خودداری کرد. مدیرعامل راین‌متال اعلام کرد که این سامانه‌ها از ماه اوت آماده استفاده بودند، اما وزارت دفاع آلمان به دلیل عدم انطباق کامل با الزامات فنی و وجود گزینه‌های جایگزین، این پیشنهاد را رد کرد.",
+"این تأخیر در حالی رخ می‌دهد که آلمان برای تجهیز تیپ ۴۵ خود در لیتوانی به سامانه‌های دفاع در برابر پهپاد نیاز مبرم دارد. وزارت دفاع آلمان مدعی است که سامانه‌های پیشنهادی محدودیت‌های عملکردی داشته‌اند و تحویل آن‌ها مزیت زمانی اندکی ایجاد می‌کرد، بنابراین ترجیح داده شد تا نسخه نهایی و منطبق با استانداردهای جدید ساخته شود.",
+"راین‌متال پیش‌تر متعهد شده بود که تحویل سری این سامانه‌ها را برای سال ۲۰۲۷ آغاز کند. با این حال، تغییر در الزامات فنی از جمله شاسی خودرو، نوع رادار و موشک‌های یکپارچه، روند توسعه را طولانی‌تر کرده است. ارتش آلمان همچنان به دنبال راهکاری برای پر کردن شکاف پدافندی خود تا زمان تحویل نهایی است."
+],
+"fingerprint": "c13e69e4666095db7442bfdc24533def7f7e176faee3f9b1e97e0fab524b5e86"
+},
+{
+"id": "5edf7ae7dd99",
+"source": "Defence Blog",
+"fa_title": "ورود پهپادهای شناسایی آلمانی به ناوگان نظامی لهستان",
+"paras": [
+"آژانس تسلیحاتی لهستان قراردادی را برای خرید چندین پهپاد شناسایی «وکتور» از شرکت آلمانی «کوانتوم سیستمز» امضا کرد. این پهپادها که مجهز به هوش مصنوعی هستند، تا پیش از پایان سال ۲۰۲۶ تحویل نیروهای مسلح لهستان خواهند شد تا توانمندی‌های اطلاعاتی و نظارتی این کشور تقویت شود.",
+"این قرارداد شامل آموزش، پشتیبانی فنی و نرم‌افزار «موزاییک» برای یکپارچه‌سازی پهپادها با سیستم‌های فرماندهی ارتش لهستان است. شرکت کوانتوم سیستمز اعلام کرد که این پهپادها پیش‌تر در اوکراین عملیاتی شده‌اند و خرید آن توسط لهستان، بخشی از تلاش‌های ورشو برای مدرن‌سازی ارتش در برابر تهدیدات مرزی است.",
+"استفاده از این پهپادها با توجه به افزایش پروازهای غیرمجاز در حریم هوایی لهستان در مرز با روسیه و بلاروس اهمیت یافته است. این شرکت آلمانی پیش‌تر نیز قراردادهایی با ارتش آمریکا و استرالیا برای تأمین این پهپادهای عمودپرواز منعقد کرده بود."
+],
+"fingerprint": "e0221a0f402062d291a6ea7c80fe5427da45a6aa6edbd110a387538a3fcbfe86"
+},
+{
+"id": "646fbac83ba4",
+"source": "Defence Blog",
+"fa_title": "رونمایی چین از پهپاد رهگیر مشابه مدل آمریکایی «رودرانر»",
+"paras": [
+"شرکت صنایع هوانوردی چین (AVIC) در نمایشگاه هوایی ژوهای از پهپاد رهگیر جدیدی با نام «PLFR-1» رونمایی کرد که شباهت ظاهری و فنی بسیاری به پهپاد رهگیر «رودرانر» ساخت شرکت آمریکایی «آندوریل» دارد. این سامانه چینی نیز مانند نمونه آمریکایی، قابلیت پرتاب عمودی و استفاده مجدد را دارد.",
+"پهپاد رودرانر که در سال ۲۰۲۳ توسط آندوریل معرفی شد، یک رهگیر جت‌موتور ارزان‌قیمت است که می‌تواند در صورت عدم برخورد با هدف، به پایگاه بازگشته و دوباره سوخت‌گیری کند. چین با معرفی این نسخه، به دنبال کاهش هزینه‌های پدافندی در برابر حملات پهپادی گسترده است.",
+"نمایشگاه هوایی ژوهای امسال شاهد نمایش بیش از ۱۰۰ سامانه ضدپهپادی بود که نشان‌دهنده تمرکز چین بر این حوزه است. پیش از این نیز طراحی‌های نظامی چین بارها با نمونه‌های غربی مقایسه شده بود، اما این بار کپی‌برداری از یک فناوری نوین رهگیری، توجه کارشناسان نظامی را به خود جلب کرده است."
+],
+"fingerprint": "8f6e373b0ee63c54f356f6fee2a6127b5c4df510ae525b9ccdb899bcd7196bb8"
 }
 ],
 "uncertain": [
@@ -4493,9 +4510,9 @@
 }
 ],
 "sent_times": [
-1797247851.6912804,
-1797247854.2265527,
-1797247856.875822
+1797249655.9917836,
+1797249658.374031,
+1797249660.754305
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
