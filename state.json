@@ -1,8 +1,5 @@
 {
 "seen": {
-"516c0a6cab85": 1797030065.8205185,
-"1c928566f9cb": 1797030934.0081618,
-"b9561b2b6038": 1797030934.0084312,
 "1458a2b5c1eb": 1797030953.4054375,
 "777db20aae3c": 1797030953.4054382,
 "6ad2b0d5c70a": 1797030953.4054387,
@@ -2875,7 +2872,9 @@
 "5412038542bf": 1797289252.531601,
 "1a1ef05b6742": 1797289252.5316014,
 "2252e0b939a6": 1797289252.5316014,
-"e966a422181a": 1797289252.531602
+"e966a422181a": 1797289252.531602,
+"a285c356fd11": 1797290134.3603425,
+"a117aa13d5b1": 1797290134.3603435
 },
 "pending": [
 {
@@ -3083,81 +3082,24 @@
 "دونالد ترامپ، رئیس‌جمهور آمریکا اعلام کرد که ترکیه برای خرید تعداد قابل‌توجهی از جنگنده‌های اف-۳۵ ابراز تمایل کرده است. وی افزود که مذاکرات میان واشنگتن و آنکارا در این خصوص در جریان است."
 ]
 }
+},
+{
+"id": "a117aa13d5b1",
+"url": "https://nypost.com/2026/12/14/us-news/intelligence-agencies-pressure-campaign-kept-chinas-2020-election-interference-intel-from-congress-whistleblower/",
+"title": "‘Widespread’ CIA, ODNI ‘pressure campaign’ kept intel about China’s 2020 election interference from Congress: whistleblower",
+"summary": "One CIA analyst allegedly \"did not want to acknowledge China's possible election influence or interference in reporting because it would 'trigger policy responses' from the Trump Administration.\"",
+"ts": 1797289518,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2020-intel-chinese-election-interference-152148153.jpg?w%3D792",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797290134.3603396,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "0b7bdba5938f",
-"url": "https://www.ynetnews.com/article/r1kyqkrl7x",
-"title": "IDF strikes Hezbollah underground weapons sites deep inside Lebanon",
-"summary": "IDF says targets included former missile production facility in Beqaa Valley, where Hezbollah operatives recently identified; strikes intended to prevent terror group from rebuilding weapons production capabilities",
-"ts": 1797284968,
-"date_verified": true,
-"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2025/02/09/Hy3bnKLF1l/Hy3bnKLF1l_0_0_441_248_0_large.jpg",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797285660.6995416,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "حمله ارتش اسرائیل به مراکز زیرزمینی تولید تسلیحات حزب‌الله در لبنان",
-"paras": [
-"ارتش اسرائیل دوشنبه‌شب اعلام کرد که با هدایت اطلاعات نظامی، تاسیسات زیرزمینی حزب‌الله در دره بقاع لبنان را هدف قرار داده است. این مراکز شامل سایت‌هایی بوده که پیش‌تر برای تولید موشک استفاده می‌شدند.",
-"ارتش اسرائیل مدعی است که حزب‌الله از این اماکن برای ذخیره و ساخت تسلیحات راهبردی استفاده می‌کرده و این عملیات با هدف جلوگیری از بازیابی توان تولیدی این گروه انجام شده است.",
-"یکی از سایت‌های هدف‌گیری شده در منطقه مسکونی قرار داشت که ارتش اسرائیل با اشاره به گزارش‌های ساکنان محلی، حزب‌الله را به سوءاستفاده از زیرساخت‌های غیرنظامی متهم کرد."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "2e21d3affb1e",
-"url": "https://www.jpost.com/middle-east/article-918204",
-"title": "US Central Command congratulates Syria on anti-ISIS raid",
-"summary": "Syria captured high-profile ISIS operative Sulayman al-Agal on December 12. He is accused of a role in murdering a Jordanian pilot and killing Americans.",
-"ts": 1797287859,
-"date_verified": true,
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/750805",
-"source": "Jerusalem Post",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797288341.2300184,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تقدیر سنتکام از سوریه برای بازداشت یک عضو ارشد داعش",
-"paras": [
-"فرماندهی مرکزی ایالات متحده (سنتکام) از نیروهای امنیتی سوریه به دلیل بازداشت سلیمان العقال، از اعضای ارشد داعش در ۱۲ دسامبر، تقدیر کرد. او با جنایات متعددی از جمله قتل خلبان اردنی در سال ۲۰۱۵ و حمله سال ۲۰۱۹ در منبج مرتبط بوده است.",
-"این عملیات در حالی انجام شده که همکاری‌های نظامی میان واشینگتن و دمشق افزایش یافته است. سوریه پس از دیدار رئیس‌جمهور این کشور با دونالد ترامپ در نوامبر ۲۰۲۵، به ائتلاف جهانی ضد داعش پیوست و مذاکرات دوجانبه برای هماهنگی‌های امنیتی در جریان است.",
-"نیروهای امنیتی سوریه در روزهای اخیر عملیات‌های متعددی را علیه هسته‌های داعش در حلب، حسکه و رقه انجام داده‌اند که منجر به بازداشت چندین عضو این گروه شده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "8d2582812a38",
-"url": "https://www.defensedaily.com/final-fy-27-ndaa-backs-armys-ah-64-cut-includes-uh-60m-ch-47f-block-ii-plus-ups/army/",
-"title": "Final FY ‘27 NDAA Backs Army’s AH-64 Cut, Includes UH-60M, CH-47F Block II Plus-Ups",
-"summary": "Lawmakers have backed the Army’s proposed plan to reduce procurement of AH-64 Apache helicopters in the final version of the fiscal year 2027 National Defense Authorization Act, while authorizing a […]",
-"ts": 1797287332,
-"date_verified": true,
-"img": "https://www.defensedaily.com/wp-content/uploads/2023/10/apache-version65.png",
-"source": "Defense Daily",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797287451.2130775,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تصویب نهایی بودجه دفاعی ۲۰۲۷ آمریکا و تغییر در خرید بالگردها",
-"paras": [
-"در نسخه نهایی قانون مجوز دفاع ملی سال ۲۰۲۷، قانون‌گذاران آمریکایی با طرح ارتش برای کاهش خرید بالگردهای تهاجمی آپاچی موافقت کردند. در مقابل، بودجه بیشتری برای خرید بالگردهای بلک‌هاوک و شینوک اختصاص یافته است.",
-"طبق این مصوبه، ۲۵۰ میلیون دلار برای خرید شش فروند بالگرد UH-60M و ۳۸۱ میلیون دلار برای بالگردهای ترابری سنگین CH-47F در نظر گرفته شده است که پیش‌تر در لیست کاهش بودجه قرار داشتند.",
-"همچنین دونالد ترامپ، رئیس‌جمهور آمریکا، قطعنامه تداوم بودجه (CR) را امضا کرد که تامین مالی دولت را تا ۱۹ مارس تضمین می‌کند و شامل بودجه‌های اضافی برای بخش‌های مختلف است."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "fe8fd6ac5649",
 "url": "https://www.defensedaily.com/navy-establishes-new-9th-fleet/navy-usmc/",
@@ -3240,9 +3182,6 @@
 }
 ],
 "posted_titles": [
-"'I miss playing football': Israel has destroyed childhood in Gaza and replaced it with survival",
-"Russia Likely to Escalate Attacks on Ukraine and Avoid War With NATO, UK Intelligence Says",
-"EU, UK sanction Russia over hybrid attacks",
 "Analysis: From Washington to Miami: Saudi Arabia’s expanding role in global economy",
 "Coalition says attempted Houthi attack on civilian site in Riyadh thwarted",
 "Smoke rises near Riyadh tower after blast heard: AFP correspondent",
@@ -3299,11 +3238,14 @@
 "Lebanon judge acts on Beirut port blast: Who could be held responsible?",
 "Israel strikes Lebanon's Bekaa Valley for first time since September",
 "Live: PM meets Donald Trump at G20 meeting in Florida",
-"Israeli Air Force strikes underground Hezbollah weapons sites in Lebanon's Bekaa Valley, IDF says"
+"Israeli Air Force strikes underground Hezbollah weapons sites in Lebanon's Bekaa Valley, IDF says",
+"IDF strikes Hezbollah underground weapons sites deep inside Lebanon",
+"US Central Command congratulates Syria on anti-ISIS raid",
+"Final FY ‘27 NDAA Backs Army’s AH-64 Cut, Includes UH-60M, CH-47F Block II Plus-Ups"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 67,
+"gemini-3.1-flash-lite": 68,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
@@ -3335,39 +3277,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "3de0b8489036",
-"source": "Middle East Eye",
-"fa_title": "گزارش تکان‌دهنده از نابودی دوران کودکی در غزه",
-"paras": [
-"گزارش جدید سازمان «اسلامیک ریلیف» نشان می‌دهد که جنگ طولانی‌مدت در غزه، دوران کودکی را برای کودکان فلسطینی به بقای محض تبدیل کرده است. بر اساس این گزارش، کودکان غزه به دلیل فقدان اسباب‌بازی و محیط امن، بازی‌های خود را با بازسازی صحنه‌های بمباران، توزیع کمک‌ها و آوارگی جایگزین کرده‌اند و حتی در بازی‌هایشان از زبان بزرگسالان خسته استفاده می‌کنند.",
-"روان‌شناسان در غزه هشدار می‌دهند که تخریب زیرساخت‌ها و از دست دادن مکان‌های امن، منجر به فروپاشی روانی کودکان شده است. نزدیک به ۹۰ درصد مدارس غزه آسیب دیده یا تخریب شده‌اند و کودکان دیگر فضایی برای بازی یا احساس امنیت ندارند. بسیاری از کودکان در گفتگو با پژوهشگران، از دلتنگی برای عزیزان از دست رفته و مکان‌هایی که اکنون ویران شده‌اند، سخن می‌گویند.",
-"این گزارش با استناد به نظریات روان‌شناختی، تأکید می‌کند که آسیب اصلی تنها تهدید فیزیکی بمباران نیست، بلکه فروپاشی واقعیت درونی و اعتماد کودکان به جهان است. از زمان آغاز درگیری‌ها، صدها کودک کشته شده‌اند و روزانه بر شمار قربانیان افزوده می‌شود؛ وضعیتی که به گفته کارشناسان، خلوص دوران کودکی را به طور کامل آلوده کرده است."
-],
-"fingerprint": "0104883ab6929e4e9c0e54eb02ffcf9ceeb269ff61a1d8a25cacecf647899b03"
-},
-{
-"id": "3ce31cf60d7b",
-"source": "Military.com",
-"fa_title": "هشدار اطلاعاتی بریتانیا درباره تشدید حملات روسیه در ۲۰۲۷",
-"paras": [
-"نهادهای اطلاعاتی بریتانیا در ارزیابی جدید خود اعلام کردند روسیه در سال ۲۰۲۷ به دنبال تشدید جنگ در اوکراین و افزایش حملات ترکیبی در اروپا است، هرچند تمایلی به درگیری مستقیم با ناتو ندارد. ریچارد نایتون، رئیس ستاد دفاع بریتانیا، تأکید کرد که ولادیمیر پوتین با فعالیت‌های تهاجمی زیر آستانه جنگ، قصد تضعیف اتحاد غرب را دارد.",
-"همزمان با برگزاری اجلاس گروه ۲۰ در فلوریدا، دونالد ترامپ از پوتین برای حضور مجازی دعوت کرده است. ترامپ ضمن دفاع از این تصمیم، اعلام کرد که ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، به این نشست دعوت نشده است. این در حالی است که زلنسکی نسبت به تأخیر در دریافت سامانه‌های پدافندی پاتریوت و ناسامس از سوی آمریکا هشدار داده و وضعیت دفاعی کشورش را در برابر حملات موشکی روسیه آسیب‌پذیر خوانده است.",
-"در تحولی دیگر، تیپ ۳۴ تفنگداران دریایی اوکراین از استفاده از پهپادهای سنگین برای تخلیه یک سرباز بازنشسته از شهر اولشکی خبر داد. این منطقه تحت کنترل روسیه قرار دارد و تخلیه مذکور در چارچوب آتش‌بس موقتی انجام شده که طبق اعلام کاخ سفید، با میانجی‌گری ملانیا ترامپ صورت گرفته است."
-],
-"fingerprint": "866c3edba524db2ab014debb8d8a1801df52a2977c27f627c6d0288f632e2b5a"
-},
-{
-"id": "a0ccf71568cc",
-"source": "Politico Europe",
-"fa_title": "تحریم‌های جدید اتحادیه اروپا و بریتانیا علیه روسیه",
-"paras": [
-"اتحادیه اروپا و بریتانیا در اقدامی هماهنگ، تحریم‌های جدیدی را علیه روسیه اعمال کردند. این تحریم‌ها دستگاه اطلاعاتی و تبلیغاتی کرملین را هدف قرار داده و به‌طور مشخص یک واحد اطلاعاتی روسیه را که مسئول حملات سایبری به بخش انرژی بریتانیا بوده، نشانه رفته است.",
-"وزرای خارجه اتحادیه اروپا این محدودیت‌ها را علیه هشت فرد و سه نهاد دخیل در عملیات‌های دستکاری اطلاعات و مداخله خارجی تصویب کردند. این اقدامات در واکنش به تلاش‌های روسیه برای بی‌ثبات‌سازی کشورهای عضو اتحادیه اروپا و همچنین کشورهای ثالث مانند ارمنستان و مولداوی صورت گرفته است.",
-"گزارش‌ها حاکی از آن است که این تحریم‌ها بخشی از تلاش‌های گسترده‌تر غرب برای مقابله با فعالیت‌های ترکیبی روسیه است. پیش‌تر گمانه‌زنی‌هایی مبنی بر احتمال اعمال تحریم‌های بیشتر علیه فعالیت‌های سایبری و اطلاعاتی روسیه مطرح شده بود که اکنون با تصویب رسمی این بسته، اجرایی شده است."
-],
-"fingerprint": "8ab9276895fdfd6449557d32af9f4ab2f1e4eb9d5b9b188e418d7b67af650447"
-},
 {
 "id": "48e1dc71ee7f",
 "source": "Arab News",
@@ -3970,6 +3879,39 @@
 "به گفته ارتش، این تاسیسات در طول جنگ بارها هدف حمله قرار گرفته بودند و گزارش‌های محلی از ساکنان منطقه نیز در تصمیم‌گیری برای این عملیات نقش داشته است."
 ],
 "fingerprint": "cb57c9750a33b9017cb9ada7cfa1a70e340d49ab12f54b14a6d6fae238003137"
+},
+{
+"id": "0b7bdba5938f",
+"source": "ynet",
+"fa_title": "حمله ارتش اسرائیل به مراکز زیرزمینی تولید تسلیحات حزب‌الله در لبنان",
+"paras": [
+"ارتش اسرائیل دوشنبه‌شب اعلام کرد که با هدایت اطلاعات نظامی، تاسیسات زیرزمینی حزب‌الله در دره بقاع لبنان را هدف قرار داده است. این مراکز شامل سایت‌هایی بوده که پیش‌تر برای تولید موشک استفاده می‌شدند.",
+"ارتش اسرائیل مدعی است که حزب‌الله از این اماکن برای ذخیره و ساخت تسلیحات راهبردی استفاده می‌کرده و این عملیات با هدف جلوگیری از بازیابی توان تولیدی این گروه انجام شده است.",
+"یکی از سایت‌های هدف‌گیری شده در منطقه مسکونی قرار داشت که ارتش اسرائیل با اشاره به گزارش‌های ساکنان محلی، حزب‌الله را به سوءاستفاده از زیرساخت‌های غیرنظامی متهم کرد."
+],
+"fingerprint": "ba24f8072cb8eac90646d5be864280a1cc66bf294ce0e676a6e53335d1af8588"
+},
+{
+"id": "2e21d3affb1e",
+"source": "Jerusalem Post",
+"fa_title": "تقدیر سنتکام از سوریه برای بازداشت یک عضو ارشد داعش",
+"paras": [
+"فرماندهی مرکزی ایالات متحده (سنتکام) از نیروهای امنیتی سوریه به دلیل بازداشت سلیمان العقال، از اعضای ارشد داعش در ۱۲ دسامبر، تقدیر کرد. او با جنایات متعددی از جمله قتل خلبان اردنی در سال ۲۰۱۵ و حمله سال ۲۰۱۹ در منبج مرتبط بوده است.",
+"این عملیات در حالی انجام شده که همکاری‌های نظامی میان واشینگتن و دمشق افزایش یافته است. سوریه پس از دیدار رئیس‌جمهور این کشور با دونالد ترامپ در نوامبر ۲۰۲۵، به ائتلاف جهانی ضد داعش پیوست و مذاکرات دوجانبه برای هماهنگی‌های امنیتی در جریان است.",
+"نیروهای امنیتی سوریه در روزهای اخیر عملیات‌های متعددی را علیه هسته‌های داعش در حلب، حسکه و رقه انجام داده‌اند که منجر به بازداشت چندین عضو این گروه شده است."
+],
+"fingerprint": "9f62cb1acf4815655d3c0363aac7fb1684606f50ecc8171e6998565e59e01041"
+},
+{
+"id": "8d2582812a38",
+"source": "Defense Daily",
+"fa_title": "تصویب نهایی بودجه دفاعی ۲۰۲۷ آمریکا و تغییر در خرید بالگردها",
+"paras": [
+"در نسخه نهایی قانون مجوز دفاع ملی سال ۲۰۲۷، قانون‌گذاران آمریکایی با طرح ارتش برای کاهش خرید بالگردهای تهاجمی آپاچی موافقت کردند. در مقابل، بودجه بیشتری برای خرید بالگردهای بلک‌هاوک و شینوک اختصاص یافته است.",
+"طبق این مصوبه، ۲۵۰ میلیون دلار برای خرید شش فروند بالگرد UH-60M و ۳۸۱ میلیون دلار برای بالگردهای ترابری سنگین CH-47F در نظر گرفته شده است که پیش‌تر در لیست کاهش بودجه قرار داشتند.",
+"همچنین دونالد ترامپ، رئیس‌جمهور آمریکا، قطعنامه تداوم بودجه (CR) را امضا کرد که تامین مالی دولت را تا ۱۹ مارس تضمین می‌کند و شامل بودجه‌های اضافی برای بخش‌های مختلف است."
+],
+"fingerprint": "790a79006d53beb5ce0da5c30d7f27c7c4795c1df733dcbbd7383b65c3f9ea5e"
 }
 ],
 "uncertain": [
@@ -4533,9 +4475,9 @@
 }
 ],
 "sent_times": [
-1797288357.2704134,
-1797288359.723287,
-1797288362.1642168
+1797290134.9662285,
+1797290137.5466316,
+1797290140.168014
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
