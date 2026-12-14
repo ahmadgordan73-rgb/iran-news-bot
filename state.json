@@ -1,7 +1,5 @@
 {
 "seen": {
-"4f0c321be6c4": 1796964339.1301963,
-"3127abcb1031": 1796964339.1301987,
 "1377756ed354": 1796965261.3692167,
 "cee06cf43dba": 1796965261.369218,
 "9440242c842e": 1796965261.3692186,
@@ -2823,12 +2821,13 @@
 "ab386c35846f": 1797222646.901311,
 "f43cb06b0d59": 1797223534.192222,
 "a7bb7c91b83f": 1797223536.9252868,
-"7dc69c689f3e": 1797223536.9252882
+"7dc69c689f3e": 1797223536.9252882,
+"10b6de0787d1": 1797224450.4283247,
+"06218a3c86cc": 1797224450.428326
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"First Haredi draft dodger arrested under Eisenkot government, drawing ultra-Orthodox ire",
 "Trump to meet Israel's Eisenkot at Mar-a-Lago as he weighs Iran strikes",
 "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at least one Palestinian",
 "Eisenkot asks EU's Von der Leyen to drop planned sanctions on Israel",
@@ -2887,14 +2886,15 @@
 "Revealed: How an L.A. firm supplied phone-hacking ammo to an Israeli spyware maker",
 "Trump again urges Saudi Arabia to normalize relations with Israel",
 "Gaza civil defense says Israeli strikes kill 7, including young girl",
-"Trump ‘not happy’ with Houthi targeting of Saudi Arabia"
+"Trump ‘not happy’ with Houthi targeting of Saudi Arabia",
+"Kuwaiti authorities report drone interceptions early on Monday amid suspicions of renewed Iranian attacks"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 93,
+"gemini-3.1-flash-lite": 95,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -2923,17 +2923,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "9583bdf6aab9",
-"source": "ynet",
-"fa_title": "بازداشت نخستین فراری از خدمت حریدی‌ها در دولت آیزنکوت",
-"paras": [
-"پلیس اسرائیل روز یکشنبه یک فراری از خدمت سربازی از جامعه یهودیان ارتدوکس (حریدی) را در تقاطع اشل هناسی در نزدیکی شهرک تیفراح بازداشت کرد و تحویل پلیس نظامی داد. این نخستین بازداشت فراریان حریدی پس از آغاز به کار دولت گادی آیزنکوت است.",
-"شبکه اطلاع‌رسانی داخلی حریدی‌ها موسوم به «هشدار سیاه» با اعلام نام فرد بازداشت‌شده به عنوان «اسحاق الف»، از مراجعین و مردم خواست تا برای حمایت از وی حاضر شوند. سازمان «نوتنیم گاو» نیز پشتیبانی حقوقی از این طلبه یهودی را بر عهده گرفته است.",
-"اسحاق گلدکنوپف، وزیر مسکن و رهبر حزب یهودیت متحد توراتی، با انتقاد شدید از این بازداشت آن را شرم‌آور خواند و تاکید کرد هدف حزبش از پیوستن به کابینه جدید، پایان دادن به تعقیب قضایی طلاب حریدی و حل‌وفصل قانونی وضعیت خدمت آنان است."
-],
-"fingerprint": "09be77e3d5e6c25802a9dc5646aed573a76002a5aca9cac88ab24a883e28b964"
-},
 {
 "id": "83eebd9463b1",
 "source": "Axios",
@@ -3547,6 +3536,17 @@
 "رئیس‌جمهور آمریکا در این نشست همچنین مدعی شد که این گروه یمنی دیگر تمایلی به رویارویی با ایالات متحده ندارد."
 ],
 "fingerprint": "4e5df1b43aafb2d66ca4e02cafddca12e51c922a9b27e49134d8cd1bbff5dc99"
+},
+{
+"id": "06218a3c86cc",
+"source": "Euronews",
+"fa_title": "مقابله پدافند هوایی کویت با حملات پهپادی در بحبوحه تنش‌های منطقه‌ای",
+"paras": [
+"ارتش کویت بامداد دوشنبه از فعال شدن سامانه‌های پدافند هوایی این کشور برای مقابله با تهدیدات پهپادی خبر داد. در بیانیه رسمی ارتش آمده است که هرگونه صدای انفجار شنیده شده در مناطق مختلف، ناشی از عملکرد سامانه‌های پدافندی در رهگیری و انهدام اهداف متخاصم بوده است.",
+"گزارش‌های منطقه‌ای حاکی از آن است که این حملات پهپادی با هدف قرار دادن مراکز نظامی ایالات متحده در کویت صورت گرفته است. ادعا شده که تهران این مراکز را به حمایت از تلاش‌ها برای نقض محاصره تنگه هرمز و قاچاق نفت متهم کرده است.",
+"کویت که میزبان چندین پایگاه نظامی آمریکا است، در ماه‌های اخیر بارها هدف حملات پهپادی قرار گرفته است. این تحولات در حالی رخ می‌دهد که تنش‌ها میان ایران با ایالات متحده و اسرائیل از اواخر فوریه تشدید شده و کشورهای حوزه خلیج فارس را درگیر پیامدهای این درگیری‌ها کرده است."
+],
+"fingerprint": "bd4c0081c12071ffaefdfb1444efcea46f251e41cbf939322c38a02aafc9363e"
 }
 ],
 "uncertain": [
@@ -4064,9 +4064,7 @@
 }
 ],
 "sent_times": [
-1797222654.3477266,
-1797222656.7016385,
-1797222659.0567524
+1797224452.4530668
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
