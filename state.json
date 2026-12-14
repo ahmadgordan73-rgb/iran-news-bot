@@ -1,17 +1,5 @@
 {
 "seen": {
-"5ca95076dded": 1796961660.5614119,
-"326f2f4006f2": 1796961660.5615776,
-"69dbe4d2ca5b": 1796961660.5615785,
-"184f9f2d2c28": 1796961661.72491,
-"66b405a6093d": 1796961661.7249115,
-"51796cb1b3ac": 1796961661.724912,
-"6dfafa44bba4": 1796961661.724913,
-"86e140427296": 1796961661.7249136,
-"878c63b827c3": 1796961661.7249138,
-"922a95a8c9dc": 1796961661.7249146,
-"45be71b015cf": 1796961661.7249148,
-"66f93734cfcf": 1796961661.724915,
 "64820429ad88": 1796962538.23261,
 "77f288bda22a": 1796962538.2326636,
 "9c030bcffba2": 1796962556.9271872,
@@ -2829,12 +2817,12 @@
 "eab43dc95b7a": 1797219936.325662,
 "ce9b9fe9a7cc": 1797219940.5018501,
 "5fb00744d9ab": 1797219940.5018513,
-"8718636847d4": 1797219940.5018528
+"8718636847d4": 1797219940.5018528,
+"dd05abf22f12": 1797220865.9881666
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Jordan tells Israel positive change requires addressing previous government’s policies",
 "IRGC says it captured ‘intact’ US drone south of Qeshm Island",
 "Trump envoy sees opening for Israel-Turkey reconciliation, Syria deal under Eisenkot",
 "Eisenkot is expected to meet with Trump in Florida next week",
@@ -2893,14 +2881,15 @@
 "Trump says he may veto defense spending bill if it restricts military action in Iran",
 "Tanker struck in Hormuz as Kuwait responds to hostile drone attacks",
 "Eisenkot asks EU to scrap planned sanctions on Israel, as bloc says ‘ready to reset’ ties",
-"Home Front Command overhauls emergency alert system after lessons learned from Iran missile attacks"
+"Home Front Command overhauls emergency alert system after lessons learned from Iran missile attacks",
+"Iran's IRGC claims to have targeted US drone communication center in Kuwait - report"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 86,
+"gemini-3.1-flash-lite": 88,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -2929,15 +2918,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "dd1df43e5162",
-"source": "Arab News",
-"fa_title": "اردن: تغییر مثبت در روابط با اسرائیل نیازمند اصلاح سیاست‌های گذشته است",
-"paras": [
-"وزیر امور خارجه اردن در گفتگو با مقامات اسرائیلی تأکید کرد که هرگونه تغییر مثبت در روابط دوجانبه، مستلزم بازنگری و اصلاح سیاست‌های دولت پیشین اسرائیل است. در این رایزنی‌ها، بر تعهد به راهکار دو دولتی و مخالفت قاطع با هرگونه طرح برای جابجایی اجباری فلسطینیان تأکید شد."
-],
-"fingerprint": "f23610af8c27771b31529c00096335e252889fbe169c7af5f7b32f9b882b3f86"
-},
 {
 "id": "eba307eb4aa4",
 "source": "Middle East Eye",
@@ -3554,6 +3534,17 @@
 "در کنار تهدیدات نظامی متعارف، نهادهای امنیتی اسرائیل در حال بررسی سناریوهای غیرمتعارف از جمله تهدیدات شیمیایی منتسب به ایران هستند. اگرچه نگرانی‌هایی در این زمینه مطرح شده، اما هنوز تصمیمی برای توزیع تجهیزات حفاظتی یا ماسک گاز در سطح عمومی اتخاذ نشده است. همچنین، فرماندهی جبهه داخلی در حال اجرای برنامه‌های آمادگی گسترده برای مقابله با زلزله‌های احتمالی تا سال ۲۰۲۷ است."
 ],
 "fingerprint": "a03406875c442eaa3baed5f3ab9b2c6f33ba97d2df6d07feacc4abc280c91db0"
+},
+{
+"id": "dd05abf22f12",
+"source": "Jerusalem Post",
+"fa_title": "سپاه پاسداران مدعی هدف قرار دادن مرکز هدایت پهپادهای آمریکایی در کویت شد",
+"paras": [
+"خبرگزاری رسمی جمهوری اسلامی ایران، ایرنا، به نقل از سپاه پاسداران انقلاب اسلامی گزارش داد که این نیرو یک مرکز ارتباطی مورد استفاده برای هدایت پهپادهای آمریکایی در پایگاه هوایی علی السالم کویت را هدف قرار داده است. این نخستین حمله منتسب به ایران علیه اهداف در کویت طی هفته‌های اخیر محسوب می‌شود.",
+"پیش از این گزارش، ارتش کویت اعلام کرده بود که سامانه‌های پدافند هوایی این کشور در حال مقابله با تهدیدات پهپادی «خصمانه» هستند، اما جزئیات بیشتری در این باره ارائه نکرد. این تحولات در حالی رخ می‌دهد که تنش‌های منطقه‌ای بر سر امنیت مسیرهای انرژی افزایش یافته است.",
+"سپاه پاسداران همچنین مدعی شد که ایالات متحده اواخر یکشنبه شب یک حمله هوایی «ناموفق» علیه یک دکل مخابراتی در جزیره هنگام ایران انجام داده است. سپاه این اقدام را نقض حریم هوایی ایران توصیف کرده است."
+],
+"fingerprint": "e3a78988e6a898b034ed315e3e7da06f4ac03f713957b2d5bd6c00f3fd98f70b"
 }
 ],
 "uncertain": [
@@ -4071,8 +4062,7 @@
 }
 ],
 "sent_times": [
-1797219048.8436055,
-1797219944.3109791
+1797220867.9338694
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
