@@ -1,15 +1,5 @@
 {
 "seen": {
-"c3d585b8e8ec": 1796958943.1253648,
-"c6129a2b6705": 1796958943.125366,
-"9fffc3894371": 1796958943.1253667,
-"0c7fa9b4469d": 1796958943.125367,
-"be9a1084fc8f": 1796958943.1253679,
-"eab43dc95b7a": 1796959847.0107963,
-"5627016c1b19": 1796959847.0107975,
-"e68530675199": 1796959847.0107985,
-"265462af7a83": 1796959847.010799,
-"853e31026985": 1796959847.0107994,
 "152055561c53": 1796960735.7078187,
 "8591a1bbc3e5": 1796960735.7078192,
 "0f8bb98b46fe": 1796960735.7078195,
@@ -2832,12 +2822,23 @@
 "25765a0eba88": 1797218134.9282768,
 "4489f2482e30": 1797218134.928277,
 "0d5c54438ac3": 1797218134.9282775,
-"e8baa6c0eab1": 1797218134.9282777
+"e8baa6c0eab1": 1797218134.9282777,
+"35a2feef7d9b": 1797219043.195748,
+"c7e5ed87edef": 1797219043.1957574,
+"a38d935d5df1": 1797219043.1957595,
+"01cd62a411a6": 1797219043.1957612,
+"0349136f1ff6": 1797219043.195764,
+"3f758ebbc323": 1797219043.1957657,
+"8568ea82ff35": 1797219043.1960876,
+"4a7e2580d734": 1797219043.1960888,
+"f8ffe6d77503": 1797219046.8910177,
+"3987a5df63a1": 1797219046.891019,
+"7da51169f395": 1797219046.8910198,
+"11f8b6e0dbc7": 1797219046.8910203
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Jerusalem advances East Jerusalem light rail line despite Palestinian objections",
 "Six Palestinians killed in Gaza since Sunday morning, including a young girl",
 "Jordan tells Israel positive change requires addressing previous government’s policies",
 "IRGC says it captured ‘intact’ US drone south of Qeshm Island",
@@ -2896,14 +2897,15 @@
 "Israel's security forces step up crackdown on Jewish nationalist crime in West Bank",
 "286,000 displaced families return home as Syria closes 549 camps",
 "Trump says he may veto defense spending bill if it restricts military action in Iran",
-"Tanker struck in Hormuz as Kuwait responds to hostile drone attacks"
+"Tanker struck in Hormuz as Kuwait responds to hostile drone attacks",
+"Eisenkot asks EU to scrap planned sanctions on Israel, as bloc says ‘ready to reset’ ties"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 82,
+"gemini-3.1-flash-lite": 84,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -2932,16 +2934,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "9992db10a22d",
-"source": "Times of Israel",
-"fa_title": "پیشبرد پروژه قطار سبک شهری در قدس شرقی با وجود مخالفت‌ها",
-"paras": [
-"مقامات اسرائیلی پروژه احداث خط قهوه‌ای قطار سبک شهری را که محله‌های عرب‌نشین را به مرکز تجاری شرقی قدس متصل می‌کند، پیش می‌برند. این پروژه که سال‌ها تا تکمیل فاصله دارد، با مخالفت شدید مقامات فلسطینی مواجه شده است.",
-"مسئولان فلسطینی این طرح را اقدامی سیاسی با هدف تثبیت حضور اسرائیل در قدس شرقی می‌دانند، در حالی که اسرائیل بر جنبه‌های زیرساختی و توسعه شهری آن تأکید دارد."
-],
-"fingerprint": "0aa6cea50b4af6bb3574f62b1cd0fbaae71d90c48864763fb9fd26b64f7ae012"
-},
 {
 "id": "94dc80e74a83",
 "source": "Middle East Eye",
@@ -3557,6 +3549,16 @@
 "همزمان با این رویداد، سامانه‌های پدافند هوایی کویت نیز با آنچه حملات پهپادی خصمانه خوانده شده، مقابله کردند. این تحولات در حالی رخ می‌دهد که نگرانی‌ها نسبت به امنیت مسیرهای حیاتی انرژی در منطقه افزایش یافته است."
 ],
 "fingerprint": "1c605ce7193ec27e4ec8679fdb7e00f14c43d6d345ef898563ecf0f565d3792a"
+},
+{
+"id": "11f8b6e0dbc7",
+"source": "Times of Israel",
+"fa_title": "درخواست آیزنکات از اتحادیه اروپا برای لغو تحریم‌های احتمالی علیه اسرائیل",
+"paras": [
+"گادی آیزنکات، وزیر کابینه جنگ اسرائیل، در گفت‌وگویی با اورسولا فون در لاین، رئیس کمیسیون اروپا، از اتحادیه اروپا خواست تا برنامه‌های خود برای اعمال تحریم علیه اسرائیل را متوقف کند. او در این تماس بر لزوم بازسازی اعتماد میان طرفین تأکید کرد.",
+"در همین حال، اتحادیه اروپا اعلام کرده است که برای بازتنظیم روابط با اسرائیل آمادگی دارد. همچنین گزارش‌ها حاکی از آن است که کایا کالاس، مسئول سیاست خارجی اتحادیه اروپا، در آینده نزدیک به اسرائیل سفر خواهد کرد."
+],
+"fingerprint": "6c75d3b7ca02d3c0a104c2cd3c7c438235d46ede74ac03c28fd975917b2917f2"
 }
 ],
 "uncertain": [
@@ -4074,8 +4076,7 @@
 }
 ],
 "sent_times": [
-1797217254.4633346,
-1797218137.3019705
+1797219048.8436055
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
