@@ -2859,7 +2859,23 @@
 "6c99bd13759f": 1797288341.2300346,
 "4626e2ead553": 1797288341.2300346,
 "5af76aeccd32": 1797288341.2300355,
-"a30a6c2c554e": 1797288341.2300363
+"a30a6c2c554e": 1797288341.2300363,
+"b3500f97ae37": 1797289249.2313402,
+"b3d269801733": 1797289249.23135,
+"3db3fd0f1c01": 1797289249.2313516,
+"ff69e4a4fa35": 1797289249.2313526,
+"954a14d3f9c3": 1797289249.2313535,
+"d4dfcf631718": 1797289249.231464,
+"57d93d8acf28": 1797289249.2314754,
+"4e3deff57ab2": 1797289249.231507,
+"ec4f6ff521d0": 1797289252.5315983,
+"0048f6c1357e": 1797289252.5315995,
+"c2a2f1b7271f": 1797289252.5315998,
+"0d6a95071e73": 1797289252.5316002,
+"5412038542bf": 1797289252.531601,
+"1a1ef05b6742": 1797289252.5316014,
+"2252e0b939a6": 1797289252.5316014,
+"e966a422181a": 1797289252.531602
 },
 "pending": [
 {
@@ -3044,6 +3060,29 @@
 "added": 1797288341.230028,
 "rank": 7,
 "priority": "normal"
+},
+{
+"id": "e966a422181a",
+"url": "https://www.al-monitor.com/originals/2026/12/trump-says-turkey-made-deal-get-rid-russian-s-400s",
+"title": "Trump says Turkey made a deal to get rid of Russian S-400s",
+"summary": "By Steve Holland DORAL, Florida, Dec 14 (Reuters) - President Donald Trump said on Monday that Turkey has made a deal to get rid of its Russian S-400 missile defenses that paves the way for the possible and long-anticipated US sale of F-35 fighter jets to Ankara. Speaking to reporters on the sidelines of the G20 meeting in Doral, Florida, Trump said Turkey wanted to buy a large number of the F-35 stealth jets and that Washington and Ankara were negotiating on the issue.",
+"ts": 1797284789,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797289252.5315938,
+"rank": 0,
+"priority": "normal",
+"update_of": "b81ab60c3c90",
+"previous_post": {
+"id": "b81ab60c3c90",
+"fa_title": "تمایل ترکیه برای خرید جنگنده‌های اف-۳۵ از آمریکا",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا اعلام کرد که ترکیه برای خرید تعداد قابل‌توجهی از جنگنده‌های اف-۳۵ ابراز تمایل کرده است. وی افزود که مذاکرات میان واشنگتن و آنکارا در این خصوص در جریان است."
+]
+}
 }
 ],
 "ready": [
@@ -3264,7 +3303,7 @@
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 66,
+"gemini-3.1-flash-lite": 67,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
