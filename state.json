@@ -1,12 +1,5 @@
 {
 "seen": {
-"586980530726": 1796977846.1672487,
-"8d590ea1436c": 1796977846.16725,
-"930e6b21fd76": 1796977846.1672504,
-"132fef9c2da5": 1796977846.1672506,
-"e7d623f181b4": 1796977846.167251,
-"14d5a11b80c7": 1796977846.1672518,
-"45198d3776ed": 1796977846.167252,
 "83684d5b9cb7": 1796978734.7346613,
 "7bdedccb3cb7": 1796978735.4579697,
 "4fbccede7dac": 1796978735.4579706,
@@ -2822,9 +2815,47 @@
 "ca96ac4b4e45": 1797236152.7745414,
 "4390af984bd5": 1797236152.7745416,
 "e94f80056a17": 1797236152.7745426,
-"94367227559b": 1797236152.7745433
+"94367227559b": 1797236152.7745433,
+"14ee51a23065": 1797237052.1014566,
+"07927c94b5ea": 1797237052.1014755,
+"755fe7839344": 1797237053.3453758,
+"b435a2222b66": 1797237053.3453765,
+"bb60979c1a40": 1797237053.3453777,
+"9669949f623d": 1797237053.3453786,
+"3678e6b52ef3": 1797237053.3453789
 },
-"pending": [],
+"pending": [
+{
+"id": "755fe7839344",
+"url": "https://www.jpost.com/middle-east/iran-news/article-918108",
+"title": "Iranian lawmaker calls Azerbaijan 'half a country' as Iran bans nationals over alleged Israel ties",
+"summary": "According to the ministry, some of those on the list “operate under the guise of media activity,” while others are members of Azerbaijan’s State Committee on Work with Diaspora.",
+"ts": 1797236727,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797237053.3453693,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "9669949f623d",
+"url": "https://www.forbes.com/sites/guneyyildiz/2026/12/14/exxon-is-set-to-approve-nearly-45-billion-of-lng-away-from-hormuz/",
+"title": "Exxon Is Set To Approve Nearly $45 Billion Of LNG Away From Hormuz",
+"summary": "Exxon LNG plants planned in Mozambique and Papua New Guinea, nearly $45 billion with partners, show Asian buyers now value gas that avoids Hormuz.",
+"ts": 1797235200,
+"date_verified": true,
+"img": "https://imageio.forbes.com/specials-images/imageserve/6b1ef32296d094a193617522/0x0.jpg?width=960&precrop=3000%2C1687%2Cx0%2Cy155",
+"source": "Forbes",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797237053.345374,
+"rank": 1,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "41d5925342e3",
@@ -2848,30 +2879,6 @@
 ],
 "format_version": 3,
 "short_format": true
-},
-{
-"id": "db243889454a",
-"url": "https://www.ynetnews.com/article/s1pihwalql",
-"title": "Israel marks a decade of F-35I operations as it seeks to preserve its military edge",
-"summary": "From Lebanon to Iran, Israel’s F-35I Adir stealth fighters have flown thousands of combat sorties and reshaped the country's air warfare doctrine; the next challenge is preserving Israel’s technological advantage as rival nations seek similar capabilities",
-"ts": 1797234172,
-"date_verified": true,
-"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/HJBDjpwngmx/HJBDjpwngmx_2_0_1599_901_0_large.jpg",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797235256.37377,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "مرور ده سال عملیاتی شدن جنگنده‌های اف-۳۵ در نیروی هوایی اسرائیل",
-"paras": [
-"با گذشت ده سال از تحویل نخستین فروند از جنگنده‌های پنهان‌کار اف-۳۵ (آدیر) به اسرائیل، این ناوگان به یکی از ارکان اصلی دکترین عملیاتی نیروی هوایی این رژیم تبدیل شده و سورتی‌های پروازی متعددی از جمله عمیقاً در آسمان ایران انجام داده است.",
-"مقام‌های نیروی هوایی اسرائیل اعلام کردند یکی از مهم‌ترین دستاوردهای این جنگنده‌ها، ادغام موفقیت‌آمیز قابلیت‌های نسل پنجم با جنگنده‌های نسل چهارم و انجام ماموریت‌های ترکیبی حمله، جمع‌آوری اطلاعات و رهگیری پهپادها و جنگنده‌ها بوده است.",
-"چالش اصلی نیروی هوایی اسرائیل در دهه پیش رو، حفظ برتری تکنولوژیک، توسعه قابلیت‌های جدید بر اساس تجربیات عملیاتی و جلوگیری از دستیابی کشورهای متخاصم به جنگنده‌های مشابه نسل پنجم عنوان شده است."
-],
-"format_version": 3,
-"short_format": false
 },
 {
 "id": "b2b210a4f8f6",
@@ -2922,7 +2929,6 @@
 }
 ],
 "posted_titles": [
-"World leaders arrive for Trump-hosted G20, MbS cancels",
 "Defense officials suspect drone shot down last week over Syria was fired by Iran",
 "16 right-wing protesters arrested in renewed attempt to block Tel Aviv highway",
 "Foreign Press Association calls on Eisenkot to allow foreign journalists into Gaza",
@@ -2981,11 +2987,12 @@
 "Is the Trump administration abandoning Lebanon?",
 "Syrian, Iraqi security forces carry out counterterrorism operations against ISIS cells",
 "Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand",
-"Eisenkot vows Hamas to be ‘destroyed or disarmed’ within year-and-half"
+"Eisenkot vows Hamas to be ‘destroyed or disarmed’ within year-and-half",
+"Israel marks a decade of F-35I operations as it seeks to preserve its military edge"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 2,
+"gemini-3.1-flash-lite": 3,
 "gemini-3.6-flash": 1
 },
 "exhausted": {},
@@ -3009,16 +3016,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "3b66f5e1aa11",
-"source": "The New Arab",
-"fa_title": "لغو سفر ولیعهد عربستان به اجلاس گروه ۲۰ در فلوریدا",
-"paras": [
-"محمد بن سلمان، ولیعهد عربستان سعودی، سفر برنامه‌ریزی‌شده خود برای شرکت در اجلاس گروه ۲۰ به میزبانی دونالد ترامپ در فلوریدا را لغو کرد. این تصمیم در پی حملات شبه‌روزانه انصارالله یمن به عربستان گرفته شده است.",
-"اجلاس گروه ۲۰ در میامی آمریکا با حضور رهبران جهان از جمله شی جین‌پینگ برگزار می‌شود، اما ولادیمیر پوتین به صورت آنلاین در این نشست شرکت خواهد داشت و سرگئی لاوروف، وزیر خارجه روسیه، وارد فلوریدا شده است."
-],
-"fingerprint": "4e285fcd07d78ecb4bf2a8d34e595eb35b810cdc9589862a388f90eca67f7986"
-},
 {
 "id": "215011247b2d",
 "source": "Times of Israel",
@@ -3636,6 +3633,17 @@
 "این اقدام که از وعده‌های اصلی کارزار انتخاباتی وی بوده، هم‌زمان با آغاز بکار او به عنوان جانشین بنیامین نتانیاهو، نشان‌دهنده موضع‌گیری سیاستی مهم کابینه جدید است."
 ],
 "fingerprint": "690da78755625b0bef45e6cccc471114b0d8ceae4db4fbcc8d604c09132c2799"
+},
+{
+"id": "db243889454a",
+"source": "ynet",
+"fa_title": "مرور ده سال عملیاتی شدن جنگنده‌های اف-۳۵ در نیروی هوایی اسرائیل",
+"paras": [
+"با گذشت ده سال از تحویل نخستین فروند از جنگنده‌های پنهان‌کار اف-۳۵ (آدیر) به اسرائیل، این ناوگان به یکی از ارکان اصلی دکترین عملیاتی نیروی هوایی این رژیم تبدیل شده و سورتی‌های پروازی متعددی از جمله عمیقاً در آسمان ایران انجام داده است.",
+"مقام‌های نیروی هوایی اسرائیل اعلام کردند یکی از مهم‌ترین دستاوردهای این جنگنده‌ها، ادغام موفقیت‌آمیز قابلیت‌های نسل پنجم با جنگنده‌های نسل چهارم و انجام ماموریت‌های ترکیبی حمله، جمع‌آوری اطلاعات و رهگیری پهپادها و جنگنده‌ها بوده است.",
+"چالش اصلی نیروی هوایی اسرائیل در دهه پیش رو، حفظ برتری تکنولوژیک، توسعه قابلیت‌های جدید بر اساس تجربیات عملیاتی و جلوگیری از دستیابی کشورهای متخاصم به جنگنده‌های مشابه نسل پنجم عنوان شده است."
+],
+"fingerprint": "34ce21ba0315af67eb38f004acd3426b2fc890ecdaed7b5b145fd808824f0fa6"
 }
 ],
 "uncertain": [
@@ -4154,7 +4162,8 @@
 ],
 "sent_times": [
 1797236160.5727925,
-1797236163.1148021
+1797236163.1148021,
+1797237054.0108879
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
