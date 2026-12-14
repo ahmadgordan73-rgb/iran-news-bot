@@ -1,11 +1,5 @@
 {
 "seen": {
-"19f1765c2beb": 1796946336.9862869,
-"99a3248b28b1": 1796946336.9863787,
-"cb2ea303fa5e": 1796946339.6976316,
-"2fbdcebfa6a6": 1796946339.6976328,
-"750273312229": 1796946339.6976333,
-"616dd88671c3": 1796946339.697634,
 "8db2b1c7df2b": 1796947277.6820424,
 "6d2d6b68f65a": 1796947277.682043,
 "b602f06abfda": 1796947277.6820436,
@@ -2836,7 +2830,15 @@
 "66e3aa7d1fd8": 1797205533.156631,
 "a4a83cf22bbe": 1797205533.1567793,
 "2e1798596fd7": 1797205535.286505,
-"d5b4d516aaac": 1797205535.2865062
+"d5b4d516aaac": 1797205535.2865062,
+"8275c51d6eb6": 1797206457.0001495,
+"4009237c62d2": 1797206457.0001507,
+"51d724e7698f": 1797206457.0001514,
+"7d192c454aa1": 1797206457.0001526,
+"15d39a5db8af": 1797206457.000153,
+"bf9271d97c17": 1797206457.0001538,
+"07d941c432d1": 1797206457.0001543,
+"a285ed312813": 1797206457.0001552
 },
 "pending": [
 {
@@ -2853,93 +2855,40 @@
 "added": 1797205535.2865012,
 "rank": 0,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "9ad66faacb8f",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-houthis-attacked-taiz-hospital",
-"title": "Yemeni forces say Houthis attacked Taiz hospital",
-"summary": "Yemeni forces say Houthis attacked Taiz hospital Yemen’s Saudi-backed government forces reported on Sunday that the Houthis attacked al-Thawra Hospital in the city of Taiz. Spokesperson Majed al-Nazili said in a post on X that the attack violated international humanitarian law, which provides special protections for medical facilities and other civilian sites not used in combat.",
-"ts": 1797203392,
+"id": "4009237c62d2",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/four-houthi-ballistic-missiles-target-yemens-marib-city",
+"title": "Four Houthi ballistic missiles target Yemen's Marib city",
+"summary": "Four Houthi ballistic missiles target Yemen's Marib city Four ballistic missiles fired by Houthi forces have struck Yemen’s Marib city, the Marib media office reported on Sunday. This comes after Yemen’s Saudi-backed government forces said that they killed or wounded at least 271 Houthi commanders and fighters in 1,057 “precision” operations in recent hours.",
+"ts": 1797205991,
 "date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261213__E2DC3EQ__v1__HighRes__IsraelPoliticsDiplomacy_0.jpg",
+"img": "",
 "source": "Middle East Eye",
 "country": "بریتانیا",
 "lang": "انگلیسی",
-"added": 1797203743.9402375,
+"added": 1797206457.0001426,
 "rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "حمله نیروهای انصارالله یمن به بیمارستان الثوره در تعز",
-"paras": [
-"نیروهای دولتی یمن مورد حمایت عربستان سعودی اعلام کردند که نیروهای انصارالله یمن بیمارستان الثوره را در شهر تعز هدف حمله قرار داده‌اند.",
-"ماجد النزیلی، سخنگوی این نیروها، با انتشار پیامی در شبکه اجتماعی ایکس تأکید کرد که این اقدام ناقض حقوق بین‌الملل بشردوستانه است.",
-"وی افزود بر اساس قوانین بین‌المللی، مراکز درمانی و تأسیسات غیرنظامی که در جنگ استفاده نمی‌شوند، از حفاظت‌های ویژه برخوردار هستند."
-],
-"format_version": 3,
-"short_format": false
+"priority": "normal"
 },
 {
-"id": "58dc60a7b4e6",
-"url": "https://www.haaretz.com/israel-news/2026-12-14/ty-article/.premium/netanyahu-trial-hearings-canceled-this-week-as-prosecution-weighs-plea-deal/000001a2-7140-de27-affe-f15c0ba20000",
-"title": "Netanyahu trial hearings canceled this week as prosecution weighs plea deal",
-"summary": "The court granted prosecutors time to discuss the judges' proposal to reconsider several charges and told both sides to be ready to resume hearings next Sunday. Defense attorney Amit Hadad agreed to the request",
-"ts": 1797203466,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-7140-de27-affe-f15c0caa0000/e6/2f/dbca6fec4dcfb34fd42a3aca845e/291424.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797204659.3098967,
-"rank": 2,
-"priority": "normal",
-"update_of": "e6433ad6f5d8",
-"previous_post": {
-"id": "e6433ad6f5d8",
-"fa_title": "لغو مجدد جلسات دادگاه رسیدگی به پرونده فساد نتانیاهو",
-"paras": [
-"جلسات دادگاه رسیدگی به پرونده‌های فساد بنیامین نتانیاهو برای هفته آینده نیز بار دیگر لغو شد.",
-"این تصمیم پس از آن اتخاذ شد که قضات ماه گذشته از دادستان‌ها خواستند از بخش عمده اتهامات صرف‌نظر کنند و دو طرف پرونده را به سمت جمع‌بندی هدایت کردند."
-]
-},
-"limited_access": true,
-"fa_title": "لغو جلسات دادگاه نتانیاهو برای بررسی پیشنهاد قضات جهت کاهش اتهامات",
-"paras": [
-"دادگاه منطقه‌ای اورشلیم با درخواست دادستان‌ها مبنی بر لغو جلسات رسیدگی به پرونده فساد بنیامین نتانیاهو در هفته جاری موافقت کرد. این توقف به منظور فراهم شدن فرصت برای طرفین جهت بررسی پیشنهاد قضات در خصوص بازنگری در بخش عمده‌ای از اتهامات صورت گرفته است.",
-"وکیل مدافع نتانیاهو با این درخواست موافقت کرده و دادگاه اعلام کرد که طرفین باید برای ازسرگیری جلسات در روز یکشنبه آینده آماده باشند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "f5ab0364387d",
-"url": "https://www.timesofisrael.com/norways-fm-says-very-ready-to-give-eisenkot-government-a-chance-hopes-to-visit-israel/",
-"title": "Norway’s FM says ‘very ready’ to give Eisenkot government a chance, hopes to visit Israel",
-"summary": "After years of distrust, Espen Barth Eide says new leadership showing promising signs, adds that it is 'very understandable' that Israel opposes Palestinian statehood at this time",
-"ts": 1797203201.0,
+"id": "bf9271d97c17",
+"url": "https://www.arabnews.com/world/canadas-carney-stood-up-to-trump-now-hes-bringing-the-global-clout-that-followed-to-the-g20-3016373",
+"title": "Canada’s Carney stood up to Trump. Now, he’s bringing the global clout that followed to the G20",
+"summary": "Canadian Prime Minister Mark Carney arrives at the G20 summit in Florida bolstered by Canada's recent trade agreements and a growing global presence, potentially challenging President Trump amid a backdrop of strained U.S.-Canada relations. Carney aims to advocate for new international rules regarding artificial intelligence while balancing domestic expectations to stand firm against U.S. demands.",
+"ts": 1797205414.0,
 "date_verified": true,
 "img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
+"source": "Arab News",
+"country": "عربستان",
 "lang": "انگلیسی",
-"added": 1797204659.3099,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "وزیر خارجه نروژ: آماده تعامل با دولت آیزنکوت هستیم",
-"paras": [
-"اسپن بارت ایده، وزیر خارجه نروژ، با بیان اینکه رهبری جدید اسرائیل نشانه‌های امیدوارکننده‌ای از خود بروز داده است، اعلام کرد که کشورش آماده است به دولت آیزنکوت فرصت تعامل بدهد.",
-"وی همچنین با اشاره به مخالفت اسرائیل با تشکیل دولت فلسطینی در شرایط کنونی، این موضع‌گیری را برای تل‌آویو قابل درک دانست و ابراز امیدواری کرد که بتواند در آینده نزدیک به اسرائیل سفر کند."
-],
-"format_version": 3,
-"short_format": true
+"added": 1797206457.0001473,
+"rank": 1,
+"priority": "normal"
 }
 ],
+"ready": [],
 "posted_titles": [
-"Can Eisenkot end Israel's collision course with Arab states?",
-"Serbia: Smoke still rises over Barič a day after blasts kill 13 and injure 1,800",
-"Judge Block’s Trump’s Planned Closure Of D.C. Golf Course",
 "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
 "Eisenkot coalition MK calls to include Abbas' United Arab List in government",
 "Syrian security force member killed in operation against Daesh in Aleppo",
@@ -2996,14 +2945,17 @@
 "Hearings in Netanyahu’s corruption trial canceled again for upcoming week",
 "Why is Lula meeting Xi, Carney and Sheinbaum at Trump’s G20?",
 "UN chief calls for new Israeli government to allow Gaza aid in",
-"Aston Martin F1 team ends relationship with attack drone maker Ondas Inc."
+"Aston Martin F1 team ends relationship with attack drone maker Ondas Inc.",
+"Yemeni forces say Houthis attacked Taiz hospital",
+"Netanyahu trial hearings canceled this week as prosecution weighs plea deal",
+"Norway’s FM says ‘very ready’ to give Eisenkot government a chance, hopes to visit Israel"
 ],
 "usage": {
 "day": "2026-12-13",
 "gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 13,
 "gemini-3.8-flash": 16,
-"gemini-3.1-flash-lite": 58,
+"gemini-3.1-flash-lite": 59,
 "gemini-3.6-flash": 2
 },
 "exhausted": {
@@ -3032,36 +2984,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "3e7e080b881f",
-"source": "Haaretz",
-"fa_title": "سیگنال‌های مثبت مصر و امارات به تل‌آویو پس از برکناری نتانیاهو",
-"paras": [
-"گفت‌وگوهای تلفنی یائیر لاپید با همتایان مصری و اماراتی و دعوت آنها برای دیدار در آینده نزدیک، نشان‌دهنده تمایل این کشورها به تعامل با گادی آیزنکوت است.",
-"تاکید مجدد وزیر خارجه مصر بر پایبندی به معاهده صلح نشان می‌دهد کشورهای عربی عمدتاً به دلیل کنار رفتن بنیامین نتانیاهو، به نخست‌وزیر جدید فرصت همکاری می‌دهند."
-],
-"fingerprint": "83e37a83650a062d9e61750a101cd21154329273c8b7f2f45cffc8366f2ea2f6"
-},
-{
-"id": "a23835105eb5",
-"source": "Euronews",
-"fa_title": "افزایش تلفات انفجار کارخانه مهمات‌سازی صربستان به ۱۳ کشته و ۱۸۰۰ زخمی",
-"paras": [
-"با کشف دو جسد دیگر در جریان عملیات آواربرداری کارخانه مواد منفجره باریچ در حومه بلگراد، شمار کشته‌شدگان این سانحه به ۱۳ تن افزایش یافت. در پی این حادثه، سه روز عزای عمومی در صربستان اعلام شده است.",
-"نزدیک به ۱۸۰۰ نفر برای درمان به مراکز درمانی مراجعه کرده‌اند که از این میان حدود ۱۸۰ نفر بستری و ۱۴ نفر در بخش مراقبت‌های ویژه تحت نظر قرار دارند. همچنین بیمارستان‌های پایتخت بیش از ۶۰۰ مجروح از جمله ۶۰ کودک را پذیرش کردند که ۲۴ کودک بستری شدند.",
-"تصاویر هوایی نشان‌دهنده تخریب گسترده در این مجموعه صنعتی واقع در ساحل رود ساوا است و در حالی که تیم‌های تخصصی به تفتیش خانه‌های آسیب‌دیده ادامه می‌دهند، نزدیک به ۶ هزار نفر از ساکنان منطقه همچنان بی‌خانمان هستند."
-],
-"fingerprint": "e7c0eec62ede06393c7ebd188b8ae24572e438fc5b1dce0d6aa1730a0601a67d"
-},
-{
-"id": "aab7adfd524e",
-"source": "Forbes",
-"fa_title": "حکم دادگاه علیه طرح ترامپ برای تعطیلی یک زمین گلف در واشنگتن",
-"paras": [
-"یک قاضی دادگاه، طرح دونالد ترامپ برای تعطیلی یک زمین گلف شهرداری در واشنگتن دی‌سی را مسدود کرد. ترامپ قصد داشت این مجموعه را برای برگزاری مسابقات در سطح قهرمانی بازسازی کند."
-],
-"fingerprint": "a336a7e3a244429c2c81784918dfb44c47bd090632154238a166f7586e899fb1"
-},
 {
 "id": "d633f9837601",
 "source": "Al Jazeera",
@@ -3653,6 +3575,37 @@
 "این تصمیم پس از انتشار گزارش‌هایی در رسانه‌های بریتانیایی مبنی بر خروج برخی کارکنان این مجموعه اتخاذ شده است. تیم استون مارتین جزئیات بیشتری درباره دلایل دقیق این قطع همکاری ارائه نکرده است."
 ],
 "fingerprint": "9d38329921d13ddbc9f3193dbef52b41b6e773862c59740b625dcd754d9b47b7"
+},
+{
+"id": "9ad66faacb8f",
+"source": "Middle East Eye",
+"fa_title": "حمله نیروهای انصارالله یمن به بیمارستان الثوره در تعز",
+"paras": [
+"نیروهای دولتی یمن مورد حمایت عربستان سعودی اعلام کردند که نیروهای انصارالله یمن بیمارستان الثوره را در شهر تعز هدف حمله قرار داده‌اند.",
+"ماجد النزیلی، سخنگوی این نیروها، با انتشار پیامی در شبکه اجتماعی ایکس تأکید کرد که این اقدام ناقض حقوق بین‌الملل بشردوستانه است.",
+"وی افزود بر اساس قوانین بین‌المللی، مراکز درمانی و تأسیسات غیرنظامی که در جنگ استفاده نمی‌شوند، از حفاظت‌های ویژه برخوردار هستند."
+],
+"fingerprint": "f16f6cb72b953ffbc3e8f90574369c76f51bc4bc4da16cc1633b8808402314bc"
+},
+{
+"id": "58dc60a7b4e6",
+"source": "Haaretz",
+"fa_title": "لغو جلسات دادگاه نتانیاهو برای بررسی پیشنهاد قضات جهت کاهش اتهامات",
+"paras": [
+"دادگاه منطقه‌ای اورشلیم با درخواست دادستان‌ها مبنی بر لغو جلسات رسیدگی به پرونده فساد بنیامین نتانیاهو در هفته جاری موافقت کرد. این توقف به منظور فراهم شدن فرصت برای طرفین جهت بررسی پیشنهاد قضات در خصوص بازنگری در بخش عمده‌ای از اتهامات صورت گرفته است.",
+"وکیل مدافع نتانیاهو با این درخواست موافقت کرده و دادگاه اعلام کرد که طرفین باید برای ازسرگیری جلسات در روز یکشنبه آینده آماده باشند."
+],
+"fingerprint": "025f63799f132279e44e7a3cdc307629a42395b9f865ad22e7e7477b4a8dbaf0"
+},
+{
+"id": "f5ab0364387d",
+"source": "Times of Israel",
+"fa_title": "وزیر خارجه نروژ: آماده تعامل با دولت آیزنکوت هستیم",
+"paras": [
+"اسپن بارت ایده، وزیر خارجه نروژ، با بیان اینکه رهبری جدید اسرائیل نشانه‌های امیدوارکننده‌ای از خود بروز داده است، اعلام کرد که کشورش آماده است به دولت آیزنکوت فرصت تعامل بدهد.",
+"وی همچنین با اشاره به مخالفت اسرائیل با تشکیل دولت فلسطینی در شرایط کنونی، این موضع‌گیری را برای تل‌آویو قابل درک دانست و ابراز امیدواری کرد که بتواند در آینده نزدیک به اسرائیل سفر کند."
+],
+"fingerprint": "8c585a48eb66b167ee259c61acc4024ddb5e71ad9e2f751772b4c80242e8e771"
 }
 ],
 "uncertain": [
@@ -4170,9 +4123,9 @@
 }
 ],
 "sent_times": [
-1797204664.0478015,
-1797204667.791272,
-1797204670.3520927
+1797206457.4434817,
+1797206459.8623004,
+1797206462.3147888
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
