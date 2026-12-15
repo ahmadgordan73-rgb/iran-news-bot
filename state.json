@@ -1,8 +1,5 @@
 {
 "seen": {
-"85fce92ddad9": 1797036332.033653,
-"b4c391187d37": 1797036332.0336862,
-"192264faa8bc": 1797036332.033819,
 "c5ecad2cace9": 1797036338.6481895,
 "ca3b578e0293": 1797036338.6481907,
 "3536e2f26aa3": 1797036338.648191,
@@ -2877,7 +2874,17 @@
 "5b4b2fffd327": 1797294654.9904404,
 "48d4c295dc7f": 1797294654.9904408,
 "48195a4eca2c": 1797294654.9904416,
-"d70a1bfb1386": 1797294654.990442
+"d70a1bfb1386": 1797294654.990442,
+"dc581d741684": 1797295532.4838698,
+"fd1116553aa7": 1797295536.1602187,
+"25e17583eb37": 1797295536.1602194,
+"28bf0a49e407": 1797295536.16022,
+"a100272ff8ea": 1797295536.1602209,
+"4d57bfa87407": 1797295536.160221,
+"8f5298d21854": 1797295536.1602213,
+"006d745e2625": 1797295536.160222,
+"0e69bff3be67": 1797295536.1602225,
+"233c64a773b1": 1797295536.1602228
 },
 "pending": [
 {
@@ -2968,6 +2975,66 @@
 "lang": "انگلیسی",
 "added": 1797288341.230028,
 "rank": 7,
+"priority": "normal"
+},
+{
+"id": "4d57bfa87407",
+"url": "https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/",
+"title": "Hamas balking at Board of Peace plan to destroy weapons it hands over — sources",
+"summary": "Terror group tells Mideast mediators it only agreed to store its arsenal, claims to need protection from IDF strikes that have continued since Eisenkot's government took power",
+"ts": 1797294301.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797295536.1602073,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "25e17583eb37",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+"title": "Houthis claim dozens killed in Saudi-led strike on prison",
+"summary": "Footage from Houthi-run media claims to show a Saudi-led coalition strike on a prison facility in Saada, Yemen.",
+"ts": 1797294828,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797295536.1602132,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "a100272ff8ea",
+"url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+"title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+"summary": "North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to accelerate its weapons programme as regional tensions rise over Japan's expanding missile capabilities.",
+"ts": 1797294651,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/7447d676-f815-11f1-b529-81092073cb3d/w:1024/p:16x9/2026-12-14T221617Z-718244699-RC2BVOA41BZ4-RTRMADP-3-NORTHKOREA-NUCLEAR.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797295536.1602154,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "233c64a773b1",
+"url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+"title": "Diplomacy and Trump branding collide at G20 summit",
+"summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+"ts": 1797284298,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797295536.1602173,
+"rank": 3,
 "priority": "normal"
 }
 ],
@@ -3231,7 +3298,7 @@
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 75,
+"gemini-3.1-flash-lite": 76,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
