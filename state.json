@@ -1,14 +1,5 @@
 {
 "seen": {
-"9c4a86b32614": 1797086730.4048204,
-"1e2fd6bca59c": 1797086730.4048219,
-"ee9aa2dd2ab7": 1797086730.4048314,
-"b902bd793561": 1797086737.0142148,
-"369a842b7cd9": 1797086737.0142157,
-"9dcc8b068550": 1797086737.0142162,
-"f0dc9da9c855": 1797086737.0142171,
-"e24f53b7c693": 1797086737.0142183,
-"52721e034a5f": 1797086737.0142186,
 "ada9cf48d873": 1797087652.646032,
 "8c7841a98085": 1797087652.6460335,
 "62fdb4f9bc79": 1797087652.6460342,
@@ -2999,7 +2990,22 @@
 "eeff57b11401": 1797345052.957563,
 "9b69fd8f09a8": 1797345052.9575634,
 "a8c3a90df42f": 1797345052.9575639,
-"9ec7779a1974": 1797345052.9575646
+"9ec7779a1974": 1797345052.9575646,
+"04a2d02cd25f": 1797345947.452688,
+"572ec2929d3a": 1797345953.120805,
+"dc1dfebbacc1": 1797345953.1208067,
+"3cfa4f0bc90a": 1797345953.1208074,
+"4a3c9787468f": 1797345953.1208076,
+"72b6f8be5f95": 1797345953.1208081,
+"b7003186c444": 1797345953.1208086,
+"ed3c5279e852": 1797345953.1208093,
+"1882c35f1f73": 1797345953.1208096,
+"5ccc50637af1": 1797345953.1208098,
+"9df44889fce7": 1797345953.1208103,
+"8471beab3d62": 1797345953.1208105,
+"f81580782ace": 1797345953.1208107,
+"8a938b8f551c": 1797345953.120811,
+"4bb82a4a6187": 1797345953.1208115
 },
 "pending": [
 {
@@ -3615,78 +3621,79 @@
 "added": 1797345052.957551,
 "rank": 8,
 "priority": "normal"
-}
-],
-"ready": [
-{
-"id": "f5da6c02971d",
-"url": "https://www.forbes.com/sites/guneyyildiz/2026/12/15/the-us-is-holding-its-chip-curbs-at-the-g20-where-ai-computing-goes-next/",
-"title": "The US Is Holding Its Chip Curbs At The G20. Where AI Computing Goes Next",
-"summary": "US chip export controls now require licenses in Southeast Asia while the UAE has an approved lane. Why AI data centers now follow licenses, before Trump meets Xi.",
-"ts": 1797343200,
-"date_verified": true,
-"img": "https://imageio.forbes.com/specials-images/imageserve/6b202c1fcc1d2b68d95586c8/0x0.jpg?width=960&precrop=1328%2C748%2Cx0%2Cy67",
-"source": "Forbes",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797344154.6479018,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "تغییرات در کنترل صادرات تراشه‌های آمریکایی همزمان با نشست گروه ۲۰",
-"paras": [
-"ایالات متحده در آستانه دیدار دونالد ترامپ با شی جین‌پینگ، مقررات جدیدی را برای کنترل صادرات تراشه اعمال کرده است. بر این اساس، صادرات تراشه‌ها به آسیای جنوب شرقی نیازمند مجوزهای جدید شده است.",
-"همزمان، امارات متحده عربی در فهرست مناطق دارای مسیر تأییدشده برای دریافت تراشه‌ها قرار گرفته است. این اقدامات بخشی از راهبرد واشینگتن برای مدیریت زیرساخت‌های محاسباتی هوش مصنوعی و رقابت‌های تکنولوژیک است."
-],
-"format_version": 3,
-"short_format": true
 },
 {
-"id": "7f5e2826828c",
-"url": "https://www.haaretz.com/israel-news/israel-security/2026-12-15/ty-article/.premium/idf-holds-major-drill-in-southern-lebanon-simulating-surprise-hezbollah-attack/000001a2-79b2-da1b-a1e2-ffb6df920000",
-"title": "IDF simulates Hezbollah raid on northern Israel in major drill inside Lebanon",
-"summary": "The Tel Hai Brigade, made up entirely of northern Israeli residents, was deployed for the first time as the military weighs how much territory to retain under its control in Lebanon",
-"ts": 1797341935,
+"id": "dc1dfebbacc1",
+"url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+"title": "Russia and Ukraine begin largest prisoner swap of war, Russian state media says",
+"summary": "Ukraine and Russia on Tuesday will exchange 501 prisoners of war each in the largest ever prisoner swap since the start of the ⁠war, Russian broadcaster RT reported. US President Donald Trump, who brokered the deal, said on Friday that around 1,702 prisoners would be swapped by each side ‌this week.",
+"ts": 1797345486,
 "date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-79b2-da1b-a1e2-ffb6e1200000/cf/39/c1e2e6b741bcabe4dd973fc74166/45454.jpeg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797342341.8740892,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "رزمایش بزرگ ارتش اسرائیل در جنوب لبنان با شبیه‌سازی حمله حزب‌الله",
-"paras": [
-"ارتش اسرائیل طی هفته گذشته یک رزمایش نظامی گسترده در جنوب لبنان برگزار کرد. هدف اصلی این تمرین، شبیه‌سازی یک حمله غافلگیرانه از سوی حزب‌الله به مناطق شمالی اسرائیل بوده است.",
-"در این رزمایش، تیپ «تل‌حی» که متشکل از ساکنان مناطق شمالی اسرائیل است، برای نخستین بار به کار گرفته شد. این تمرینات همزمان با بررسی‌های ارتش درباره میزان قلمرویی که باید در خاک لبنان تحت کنترل نگه دارد، انجام شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "b62bb20f4576",
-"url": "https://www.france24.com/en/europe/20261215-icc-urges-eu-to-act-now-and-protect-it-against-looming-us-sanctions",
-"title": "ICC urges EU to act 'now' and protect it from looming US sanctions",
-"summary": "The International Criminal Court (ICC) on Tuesday called on the EU to help it keep operating in the face of US sanctions which will come into force in April. The ICC was targeted in October by Washington, which vowed to dismantle the court \"brick by brick\".",
-"ts": 1797338968,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/f6c75bd8-f885-11f1-bad2-c96e65c7c051/w:1024/p:16x9/31959254bcaa577c6fdb8219321944fc038f500c.jpg",
+"img": "https://s.france24.com/media/display/fc198558-f893-11f1-a949-216aed18483f/w:1024/p:16x9/Capture-d-%C3%A9cran-2026-12-15-152846.jpg",
 "source": "France 24",
 "country": "فرانسه",
 "lang": "انگلیسی",
-"added": 1797343259.608847,
-"rank": 1,
+"added": 1797345953.1207948,
+"rank": 0,
 "priority": "normal",
-"limited_access": true,
-"fa_title": "درخواست دیوان کیفری بین‌المللی از اتحادیه اروپا برای مقابله با تحریم‌های آمریکا",
+"update_of": "132addf69dac",
+"previous_post": {
+"id": "132addf69dac",
+"fa_title": "برگزاری بزرگ‌ترین مبادله اسرا میان روسیه و اوکراین در بلاروس",
 "paras": [
-"دیوان کیفری بین‌المللی (ICC) از اتحادیه اروپا خواست برای تداوم فعالیت‌های این نهاد در برابر تحریم‌های قریب‌الوقوع آمریکا، اقدام فوری انجام دهد. این تحریم‌ها قرار است از ماه آوریل اجرایی شوند.",
-"واشینگتن از ماه اکتبر دیوان کیفری بین‌المللی را هدف قرار داده و تهدید کرده است که این نهاد را به‌طور کامل منحل خواهد کرد."
-],
-"format_version": 3,
-"short_format": true
+"خبرگزاری رسمی بلاروس اعلام کرد بزرگ‌ترین تبادل اسرای جنگی میان روسیه و اوکراین در روزهای سه‌شنبه و چهارشنبه در خاک بلاروس انجام می‌شود. این توافق طی مذاکرات مستقیم طرفین در ماه نوامبر به دست آمده است.",
+"دونالد ترامپ رئیس‌جمهور آمریکا پیشتر اعلام کرده بود که این تبادل شامل ۱۷۰۲ اسرا از هر یک از دو طرف خواهد بود. نماینده حقوق بشر روسیه نیز جهت نظارت بر فرایند مبادله وارد بلاروس شده است.",
+"هم‌زمان با این توافق، سران کشورهای اروپایی در نشست گروه ۲۰ در میامی، با انتقاد شدید از ولادیمیر پوتین خواهان پایان دادن به جنگ شدند؛ این در حالی است که طرفین پیشتر با آتش‌بس‌های کوتاه طی تعطیلات کریسمس و سال نو موافقت کرده بودند."
+]
+}
 },
+{
+"id": "72b6f8be5f95",
+"url": "https://www.euronews.com/2026/12/15/a-few-of-them-i-dont-respect-even-in-the-slightest-trump-says-of-g20-leaders",
+"title": "'A few of them I don't respect even in the slightest,' Trump says of G20 leaders",
+"summary": "The 80-year-old Republican's decision to host the G20 festivities at two of his own properties has sparked accusations that he is blurring the lines between his business interests and the presidency.",
+"ts": 1797345258,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797345953.1208014,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "f81580782ace",
+"url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-in-line-to-host-2030-g20-summit-3016560",
+"title": "Saudi Arabia in line to host 2030 G20 summit",
+"summary": "MIAMI: Saudi Arabia is expected to be named host of the 2030 G20 summit when leaders wrap up their meeting in Miami on Tuesday, Reuters reported, citing three people familiar with the plans. Canada endorsed the bid in July during Prime Minister Mark Carney’s visit to Jeddah, and Saudi officials have sought support from other G20 members. If confirmed, the Kingdom would take the rotating presidency in the target year of Vision 2030, its plan to diversify the economy and reduce its reliance on oil",
+"ts": 1797344881.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797345953.1208034,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "4bb82a4a6187",
+"url": "https://www.arabnews.com/saudi-arabia/a-nation-that-prioritizes-safety-saudis-residents-praise-kingdoms-defense-measures-3016547",
+"title": "‘A nation that prioritizes safety’: Saudis, residents praise Kingdom’s defense measures",
+"summary": "RIYADH: Saudi citizens and expatriates have spoken of their confidence in the Kingdom’s defense and emergency response measures, describing how daily life continues despite ongoing missile threats. “Honestly, the safety measures couldn't have been more perfect,” Yasser Abdulkarim Almutrafi, a Saudi citizen living in Riyadh, told Arab News. “The National Early Warning Platform is fast, clear and reaches everyone directly on their phones within seconds of the threat. When an alert comes, the ‘dang",
+"ts": 1797341221.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797345953.120804,
+"rank": 3,
+"priority": "normal"
+}
+],
+"ready": [
 {
 "id": "804895c8b3b8",
 "url": "https://www.forbes.com/sites/saradorn/2026/12/15/brazil-canada-mexico-form-group-to-counter-trump-on-trade-and-crime-report-says/",
@@ -3758,9 +3765,6 @@
 }
 ],
 "posted_titles": [
-"Iran arrests militant hijab advocate in crackdown on perceived extremists",
-"Basketball’s EuroLeague to resume games in Israel amid ‘recent geopolitical changes’",
-"G20 summit opens with leaders divided on Ukraine war, international trade",
 "Two Indian seafarers missing after attack on ship off Oman coast",
 "Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026",
 "Netanyahu challenges October 7 inquiry: What happens if he refuses to cooperate?",
@@ -3817,11 +3821,14 @@
 "G20 summit confirms Trump has 'tilted towards Moscow', says expert",
 "Pope warns against equipping nuclear weapons with AI",
 "Liberman thanks Haredi soldiers for enlisting, talks ultra-Orthodox draft with Zamir",
-"Israel to allow new Gaza police force to train in Egypt"
+"Israel to allow new Gaza police force to train in Egypt",
+"The US Is Holding Its Chip Curbs At The G20. Where AI Computing Goes Next",
+"IDF simulates Hezbollah raid on northern Israel in major drill inside Lebanon",
+"ICC urges EU to act 'now' and protect it from looming US sanctions"
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 26,
+"gemini-3.1-flash-lite": 27,
 "gemini-3.5-flash": 4,
 "gemini-3.6-flash": 5,
 "gemini-3.5-flash-lite": 2
@@ -3847,37 +3854,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "17ee7d3ab6aa",
-"source": "The Guardian",
-"fa_title": "بازداشت فعال تندرو حجاب در ایران به اتهام اخلال در نظم عمومی",
-"paras": [
-"مهری طالبی دارستانی، از مقامات پیشین ستاد امر به معروف و نهی از منکر تهران، به اتهام فعالیت‌های تبلیغی و سرپیچی از دستورات قضایی بازداشت شد. این اقدام در حالی صورت می‌گیرد که مقامات ایران در تلاش برای حفظ انسجام داخلی در شرایط جنگی هستند.",
-"گزارش‌ها حاکی از آن است که وی با وجود هشدارهای قضایی مبنی بر عدم استفاده از شبکه‌های اجتماعی برای حمله به دولت، به فعالیت‌های خود ادامه داده بود. بازداشت او نشان‌دهنده تغییر رویکرد نهادهای امنیتی نسبت به رفتارهای افراطی است که می‌تواند در شرایط حساس کنونی، نظم عمومی را مختل کند."
-],
-"fingerprint": "602a0b3aae7e2253bd205507aad6dceed75985384585a4f1b8580c03ba06c3bd"
-},
-{
-"id": "347cc586ede7",
-"source": "Times of Israel",
-"fa_title": "ازسرگیری بازی‌های یورولیگ بسکتبال در اسرائیل",
-"paras": [
-"سازمان یورولیگ اعلام کرد که تیم‌های مکابی و هاپوئل از نیمه دوم ژانویه دوباره میزبانی مسابقات خود را در اسرائیل آغاز خواهند کرد. این بازی‌ها پس از آغاز جنگ ایران به خارج از کشور منتقل شده بودند.",
-"مقامات ورزشی اسرائیل این تصمیم را در پی تغییرات اخیر ژئوپلیتیک و بهبود شرایط امنیتی برای برگزاری مسابقات بین‌المللی، گامی مثبت ارزیابی کرده‌اند."
-],
-"fingerprint": "e6a7c66b1ba94380adbb3f6a4d56157490d6a8c25d50c8dd2f6437b49d2a2545"
-},
-{
-"id": "81177c87d11f",
-"source": "Al Jazeera",
-"fa_title": "اختلاف‌نظر شدید رهبران جهان در نشست گروه ۲۰ پیرامون جنگ اوکراین و ایران",
-"paras": [
-"نخستین روز نشست سالانه گروه ۲۰ با محوریت اختلافات عمیق بر سر تجارت بین‌الملل، جنگ اوکراین و مقررات هوش مصنوعی آغاز شد. دونالد ترامپ، رئیس‌جمهور آمریکا که میزبانی این دوره را بر عهده دارد، در سخنان افتتاحیه خود بر لزوم همکاری برای دستیابی به رفاه و صلح جهانی تأکید کرد.",
-"در این نشست، شی جین‌پینگ، رئیس‌جمهور چین، ضمن انتقاد از سیاست‌های حمایت‌گرایانه تجاری، خواستار گسترش همکاری‌ها به جای اعمال محدودیت بر جریان‌های تجاری شد. این موضع‌گیری در حالی مطرح می‌شود که واشنگتن محدودیت‌های دسترسی چین به تراشه‌های پیشرفته را افزایش داده است.",
-"علاوه بر تنش‌های تجاری، رهبران حاضر در نشست نسبت به تأثیرات مخرب جنگ‌های اوکراین و ایران بر اقتصاد جهانی ابراز نگرانی کردند. قرار است دونالد ترامپ در حاشیه این اجلاس، چهارمین دیدار خود در سال جاری را با رئیس‌جمهور چین برگزار کند."
-],
-"fingerprint": "26edb56bb1f2c97c77fdd7f47632c7a82d76111ead71df18f4e89b6a72e1663f"
-},
 {
 "id": "775f490fbf27",
 "source": "Al-Monitor",
@@ -4481,6 +4457,36 @@
 "این تصمیم در حالی اتخاذ شده که گادی آیزنکوت، نخست‌وزیر اسرائیل، در تلاش برای ترمیم روابط با غرب و اجرای طرح ۲۰ ماده‌ای دونالد ترامپ برای پایان جنگ است. امارات متحده عربی تأمین مالی ۱۰۰ میلیون دلاری این آموزش‌ها را بر عهده گرفته است."
 ],
 "fingerprint": "f10b35c940fde9a76bdfda9f15524d0ca8e014a3b85f6e9cfa2af01b3ed55fbe"
+},
+{
+"id": "f5da6c02971d",
+"source": "Forbes",
+"fa_title": "تغییرات در کنترل صادرات تراشه‌های آمریکایی همزمان با نشست گروه ۲۰",
+"paras": [
+"ایالات متحده در آستانه دیدار دونالد ترامپ با شی جین‌پینگ، مقررات جدیدی را برای کنترل صادرات تراشه اعمال کرده است. بر این اساس، صادرات تراشه‌ها به آسیای جنوب شرقی نیازمند مجوزهای جدید شده است.",
+"همزمان، امارات متحده عربی در فهرست مناطق دارای مسیر تأییدشده برای دریافت تراشه‌ها قرار گرفته است. این اقدامات بخشی از راهبرد واشینگتن برای مدیریت زیرساخت‌های محاسباتی هوش مصنوعی و رقابت‌های تکنولوژیک است."
+],
+"fingerprint": "c2f8ea339a47324bb7f48455fdbc8be88ea2fa048562b4a4b9a33fb523e1acca"
+},
+{
+"id": "7f5e2826828c",
+"source": "Haaretz",
+"fa_title": "رزمایش بزرگ ارتش اسرائیل در جنوب لبنان با شبیه‌سازی حمله حزب‌الله",
+"paras": [
+"ارتش اسرائیل طی هفته گذشته یک رزمایش نظامی گسترده در جنوب لبنان برگزار کرد. هدف اصلی این تمرین، شبیه‌سازی یک حمله غافلگیرانه از سوی حزب‌الله به مناطق شمالی اسرائیل بوده است.",
+"در این رزمایش، تیپ «تل‌حی» که متشکل از ساکنان مناطق شمالی اسرائیل است، برای نخستین بار به کار گرفته شد. این تمرینات همزمان با بررسی‌های ارتش درباره میزان قلمرویی که باید در خاک لبنان تحت کنترل نگه دارد، انجام شده است."
+],
+"fingerprint": "f67b4ed04a8a126b1c1e14c79953d9611069ce679b403af4274b8318ef99ea48"
+},
+{
+"id": "b62bb20f4576",
+"source": "France 24",
+"fa_title": "درخواست دیوان کیفری بین‌المللی از اتحادیه اروپا برای مقابله با تحریم‌های آمریکا",
+"paras": [
+"دیوان کیفری بین‌المللی (ICC) از اتحادیه اروپا خواست برای تداوم فعالیت‌های این نهاد در برابر تحریم‌های قریب‌الوقوع آمریکا، اقدام فوری انجام دهد. این تحریم‌ها قرار است از ماه آوریل اجرایی شوند.",
+"واشینگتن از ماه اکتبر دیوان کیفری بین‌المللی را هدف قرار داده و تهدید کرده است که این نهاد را به‌طور کامل منحل خواهد کرد."
+],
+"fingerprint": "1b2e405879449abdd41fa1170b440d6db40174c7cf57778b1979f0b5ae04a073"
 }
 ],
 "uncertain": [
@@ -5090,9 +5096,9 @@
 }
 ],
 "sent_times": [
-1797344174.8174071,
-1797344177.3819761,
-1797344179.961118
+1797345953.8624856,
+1797345956.4542482,
+1797345959.0450222
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
