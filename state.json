@@ -1,22 +1,5 @@
 {
 "seen": {
-"96d6fbd1d249": 1797070539.4643707,
-"53013bd13a09": 1797070539.464372,
-"e4fc33986fca": 1797070539.4643734,
-"77857bf98a31": 1797070539.4643738,
-"930e6108bc28": 1797070539.4643743,
-"bd094cf89858": 1797070539.4643745,
-"653a54192a9e": 1797070539.4643755,
-"81829b82704c": 1797070539.4643757,
-"3daec6876d45": 1797071446.6235397,
-"7b9833ba1f28": 1797071446.6235704,
-"1b05ad1493a4": 1797071446.6236978,
-"3aeb8ce9a352": 1797071446.6236994,
-"cd6ab87c315b": 1797071446.6237006,
-"31d324709063": 1797071446.6237473,
-"0215fce8fac1": 1797071462.5440469,
-"196430754377": 1797071462.5440483,
-"3a7a70b27f74": 1797071462.5440485,
 "61ecdfdf5f7d": 1797072333.036089,
 "895d7ed3708e": 1797072333.0361145,
 "6b79a1276c2b": 1797072333.0361187,
@@ -2925,7 +2908,14 @@
 "0feff5e54026": 1797329738.7175722,
 "094d3a4e735a": 1797329738.7175725,
 "fb6ce32dba4d": 1797329738.717573,
-"3694c72bbd35": 1797329738.7175732
+"3694c72bbd35": 1797329738.7175732,
+"cadf0ec380c4": 1797330649.56696,
+"82233b0d4e46": 1797330656.17965,
+"1fe493a5fb73": 1797330656.179651,
+"d43b1a021270": 1797330656.1796517,
+"478ba74d1fe9": 1797330656.1796525,
+"d8e6b953daa3": 1797330656.1796527,
+"e6bf03a92ba4": 1797330656.179654
 },
 "pending": [
 {
@@ -3227,84 +3217,80 @@
 "added": 1797329738.7175663,
 "rank": 9,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "1004b09452d8",
-"url": "https://www.newarab.com/news/top-vatican-cardinal-holds-call-iranian-president",
-"title": "Top Vatican cardinal holds call with Iranian president",
-"summary": "A top Vatican official expressed Pope Leo's concern about the situation in the Middle East to Iranian President Masoud Pezeshkian on Monday, the Vatican said, in an unusual direct phone contact between senior Vatican and Iranian officials. Cardinal Pietro Parolin, the Vatican 's Secretary of State, reiterated the Vatican's position that only dialogue can lead to a lasting peace in the region, the Vatican said in a statement. \"The Cardinal expressed the Holy Father's closeness to the Iranian people and the Holy See's concern over the situation in the Middle East, reiterating that only dialogue and negotiation can lead to a just and lasting peace,\" it said. \"He also expressed the hope that the protection of the civilian population would be ensured.\" Leo, the first US-born leader of the Catholic Church, has been an outspoken critic of the US-Israeli war on Iran , sparking unprecedented social media attacks on the pontiff earlier this year by US President Donald Trump. Parolin, considered a frontrunner in the 2025 conclave of cardinals that elected Leo, is the Vatican's second-highest official after the pope. It is relatively rare for the Vatican , which usually prefers to work behind the scenes in its diplomacy, to issue statements about Parolin's calls with foreign leaders. Monday's statement did not give a reason why Parolin and Pezeshkian had spoken. Parolin met in person last week with Iran's cultural minister, who was in Italy for a diplomatic conference. Iran's Islamic Republic News Agency said in a statement after that meeting that the minister had asked Parolin's help for the Vatican to intervene \"to help stop an imposed war against Iran.\"",
-"ts": 1797326061.0,
+"id": "d43b1a021270",
+"url": "https://nypost.com/2026/12/15/us-news/trump-singles-out-friedrich-merz-during-g20-banquet-speech-after-german-chancellor-blasted-putin-over-ukraine-war/",
+"title": "Trump singles out Friedrich Merz during G20 banquet speech after German chancellor blasted Putin over Ukraine war",
+"summary": "President Trump singled out Friedrich Merz during his speech at the ritzy G20 banquet dinner – hours after the German chancellor blasted Vladimir Putin over the Ukraine war. Merz accused Putin, who appeared at the G20 leaders meeting via video link, of cooking up excuses to prolong the meatgrinder conflict and claimed the Russian tyrant...",
+"ts": 1797330239,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fpresident-donald-trump-held-glitzy-152223188.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797330656.179639,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "e6bf03a92ba4",
+"url": "https://www.al-monitor.com/originals/2026/12/israel-seeks-reset-eu-top-diplomat-vows-action-settlers",
+"title": "Israel seeks reset with EU top diplomat, vows action on settlers",
+"summary": "",
+"ts": 1797319822,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797330656.1796439,
+"rank": 1,
+"priority": "normal",
+"update_of": "c74b0d620e11",
+"previous_post": {
+"id": "c74b0d620e11",
+"fa_title": "سفر دیپلمات ارشد اتحادیه اروپا به اسرائیل برای بازسازی روابط",
+"paras": [
+"کایا کالاس، مسئول سیاست خارجی اتحادیه اروپا، در نخستین سفر یک مقام عالی‌رتبه خارجی به اسرائیل پس از روی کار آمدن دولت جدید به نخست‌وزیری گادی آیزنکوت، وارد تل‌آویو شد. این سفر نشان‌دهنده تلاش دولت جدید اسرائیل برای بهبود روابط با غرب است که در دوران بنیامین نتانیاهو به پایین‌ترین سطح خود رسیده بود.",
+"آیزنکوت در حال تلاش برای بازنگری در سیاست‌های خارجی اسرائیل است و قصد دارد هفته آینده برای دیدار با دونالد ترامپ، رئیس‌جمهور آمریکا، به فلوریدا سفر کند. در همین حال، مراکش نیز اعلام کرده است که برای نخستین بار سفیر خود را به اسرائیل اعزام خواهد کرد که یک موفقیت دیپلماتیک برای دولت جدید تل‌آویو محسوب می‌شود.",
+"کالاس که قرار است با یایر لاپید، وزیر خارجه اسرائیل دیدار کند، از اقدامات اولیه دولت آیزنکوت در زمینه مهار شهرک‌نشینان و بهبود روابط با برخی کشورهای اروپایی استقبال کرد. با این حال، گروه‌های حقوق بشری از اتحادیه اروپا خواسته‌اند تا در قبال نقض حقوق فلسطینیان توسط اسرائیل، موضعی قاطع اتخاذ کند."
+]
+}
+},
+{
+"id": "478ba74d1fe9",
+"url": "https://www.timesofisrael.com/over-3-million-israelis-live-in-poverty-including-1-1-million-children-survey-finds/",
+"title": "Over 3 million Israelis live in poverty, including 1.1 million children, survey finds",
+"summary": "Report by Latet organization shows severe poverty rose by 5%, food insecurity by over 6% since 2024; Welfare Minister Lazimi blames previous government, says she's working on plan",
+"ts": 1797328989.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797330656.179648,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "d8e6b953daa3",
+"url": "https://www.newarab.com/features/reality-behind-syrias-post-assad-economic-recovery",
+"title": "The reality behind Syria's post-Assad economic recovery",
+"summary": "Two years after Bashar al-Assad's fall, Sabah's family has finished two rooms in their house in Eastern Ghouta, outside Damascus. The rest will have to wait until they can afford it. The family fled Ghouta in 2018, when the regime retook the area, and moved to northern Syria. While they were there, they heard their house had been stripped of everything, leaving little more than a concrete shell. When Assad fell in December 2024, Sabah started planning to go home. She sold what was left of her gold jewellery, spent the family's small savings, and began repairs. It took several months before any part of the house was liveable. \"We lost everything in the war: our years, our dreams, our house,\" she said. \"And when we came back, no one gave us a single lira of support, not even a job to help us cover what we need.\" Not far away in Ghouta, another woman was luckier. A Syrian organisation running a programme to repair damaged, but not destroyed, homes gave her doors, windows, and work on a few rooms — enough for her to move back from the north. Sabah's family is one of millions who have come back. Speaking at the Doha Forum on December 5, President Ahmed al-Sharaa said more than three million refugees and internally displaced Syrians had returned home. He announced plans to build more than two million housing units in the coming years, including investment projects, social housing and low-cost homes, and pointed to a programme called 'Zero Tent' to help displaced people return. The economic forecasts are also strong. The International Monetary Fund expects growth of 10 percent or more this year and strong growth again in 2027. It has also warned about rising inflation and huge humanitarian needs, and said Syria still needs international support. The government's own figures are higher still. Finance Minister Mohammed Yisr Barnieh told parliament last week that he expects GDP to grow by 12.8 percent in 2026, with the economy worth about $48 billion and a state budget of about $10 billion. Since Assad's fall, officials have talked constantly about large investments and foreign investors. But most Syrians are not waiting for them to arrive. A supermarket that buys on credit Iyad Amnoun and his brothers opened a supermarket together on the main street of Babbila, a town in the Damascus countryside. It cost a little over $100,000 to set up. Iyad said their biggest problems are the fluctuating exchange rate and a cash shortage. To keep the shelves stocked, he buys from wholesalers on credit and pays for each week's goods the following week. The convenience costs him. \"Wholesalers add about 8 to 12 percent to the price of the goods to cover the late payment and the risk of the lira moving,\" Iyad said. Imported goods are priced in dollars. To keep costs down, the family runs the shop mostly on its own labour. \"We rely on family first, then relatives, so we can keep the payroll small and adjust salaries to cover the exchange rate difference,\" he said. In the mornings, when few customers come in, only one worker staffs the shop, and the money saved goes on the basic goods people actually buy. After the exchange rate and inflation, he said, the profit margin is now very thin. He has heard the growth figures, he said, but they mean little to his business. \"What affects us is the exchange rate, the wholesale prices of what we buy, and how much we sell,\" he said. Plans to open more branches are on hold. Mahmoud Saadi, who owns Al-Madina Sweets on Kiosk Square in nearby Yalda, has also stayed away from banks. \"The bank is not an option for us,\" he said. \"There are too many restrictions, too much paperwork, too much waiting for approvals.\" Instead, Mahmoud said he relies on family money, though there is not much of it, and buys supplies on 30- to 60-day credit. His suppliers add 5 to 10 percent to the price to cover the delay and the risk of the lira falling. \"Work today is a gamble,\" he said. \"The dollar changes every day. Everything that comes to us is priced in dollars, and we raise our prices according to the exchange rate.\" He pays his workers in Syrian pounds and adjusts their wages as prices change, \"so we hold the stick from the middle\", a Syrian expression for striking a balance. Asked about growth or inflation figures, he shrugged them off. \"We don't follow any numbers. It's enough for us to know the exchange rate,\" he said. \"There are plenty of goods in the market, but prices change from one day to the next.\" Cash that small businesses cannot reach Firas Qassem, a financial and legal expert who works for a government institution and spoke in a personal capacity, said the 12.8 percent figure is presented as proof of recovery, but it hides a divide. Large companies and investors with foreign funding or dollar accounts can get around the local cash shortage through settlements abroad or credit lines reserved for investment. Small and micro businesses run on daily cash flows in Syrian pounds. When banks freeze or ration wi",
+"ts": 1797328821.0,
 "date_verified": true,
 "img": "",
 "source": "The New Arab",
 "country": "بریتانیا",
 "lang": "انگلیسی",
-"added": 1797327051.8418887,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "رایزنی تلفنی مقام ارشد واتیکان با رئیس‌جمهور ایران درباره بحران خاورمیانه",
-"paras": [
-"کاردینال پیترو پارولین، وزیر خارجه واتیکان، در تماس تلفنی با مسعود پزشکیان، رئیس‌جمهور ایران، نگرانی پاپ لئو را نسبت به وضعیت خاورمیانه ابراز کرد. وی تاکید کرد که تنها گفتگو و مذاکره می‌تواند به صلح عادلانه و پایدار در منطقه منجر شود.",
-"واتیکان در بیانیه خود بر ضرورت حفاظت از غیرنظامیان تاکید کرد. این گفتگوهای مستقیم دیپلماتیک میان مقامات عالی‌رتبه واتیکان و ایران نادر بوده و در پی درخواست‌های قبلی برای مداخله جهت توقف جنگ صورت گرفته است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "0bc4028a983d",
-"url": "https://www.arabnews.com/middle-east/lebanon-arrests-8-suspected-daesh-members-accused-of-funding-attacks-through-robberies-3016520",
-"title": "Lebanon arrests 8 suspected Daesh members accused of funding attacks through robberies",
-"summary": "DUBAI: Lebanese security forces have arrested eight people suspected of belonging to a Daesh cell accused of carrying out armed robberies in the Western Bekaa district of eastern Lebanon to fund planned terrorist attacks, the Internal Security Forces said Tuesday. The suspects, six Lebanese nationals, one Syrian and one person without official citizenship status, were detained following raids on their locations, the security agency said. Authorities seized weapons and ammunition, including rifle",
-"ts": 1797326435,
-"date_verified": true,
-"img": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797325560158-e03187db233f217d.jpg",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797327051.841891,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "بازداشت شبکه هشت نفره داعش در لبنان به اتهام سرقت مسلحانه",
-"paras": [
-"نیروهای امنیتی لبنان هشت عضو یک شبکه وابسته به گروه داعش را در منطقه بقاع غربی دستگیر کردند. این افراد متهم هستند که برای تامین مالی حملات تروریستی برنامه‌ریزی‌شده، دست به سرقت‌های مسلحانه می‌زدند.",
-"به گفته مقامات، در جریان این عملیات بازداشت که شامل ۶ شهروند لبنانی، یک سوری و یک فرد بی‌تابعیت است، مقادیری سلاح و مهمات نیز کشف و ضبط شد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "64a3a56cdc9e",
-"url": "https://defence-blog.com/china-ships-more-weapons-to-mali-from-howitzers-to-air-defense/",
-"title": "China ships more weapons to Mali, from howitzers to air defense",
-"summary": "Mali’s armed forces have received another shipment of Chinese weapons that includes short-range air defense systems, truck-mounted rocket launchers, self-propelled howitzers and armored personnel carriers, according to an open-source intelligence account that tracks military developments across Africa and the Middle East. The account, AfriMEOSINT, wrote on Tuesday that the Malian Armed Forces had taken delivery […]",
-"ts": 1797324927,
-"date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4036.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1797325273.8342292,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تحویل محموله جدید تسلیحات سنگین و پدافندی چین به مالی",
-"paras": [
-"منابع رصد نظامی خبر دادند نیروهای مسلح مالی محموله جدیدی از تسلیحات پیشرفته ساخت چین از جمله سامانه‌های پدافند هوایی کوتاه‌برد و راکت‌اندازهای چندگانه دریافت کرده‌اند.",
-"بر اساس این گزارش، محموله تسلیحاتی جدید شامل سامانه‌های موشکی پدافند هوایی کوتاه‌برد «یی‌تیان-ال»، راکت‌اندازهای هدایت‌شونده SR5، هویتزرهای خودکششی ۱۲۲ میلی‌متری PCL-09 و نفربرهای زرهی VN22 است.",
-"نکته حائز اهمیت در این محموله، تجهیز راکت‌اندازهای SR5 به پرتابگرهایی است که احتمالاً برای شلیک موشک‌های تاکتیکی پرشور «کینگ دراگون ۳۰۰» استفاده می‌شوند و توان ضربتی دوربردتری به نیروهای مالی می‌بخشند."
-],
-"format_version": 3,
-"short_format": false
+"added": 1797330656.1796494,
+"rank": 3,
+"priority": "normal"
 }
 ],
+"ready": [],
 "posted_titles": [
-"Marine Corps Selects Anduril, Heaviside And Teledyne For Organic Precision Fires-Medium",
-"UK’s Burnham unloads on Putin at G20, drawing tyrant’s ire by slamming ‘illegal’ Ukraine war and noting massive Russian deaths",
-"Watch: Giant drone rescues ex-Ukrainian paratrooper after nearly 5 years behind Russian lines",
 "Trump says Turkey wants to buy large number of F-35s, talks ongoing",
 "What are the powers of Israel’s new October 7 commission?",
 "US judge dismisses latest criminal case against former FBI director James Comey",
@@ -3361,11 +3347,14 @@
 "Turkey pleased with positive progress on F-35 dialogue with US",
 "Lapid, EU's Kallas signal diplomatic reset after Netanyahu-era rupture over apartheid remarks",
 "Aeon to integrate Zeus missiles on MV-20 uncrewed boats",
-"Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria"
+"Four European nations order Patriot interceptors worth $2.6 billion made in Bavaria",
+"Lebanon arrests 8 suspected Daesh members accused of funding attacks through robberies",
+"Top Vatican cardinal holds call with Iranian president",
+"China ships more weapons to Mali, from howitzers to air defense"
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 10,
+"gemini-3.1-flash-lite": 11,
 "gemini-3.5-flash": 1,
 "gemini-3.6-flash": 2
 },
@@ -3390,39 +3379,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2dae91d87261",
-"source": "Defense Daily",
-"fa_title": "انتخاب پیمانکاران جدید برای پروژه مهمات پرسه زن تفنگداران دریایی آمریکا",
-"paras": [
-"سپاه تفنگداران دریایی آمریکا قراردادهایی را با شرکت‌های آندوریل، هویساید و تله‌داین برای تأمین مهمات پرسه زن در چارچوب پروژه «آتش دقیق ارگانیک-متوسط» (OPF-M) منعقد کرد.",
-"ارزش این قراردادها که از طریق توافق‌های معاملاتی دیگر اعطا شده، بین ۲ تا ۱۴ میلیون دلار متغیر است. این بودجه صرف طراحی، بررسی و آزمایش سامانه‌های پیشنهادی هر شرکت خواهد شد.",
-"این پروژه شامل تحویل ایستگاه‌های کنترل زمینی و سایر تجهیزات مرتبط است. تفنگداران دریایی آمریکا با این اقدام به دنبال تقویت توانمندی‌های رزمی خود در حوزه مهمات هوشمند و پرسه زن هستند."
-],
-"fingerprint": "8fa640c93494a536ad53ad2dff6fe865aaf46dfc2e215bdcb68ceb684f2965a4"
-},
-{
-"id": "3052bd2dd042",
-"source": "New York Post",
-"fa_title": "تنش لفظی در اجلاس گروه ۲۰؛ برنهام پوتین را به توقف جنگ فراخواند",
-"paras": [
-"در نشست گروه ۲۰، برنهام، نخست‌وزیر بریتانیا، ضمن محکوم کردن تهاجم روسیه به اوکراین، پوتین را مسئول اصلی تداوم جنگ دانست. وی با اشاره به تلفات سنگین ۱۲۰ هزار نفری روسیه در دو ماه اخیر، خواستار پایان فوری درگیری‌ها شد و تاکید کرد که بریتانیا در کنار اوکراین باقی خواهد ماند.",
-"ولادیمیر پوتین در پاسخ، ضمن رد عنوان تهاجم، مدعی شد که این اقدام برای دفاع از حق تعیین سرنوشت روس‌زبانان اوکراین بوده است. او همچنین مدعی شد که پیشرفت در مذاکرات صلح، منوط به تایید مشروعیت دادگاه قانون اساسی اوکراین است.",
-"در حاشیه این اجلاس، دونالد ترامپ و پوتین نیز گفتگو کردند که منجر به توافق بر سر آتش‌بس دو روزه در تاریخ ۲۵ دسامبر شد؛ این آتش‌بس به توافق‌های پیشین برای سال نو و کریسمس ارتدوکس در ۷ ژانویه اضافه می‌شود."
-],
-"fingerprint": "1ff3f5c0c7ca4b048f5da7e2d230a69880468a32927a55a1f3c7bd78166600f7"
-},
-{
-"id": "9acd1c3f914a",
-"source": "ynet",
-"fa_title": "عملیات نجات بی‌سابقه؛ انتقال چترباز اوکراینی از پشت خطوط روسیه با پهپاد",
-"paras": [
-"ارتش اوکراین در یک عملیات نظامی کم‌سابقه، یک چترباز سابق خود را که نزدیک به پنج سال در شهر اشغالی اولشکی در جنوب اوکراین مخفی شده بود، با استفاده از یک پهپاد بزرگ نجات داد. این فرد که به دلیل سوابق نظامی‌اش از شناسایی توسط نیروهای روسیه هراس داشت، در دمای منفی ۱۱ درجه و با عبور از رودخانه دنیپرو به مناطق تحت کنترل اوکراین منتقل شد.",
-"فرماندهی تیپ ۳۴ تفنگداران دریایی اوکراین اعلام کرد که این عملیات با وجود چالش‌های جوی و خطر شناسایی توسط نیروهای روسیه با موفقیت انجام شد. این فرد پس از انتقال، تایید کرد که افراد دیگری با شرایط مشابه همچنان در مناطق اشغالی حضور دارند.",
-"این عملیات در حالی انجام شد که روسیه همچنان به حملات خود به زیرساخت‌های اوکراین ادامه می‌دهد. همزمان، وزارت دفاع روسیه مدعی هدف قرار دادن چهار کشتی باری در دریای سیاه شد و گزارش‌هایی از حملات پهپادی به تاسیسات صنعتی در مناطق ورونژ و تامبوف روسیه منتشر شده است."
-],
-"fingerprint": "72488e08f781d593fc6c0b44b1d75ec3744dade7ddb7c931fc98df977ab43a76"
-},
 {
 "id": "a1febb9681a2",
 "source": "Al-Monitor",
@@ -4027,6 +3983,37 @@
 "کنسرسیوم کاملاگ که شراکت مشترک ریتیون آمریکا و ام‌بی‌دی‌ای آلمان است، تولید این موشک‌های پدافندی را بر عهده دارد. موشک GEM-T پایه اصلی پدافند هوایی در ۱۹ کشور جهان محسوب می‌شود."
 ],
 "fingerprint": "e1ca87828b325854d36be368aceae5f988f4857e465befbf5fac36623c437a90"
+},
+{
+"id": "0bc4028a983d",
+"source": "Arab News",
+"fa_title": "بازداشت شبکه هشت نفره داعش در لبنان به اتهام سرقت مسلحانه",
+"paras": [
+"نیروهای امنیتی لبنان هشت عضو یک شبکه وابسته به گروه داعش را در منطقه بقاع غربی دستگیر کردند. این افراد متهم هستند که برای تامین مالی حملات تروریستی برنامه‌ریزی‌شده، دست به سرقت‌های مسلحانه می‌زدند.",
+"به گفته مقامات، در جریان این عملیات بازداشت که شامل ۶ شهروند لبنانی، یک سوری و یک فرد بی‌تابعیت است، مقادیری سلاح و مهمات نیز کشف و ضبط شد."
+],
+"fingerprint": "069e57dc7ad1129de5b282b7e4e42dcf311d3dcebda72e5856fb52fcd8f9872d"
+},
+{
+"id": "1004b09452d8",
+"source": "The New Arab",
+"fa_title": "رایزنی تلفنی مقام ارشد واتیکان با رئیس‌جمهور ایران درباره بحران خاورمیانه",
+"paras": [
+"کاردینال پیترو پارولین، وزیر خارجه واتیکان، در تماس تلفنی با مسعود پزشکیان، رئیس‌جمهور ایران، نگرانی پاپ لئو را نسبت به وضعیت خاورمیانه ابراز کرد. وی تاکید کرد که تنها گفتگو و مذاکره می‌تواند به صلح عادلانه و پایدار در منطقه منجر شود.",
+"واتیکان در بیانیه خود بر ضرورت حفاظت از غیرنظامیان تاکید کرد. این گفتگوهای مستقیم دیپلماتیک میان مقامات عالی‌رتبه واتیکان و ایران نادر بوده و در پی درخواست‌های قبلی برای مداخله جهت توقف جنگ صورت گرفته است."
+],
+"fingerprint": "29dec0a7c34eeadf98ffeee70186f3782d2948e4a6bf0b65e68cd78b8665a368"
+},
+{
+"id": "64a3a56cdc9e",
+"source": "Defence Blog",
+"fa_title": "تحویل محموله جدید تسلیحات سنگین و پدافندی چین به مالی",
+"paras": [
+"منابع رصد نظامی خبر دادند نیروهای مسلح مالی محموله جدیدی از تسلیحات پیشرفته ساخت چین از جمله سامانه‌های پدافند هوایی کوتاه‌برد و راکت‌اندازهای چندگانه دریافت کرده‌اند.",
+"بر اساس این گزارش، محموله تسلیحاتی جدید شامل سامانه‌های موشکی پدافند هوایی کوتاه‌برد «یی‌تیان-ال»، راکت‌اندازهای هدایت‌شونده SR5، هویتزرهای خودکششی ۱۲۲ میلی‌متری PCL-09 و نفربرهای زرهی VN22 است.",
+"نکته حائز اهمیت در این محموله، تجهیز راکت‌اندازهای SR5 به پرتابگرهایی است که احتمالاً برای شلیک موشک‌های تاکتیکی پرشور «کینگ دراگون ۳۰۰» استفاده می‌شوند و توان ضربتی دوربردتری به نیروهای مالی می‌بخشند."
+],
+"fingerprint": "c32153b948b4ae898aec769305133e2fb20641b98e2bd4235c84edd8ba87f3f4"
 }
 ],
 "uncertain": [
@@ -4590,9 +4577,9 @@
 }
 ],
 "sent_times": [
-1797328863.7349448,
-1797328867.372343,
-1797328869.9763677
+1797330656.704503,
+1797330659.185411,
+1797330661.7093647
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
