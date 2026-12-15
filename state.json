@@ -1,13 +1,5 @@
 {
 "seen": {
-"088760c26362": 1797108332.3548572,
-"07cd422edd3e": 1797108332.3552167,
-"5a11031854b3": 1797108332.3552647,
-"211fad3c3149": 1797108333.150817,
-"9dbd3400d466": 1797108333.150818,
-"826c840d5896": 1797108333.150819,
-"f625f39567ed": 1797108333.1508198,
-"9a8b6a854d96": 1797108333.1508205,
 "2d806af8f151": 1797109246.7720616,
 "b64adc4fa4ec": 1797109246.7720642,
 "ef7dfd7c7940": 1797109246.7721562,
@@ -3164,12 +3156,26 @@
 "6d1b687dd26f": 1797366679.0485504,
 "b262d224eaed": 1797366679.0485601,
 "57261d9501e8": 1797366679.0485651,
-"694777b175fc": 1797366679.048567
+"694777b175fc": 1797366679.048567,
+"c21ee716f7df": 1797367534.5171783,
+"d27fa2631290": 1797367534.5172067,
+"50663642fae0": 1797367534.5172641,
+"3efb8852d32a": 1797367534.517268,
+"e2b9ce6aedd8": 1797367534.5172963,
+"2b743f026fc3": 1797367534.5173018,
+"c75d416a2a8d": 1797367534.5175195,
+"67770000cff2": 1797367534.5175858,
+"d23b81662a76": 1797367534.5175877,
+"2af1a05adbb8": 1797367539.873852,
+"692f9fb82f02": 1797367539.8738532,
+"1833eceb2930": 1797367539.8738534,
+"2fa64464555b": 1797367539.8738537,
+"4b5723832a7e": 1797367539.8738542,
+"8343c9ed5bca": 1797367539.8738549
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Poland turns to M-code GPS as Russian jamming hits the Baltic region",
 "Will Hezbollah's fight for survival drag Lebanon down with it?",
 "Syria grants Musk’s SpaceX license to provide Starlink Internet services, state media reports",
 "Iran courts Africa’s military juntas, thanks them for support against Israel and US",
@@ -3228,12 +3234,13 @@
 "Turkey will 'quickly receive' F-35 warplanes, Trump says",
 "Iran briefly arrests woman activist critical of hijab relaxation: reports",
 "Iran-backed Kataib Hezbollah brigades ordered to disband by Iraqi PM, marked as outlaws",
-"Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project"
+"Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
+"Detainees admit getting $25 a day to join protests by Hezbollah"
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 45,
-"gemini-3.5-flash": 7,
+"gemini-3.1-flash-lite": 46,
+"gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9
 },
@@ -3260,17 +3267,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "c37220894af9",
-"source": "Defence Blog",
-"fa_title": "خرید گیرنده‌های مقاوم جی‌پی‌اس توسط لهستان از آمریکا",
-"paras": [
-"ارتش آمریکا قراردادی ۲۱.۱ میلیون دلاری با شرکت بی‌ایه سیستمز برای تحویل گیرنده‌های جی‌پی‌اس نظامی با کد ام و کیت‌های یکپارچه‌سازی به لهستان امضا کرد. این قرارداد تک‌منبعی از محل اعتبارات فروش‌های نظامی خارجی تامین می‌شود و تا سپتامبر ۲۰۲۷ به پایان می‌رسد.",
-"کد ام سیگنال رمزنگاری‌شده نظامی است که در برابر جنگ الکترونیک، اختلال و فریب ماهواره‌ای مقاومت بسیار بالاتری دارد. گیرنده‌های خریداری‌شده شامل مدل‌های فشرده برای تسلیحات دقیق و مدل‌های ترکیبی با آنتن‌های پیشرفته برای هدایت موشک‌ها و پهپادها در محیط‌های پرتنش هستند.",
-"این اقدام لهستان پس از اختلالات گسترده جی‌پی‌اس در منطقه بالتیک صورت می‌گیرد که به فعالیت‌های جنگ الکترونیک روسیه نسبت داده شده است. لهستان پیش از این نیز مجوز خرید تجهیزات ارتباطی و نظامی مختلفی را از آمریکا دریافت کرده بود."
-],
-"fingerprint": "44487fa03cd74e925357453155e2b56ec1ac0910a419bdaaae49bd267f7481e5"
-},
 {
 "id": "c29136a77c64",
 "source": "Haaretz",
@@ -3889,6 +3885,16 @@
 "این بیانیه تاریخی با هدف تقویت صلح منطقه‌ای و توسعه ارتباطات ترانزیتی فراملی در منطقه اوراسیا به تصویب رسیده است."
 ],
 "fingerprint": "6f4416eb9f21ec405caa9adc0f25cb4fac4a441cfcec8248b27c36bd0e23b66a"
+},
+{
+"id": "2fa64464555b",
+"source": "Arab News",
+"fa_title": "اعتراف بازداشت‌شدگان به دریافت پول از حزب‌الله برای شرکت در اعتراضات لبنان",
+"paras": [
+"بازجویی‌های دستگاه قضایی لبنان از بازداشت‌شدگان معترض نشان می‌دهد که بسیاری از آن‌ها اعتراف کرده‌اند برای شرکت در تظاهرات روزانه ۲۵ دلار از حزب‌الله دریافت می‌کردند. این تظاهرات در اطراف ساختمان نخست‌وزیری به آشوب و خشونت کشیده شده است.",
+"در پی بروز آشوب و خشونت در این اعتراضات، حزب‌الله ضمن نفی مسئولیت این حوادث، وقوع خشونت‌ها را به عوامل نفوذی و ستون پنجم نسبت داده است. بازجویی‌ها از ده‌ها بازداشتی از جمله اتباع خارجی توسط دستگاه قضایی همچنان ادامه دارد."
+],
+"fingerprint": "ab067263eeb4cb7f0b3cac7b9916f7fb2f86bfffc3e4bf4582693bab5633f0da"
 }
 ],
 "uncertain": [
@@ -4545,7 +4551,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797367568.2141495
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
