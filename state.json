@@ -1,18 +1,5 @@
 {
 "seen": {
-"721a6cd0bbf0": 1797117589.9628267,
-"9238e81a4dca": 1797117589.962862,
-"1ad5e0d2e3d7": 1797117589.9628642,
-"ee7b14dff891": 1797117589.9628747,
-"8d6f56dab7a1": 1797117589.962913,
-"1eaa4e154304": 1797117590.67328,
-"dd26502f3bc8": 1797117590.673281,
-"a7afcf8656a0": 1797117590.6732814,
-"4259d8ef13f5": 1797118244.027702,
-"3f25870f62b4": 1797118244.027707,
-"a099aa4872d9": 1797118244.027711,
-"d640de148363": 1797118244.0279076,
-"4737bf8b59f4": 1797118244.6690402,
 "f3d097089c33": 1797119139.6677396,
 "e8431fe68046": 1797119139.667742,
 "75785c3f140b": 1797119139.6677425,
@@ -3209,9 +3196,46 @@
 "809e24254003": 1797375661.895161,
 "9d238c6b2a63": 1797375661.8951612,
 "8b8887f5d558": 1797376567.9597752,
-"b22dd64b91e4": 1797376567.9597764
+"b22dd64b91e4": 1797376567.9597764,
+"09eaeb4e8d33": 1797377450.9429164,
+"9282a7cabd54": 1797377450.9429176,
+"17c5abddae60": 1797377450.942918,
+"3ccb26d9610e": 1797377450.9429183,
+"139704272fbc": 1797377450.942919,
+"4d96b4990a5d": 1797377450.94292
 },
-"pending": [],
+"pending": [
+{
+"id": "4d96b4990a5d",
+"url": "https://www.newarab.com/news/yemens-houthis-say-launched-six-attacks-saudi-arabia",
+"title": "Yemen's Houthis say launched six attacks on Saudi Arabia",
+"summary": "Yemen's Houthis said on Tuesday that they launched six major attacks on Saudi Arabia, where authorities earlier said they intercepted a missile and six drones. \"The Yemeni Armed Forces, with the help of God, have successfully carried out six extensive military operations,\" including an attack on a tower and other targets in Riyadh, Houthi military spokesman Yahya Saree said in a statement, without specifying a timeline. Yemen's Houthi-run Al Masirah TV said on Tuesday at least two people were killed and eight injured in a Saudi strike on a medical centre in Yemen's Red Sea port city of Mocha near the Bab el-Mandeb ​Strait . The Saudi-led coalition backing the Yemeni government had said on Monday that it thwarted a Houthi drone attack targeting an unspecified civilian landmark in Riyadh, minutes after an AFP journalist heard a loud explosion and saw smoke near the prominent Al Faisaliah Tower. Among the other targets in Riyadh were an oil refinery and a power station, Saree said, adding that they also struck the Jeddah port on the Red Sea. He also said they targeted a petrochemical company in Jubail in the kingdom's Eastern Province and \"Saudi military concentrations at a camp in the Jazan region\", where the group claimed to have caused deaths and injuries. According to the Houthi health ministry, six people were killed on Tuesday in Saudi strikes on a gas station in Saada, a stronghold of the movement in Yemen's rugged north. Earlier on Tuesday, the coalition said it had intercepted a ballistic missile fired by the Iran-backed group at Riyadh. \"Air defences intercepted and destroyed a ballistic missile launched by the terrorist Houthi militia toward Riyadh,\" coalition spokesman Turki al-Malki posted on X, after residents said they heard the sound of a large blast in the Saudi capital. The Houthis and Saudi Arabia have been exchanging heavy blows after a four-year truce collapsed earlier this year during the wider regional war triggered by US-Israeli strikes on Iran. Saudi Arabia first intervened in Yemen's civil war in 2015 in support of its internationally recognised government. Houthi attacks have forced the cancellation of major events in Saudi Arabia and curtailed flights at Riyadh airport, which was closed for weeks. Last week, the Houthis also hit Kingdom Tower, Riyadh's best-known landmark, wounding 13 people.",
+"ts": 1797376246.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797377450.9429107,
+"rank": 0,
+"priority": "urgent"
+},
+{
+"id": "17c5abddae60",
+"url": "https://www.arabnews.com/world/us-government-presses-forward-with-deportations-to-iran-amid-ongoing-war-3016630",
+"title": "US government presses forward with deportations to Iran amid ongoing war",
+"summary": "WASHINGTON: A US deportation flight bound for Iran carrying numerous Iranian immigrants took off in the pre-dawn hours Tuesday, according to flight monitors and attorneys for the detainees, days before some of the men were slated to be released and just weeks after another effort to deport them was scuttled at the last minute. US immigration authorities declined to specify how many Iranian nationals boarded the small jet that flight watchers say has a 14-person capacity. Some of them were asyl",
+"ts": 1797376822.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797377450.9429147,
+"rank": 1,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "63ceb46fdd10",
@@ -3439,7 +3463,7 @@
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 58,
+"gemini-3.1-flash-lite": 59,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
