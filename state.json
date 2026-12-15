@@ -1,10 +1,5 @@
 {
 "seen": {
-"e1914a8be4c3": 1797033659.2031944,
-"cfa75b634c1e": 1797033659.2031953,
-"53f8e70e6037": 1797033659.2031958,
-"61ad55cf7536": 1797033659.2031968,
-"3ce0f6c4ea05": 1797033659.2031975,
 "e13bf3308a79": 1797034532.4689262,
 "c3fc1796b603": 1797034532.468963,
 "3e1a72e0267e": 1797034532.4696538,
@@ -2879,7 +2874,18 @@
 "07f24d128084": 1797291949.5289552,
 "ce9f722e7f96": 1797291949.528956,
 "e7d6f020e299": 1797291949.5289567,
-"be723e7628bc": 1797291949.528957
+"be723e7628bc": 1797291949.528957,
+"ee4916066539": 1797292849.6810536,
+"e607587d7c21": 1797292867.5235248,
+"78e1951da436": 1797292867.523526,
+"6b75a26ea07c": 1797292867.5235264,
+"3052bd2dd042": 1797292867.5235271,
+"7442cb91328a": 1797292867.5235271,
+"42500c0a65d1": 1797292867.5235274,
+"95a5cfa69fc6": 1797292867.5235276,
+"579065964abb": 1797292867.5235279,
+"0b232f688ba3": 1797292867.523528,
+"a494e2af8e40": 1797292867.5235283
 },
 "pending": [
 {
@@ -3024,57 +3030,64 @@
 "added": 1797288341.230028,
 "rank": 7,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "a117aa13d5b1",
-"url": "https://nypost.com/2026/12/14/us-news/intelligence-agencies-pressure-campaign-kept-chinas-2020-election-interference-intel-from-congress-whistleblower/",
-"title": "‘Widespread’ CIA, ODNI ‘pressure campaign’ kept intel about China’s 2020 election interference from Congress: whistleblower",
-"summary": "One CIA analyst allegedly \"did not want to acknowledge China's possible election influence or interference in reporting because it would 'trigger policy responses' from the Trump Administration.\"",
-"ts": 1797289518,
+"id": "a494e2af8e40",
+"url": "https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production",
+"title": "BP inks $3.6 billion deal to exit North Sea production",
+"summary": "Energy giant BP has agreed to sell its North Sea business to British-based Serica Energy for up to $3.6 billion. Once completed, the sale will mark BP’s historic exit from UK waters. The company spearheaded offshore development in the 1960s. Also in the segment, the EU has slapped new sanctions on Iran over cyberattacks on fridges and freezers that caused tonnes of food to spoil.",
+"ts": 1797286197,
 "date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2020-intel-chinese-election-interference-152148153.jpg?w%3D792",
+"img": "https://s.france24.com/media/display/5eede9b2-f808-11f1-a2b9-e3cb4e4733e8/w:1024/p:16x9/CEOMegONeillonbpsThirdQuarter2026Results2fS2yHjWeiA-FF.png",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797292867.5235157,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "3052bd2dd042",
+"url": "https://nypost.com/2026/12/14/us-news/uks-burnham-unloads-on-putin-at-g20-drawing-tyrants-ire-by-slamming-illegal-ukraine-war-and-noting-massive-russian-deaths/",
+"title": "UK’s Burnham unloads on Putin at G20, drawing tyrant’s ire by slamming ‘illegal’ Ukraine war and noting massive Russian deaths",
+"summary": "Burnham, in office less than five months, made himself the face of Western opposition to Putin's land grab as he spoke minutes before the dictator, who was beamed by video feed into the Miami ballroom hosting the annual forum of major economies.",
+"ts": 1797292280,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fbritish-prime-minister-andy-burnham-152161050.jpg?quality%3D90%26strip%3Dall",
 "source": "New York Post",
 "country": "آمریکا",
 "lang": "انگلیسی",
-"added": 1797290134.3603396,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "افشاگری درباره سرکوب اطلاعات مربوط به دخالت چین در انتخابات ۲۰۲۰ آمریکا",
-"paras": [
-"یک افشاگر اطلاعاتی در گزارشی اعلام کرد که رهبران سازمان‌های اطلاعاتی آمریکا، از جمله سیا و دفتر مدیر اطلاعات ملی، اطلاعات مربوط به دخالت چین در انتخابات ریاست‌جمهوری ۲۰۲۰ را از کنگره پنهان کرده‌اند. دلیل این اقدام، نگرانی تحلیلگران از واکنش‌های احتمالی دولت ترامپ عنوان شده است.",
-"بر اساس این گزارش، این «کمپین فشار» از مارس ۲۰۲۰ تا ژانویه ۲۰۲۱ ادامه داشته و منجر به ارائه تصویری ناقص از تهدیدات خارجی به کنگره شده است. بازرس کل جامعه اطلاعاتی آمریکا این اتهامات را «معتبر» خوانده و تأیید کرده که تحلیل‌های مربوط به دخالت چین به دلایل سیاسی به تعویق افتاده یا تحریف شده است.",
-"جان رتکلیف، مدیر وقت اطلاعات ملی، در ژانویه ۲۰۲۱ با تأیید یافته‌های بازرس، اذعان کرد که دیدگاه اکثریت تحلیلگران اطلاعاتی، گستره واقعی تلاش‌های دولت چین برای تأثیرگذاری بر انتخابات آمریکا را به‌طور دقیق منعکس نمی‌کرده است."
-],
-"format_version": 3,
-"short_format": false
+"added": 1797292867.5235195,
+"rank": 1,
+"priority": "normal"
 },
 {
-"id": "a96d83860a0a",
-"url": "https://www.twz.com/air/usaf-accelerating-1000-mile-range-air-to-air-missile-program",
-"title": "USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
-"summary": "The U.S. Air Force is looking to broaden the pool of potential vendors to work on parts of a new air-to-air missile able to reach targets a minimum of 1,000 nautical miles away. The service hopes this will help meet an “aggressive” schedule for delivering what is currently dubbed the Air Force Long Range Weapon (AFLRW). Plans, at least, for a second developmental spiral have now been revealed, as well. The extreme-range AFLRW would create new opportunities to engage critical airborne early warning and control planes , as well as tankers and other high-value aerial assets, while keeping the launching platform outside of the enemy’s long-range air defense umbrella. “The Air Force Long Range Weapon (AFLRW) Program Office is hosting an unclassified Industry Teaming Day on February 9, 2027, to lower barriers to entry for non-traditional contractors and subsystem/component suppliers, to shorten time of delivery as much as possible to meet the aggressive SecAF [Secretary of the Air Force] acquisition timeline goal,” according to a contracting notice posted online today . The actual AFLRW program schedule has yet to be publicly disclosed. To provide some immediate context, an air-to-air missile with a range of at least 1,000 nautical miles would have roughly 10 times the reach of current-generation versions of the AIM-120 Advanced Medium-Range Air-to-Air Missile (AMRAAM). The workhorse AIM-120 is the longest-range air-to-air missile currently in U.S. Air Force inventory that we know of. The new AIM-260A Joint Advanced Tactical Missile (JATM) , which the Air Force and U.S. Navy are developing together as a successor to the AMRAAM, will offer extended range, but still nowhere near the 1,000-nautical-mile target for the AFLRW. A U.S. Air Force F-35A Joint Strike Fighter fires an AIM-120 AMRAAM during a test. USAF AFLRW first emerged publicly in June when the Air Force Life Cycle Management Center’s (AFLCMC) Armament Directorate (EB) announced plans to host a classified meeting with industry representatives. That meeting was scheduled to occur in August. That notice also teased a potential air-to-surface variant of the missile, but said the initial focus of the program was on an air-to-air capability. The 1,000-nautical-mile minimum range threshold was the only openly stated requirement at that time. AFLCMC had put out another AFLRW contracting notice in November regarding requirements, but those details were designated as Controlled Unclassified Information (CUI) and withheld from general release. Now, “the AFLRW Team seeks to break complex systems into discrete hardware components making it easier for suppliers to showcase their capabilities directly to prime integrators,” according to today’s notice. “The AFLRW Program Office is not matching relationships or dictating partnerships; it is simply providing a structured, unclassified environment with templated presentations to facilitate direct industry-to-industry connection.” An accompanying document breaks “participant categories & technical focus areas” into three “priority tiers.” These cover prime integrators, subsystem suppliers, and critical technology Element (CTE) Suppliers. “Lead defense contractors and system integrators with demonstrated capability for system-level delivery, assembly, and integration” fall into the first tier, the document explains. “Primes must be prepared to outline system roadmaps and current supply chain demand signals for Increment 2.” The subsystem areas of interest in the second tier are further broken down into propulsion, communications and processing, warheads and actuation, and other items that do not fall into one of the other three subcategories. The propulsion section notably mentions both air-breathing engines and solid rocket motors. Thrust vectoring capability, which could provide increased agility in the terminal phase of an intercept and aid in essential course correction while traveling over long distances, is highlighted, too. The full Tier 2 list is reproduced below. USAF The third tier is similarly broken into four subcategories: navigation aids and inertial measurement units (IMUs), materials and structures, antennas and passive RF (radio frequency), and “other.” Mentions of “high-temperature aero-structures” and other thermal stress demands point to plans for a very high-speed weapon on top of one that has extreme range. Additionally, there are specific calls for capabilities to allow the missile to operate in the absence of GPS-assisted navigation, including celestial/optical tracking aids , as well as “passive RF direction-finding/sensing.” A passive sensing capability would allow for homing over long distances, which could further help alleviate the need for precision navigation. It would help reduce the chance of enemy forces being alerted to the fact that they are under attack, as well as limit available countermeasure options, too. The full Tier 3 list is reproduced below. USAF Much remains unknown about the ",
-"ts": 1797291491,
+"id": "78e1951da436",
+"url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey",
+"title": "US judge dismisses latest criminal case against former FBI director James Comey",
+"summary": "A federal judge on Monday dismissed a criminal case accusing former FBI director James Comey of leaking classified information, ruling that prosecutors had missed a 10-year legal deadline. The decision marks another setback for President Donald Trump’s efforts to prosecute his perceived political adversaries.",
+"ts": 1797292463,
 "date_verified": true,
-"img": "https://www.twz.com/wp-content/uploads/2026/12/air-force-long-range-weapon-vendor-pool-acceleration.jpg?quality=85",
-"source": "The War Zone",
-"country": "آمریکا",
+"img": "https://s.france24.com/media/display/c6932f14-f812-11f1-80a4-a9ed2c28c102/w:1024/p:16x9/AP25268458319853.jpg",
+"source": "France 24",
+"country": "فرانسه",
 "lang": "انگلیسی",
-"added": 1797291949.5289497,
-"rank": 1,
+"added": 1797292867.5235212,
+"rank": 2,
 "priority": "normal",
-"limited_access": false,
-"fa_title": "تلاش نیروی هوایی آمریکا برای توسعه موشک هوا‌به‌هوای با برد ۱۰۰۰ مایل",
+"update_of": "f1eb1aa10c53",
+"previous_post": {
+"id": "f1eb1aa10c53",
+"fa_title": "ترامپ: وزارت دادگستری پرونده افشای اسناد جیمز کومی را دوباره به جریان می‌اندازد",
 "paras": [
-"نیروی هوایی آمریکا در حال شتاب‌بخشی به برنامه توسعه «سلاح دوربرد نیروی هوایی» (AFLRW) است که هدف آن دستیابی به موشک‌های هوا‌به‌هوایی با حداقل برد ۱۰۰۰ مایل دریایی است. این برد، حدود ده برابر بیشتر از موشک‌های فعلی AIM-120 AMRAAM است.",
-"این برنامه با هدف هدف قرار دادن دارایی‌های ارزشمند دشمن، از جمله هواپیماهای هشدار زودهنگام و تانکرها از فواصل بسیار دور و خارج از محدوده پدافند هوایی دشمن طراحی می‌شود. نیروی هوایی قصد دارد با برگزاری نشست‌های صنعتی، پیمانکاران بیشتری را برای تسریع در تولید این سلاح جذب کند.",
-"جزئیات فنی این پروژه شامل استفاده از پیشرانه‌های تنفس در هوا، موتورهای سوخت جامد و قابلیت‌های ناوبری بدون اتکا به جی‌پی‌اس است. این سلاح برای عملیات در سرعت‌های بسیار بالا و شرایط حرارتی شدید طراحی شده و تمرکز اولیه آن بر قابلیت هوا‌به‌هوا است."
+"دونالد ترامپ، رئیس‌جمهور آمریکا، پس از رد شدن پرونده افشای اسناد طبقه‌بندی‌شده علیه جیمز کومی، مدیر سابق اف‌بی‌آی توسط قاضی فدرال، اعلام کرد که انتظار دارد وزارت دادگستری این پرونده را در دادگاه دیگری دوباره به جریان بیندازد.",
+"قاضی ترور مک‌فادن با رد این پرونده، دلیل آن را انقضای مهلت قانونی پنج‌ساله برای پیگرد قضایی دانست. وی تصریح کرد که استناد دادستانی به مهلت ۱۰ ساله برای جرایم امنیت ملی، تنها در صورتی معتبر بود که پرونده توسط هیئت منصفه عالی مطرح می‌شد، که در این مورد چنین اتفاقی نیفتاده است.",
+"ترامپ با انتقاد از سیستم قضایی واشنگتن، مدعی شد که دادستانی این پرونده را در حوزه‌ای دیگر که امکان برگزاری دادگاه عادلانه وجود داشته باشد، پیگیری خواهد کرد. این سومین پرونده کیفری علیه کومی در دوران ریاست‌جمهوری ترامپ است."
+]
+}
+}
 ],
-"format_version": 3,
-"short_format": false
-},
+"ready": [
 {
 "id": "054bcb5bc7f8",
 "url": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
@@ -3159,8 +3172,6 @@
 }
 ],
 "posted_titles": [
-"UK-made munition apparently used in Saudi air strike that killed 57 in Yemen",
-"Xi arrives in Miami for G20 meeting, discusses trade imbalance with top EU officials",
 "Defense tech industry bracing for funding contraction",
 "US demands to disarm Hezbollah have brought Lebanon to breaking point",
 "Iranian army says tanker hits mine, catches fire in Hormuz",
@@ -3218,11 +3229,13 @@
 "How do the Houthis keep attacking Saudi Arabia?",
 "Morocco names first ambassador to Israel, Eisenkot hails move",
 "Trump says charges will be refiled against Comey after judge throws out classified leak case",
-"Trump says Turkey made a deal to get rid of Russian S-400s"
+"Trump says Turkey made a deal to get rid of Russian S-400s",
+"USAF Accelerating 1,000-Mile-Range Air-To-Air Missile Program",
+"‘Widespread’ CIA, ODNI ‘pressure campaign’ kept intel about China’s 2020 election interference from Congress: whistleblower"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 71,
+"gemini-3.1-flash-lite": 72,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
@@ -3254,27 +3267,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "bbc6d6f9aa0c",
-"source": "Middle East Eye",
-"fa_title": "استفاده از تسلیحات ساخت بریتانیا در حمله هوایی مرگبار ائتلاف سعودی به یمن",
-"paras": [
-"گزارش‌ها حاکی از آن است که در حمله هوایی اخیر ائتلاف سعودی به یک بازداشتگاه در استان صعده یمن که منجر به کشته شدن دست‌کم ۵۷ نفر شد، از تسلیحات ساخت بریتانیا استفاده شده است. تحلیل‌های ویدئویی نشان می‌دهد بقایای یافت شده در محل، مربوط به کیت هدایت بمب «پیوی ۴» است.",
-"این کیت هدایت لیزری و جی‌پی‌اس که توسط شرکت تابعه بریتانیایی «ریتیون» تولید شده، در ماه مه ۲۰۱۹ با تأیید آمریکا به نیروی هوایی عربستان منتقل شده بود. این حمله، ۳۲ زندانی را که قرار بود در فرآیند تبادل اسرا آزاد شوند، به کام مرگ کشاند.",
-"در حالی که فعالان حقوق بشر و نهادهای بین‌المللی نسبت به همدستی بریتانیا در جنایات جنگی هشدار داده‌اند، وزارت دفاع بریتانیا مدعی است که حمایت‌های نظامی این کشور از عربستان در چارچوب قوانین بین‌المللی و برای مقابله با تهدیدات انصارالله یمن صورت می‌گیرد."
-],
-"fingerprint": "ee8eaf1e1bb1d3c4bf21b85dfdbd0147a02a0b61b96af9cbba114534ba3f4601"
-},
-{
-"id": "84b1248be2e2",
-"source": "France 24",
-"fa_title": "ورود شی جین‌پینگ به فلوریدا برای شرکت در نشست گروه ۲۰ و دیدار با ترامپ",
-"paras": [
-"شی جین‌پینگ، رئیس‌جمهور چین، برای شرکت در اجلاس سران گروه ۲۰ و دیدار با دونالد ترامپ، وارد ایالت فلوریدا شد. وی در حاشیه این سفر با مقامات ارشد اتحادیه اروپا درباره تراز تجاری میان چین و اروپا گفتگو کرد.",
-"رئیس‌جمهور چین در دیدار با آنتونیو کوستا، رئیس شورای اروپا و اورسولا فون در لاین، رئیس کمیسیون اروپا، ناترازی تجاری را موضوعی برخاسته از روند توسعه اقتصادی دانست."
-],
-"fingerprint": "bf286122affc6d5fee021b686b43e41bd9af73f10eeecb9688870b7e0b9fc329"
-},
 {
 "id": "6dc83af09631",
 "source": "Breaking Defense",
@@ -3891,6 +3883,28 @@
 "پیش‌تر کنگره آمریکا فروش اف-۳۵ به ترکیه را به دلیل خرید اس-۴۰۰ ممنوع کرده بود. این توافق جدید، گامی مهم در جهت رفع تحریم‌های دفاعی علیه این متحد ناتو و بازگشت احتمالی آنکارا به برنامه اف-۳۵ محسوب می‌شود."
 ],
 "fingerprint": "de218f8ebea24106bb8d3d28cd1cb132634f89da588e0ba5c9d3509e5d59d399"
+},
+{
+"id": "a96d83860a0a",
+"source": "The War Zone",
+"fa_title": "تلاش نیروی هوایی آمریکا برای توسعه موشک هوا‌به‌هوای با برد ۱۰۰۰ مایل",
+"paras": [
+"نیروی هوایی آمریکا در حال شتاب‌بخشی به برنامه توسعه «سلاح دوربرد نیروی هوایی» (AFLRW) است که هدف آن دستیابی به موشک‌های هوا‌به‌هوایی با حداقل برد ۱۰۰۰ مایل دریایی است. این برد، حدود ده برابر بیشتر از موشک‌های فعلی AIM-120 AMRAAM است.",
+"این برنامه با هدف هدف قرار دادن دارایی‌های ارزشمند دشمن، از جمله هواپیماهای هشدار زودهنگام و تانکرها از فواصل بسیار دور و خارج از محدوده پدافند هوایی دشمن طراحی می‌شود. نیروی هوایی قصد دارد با برگزاری نشست‌های صنعتی، پیمانکاران بیشتری را برای تسریع در تولید این سلاح جذب کند.",
+"جزئیات فنی این پروژه شامل استفاده از پیشرانه‌های تنفس در هوا، موتورهای سوخت جامد و قابلیت‌های ناوبری بدون اتکا به جی‌پی‌اس است. این سلاح برای عملیات در سرعت‌های بسیار بالا و شرایط حرارتی شدید طراحی شده و تمرکز اولیه آن بر قابلیت هوا‌به‌هوا است."
+],
+"fingerprint": "c26508249614683751552686491e7b1dcff08787e6e2ddad67e3ce563ed1ae72"
+},
+{
+"id": "a117aa13d5b1",
+"source": "New York Post",
+"fa_title": "افشاگری درباره سرکوب اطلاعات مربوط به دخالت چین در انتخابات ۲۰۲۰ آمریکا",
+"paras": [
+"یک افشاگر اطلاعاتی در گزارشی اعلام کرد که رهبران سازمان‌های اطلاعاتی آمریکا، از جمله سیا و دفتر مدیر اطلاعات ملی، اطلاعات مربوط به دخالت چین در انتخابات ریاست‌جمهوری ۲۰۲۰ را از کنگره پنهان کرده‌اند. دلیل این اقدام، نگرانی تحلیلگران از واکنش‌های احتمالی دولت ترامپ عنوان شده است.",
+"بر اساس این گزارش، این «کمپین فشار» از مارس ۲۰۲۰ تا ژانویه ۲۰۲۱ ادامه داشته و منجر به ارائه تصویری ناقص از تهدیدات خارجی به کنگره شده است. بازرس کل جامعه اطلاعاتی آمریکا این اتهامات را «معتبر» خوانده و تأیید کرده که تحلیل‌های مربوط به دخالت چین به دلایل سیاسی به تعویق افتاده یا تحریف شده است.",
+"جان رتکلیف، مدیر وقت اطلاعات ملی، در ژانویه ۲۰۲۱ با تأیید یافته‌های بازرس، اذعان کرد که دیدگاه اکثریت تحلیلگران اطلاعاتی، گستره واقعی تلاش‌های دولت چین برای تأثیرگذاری بر انتخابات آمریکا را به‌طور دقیق منعکس نمی‌کرده است."
+],
+"fingerprint": "f3d9bad1f75253dd0f40bdeb2c8d3847de2e294cdcd2b70d464dd7b9631af328"
 }
 ],
 "uncertain": [
@@ -4454,9 +4468,8 @@
 }
 ],
 "sent_times": [
-1797291964.713075,
-1797291967.2807198,
-1797291969.8249629
+1797292868.093343,
+1797292870.5829487
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
