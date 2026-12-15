@@ -1,10 +1,5 @@
 {
 "seen": {
-"deaaed38c125": 1797039932.758011,
-"aaca1c773193": 1797039932.7580118,
-"f70169c85ce5": 1797039932.7580128,
-"04f235abb7d9": 1797039932.7580135,
-"c4e2cb3c88f7": 1797039932.7580137,
 "3da6c0b70810": 1797040868.700898,
 "bc5e1b1ce583": 1797040868.7008986,
 "3446b7244aa7": 1797040868.7008996,
@@ -2883,7 +2878,13 @@
 "a08866a15c12": 1797298246.3987315,
 "f212c4471a8e": 1797298251.976193,
 "ea7f5e86ec53": 1797298251.9761946,
-"0d97ac9db8e6": 1797298251.9761956
+"0d97ac9db8e6": 1797298251.9761956,
+"06a2896def5c": 1797299136.831283,
+"a198dbba30e6": 1797299143.2530217,
+"fa7255bea41c": 1797299143.253023,
+"60d1ab393e50": 1797299143.2530231,
+"8f0255575d43": 1797299143.253024,
+"3a3e6db21ee3": 1797299143.2530243
 },
 "pending": [
 {
@@ -2913,6 +2914,21 @@
 "country": "آمریکا",
 "lang": "انگلیسی",
 "added": 1797288341.2300236,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "233c64a773b1",
+"url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+"title": "Diplomacy and Trump branding collide at G20 summit",
+"summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
+"ts": 1797284298,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797295536.1602173,
 "rank": 3,
 "priority": "normal"
 },
@@ -2975,6 +2991,31 @@
 "added": 1797288341.230028,
 "rank": 7,
 "priority": "normal"
+}
+],
+"ready": [
+{
+"id": "1732c4ccc440",
+"url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+"title": "European leaders confront Putin over Ukraine war at G20 summit",
+"summary": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.",
+"ts": 1797296158,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/9f5f6c84-f810-11f1-b75b-63c20a147f40/w:1024/p:16x9/AP26348613850797.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797296455.6315098,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "تقابل رهبران اروپایی با پوتین در نشست گروه ۲۰",
+"paras": [
+"رهبران اروپایی در حاشیه نشست گروه ۲۰ در میامی، ولادیمیر پوتین را به دلیل تداوم جنگ در اوکراین تحت فشار قرار دادند و خواستار پایان این درگیری شدند.",
+"دونالد ترامپ، رئیس‌جمهور آمریکا، در واکنش به این انتقادات اعلام کرد که کی‌یف نیز باید برای دستیابی به یک توافق صلح همکاری کند."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "4d57bfa87407",
@@ -2989,67 +3030,39 @@
 "lang": "انگلیسی",
 "added": 1797295536.1602073,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "مخالفت حماس با طرح انهدام تسلیحات در توافق صلح",
+"paras": [
+"منابع آگاه گزارش دادند که حماس با طرح پیشنهادی «شورای صلح» مبنی بر انهدام تسلیحات تحویل داده شده مخالفت کرده است.",
+"این گروه به میانجی‌گران اعلام کرده که تنها با انبار کردن زرادخانه خود موافقت کرده و برای مقابله با حملات ارتش اسرائیل، به این تسلیحات نیاز دارد."
+],
+"format_version": 3,
+"short_format": true
 },
 {
-"id": "25e17583eb37",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
-"title": "Houthis claim dozens killed in Saudi-led strike on prison",
-"summary": "Footage from Houthi-run media claims to show a Saudi-led coalition strike on a prison facility in Saada, Yemen.",
-"ts": 1797294828,
+"id": "ea7f5e86ec53",
+"url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
+"title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
+"summary": "State media says Pyongyang plans nuclear build-up revisions after Kim's base visit amid US-South Korea talks.",
+"ts": 1797296439,
 "date_verified": true,
-"img": "",
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T221617Z_718244699_RC2BVOA41BZ4_RTRMADP_3_NORTHKOREA-NUCLEAR-1797288397.jpg?resize=1920%2C1440",
 "source": "Al Jazeera",
 "country": "قطر",
 "lang": "انگلیسی",
-"added": 1797295536.1602132,
+"added": 1797298251.9761896,
 "rank": 1,
-"priority": "normal"
-},
-{
-"id": "a100272ff8ea",
-"url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
-"title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
-"summary": "North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to accelerate its weapons programme as regional tensions rise over Japan's expanding missile capabilities.",
-"ts": 1797294651,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/7447d676-f815-11f1-b529-81092073cb3d/w:1024/p:16x9/2026-12-14T221617Z-718244699-RC2BVOA41BZ4-RTRMADP-3-NORTHKOREA-NUCLEAR.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797295536.1602154,
-"rank": 2,
-"priority": "normal"
-},
-{
-"id": "233c64a773b1",
-"url": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
-"title": "Diplomacy and Trump branding collide at G20 summit",
-"summary": "The annual G20 Summit is taking place at the US president’s South Florida golf resort, Trump National Doral Miami.",
-"ts": 1797284298,
-"date_verified": true,
-"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46bb/live/232d91f0-f805-11f1-a11e-7d1d67700488.jpg",
-"source": "BBC News",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797295536.1602173,
-"rank": 3,
-"priority": "normal"
-},
-{
-"id": "1732c4ccc440",
-"url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
-"title": "European leaders confront Putin over Ukraine war at G20 summit",
-"summary": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.",
-"ts": 1797296158,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/9f5f6c84-f810-11f1-b75b-63c20a147f40/w:1024/p:16x9/AP26348613850797.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797296455.6315098,
-"rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "کیم جونگ اون بر گسترش برنامه هسته‌ای کره شمالی تاکید کرد",
+"paras": [
+"کیم جونگ اون، رهبر کره شمالی، ضمن بازدید از یک پایگاه هسته‌ای، اهداف گسترده‌ای را برای توسعه برنامه هسته‌ای این کشور در پاسخ به تهدیدات نظامی آمریکا و کره جنوبی تعیین کرد.",
+"مقامات پیونگ‌یانگ اعلام کردند که فشار واشنگتن و سئول تنها به تسریع فعالیت‌های هسته‌ای منجر شده است. کره شمالی همچنین از بازنگری در برخی برنامه‌های هسته‌ای و اتخاذ تدابیر جدید برای تقویت قوای بازدارندگی در نشست پایان سال خبر داد.",
+"این کشور ضمن رد درخواست‌ها برای خلع سلاح هسته‌ای، ژاپن را به دلیل استقرار پرتابه‌های هدایت‌شونده در هوکایدو هدف انتقاد قرار داد. پیونگ‌یانگ تاکید کرده که وضعیت هسته‌ای این کشور دائمی و غیرقابل بازگشت است."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "7466fdc75da9",
@@ -3058,7 +3071,7 @@
 "summary": "By Dan Rosenzweig-Ziff WASHINGTON, Dec 14 (Reuters) - The US Justice Department has asked a secretive federal court to deport an Iraqi permanent resident accused of leading an al Qaeda cell, marking only the second time in 30 years that the court has been convened. Ali Taha Hassan Al-Nisani, 44, appeared on Monday before the Alien Terrorist Removal Court, which was established by Congress in 1996 to approve deportations of alleged terrorists.",
 "ts": 1797295589,
 "date_verified": true,
-"img": "",
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-15T001453Z_1_LYNXNPEMBE00S_RTROPTP_3_USA-JUSTICE.JPG?h=3378375a&itok=xTHDFMH5",
 "source": "Al-Monitor",
 "country": "آمریکا",
 "lang": "انگلیسی",
@@ -3073,40 +3086,64 @@
 "وزارت دادگستری آمریکا در حال پیگیری اخراج یک تبعه ۴۴ ساله عراقی به نام علی طه حسن النیسانی است. مقامات آمریکایی مدعی هستند که او در دوران جنگ عراق، از فرماندهان القاعده بوده و در حملات علیه نیروهای نظامی ایالات متحده مشارکت داشته است.",
 "النیسانی که در سال ۲۰۰۹ به عنوان پناهنده وارد آمریکا شده و در لویی‌ویل کنتاکی ساکن بوده، متهم است که بین سال‌های ۲۰۰۳ تا ۲۰۰۶ هدایت نیروهای مسلح علیه نیروهای آمریکایی و عراقی را بر عهده داشته است."
 ]
-}
+},
+"limited_access": false,
+"fa_title": "دادگاه سری آمریکا پرونده اخراج تبعه عراقی متهم به همکاری با القاعده را بررسی می‌کند",
+"paras": [
+"وزارت دادگستری آمریکا پرونده علی طه حسن النیسانی، تبعه ۴۴ ساله عراقی را به دادگاه ویژه «اخراج تروریست‌های خارجی» ارجاع داده است. این دادگاه که از سال ۱۹۹۶ تأسیس شده، تنها برای دومین بار در ۳۰ سال اخیر تشکیل جلسه می‌دهد.",
+"دادستان‌ها مدعی‌اند النیسانی بین سال‌های ۲۰۰۳ تا ۲۰۰۶ هدایت یک هسته القاعده در عراق را بر عهده داشته و در حملات علیه نیروهای آمریکایی و عراقی مشارکت داشته است. او در سال ۲۰۰۹ به عنوان پناهنده وارد آمریکا شده بود.",
+"اسناد دادگاه نشان می‌دهد النیسانی اعتراف کرده که به افرادی که مین‌گذاری علیه نیروهای ائتلاف انجام می‌دادند، غذا و پول رسانده است. وی در سال ۲۰۱۵ مدعی شده بود که با القاعده بیعت نکرده و در نبرد علیه نیروهای ائتلاف نقش مستقیم نداشته است."
+],
+"format_version": 3,
+"short_format": false
 },
 {
-"id": "f212c4471a8e",
-"url": "https://www.jpost.com/middle-east/article-918214",
-"title": "Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
-"summary": "Saudi civil defense earlier issued an alert warning of potential danger in Riyadh province, before saying the danger had passed.",
-"ts": 1797298081,
+"id": "25e17583eb37",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/houthis-claim-dozens-killed-in-saudi-led-strike-on-prison?traffic_source=rss",
+"title": "Houthis claim dozens killed in Saudi-led strike on prison",
+"summary": "Footage from Houthi-run media claims to show a Saudi-led coalition strike on a prison facility in Saada, Yemen.",
+"ts": 1797294828,
 "date_verified": true,
-"img": "",
-"source": "Jerusalem Post",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797298251.9761813,
-"rank": 0,
-"priority": "normal"
-},
-{
-"id": "ea7f5e86ec53",
-"url": "https://www.aljazeera.com/news/2026/12/15/north-korea-sets-nuclear-programme-goals-defying-calls-to-denuclearise?traffic_source=rss",
-"title": "North Korea sets nuclear programme goals, defying calls to denuclearise",
-"summary": "State media says Pyongyang plans nuclear build-up revisions after Kim's base visit amid US-South Korea talks.",
-"ts": 1797296439,
-"date_verified": true,
-"img": "",
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797294821.jpg?resize=1918%2C1080&quality=80",
 "source": "Al Jazeera",
 "country": "قطر",
 "lang": "انگلیسی",
-"added": 1797298251.9761896,
+"added": 1797295536.1602132,
 "rank": 1,
-"priority": "normal"
-}
+"priority": "normal",
+"limited_access": false,
+"fa_title": "ادعای انصارالله یمن درباره کشته شدن ده‌ها نفر در حمله هوایی ائتلاف سعودی",
+"paras": [
+"خبرگزاری سبا وابسته به انصارالله یمن مدعی شد که در حمله هوایی ائتلاف به رهبری عربستان سعودی به یک زندان در استان صعده، بیش از ۵۰ نفر کشته شده‌اند.",
+"رسانه‌های انصارالله تصاویری از این مرکز بازداشت منتشر کرده‌اند که ادعا می‌شود هدف حملات هوایی قرار گرفته است. این گزارش‌ها هنوز توسط منابع مستقل تایید نشده است.",
+"این حادثه در حالی رخ می‌دهد که درگیری‌های نظامی در یمن میان ائتلاف سعودی و انصارالله همچنان ادامه دارد و طرفین یکدیگر را به نقض مکرر توافقات و هدف قرار دادن غیرنظامیان متهم می‌کنند."
 ],
-"ready": [
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "a100272ff8ea",
+"url": "https://www.france24.com/en/asia-pacific/20261215-north-korea-to-revise-nuclear-posture-over-threats-from-south-korea-and-japan",
+"title": "North Korea to revise nuclear posture over threats from South Korea and Japan",
+"summary": "North Korea said on Tuesday it would overhaul its nuclear defence strategy in response to growing military cooperation between the US, South Korea and Japan, announcing plans to accelerate its weapons programme as regional tensions rise over Japan's expanding missile capabilities.",
+"ts": 1797294651,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/7447d676-f815-11f1-b529-81092073cb3d/w:1024/p:16x9/2026-12-14T221617Z-718244699-RC2BVOA41BZ4-RTRMADP-3-NORTHKOREA-NUCLEAR.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797295536.1602154,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "بازنگری کره شمالی در راهبرد دفاع هسته‌ای در واکنش به تهدیدات منطقه‌ای",
+"paras": [
+"کره شمالی اعلام کرد در پاسخ به افزایش همکاری‌های نظامی میان آمریکا، کره جنوبی و ژاپن، راهبرد دفاع هسته‌ای خود را بازنگری و برنامه تسلیحاتی‌اش را تسریع خواهد کرد.",
+"پیونگ‌یانگ این تصمیم را واکنشی به گسترش توانمندی‌های موشکی ژاپن و افزایش تنش‌های منطقه‌ای عنوان کرده است."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "a8ba38046673",
 "url": "https://www.timesofisrael.com/abbas-said-demanding-raam-join-government-warns-outside-support-wont-last-forever/",
@@ -3132,8 +3169,6 @@
 }
 ],
 "posted_titles": [
-"Israel to join Board of Peace talks in Abu Dhabi on Gaza stabilization force",
-"Putin brazenly claims Ukraine war ‘not an invasion’ during G20 — then lays out conditions for peace",
 "India says sailors missing after attack on UAE boat near Oman",
 "Saudi crown prince urges freedom of navigation at G20",
 "French MEP Rima Hassan sanctioned for removing Israeli flag at October 7 event",
@@ -3191,11 +3226,13 @@
 "Watch: Giant drone rescues ex-Ukrainian paratrooper after nearly 5 years behind Russian lines",
 "Trump says Turkey wants to buy large number of F-35s, talks ongoing",
 "What are the powers of Israel’s new October 7 commission?",
-"US judge dismisses latest criminal case against former FBI director James Comey"
+"US judge dismisses latest criminal case against former FBI director James Comey",
+"Trump claims Turkey made deal to get rid of S-400, paving way to sale of F-35s",
+"Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 79,
+"gemini-3.1-flash-lite": 81,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
@@ -3227,28 +3264,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "f07a02c0bd8f",
-"source": "ynet",
-"fa_title": "رایزنی اسرائیل در ابوظبی برای استقرار نیروی ثبات در غزه",
-"paras": [
-"جاش گرونباوم، مشاور ارشد نهاد «شورای صلح» به ریاست دونالد ترامپ، اعلام کرد که اسرائیل این هفته در ابوظبی با این شورا پیرامون استقرار «نیروی ثبات بین‌المللی» (ISF) در نوار غزه گفتگو خواهد کرد.",
-"هدف از این مذاکرات، استقرار نیروهای بین‌المللی در غزه طی ۶۰ روز آینده است که بخشی از طرح ترامپ برای پایان دادن به درگیری‌ها محسوب می‌شود. این نیروها طبق قطعنامه ۲۸۰۳ شورای امنیت، وظیفه حمایت از غیرنظامیان و کمک به پلیس فلسطین را بر عهده خواهند داشت.",
-"طبق این قطعنامه، خروج تدریجی ارتش اسرائیل از غزه به پیشرفت در روند غیرنظامی‌سازی و توانایی نیروی بین‌المللی برای برقراری امنیت در منطقه مشروط شده است."
-],
-"fingerprint": "56c53f04c703cb668948ce7d40b48bfbbd41f4279bfaba923f7ce2f6d3e0d05b"
-},
-{
-"id": "009b0bfbc440",
-"source": "New York Post",
-"fa_title": "پوتین در نشست گروه ۲۰: جنگ اوکراین تهاجم نیست",
-"paras": [
-"ولادیمیر پوتین، رئیس‌جمهور روسیه، در نشست گروه ۲۰ مدعی شد که عملیات روسیه در اوکراین «تهاجم» نیست، بلکه اقدامی برای رعایت حقوق مشروع کشورها در تعیین سرنوشت خود است.",
-"پوتین ضمن تشکر از دونالد ترامپ برای تلاش در جهت صلح، اعلام کرد که هرگونه توافق صلح منوط به حل‌وفصل بن‌بست طولانی‌مدت بر سر کنترل دادگاه قانون اساسی اوکراین است و بدون تأیید مشروعیت این دادگاه، هیچ پیشرفتی حاصل نخواهد شد.",
-"وی همچنین با اشاره به تاب‌آوری اقتصاد روسیه در برابر تحریم‌ها، مدعی رشد ۱۱.۴ درصدی اقتصاد کشورش نسبت به سال ۲۰۲۲ شد و بر لزوم جلوگیری از استفاده غیرکنترل‌شده از هوش مصنوعی در حوزه نظامی تأکید کرد."
-],
-"fingerprint": "8d5d52acd5b32ef6e6e36ac7162937ab6b330d9a7c710ecce78b252caa2d2b15"
-},
 {
 "id": "c4e328a6c0c6",
 "source": "Al Jazeera",
@@ -3864,6 +3879,27 @@
 "این تصمیم، شکستی دیگر در تلاش‌های دونالد ترامپ برای پیگرد قانونی مخالفان سیاسی خود محسوب می‌شود. پیش‌تر ترامپ ابراز امیدواری کرده بود که این پرونده در دادگاه دیگری به جریان بیفتد."
 ],
 "fingerprint": "3ef447f0516381e2186aeb48c6177961d699a2fef66e808b6f1bac57e662ed6b"
+},
+{
+"id": "8f0255575d43",
+"source": "Times of Israel",
+"fa_title": "ادعای ترامپ درباره توافق ترکیه برای کنار گذاشتن اس-۴۰۰",
+"paras": [
+"دونالد ترامپ مدعی شده ترکیه برای کنار گذاشتن سامانه‌های پدافندی اس-۴۰۰ روسی به توافق رسیده است تا راه برای خرید جنگنده‌های اف-۳۵ هموار شود.",
+"در همین حال گزارش‌ها حاکی از آن است که عربستان سعودی نیز مذاکراتی را با شرکت لاکهید مارتین برای خرید جنگنده‌های اف-۳۵ آغاز کرده است."
+],
+"fingerprint": "c1ceb10e7f89eb95a1b249fff45bac6689cb84345de5d2b972a1f824d0414dfe"
+},
+{
+"id": "f212c4471a8e",
+"source": "Jerusalem Post",
+"fa_title": "رهگیری موشک بالستیک انصارالله یمن بر فراز ریاض",
+"paras": [
+"ائتلاف نظامی به رهبری عربستان سعودی اعلام کرد که یک فروند موشک بالستیک پرتاب شده از سوی انصارالله یمن را پیش از اصابت به ریاض، رهگیری و منهدم کرده است. صدای انفجار این رهگیری در پایتخت عربستان شنیده شد.",
+"این حادثه در حالی رخ داد که تنش‌های مرزی میان عربستان و انصارالله یمن در پی حملات پهپادی و موشکی به زیرساخت‌های انرژی و مناطق تجاری سعودی افزایش یافته است. پیش از این نیز ائتلاف از خنثی‌سازی یک حمله پهپادی به ریاض خبر داده بود.",
+"درگیری‌ها در یمن پس از تصرف مناطق راهبردی در سواحل دریای سرخ توسط انصارالله و پیشروی به سمت تنگه باب‌المندب شدت گرفته است. این تشدید تنش‌ها، آتش‌بس سال ۲۰۲۲ با میانجی‌گری سازمان ملل را عملاً از بین برده است."
+],
+"fingerprint": "1aa64b3d2d01e9403e65df2a3782ab70b30b049cf2f913b6ea1cb069c81f035e"
 }
 ],
 "uncertain": [
@@ -4427,9 +4463,8 @@
 }
 ],
 "sent_times": [
-1797298252.505125,
-1797298254.9346502,
-1797298257.3605769
+1797299156.2162054,
+1797299158.7735827
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
