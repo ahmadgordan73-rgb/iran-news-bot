@@ -1,16 +1,5 @@
 {
 "seen": {
-"21fb53e1a89a": 1797098449.110933,
-"b5c13faaf8fc": 1797098449.1112978,
-"595cbf8e2a5e": 1797098449.1112995,
-"98272cb1333d": 1797098449.1116004,
-"4708fba58928": 1797098450.0811632,
-"d5d47d7b8163": 1797098450.0811644,
-"4ec670dbc385": 1797098450.0811648,
-"75fdf09e39eb": 1797098450.0811656,
-"98ce57fe4fc9": 1797098450.081166,
-"bbd0a568dec8": 1797098450.0811663,
-"fdce3b09f02a": 1797098450.0811672,
 "878cfbaf8cf4": 1797099339.0490224,
 "a20b62cfe247": 1797099339.0491164,
 "ca7aa843b77d": 1797099339.0501795,
@@ -3079,7 +3068,22 @@
 "18c689ab8519": 1797356739.288818,
 "15e5ba0987a5": 1797356739.2888181,
 "c1ac473215de": 1797356739.2888186,
-"14b43478668b": 1797356739.2888196
+"14b43478668b": 1797356739.2888196,
+"f2d4e969ff16": 1797357662.516551,
+"3be8f160a181": 1797357662.5166678,
+"ccdbbfc9c78a": 1797357664.357484,
+"e659fd6178fb": 1797357664.357485,
+"3d4af0e24faf": 1797357664.3574855,
+"891849e355c0": 1797357664.3574858,
+"3f99ea047c4a": 1797357664.357486,
+"f3843afe0583": 1797357664.3574872,
+"2309fbab160f": 1797357664.3574874,
+"83c709f1fefd": 1797357664.3574884,
+"2efc01d4428e": 1797357664.3574886,
+"6a825fb9226a": 1797357664.3574889,
+"f4ef6311a82e": 1797357664.357489,
+"c97feba6d737": 1797357664.3574896,
+"38e13a4e7be1": 1797357664.3574898
 },
 "pending": [
 {
@@ -3482,21 +3486,6 @@
 "country": "عربستان",
 "lang": "انگلیسی",
 "added": 1797345953.120804,
-"rank": 3,
-"priority": "normal"
-},
-{
-"id": "af06773f08fd",
-"url": "https://defence-blog.com/leidos-to-install-new-submarine-noise-arrays-at-uk-underwater-test-range/",
-"title": "Leidos to install new submarine noise arrays at UK underwater test range",
-"summary": "The U.S. Navy has hired Leidos to build and install new underwater acoustic measurement arrays at the British Underwater Test and Evaluation Centre, the Royal Navy range off northwest Scotland used to measure how much noise British submarines and surface ships make, under an $88.1 million contract for the United Kingdom Ministry of Defence. The […]",
-"ts": 1797335685,
-"date_verified": true,
-"img": "",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1797336059.2699146,
 "rank": 3,
 "priority": "normal"
 },
@@ -4123,6 +4112,51 @@
 "added": 1797355858.1147084,
 "rank": 13,
 "priority": "normal"
+},
+{
+"id": "38e13a4e7be1",
+"url": "https://www.al-monitor.com/originals/2026/12/iran-vows-break-us-naval-blockade-least-4-ships-attacked-hormuz",
+"title": "Iran vows to break US naval blockade as at least 4 ships attacked in Hormuz",
+"summary": "A series of attacks on commercial vessels in and around the Strait of Hormuz come as Tehran warns it will strike US naval forces enforcing Washington's blockade of Iran.",
+"ts": 1797352038,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797357664.3574767,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "891849e355c0",
+"url": "https://defence-blog.com/poland-buys-its-first-combat-ground-drones-in-9-million-deal/",
+"title": "Poland buys its first combat ground drones in $9 million deal",
+"summary": "Poland is buying six-wheeled GOBLIN robots that can carry a heavy machine gun, haul ammunition or evacuate wounded soldiers, under a contract worth about $9 million (PLN 37 million) that the Polish Defense Ministry says will give the country its first combat unmanned ground vehicles. The deal with Warsaw-based MACRO-SYSTEM was signed on Tuesday in […]",
+"ts": 1797357046,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797357664.3574815,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "2309fbab160f",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-attacked-saudi-oil-refinery-riyadh-targets",
+"title": "Yemen's Houthis say they attacked Saudi oil refinery in Riyadh",
+"summary": "Yemen's Houthis say they attacked Saudi oil refinery, Riyadh targets Yemen's Houthis said on Tuesday that they launched attacks on the Saudi Red Sea port of Jeddah, an oil refinery and a power station in the Saudi capital Riyadh. In a statement, the group added that they also targeted the Al Faisaliah Tower in Riyadh's commercial district as well as a petrochemical company in Saudi Arabia's Eastern Province. There was no immediate Saudi confirmation of the Houthi assertions. Reporting by Reuters",
+"ts": 1797356771,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797357664.357483,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4312,7 +4346,7 @@
 "gemini-3.1-flash-lite": 39,
 "gemini-3.5-flash": 5,
 "gemini-3.6-flash": 6,
-"gemini-3.5-flash-lite": 4
+"gemini-3.5-flash-lite": 5
 },
 "exhausted": {},
 "models": {
@@ -4331,7 +4365,7 @@
 },
 "last_alert": 1797352298.278154,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
