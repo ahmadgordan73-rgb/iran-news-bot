@@ -2884,7 +2884,9 @@
 "fa7255bea41c": 1797299143.253023,
 "60d1ab393e50": 1797299143.2530231,
 "8f0255575d43": 1797299143.253024,
-"3a3e6db21ee3": 1797299143.2530243
+"3a3e6db21ee3": 1797299143.2530243,
+"49b5e2e956d0": 1797300050.5140078,
+"5247911a3bf1": 1797300050.5140092
 },
 "pending": [
 {
@@ -2994,29 +2996,6 @@
 }
 ],
 "ready": [
-{
-"id": "1732c4ccc440",
-"url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
-"title": "European leaders confront Putin over Ukraine war at G20 summit",
-"summary": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.",
-"ts": 1797296158,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/9f5f6c84-f810-11f1-b75b-63c20a147f40/w:1024/p:16x9/AP26348613850797.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797296455.6315098,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "تقابل رهبران اروپایی با پوتین در نشست گروه ۲۰",
-"paras": [
-"رهبران اروپایی در حاشیه نشست گروه ۲۰ در میامی، ولادیمیر پوتین را به دلیل تداوم جنگ در اوکراین تحت فشار قرار دادند و خواستار پایان این درگیری شدند.",
-"دونالد ترامپ، رئیس‌جمهور آمریکا، در واکنش به این انتقادات اعلام کرد که کی‌یف نیز باید برای دستیابی به یک توافق صلح همکاری کند."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "4d57bfa87407",
 "url": "https://www.timesofisrael.com/hamas-balking-at-board-of-peace-plan-to-destroy-weapons-it-hands-over-sources/",
@@ -3169,7 +3148,6 @@
 }
 ],
 "posted_titles": [
-"India says sailors missing after attack on UAE boat near Oman",
 "Saudi crown prince urges freedom of navigation at G20",
 "French MEP Rima Hassan sanctioned for removing Israeli flag at October 7 event",
 "France seeks UN vote this week on reduced Lebanon peacekeeper role, diplomats say",
@@ -3228,11 +3206,12 @@
 "What are the powers of Israel’s new October 7 commission?",
 "US judge dismisses latest criminal case against former FBI director James Comey",
 "Trump claims Turkey made deal to get rid of S-400, paving way to sale of F-35s",
-"Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile"
+"Boom heard in Riyadh as Saudi coalition says it intercepted Houthi ballistic missile",
+"European leaders confront Putin over Ukraine war at G20 summit"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 81,
+"gemini-3.1-flash-lite": 82,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
@@ -3264,16 +3243,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "c4e328a6c0c6",
-"source": "Al Jazeera",
-"fa_title": "حمله به شناور اماراتی در نزدیکی سواحل عمان",
-"paras": [
-"وزارت خارجه هند اعلام کرد که یک شناور با پرچم امارات در نزدیکی سواحل عمان هدف حمله قرار گرفته است. در این حادثه سه خدمه هندی مجروح و دو نفر دیگر مفقود شده‌اند.",
-"شش نفر از خدمه این کشتی نجات یافته‌اند و مقامات هندی در حال پیگیری وضعیت مفقودین هستند."
-],
-"fingerprint": "f545e27bfb1c811b71bd05f51d802289f71bcf1eca37d700686838c474482336"
-},
 {
 "id": "0e7856f900ac",
 "source": "Middle East Eye",
@@ -3900,6 +3869,16 @@
 "درگیری‌ها در یمن پس از تصرف مناطق راهبردی در سواحل دریای سرخ توسط انصارالله و پیشروی به سمت تنگه باب‌المندب شدت گرفته است. این تشدید تنش‌ها، آتش‌بس سال ۲۰۲۲ با میانجی‌گری سازمان ملل را عملاً از بین برده است."
 ],
 "fingerprint": "1aa64b3d2d01e9403e65df2a3782ab70b30b049cf2f913b6ea1cb069c81f035e"
+},
+{
+"id": "1732c4ccc440",
+"source": "France 24",
+"fa_title": "تقابل رهبران اروپایی با پوتین در نشست گروه ۲۰",
+"paras": [
+"رهبران اروپایی در حاشیه نشست گروه ۲۰ در میامی، ولادیمیر پوتین را به دلیل تداوم جنگ در اوکراین تحت فشار قرار دادند و خواستار پایان این درگیری شدند.",
+"دونالد ترامپ، رئیس‌جمهور آمریکا، در واکنش به این انتقادات اعلام کرد که کی‌یف نیز باید برای دستیابی به یک توافق صلح همکاری کند."
+],
+"fingerprint": "a0fab4190ccfe71260fc7faba4ac09be4c20da310b04669ad526c782a52d438d"
 }
 ],
 "uncertain": [
@@ -4464,7 +4443,8 @@
 ],
 "sent_times": [
 1797299156.2162054,
-1797299158.7735827
+1797299158.7735827,
+1797300050.9726906
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
