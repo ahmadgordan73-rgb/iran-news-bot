@@ -1,14 +1,5 @@
 {
 "seen": {
-"fc89ddd90156": 1797066932.3215299,
-"da6890f6dc63": 1797066932.3216283,
-"de115331086a": 1797066932.321869,
-"8814c8174444": 1797066935.3394065,
-"d668aa5d5027": 1797066935.3394077,
-"aede3c443cec": 1797066935.3394084,
-"770126805384": 1797066935.3394094,
-"07c75b2b66f8": 1797066935.3394096,
-"34c6c15c447b": 1797066935.33941,
 "d5261d4fca28": 1797067841.9468486,
 "a1acd6d914c9": 1797067846.3339984,
 "c2c9fd8048b6": 1797067846.3339992,
@@ -2904,7 +2895,18 @@
 "5c8747a0756c": 1797325273.8342369,
 "fa65baed7b4c": 1797325273.834237,
 "25bc040ec0bc": 1797325273.834238,
-"7110e7aff429": 1797325273.8342385
+"7110e7aff429": 1797325273.8342385,
+"5a097e76ebb0": 1797326139.478995,
+"5301c71fa6d4": 1797326139.4791808,
+"1088e2365931": 1797326143.2005103,
+"4c99adaf0762": 1797326143.2005117,
+"191ba1440db6": 1797326143.200512,
+"0c9caab30c9b": 1797326143.2005134,
+"7a07566896ef": 1797326143.2005136,
+"8240a5d26fbf": 1797326143.200514,
+"3b7fca535fe0": 1797326143.2005146,
+"8ae87ea98829": 1797326143.2005148,
+"999da4605599": 1797326143.200515
 },
 "pending": [
 {
@@ -2950,6 +2952,36 @@
 "lang": "انگلیسی",
 "added": 1797325273.8342326,
 "rank": 5,
+"priority": "normal"
+},
+{
+"id": "0c9caab30c9b",
+"url": "https://defence-blog.com/aeon-to-integrate-zeus-missiles-on-mv-20-uncrewed-boats/",
+"title": "Aeon to integrate Zeus missiles on MV-20 uncrewed boats",
+"summary": "Small uncrewed boats built by Lyntris will carry racks of Aeon’s Zeus guided missiles under an order from the U.S. Department of War, the Texas missile maker said, after test firings from the MV-20 vessel that both companies described as successful. Aeon chief executive Naweed Tahmas announced the work in a post on Monday, writing […]",
+"ts": 1797325562,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797326143.2005043,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "999da4605599",
+"url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+"title": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
+"summary": "World leaders will turn to the risks posed by rapid advances in AI on Tuesday as the G20 summit in Florida enters its final day, with host US President Donald Trump due to round off the gathering by dining privately with Chinese President Xi Jinping. Follow our liveblog for all the latest updates.",
+"ts": 1797325051,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/17e56cf0-f864-11f1-8f9f-a9ed2c28c102/w:1024/p:16x9/AFP-20260902-arriens-dailylif260902-npPGg-v1-HighRes-TechPhotoIllustrations.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797326143.2005084,
+"rank": 1,
 "priority": "normal"
 }
 ],
@@ -3115,7 +3147,7 @@
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 5,
+"gemini-3.1-flash-lite": 6,
 "gemini-3.5-flash": 1,
 "gemini-3.6-flash": 1
 },
