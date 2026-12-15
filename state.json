@@ -1,15 +1,5 @@
 {
 "seen": {
-"be9f6418eb2d": 1797059733.3978486,
-"cee093d75350": 1797059736.2501545,
-"66a1112ccee2": 1797059736.2501554,
-"85e5317a48bc": 1797059736.2501557,
-"d37e715b33cc": 1797059736.2501569,
-"f03b6c5af879": 1797059736.2501574,
-"91f1dee0f28f": 1797059736.2501576,
-"079c6d239f6b": 1797059736.250158,
-"e1403b30a0b7": 1797059736.2501585,
-"5392add6a2ef": 1797059736.2501588,
 "9e90d951bedb": 1797060645.9577715,
 "342fe266116d": 1797060645.9577727,
 "d26846c7abcd": 1797060645.957773,
@@ -2902,10 +2892,42 @@
 "775f490fbf27": 1797318052.1274216,
 "6235c19c24a3": 1797318052.127422,
 "f2ffbb0c47d2": 1797318052.1274228,
-"b6a4e6a56aec": 1797318052.1274233
+"b6a4e6a56aec": 1797318052.1274233,
+"280297fa4037": 1797318946.086227,
+"6d78c1612a5b": 1797318946.0862277,
+"3c2e02eed071": 1797318946.0862281,
+"fd07dd92b3a6": 1797318946.0862284,
+"594cd12f8412": 1797318946.086229,
+"5d022faba6ce": 1797318946.08623,
+"a7189ad2718e": 1797318946.0862303,
+"27a6c0b2c718": 1797318946.0862305,
+"0b732b0fbad8": 1797318946.086231
 },
 "pending": [],
 "ready": [
+{
+"id": "3c2e02eed071",
+"url": "https://www.arabnews.com/middle-east/eizenkot-continues-netanyahus-policy-in-syria-3016509",
+"title": "Eizenkot continues Netanyahu’s policy in Syria",
+"summary": "Following Gadi Eizenkot's appointment as Israel’s prime minister, Israeli forces have continued their military operations in southern Syria. Syrian expert Diaa Qaddour notes that while there may be a willingness to negotiate security arrangements through U.S. mediation, significant tensions will likely persist, as Israel seeks to maintain its security leverage in the region amidst ongoing violations of Syrian sovereignty.",
+"ts": 1797318441.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797318946.0862193,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "تداوم سیاست‌های نظامی اسرائیل در سوریه تحت هدایت آیزنکوت",
+"paras": [
+"با انتصاب گادی آیزنکوت به عنوان نخست‌وزیر اسرائیل، عملیات‌های نظامی این رژیم در جنوب سوریه همچنان ادامه دارد. تحلیلگران منطقه‌ای معتقدند با وجود تلاش‌ها برای مذاکره بر سر ترتیبات امنیتی با میانجی‌گری آمریکا، تنش‌ها در این منطقه همچنان بالا باقی خواهد ماند.",
+"اسرائیل در تلاش است تا با بهره‌گیری از اهرم‌های نظامی خود در منطقه، نفوذ و امنیت خود را حفظ کند که این موضوع منجر به تداوم نقض حاکمیت سوریه شده است."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "61f1fde85ba3",
 "url": "https://smallwarsjournal.com/2026/12/15/the-armys-operational-planning-gap/",
@@ -2929,10 +2951,32 @@
 ],
 "format_version": 3,
 "short_format": false
+},
+{
+"id": "6d78c1612a5b",
+"url": "https://www.haaretz.com/west-bank/2026-12-15/ty-article/.premium/palestinian-man-dies-after-idf-troops-beat-him-in-west-bank-sources-say/000001a2-7881-de8a-abe2-78917f3d0000",
+"title": "Palestinian man dies after IDF troops beat him in West Bank, sources say",
+"summary": "Palestinian health officials said the man was rushed to a hospital in critical condition with visible signs of physical trauma",
+"ts": 1797318673,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-7887-d04e-adbf-799f7e560000/26/5c/5e96be9244f693570fa2e9e830c3/442483.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797318946.0862231,
+"rank": 3,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "مرگ یک فلسطینی در پی ضرب‌وشتم توسط نظامیان اسرائیلی در کرانه باختری",
+"paras": [
+"وزارت بهداشت فلسطین روز سه‌شنبه گزارش داد که یک مرد ۴۱ ساله فلسطینی پس از ضرب‌وشتم توسط نظامیان اسرائیلی در یکی از اردوگاه‌های آوارگان در کرانه باختری جان باخته است.",
+"به گفته مقامات بهداشتی، این فرد با آثار جراحات فیزیکی شدید به بیمارستان منتقل شده بود اما به دلیل شدت جراحات وارده، در وضعیت بحرانی جان خود را از دست داد."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
 "posted_titles": [
-"Ministers push for swift October 7 inquiry, warn broad mandate could delay findings for decades",
 "US seeks to deport Iraqi man accused of leading attacks on US forces during war there",
 "EU backs visa ban for foreign personnel who served with Russian military",
 "The Houthi siege of Taiz in Yemen could be a war crime in the making",
@@ -2991,11 +3035,12 @@
 "Basketball’s EuroLeague to resume games in Israel amid ‘recent geopolitical changes’",
 "G20 summit opens with leaders divided on Ukraine war, international trade",
 "Two Indian seafarers missing after attack on ship off Oman coast",
-"Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026"
+"Thales Showcases Containerized Combat Systems for Hybrid Fleets at NEDS 2026",
+"Netanyahu challenges October 7 inquiry: What happens if he refuses to cooperate?"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 110,
+"gemini-3.1-flash-lite": 112,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
@@ -3027,17 +3072,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "fdcbb0798e68",
-"source": "ynet",
-"fa_title": "تلاش وزرای کابینه اسرائیل برای محدودسازی دامنه تحقیقات کمیته هفتم اکتبر",
-"paras": [
-"وزرای کابینه اسرائیل با هدف جلوگیری از طولانی شدن روند تحقیقات، خواستار محدود کردن دامنه اختیارات کمیته تحقیق دولتی درباره واقعه هفتم اکتبر شده‌اند. آن‌ها هشدار داده‌اند که اگر کمیته بخواهد تمام ابعاد امنیتی و غیرنظامی از سال ۲۰۰۵ تاکنون را بررسی کند، دستیابی به نتایج ممکن است دهه‌ها به طول بینجامد.",
-"در همین راستا، پیشنهاد شده است که تحقیقات بر عملکرد مقامات ارشد متمرکز شود و موضوعاتی مانند دیپلماسی عمومی از دستور کار خارج گردد. همچنین برخی وزرا بر لزوم بررسی نقش قطر در پرونده گروگان‌ها تأکید کرده‌اند. دولت اسرائیل تصویب کرده که این کمیته بازه زمانی پایان جنگ ۲۰۱۴ غزه تا بازگشت آخرین گروگان را بررسی کند.",
-"وزیر اقتصاد اسرائیل پیشنهاد داده است که کمیته موظف شود گزارش اولیه خود را ظرف ۹ ماه ارائه دهد. با این حال، برخی دیگر از وزرا تأکید کرده‌اند که این تحقیقات نباید به ابزاری برای افزایش دوقطبی در جامعه اسرائیل تبدیل شود و هدف اصلی باید بازگرداندن اعتماد عمومی باشد."
-],
-"fingerprint": "4f694f3821cd55e8db1c537faf24e2217a9ad0e2878aa2d9b50538a419135bba"
-},
 {
 "id": "b6440008731a",
 "source": "Arab News",
@@ -3665,6 +3699,17 @@
 "تالس در حال توسعه یک نقشه راه ۱۰ ساله برای ایجاد مراکز اطلاعات رزمی کانتینری و سامانه‌های مبتنی بر فضای ابری است. این شرکت قصد دارد در سال آینده با همکاری شرکای خود، این کانتینرها را برای آزمایش‌های عملیاتی و ارزیابی چالش‌های فنی از جمله امنیت سایبری و هماهنگی تسلیحاتی به کار گیرد تا انعطاف‌پذیری عملیاتی ناوگان‌های مدرن را افزایش دهد."
 ],
 "fingerprint": "f473ce9fd1d029e5b1d09905cac6c883144e90e32444dc478ab978a8798c206d"
+},
+{
+"id": "5d022faba6ce",
+"source": "ynet",
+"fa_title": "چالش‌های حقوقی کمیته تحقیق هفتم اکتبر در برابر مصونیت پارلمانی اسرائیل",
+"paras": [
+"در حالی که کمیته تحقیق مستقل درباره وقایع هفتم اکتبر هنوز کار خود را آغاز نکرده، بحث‌ها درباره احتمال عدم همکاری مقامات سیاسی و نظامی با این هیئت بالا گرفته است. طبق قوانین اسرائیل، این کمیته اختیارات گسترده‌ای مشابه دادگاه‌های منطقه‌ای دارد و می‌تواند افراد را احضار کرده، جریمه نقدی وضع کند یا در صورت عدم همکاری، حکم بازداشت صادر نماید.",
+"چالش اصلی در این میان، مصونیت پارلمانی نمایندگان کنست است. کارشناسان حقوقی هشدار می‌دهند که استفاده از این کمیته برای بازجویی از نمایندگان مجلس می‌تواند سوءاستفاده از قدرت اجرایی علیه قوه مقننه تلقی شود. با این حال، این مصونیت شامل وزرا و نخست‌وزیران در حیطه وظایف اجرایی آن‌ها نمی‌شود و آن‌ها فضای بسیار کمتری برای امتناع از همکاری قانونی دارند.",
+"سابقه کمیسیون «اور» در سال ۲۰۰۰ نشان می‌دهد که اگرچه نمایندگان مجلس از حمایت‌های قانونی برخوردارند، اما این مصونیت مطلق نیست. با این وجود، رویه‌های قضایی فعلی در اسرائیل همچنان در مورد حد و مرزهای دقیق احضار مقامات ارشد سیاسی به چنین کمیته‌هایی، به‌ویژه در پرونده‌های مربوط به شکست‌های اطلاعاتی و نظامی، با ابهام و چالش‌های حقوقی جدی روبروست."
+],
+"fingerprint": "e234234d96142b1aa95c8a2f3c4354a13ddd5399735a763ca510ce9653b54a59"
 }
 ],
 "uncertain": [
@@ -4228,8 +4273,7 @@
 }
 ],
 "sent_times": [
-1797318057.7017999,
-1797318060.0759451
+1797318958.0824974
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
