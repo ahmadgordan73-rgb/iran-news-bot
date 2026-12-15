@@ -1,14 +1,5 @@
 {
 "seen": {
-"c5ecad2cace9": 1797036338.6481895,
-"ca3b578e0293": 1797036338.6481907,
-"3536e2f26aa3": 1797036338.648191,
-"aa10e84e6671": 1797036338.6481922,
-"6a82265779ff": 1797037257.5944812,
-"45a4e8c09964": 1797037257.5944822,
-"9bd10263910b": 1797037257.5944824,
-"cb9a8823d759": 1797037257.5944827,
-"b436d8e004c7": 1797037257.5944831,
 "a08866a15c12": 1797038132.3776553,
 "f814a5bfc203": 1797038134.5365093,
 "54a272254699": 1797038134.5365105,
@@ -2884,7 +2875,15 @@
 "8f5298d21854": 1797295536.1602213,
 "006d745e2625": 1797295536.160222,
 "0e69bff3be67": 1797295536.1602225,
-"233c64a773b1": 1797295536.1602228
+"233c64a773b1": 1797295536.1602228,
+"85fce92ddad9": 1797296450.3695138,
+"b4c391187d37": 1797296450.3695338,
+"1732c4ccc440": 1797296455.6315184,
+"7466fdc75da9": 1797296455.6315193,
+"a6ab4b6a60a5": 1797296455.6315196,
+"7fcea8db89ab": 1797296455.63152,
+"7c1a1c789d07": 1797296455.6315207,
+"eb5ea4ccff20": 1797296455.631521
 },
 "pending": [
 {
@@ -3036,33 +3035,48 @@
 "added": 1797295536.1602173,
 "rank": 3,
 "priority": "normal"
+},
+{
+"id": "1732c4ccc440",
+"url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit",
+"title": "European leaders confront Putin over Ukraine war at G20 summit",
+"summary": "European leaders confronted Russian President Vladimir Putin on Monday at the G20 summit in Miami, urging him to end the war in Ukraine after he defended Moscow’s invasion during a rare video address. US President Donald Trump pushed back against the criticism, saying Kyiv must also agree to a deal.",
+"ts": 1797296158,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/9f5f6c84-f810-11f1-b75b-63c20a147f40/w:1024/p:16x9/AP26348613850797.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797296455.6315098,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "7466fdc75da9",
+"url": "https://www.al-monitor.com/originals/2026/12/us-asks-secretive-terrorism-court-deport-iraqi-man-accused-al-qaeda-ties",
+"title": "US asks secretive terrorism court to deport Iraqi man accused of al Qaeda ties",
+"summary": "By Dan Rosenzweig-Ziff WASHINGTON, Dec 14 (Reuters) - The US Justice Department has asked a secretive federal court to deport an Iraqi permanent resident accused of leading an al Qaeda cell, marking only the second time in 30 years that the court has been convened. Ali Taha Hassan Al-Nisani, 44, appeared on Monday before the Alien Terrorist Removal Court, which was established by Congress in 1996 to approve deportations of alleged terrorists.",
+"ts": 1797295589,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797296455.6315143,
+"rank": 1,
+"priority": "normal",
+"update_of": "b6440008731a",
+"previous_post": {
+"id": "b6440008731a",
+"fa_title": "تلاش وزارت دادگستری آمریکا برای اخراج یک تبعه عراقی به اتهام حملات نظامی",
+"paras": [
+"وزارت دادگستری آمریکا در حال پیگیری اخراج یک تبعه ۴۴ ساله عراقی به نام علی طه حسن النیسانی است. مقامات آمریکایی مدعی هستند که او در دوران جنگ عراق، از فرماندهان القاعده بوده و در حملات علیه نیروهای نظامی ایالات متحده مشارکت داشته است.",
+"النیسانی که در سال ۲۰۰۹ به عنوان پناهنده وارد آمریکا شده و در لویی‌ویل کنتاکی ساکن بوده، متهم است که بین سال‌های ۲۰۰۳ تا ۲۰۰۶ هدایت نیروهای مسلح علیه نیروهای آمریکایی و عراقی را بر عهده داشته است."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "3052bd2dd042",
-"url": "https://nypost.com/2026/12/14/us-news/uks-burnham-unloads-on-putin-at-g20-drawing-tyrants-ire-by-slamming-illegal-ukraine-war-and-noting-massive-russian-deaths/",
-"title": "UK’s Burnham unloads on Putin at G20, drawing tyrant’s ire by slamming ‘illegal’ Ukraine war and noting massive Russian deaths",
-"summary": "Burnham, in office less than five months, made himself the face of Western opposition to Putin's land grab as he spoke minutes before the dictator, who was beamed by video feed into the Miami ballroom hosting the annual forum of major economies.",
-"ts": 1797292280,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fbritish-prime-minister-andy-burnham-152161050.jpg?quality%3D90%26strip%3Dall",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797292867.5235195,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تنش لفظی در اجلاس گروه ۲۰؛ برنهام پوتین را به توقف جنگ فراخواند",
-"paras": [
-"در نشست گروه ۲۰، برنهام، نخست‌وزیر بریتانیا، ضمن محکوم کردن تهاجم روسیه به اوکراین، پوتین را مسئول اصلی تداوم جنگ دانست. وی با اشاره به تلفات سنگین ۱۲۰ هزار نفری روسیه در دو ماه اخیر، خواستار پایان فوری درگیری‌ها شد و تاکید کرد که بریتانیا در کنار اوکراین باقی خواهد ماند.",
-"ولادیمیر پوتین در پاسخ، ضمن رد عنوان تهاجم، مدعی شد که این اقدام برای دفاع از حق تعیین سرنوشت روس‌زبانان اوکراین بوده است. او همچنین مدعی شد که پیشرفت در مذاکرات صلح، منوط به تایید مشروعیت دادگاه قانون اساسی اوکراین است.",
-"در حاشیه این اجلاس، دونالد ترامپ و پوتین نیز گفتگو کردند که منجر به توافق بر سر آتش‌بس دو روزه در تاریخ ۲۵ دسامبر شد؛ این آتش‌بس به توافق‌های پیشین برای سال نو و کریسمس ارتدوکس در ۷ ژانویه اضافه می‌شود."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "78e1951da436",
 "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey",
@@ -3097,30 +3111,6 @@
 "short_format": true
 },
 {
-"id": "2dae91d87261",
-"url": "https://www.defensedaily.com/marine-corps-selects-anduril-heaviside-and-teledyne-for-organic-precision-fires-medium/navy-usmc/",
-"title": "Marine Corps Selects Anduril, Heaviside And Teledyne For Organic Precision Fires-Medium",
-"summary": "The Marine Corps recently awarded contracts to Anduril Industries, Heaviside Industries and Teledyne Technologies [TDY] to provide loitering munitions for design reviews and testing under the Organic Precision Fires-Medium (OPF-M). […]",
-"ts": 1797286956,
-"date_verified": true,
-"img": "https://www.defensedaily.com/wp-content/uploads/2026/10/heaviside-tyr-1.jpg",
-"source": "Defense Daily",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797287451.2130792,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "انتخاب پیمانکاران جدید برای پروژه مهمات پرسه زن تفنگداران دریایی آمریکا",
-"paras": [
-"سپاه تفنگداران دریایی آمریکا قراردادهایی را با شرکت‌های آندوریل، هویساید و تله‌داین برای تأمین مهمات پرسه زن در چارچوب پروژه «آتش دقیق ارگانیک-متوسط» (OPF-M) منعقد کرد.",
-"ارزش این قراردادها که از طریق توافق‌های معاملاتی دیگر اعطا شده، بین ۲ تا ۱۴ میلیون دلار متغیر است. این بودجه صرف طراحی، بررسی و آزمایش سامانه‌های پیشنهادی هر شرکت خواهد شد.",
-"این پروژه شامل تحویل ایستگاه‌های کنترل زمینی و سایر تجهیزات مرتبط است. تفنگداران دریایی آمریکا با این اقدام به دنبال تقویت توانمندی‌های رزمی خود در حوزه مهمات هوشمند و پرسه زن هستند."
-],
-"format_version": 3,
-"short_format": false
-},
-{
 "id": "5af76aeccd32",
 "url": "https://www.aljazeera.com/news/2026/12/14/what-are-the-powers-of-israels-new-october-7-commission?traffic_source=rss",
 "title": "What are the powers of Israel’s new October 7 commission?",
@@ -3150,30 +3140,6 @@
 "گادی آیزنکوت، نخست‌وزیر اسرائیل، از تشکیل یک کمیته تحقیق مستقل برای بررسی تصمیمات منجر به حملات هفتم اکتبر ۲۰۲۳ و عملکرد رهبران سیاسی و نظامی پس از آن خبر داد. این کمیته قرار است در مدت دو سال، ابعاد مختلف این واقعه را بررسی کند.",
 "تحقیقات این کمیته بازه زمانی پایان جنگ ۲۰۱۴ غزه تا بازگشت آخرین اسیر اسرائیلی در ژانویه ۲۰۲۶ را پوشش می‌دهد. این هیئت پنج‌نفره که توسط رئیس دیوان عالی منصوب می‌شود، اختیار احضار شهود و صدور حکم بازرسی را دارد و می‌تواند در مورد صلاحیت افراد برای مناصب سیاسی اظهارنظر کند.",
 "این کمیته با بودجه‌ای بالغ بر ۳۵ میلیون شکل برای سال ۲۰۲۷ آغاز به کار می‌کند. اگرچه نتانیاهو پیش‌تر با این تحقیقات مخالف بود، اما این اقدام به عنوان گامی برای بازگرداندن اعتماد عمومی و شفاف‌سازی درباره شکست‌های اطلاعاتی و سیاسی اسرائیل معرفی شده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "9acd1c3f914a",
-"url": "https://www.ynetnews.com/article/r111z7jcxxe",
-"title": "Watch: Giant drone rescues ex-Ukrainian paratrooper after nearly 5 years behind Russian lines",
-"summary": "Dennis had been hiding in Russian-occupied Oleshky since the 2022 invasion, fearing his military past would be exposed; in a daring rescue operation, Ukrainian troops airlifted him across the Dnipro River in freezing temperatures",
-"ts": 1797285511,
-"date_verified": true,
-"img": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/14/rkxQPlral7x/rkxQPlral7x_0_0_768_432_0_large.jpg",
-"source": "ynet",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797286539.6179013,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "عملیات نجات بی‌سابقه؛ انتقال چترباز اوکراینی از پشت خطوط روسیه با پهپاد",
-"paras": [
-"ارتش اوکراین در یک عملیات نظامی کم‌سابقه، یک چترباز سابق خود را که نزدیک به پنج سال در شهر اشغالی اولشکی در جنوب اوکراین مخفی شده بود، با استفاده از یک پهپاد بزرگ نجات داد. این فرد که به دلیل سوابق نظامی‌اش از شناسایی توسط نیروهای روسیه هراس داشت، در دمای منفی ۱۱ درجه و با عبور از رودخانه دنیپرو به مناطق تحت کنترل اوکراین منتقل شد.",
-"فرماندهی تیپ ۳۴ تفنگداران دریایی اوکراین اعلام کرد که این عملیات با وجود چالش‌های جوی و خطر شناسایی توسط نیروهای روسیه با موفقیت انجام شد. این فرد پس از انتقال، تایید کرد که افراد دیگری با شرایط مشابه همچنان در مناطق اشغالی حضور دارند.",
-"این عملیات در حالی انجام شد که روسیه همچنان به حملات خود به زیرساخت‌های اوکراین ادامه می‌دهد. همزمان، وزارت دفاع روسیه مدعی هدف قرار دادن چهار کشتی باری در دریای سیاه شد و گزارش‌هایی از حملات پهپادی به تاسیسات صنعتی در مناطق ورونژ و تامبوف روسیه منتشر شده است."
 ],
 "format_version": 3,
 "short_format": false
@@ -3235,9 +3201,6 @@
 }
 ],
 "posted_titles": [
-"Eisenkot government weighs changing Netanyahu's name for October 7 war",
-"UN patrol visits Syrian village after Israeli raid that left homes damaged, man detained",
-"Russia says it will observe Ukraine ceasefire for western Christmas on December 24-25",
 "Germany says ICJ Rohingya genocide ruling undermines its bid to dismiss Israel arms sales case",
 "Trump: Iran cannot have nuclear weapon",
 "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
@@ -3294,11 +3257,14 @@
 "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
 "Tanker hit by unknown projectile in Strait of Hormuz, UKMTO says",
 "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
-"BP inks $3.6 billion deal to exit North Sea production"
+"BP inks $3.6 billion deal to exit North Sea production",
+"Marine Corps Selects Anduril, Heaviside And Teledyne For Organic Precision Fires-Medium",
+"UK’s Burnham unloads on Putin at G20, drawing tyrant’s ire by slamming ‘illegal’ Ukraine war and noting massive Russian deaths",
+"Watch: Giant drone rescues ex-Ukrainian paratrooper after nearly 5 years behind Russian lines"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 76,
+"gemini-3.1-flash-lite": 77,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
@@ -3330,37 +3296,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b00aba4a0d71",
-"source": "Haaretz",
-"fa_title": "دولت اسرائیل در حال بررسی تغییر نام رسمی جنگ هفتم اکتبر",
-"paras": [
-"دولت جدید اسرائیل در حال بررسی تغییر نام رسمی جنگی است که با عملیات حماس در هفتم اکتبر ۲۰۲۳ آغاز شد. وزرای کابینه خواستار بازنگری در عنوان «جنگ رستاخیز» شده‌اند که توسط دولت پیشین انتخاب شده بود.",
-"منتقدان معتقدند نام‌گذاری قبلی تلاشی برای فرار از مسئولیت‌پذیری در قبال شکست‌های امنیتی و اطلاعاتی منجر به آن واقعه بوده است."
-],
-"fingerprint": "38d737fbc6597726f515d94277dbd40d5436f4ea36a620474048c4fa2f0f7e32"
-},
-{
-"id": "43cae46f4e1d",
-"source": "Arab News",
-"fa_title": "بازدید گشت سازمان ملل از روستای عبدین در پی حمله نظامی اسرائیل",
-"paras": [
-"یک تیم گشت ناظر سازمان ملل (UNDOF) برای ارزیابی خسارات ناشی از حمله نظامی اسرائیل به روستای عبدین در حوضه یرموک سوریه اعزام شد. این حمله که پس از نیمه‌شب رخ داد، منجر به تخریب منازل مسکونی و بازداشت یک شهروند سوری شده است.",
-"نیروهای حافظ صلح سازمان ملل بر اساس توافقنامه سال ۱۹۷۴، مسئولیت نظارت بر خط آتش‌بس میان سوریه و اسرائیل را بر عهده دارند و گزارش‌های محلی حاکی از حضور این تیم در بخش غربی استان درعا برای بررسی ابعاد این تجاوز است."
-],
-"fingerprint": "a75a5aecf7bb472b517a75b41341a1d0d7d13274cda131a9f92bc1e5c04f5493"
-},
-{
-"id": "e0e34756ac00",
-"source": "Al-Monitor",
-"fa_title": "اعلام آتش‌بس روسیه در اوکراین به مناسبت کریسمس غربی",
-"paras": [
-"وزارت دفاع روسیه اعلام کرد که به مناسبت فرا رسیدن کریسمس غربی، آتش‌بسی را در جبهه‌های جنگ با اوکراین برقرار خواهد کرد. این آتش‌بس از نخستین دقایق روز ۲۴ دسامبر آغاز شده و تا بامداد ۲۶ دسامبر ادامه خواهد داشت.",
-"این اقدام روسیه در حالی صورت می‌گیرد که مسکو پیش‌تر برنامه‌هایی برای برقراری آتش‌بس‌های مشابه در بازه‌های زمانی دیگر نیز اعلام کرده است. طبق بیانیه وزارت دفاع، این وقفه‌ها شامل روزهای پایانی سال میلادی و آغاز سال نو، و همچنین ایام کریسمس ارتدوکس در ماه ژانویه خواهد بود.",
-"این آتش‌بس‌های مقطعی در حالی اعلام می‌شود که درگیری‌ها در جبهه‌های اوکراین همچنان ادامه دارد. مسکو هدف از این اقدامات را ادای احترام به مناسبت‌های مذهبی و تقویمی اعلام کرده است، هرچند تحلیلگران نظامی همچنان بر تداوم تنش‌ها در سایر بازه‌های زمانی تأکید دارند."
-],
-"fingerprint": "4f434693b3eea2988ddbbb88586c7924dc9a448de7bc9bc1944c7b86f2d03cd5"
-},
 {
 "id": "95defe00da8a",
 "source": "Middle East Eye",
@@ -3966,6 +3901,39 @@
 "این تحریم‌ها در حالی اعلام می‌شود که شرکت نفتی بی‌پی نیز قرارداد ۳.۶ میلیارد دلاری برای فروش دارایی‌های خود در دریای شمال را نهایی کرده است."
 ],
 "fingerprint": "0c76c3497ac073a2243b0b05712a6e772e39e129c7c836873e6242f416967d3a"
+},
+{
+"id": "2dae91d87261",
+"source": "Defense Daily",
+"fa_title": "انتخاب پیمانکاران جدید برای پروژه مهمات پرسه زن تفنگداران دریایی آمریکا",
+"paras": [
+"سپاه تفنگداران دریایی آمریکا قراردادهایی را با شرکت‌های آندوریل، هویساید و تله‌داین برای تأمین مهمات پرسه زن در چارچوب پروژه «آتش دقیق ارگانیک-متوسط» (OPF-M) منعقد کرد.",
+"ارزش این قراردادها که از طریق توافق‌های معاملاتی دیگر اعطا شده، بین ۲ تا ۱۴ میلیون دلار متغیر است. این بودجه صرف طراحی، بررسی و آزمایش سامانه‌های پیشنهادی هر شرکت خواهد شد.",
+"این پروژه شامل تحویل ایستگاه‌های کنترل زمینی و سایر تجهیزات مرتبط است. تفنگداران دریایی آمریکا با این اقدام به دنبال تقویت توانمندی‌های رزمی خود در حوزه مهمات هوشمند و پرسه زن هستند."
+],
+"fingerprint": "8fa640c93494a536ad53ad2dff6fe865aaf46dfc2e215bdcb68ceb684f2965a4"
+},
+{
+"id": "3052bd2dd042",
+"source": "New York Post",
+"fa_title": "تنش لفظی در اجلاس گروه ۲۰؛ برنهام پوتین را به توقف جنگ فراخواند",
+"paras": [
+"در نشست گروه ۲۰، برنهام، نخست‌وزیر بریتانیا، ضمن محکوم کردن تهاجم روسیه به اوکراین، پوتین را مسئول اصلی تداوم جنگ دانست. وی با اشاره به تلفات سنگین ۱۲۰ هزار نفری روسیه در دو ماه اخیر، خواستار پایان فوری درگیری‌ها شد و تاکید کرد که بریتانیا در کنار اوکراین باقی خواهد ماند.",
+"ولادیمیر پوتین در پاسخ، ضمن رد عنوان تهاجم، مدعی شد که این اقدام برای دفاع از حق تعیین سرنوشت روس‌زبانان اوکراین بوده است. او همچنین مدعی شد که پیشرفت در مذاکرات صلح، منوط به تایید مشروعیت دادگاه قانون اساسی اوکراین است.",
+"در حاشیه این اجلاس، دونالد ترامپ و پوتین نیز گفتگو کردند که منجر به توافق بر سر آتش‌بس دو روزه در تاریخ ۲۵ دسامبر شد؛ این آتش‌بس به توافق‌های پیشین برای سال نو و کریسمس ارتدوکس در ۷ ژانویه اضافه می‌شود."
+],
+"fingerprint": "1ff3f5c0c7ca4b048f5da7e2d230a69880468a32927a55a1f3c7bd78166600f7"
+},
+{
+"id": "9acd1c3f914a",
+"source": "ynet",
+"fa_title": "عملیات نجات بی‌سابقه؛ انتقال چترباز اوکراینی از پشت خطوط روسیه با پهپاد",
+"paras": [
+"ارتش اوکراین در یک عملیات نظامی کم‌سابقه، یک چترباز سابق خود را که نزدیک به پنج سال در شهر اشغالی اولشکی در جنوب اوکراین مخفی شده بود، با استفاده از یک پهپاد بزرگ نجات داد. این فرد که به دلیل سوابق نظامی‌اش از شناسایی توسط نیروهای روسیه هراس داشت، در دمای منفی ۱۱ درجه و با عبور از رودخانه دنیپرو به مناطق تحت کنترل اوکراین منتقل شد.",
+"فرماندهی تیپ ۳۴ تفنگداران دریایی اوکراین اعلام کرد که این عملیات با وجود چالش‌های جوی و خطر شناسایی توسط نیروهای روسیه با موفقیت انجام شد. این فرد پس از انتقال، تایید کرد که افراد دیگری با شرایط مشابه همچنان در مناطق اشغالی حضور دارند.",
+"این عملیات در حالی انجام شد که روسیه همچنان به حملات خود به زیرساخت‌های اوکراین ادامه می‌دهد. همزمان، وزارت دفاع روسیه مدعی هدف قرار دادن چهار کشتی باری در دریای سیاه شد و گزارش‌هایی از حملات پهپادی به تاسیسات صنعتی در مناطق ورونژ و تامبوف روسیه منتشر شده است."
+],
+"fingerprint": "72488e08f781d593fc6c0b44b1d75ec3744dade7ddb7c931fc98df977ab43a76"
 }
 ],
 "uncertain": [
@@ -4529,9 +4497,9 @@
 }
 ],
 "sent_times": [
-1797294671.74428,
-1797294674.229551,
-1797294676.7164917
+1797296456.1507921,
+1797296458.5815542,
+1797296461.014207
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
