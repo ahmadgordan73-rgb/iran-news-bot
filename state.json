@@ -1,10 +1,5 @@
 {
 "seen": {
-"30b197d25979": 1797064249.6078916,
-"7f2141e5f668": 1797064249.6078935,
-"3b6729b8f1f7": 1797064249.6078937,
-"165770b0cc41": 1797064249.6078942,
-"e81e5622b431": 1797064249.607895,
 "e37c0436687a": 1797065131.388222,
 "b19c20074f83": 1797065131.3882234,
 "16b6c67dfa7f": 1797065142.6833718,
@@ -2899,9 +2894,49 @@
 "da516a4b580c": 1797322543.2146041,
 "70c56ddee4e0": 1797322543.2146044,
 "64d16f26292d": 1797322543.214605,
-"bfba8e49e263": 1797322543.2146056
+"bfba8e49e263": 1797322543.2146056,
+"fa26c9e68554": 1797323442.9310791,
+"4fbef91a9658": 1797323452.7515526,
+"132addf69dac": 1797323452.7515535,
+"ab4e482232d6": 1797323452.751554,
+"24cc0d39098d": 1797323452.7515547,
+"e7fb173432c6": 1797323452.7515557,
+"7523eea84047": 1797323452.7515564,
+"2a487dfa4048": 1797323452.7515566,
+"3bfb8fd965bc": 1797323452.7515569
 },
-"pending": [],
+"pending": [
+{
+"id": "132addf69dac",
+"url": "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says",
+"title": "Large Russia-Ukraine prisoner swap set for Tuesday and Wednesday, Belarus says",
+"summary": "Since the start of the war in 2022, exchanges of prisoners and the remains of fallen fighters have been one of the few areas of cooperation between Russia and Ukraine.",
+"ts": 1797323083,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797323452.7515464,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "24cc0d39098d",
+"url": "https://www.aljazeera.com/features/2026/12/15/how-is-embattled-hezbollahs-regional-role-evolving-as-protests-hit-beirut?traffic_source=rss",
+"title": "How is embattled Hezbollah’s regional role evolving as protests hit Beirut?",
+"summary": "Analysts say Hezbollah is still active in Yemen and Syria, though its regional relations have evolved with developments.",
+"ts": 1797321612,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797323452.7515507,
+"rank": 1,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "4e030acd2ba5",
@@ -3040,7 +3075,7 @@
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 2,
+"gemini-3.1-flash-lite": 3,
 "gemini-3.5-flash": 1
 },
 "exhausted": {},
