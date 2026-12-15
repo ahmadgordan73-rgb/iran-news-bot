@@ -1,10 +1,5 @@
 {
 "seen": {
-"b815520ba3c9": 1797050731.3099184,
-"3ab90c57b3a7": 1797050736.957988,
-"229c7213af87": 1797050736.9579892,
-"b86d0d0117c2": 1797050736.9579902,
-"5d213061f2ee": 1797050736.9579906,
 "42e9a38b1f2b": 1797051654.357598,
 "42b1be9abe42": 1797052529.879167,
 "550408bc1f14": 1797052529.8791685,
@@ -2873,12 +2868,14 @@
 "3269d483cc7c": 1797309057.760817,
 "85418467fbb4": 1797309057.760818,
 "3abd07404749": 1797309057.7608185,
-"4c2b99d83911": 1797309057.7608187
+"4c2b99d83911": 1797309057.7608187,
+"f1f5d0dd1d41": 1797309932.9144702,
+"52f26ea1ffc1": 1797309932.9145842,
+"672b9085e089": 1797309940.9873285
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Top Vatican cardinal holds call with Iranian president, urges dialogue for peace",
 "Israel's incoming ambassador to US has called Palestinians 'bloodthirsty animals'",
 "Iran issues orders aimed at breaking the US naval blockade, top security official says",
 "Government funding bill includes $27B boost for military",
@@ -2937,11 +2934,12 @@
 "Knesset scraps Netanyahu-era law weakening attorney general in stormy predawn vote",
 "Tucker Carlson reconnects with Trump, warns Iran war could cost him presidency",
 "ICE offering ‘Christmas bonus’ to illegal migrants who self-deport",
-"Saudi defense minister discusses regional situation with US official Boulus"
+"Saudi defense minister discusses regional situation with US official Boulus",
+"Israeli forces arrest Al Jazeera correspondent in occupied West Bank"
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 94,
+"gemini-3.1-flash-lite": 96,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
@@ -2973,17 +2971,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "a250d9a5e243",
-"source": "Al-Monitor",
-"fa_title": "گفتگوی تلفنی مقام ارشد واتیکان با رئیس‌جمهور ایران در مورد صلح منطقه",
-"paras": [
-"کاردینال پیترو پارولین، وزیر خارجه و دومین مقام ارشد واتیکان، در گفتگویی تلفنی با مسعود پزشکیان، رئیس‌جمهور ایران، نگرانی پاپ را نسبت به اوضاع خاورمیانه ابراز کرد و بر لزوم گفتگو برای دستیابی به صلح تاکید نمود.",
-"کاردینال پارولین در این تماس بر موضع واتیکان مبنی بر اینکه تنها مذاکره می‌تواند به صلح عادلانه و پایدار منجر شود تاکید کرد و خواستار تضمین حفاظت از جمعیت غیرنظامی شد. پاپ نیز پیشتر از منتقدان صریح جنگ علیه ایران بوده است.",
-"این گفتگو پس از دیدار هفته گذشته وزیر فرهنگ ایران با پارولین در ایتالیا انجام شد که طی آن طرف ایرانی خواستار مداخله واتیکان برای کمک به توقف جنگ تحمیلی شده بود."
-],
-"fingerprint": "72e7908bdfce52cd7f24a313dd4e5609a2da467578d889c6553444b7d86bfbd0"
-},
 {
 "id": "ad94f3f6c433",
 "source": "Middle East Eye",
@@ -3610,6 +3597,17 @@
 "این دیدار در حاشیه حضور وزیر دفاع عربستان در نشست گروه ۲۰ انجام شد و طرفین بر اهمیت روابط دوجانبه میان ریاض و واشنگتن تاکید کردند."
 ],
 "fingerprint": "0b205a5d5aa2cf12cfc111e26c51c6ad963666dd14b26c44a5955c5b5166d323"
+},
+{
+"id": "672b9085e089",
+"source": "Al Jazeera",
+"fa_title": "بازداشت خبرنگار الجزیره توسط نظامیان صهیونیست در کرانه باختری",
+"paras": [
+"نظامیان رژیم صهیونیستی با یورش به منزل «لیث جار»، خبرنگار شبکه الجزیره در شهرک «علار» واقع در شمال شرقی طولکرم در کرانه باختری، وی را بازداشت کردند.",
+"همسر این خبرنگار اعلام کرد که نیروهای اشغالگر بامداد سه‌شنبه به خانه آن‌ها حمله کرده، پس از ضرب و شتم و دستبند زدن به وی، تلفن همراهش را ضبط کرده و او را به مکان نامعلومی منتقل کردند.",
+"ارتش رژیم صهیونیستی تاکنون هیچ توضیحی درباره علت این بازداشت یا اتهامات احتمالی علیه این خبرنگار ارائه نکرده است."
+],
+"fingerprint": "a001fbadd44fe4146e525bce6f741ecad08061a092c675cecae8e5f4cbd408c1"
 }
 ],
 "uncertain": [
@@ -4172,7 +4170,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797309947.0771878
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
