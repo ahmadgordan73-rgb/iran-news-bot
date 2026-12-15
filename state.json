@@ -1,11 +1,5 @@
 {
 "seen": {
-"0ac72ac12913": 1797073263.3203113,
-"4e943a9ddd99": 1797073263.3203125,
-"a8388c60052a": 1797073263.3203127,
-"83a127baeef3": 1797074136.301877,
-"a42ef7c2f35c": 1797074136.302042,
-"70a4aa088c8b": 1797074136.3025167,
 "6d508fc8991f": 1797074143.4887793,
 "274af26fc8b7": 1797074143.4887803,
 "fa20cf764438": 1797074143.4887812,
@@ -2926,7 +2920,23 @@
 "df3aa3178b56": 1797332457.4158573,
 "a2fa20ec5e5c": 1797332457.415858,
 "c92d891c4db7": 1797332457.4158587,
-"c29136a77c64": 1797332457.415859
+"c29136a77c64": 1797332457.415859,
+"b8fdabad16be": 1797333340.69806,
+"a7c62fa17b15": 1797333340.6980608,
+"046d9df767bd": 1797333340.6980612,
+"de5eda53bca0": 1797333340.6980615,
+"16e368122cb4": 1797333340.698062,
+"f6c404c28324": 1797333340.698063,
+"f1f4d6e0fc65": 1797333340.6980634,
+"0ef73b6fa585": 1797333340.698064,
+"242f38036712": 1797333340.6980643,
+"6476a1821e72": 1797333340.6980646,
+"75b5d546643b": 1797333340.6980648,
+"d866701371ae": 1797333340.698065,
+"457314e32ea3": 1797333340.6980658,
+"840561a6b36e": 1797333340.698066,
+"59b232b01473": 1797333340.6980662,
+"4d2ff53b6117": 1797333340.6980672
 },
 "pending": [
 {
@@ -3288,6 +3298,81 @@
 "added": 1797332457.415853,
 "rank": 4,
 "priority": "normal"
+},
+{
+"id": "457314e32ea3",
+"url": "https://www.arabnews.com/saudi-arabia/coalition-says-forces-intercept-6-drones-fired-by-houthis-toward-saudi-arabia-3016535",
+"title": "Coalition says forces intercept 6 drones fired by Houthis toward Saudi Arabia",
+"summary": "The Saudi-led coalition reported intercepting six drones launched by the Houthis toward Saudi Arabia, targeting both the capital Riyadh and the western region.",
+"ts": 1797332233.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797333340.6980498,
+"rank": 0,
+"priority": "urgent"
+},
+{
+"id": "046d9df767bd",
+"url": "https://www.jpost.com/middle-east/article-918268",
+"title": "Iraqi military delegation visits Turkish base at Bashiqa ahead of handover to Iraqi army",
+"summary": "An Iraqi military delegation visited the Zilikan base on Tuesday to arrange its handover from Turkish forces, a step that could resolve a dispute that has strained Baghdad-Ankara ties for years.",
+"ts": 1797332762,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797333340.698054,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "16e368122cb4",
+"url": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
+"title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
+"summary": "Former PM is turning street violence into a weapon against the fragile arithmetic of Israel's new government.",
+"ts": 1797332529,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797333340.6980562,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "de5eda53bca0",
+"url": "https://www.arabnews.com/world/manila-says-talks-set-with-moscow-over-filipino-war-recruits-3016539",
+"title": "Manila says talks set with Moscow over Filipino war recruits",
+"summary": "A Philippine envoy will meet with Russia’s defense minister to discuss repatriation of Filipino recruits facing deployment to Ukraine’s front line. Many conscripts claim they were misled by recruiters promising safe jobs.",
+"ts": 1797332568.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797333340.6980574,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "4d2ff53b6117",
+"url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground?traffic_source=rss",
+"title": "Palestine Weekly: Eisenkot takes office, but few changes on the ground",
+"summary": "Israel's new government has promised a break from the Netanyahu regime, but killings in Gaza continue.",
+"ts": 1797331658,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797333340.6980586,
+"rank": 4,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3310,28 +3395,6 @@
 "paras": [
 "عباس عراقچی، وزیر امور خارجه ایران، در جریان سفر منطقه‌ای خود به آفریقا و در دیدار با وزرای خارجه کشورهای بورکینافاسو، مالی و نیجر در نیامی، از آغاز یک «مشارکت راهبردی» میان ایران و ائتلاف کشورهای ساحل خبر داد. ایران حمایت قاطع خود را از تلاش‌های این کشورها برای حفظ استقلال و تامین امنیت اعلام کرده است.",
 "در بیانیه مشترک منتشرشده، طرفین بر افزایش همکاری‌ها در زمینه مبارزه با تروریسم و ناامنی تاکید کردند. این سه کشور آفریقایی که پس از تحولات سیاسی سال‌های اخیر روابط خود را با غرب کاهش داده‌اند، پیشتر نیز توافق‌نامه‌های امنیتی و دفاعی با ایران به امضا رسانده بودند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "f51e6d54d3c4",
-"url": "https://www.forbes.com/sites/vikrammittal/2026/12/15/iranian-media-makes-bold-claims-about-new-networked-cruise-missiles/",
-"title": "Iranian Media Makes Bold Claims About New Networked Cruise Missiles",
-"summary": "Iran claims its new Paveh cruise missiles can communicate and collaborate during flight, reflecting technological trends emerging from the ongoing Russia-Ukraine War.",
-"ts": 1797328846,
-"date_verified": true,
-"img": "https://imageio.forbes.com/specials-images/imageserve/6b1fca980d149a90998cc841/0x0.jpg?width=960&precrop=1321%2C743%2Cx0%2Cy71",
-"source": "Forbes",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797329738.7175515,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "ادعای رسانه‌های ایرانی درباره موشک‌های کروز شبکه‌پذیر پاوه",
-"paras": [
-"رسانه‌های ایرانی مدعی شده‌اند که نسل جدید موشک‌های کروز پاوه قابلیت ارتباط و همکاری شبکه‌ای با یکدیگر را در طول پرواز دارند؛ فناوری تازه‌ای که بر اساس روندهای نبرد در جنگ روسیه و اوکراین توسعه یافته است."
 ],
 "format_version": 3,
 "short_format": true
@@ -3459,7 +3522,7 @@
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 13,
+"gemini-3.1-flash-lite": 14,
 "gemini-3.5-flash": 1,
 "gemini-3.6-flash": 3
 },
@@ -3478,7 +3541,7 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1797259548.4215562,
+"last_alert": 1797333341.520586,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.6-flash"
@@ -4679,13 +4742,31 @@
 ],
 "format_version": 3,
 "short_format": false
+},
+{
+"id": "f51e6d54d3c4",
+"url": "https://www.forbes.com/sites/vikrammittal/2026/12/15/iranian-media-makes-bold-claims-about-new-networked-cruise-missiles/",
+"title": "Iranian Media Makes Bold Claims About New Networked Cruise Missiles",
+"summary": "Iran claims its new Paveh cruise missiles can communicate and collaborate during flight, reflecting technological trends emerging from the ongoing Russia-Ukraine War.",
+"ts": 1797328846,
+"date_verified": true,
+"img": "https://imageio.forbes.com/specials-images/imageserve/6b1fca980d149a90998cc841/0x0.jpg?width=960&precrop=1321%2C743%2Cx0%2Cy71",
+"source": "Forbes",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797329738.7175515,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "ادعای رسانه‌های ایرانی درباره موشک‌های کروز شبکه‌پذیر پاوه",
+"paras": [
+"رسانه‌های ایرانی مدعی شده‌اند که نسل جدید موشک‌های کروز پاوه قابلیت ارتباط و همکاری شبکه‌ای با یکدیگر را در طول پرواز دارند؛ فناوری تازه‌ای که بر اساس روندهای نبرد در جنگ روسیه و اوکراین توسعه یافته است."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"sent_times": [
-1797331640.0479186,
-1797331642.6194727,
-1797331645.1983125
-],
+"sent_times": [],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
