@@ -1,7 +1,5 @@
 {
 "seen": {
-"f9b975f36e54": 1797044453.6810868,
-"aee913504e23": 1797044453.681088,
 "10495129b9e2": 1797045331.2869158,
 "c635de5412c5": 1797045331.2870748,
 "3967573d7672": 1797045335.4221942,
@@ -2869,9 +2867,33 @@
 "286bc03366bb": 1797302739.090509,
 "a537a7bdced9": 1797302739.0905135,
 "d387a51385f4": 1797302739.0905645,
-"38b13154ea7a": 1797302743.8808727
+"38b13154ea7a": 1797302743.8808727,
+"b33391a7cfd0": 1797303650.0684297,
+"7918c93d47fc": 1797303650.0684512,
+"d2f5f5602daf": 1797303655.818554,
+"13c74ed630b4": 1797303655.8185554,
+"691c64e4c549": 1797303655.8185558,
+"30f3ba261f0e": 1797303655.8185568,
+"8d3f530f897b": 1797303655.8185573,
+"3d9eb3660ef3": 1797303655.8185577
 },
-"pending": [],
+"pending": [
+{
+"id": "13c74ed630b4",
+"url": "https://nypost.com/2026/12/14/us-news/ice-offering-christmas-bonus-to-illegal-migrants-who-self-deport/",
+"title": "ICE offering ‘Christmas bonus’ to illegal migrants who self-deport",
+"summary": "“ICE Air is now offering FREE self-deportation flights and a $3,000 Christmas bonus!” the immigration enforcement agency posted on X.",
+"ts": 1797302970,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fice-offering-christmas-bonus-illegal-152181688.jpg?w%3D573",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797303655.8185503,
+"rank": 0,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "a8ba38046673",
@@ -3080,7 +3102,7 @@
 ],
 "usage": {
 "day": "2026-12-14",
-"gemini-3.1-flash-lite": 86,
+"gemini-3.1-flash-lite": 87,
 "gemini-3.6-flash": 3,
 "gemini-3.8-flash": 2,
 "gemini-3.5-flash-lite": 6,
