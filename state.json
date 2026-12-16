@@ -1,11 +1,5 @@
 {
 "seen": {
-"c3d663f9436d": 1797147937.3228955,
-"4c0e16a3b22d": 1797147937.3228967,
-"94d9752d2392": 1797147937.3228972,
-"ab6a55f79553": 1797147937.3228974,
-"c700cb459b87": 1797147937.3228984,
-"e0eb7bcdcacf": 1797147937.3228986,
 "7d76a6d22c0d": 1797148852.39332,
 "577fd5db84db": 1797148852.3933215,
 "33ce727b428c": 1797149735.360665,
@@ -3202,12 +3196,19 @@
 "3ccb0f1eb275": 1797406246.9836571,
 "696e9a5db140": 1797406246.9836578,
 "80abc74de5e1": 1797406246.983658,
-"e175fea7821c": 1797406246.9836586
+"e175fea7821c": 1797406246.9836586,
+"d9137e963e44": 1797407140.6491308,
+"457aebd08732": 1797407140.6491325,
+"50ea352200e7": 1797407140.649133,
+"121a1f8cf6fd": 1797407140.649134,
+"b3d8281a4749": 1797407140.6491342,
+"4a9dcd487469": 1797407140.6491346,
+"b1003c409228": 1797407140.6491354,
+"bb8f8b7b1bd0": 1797407140.6491356
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Rabbinical leader of Haredi party Shas opposes joining Eisenkot government",
 "Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
 "Could Oct. 7 inquiry spell the end of Benjamin Netanyahu’s political career?",
 "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
@@ -3266,11 +3267,12 @@
 "Have Blue Sky: A Love Letter to the F-117 and its Community",
 "Syria expects 'goodwill gestures' from Eisenkot government before initiating negotiations - report",
 "Norway Awards Contract for Two New Naval Training Vessels",
-"Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv"
+"Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv",
+"German military plans satellite early-warning system to counter incoming missiles"
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 109,
+"gemini-3.1-flash-lite": 111,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
@@ -3303,16 +3305,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "235b7529c767",
-"source": "Haaretz",
-"fa_title": "مخالفت رهبر معنوی حزب شاس با پیوستن به کابینه آیزنکوت",
-"paras": [
-"خاخام اسحاق یوسف، رهبر معنوی حزب حریدی شاس، مخالفت صریح خود را با پیوستن این حزب به دولت تحت رهبری گادی آیزنکوت اعلام کرد.",
-"وی در بیانیه‌ای تأکید کرد که حزب شاس تحت هیچ شرایطی نباید وارد دولتی شود که متکی به یهودیان اصلاح‌طلب، حامیان ترور و دشمنان اسرائیل است."
-],
-"fingerprint": "55f591fda74a33d6249458edb4e814278705b19ab76d90195879634d851ccc5b"
-},
 {
 "id": "a35600bc7cff",
 "source": "Euronews",
@@ -3933,6 +3925,17 @@
 "زلنسکی با اشاره به حضور استیو ویتکاف و جرد کوشنر، نمایندگان ایالات متحده در مرز برای حمایت از تبادل اسرا همزمان با پرتاب موشک‌های روسیه، بار دیگر خواستار دریافت سامانه‌های پدافند هوایی بیشتر برای حفاظت از شهرهای اوکراین شد."
 ],
 "fingerprint": "d5d04c21203728c44dbba5c83bf7ee1db98751fa5cc8af7d07da17b16df398ac"
+},
+{
+"id": "457aebd08732",
+"source": "Euronews",
+"fa_title": "طرح ارتش آلمان برای ایجاد سامانه هشدار زودهنگام موشکی فضایی",
+"paras": [
+"ارتش آلمان در حال برنامه‌ریزی برای استقرار یک سامانه هشدار زودهنگام موشکی مبتنی بر فناوری مادون قرمز در فضا است. بر اساس گزارش‌ها، کمیته بودجه پارلمان آلمان قرار است درباره پیشنهاد خرید این سامانه به ارزش ۲.۷ میلیارد یورو رأی‌گیری کند.",
+"هدف از این پروژه، شناسایی پرتاب‌های موشکی از فضا و در مراحل اولیه پرواز است که به دلیل انحنای زمین، از دید رادارهای زمینی پنهان می‌مانند. این سامانه به آلمان اجازه می‌دهد تا با کسب زمان بیشتر، امنیت قلمرو ناتو را تقویت کرده و داده‌های لازم برای هدایت سامانه‌های دفاعی مانند آرو و آیریس-تی را فراهم کند.",
+"علاوه بر این، وزارت دفاع آلمان قراردادهایی را برای ساخت ماهواره‌های بازرس و اخلالگر منعقد کرده است تا توانایی نظارت و مقابله با تهدیدات در مدار را داشته باشد. این اقدام در راستای کاهش وابستگی به داده‌های ماهواره‌ای سایر کشورها و افزایش تاب‌آوری در برابر جنگ‌های الکترونیک و اختلالات ماهواره‌ای صورت می‌گیرد."
+],
+"fingerprint": "35c062993197735cfc6425f6d385ed375bcfb83e76790c9e61437e979c4c4382"
 }
 ],
 "uncertain": [
@@ -4590,8 +4593,8 @@
 }
 ],
 "sent_times": [
-1797405353.2830782,
-1797406250.2338724
+1797406250.2338724,
+1797407144.1927655
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
