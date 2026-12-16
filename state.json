@@ -1,13 +1,5 @@
 {
 "seen": {
-"e03a9e047dd2": 1797128135.6052594,
-"caa5351dcd8f": 1797128135.6052618,
-"d794f0390a0b": 1797128135.6055121,
-"644039a6b8ec": 1797128136.2765615,
-"dbb9064dfdcd": 1797128136.2765627,
-"6b2abfc1ae22": 1797128136.2765634,
-"1cf3918ba46e": 1797128136.2765641,
-"219710cfc40d": 1797128136.2765646,
 "1aa1120b154f": 1797129047.090132,
 "cad0879efa6d": 1797129047.9687867,
 "910d4840a190": 1797129047.9687884,
@@ -3196,23 +3188,38 @@
 "485738fabcd7": 1797385539.3161697,
 "b85e2392427e": 1797386475.8965688,
 "56a3aee5e67c": 1797386475.8965702,
-"18242001953d": 1797386475.8965712
+"18242001953d": 1797386475.8965712,
+"b65d356bcf4a": 1797387347.2951677,
+"341681392335": 1797387347.295169,
+"6048e00e692c": 1797387347.2951698,
+"25e32c3d61da": 1797387347.2951703,
+"4ae1a2045a88": 1797387347.2951708
 },
-"pending": [
+"pending": [],
+"ready": [
 {
-"id": "1bbe4efac316",
-"url": "https://www.arabnews.com/world/pakistan-military-says-10-civilians-1-soldier-killed-in-militant-attack-in-southwest-3016632",
-"title": "Pakistan military says 10 civilians, 1 soldier killed in militant attack in southwest",
-"summary": "ISLAMABAD: Pakistan’s military said 10 civilians and one soldier were killed in an exchange of gunfire with militants during an attack in the southwestern district of Gwadar on Tuesday. Militants on a strategic highway in southwest Balochistan province had attempted to attack traffic, the military said. The incident came less than a fortnight after a major deadly hostage-taking at a foreign-backed mine in the same province. “During the exchange of fire, Sepoy Mushtaq, age 25 years... a brave son",
-"ts": 1797379163.0,
+"id": "25e32c3d61da",
+"url": "https://www.aljazeera.com/news/2026/12/16/separatists-attack-highway-in-pakistans-balochistan-killing-10-civilians?traffic_source=rss",
+"title": "Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians",
+"summary": "The shooting comes less than two weeks after separatists attacked a major mining project in the mineral-rich province.",
+"ts": 1797386176,
 "date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b21d48c0db0-1797379212.jpg?resize=1920%2C1440",
+"source": "Al Jazeera",
+"country": "قطر",
 "lang": "انگلیسی",
-"added": 1797380163.9761598,
-"rank": 4,
-"priority": "normal"
+"added": 1797387347.295164,
+"rank": 0,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "حمله جدایی‌طلبان به بزرگراهی در بلوچستان پاکستان با ۱۰ کشته",
+"paras": [
+"ارتش پاکستان اعلام کرد که افراد مسلح جدایی‌طلب با حمله به خودروهای عبوری در بزرگراه ساحلی استان بلوچستان، دست‌کم ۱۰ غیرنظامی را به قتل رسانده و ۳ نفر دیگر را مجروح کردند. این حمله در نزدیکی شهر پسنی در منطقه گوادر رخ داد.",
+"طبق بیانیه ارتش، نیروهای امنیتی پس از این حمله عملیات پاکسازی را آغاز کردند که در جریان درگیری‌ها، یک سرباز ارتش پاکستان کشته و ۶ تن از مهاجمان، از جمله یک زن، به هلاکت رسیدند. گروه موسوم به جبهه آزادی‌بخش بلوچستان مسئولیت این حمله را بر عهده گرفته است.",
+"این حادثه کمتر از دو هفته پس از گروگان‌گیری مرگبار در پروژه معدنی ریکو دیق رخ می‌دهد. استان بلوچستان که با ایران و افغانستان مرز مشترک دارد، به دلیل منابع غنی معدنی و بندر استراتژیک گوادر، کانون پروژه‌های زیرساختی چین و طرح‌های سرمایه‌گذاری بین‌المللی است که همواره هدف حملات گروه‌های مسلح قرار می‌گیرد."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "c942c59d0b85",
@@ -3227,22 +3234,15 @@
 "lang": "انگلیسی",
 "added": 1797384673.6528904,
 "rank": 0,
-"priority": "normal"
-},
-{
-"id": "c2a0a1da410c",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
-"title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
-"summary": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
-"ts": 1797384940,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797385539.3161592,
-"rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "تشدید ناترازی گاز و محدودیت برق صنایع در ایران",
+"paras": [
+"با افزایش مصرف گاز در بخش خانگی برای گرمایش، برخی شهرک‌های صنعتی ایران با قطعی برق تا سه روز در هفته مواجه شده‌اند. مهدی مسائلی، دبیر سندیکای صنعت برق، اعلام کرد که برخی واحدها با محدودیت‌های شدید زمانی برای تامین انرژی روبرو هستند که منجر به اختلال در تولید و بروز اختلاف میان کارگران و کارفرمایان شده است.",
+"شرکت ملی گاز ایران اعلام کرد مصرف گاز در بخش خانگی و تجاری به ۸۰ درصد کل تولید کشور رسیده است. دولت برای مدیریت این ناترازی، علاوه بر تعطیلی مدارس و ادارات در برخی روزها، محدودیت‌هایی برای ویلاهای تفریحی و مراکز تجاری پرمصرف اعمال کرده است. مقامات هشدار داده‌اند که در روزهای سرد پیش رو، ناترازی گاز ممکن است به ۴۳۰ میلیون متر مکعب در روز برسد."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "485738fabcd7",
@@ -3251,31 +3251,47 @@
 "summary": "Hyundai WIA displayed a new and highly automated variant of its 4×4 Kia Light Tactical Vehicle (KLTV)-based Vehicle-Mounted 81mm Mortar System publicly for the first time at the inaugural K-DEX 2026 exhibition held from 8-11 December in Seoul, South Korea. The prototype system is equipped with the company’s latest 81mm Mortar-II weapon – a more […] The post K-DEX 2026: Hyundai WIA debuts automated 81mm self-propelled mortar appeared first on Asian Military Review .",
 "ts": 1797381614,
 "date_verified": true,
-"img": "",
+"img": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/KLTV-Mortar-scaled.jpg",
 "source": "Asian Military Review",
 "country": "هنگ‌کنگ",
 "lang": "انگلیسی",
 "added": 1797385539.3161638,
 "rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "رونمایی از خمپاره‌انداز ۸۱ میلی‌متری خودکار هیوندای در نمایشگاه K-DEX",
+"paras": [
+"شرکت هیوندای ویا در نمایشگاه K-DEX 2026 از یک سامانه خمپاره‌انداز ۸۱ میلی‌متری جدید رونمایی کرد که بر روی خودروی تاکتیکی سبک کیا (KLTV) نصب شده است. این سامانه با بهره‌گیری از دو بازوی رباتیک صنعتی، فرآیند بارگذاری مهمات را به صورت کاملاً خودکار انجام می‌دهد.",
+"این سیستم که با نام Mortar-II شناخته می‌شود، قادر است با استفاده از عملگرهای الکتریکی، هدف‌گیری را در کمتر از ۱۰ ثانیه پس از توقف خودرو انجام دهد. نرخ آتش این سامانه تا ۳۰ گلوله در دقیقه با بردی بیش از ۶ کیلومتر گزارش شده است. این ربات‌ها جایگزین بارگذاری دستی شده و امکان عملیات با خدمه دو نفره را فراهم می‌کنند.",
+"این طرح در حال حاضر در مرحله توسعه مقدماتی است و انتظار می‌رود تا سال ۲۰۳۰ وارد خدمت شود. هیوندای ویا این سامانه را در راستای راهبرد «عملیات تیمی سرنشین‌دار و بدون سرنشین» معرفی کرده است تا با حداقل نیروی انسانی، حداکثر اثرگذاری تاکتیکی در میدان نبرد حاصل شود."
+],
+"format_version": 3,
+"short_format": false
 },
 {
-"id": "0b6f914ec898",
-"url": "https://www.timesofisrael.com/hannah-eisenkot-the-new-pms-hawaiian-born-wife-really-doesnt-like-the-spotlight/",
-"title": "Hannah Eisenkot, the new PM’s Hawaiian-born wife, ‘really doesn’t like the spotlight’",
-"summary": "Eisenkot has described his wife as 'very, very modest, very family-oriented, yet deeply committed to the country,' with a friend of his saying she is Sara Netanyahu's exact opposite",
-"ts": 1797384553.0,
+"id": "1bbe4efac316",
+"url": "https://www.arabnews.com/world/pakistan-military-says-10-civilians-1-soldier-killed-in-militant-attack-in-southwest-3016632",
+"title": "Pakistan military says 10 civilians, 1 soldier killed in militant attack in southwest",
+"summary": "ISLAMABAD: Pakistan’s military said 10 civilians and one soldier were killed in an exchange of gunfire with militants during an attack in the southwestern district of Gwadar on Tuesday. Militants on a strategic highway in southwest Balochistan province had attempted to attack traffic, the military said. The incident came less than a fortnight after a major deadly hostage-taking at a foreign-backed mine in the same province. “During the exchange of fire, Sepoy Mushtaq, age 25 years... a brave son",
+"ts": 1797379163.0,
 "date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
+"img": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/1797379116907-bb5b568363b8b7ba.jpg",
+"source": "Arab News",
+"country": "عربستان",
 "lang": "انگلیسی",
-"added": 1797385539.3161657,
-"rank": 2,
-"priority": "normal"
+"added": 1797380163.9761598,
+"rank": 4,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "کشته شدن ۱۱ نفر در حمله شبه‌نظامیان در بلوچستان پاکستان",
+"paras": [
+"در پی حمله شبه‌نظامیان به خودروهای عبوری در بزرگراهی در استان بلوچستان پاکستان، ۱۰ غیرنظامی و یک سرباز ارتش کشته شدند. ارتش پاکستان اعلام کرد که این درگیری در منطقه گوادر رخ داده و طی آن چهار سرباز نیز مجروح شده‌اند.",
+"نیروهای امنیتی در جریان این عملیات موفق به کشتن ۶ شبه‌نظامی، از جمله یک زن شدند. این حمله در حالی رخ می‌دهد که بلوچستان در هفته‌های اخیر شاهد افزایش ناامنی و گروگان‌گیری در پروژه‌های معدنی بوده است."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"ready": [],
 "posted_titles": [
 "Liberman seeks to replace Katz’s military secretary; IDF says he will stay for now",
 "'A few of them I don't respect even in the slightest,' Trump says of G20 leaders",
@@ -3340,7 +3356,7 @@
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 71,
+"gemini-3.1-flash-lite": 73,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
