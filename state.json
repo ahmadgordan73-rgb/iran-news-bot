@@ -1,17 +1,5 @@
 {
 "seen": {
-"4d3c99e6fb31": 1797120051.8837776,
-"3d141fd984a5": 1797120051.8838089,
-"a18d4d1b84fb": 1797120051.8838694,
-"96a8b59dbf31": 1797120052.6049602,
-"06e6ef79765a": 1797120052.604961,
-"dabe63aac3fa": 1797120052.604962,
-"89491458ecce": 1797120052.6049626,
-"11a5bd6b585f": 1797120052.6049628,
-"affdd2df8c93": 1797120052.604963,
-"5eff9d9d8056": 1797120052.6049635,
-"2ad84677033c": 1797120052.6049638,
-"149b4ff61bd1": 1797120052.604964,
 "b895975dc344": 1797121841.7339087,
 "5a4fc0bb94c2": 1797121848.4251711,
 "7a6f8d7a0457": 1797121848.4251728,
@@ -3210,7 +3198,13 @@
 "b419fb7c4f03": 1797378342.9006162,
 "3760d7cccbb4": 1797378342.900617,
 "c6fc2f88f6f6": 1797378342.9006178,
-"c865a7ff6635": 1797378342.9006183
+"c865a7ff6635": 1797378342.9006183,
+"1f957c79610b": 1797379257.473876,
+"1685fcbe0c19": 1797379257.4738767,
+"2f946ebfab88": 1797379257.4738777,
+"57af45428bf7": 1797379257.4738784,
+"e010c67afd98": 1797379257.4738786,
+"2a4127c7c58f": 1797379257.473879
 },
 "pending": [
 {
@@ -3302,103 +3296,64 @@
 "added": 1797378342.9006124,
 "rank": 3,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "809e24254003",
-"url": "https://www.arabnews.com/world/prospects-for-us-defense-bill-in-doubt-after-it-fails-to-advance-in-house-3016627",
-"title": "Prospects for US defense bill in doubt after it fails to advance in House",
-"summary": "WASHINGTON: The Republican-controlled House of Representatives failed to advance a sweeping defense bill ​on Tuesday, raising the possibility that Congress may not pass the legislation for the first time in 65 years. It is the second time in less than a week that the House failed to ‌clear a ‌hurdle needed to ​bring ‌the ⁠bill ​up for ⁠a vote. With time running short before the end of the year, it was not clear whether the House would try a third time. The House and Senate also ⁠have lined up be",
-"ts": 1797374590.0,
+"id": "2a4127c7c58f",
+"url": "https://www.timesofisrael.com/liveblog-december-16-2026/",
+"title": "Three arrested amid anti-government protest in Jerusalem; rioters said to target Arab drivers",
+"summary": "Roads in capital reopened as cops forcibly disperse demonstrators, including with water cannon * Army says it mistakenly fired interceptor at unmanned IDF ‘craft’ in south Lebanon",
+"ts": 1797378072.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797379257.473867,
+"rank": 0,
+"priority": "normal",
+"update_of": "c5ff1cfe2240",
+"previous_post": {
+"id": "c5ff1cfe2240",
+"fa_title": "بازداشت سه نفر در پی مسدود کردن ورودی بیت‌المقدس توسط معترضان راست‌گرا",
+"paras": [
+"پلیس اسرائیل اعلام کرد که در جریان تجمع معترضان راست‌گرا در ورودی بیت‌المقدس، سه نفر به اتهام حمله به عابران و پرتاب اشیاء بازداشت شدند. این معترضان با مسدود کردن مسیر، موجب ایجاد اختلال در تردد شدند.",
+"در همین حال، نعمه لازیمی، وزیر رفاه اسرائیل، از تجمع معترضان در مقابل محل سکونت خود خبر داد و اعلام کرد که این افراد تهدید کرده‌اند به فرزندان او آسیب خواهند رساند."
+]
+}
+},
+{
+"id": "e010c67afd98",
+"url": "https://www.arabnews.com/world/trump-says-had-to-back-nvidia-ceo-to-avoid-financial-crisis-3016633",
+"title": "Trump says had to back Nvidia CEO to avoid financial crisis",
+"summary": "DORAL, United States: President Donald Trump on Tuesday said he backed Jensen Huang’s return as head of Nvidia to protect the stock market, comparing the chipmaker’s turmoil to the 2008 financial crisis and the fall of Lehman Brothers. Speaking at a press conference at the close of the G20 summit he hosted at his Doral golf resort, Trump said Nvidia had “certainly” hurt the economy and that this was “one of the reasons I wanted him to go back.” Trump spoke on the day the decline in Nvidia sha",
+"ts": 1797378288.0,
 "date_verified": true,
 "img": "",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1797375661.8951516,
-"rank": 2,
-"priority": "normal",
-"update_of": "4cc6ac67421f",
-"previous_post": {
-"id": "4cc6ac67421f",
-"fa_title": "تلاش جمهوری‌خواهان برای تصویب بودجه دفاعی در میان مخالفت دموکرات‌ها",
-"paras": [
-"جمهوری‌خواهان مجلس نمایندگان آمریکا در تلاشند لایحه ۱.۱۴ تریلیون دلاری بودجه دفاعی را تصویب کنند، در حالی که دموکرات‌ها خواستار اعمال محدودیت‌هایی بر اختیارات جنگی علیه ایران هستند.",
-"دموکرات‌ها از تایید این لایحه بدون درج محدودیت‌های مربوط به جنگ ایران خودداری کرده‌اند؛ محدودیت‌هایی که دونالد ترامپ هشدار داده ممکن است آن‌ها را ویوتو کند."
-]
-},
-"limited_access": true,
-"fa_title": "شکست دوباره لایحه دفاعی آمریکا در مجلس نمایندگان",
-"paras": [
-"مجلس نمایندگان آمریکا برای دومین بار در کمتر از یک هفته در پیشبرد لایحه جامع دفاعی ناکام ماند. این شکست، احتمال عدم تصویب این قانون را برای نخستین بار در ۶۵ سال گذشته افزایش داده است.",
-"با توجه به نزدیک شدن به پایان سال، هنوز مشخص نیست که آیا جمهوری‌خواهان برای سومین بار تلاش خواهند کرد این لایحه را به رای بگذارند یا خیر."
-],
-"format_version": 3,
-"short_format": true
+"added": 1797379257.4738734,
+"rank": 1,
+"priority": "normal"
 },
 {
-"id": "9d238c6b2a63",
-"url": "https://www.aljazeera.com/news/2026/12/15/what-is-tripp-the-asia-europe-trade-corridor-trump-expanded-at-the-g20?traffic_source=rss",
-"title": "What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?",
-"summary": "Kazakhstan, Uzbekistan and Turkiye have joined a US-backed corridor that bypasses Russia and Iran.",
-"ts": 1797374447,
+"id": "57af45428bf7",
+"url": "https://www.al-monitor.com/originals/2026/12/g20-leaders-chart-different-course-trump-key-issues",
+"title": "G20 leaders chart different course from Trump on key issues",
+"summary": "Dec 15 (Reuters) - World leaders voiced differences with US President Donald Trump at his G20 summit in Florida over trade, climate change and Ukraine, while calling for greater international cooperation to address challenges ranging from artificial intelligence to global security.",
+"ts": 1797378393,
 "date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b21bad9-1797372633.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797375661.8951554,
-"rank": 3,
-"priority": "normal",
-"update_of": "25d785e654a2",
-"previous_post": {
-"id": "25d785e654a2",
-"fa_title": "امضای بیانیه مسیر ترامپ توسط رهبران چند کشور در نشست گروه ۲۰",
-"paras": [
-"رهبران ایالات متحده، آذربایجان، ارمنستان، قزاقستان، ازبکستان و ترکیه بیانیه مشترکی را در نشست گروه ۲۰ برای تقویت پروژه ترانزیتی اوراسیا تحت عنوان «مسیر ترامپ» امضا کردند.",
-"این بیانیه تاریخی با هدف تقویت صلح منطقه‌ای و توسعه ارتباطات ترانزیتی فراملی در منطقه اوراسیا به تصویب رسیده است."
-]
-},
-"limited_access": false,
-"fa_title": "جزئیات کریدور تجاری ترامپ برای دور زدن ایران و روسیه",
-"paras": [
-"دونالد ترامپ در حاشیه اجلاس گروه ۲۰، توافق‌نامه‌ای را برای گسترش کریدور تجاری موسوم به «مسیر ترامپ برای صلح و رفاه بین‌المللی» (TRIPP) با رهبران کشورهای ارمنستان، آذربایجان، قزاقستان، ازبکستان و ترکیه امضا کرد. هدف اصلی این پروژه، ایجاد مسیرهای ترانزیتی جدید به اروپا است که از خاک ایران و روسیه عبور نمی‌کند.",
-"محور اصلی این طرح، بازگشایی مسیری ۴۲ کیلومتری در منطقه سیونیک ارمنستان است که آذربایجان را به نخجوان و سپس ترکیه متصل می‌کند. ترامپ اعلام کرد که قزاقستان و ازبکستان بیش از ۳۵۰ میلیون دلار برای توسعه زیرساخت‌های ریلی این مسیر متعهد شده‌اند و این کریدور قرار است تا سال ۲۰۲۷ عملیاتی شود.",
-"این کریدور بخشی از شبکه گسترده‌تر «کریدور میانی» است که با هدف کاهش وابستگی آسیای مرکزی به مسیرهای سنتی طراحی شده است. با وجود امضای این بیانیه، کارشناسان معتقدند به دلیل اختلافات ارضی و زیرساختی، اجرای کامل این پروژه فراتر از زمان‌بندی اعلام‌شده توسط واشنگتن خواهد بود."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "b9b5833de6f8",
-"url": "https://breakingdefense.com/2026/12/estonian-defense-plan-delays-ballistic-missile-push-outlines-cv90-future/",
-"title": "Estonian defense plan delays ballistic missile push, outlines CV90 future",
-"summary": "Estonia Defense Minister Martin Herem warned today that “Russia’s objectives have not changed, and the threat they pose to Estonia’s security is existential.”",
-"ts": 1797370256,
-"date_verified": true,
-"img": "https://breakingdefense.com/wp-content/uploads/sites/13/2026/12/Nooremallohvitseri-kursus-3.-Foto-Siim-Verner-Teder-scaled-e1797357118979.jpg",
-"source": "Breaking Defense",
+"img": "",
+"source": "Al-Monitor",
 "country": "آمریکا",
 "lang": "انگلیسی",
-"added": 1797371136.910354,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تغییر برنامه دفاعی استونی؛ تعویق موشک بالستیک و ارتقای نفربرهای CV90",
-"paras": [
-"مارتین هرم، وزیر دفاع استونی اعلام کرد که این کشور توسعه توانمندی موشک‌های بالستیک را به تعویق انداخته و به‌جای جایگزینی نفربرهای زرهی رزمی CV90، برنامه نوسازی آن‌ها را در دستور کار قرار داده است. وی دلیل این تصمیم را محدودیت منابع و تمرکز بر اولویت‌های فوری‌تر بر اساس برنامه توسعه دفاع ملی ۱۰ ساله جدید به ارزش ۲۷ میلیارد یورو تا سال ۲۰۳۵ عنوان کرد. فرماندهی ارتش نیز تهدیدات روسیه را علیه امنیت این کشور حیاتی و بدون تغییر توصیف کرده است.",
-"طبق سند راهبردی جدید، تمرکز عمده تالین بر مدرن‌سازی پدافند هوایی، از جمله ایجاد تیپ پدافند هوایی و دسته‌های پدافند موشکی معطوف خواهد بود. استونی قصد دارد ناوگانی از هواپیماهای جت سبک مسلح (طبق گزارش رسانه‌ها ۶ فروند به منظور مقابله با پهپادهای تهاجمی روسیه)، سامانه‌های راداری ارتقایافته و سامانه‌های ضد راکت، توپخانه و خمپاره را خریداری کند. همچنین ۱۰۰ میلیون یورو به توانمندی پهپادی، ضدپهپادی و جنگ الکترونیک یگان‌های مانوری اختصاص یافته است.",
-"در چارچوب این طرح جدید، سفارش سامانه‌های پدافند دوش‌پرتاب پیورون کاهش یافته و اولویت‌های نیروی دریایی بر خرید یک فروند شناور جدید و دو قایق گشتی تا سال ۲۰۳۰ تنظیم شده است. همچنین از ژانویه ۲۰۲۷ یک پایگاه دائمی برای استقرار نیروهای تیپ اول پیاده در شهر مرزی ناروا هم‌مرز با روسیه ایجاد خواهد شد و توانمندی‌های اطلاعات ماهواره‌ای نیز با همکاری متحدان ناتو برای پشتیبانی از حملات عمقی توسعه می‌یابد."
-],
-"format_version": 3,
-"short_format": false
+"added": 1797379257.473875,
+"rank": 2,
+"priority": "normal"
 }
 ],
+"ready": [],
 "posted_titles": [
-"Gaza attacks intensify as Eisenkot retains Netanyahu's policies",
-"Putin Tells the G20 That Russia Is Open to Peace With Ukraine, but European Leaders Hit Back Hard",
-"Russia and Ukraine begin largest prisoner swap of war, Russian state media says",
 "Europe's rebuke of Putin at the G20 sends a message to Trump",
 "Brazil, Canada, Mexico Form Group To Counter Trump On Trade And Crime, Report Says",
 "Trump tells Erdogan F-35s are \"set to go\" to Turkey",
@@ -3455,11 +3410,14 @@
 "Seized explosives case tests Lebanese authorities; analysts say outcome will hinge on follow-through",
 "UKMTO reports illegal boarding of vessel off Gulf of Aden",
 "Army Issues Request For Proposals For Commercial Power Plants At Military Installations",
-"Who’s in control of the Strait of Hormuz?"
+"Who’s in control of the Strait of Hormuz?",
+"Prospects for US defense bill in doubt after it fails to advance in House",
+"Estonian defense plan delays ballistic missile push, outlines CV90 future",
+"What is TRIPP, the Asia-Europe trade corridor Trump expanded at the G20?"
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 60,
+"gemini-3.1-flash-lite": 61,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
@@ -3490,36 +3448,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "c1e5c15f3731",
-"source": "The New Arab",
-"fa_title": "تشدید حملات اسرائیل به غزه تحت سیاست‌های گادی آیزنکوت",
-"paras": [
-"با روی کار آمدن گادی آیزنکوت به جای بنیامین نتانیاهو، حملات اسرائیل به نوار غزه شدت یافته است. گزارش‌ها حاکی از آن است که آیزنکوت به نهادهای امنیتی دستور داده سیاست ترورهای هدفمند را بدون نیاز به تأیید سیاسی برای هر عملیات ادامه دهند.",
-"از زمان آغاز به کار دولت جدید، حملات هوایی و گلوله‌باران در مناطق مختلف غزه افزایش یافته و ده‌ها فلسطینی کشته شده‌اند. تحلیلگران معتقدند این رویکرد نشان‌دهنده تداوم سیاست‌های نظامی پیشین و تلاش برای حفظ فشار بر غزه است."
-],
-"fingerprint": "83f81462f6eb613af14f5d53929a6803602259b781ea9d0f507df55ffaed3165"
-},
-{
-"id": "e1a048888cda",
-"source": "Military.com",
-"fa_title": "تقابل لفظی شدید رهبران اروپایی با پوتین در اجلاس گروه ۲۰",
-"paras": [
-"ولادیمیر پوتین در پیام ویدئویی به اجلاس گروه ۲۰ در فلوریدا، مدعی آمادگی مسکو برای صلح با اوکراین شد. این اظهارات با واکنش تند و مستقیم رهبران اروپایی مواجه شد که پوتین را مسئول اصلی جنگ دانسته و او را به پایان دادن به درگیری‌ها فراخواندند.",
-"صدراعظم آلمان، فردریش مرتس، خطاب به وزیر خارجه روسیه گفت که ارتش روسیه در سال جاری هیچ دستاورد ارضی نداشته است. همچنین اورزولا فون در لاین، رئیس کمیسیون اروپا، از پوتین پرسید که چرا جنگی را که خود آغاز کرده، امروز پایان نمی‌دهد.",
-"دونالد ترامپ، میزبان اجلاس، با کم‌اهمیت جلوه دادن این انتقادات، مدعی شد که هر دو طرف درگیری مسئول هستند و باید برای پایان جنگ تلاش کنند. پوتین نیز در سخنان خود، مشروعیت دولت اوکراین را زیر سوال برد و آن را مانعی برای پیشبرد روند صلح دانست."
-],
-"fingerprint": "21971f8d1d8c27196cfc78bf0a44ebfd041e380ee65c839fac0af3e85051a11d"
-},
-{
-"id": "dc1dfebbacc1",
-"source": "France 24",
-"fa_title": "آغاز تبادل زندانیان میان روسیه و اوکراین",
-"paras": [
-"روسیه و اوکراین تبادل ۵۰۱ اسیر جنگی از هر طرف را آغاز کردند. این مبادله که بزرگ‌ترین مورد از آغاز جنگ محسوب می‌شود، در حالی صورت می‌گیرد که پیش‌تر دونالد ترامپ از توافقی برای تبادل ۱۷۰۲ نفر خبر داده بود."
-],
-"fingerprint": "2d7890353e6ef20660b15352a3c97647c9b88076577b9f7688a04bdea869d5cd"
-},
 {
 "id": "e59059b904b7",
 "source": "Euronews",
@@ -4118,6 +4046,38 @@
 "این بحث‌ها بر ابعاد استراتژیک و اقتصادی تنگه هرمز تمرکز دارد. با وجود حضور نیروهای دریایی غربی، تداوم ناامنی‌ها و ادعاهای متقابل تهران و واشنگتن، چشم‌انداز امنیت این آبراه حیاتی را با ابهام مواجه کرده است."
 ],
 "fingerprint": "4c0c96d0604e7380a8bc2abaa31902803af0a0ad911b41785c8e5683fee1048b"
+},
+{
+"id": "809e24254003",
+"source": "Arab News",
+"fa_title": "شکست دوباره لایحه دفاعی آمریکا در مجلس نمایندگان",
+"paras": [
+"مجلس نمایندگان آمریکا برای دومین بار در کمتر از یک هفته در پیشبرد لایحه جامع دفاعی ناکام ماند. این شکست، احتمال عدم تصویب این قانون را برای نخستین بار در ۶۵ سال گذشته افزایش داده است.",
+"با توجه به نزدیک شدن به پایان سال، هنوز مشخص نیست که آیا جمهوری‌خواهان برای سومین بار تلاش خواهند کرد این لایحه را به رای بگذارند یا خیر."
+],
+"fingerprint": "4fe601e37bc42e35af26961743c7d5b88fa3dc8955296b9d8dc15a7ff1121324"
+},
+{
+"id": "b9b5833de6f8",
+"source": "Breaking Defense",
+"fa_title": "تغییر برنامه دفاعی استونی؛ تعویق موشک بالستیک و ارتقای نفربرهای CV90",
+"paras": [
+"مارتین هرم، وزیر دفاع استونی اعلام کرد که این کشور توسعه توانمندی موشک‌های بالستیک را به تعویق انداخته و به‌جای جایگزینی نفربرهای زرهی رزمی CV90، برنامه نوسازی آن‌ها را در دستور کار قرار داده است. وی دلیل این تصمیم را محدودیت منابع و تمرکز بر اولویت‌های فوری‌تر بر اساس برنامه توسعه دفاع ملی ۱۰ ساله جدید به ارزش ۲۷ میلیارد یورو تا سال ۲۰۳۵ عنوان کرد. فرماندهی ارتش نیز تهدیدات روسیه را علیه امنیت این کشور حیاتی و بدون تغییر توصیف کرده است.",
+"طبق سند راهبردی جدید، تمرکز عمده تالین بر مدرن‌سازی پدافند هوایی، از جمله ایجاد تیپ پدافند هوایی و دسته‌های پدافند موشکی معطوف خواهد بود. استونی قصد دارد ناوگانی از هواپیماهای جت سبک مسلح (طبق گزارش رسانه‌ها ۶ فروند به منظور مقابله با پهپادهای تهاجمی روسیه)، سامانه‌های راداری ارتقایافته و سامانه‌های ضد راکت، توپخانه و خمپاره را خریداری کند. همچنین ۱۰۰ میلیون یورو به توانمندی پهپادی، ضدپهپادی و جنگ الکترونیک یگان‌های مانوری اختصاص یافته است.",
+"در چارچوب این طرح جدید، سفارش سامانه‌های پدافند دوش‌پرتاب پیورون کاهش یافته و اولویت‌های نیروی دریایی بر خرید یک فروند شناور جدید و دو قایق گشتی تا سال ۲۰۳۰ تنظیم شده است. همچنین از ژانویه ۲۰۲۷ یک پایگاه دائمی برای استقرار نیروهای تیپ اول پیاده در شهر مرزی ناروا هم‌مرز با روسیه ایجاد خواهد شد و توانمندی‌های اطلاعات ماهواره‌ای نیز با همکاری متحدان ناتو برای پشتیبانی از حملات عمقی توسعه می‌یابد."
+],
+"fingerprint": "dda3d4389c4b2b7bb4b8278e57d2649198afc4257410e602fc9f8af38308010e"
+},
+{
+"id": "9d238c6b2a63",
+"source": "Al Jazeera",
+"fa_title": "جزئیات کریدور تجاری ترامپ برای دور زدن ایران و روسیه",
+"paras": [
+"دونالد ترامپ در حاشیه اجلاس گروه ۲۰، توافق‌نامه‌ای را برای گسترش کریدور تجاری موسوم به «مسیر ترامپ برای صلح و رفاه بین‌المللی» (TRIPP) با رهبران کشورهای ارمنستان، آذربایجان، قزاقستان، ازبکستان و ترکیه امضا کرد. هدف اصلی این پروژه، ایجاد مسیرهای ترانزیتی جدید به اروپا است که از خاک ایران و روسیه عبور نمی‌کند.",
+"محور اصلی این طرح، بازگشایی مسیری ۴۲ کیلومتری در منطقه سیونیک ارمنستان است که آذربایجان را به نخجوان و سپس ترکیه متصل می‌کند. ترامپ اعلام کرد که قزاقستان و ازبکستان بیش از ۳۵۰ میلیون دلار برای توسعه زیرساخت‌های ریلی این مسیر متعهد شده‌اند و این کریدور قرار است تا سال ۲۰۲۷ عملیاتی شود.",
+"این کریدور بخشی از شبکه گسترده‌تر «کریدور میانی» است که با هدف کاهش وابستگی آسیای مرکزی به مسیرهای سنتی طراحی شده است. با وجود امضای این بیانیه، کارشناسان معتقدند به دلیل اختلافات ارضی و زیرساختی، اجرای کامل این پروژه فراتر از زمان‌بندی اعلام‌شده توسط واشنگتن خواهد بود."
+],
+"fingerprint": "ac528e4412da8f5965a628f0241113d8f6f945b4ebdff76f693d2500600065d9"
 }
 ],
 "uncertain": [
@@ -4775,9 +4735,9 @@
 }
 ],
 "sent_times": [
-1797378346.817461,
-1797378349.3692822,
-1797378351.866941
+1797379257.9458039,
+1797379260.3968053,
+1797379263.9651673
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
