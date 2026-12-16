@@ -1,13 +1,5 @@
 {
 "seen": {
-"47281a32a178": 1797154248.372659,
-"125f1c821d74": 1797154248.3730295,
-"35e63d008a56": 1797154249.9447367,
-"30cef5fad5a4": 1797154249.9447374,
-"eb5bfb7b8930": 1797154249.9447384,
-"ee2aad6e95ac": 1797154249.944739,
-"d692c7051cdd": 1797154249.9447393,
-"1a3824ce63f9": 1797154249.9447398,
 "9a6295455974": 1797155136.8690019,
 "cc34aedd9014": 1797155136.869116,
 "fe677b5bf0f8": 1797155139.1306415,
@@ -3211,7 +3203,17 @@
 "1b025cc936eb": 1797412539.8501415,
 "288a1693a154": 1797412539.850142,
 "1bdeff9c0e9a": 1797412539.8501422,
-"d5633d77abc1": 1797412539.850143
+"d5633d77abc1": 1797412539.850143,
+"ccb6d3c1cc14": 1797413451.605801,
+"16fa8f5d0fbf": 1797413451.605806,
+"61edff8276e9": 1797413457.2555802,
+"d25fa5c0057c": 1797413457.2555811,
+"23bd280c886c": 1797413457.2555819,
+"8b0cd7c923ff": 1797413457.2555826,
+"9108691997c0": 1797413457.255583,
+"dd83edc81c4f": 1797413457.255584,
+"7c2569b7aea6": 1797413457.2555842,
+"e7f3541ce2ba": 1797413457.2555845
 },
 "pending": [
 {
@@ -3268,56 +3270,94 @@
 "added": 1797412539.8501382,
 "rank": 2,
 "priority": "normal"
+},
+{
+"id": "dd83edc81c4f",
+"url": "https://www.politico.eu/article/us-kongress-bremst-match-act/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+"title": "US-Kongress bremst MATCH Act",
+"summary": "WASHINGTON – Der US-Kongress hat das Gesetzespaket, das den MATCH Act enthält, in der ersten Runde abgelehnt. Das Repräsentantenhaus stimmte mit 216 zu 212 Stimmen gegen den Verteidigungsetat, den „National Defense Authorization Act“ (NDAA), an den der „MATCH Act“ angehängt worden war. Vier Republikaner schlossen sich dafür den Demokraten an. Damit ist der Gesetzentwurf für die ablaufende Legislaturperiode wohl vom Tisch. Er könnte aber nach dem 3. Januar vom neuen, dann von den Demokraten kontrollierten Kongress wieder aufgegriffen werden. Der MATCH Act hat parteiübergreifende Unterstützung. Das Gesetz soll Chinas Fähigkeit zur Herstellung von KI-Chips einschränken. Dazu wollen die USA den Export von Anlagen zur Chipherstellung beschränken. Heikel ist das Gesetz, weil es auch Partner wie die EU und damit Deutschland zwingen würde, die US-Regeln zu übernehmen. Dies würde den niederländischen Ausrüster ASML und deutsche Zulieferer wie Trumpf oder Zeiss treffen. EU-Abgeordnete kritisierten den MATCH Act gestern Abend in einer kurzfristig angesetzten Plenarsitzung des Europäischen Parlaments scharf. „Amerika hat das Recht auf eine eigene Exportpolitik im Bereich Halbleiter. Es hat jedoch kein Recht auf unsere“, sagte der niederländische Europaabgeordnete Bart Groothuis von der Fraktion „Renew“. Er hatte die Dringlichkeitsdebatte beantragt. Etwa 30 Prozent des Umsatzes von ASML entfallen auf China. Der niederländische EVP-Abgeordnete Dirk Gotink nannte den MATCH Act „ein amerikanischer Torpedo gegen die Bilanz von ASML und die niederländische Souveränität“. „Wir alle wissen, dass Washington als Erstes die extraterritorialen Auswirkungen jedes vorgeschlagenen EU-Gesetzes kritisiert“, sagte er. „Nun haben wir den MATCH Act, der Extraterritorialität auf Steroiden darstellt.“ Und: „Die Doppelmoral könnte kaum deutlicher sein, während hochmoderne Nvidia-Chips mit Zustimmung der amerikanischen Regierung nach China verkauft wurden.“ Eine Drohung aus Straßburg Der deutsche Sozialdemokrat Bernd Lange nannte den MATCH Act ein „Diktat“. Der Vorsitzende des Handelsausschusses appellierte an den US-Kongress: „Bitte stoppt das, sonst müssen wir unsere Waffen aus dem Keller holen – wie das Blockadegesetz –, um unsere wirtschaftlichen Interessen zu verteidigen.“ Die Plenardebatte wurde von Henna Virkkunen, der EU-Kommissarin für technologische Souveränität, eröffnet und abgeschlossen. „Sie haben eine sehr deutliche Botschaft vermittelt“, sagte sie. „Europa hat allen Grund, stolz auf seinen Technologiesektor zu sein, und wird seine Interessen verteidigen.“ Die Europaabgeordneten kritisierten die EU-Kommission dafür, dass sie zu wenig Widerstand gegen die Gesetzgebung geleistet habe. Virkkunen entgegnete. „Wir haben in den vergangenen Wochen in Abstimmung mit mehreren Mitgliedstaaten unsere Enttäuschung über die Vorschläge zum Ausdruck gebracht.“ Der Artikel erschien bei POLITICO zuerst auf Englisch. Die deutsche Version hat Romanus Otte bearbeitet.",
+"ts": 1797412871,
+"date_verified": true,
+"img": "",
+"source": "Politico Europe",
+"country": "بلژیک",
+"lang": "انگلیسی",
+"added": 1797413457.2555666,
+"rank": 0,
+"priority": "normal",
+"update_of": "a7aae722952f",
+"previous_post": {
+"id": "a7aae722952f",
+"fa_title": "انتقاد شدید نمایندگان پارلمان اروپا از سیاست‌های صادراتی آمریکا",
+"paras": [
+"نمایندگان پارلمان اروپا در واکنش به لایحه موسوم به «مچ» در آمریکا، آن را محکوم کردند. این لایحه با هدف فشار بر کشورهای شریک برای محدود کردن صادرات تجهیزات تولید نیمه‌هادی‌ها تدوین شده بود.",
+"بارت گروت‌هوس، نماینده هلندی پارلمان اروپا، در این نشست تأکید کرد که اگرچه آمریکا حق دارد سیاست صادراتی خود را در حوزه نیمه‌هادی‌ها تعیین کند، اما اجازه ندارد این سیاست‌ها را به کشورهای دیگر تحمیل کند.",
+"این در حالی است که تلاش قانون‌گذاران آمریکایی برای پیشبرد لایحه سیاست دفاعی سالانه که لایحه «مچ» نیز به آن ضمیمه شده بود، با شکست مواجه شد. مجلس نمایندگان آمریکا نتوانست رأی لازم برای آغاز بحث درباره این لایحه دفاعی را کسب کند."
+]
+}
+},
+{
+"id": "e7f3541ce2ba",
+"url": "https://www.timesofisrael.com/eisenkots-office-set-to-reassess-netanyahu-familys-security-arrangements-report/",
+"title": "Eisenkot’s office set to reassess Netanyahu family’s security arrangements – report",
+"summary": "Security review to examine future protection of former PM's son and wife, as family said to seek tens of millions to secure private Jerusalem home",
+"ts": 1797411854.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797413457.2555737,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "61edff8276e9",
+"url": "https://defence-blog.com/lockheed-and-three-rivals-win-contracts-after-drone-laser-tests/",
+"title": "Lockheed and three rivals win contracts after drone laser tests",
+"summary": "Four companies have each received a $1 million U.S. Department of War contract after bringing high-energy lasers to the Utah desert and firing them at drones in a live competition designed to move the weapons into military service faster. Allen Control Systems, Aurelius Systems, KORD Technologies, and Lockheed Martin received the awards on December 9 […]",
+"ts": 1797413373,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797413457.2555764,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "8b0cd7c923ff",
+"url": "https://www.arabnews.com/business/jordan-steps-up-energy-cooperation-with-syria-japan-3016661",
+"title": "Jordan steps up energy cooperation with Syria, Japan",
+"summary": "RIYADH: Jordan and Syria are seeking to revive electricity interconnection and strengthen natural gas cooperation as part of efforts to deepen regional energy integration, according to Jordan’s Ministry of Energy and Mineral Resources. Acting Secretary-General Jalal Nassar raised the prospect during a consultative meeting with a delegation from Syria’s Ministry of Energy and parliament, which was examining Jordan’s experience in energy sector governance. The talks complement wider efforts to r",
+"ts": 1797413060.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797413457.2555776,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "23bd280c886c",
+"url": "https://www.arabnews.com/middle-east/aleppo-airport-welcomes-first-fly-erbil-flight-amid-saudi-backed-expansion-3016671",
+"title": "Aleppo airport welcomes first Fly Erbil flight amid Saudi-backed expansion",
+"summary": "DAMASCUS: Aleppo International Airport welcomed its first Fly Erbil flight from Iraq’s Kurdistan region on Tuesday, as efforts continue to expand the airport’s capacity, Syrian state news agency SANA reported. Syria’s General Authority of Civil Aviation and Air Transport said rehabilitation work on the airport’s passenger terminal was ongoing without disrupting flights or passenger services. The expansion project aims to increase the airport’s annual capacity to more than two million passenge",
+"ts": 1797413064.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797413457.2555785,
+"rank": 4,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "f0489e0d114b",
-"url": "https://www.jpost.com/middle-east/article-918376",
-"title": "How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer",
-"summary": "The agreement would make Saudi Arabia the second country in the region, after Israel, to operate stealth fighter jets.",
-"ts": 1797410333,
-"date_verified": true,
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/720980",
-"source": "Jerusalem Post",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797410754.6369107,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "احتمال سودآوری شرکت‌های دفاعی اسرائیل از قرارداد فروش اف-۳۵ به عربستان",
-"paras": [
-"قرارداد ۲۴.۳ میلیارد دلاری خرید ۴۸ فروند جنگنده پنهان‌کار اف-۳۵ توسط عربستان سعودی از آمریکا، با وجود نگرانی‌های تل‌آویو درباره تضعیف برتری نظامی منطقه‌ای اسرائیل، می‌تواند برای صنایع دفاعی اسرائیل سودآور باشد. ساختار زنجیره تامین جهانی شرکت لاکهید مارتین به‌گونه‌ای است که قطعات این جنگنده‌ها توسط شرکت‌های بین‌المللی متعددی تولید می‌شود.",
-"شرکت‌های اسرائیلی مانند البیت سیستمز و صنایع هوافضای اسرائیل (IAI) که در تولید قطعات ناوگان اف-۳۵ اسرائیل و سایر کشورها نقش دارند، احتمالاً در تامین زنجیره ساخت سفارش‌های جدید نیز سهم خواهند داشت. البیت سیستمز از طریق همکاری مشترک با شرکت‌های آمریکایی قطعات کلیدی را برای تمام مشتریان جهانی این جنگنده تامین می‌کند.",
-"با وجود اینکه میزان دقیق منافع مالی شرکت‌های اسرائیلی از سفارش عربستان هنوز مشخص نیست، این وضعیت تل‌آویو را در موقعیت استثنایی بهره‌مندی مالی از قراردادی قرار می‌دهد که هم‌زمان نگران کاهش برتری هوایی خود در برابر آن است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "3aeb4ad75208",
-"url": "https://www.newarab.com/news/israel-arrests-palestinians-returning-gaza-through-rafah",
-"title": "Israel arrests Palestinians returning to Gaza through Rafah",
-"summary": "Israeli forces recently arrested two Palestinians as they were returning to the Gaza Strip from Egypt . The arrests took place on Sunday at the Rafah land crossing, despite the two men having completed the required procedures and obtained prior approval to return. The detainees were identified as Hassan Maqat, 65, and Hammad Abu Daher, 48. According to the Al-Dameer Association for Human Rights in Gaza, the two men had been accompanying Palestinian patients receiving medical treatment in Egyptian hospitals. The organisation said they were detained after passing through the Egyptian, European and Palestinian sections of the crossing , shortly before reaching the area controlled by Israeli forces. It is working to establish their whereabouts and the reasons for their detention. The arrests have raised fresh concerns over the safety of people travelling through Rafah. They also highlight how prior coordination and official authorisations offer no guarantee of safe passage for Palestinians returning home. Families deny political or military affiliation The families of the two men have been living in anxiety since learning of their detention. They stressed that neither man had any political or military affiliation and that their trip to Egypt was solely for humanitarian reasons. Mohammed Maqat, a relative of Hassan, told The New Arab that the family was shocked by the arrest. He said that Hassan had never belonged to any Palestinian faction or organisation or participated in political, civilian or military activities. \"He is an ordinary civilian. He went to Egypt to accompany Palestinian patients who needed medical treatment. He returned through official channels after completing all the required procedures and obtaining approval,\" he said. \"We cannot understand the basis for his arrest. He should have been able to return home safely, especially after receiving the necessary authorisation. We have no information about his fate,\" he added. Meanwhile, Maram Abu Daher, a relative of Hammad, told TNA that her relative had no political or military involvement and had travelled exclusively to accompany patients seeking treatment in Egypt. She said the family was particularly concerned that the arrest could discourage other Palestinians from travelling for medical care or accompanying sick relatives. \"Israel is violating the most basic rights of Palestinians, including freedom of movement and the right to return home. People now fear that travelling could mean losing contact with their families or being detained at a crossing,\" she said. The family called for the immediate disclosure of Hammad's whereabouts and his release, rejecting the use of border crossings as detention sites for civilians. 13 Palestinians detained at border crossings Alaa al-Skafi, director of the Al-Dameer Association for Human Rights in Gaza, told TNA that the arrests brought the total number of Palestinians detained at the Rafah and Kerem Shalom crossings since 22 March 2026 to 13. He said the latest cases raised serious questions about the effectiveness of the arrangements regulating movement through the crossings. \"The danger is that people complete all coordination procedures and obtain the necessary permits, only to be arrested when they reach an area controlled by the occupation forces. This turns the process of travelling and returning home into a trap,\" al-Skafi said. He warned that withholding information about the men's whereabouts and the reasons for their detention raised concerns about arbitrary detention and enforced disappearance. He cited Article 9 of the International Covenant on Civil and Political Rights, which prohibits arbitrary arrest and detention. It also guarantees the right to be informed of the reasons for an arrest and to challenge its legality. He called on the international community, mediators and guarantors of the ceasefire agreement to intervene and press for an end to the arrests. He also urged the International Committee of the Red Cross to be granted access to the detainees to establish their whereabouts, assess their health and legal conditions, and ensure their protection against mistreatment. Rafah crossing as a tool of control Gaza -based political analyst Mustafa Ibrahim said Israel was using its control over the Rafah crossing to impose restrictions on Palestinian movement and strengthen its control over the Gaza Strip. \"Israel treats Rafah as an instrument of security and political control rather than simply a crossing for managing people's movement. When travellers are arrested despite obtaining the necessary permits, the crossing effectively becomes a trap,\" Ibrahim said. He argued that controlling the crossing allowed Israel to determine who could leave or return to Gaza , while retaining the ability to detain travellers regardless of prior arrangements. Ibrahim added that such practices sent a message of intimidation to Palestinians who needed to travel, particularly patients and their companions. T",
-"ts": 1797408558.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797409855.8041973,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "بازداشت دو غیرنظامی فلسطینی توسط نیروهای اسرائیلی در گذرگاه رفح",
-"paras": [
-"نیروهای اسرائیلی دو شهروند فلسطینی به نام‌های حسن مقاط ۶۵ ساله و حماد ابوظاهر ۴۸ ساله را هنگام بازگشت از مصر در گذرگاه مرزی رفح بازداشت کردند. این دو نفر در حال همراهی بیماران فلسطینی برای درمان در مصر بودند و علیرغم تکمیل مراحل قانونی و دریافت مجوزهای لازم دستگیر شدند.",
-"نهادهای حقوق بشری و خانواده‌های این دو غیرنظامی با ابراز نگرانی شدید از وضعیت و محل نگهداری آن‌ها، اعلام کردند این افراد هیچ‌گونه وابستگی سیاسی یا نظامی نداشته و خواستار مداخله بین‌المللی برای آزادی فوری آن‌ها شدند."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "83f3fabaefeb",
 "url": "https://warontherocks.com/how-sudans-conflict-explains-the-world/",
@@ -3341,36 +3381,9 @@
 ],
 "format_version": 3,
 "short_format": false
-},
-{
-"id": "743a0c96eadd",
-"url": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
-"title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-"summary": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-"ts": 1797407567,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-06-15T152839Z_27668890_RC2NB8AAIU8I_RTRMADP_3_ISRAEL-PALESTINIANS-IRELAND-1718501344-1797403503.jpg?resize=1200%2C630&quality=80",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797408959.4720712,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تلاش کابینه جدید اسرائیل برای بازسازی روابط دیپلماتیک با اروپا",
-"paras": [
-"کابینه جدید اسرائیل به ریاست گادی ایزنکوت از تصمیم خود برای بازگشایی سفارت در ایرلند و بازگرداندن سفیر خود به اسپانیا خبر داد؛ دو کشوری که از منتقدان سرسخت جنگ در غزه بوده‌اند. این اقدامات در راستای تغییر سیاست‌های خارجی کابینه قبلی صورت می‌گیرد.",
-"یائیر لاپید، وزیر امور خارجه جدید اسرائیل، در دیدار با مسئول سیاست خارجی اتحادیه اروپا تاکید کرد که تل‌آویو خواستار ترمیم روابط با اروپا است. همچنین رئیس کمیسیون اروپا در گفتگو با ایزنکوت برای بازنگری و «ریست» روابط با اسرائیل اعلام آمادگی کرده است.",
-"تحلیلگران این تحرکات دیپلماتیک را تلاشی برای بهبود چهره بین‌المللی اسرائیل و فاصله‌گرفتن از سیاست‌های بنیامین نتانیاهو می‌دانند، هرچند حملات نظامی در نوار غزه همچنان ادامه دارد و تلفاتی بر جای گذاشته است."
-],
-"format_version": 3,
-"short_format": false
 }
 ],
 "posted_titles": [
-"Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
-"Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
-"Seized explosives case tests Lebanese authorities; analysts say outcome will hinge on follow-through",
 "UKMTO reports illegal boarding of vessel off Gulf of Aden",
 "Army Issues Request For Proposals For Commercial Power Plants At Military Installations",
 "Who’s in control of the Strait of Hormuz?",
@@ -3427,11 +3440,14 @@
 "Public Security Minister Yair Golan's former military subordinate among candidates for prison chief",
 "“Thirty Days, Not Years”: Shortening Workforce Training Pipelines",
 "Lockheed Martin Conducts First HIMARS Flight Test of 1,000-km PrSM Increment 4",
-"North Korea fires at least one unidentified projectile into sea, Seoul's military says"
+"North Korea fires at least one unidentified projectile into sea, Seoul's military says",
+"How could Israeli companies profit from Saudi Arabia’s $24.3 billion F-35 deal? - explainer",
+"Israel arrests Palestinians returning to Gaza through Rafah",
+"How Europe’s Palestine allies have moved to normalise ties with Israel"
 ],
 "usage": {
 "day": "2026-12-16",
-"gemini-3.1-flash-lite": 6,
+"gemini-3.1-flash-lite": 7,
 "gemini-3.6-flash": 4
 },
 "exhausted": {},
@@ -3455,36 +3471,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "b22dd64b91e4",
-"source": "France 24",
-"fa_title": "حمله موشکی روسیه به کی‌یف و توصیه ترامپ به زلنسکی",
-"paras": [
-"در پی حملات موشکی سه‌شنبه شب روسیه به کی‌یف، پایتخت اوکراین، دست‌کم ۷ نفر کشته و ۱۰ تن دیگر زخمی شدند.",
-"همزمان دونالد ترامپ، رئیس‌جمهور آمریکا، در حاشیه اجلاس گروه ۲۰ در فلوریدا، به ولودیمیر زلنسکی توصیه کرد که برای پایان دادن به جنگ، از قدرت کناره‌گیری کند."
-],
-"fingerprint": "1f098f863432727131668cba556863ea91637a886cbf978e719451d3ca9177f7"
-},
-{
-"id": "be23f229908f",
-"source": "The War Zone",
-"fa_title": "طرح جایگزینی ناوشکن‌ها با شناورهای بدون سرنشین برای محاصره تنگه هرمز",
-"paras": [
-"هانگ کائو، سرپرست وزارت نیروی دریایی آمریکا، اعلام کرد که این نیرو قصد دارد برای کاهش هزینه‌های سنگین محاصره دریایی تنگه هرمز، از شناورهای سطحی بدون سرنشین (MUSV) استفاده کند. او مدعی است که با به‌کارگیری این پهپادهای دریایی، نیاز به ناوشکن‌های کلاس «آرل برک» برای حفظ محاصره به نصف کاهش می‌یابد.",
-"این مقام آمریکایی با اشاره به هزینه‌های ۶ تا ۷ میلیارد دلاری این محاصره، مدعی شد که تاکنون ۴ هزار کشتی تجاری تحت حفاظت نیروهای آمریکایی از این تنگه عبور کرده‌اند. با این حال، کارشناسان نظامی نسبت به عملیاتی شدن این شناورهای بدون سرنشین پیش از پایان سال ۲۰۲۷ و توانایی آن‌ها در جایگزینی ناوشکن‌ها در عملیات‌های پیچیده ابراز تردید کرده‌اند.",
-"ناوگان پهپادی مذکور که برای ماموریت‌های چندگانه از جمله ضدزیردریایی و اسکورت طراحی شده‌اند، هنوز در مراحل آزمایشی هستند. مقامات نظامی اذعان دارند که تداوم محاصره فعلی، فشار سنگینی بر توان عملیاتی ناوگان آمریکا وارد کرده و منابع مالی و انسانی آن را تحلیل برده است."
-],
-"fingerprint": "46d502784d06d2da7b393e9cbf533c997a3bf5a2654c7ea41d67639781ac25c2"
-},
-{
-"id": "f4cedd9c8ee9",
-"source": "Arab News",
-"fa_title": "ارجاع پرونده مواد منفجره توقیف‌شده در لبنان به شورای عالی قضایی",
-"paras": [
-"دولت لبنان پرونده مربوط به مواد منفجره توقیف‌شده مرتبط با حزب‌الله را به شورای عالی قضایی ارجاع داد. تحلیلگران خاورمیانه این اقدام را آزمونی جدی برای حاکمیت و اقتدار دولت بیروت توصیف کرده‌اند."
-],
-"fingerprint": "e13bc52c6c64c9ce28270450095273a307a5bc1530e8b4402a1561c02e38aec3"
-},
 {
 "id": "63ceb46fdd10",
 "source": "Middle East Eye",
@@ -4087,6 +4073,38 @@
 "هم‌زمان، مدیرکل آژانس بین‌المللی انرژی اتمی هشدار داده است که آرسنال هسته‌ای کره شمالی به حدود ۱۰۰ سلاح رسیده و با سرعت زیادی در حال گسترش است. رئیس‌جمهور کره جنوبی نیز بر لزوم ازسرگیری گفتگوها میان واشنگتن و پیونگ‌یانگ تاکید کرده است."
 ],
 "fingerprint": "c9cf93f4bc18425447fe323ef421da890494a62d0b24205b50ea02511396276e"
+},
+{
+"id": "f0489e0d114b",
+"source": "Jerusalem Post",
+"fa_title": "احتمال سودآوری شرکت‌های دفاعی اسرائیل از قرارداد فروش اف-۳۵ به عربستان",
+"paras": [
+"قرارداد ۲۴.۳ میلیارد دلاری خرید ۴۸ فروند جنگنده پنهان‌کار اف-۳۵ توسط عربستان سعودی از آمریکا، با وجود نگرانی‌های تل‌آویو درباره تضعیف برتری نظامی منطقه‌ای اسرائیل، می‌تواند برای صنایع دفاعی اسرائیل سودآور باشد. ساختار زنجیره تامین جهانی شرکت لاکهید مارتین به‌گونه‌ای است که قطعات این جنگنده‌ها توسط شرکت‌های بین‌المللی متعددی تولید می‌شود.",
+"شرکت‌های اسرائیلی مانند البیت سیستمز و صنایع هوافضای اسرائیل (IAI) که در تولید قطعات ناوگان اف-۳۵ اسرائیل و سایر کشورها نقش دارند، احتمالاً در تامین زنجیره ساخت سفارش‌های جدید نیز سهم خواهند داشت. البیت سیستمز از طریق همکاری مشترک با شرکت‌های آمریکایی قطعات کلیدی را برای تمام مشتریان جهانی این جنگنده تامین می‌کند.",
+"با وجود اینکه میزان دقیق منافع مالی شرکت‌های اسرائیلی از سفارش عربستان هنوز مشخص نیست، این وضعیت تل‌آویو را در موقعیت استثنایی بهره‌مندی مالی از قراردادی قرار می‌دهد که هم‌زمان نگران کاهش برتری هوایی خود در برابر آن است."
+],
+"fingerprint": "f833d6ee92b83beb423fd764d040369958469e396e4e97ab95318c623ea121c1"
+},
+{
+"id": "3aeb4ad75208",
+"source": "The New Arab",
+"fa_title": "بازداشت دو غیرنظامی فلسطینی توسط نیروهای اسرائیلی در گذرگاه رفح",
+"paras": [
+"نیروهای اسرائیلی دو شهروند فلسطینی به نام‌های حسن مقاط ۶۵ ساله و حماد ابوظاهر ۴۸ ساله را هنگام بازگشت از مصر در گذرگاه مرزی رفح بازداشت کردند. این دو نفر در حال همراهی بیماران فلسطینی برای درمان در مصر بودند و علیرغم تکمیل مراحل قانونی و دریافت مجوزهای لازم دستگیر شدند.",
+"نهادهای حقوق بشری و خانواده‌های این دو غیرنظامی با ابراز نگرانی شدید از وضعیت و محل نگهداری آن‌ها، اعلام کردند این افراد هیچ‌گونه وابستگی سیاسی یا نظامی نداشته و خواستار مداخله بین‌المللی برای آزادی فوری آن‌ها شدند."
+],
+"fingerprint": "3fdd4f80fd58c02611df149213e4f298f486fa41d215db9a90ad69e6d8a4ae3b"
+},
+{
+"id": "743a0c96eadd",
+"source": "Al Jazeera",
+"fa_title": "تلاش کابینه جدید اسرائیل برای بازسازی روابط دیپلماتیک با اروپا",
+"paras": [
+"کابینه جدید اسرائیل به ریاست گادی ایزنکوت از تصمیم خود برای بازگشایی سفارت در ایرلند و بازگرداندن سفیر خود به اسپانیا خبر داد؛ دو کشوری که از منتقدان سرسخت جنگ در غزه بوده‌اند. این اقدامات در راستای تغییر سیاست‌های خارجی کابینه قبلی صورت می‌گیرد.",
+"یائیر لاپید، وزیر امور خارجه جدید اسرائیل، در دیدار با مسئول سیاست خارجی اتحادیه اروپا تاکید کرد که تل‌آویو خواستار ترمیم روابط با اروپا است. همچنین رئیس کمیسیون اروپا در گفتگو با ایزنکوت برای بازنگری و «ریست» روابط با اسرائیل اعلام آمادگی کرده است.",
+"تحلیلگران این تحرکات دیپلماتیک را تلاشی برای بهبود چهره بین‌المللی اسرائیل و فاصله‌گرفتن از سیاست‌های بنیامین نتانیاهو می‌دانند، هرچند حملات نظامی در نوار غزه همچنان ادامه دارد و تلفاتی بر جای گذاشته است."
+],
+"fingerprint": "f10a33d2d8bc2450b24083ba1344db6e9f3a9ea833aab7daccee8f98fa5b7ce3"
 }
 ],
 "uncertain": [
@@ -4744,9 +4762,9 @@
 }
 ],
 "sent_times": [
-1797411669.917648,
-1797411672.3194554,
-1797411675.0191095
+1797413458.1992705,
+1797413460.699306,
+1797413463.252758
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
