@@ -1,7 +1,5 @@
 {
 "seen": {
-"7d76a6d22c0d": 1797148852.39332,
-"577fd5db84db": 1797148852.3933215,
 "33ce727b428c": 1797149735.360665,
 "04430fd48f11": 1797149735.3606663,
 "dc2ce45206d4": 1797149735.3606672,
@@ -3204,12 +3202,15 @@
 "b3d8281a4749": 1797407140.6491342,
 "4a9dcd487469": 1797407140.6491346,
 "b1003c409228": 1797407140.6491354,
-"bb8f8b7b1bd0": 1797407140.6491356
+"bb8f8b7b1bd0": 1797407140.6491356,
+"6f037fb6ea1f": 1797408067.2873268,
+"e9a4a3c1a2fe": 1797408067.2873282,
+"8f3e78cb5718": 1797408067.2873285,
+"9804a94db46b": 1797408067.2873297
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Ukraine: Emotional scenes as 500 soldiers return from Russian captivity",
 "Could Oct. 7 inquiry spell the end of Benjamin Netanyahu’s political career?",
 "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
 "We Get Our Best Look At Lockheed’s Ramjet-Powered PrSM Increment 4 After Its First HIMARS Launch",
@@ -3268,25 +3269,17 @@
 "Syria expects 'goodwill gestures' from Eisenkot government before initiating negotiations - report",
 "Norway Awards Contract for Two New Naval Training Vessels",
 "Ukraine: A shattered bus stop bears witness to Russia's latest attack on Kyiv",
-"German military plans satellite early-warning system to counter incoming missiles"
+"German military plans satellite early-warning system to counter incoming missiles",
+"Trump threatens to hit Iran's Pickaxe, Qatar increases diplomacy"
 ],
 "usage": {
-"day": "2026-12-15",
-"gemini-3.1-flash-lite": 111,
-"gemini-3.5-flash": 8,
-"gemini-3.6-flash": 6,
-"gemini-3.5-flash-lite": 9,
-"gemini-3.8-flash": 2,
-"gemini-3.7-flash": 3
+"day": "2026-12-16",
+"gemini-3.1-flash-lite": 1,
+"gemini-3.6-flash": 1
 },
-"exhausted": {
-"gemini-3.6-flash": true,
-"gemini-3.5-flash": true,
-"gemini-3.8-flash": true,
-"gemini-3.7-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-12-15",
+"day": "2026-12-16",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
@@ -3302,20 +3295,9 @@
 "last_alert": 1797352298.278154,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.7-flash"
+"flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "a35600bc7cff",
-"source": "Euronews",
-"fa_title": "بازگشت ۵۰۰ اسیر اوکراینی به کشور در مرحله نخست توافق بزرگ مبادله اسرا",
-"paras": [
-"تصاویر منتشرشده توسط ریاست‌جمهوری اوکراین نشان می‌دهد صدها نظامی آزادشده پس از خروج از اتوبوس‌ها با پرچم کشورشان با استقبال روبه‌رو شدند. ولودیمیر زلنسکی، رئیس‌جمهور اوکراین اعلام کرد در میان آزادشدگان، نظامیانی با جراحات و بیماری‌های شدید حضور دارند که برخی از آنان از سال ۲۰۲۲ در اسارت بودند.",
-"این توافق با میانجی‌گری آمریکا صورت گرفته و فاز نخست بزرگ‌ترین تبادل اسرا میان دو کشور به شمار می‌رود. به گفته دونالد ترامپ، رئیس‌جمهور آمریکا، انتظار می‌رود این توافق در نهایت به آزادی ۳۴۰۴ اسیر منجر شود و مراحل بعدی این مبادله در روزهای آینده ادامه یابد.",
-"این توافق در پی تعهد مسکو و کی‌یف به برقراری آتش‌بس موقت در ایام کریسمس و سال نو میلادی حاصل شده است، هرچند مذاکرات برای پایان دادن به جنگ به دلیل اختلافات ارضی همچنان در بن‌بست قرار دارد."
-],
-"fingerprint": "e82222c06e33e70eba4d2683e240d62b628e49083793b463074259e960810215"
-},
 {
 "id": "9d6e2c476531",
 "source": "Arab News",
@@ -3936,6 +3918,16 @@
 "علاوه بر این، وزارت دفاع آلمان قراردادهایی را برای ساخت ماهواره‌های بازرس و اخلالگر منعقد کرده است تا توانایی نظارت و مقابله با تهدیدات در مدار را داشته باشد. این اقدام در راستای کاهش وابستگی به داده‌های ماهواره‌ای سایر کشورها و افزایش تاب‌آوری در برابر جنگ‌های الکترونیک و اختلالات ماهواره‌ای صورت می‌گیرد."
 ],
 "fingerprint": "35c062993197735cfc6425f6d385ed375bcfb83e76790c9e61437e979c4c4382"
+},
+{
+"id": "8f3e78cb5718",
+"source": "The New Arab",
+"fa_title": "هشدار جدید ترامپ علیه ایران و رایزنی‌های دیپلماتیک قطر برای کاهش تنش",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا بار دیگر تهدید کرده است که منطقه «پیک‌اکس» (Pickaxe) در ایران را هدف حمله قرار خواهد داد. هم‌زمان با این تهدیدها، شیخ محمد بن عبدالرحمن آل ثانی، نخست‌وزیر و وزیر امور خارجه قطر، در راستای کاهش تنش‌های منطقه‌ای رایزنی‌های دیپلماتیک خود را افزایش داده است.",
+"این تحولات در حالی صورت می‌گیرد که محسن رضایی، دبیر شورای عالی هماهنگی اقتصادی، از آغاز اقداماتی برای شکست محاصره دریایی آمریکا خبر داده است."
+],
+"fingerprint": "896f8a1e1dfe864dbdd7d21ebf4a0e86ed56f1cc6e63db57f1f5131c6eb17560"
 }
 ],
 "uncertain": [
@@ -4593,8 +4585,7 @@
 }
 ],
 "sent_times": [
-1797406250.2338724,
-1797407144.1927655
+1797408158.5870051
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
