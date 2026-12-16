@@ -1,19 +1,5 @@
 {
 "seen": {
-"224a28cbb538": 1797169535.480617,
-"5eb40ff9f24f": 1797169535.4806192,
-"8635f0fc7969": 1797169535.4806206,
-"2472fa1befb8": 1797169535.4806218,
-"21be392b9782": 1797169535.480623,
-"68a13424c2aa": 1797169535.480624,
-"ec43d4d967fc": 1797169535.480625,
-"8bd2d1db706a": 1797169535.4806256,
-"4e4e5acff57f": 1797169535.4806266,
-"42f71e4612ce": 1797169537.8494275,
-"26424a4184ed": 1797169537.849429,
-"d747de1dba1c": 1797169537.8494298,
-"e47124178545": 1797169537.8494303,
-"5ff5dab52df7": 1797169537.8494306,
 "78abeab36a45": 1797170454.0624611,
 "a365735cff92": 1797170454.0635936,
 "c98e551416f0": 1797170454.0636034,
@@ -3259,7 +3245,16 @@
 "374cd96d3d83": 1797427856.2519162,
 "fcf3200b6a95": 1797427856.2519174,
 "59d89aca7cb7": 1797427856.2519178,
-"21c13ef9dfea": 1797427856.251918
+"21c13ef9dfea": 1797427856.251918,
+"4c437c103611": 1797428734.6650567,
+"e7d477c18fcf": 1797428741.2659976,
+"a59a3cffee8d": 1797428741.2659986,
+"acc3f10dd2c6": 1797428741.2659988,
+"3ab8a2ae981c": 1797428741.265999,
+"8899881f156c": 1797428741.2659998,
+"95dcf8a66530": 1797428741.2660007,
+"e85806ad7118": 1797428741.2660017,
+"e39f4e40b668": 1797428741.2660017
 },
 "pending": [
 {
@@ -3731,6 +3726,21 @@
 "added": 1797415254.451847,
 "rank": 8,
 "priority": "normal"
+},
+{
+"id": "e7d477c18fcf",
+"url": "https://www.euronews.com/2026/12/16/ukraine-carrying-out-eu-reforms-in-the-trenches-and-under-bombs-eu-ambassador-says",
+"title": "Ukraine carrying out EU reforms 'in the trenches and under bombs,' EU ambassador says",
+"summary": "EU Ambassador to Ukraine Katarína Mathernová said Kyiv was pressing ahead with reforms required for EU membership despite intensifying Russian attacks",
+"ts": 1797428261,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797428741.2659945,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3903,7 +3913,7 @@
 ],
 "usage": {
 "day": "2026-12-16",
-"gemini-3.1-flash-lite": 25,
+"gemini-3.1-flash-lite": 26,
 "gemini-3.6-flash": 7
 },
 "exhausted": {},
