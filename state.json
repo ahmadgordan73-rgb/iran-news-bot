@@ -1,10 +1,5 @@
 {
 "seen": {
-"e31ac592497f": 1797123656.581674,
-"2433cd1bcc64": 1797123657.2633183,
-"d6a4ab4e6096": 1797123657.2633197,
-"69e386706636": 1797123657.26332,
-"6ef43f4dbc97": 1797123657.2633202,
 "345820ca18f7": 1797124536.5025969,
 "32930aa81e68": 1797124536.502814,
 "227ca262f608": 1797124537.1171842,
@@ -3188,7 +3183,20 @@
 "162e690b6c4e": 1797381943.2541506,
 "d947f0118122": 1797381943.2541516,
 "1e86fa7cd634": 1797381943.2541523,
-"e2e3e873deec": 1797381943.254153
+"e2e3e873deec": 1797381943.254153,
+"3fb44c53d556": 1797382856.0391555,
+"31a7d73fffd5": 1797382856.0395076,
+"c5d89001c115": 1797382856.0404758,
+"10ceae85823f": 1797382858.73305,
+"9b9e06449362": 1797382858.7330513,
+"e44d491510cb": 1797382858.733052,
+"6f966946c5fe": 1797382858.7330523,
+"e27a1431a116": 1797382858.7330532,
+"f80ad9f97b58": 1797382858.7330534,
+"5fb91d4f1ce9": 1797382858.7330537,
+"c85e628c3585": 1797382858.7330542,
+"b9afa9cfcba1": 1797382858.7330544,
+"83eea3dbf015": 1797382858.7330546
 },
 "pending": [
 {
@@ -3300,81 +3308,9 @@
 "added": 1797380163.9761598,
 "rank": 4,
 "priority": "normal"
-},
-{
-"id": "92d787f66c78",
-"url": "https://www.aljazeera.com/news/liveblog/2026/12/16/iran-war-live-tehran-moves-to-break-the-blockade-as-orders-go-out?traffic_source=rss",
-"title": "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
-"summary": "Iran's security chief Mohsen Rezaei says steps to break the US blockade are underway alongside efforts to neutralise it.",
-"ts": 1797379200,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797381074.9210155,
-"rank": 0,
-"priority": "normal",
-"update_of": "be23f229908f",
-"previous_post": {
-"id": "be23f229908f",
-"fa_title": "طرح جایگزینی ناوشکن‌ها با شناورهای بدون سرنشین برای محاصره تنگه هرمز",
-"paras": [
-"هانگ کائو، سرپرست وزارت نیروی دریایی آمریکا، اعلام کرد که این نیرو قصد دارد برای کاهش هزینه‌های سنگین محاصره دریایی تنگه هرمز، از شناورهای سطحی بدون سرنشین (MUSV) استفاده کند. او مدعی است که با به‌کارگیری این پهپادهای دریایی، نیاز به ناوشکن‌های کلاس «آرل برک» برای حفظ محاصره به نصف کاهش می‌یابد.",
-"این مقام آمریکایی با اشاره به هزینه‌های ۶ تا ۷ میلیارد دلاری این محاصره، مدعی شد که تاکنون ۴ هزار کشتی تجاری تحت حفاظت نیروهای آمریکایی از این تنگه عبور کرده‌اند. با این حال، کارشناسان نظامی نسبت به عملیاتی شدن این شناورهای بدون سرنشین پیش از پایان سال ۲۰۲۷ و توانایی آن‌ها در جایگزینی ناوشکن‌ها در عملیات‌های پیچیده ابراز تردید کرده‌اند.",
-"ناوگان پهپادی مذکور که برای ماموریت‌های چندگانه از جمله ضدزیردریایی و اسکورت طراحی شده‌اند، هنوز در مراحل آزمایشی هستند. مقامات نظامی اذعان دارند که تداوم محاصره فعلی، فشار سنگینی بر توان عملیاتی ناوگان آمریکا وارد کرده و منابع مالی و انسانی آن را تحلیل برده است."
-]
 }
-},
-{
-"id": "41ac14bf10ee",
-"url": "https://www.aljazeera.com/news/2026/12/16/could-regional-rivalries-widen-sudans-war?traffic_source=rss",
-"title": "Could regional rivalries widen Sudan’s war?",
-"summary": "Military tensions along Sudan’s border with Ethiopia are testing Cairo’s red line.",
-"ts": 1797379862,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797381074.9210234,
-"rank": 1,
-"priority": "normal",
-"update_of": "41466da8dacc",
-"previous_post": {
-"id": "41466da8dacc",
-"fa_title": "افزایش تنش‌های مرزی میان سودان و اتیوپی و خطر گسترش درگیری‌های منطقه‌ای",
-"paras": [
-"دولت سودان رسماً اتیوپی را به پشتیبانی نظامی از نیروهای پشتیبانی سریع، تسهیل تحرکات آن‌ها و باز کردن خاک خود برای انجام عملیات و حملات پهپادی علیه مواضع سودان متهم کرد. خارطوم همچنین اعلام کرد که تجهیزات ارسالی امارات برای این شبه‌نظامیان از طریق فرودگاه‌های اتیوپی جابه‌جا می‌شود؛ اتهاماتی که از سوی آدیس‌آبابا و امارات رد شده است. هم‌زمان هشت کشور از جمله مصر، عربستان سعودی و ترکیه نسبت به پیامدهای وخیم این تشدید تنش هشدار دادند.",
-"ارتش سودان از شناسایی تجمع حدود ۱۰ هزار نیروی شبه‌نظامی در مرز اتیوپی برای حمله به ایالت القضارف خبر داده و ۶ هزار نیرو را به منطقه الفشقه اعزام کرده است. منابع امنیتی همچنین از استقرار نیروهای اتیوپیایی در مرز گزارش داده‌اند که نگرانی قاهره از احتمال ورود ارتش اتیوپی به خاک سودان را به دنبال داشته است. گسترش نبردها به القضارف می‌تواند امنیت غذایی سودان و اسکان بیش از ۱۶۷ هزار آواره را با بحران مواجه کند.",
-"در ایالت نیل آبی نیز درگیری‌ها شدت یافته و شهر مرزی و راهبردی الکرمک بارها میان طرفین دست‌به‌دست شده است؛ جایی که نیروهای پشتیبانی سریع در کنار جنبش آزادی‌بخش خلق سودان-شمال به نبرد ادامه می‌دهند. پیش از این نیز اسناد و گزارش‌ها به آموزش هزاران نیروی پشتیبانی سریع در پایگاهی مخفی در خاک اتیوپی با پشتیبانی امارات اشاره داشتند؛ اقداماتی که خطر سرایت جنگ داخلی سودان به کل شاخ آفریقا را افزایش داده است."
-]
-}
-},
-{
-"id": "e2e3e873deec",
-"url": "https://www.newarab.com/news/us-government-presses-forward-deportations-iran",
-"title": "US government presses forward with deportations to Iran",
-"summary": "A US deportation flight bound for Iran carrying numerous Iranian immigrants took off in the pre-dawn hours Tuesday, according to flight monitors and attorneys for the detainees, days before some of the men were slated to be released and just weeks after another effort to deport them was scuttled at the last minute. US immigration authorities declined to specify how many Iranian nationals boarded the small jet that flight watchers say has a 14-person capacity. Some of them were asylum seekers, according to court filings and the Iranian American Legal Defence Fund, an advocacy group that was in direct contact with some of the deportees shortly before the flight took off. The plane departed Alexandria, Louisiana, just before 4 AM and was scheduled to stop in Oman before proceeding to Iran, according to Yasmine Chubin, the executive director of the legal defence fund. She said detainees weren't told how they would be transported between the two countries, which are separated by the Arabian Gulf and the Gulf of Oman. The flight carried the first known group of Iranians to be deported since the US and Israel began the war on Iran in February. It underscores the unwavering commitment of President Donald Trump's administration to his hard-line immigration agenda, despite ongoing hostilities that have historically prevented the US from carrying out mass deportations of Iranian nationals. The Department of Homeland Security first tried to deport some of the same detainees in November, when US authorities boarded at least eight Iranian nationals onto a small plane in Arizona that was scheduled to go to Pakistan, where the detainees would then be shuttled to Iran. The flight took off and flew for 45 minutes before it returned to Arizona without explanation from officials. A spokesperson with Immigration and Customs Enforcement said the department wouldn't discuss details of deportation flights, citing unspecified safety concerns. The unnamed spokesperson also encouraged immigrants without documentation to self-deport in an email. Chubin said that some of these men had been shackled and prepared for deportation on numerous occasions in the two years or more that they were detained before Tuesday's flight. Two men were scheduled to be freed this week after a judge ruled on their habeas petitions, according to Chubin and court filings reviewed by The Associated Press . But they were deported before the court-ordered deadline for release. Chubin slammed DHS's decision to go forward with the deportation flight. “Subjecting these men to repeated removal attempts, prolonged uncertainty and the constant fear of being returned to a country where they fear persecution amounts, in our view, to psychological torture,\" Chubin said. Chubin said some of the detainees had elected to go back to Iran in November rather than continuing to endure detention conditions and indefinite uncertainty. Chubin's legal advocacy group filed a lawsuit in July against the federal government, alleging that US immigration authorities have systematically shared confidential asylum application information with Iranian officials. The lawsuit includes written, anonymous testimony from a dozen Iranian detainees. The federal government has denied in sworn testimony that there is a policy of illegal information sharing with the Iranian government but conceded that some confidential information wasn't properly redacted before it was shared with the Iranian government.",
-"ts": 1797380320.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797381943.254138,
-"rank": 0,
-"priority": "normal",
-"update_of": "1278b58704f6",
-"previous_post": {
-"id": "1278b58704f6",
-"fa_title": "پرواز اخراج مهاجران ایرانی از آمریکا به مقصد عمان",
-"paras": [
-"یک پرواز اداره مهاجرت و گمرک ایالات متحده حامل پناهجویان اخراجی ایرانی عازم عمان شده است.",
-"به گفته نهادهای حقوق بشری، پس از شکست طرح اخراج ماه گذشته این افراد از طریق پاکستان، این نخستین تلاش برای استفاده از عمان به عنوان نقطه ترانزیت جهت بازگرداندن آنها به ایران است."
-]
-}
-},
+],
+"ready": [
 {
 "id": "dd871a7bf0cc",
 "url": "https://www.politico.eu/article/g20-declaration-fails-mention-ukraine/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
@@ -3382,13 +3318,22 @@
 "summary": "Sometimes it’s the things politicians don’t say that matter the most. For the first time since Russia’s full-scale invasion of Ukraine began in February 2022, G20 leaders released an end-of-summit declaration that made no mention of Ukraine by name. This year’s summit in Florida — hosted by Donald Trump — was the first such event at which Russia’s Vladimir Putin has spoken (albeit via video call) since he ordered his armed forces to begin their “special military operation” against Ukraine. As a newly rehabilitated G20 member, Putin had to agree to put his name to the final statement — so it could not contain remarks he would find intolerable. And the leaders of Germany, France, the U.K., Italy and the European Union, who are among Ukraine’s biggest backers, signed up to the same language. The closest the 3,200-word “Leaders’ Declaration” came to talking about Russia’s illegal invasion of Ukraine was a short passage dealing with economic shocks, “including ongoing wars and conflicts.” “We are concerned about continued disruptions to energy and agriculture trade,” the leaders said. “We stress that free, safe, and predictable navigation, including through the Strait of Hormuz, the Bab al-Mandab Strait, and in the Black Sea, and the resolution of ongoing wars and conflicts are essential to sustaining durable growth.” And that was it. The only reference to a war soon to enter its sixth year — which has killed hundreds of thousands of soldiers and many civilians and disrupted politics and economics around the world — was about the impact on shipping trade in the Black Sea. In 2022, after the Bali G20 summit, leaders acknowledged different views among the group but said: “Most members strongly condemned the war in Ukraine and stressed it is causing immense human suffering and exacerbating existing fragilities in the global economy.” A year later, leaders devoted several paragraphs to the Ukraine war in their G20 declaration after the summit in India. “Ukraine” was mentioned again in the communiqués from Brazil in 2024 and South Africa last year. A desire to support Ukraine with cash and weapons, and to devote efforts to delivering a fair peace deal, is a permanent feature of every foreign policy speech from leaders such as the EU’s Ursula von der Leyen, who traveled to Florida. French President Emmanuel Macron, German Chancellor Friedrich Merz and British Prime Minister Andy Burnham are driving efforts to assemble a multinational peacekeeping force capable of guaranteeing there is no return to fighting once the war finally ends. U.S. President Donald Trump arrives to hold a press conference following the G20 Leaders’ Summit at Trump National Doral resort in Doral, Florida, on Dec. 15, 2026. | D.A. Varela/AFP via Getty Images All these European leaders made the point in Florida, when they could, that the Ukraine war must end and sought to put pressure on Putin. But assuming they wanted to, Europe’s biggest powers were clearly unable to persuade their counterparts to adopt a more meaningful statement on the need to end the war — even though this is a foreign policy objective the U.S. president himself has said he supports. At his closing press conference, Trump was asked about his friendship with Putin. He said the relationship was “a positive” that was helping to prevent World War III, adding that he had been “tough” on Putin in the past. In a typically freewheeling commentary on the peace talks, Trump described Crimea — the peninsula Russia illegally annexed in 2014 — as being “the heart of Ukraine” and the country’s equivalent of Florida. That is clearly not Putin’s position. “I get along with Zelenskyy and I get along with Putin,” Trump said, adding that all he could do was try to “influence” them. “I’m a deal person. I’d like to make a deal,” he said. “It takes two to tango.”",
 "ts": 1797381475,
 "date_verified": true,
-"img": "",
+"img": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/16/GettyImages-2310076466-scaled.jpg",
 "source": "Politico Europe",
 "country": "بلژیک",
 "lang": "انگلیسی",
 "added": 1797381943.2541454,
 "rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "حذف نام اوکراین از بیانیه پایانی نشست گروه ۲۰",
+"paras": [
+"برای نخستین بار از زمان آغاز تهاجم روسیه به اوکراین در فوریه ۲۰۲۲، بیانیه پایانی نشست گروه ۲۰ هیچ اشاره‌ای به نام «اوکراین» نداشته است.",
+"این نشست که به میزبانی دونالد ترامپ در فلوریدا برگزار شد، شاهد سخنرانی ولادیمیر پوتین از طریق تماس تصویری بود؛ این نخستین بار است که پوتین در چنین رویدادی از زمان آغاز عملیات نظامی ویژه روسیه علیه اوکراین سخنرانی می‌کند.",
+"حذف نام اوکراین از بیانیه نهایی، نشان‌دهنده تغییر در اولویت‌های دیپلماتیک و مواضع رهبران حاضر در این اجلاس نسبت به مناقشات جاری است."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "821496671c12",
@@ -3403,14 +3348,18 @@
 "lang": "انگلیسی",
 "added": 1797381943.2541475,
 "rank": 2,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "رد صدور کیفرخواست علیه جیمز کومی",
+"paras": [
+"دادستان پرونده نشت اطلاعات طبقه‌بندی‌شده اعلام کرد که هیئت منصفه فدرال هفته گذشته از صدور کیفرخواست علیه جیمز کومی، رئیس پیشین اف‌بی‌آی، خودداری کرده است.",
+"این تحول، شکستی دیگر در پیگیری‌های حقوقی دونالد ترامپ علیه رقیب دیرینه‌اش محسوب می‌شود."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"ready": [],
 "posted_titles": [
-"Israeli soldiers beat 41-year-old man to death in occupied West Bank",
-"Russia, Ukraine swap 500 POWs in first part of ‘largest’ exchange",
-"Trump says Eisenkot ‘equal with Netanyahu’ on Iran’s nuclear threat",
 "Trump says Turkey qualifies for F-35 jets after S-400 pledge",
 "Navy carrier groups are in crisis. We want to hear from you about what you’re facing",
 "UK military chief to TNA: Iran war should end in negotiated deal",
@@ -3467,11 +3416,14 @@
 "ICE Deportation Flight Carrying Iranians Heads to Oman",
 "Trump deepens Zelensky rift as Ukraine war hijacks G20 summit",
 "Trump says had to back Nvidia CEO to avoid financial crisis",
-"US government presses forward with deportations to Iran amid ongoing war"
+"US government presses forward with deportations to Iran amid ongoing war",
+"Trump ‘totally rejects’ global AI rules, favours US-China approach",
+"US government presses forward with deportations to Iran",
+"Iran war live: Tehran moves to ‘break’ US blockade as orders go out"
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 64,
+"gemini-3.1-flash-lite": 66,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
@@ -3502,38 +3454,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "16407276c89c",
-"source": "Middle East Eye",
-"fa_title": "جان باختن یک فلسطینی بر اثر ضرب‌وشتم نظامیان اسرائیلی در کرانه باختری",
-"paras": [
-"منابع خبری گزارش دادند که یک مرد ۴۱ ساله فلسطینی به نام «عبدالکریم ابراهیم خلیل سقا» پس از بازداشت توسط نظامیان اسرائیلی در اردوگاه بلاطه در نزدیکی نابلس، جان خود را از دست داده است.",
-"وزارت بهداشت فلسطین اعلام کرد که پیکر این فرد در شرایط وخیم به بیمارستان منتقل شده و آثار کبودی ناشی از ضرب‌وشتم بر روی بدن او مشهود بوده است.",
-"ارتش اسرائیل در واکنش به این حادثه مدعی شده است که این فرد پس از بازداشت ناگهان بیهوش شده و اعلام کرده که تحقیقاتی را در این زمینه آغاز خواهد کرد."
-],
-"fingerprint": "23648c6d744bcbe65ecd03a95a601da71687c027fc6e6112f03a6420af9692d1"
-},
-{
-"id": "f1d103145d9b",
-"source": "Arab News",
-"fa_title": "توافق روسیه و اوکراین بر سر بازه‌های زمانی آتش‌بس",
-"paras": [
-"روسیه و اوکراین بر سر برقراری آتش‌بس در سه بازه زمانی شامل ۲۴ تا ۲۶ دسامبر، ۳۱ دسامبر تا ۲ ژانویه و ۶ تا ۸ ژانویه همزمان با تعطیلات کریسمس و سال نو توافق کردند.",
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، بر اهمیت این آتش‌بس‌ها برای تسهیل مذاکرات صلح گسترده‌تر تاکید کرد و هر دو کشور متعهد به توقف اقدامات نظامی در این دوره‌ها شدند."
-],
-"fingerprint": "815cdce5944edfd45f34e22067e047ad52031944335078d4bce10779a2055fd0"
-},
-{
-"id": "c36bd822f8f5",
-"source": "Al-Monitor",
-"fa_title": "تاکید ترامپ بر هم‌راستایی با آیزنکوت در مواجهه با برنامه هسته‌ای ایران",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، اعلام کرد که گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، مواضعی کاملاً مشابه با بنیامین نتانیاهو در خصوص پیشگیری از دستیابی ایران به سلاح هسته‌ای دارد. ترامپ تأکید کرد موضوع ایران در صدر دستور کار اولین دیدار رسمی او با آیزنکوت در اقامتگاه مار-آ-لاگو فلوریدا خواهد بود.",
-"دولت ترامپ بر ادامه کمپین فشار اقتصادی، تشدید تحریم‌ها و محاصره دریایی علیه ایران تأکید دارد، با این هدف که تهران را مجبور به بازگشایی تنگه هرمز و محدودسازی برنامه هسته‌ای خود کند. در مقابل، تلاش‌های دیپلماتیک قطر متوقف شده زیرا مقامات ایرانی لغو محاصره، آزادکنندگی دارایی‌های بلوکه‌شده و پرداخت غرامت را شرط بازگشایی تنگه اعلام کرده‌اند.",
-"گادی آیزنکوت، رئیس سابق ستاد کل ارتش اسرائیل، ذخایر اورانیوم غنی‌شده ایران را بزرگ‌ترین تهدید دانسته است. با این حال، گزارش‌ها نشان می‌دهد ترامپ و آیزنکوت در اولین گفتگوهای تلفنی خود توافق کرده‌اند که در حال حاضر نیازی به حمله نظامی فوری علیه ایران وجود ندارد."
-],
-"fingerprint": "214bcd9ee15f5bad78f1c3208e94e2b237fb6f8ed74929e15580753c6533711a"
-},
 {
 "id": "e269783c746d",
 "source": "Al-Monitor",
@@ -4127,6 +4047,37 @@
 "مقامات اداره مهاجرت ایالات متحده از ارائه جزئیات درباره شمار دقیق پناهجویان حاضر در این جت کوچک با ظرفیت ۱۴ نفر خودداری کرده‌اند."
 ],
 "fingerprint": "50baa0d4e864e038cda30296edd66118aeeb5d18567e892fd7b866442b107f8b"
+},
+{
+"id": "10ceae85823f",
+"source": "France 24",
+"fa_title": "مخالفت دونالد ترامپ با مقررات جهانی هوش مصنوعی",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، درخواست‌ها برای وضع مقررات بین‌المللی در حوزه هوش مصنوعی را رد کرد. او تأکید کرد که واشنگتن و پکن باید در تعیین چارچوب‌های حفاظتی این فناوری پیشگام باشند.",
+"این موضع‌گیری ترامپ، او را در برابر سایر رهبران گروه ۲۰ قرار داده است که نسبت به سرعت رشد هوش مصنوعی و خطرات ناشی از آن هشدار می‌دهند."
+],
+"fingerprint": "8fdf89e67799ae1b7294fc29155ded28d6e9d8f334e06642018e9202feeb1dec"
+},
+{
+"id": "e2e3e873deec",
+"source": "The New Arab",
+"fa_title": "ادامه پروازهای اخراج پناهجویان ایرانی از آمریکا",
+"paras": [
+"یک پرواز حامل پناهجویان ایرانی، بامداد سه‌شنبه از لوئیزیانا به مقصد عمان برخاست. این هواپیما که ظرفیت ۱۴ نفر را دارد، نخستین گروه اخراجی‌ها پس از آغاز جنگ ایران و اسرائیل در فوریه را حمل می‌کند.",
+"وکلای مدافع این افراد، این اقدام دولت ترامپ را با وجود هشدارهای حقوقی و شرایط امنیتی، شکنجه روانی خوانده‌اند. این در حالی است که تلاش‌های قبلی برای اخراج این افراد از طریق پاکستان با شکست مواجه شده بود."
+],
+"fingerprint": "3b3450f34c58f63c5acdec4f843cfddc7e4c0577d6db83847d88465a0f3a94fa"
+},
+{
+"id": "92d787f66c78",
+"source": "Al Jazeera",
+"fa_title": "آغاز اقدامات برای شکستن محاصره دریایی آمریکا",
+"paras": [
+"محسن رضایی، رئیس دبیرخانه شورای عالی هماهنگی اقتصادی سران قوا، اعلام کرد که اقدامات برای شکستن محاصره دریایی آمریکا آغاز شده است. وی تأکید کرد که نیروهای مسلح دستورات لازم را دریافت کرده و این مراحل را طبق زمان‌بندی مشخص اجرا خواهند کرد.",
+"در همین حال، سپاه پاسداران انقلاب اسلامی با انتقاد از عملکرد واشنگتن، اعلام کرد که ایالات متحده به تعهدات خود برای تضمین امنیت کشتیرانی پایبند نیست.",
+"سپاه پاسداران همچنین واشنگتن را متهم کرد که با اعمال فشار بر مالکان نفت‌کش‌ها، آن‌ها را وادار به پذیرش ریسک‌های امنیتی کرده که خودِ آمریکا عامل ایجاد آن بوده است."
+],
+"fingerprint": "a1e77e97e673df83c82e7ab5577a526313b1c893ea652c9f3bd73f11343ff4d2"
 }
 ],
 "uncertain": [
@@ -4784,9 +4735,9 @@
 }
 ],
 "sent_times": [
-1797381943.7728593,
-1797381946.3399668,
-1797381948.8641462
+1797382893.4992335,
+1797382896.0388515,
+1797382898.554167
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
