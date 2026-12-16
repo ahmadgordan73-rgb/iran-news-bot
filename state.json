@@ -3415,7 +3415,24 @@
 "83988a85bde5": 1797455740.7269967,
 "f91ad4146ae3": 1797455740.7269971,
 "83bb2e566f1f": 1797455740.7269979,
-"1b5d4f9f8757": 1797455740.7269983
+"1b5d4f9f8757": 1797455740.7269983,
+"15564a8f2f80": 1797456652.1308784,
+"9746f2619157": 1797456652.130945,
+"05d664bf1edf": 1797456652.1309624,
+"6efbd9b9a3ad": 1797456652.1310751,
+"c08e359ffb97": 1797456652.1313953,
+"31160f977a1c": 1797456655.518314,
+"4cc61871a71e": 1797456655.518315,
+"73f076506bbd": 1797456655.5183158,
+"976f910c3d75": 1797456655.5183165,
+"ba4cff18bd90": 1797456655.518317,
+"108f1a5ccc8a": 1797456655.518317,
+"6c95a94c6f07": 1797456655.5183175,
+"38a9cf6f7778": 1797456655.5183182,
+"6e18e3d17fa1": 1797456655.5183184,
+"1b7021b4c922": 1797456655.5183187,
+"0424355573b9": 1797456655.5183194,
+"477bd7c8778f": 1797456655.5183198
 },
 "pending": [
 {
@@ -3515,55 +3532,63 @@
 "added": 1797455740.7269921,
 "rank": 3,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "a56d8617c9bb",
-"url": "https://www.arabnews.com/saudi-arabia/houthis-fired-projectile-at-jazan-power-plant-coalition-3016765",
-"title": "Houthis fired projectile at Jazan power plant: Coalition",
-"summary": "RIYADH: A projectile fired by Yemen’s Houthis targeted a power plant in Saudi Arabia’s Jazan region, the Coalition to Restore Legitimacy in Yemen said on Wednesday. Spokesperson Turki Al-Maliki said in a post on X that the Iran-backed Houthi militia’s “systematic attacks on civilians and civilian objects will be met with a response.”",
-"ts": 1797453833.0,
+"id": "976f910c3d75",
+"url": "https://www.arabnews.com/middle-east/hezbollah-rejects-us-led-lebanon-initiative-warns-it-would-be-considered-an-occupation-3016757",
+"title": "Hezbollah rejects US-led Lebanon initiative, warns it would be considered an ‘occupation’",
+"summary": "LONDON: Hezbollah said on Wednesday that any military force deployed to Lebanon outside of the provisions of UN Security Council Resolution 1701 would be “an occupation force rejected by our people.” The warning came as the Iran-backed group denounced a “Lebanon Sovereignty Initiative” proposed by Washington, describing it as a “new, US-backed push for an international mandate in Lebanon.” Hezbollah said the proposed initiative would “entrench American guardianship” over the war-weary country, a",
+"ts": 1797456109.0,
 "date_verified": true,
 "img": "",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1797454854.9928963,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "حمله پرتابه‌ای انصارالله یمن به نیروگاه برق جیزان عربستان",
-"paras": [
-"ائتلاف عربی اعلام کرد یک پرتابه شلیک‌شده از سوی انصارالله یمن، یک نیروگاه برق را در منطقه جیزان عربستان سعودی هدف قرار داده است. ترکی المالکی، سخنگوی ائتلاف، تأکید کرد که این حملات هدفمند به غیرنظامیان و تأسیسات غیرنظامی با پاسخ مواجه خواهد شد."
-],
-"format_version": 3,
-"short_format": true
+"added": 1797456655.5183032,
+"rank": 0,
+"priority": "normal"
 },
 {
-"id": "2c6b93fc48f5",
-"url": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
-"title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
-"summary": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
-"ts": 1797454226,
+"id": "4cc61871a71e",
+"url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-16/ty-article/.premium/u-s-leaves-door-open-to-french-plan-to-keep-un-force-active-in-lebanon/000001a2-8037-dfbc-abab-d8bf178f0000",
+"title": "U.S. open to French plan to keep UN peacekeepers in Lebanon, sources say",
+"summary": "The UN Security Council is set to vote Thursday on a proposal that would let peacekeepers keep clearing mines and assisting aid convoys. France hopes the new Israeli government will cooperate with it, unlike its predecessor",
+"ts": 1797456373,
 "date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2299460726-1-1797453916.jpg?resize=1200%2C630",
-"source": "Al Jazeera",
-"country": "قطر",
+"img": "https://img.haarets.co.il/bs/000001a2-8037-dfbc-abab-d8bf19330000/08/60/1eb1cf794bf187d7a0631e5c36c4/494482.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797454854.9928994,
-"rank": 5,
+"added": 1797456655.5183082,
+"rank": 1,
 "priority": "normal",
-"limited_access": false,
-"fa_title": "کمیته حفاظت از روزنامه‌نگاران: اسرائیل دومین زندان بزرگ خبرنگاران در جهان است",
+"update_of": "20ae62b86946",
+"previous_post": {
+"id": "20ae62b86946",
+"fa_title": "پیش‌نویس قطعنامه فرانسه برای عقب‌نشینی نیروهای سازمان ملل از لبنان",
 "paras": [
-"کمیته حفاظت از روزنامه‌نگاران (CPJ) در گزارش سالانه خود اعلام کرد که اسرائیل پس از آغاز جنگ در غزه در اکتبر ۲۰۲۳، به دومین زندان بزرگ روزنامه‌نگاران در سطح جهان تبدیل شده است. طبق این گزارش، دست‌کم ۳۷ روزنامه‌نگار فلسطینی در بازداشت به سر می‌برند که ۲۴ نفر از آنان تحت بازداشت اداری و بدون تفهیم اتهام نگهداری می‌شوند.",
-"این گزارش می‌افزاید که اسرائیل در سال جاری میلادی همچنین دست‌کم ۲۱ خبرنگار خارجی را هنگام پوشش کاروان‌های امدادی عازم غزه، حملات شهرک‌نشینان و جنگ بازداشت و سپس اخراج یا آزاد کرده است. منطقه خاورمیانه و شمال آفریقا با ۱۰۳ خبرنگار زندانی، بدترین عملکرد را در جهان داشته که اسرائیل بیشترین تعداد بازداشتی را در این منطقه به خود اختصاص داده است.",
-"در سطح بین‌المللی نیز چین با بازداشت ۴۵ روزنامه‌نگار در رتبه اول جهان قرار دارد و در مصر نیز ۲۵ خبرنگار زندانی هستند. این نهاد اعلام کرد بیش از نیمی از ۳۴۱ روزنامه‌نگار زندانی در جهان با اتهامات ضدحکومتی از جمله تروریسم، فتنه و جاسوسی مواجه‌اند و خواستار آزادی فوری تمامی آنها شد."
-],
-"format_version": 3,
-"short_format": false
+"فرانسه نسخه نهایی پیش‌نویس قطعنامه سازمان ملل درباره عقب‌نشینی نیروهای حافظ صلح از لبنان را به رأی‌گیری گذاشت. انتظار می‌رود شورای امنیت روز پنجشنبه درباره این قطعنامه اصلاح‌شده رأی‌گیری کند.",
+"این پیش‌نویس حاوی به‌روزرسانی‌هایی جهت حفاظت از پرسنل سازمان ملل است و با توجه به عدم وصول اعتراض رسمی، روند رأی‌گیری آن آغاز شده است."
+]
+}
 },
+{
+"id": "73f076506bbd",
+"url": "https://www.euronews.com/2026/12/16/fifa-to-revamp-its-peace-prize-after-backlash-over-award-given-to-donald-trump",
+"title": "FIFA to revamp its Peace Prize after backlash over award given to Donald Trump",
+"summary": "FIFA's decision to honour the US president drew widespread criticism, with questions raised over how the winner was selected and the role of its president, Gianni Infantino.",
+"ts": 1797456270,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797456655.5183125,
+"rank": 2,
+"priority": "normal"
+}
+],
+"ready": [
 {
 "id": "a5fbbee2647c",
 "url": "https://www.arabnews.com/middle-east/taiz-runs-out-of-anesthetic-operating-theaters-close-and-maternal-deaths-rise-fivefold-governor-says-3016766",
@@ -3585,34 +3610,9 @@
 ],
 "format_version": 3,
 "short_format": true
-},
-{
-"id": "80a2f7a53db5",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-saudi-backed-government-forces-strike-taiz",
-"title": "Yemen's Saudi-backed government forces strike Taiz",
-"summary": "Yemen's Saudi-backed government forces strike Taiz Yemeni military warplanes have targeted Houthi positions with two air strikes in Sabr and two in al-Arish, east of Taiz city, according to reports from local media. Fighting between Yemen's Saudi-backed government and the Houthis has intensified lately amid an ongoing Houthi siege of Taiz city.",
-"ts": 1797454599,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza%20strikes%20reuters.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797454854.9929006,
-"rank": 7,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "حملات هوایی ارتش وابسته به ائتلاف به مواضع انصارالله در تعز",
-"paras": [
-"جنگنده‌های ارتش وابسته به دولت مورد حمایت عربستان در یمن، مواضع انصارالله را در شرق شهر تعز هدف قرار دادند. به گزارش رسانه‌های محلی، این عملیات شامل دو حمله هوایی در منطقه صبر و دو حمله در منطقه العریش بوده است. این درگیری‌ها هم‌زمان با تشدید تنش‌ها پیرامون محاصره شهر تعز شدت یافته است."
-],
-"format_version": 3,
-"short_format": true
 }
 ],
 "posted_titles": [
-"Protests spread across Iranian universities over dormitory eviction orders",
-"Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
-"Lockheed and three rivals win contracts after drone laser tests",
 "Keeping Nvidia’s chips out of China is only half the battle",
 "IDF expands eligibility for combat service amid manpower shortage",
 "Israel named Middle East's worst jailer of journalists in 2026",
@@ -3669,11 +3669,14 @@
 "Cuba pardons 709 prisoners before Christmas as US pressure rises",
 "Canada’s spy agency says US consulate shooting bears ‘hallmarks’ of Iran",
 "Israel approves the advancement of new settlement plans in occupied West Bank",
-"Far-right mob attacks drivers in northern Israel, targeting at least one they believed was Arab"
+"Far-right mob attacks drivers in northern Israel, targeting at least one they believed was Arab",
+"Houthis fired projectile at Jazan power plant: Coalition",
+"Israel world’s second-worst jailer of journalists in 2026, CPJ says",
+"Yemen's Saudi-backed government forces strike Taiz"
 ],
 "usage": {
 "day": "2026-12-16",
-"gemini-3.1-flash-lite": 54,
+"gemini-3.1-flash-lite": 55,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 2,
 "gemini-3.8-flash": 5
@@ -3701,39 +3704,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "149d9c56fd25",
-"source": "Euronews",
-"fa_title": "گسترش اعتراضات دانشجویی در ایران به دلیل تخلیه خوابگاه‌ها",
-"paras": [
-"دانشجویان دانشگاه الزهرا در تهران در اعتراض به دستور تخلیه خوابگاه‌ها و غیرحضوری شدن کلاس‌ها تجمع کردند. این اقدام بخشی از موج جدید اعتراضات در دانشگاه‌های مختلف کشور است؛ مسوولان علت این تصمیم را بحران انرژی و شیوع آنفولانزا عنوان کرده‌اند، اما دانشجویان نسبت به این دلایل ابراز تردید می‌کنند.",
-"با وجود وعده وزیر علوم برای پیگیری ماندن دانشجویان کارشناسی در خوابگاه‌ها، روند غیرحضوری شدن کلاس‌ها و قطع وسایل گرمایشی در دانشگاه‌های تهران، بوشهر، قم، شیراز و تبریز ادامه یافته است. شوراهای صنفی ۹ دانشگاه تهران در نامه‌ای مشترک اعلام کردند سهم خوابگاه‌ها از مصرف کل انرژی بسیار ناچیز است.",
-"گزارش‌ها از تشدید تدابیر امنیتی، احضار تلفنی برخی دانشجویان و تهدید به اخراج در دانشگاه‌هایی مانند شهید بهشتی و خاجه نصیر حکایت دارد. برخی فعالان دانشجویی بر این باورند که نگرانی مسوولان از تبدیل مجدد دانشگاه‌ها به کانون اعتراضات در تصمیم برای تعطیلی خوابگاه‌ها موثر بوده است."
-],
-"fingerprint": "bd565bb20d7147f81125ac2bba34a63dd20790c9a59162b01e9d60ebb7751a6f"
-},
-{
-"id": "d79c3e783a64",
-"source": "Al-Monitor",
-"fa_title": "هشدار نخست‌وزیر جدید اسرائیل در پی خشونت در تظاهرات راست‌گرایان",
-"paras": [
-"گادی ایزنکوت، نخست‌وزیر جدید اسرائیل، خشونت‌های دیشب معترضان راست‌گرا در اورشلیم و حمله به رانندگان عرب را عبور از خط قرمز خواند و متعهد شد با این اقدامات نژادپرستانه به شدت برخورد کند. پلیس تا کنون چهار نفر را در جریان این اغتشاشات بازداشت کرده است.",
-"ایزنکوت و یارک گولان، وزیر امنیت عمومی جدید، این خشونت‌ها را نتیجه مستقیم تحریکات بنیامین نتانیاهو و عدم پذیرش نتایج انتخابات دانستند. با این حال، حزب لیکود با رد این اتهامات، خواهان برگزاری تظاهرات جدیدی در تل‌آویو علیه دولت ایزنکوت شده است.",
-"این درگیری‌ها پس از فراخوان نتانیاهو علیه دولت جدید به دلیل اتکا به احزاب عربی صورت گرفت. فرمانداری پلیس اعلام کرده است که از تمام ابزارها برای شناسایی و بازداشت سایر عاملان حمله به خودروها استفاده خواهد کرد."
-],
-"fingerprint": "31b1b4de2eabd42a6de6c8ce483b94118014398a1917af8c28fe479dd88afcc9"
-},
-{
-"id": "61edff8276e9",
-"source": "Defence Blog",
-"fa_title": "اعطای قراردادهای جدید وزارت جنگ آمریکا برای توسعه سلاح‌های لیزری ضدپهپاد",
-"paras": [
-"وزارت جنگ آمریکا پس از برگزاری یک رقابت زنده انهدام پهپاد با لیزر پرانرژی در میدان آزمایش داگوی در ایالت یوتا، به چهار شرکت لاکهید مارتین، آلن کنترل سیستمز، اورلیوس سیستمز و کورد تکنالوجیز قراردادهای یک میلیون دلاری اعطا کرد. این شرکت‌ها موظفند بر اساس نتایج آزمایش‌ها، نقشه راه و طرح‌های مهندسی خود را برای خریدهای بعدی نمونه‌های اولیه ارائه دهند.",
-"در این ارزیابی میدانی، سامانه‌های لیزری با توان‌های مختلف از ۳ تا ۲۰ کیلووات علیه پهپادهای کوچک کوادکوپتر و بال‌ثابت در شرایط آب‌وهوای سرد و ارتفاع بالا آزمایش شدند. یکی از سامانه‌های ۲۰ کیلوواتی توانست بدون ایجاد انفجار و با تابش مداوم بر روی بدنه پهپاد، موثر بودن خود را در از کار انداختن پرتابه دشمن اثبات کند.",
-"مقامات نظامی آمریکا اعلام کرده‌اند سلاح‌های لیزری به دلیل هزینه پایین هر شلیک و داشتن خشاب بی‌نهایت، مکمل سامانه‌های موشکی، میکروموجی و جنگ الکترونیک در پدافند هوایی خواهند بود. پنتاگون در حال آماده‌سازی یک برنامه پایلوت یک‌ساله برای استقرار این سامانه‌های لیزری ضدپهپاد در پایگاه‌های نظامی مختلف است."
-],
-"fingerprint": "9c685696da93d0b9e6990088cdcc145d45ed95578fe32f2104583609acc6dc17"
-},
 {
 "id": "583091c8dd2f",
 "source": "Arab News",
@@ -4324,6 +4294,35 @@
 "معترضان راست‌گرای افراطی در شهر کریات آتا واقع در شمال اسرائیل، شامگاه چهارشنبه به رانندگان حمله کردند. یک راننده اتوبوس اعلام کرد معترضان پس از آنکه متوجه شدند او عرب است، وی را هدف حمله قرار دادند و افزود اگر چند دقیقه بیشتر می‌ماند کشته می‌شد. تصاویر نیز محاصره و تخریب خودروی دیگری توسط حدود ۲۰ معترض را نشان می‌دهد."
 ],
 "fingerprint": "8376273e0522814913febe997b47486d226c3686aac646777a03891ea4db4015"
+},
+{
+"id": "a56d8617c9bb",
+"source": "Arab News",
+"fa_title": "حمله پرتابه‌ای انصارالله یمن به نیروگاه برق جیزان عربستان",
+"paras": [
+"ائتلاف عربی اعلام کرد یک پرتابه شلیک‌شده از سوی انصارالله یمن، یک نیروگاه برق را در منطقه جیزان عربستان سعودی هدف قرار داده است. ترکی المالکی، سخنگوی ائتلاف، تأکید کرد که این حملات هدفمند به غیرنظامیان و تأسیسات غیرنظامی با پاسخ مواجه خواهد شد."
+],
+"fingerprint": "f4f6c1b67a53c9d1b26114e30e170fd3aafe70530664248e39d74b9f6fa7d483"
+},
+{
+"id": "2c6b93fc48f5",
+"source": "Al Jazeera",
+"fa_title": "کمیته حفاظت از روزنامه‌نگاران: اسرائیل دومین زندان بزرگ خبرنگاران در جهان است",
+"paras": [
+"کمیته حفاظت از روزنامه‌نگاران (CPJ) در گزارش سالانه خود اعلام کرد که اسرائیل پس از آغاز جنگ در غزه در اکتبر ۲۰۲۳، به دومین زندان بزرگ روزنامه‌نگاران در سطح جهان تبدیل شده است. طبق این گزارش، دست‌کم ۳۷ روزنامه‌نگار فلسطینی در بازداشت به سر می‌برند که ۲۴ نفر از آنان تحت بازداشت اداری و بدون تفهیم اتهام نگهداری می‌شوند.",
+"این گزارش می‌افزاید که اسرائیل در سال جاری میلادی همچنین دست‌کم ۲۱ خبرنگار خارجی را هنگام پوشش کاروان‌های امدادی عازم غزه، حملات شهرک‌نشینان و جنگ بازداشت و سپس اخراج یا آزاد کرده است. منطقه خاورمیانه و شمال آفریقا با ۱۰۳ خبرنگار زندانی، بدترین عملکرد را در جهان داشته که اسرائیل بیشترین تعداد بازداشتی را در این منطقه به خود اختصاص داده است.",
+"در سطح بین‌المللی نیز چین با بازداشت ۴۵ روزنامه‌نگار در رتبه اول جهان قرار دارد و در مصر نیز ۲۵ خبرنگار زندانی هستند. این نهاد اعلام کرد بیش از نیمی از ۳۴۱ روزنامه‌نگار زندانی در جهان با اتهامات ضدحکومتی از جمله تروریسم، فتنه و جاسوسی مواجه‌اند و خواستار آزادی فوری تمامی آنها شد."
+],
+"fingerprint": "dbe08e7458f1e33ed9b5003f56344a121cd44a0b2df928a15d11c0f41ebafeec"
+},
+{
+"id": "80a2f7a53db5",
+"source": "Middle East Eye",
+"fa_title": "حملات هوایی ارتش وابسته به ائتلاف به مواضع انصارالله در تعز",
+"paras": [
+"جنگنده‌های ارتش وابسته به دولت مورد حمایت عربستان در یمن، مواضع انصارالله را در شرق شهر تعز هدف قرار دادند. به گزارش رسانه‌های محلی، این عملیات شامل دو حمله هوایی در منطقه صبر و دو حمله در منطقه العریش بوده است. این درگیری‌ها هم‌زمان با تشدید تنش‌ها پیرامون محاصره شهر تعز شدت یافته است."
+],
+"fingerprint": "14ae51ebe9ed13975e95f2f9148429043409b2f65c9a886fb222fd728c96894a"
 }
 ],
 "uncertain": [
@@ -5037,9 +5036,9 @@
 }
 ],
 "sent_times": [
-1797454884.7745366,
-1797454887.2282224,
-1797454889.6406858
+1797456656.1118927,
+1797456658.7084332,
+1797456661.2727573
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
