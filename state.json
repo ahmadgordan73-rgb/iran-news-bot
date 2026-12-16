@@ -1,16 +1,5 @@
 {
 "seen": {
-"4790361e8f4f": 1797189333.8115466,
-"44851643993c": 1797189333.811776,
-"a80792b58ff1": 1797189333.8120527,
-"afcceab3996e": 1797189341.8244522,
-"971f1830d149": 1797189341.824453,
-"8dbadc9ced8b": 1797189341.8244536,
-"cca5badb9322": 1797189341.8244545,
-"eda5509400c9": 1797189341.824455,
-"081b59932fa4": 1797189341.8244553,
-"4bf4fe175433": 1797189341.8244555,
-"fb6abf4289c0": 1797189341.8244562,
 "816fb55673c0": 1797190248.4842553,
 "5cf324eaf277": 1797190248.4842567,
 "e9e629ce5505": 1797190248.4842572,
@@ -3409,7 +3398,21 @@
 "ec52f7082264": 1797447660.9088936,
 "7b96f502d105": 1797447660.908894,
 "e36fae9cf0ce": 1797447660.9088948,
-"197423915f2a": 1797447660.908895
+"197423915f2a": 1797447660.908895,
+"2c861dfd0968": 1797448539.7144816,
+"1fa203204d98": 1797448539.714727,
+"fc53d7d232e3": 1797448548.1036992,
+"345c6bc1357a": 1797448548.1037004,
+"823160160f3c": 1797448548.1037014,
+"16b3cd8f2922": 1797448548.103702,
+"29f3927202f0": 1797448548.1037023,
+"54fd17cf3af9": 1797448548.1037028,
+"17e39a90b324": 1797448548.1037033,
+"3ac0569691fd": 1797448548.103704,
+"570e49bd132b": 1797448548.103705,
+"2e50ba617932": 1797448548.1037052,
+"6b2261a30281": 1797448548.1037054,
+"96e527ae4ad7": 1797448548.1037056
 },
 "pending": [
 {
@@ -4360,6 +4363,21 @@
 "added": 1797432340.594968,
 "rank": 9,
 "priority": "normal"
+},
+{
+"id": "fc53d7d232e3",
+"url": "https://www.defensedaily.com/defense-departments-office-of-strategic-capital-signs-conditional-loan-commitment-of-up-to-1-125-billion-with-atomic-industries-inc/pentagon/",
+"title": "Defense Department’s Office of Strategic Capital Signs Conditional Loan Commitment of up to $1.125 Billion with Atomic Industries, Inc.",
+"summary": "The Department of Defense’s Office of Strategic Capital (OSC) announced on Wednesday a conditional loan commitment of up to $1.125 billion to Atomic Industries, Inc. a Michigan-based company that designs […]",
+"ts": 1797448392,
+"date_verified": true,
+"img": "",
+"source": "Defense Daily",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797448548.1036947,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4578,7 +4596,7 @@
 ],
 "usage": {
 "day": "2026-12-16",
-"gemini-3.1-flash-lite": 47,
+"gemini-3.1-flash-lite": 48,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 2,
 "gemini-3.8-flash": 2
