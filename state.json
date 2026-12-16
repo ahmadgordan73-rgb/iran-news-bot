@@ -1,10 +1,5 @@
 {
 "seen": {
-"20b7fd4f9f77": 1797162338.1746368,
-"e8b0ce117df3": 1797162338.1746376,
-"e1aad8f13447": 1797162338.174638,
-"664540fe31e2": 1797162338.1746383,
-"268ed37f2798": 1797162338.1746387,
 "b99ff4899cc7": 1797163249.807321,
 "25f4d14ffabe": 1797163249.8073232,
 "6f61889c7ff5": 1797163249.8073251,
@@ -3232,7 +3227,18 @@
 "ead61c4573b9": 1797420649.9756873,
 "46bea4df72e6": 1797420649.9756877,
 "575d5b30ee90": 1797420649.9756882,
-"d79c3e783a64": 1797420649.975689
+"d79c3e783a64": 1797420649.975689,
+"80bdc67550f7": 1797421533.6545043,
+"412bbb77b266": 1797421533.654506,
+"e439cdecb874": 1797421533.654543,
+"1a478ad3efb3": 1797421533.654548,
+"13c6c21802f7": 1797421533.654572,
+"9d8e0cf718ed": 1797421543.6336198,
+"149d9c56fd25": 1797421543.633621,
+"2a429725bac5": 1797421543.6336212,
+"b976ad706c43": 1797421543.6336215,
+"91e621e59143": 1797421543.633622,
+"bc2447ce59db": 1797421543.633623
 },
 "pending": [
 {
@@ -3564,6 +3570,76 @@
 "added": 1797420649.975682,
 "rank": 4,
 "priority": "normal"
+},
+{
+"id": "149d9c56fd25",
+"url": "https://www.euronews.com/2026/12/16/protests-spread-across-iranian-universities-over-dormitory-eviction-orders",
+"title": "Protests spread across Iranian universities over dormitory eviction orders",
+"summary": "Students at Alzahra University in Tehran protested on Tuesday against an order to leave their halls, the latest in a wave of campus demonstrations. Officials cited an energy shortage and influenza. Some students have reported threats and tighter security.",
+"ts": 1797420661.0,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797421543.6336088,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "bc2447ce59db",
+"url": "https://www.forbes.com/sites/siladityaray/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijing-says/",
+"title": "Trump Told Xi He Is Willing To Export More Chips To China, Beijing Says",
+"summary": "The reported offer comes amid growing bipartisan pressure on the Trump administration to tighten restrictions on China’s access to advanced AI chips after the Nvidia scandal.",
+"ts": 1797419729,
+"date_verified": true,
+"img": "https://imageio.forbes.com/specials-images/imageserve/6b2272439c7db6e1bd2f1b93/0x0.jpg?width=960&precrop=4556%2C2561%2Cx0%2Cy0",
+"source": "Forbes",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797421543.6336129,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "b976ad706c43",
+"url": "https://www.newarab.com/news/liberia-considers-joining-stabilisation-force-gaza",
+"title": "Liberia considers joining stabilisation force for Gaza",
+"summary": "Liberia is considering joining the international stabilisation force for Gaza after it sent an eight-member military delegation to Israel on 11 Dec. for \"pre-deployment site surveys,\" a Liberian defense ministry official said. Oscar Flomo Mulbah, a spokesperson for the West African country's defense ministry, told The Associated Press on Tuesday that the delegation discussed possible contributions to the force, as well as how to coordinate humanitarian assistance in Gaza. The US-created Board of Peace hosted the delegation at the ceasefire monitoring headquarters in Kiryat Gat, Israel. \"Liberia is not going to fight war,\" Mulbah said. \"It is a peacekeeping mission.\" The Board of Peace oversees the US-backed ceasefire plan for Gaza, which calls for Hamas to disarm in phases as Israel withdraws from the territory. The international force would support a vetted Palestinian police force and help oversee the transition to a committee of Palestinian technocrats who would take over day-to-day governance from Hamas. Nickolay Mladenov, the board’s director-general, told the AP on Friday that the force could enter Gaza in 30 to 60 days, while training for the Palestinian police was expected to begin in Egypt \"very soon.\" The US military commander leading the force, Maj. Gen. Jasper Jeffers, said about 500 troops could deploy within 60 days. Israel has said troops from Morocco and Uganda would take part. Israel's new government under Prime Minister Gadi Eisenkot has said it will cooperate with the long-stalled US ceasefire plan for Gaza. Israeli forces have killed more than 1,750 Palestinians in Gaza since the so-called ceasefire plan came into effect in October 2025, according to the territory’s health ministry. More than 340 of those killed have been children by Israel during this period, according to UNICEF.",
+"ts": 1797420028.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797421543.6336145,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "9d8e0cf718ed",
+"url": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+"title": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests",
+"summary": "Prime Minister Gadi Eisenkot blamed the Tuesday violence in Jerusalem on “poisonous incitement.” His predecessor, Benjamin Netanyahu, has spent weeks demonizing Arab-led parties.",
+"ts": 1797420743,
+"date_verified": true,
+"img": "https://static01.nyt.com/images/2026/12/16/multimedia/16israel-violence-kpjc/16israel-violence-kpjc-mediumSquareAt3X.jpg",
+"source": "New York Times",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797421543.6336164,
+"rank": 3,
+"priority": "normal",
+"update_of": "c471246a0383",
+"previous_post": {
+"id": "c471246a0383",
+"fa_title": "وعده نخست‌وزیر جدید اسرائیل برای مقابله با خشونت علیه اعراب",
+"paras": [
+"گادی ایزنکوت، نخست‌وزیر جدید اسرائیل، متعهد شد با اقدامات خشونت‌آمیز و نژادپرستانه علیه شهروندان عرب برخورد کند. این تصمیم در پی تظاهرات معترضان راست‌گرا و حامیان بنیامین نتانیاهو در اورشلیم و تل‌آویو اتخاذ شد که طی آن شعارهایی علیه اعراب سر داده شد.",
+"ایزنکوت این حوادث را ناشی از تحریکات و قطبی‌سازی‌های سال‌های اخیر دانست و اعلام کرد به وزیر امنیت عمومی جدید دستور داده است تا با معترضان خشونت‌طلب با قاطعیت برخورد کرده و عاملان اغتشاشات را بازداشت کند.",
+"نتانیاهو و متحدانش مشروعیت دولت ایزنکوت را به دلیل اتکا به آرای نمایندگان عرب به چالش کشیده‌اند. این در حالی است که کابینه جدید اسرائیل روز دوشنبه به اتفاق آرا به تشکیل کمیته تحقیق دولتی درباره شکست‌های امنیتی حادثه ۷ اکتبر ۲۰۲۳ رای داد."
+]
+}
 }
 ],
 "ready": [
@@ -3802,7 +3878,7 @@
 ],
 "usage": {
 "day": "2026-12-16",
-"gemini-3.1-flash-lite": 16,
+"gemini-3.1-flash-lite": 17,
 "gemini-3.6-flash": 6
 },
 "exhausted": {},
