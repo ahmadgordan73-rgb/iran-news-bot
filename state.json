@@ -1,12 +1,5 @@
 {
 "seen": {
-"5d4f8838bd0b": 1797125447.8179011,
-"5680930d2dbc": 1797125447.817902,
-"17b5ad0322ca": 1797125447.8179028,
-"ea5d0bb0de4c": 1797125447.817903,
-"cf280e1bff9b": 1797125447.8179033,
-"4c29d453a45d": 1797125447.8179038,
-"3e021f1c62ad": 1797125447.8179038,
 "7d80e0a39dda": 1797126337.5731401,
 "cb8ac44497f7": 1797126338.1174452,
 "ec20f45acb54": 1797126338.1174479,
@@ -3198,7 +3191,11 @@
 "b21347766461": 1797383736.11821,
 "53f28d5bcbda": 1797383736.1182108,
 "a4b9a49913ac": 1797383736.1182115,
-"2a7a99b7b909": 1797383736.1182125
+"2a7a99b7b909": 1797383736.1182125,
+"345820ca18f7": 1797384666.4212863,
+"7ac9657a45da": 1797384673.6528943,
+"3a226e603dc1": 1797384673.652896,
+"c942c59d0b85": 1797384673.6528974
 },
 "pending": [
 {
@@ -3214,6 +3211,21 @@
 "lang": "انگلیسی",
 "added": 1797380163.9761598,
 "rank": 4,
+"priority": "normal"
+},
+{
+"id": "c942c59d0b85",
+"url": "https://www.newarab.com/news/iran-gas-shortage-hits-industrial-users-heating-demand-rises",
+"title": "Iran gas shortage hits industrial users as heating demand rises",
+"summary": "Some industrial parks in Iran are facing electricity cuts of up to three days a week due to gas shortages at power plants , an industry representative said on Tuesday. Some have been notified that power will be cut from 2 PM until 6 AM the following day, while others face restrictions for two to three days a week, Mehdi Masaeli, secretary of the Iranian Electricity Industry Syndicate, told a news conference, according to the semi-official Tasnim news agency. To compensate for lost production, some factories are scheduling work on weekends, creating disputes between employers and workers over attendance and pay, he said. Iranian President Masoud Pezeshkian has urged authorities to prevent disruptions to industrial production while asking households and businesses to reduce use for winter heating. Iran relies heavily on natural gas to generate electricity, and authorities prioritise supply to households, commercial users and small industries for heating in the winter. Such users consumed 614 million cubic metres of gas in the 24 hours to December 12, around 80 percent of the country's total production of 764 million cubic metres, the National Iranian Gas Company said, up from 481 million cubic metres a day a month earlier. Iran faced a daily gas deficit of 250 million to 300 million cubic metres in previous winters. The United States and Israel's war on Iran has brought damage to crucial gas-processing infrastructure, reducing gas production capacity further. Some 230 million cubic metres per day in capacity was lost, according to government spokeswoman Fatemeh Mohajerani, though at least 100 million cubic metres of daily capacity has been restored. Officials have warned that the gas shortfall could reach 430 million cubic metres per day on the coldest winter days, when demand is highest. Authorities have stepped up consumption restrictions. Iran has closed schools and government offices on several days this month to curb energy consumption, with schools in Tehran and most provinces moving to online learning until 21 December, after Tehran's electricity distributor announced daily two-hour power cuts across the capital in late November. Authorities have also started cutting gas to holiday homes and garden villas in northern Iran, a popular domestic tourism destination, under a cabinet-approved measure, National Iranian Gas Company chief Saeed Tavakoli said on Monday, according to the Student News Network . Gas supplies to Tehran shopping centres Iran Mall and Palladium were cut on December 12 for exceeding permitted indoor temperatures, Mehr News reported.",
+"ts": 1797383009.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797384673.6528904,
+"rank": 0,
 "priority": "normal"
 }
 ],
@@ -3435,7 +3447,7 @@
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 68,
+"gemini-3.1-flash-lite": 69,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
