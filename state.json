@@ -1,10 +1,5 @@
 {
 "seen": {
-"7d80e0a39dda": 1797126337.5731401,
-"cb8ac44497f7": 1797126338.1174452,
-"ec20f45acb54": 1797126338.1174479,
-"1518e2aa5863": 1797126338.1174495,
-"0b4c9cb366ac": 1797126338.11745,
 "76fc693628c7": 1797127248.842959,
 "62983a699817": 1797127248.8429608,
 "ac7f43e01e26": 1797127248.842961,
@@ -3195,7 +3190,13 @@
 "345820ca18f7": 1797384666.4212863,
 "7ac9657a45da": 1797384673.6528943,
 "3a226e603dc1": 1797384673.652896,
-"c942c59d0b85": 1797384673.6528974
+"c942c59d0b85": 1797384673.6528974,
+"b30e822f3f31": 1797385539.3161669,
+"5ff2c85e3649": 1797385539.3161674,
+"c2a0a1da410c": 1797385539.3161676,
+"8c0907457bb3": 1797385539.3161685,
+"0b6f914ec898": 1797385539.3161695,
+"485738fabcd7": 1797385539.3161697
 },
 "pending": [
 {
@@ -3227,80 +3228,54 @@
 "added": 1797384673.6528904,
 "rank": 0,
 "priority": "normal"
-}
-],
-"ready": [
-{
-"id": "a4b9a49913ac",
-"url": "https://www.newarab.com/news/syria-authorises-spacex-provide-starlink-internet-services",
-"title": "Syria authorises SpaceX to provide Starlink internet services",
-"summary": "Syrian authorities on Tuesday authorised US company SpaceX to provide Starlink satellite internet in the country, which is trying to refresh infrastructure and services after more than a decade of war. State news agency SANA reported that the communications regulatory authority signed the licence, while the communications and information technology ministry said the move would enable internet service provision in hard-to-reach areas. Syria's more than 13-year-long civil war ravaged the country's economy and infrastructure and left services crumbling, with internet sometimes weak or patchy even in major cities. A source at the communications ministry told AFP that Starlink services were expected to formally launch early next year and would initially be available to \"public and private companies and institutions\" before being expanded to individual subscribers. Communications minister Abdulsalam Haykal said in a statement that the authorisation was \"a step towards expanding communications options for Syrian individuals and institutions, within a clear regulatory framework that protects subscribers and safeguards national security\". The move comes after Syria last year banned Starlink devices and their unauthorised use. Since the new authorities toppled Bashar al-Assad two years ago, the United States has lifted most economic sanctions imposed on the country under the former ruler and last week announced it was easing export controls on Syria. US special envoy to Syria Tom Barrack said the latest move would open \"new doors for American enterprise to help rebuild Syria , expanding availability of essential technologies\". He added that it would provide US companies with \"a greater advantage in the technology and industry sectors in Syria\".",
-"ts": 1797382322.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797383736.1182075,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "مجوز دولت سوریه برای ارائه خدمات اینترنت ماهواره‌ای استارلینک",
-"paras": [
-"مقامات سوریه به شرکت اسپیس‌اکس مجوز دادند تا خدمات اینترنت ماهواره‌ای استارلینک را در این کشور ارائه کند. این اقدام در راستای بازسازی زیرساخت‌های ارتباطی پس از سال‌ها جنگ صورت می‌گیرد و انتظار می‌رود خدمات‌رسانی از اوایل سال آینده میلادی آغاز شود.",
-"این مجوز در حالی صادر شده که ایالات متحده در هفته‌های اخیر برخی محدودیت‌های صادراتی علیه سوریه را کاهش داده است. پیش‌تر سوریه استفاده از دستگاه‌های استارلینک را ممنوع کرده بود، اما اکنون دولت اعلام کرده که این گام برای گسترش گزینه‌های ارتباطی با رعایت چارچوب‌های امنیتی ملی برداشته شده است."
-],
-"format_version": 3,
-"short_format": true
 },
 {
-"id": "53f28d5bcbda",
-"url": "https://www.aljazeera.com/news/2026/12/16/fighting-for-home-palestinian-activist-mohsen-mahdawi-returns-to-us-court?traffic_source=rss",
-"title": "Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court",
-"summary": "Mahdawi, a Columbia University student, faces the 2nd US Circuit Court of Appeals as he fights deportation under Trump.",
-"ts": 1797382537,
+"id": "c2a0a1da410c",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/trump-criticises-zelenskyy-talks-china-ai-in-final-g20-address-2?traffic_source=rss",
+"title": "Trump criticises Zelenskyy, talks China AI in final G20 address",
+"summary": "US President Donald Trump has wrapped up the G20 Summit by accusing Ukraine of holding up peace efforts with Russia.",
+"ts": 1797384940,
 "date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-14-at-22.47.32-1797353228.jpeg?resize=1200%2C675",
+"img": "",
 "source": "Al Jazeera",
 "country": "قطر",
 "lang": "انگلیسی",
-"added": 1797383736.1182091,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تقابل فعال فلسطینی با دولت ترامپ در دادگاه تجدیدنظر آمریکا",
-"paras": [
-"محسن مهدوی، فعال فلسطینی که در جریان جنگ غزه به دلیل فعالیت‌های حمایتی بازداشت شده بود، در دادگاه تجدیدنظر حوزه دوم آمریکا با تلاش‌های دولت ترامپ برای اخراج خود مقابله می‌کند. این پرونده اکنون در برابر تمامی ۱۳ قاضی این دادگاه قرار گرفته است.",
-"موضوع اصلی این پرونده حقوقی، تعیین صلاحیت دادگاه‌های فدرال برای بررسی قانونی بودن بازداشت افراد غیرشهروند در حین فرآیند اخراج است. وکلای مهدوی استدلال می‌کنند که دولت با استفاده از قوانین مهاجرتی، حقوق آزادی بیان او را نقض کرده و مانع از پیگیری قضایی وی می‌شود.",
-"دولت ترامپ مدعی است که فعالیت‌های مهدوی و سایر حامیان فلسطین می‌تواند پیامدهای جدی برای سیاست خارجی آمریکا داشته باشد. وکلای این فعال فلسطینی هشدار داده‌اند که نتیجه این پرونده می‌تواند بر وضعیت میلیون‌ها غیرشهروند در آمریکا که به دلیل دیدگاه‌های سیاسی خود با خطر بازداشت مواجه‌اند، تأثیر بگذارد."
-],
-"format_version": 3,
-"short_format": false
+"added": 1797385539.3161592,
+"rank": 0,
+"priority": "normal"
 },
 {
-"id": "57af45428bf7",
-"url": "https://www.al-monitor.com/originals/2026/12/g20-leaders-chart-different-course-trump-key-issues",
-"title": "G20 leaders chart different course from Trump on key issues",
-"summary": "Dec 15 (Reuters) - World leaders voiced differences with US President Donald Trump at his G20 summit in Florida over trade, climate change and Ukraine, while calling for greater international cooperation to address challenges ranging from artificial intelligence to global security.",
-"ts": 1797378393,
+"id": "485738fabcd7",
+"url": "https://www.asianmilitaryreview.com/2026/12/k-dex-2026-hyundai-wia-debuts-automated-81mm-self-propelled-mortar/",
+"title": "K-DEX 2026: Hyundai WIA debuts automated 81mm self-propelled mortar",
+"summary": "Hyundai WIA displayed a new and highly automated variant of its 4×4 Kia Light Tactical Vehicle (KLTV)-based Vehicle-Mounted 81mm Mortar System publicly for the first time at the inaugural K-DEX 2026 exhibition held from 8-11 December in Seoul, South Korea. The prototype system is equipped with the company’s latest 81mm Mortar-II weapon – a more […] The post K-DEX 2026: Hyundai WIA debuts automated 81mm self-propelled mortar appeared first on Asian Military Review .",
+"ts": 1797381614,
 "date_verified": true,
-"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-15T231646Z_2_LYNXNPEMBE2D2_RTROPTP_3_G20-SUMMIT.JPG?h=c9f93661&itok=_yieU2yj",
-"source": "Al-Monitor",
-"country": "آمریکا",
+"img": "",
+"source": "Asian Military Review",
+"country": "هنگ‌کنگ",
 "lang": "انگلیسی",
-"added": 1797379257.473875,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "اختلاف نظر رهبران گروه ۲۰ با ترامپ بر سر تجارت و تغییرات اقلیمی",
-"paras": [
-"در جریان نشست گروه ۲۰ در میامی، رهبران جهان مواضع متفاوتی با دونالد ترامپ در حوزه‌های تجارت، تغییرات اقلیمی و جنگ اوکراین اتخاذ کردند. در حالی که ترامپ از سیاست تعرفه‌های تجاری خود دفاع کرد، شی جین‌پینگ، رئیس‌جمهور چین، بر لزوم همکاری به جای محدودیت‌های جدید تأکید کرد.",
-"موضوع تغییرات اقلیمی نیز به یکی از محورهای انتقاد تبدیل شد؛ به‌طوری که لوئیز ایناسیو لولا داسیلوا، رئیس‌جمهور برزیل، از حذف این موضوع از دستور کار نشست انتقاد کرد. همچنین نخست‌وزیر ایتالیا و امانوئل مکرون، رئیس‌جمهور فرانسه، نسبت به عدم دعوت از ولودیمیر زلنسکی به این نشست ابراز تأسف کردند.",
-"در این نشست، رهبران کشورهایی همچون نروژ و فنلاند بر لزوم همکاری‌های بین‌المللی برای مقابله با خطرات هوش مصنوعی تأکید کردند. این در حالی است که ترامپ پیش‌تر نسبت به ایجاد چارچوب‌های جهانی برای کنترل این فناوری ابراز تردید کرده بود."
-],
-"format_version": 3,
-"short_format": false
+"added": 1797385539.3161638,
+"rank": 1,
+"priority": "normal"
 },
+{
+"id": "0b6f914ec898",
+"url": "https://www.timesofisrael.com/hannah-eisenkot-the-new-pms-hawaiian-born-wife-really-doesnt-like-the-spotlight/",
+"title": "Hannah Eisenkot, the new PM’s Hawaiian-born wife, ‘really doesn’t like the spotlight’",
+"summary": "Eisenkot has described his wife as 'very, very modest, very family-oriented, yet deeply committed to the country,' with a friend of his saying she is Sara Netanyahu's exact opposite",
+"ts": 1797384553.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797385539.3161657,
+"rank": 2,
+"priority": "normal"
+}
+],
+"ready": [
 {
 "id": "b419fb7c4f03",
 "url": "https://www.aljazeera.com/news/2026/12/15/ukraine-ai-energy-security-dominate-final-day-of-g20-discussions?traffic_source=rss",
@@ -3384,9 +3359,6 @@
 }
 ],
 "posted_titles": [
-"Chinese-made Wing Loong III combat drones spotted at Ethiopian air base",
-"Lebanon’s PM offers dialogue ‘within constitutional institutions’ as Hezbollah protests continue",
-"Israel’s new defence minister, US envoy discuss ‘Iranian threat’",
 "Drone hits tanker near Iraq’s Basra oil port, officials say",
 "Burnham backs ambassador to US after ‘regrettable’ leak of Trump remarks",
 "Doctor issues appeal to save lives of Gaza conjoined twins",
@@ -3443,11 +3415,14 @@
 "Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
 "Trump Says He Doesn’t Want To Make Money From G20 Leaders Staying At His Resort",
 "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
-"Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says"
+"Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
+"G20 leaders chart different course from Trump on key issues",
+"Syria authorises SpaceX to provide Starlink internet services",
+"Fighting for home: Palestinian activist Mohsen Mahdawi returns to US court"
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 69,
+"gemini-3.1-flash-lite": 70,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
@@ -3479,38 +3454,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "784fa090d8dd",
-"source": "Defense News",
-"fa_title": "استقرار پهپادهای رزمی وینگ لونگ ۳ ساخت چین در پایگاه هوایی اتیوپی",
-"paras": [
-"تصاویر ماهواره‌ای نشان می‌دهد که اتیوپی پهپادهای رزمی پیشرفته وینگ لونگ ۳ (Wing Loong III) ساخت چین را در پایگاه هوایی «هارار مدا» مستقر کرده است. اتیوپی نخستین کاربر خارجی شناخته‌شده این پهپاد سنگین پس از کشور چین محسوب می‌شود.",
-"پهپاد وینگ لونگ ۳ دارای دهانه بال ۲۴ متری، برد ۱۰ هزار کیلومتر و مداومت پروازی ۴۰ ساعت است. این پهپاد به هدایت ماهواره‌ای مجهز بوده و ظرفیت حمل محموله نظامی آن به ۲۳۰۰ کیلوگرم می‌رسد که نسبت به نسل‌های قبلی پنج برابر افزایش یافته است.",
-"پیش از این اتیوپی پهپادهای بایراکتار TB-2 و آکینجی ترکیه، پهپادهای ایرانی و نسل‌های قدیمی‌تر وینگ لونگ را به خدمت گرفته بود. ورود این پهپادهای جدید که قابلیت حمل تسلیحات هوا به هوا و هوا به زمین را دارند، توجه تحلیلگران نظامی را به خود جلب کرده است."
-],
-"fingerprint": "534c420d26b8b3325f8f9a247b02cc3a523d00dc6a743cd37c2b03eb6275442d"
-},
-{
-"id": "de168d910f6e",
-"source": "Arab News",
-"fa_title": "ابراز آمادگی نخست‌وزیر لبنان برای گفتگو و متهم کردن حزب‌الله در بحران جنوب",
-"paras": [
-"نواف سلام، نخست‌وزیر لبنان، اعلام کرد تصمیم یک‌جانبه حزب‌الله برای ورود به جنگ و تجاوزات اسرائیل عامل ویرانی جنوب کشور است. وی تأکید کرد دولت برای گفتگوی سیاسی در چارچوب نهادهای قانون اساسی و انحصار سلاح در دست نیروهای دولتی آمادگی کامل دارد.",
-"اظهارات نخست‌وزیر لبنان همزمان با ۱۵ روز اعتراضات مداوم طرفداران حزب‌الله در برابر کاخ دادگستری بیروت صورت گرفت؛ معترضانی که خواستار توقف پیگیری قضایی پرونده محموله تسلیحاتی توقیف‌شده در ضهر البیدر هستند."
-],
-"fingerprint": "34fe0ee7998eb48c7499c6231f00e698535366bcdffd18f16784a768a6f6bd45"
-},
-{
-"id": "151ec4646046",
-"source": "Middle East Eye",
-"fa_title": "رایزنی وزیر دفاع جدید اسرائیل با نماینده ویژه ترامپ درباره ایران",
-"paras": [
-"آویگدور لیبرمان، وزیر دفاع جدید اسرائیل، از گفتگو با استیو ویتکوف، فرستاده ویژه دونالد ترامپ، درباره موضوعاتی نظیر «تهدید ایران» و چالش‌های امنیتی منطقه خبر داد.",
-"لیبرمان در حسابی رسمی خود در شبکه اجتماعی اکس اعلام کرد که طرفین در این گفتگوی تلفنی علاوه بر مسئله ایران، درباره اوضاع غزه و چالش‌های امنیتی پیش روی اسرائیل تبادل نظر کرده‌اند.",
-"وزیر دفاع جدید اسرائیل افزود دو طرف توافق کرده‌اند به‌زودی دیدار حضوری داشته باشند و همکاری‌های نزدیک خود را برای آنچه تامین امنیت اسرائیل و ثبات منطقه‌ای خواند، ادامه دهند."
-],
-"fingerprint": "4232f80d5056289512b582757706b1126746e6cbf816aa803f962706c71d25ab"
-},
 {
 "id": "75fb5ac88156",
 "source": "Arab News",
@@ -4101,6 +4044,38 @@
 "این تحول، شکستی دیگر در پیگیری‌های حقوقی دونالد ترامپ علیه رقیب دیرینه‌اش محسوب می‌شود."
 ],
 "fingerprint": "e716dfc856e5dca9257f4ff046173ef243f7adb7bc3356ccc5a2e36e470d9141"
+},
+{
+"id": "57af45428bf7",
+"source": "Al-Monitor",
+"fa_title": "اختلاف نظر رهبران گروه ۲۰ با ترامپ بر سر تجارت و تغییرات اقلیمی",
+"paras": [
+"در جریان نشست گروه ۲۰ در میامی، رهبران جهان مواضع متفاوتی با دونالد ترامپ در حوزه‌های تجارت، تغییرات اقلیمی و جنگ اوکراین اتخاذ کردند. در حالی که ترامپ از سیاست تعرفه‌های تجاری خود دفاع کرد، شی جین‌پینگ، رئیس‌جمهور چین، بر لزوم همکاری به جای محدودیت‌های جدید تأکید کرد.",
+"موضوع تغییرات اقلیمی نیز به یکی از محورهای انتقاد تبدیل شد؛ به‌طوری که لوئیز ایناسیو لولا داسیلوا، رئیس‌جمهور برزیل، از حذف این موضوع از دستور کار نشست انتقاد کرد. همچنین نخست‌وزیر ایتالیا و امانوئل مکرون، رئیس‌جمهور فرانسه، نسبت به عدم دعوت از ولودیمیر زلنسکی به این نشست ابراز تأسف کردند.",
+"در این نشست، رهبران کشورهایی همچون نروژ و فنلاند بر لزوم همکاری‌های بین‌المللی برای مقابله با خطرات هوش مصنوعی تأکید کردند. این در حالی است که ترامپ پیش‌تر نسبت به ایجاد چارچوب‌های جهانی برای کنترل این فناوری ابراز تردید کرده بود."
+],
+"fingerprint": "299091f3b8c2ef9c117a9253aa12f80317ae420fa08a3eaba81e8bb746ebec94"
+},
+{
+"id": "a4b9a49913ac",
+"source": "The New Arab",
+"fa_title": "مجوز دولت سوریه برای ارائه خدمات اینترنت ماهواره‌ای استارلینک",
+"paras": [
+"مقامات سوریه به شرکت اسپیس‌اکس مجوز دادند تا خدمات اینترنت ماهواره‌ای استارلینک را در این کشور ارائه کند. این اقدام در راستای بازسازی زیرساخت‌های ارتباطی پس از سال‌ها جنگ صورت می‌گیرد و انتظار می‌رود خدمات‌رسانی از اوایل سال آینده میلادی آغاز شود.",
+"این مجوز در حالی صادر شده که ایالات متحده در هفته‌های اخیر برخی محدودیت‌های صادراتی علیه سوریه را کاهش داده است. پیش‌تر سوریه استفاده از دستگاه‌های استارلینک را ممنوع کرده بود، اما اکنون دولت اعلام کرده که این گام برای گسترش گزینه‌های ارتباطی با رعایت چارچوب‌های امنیتی ملی برداشته شده است."
+],
+"fingerprint": "16b58b4fd1d9a9ac701020ef4d82621aea06e424926d3f559bc83e3e9d86606c"
+},
+{
+"id": "53f28d5bcbda",
+"source": "Al Jazeera",
+"fa_title": "تقابل فعال فلسطینی با دولت ترامپ در دادگاه تجدیدنظر آمریکا",
+"paras": [
+"محسن مهدوی، فعال فلسطینی که در جریان جنگ غزه به دلیل فعالیت‌های حمایتی بازداشت شده بود، در دادگاه تجدیدنظر حوزه دوم آمریکا با تلاش‌های دولت ترامپ برای اخراج خود مقابله می‌کند. این پرونده اکنون در برابر تمامی ۱۳ قاضی این دادگاه قرار گرفته است.",
+"موضوع اصلی این پرونده حقوقی، تعیین صلاحیت دادگاه‌های فدرال برای بررسی قانونی بودن بازداشت افراد غیرشهروند در حین فرآیند اخراج است. وکلای مهدوی استدلال می‌کنند که دولت با استفاده از قوانین مهاجرتی، حقوق آزادی بیان او را نقض کرده و مانع از پیگیری قضایی وی می‌شود.",
+"دولت ترامپ مدعی است که فعالیت‌های مهدوی و سایر حامیان فلسطین می‌تواند پیامدهای جدی برای سیاست خارجی آمریکا داشته باشد. وکلای این فعال فلسطینی هشدار داده‌اند که نتیجه این پرونده می‌تواند بر وضعیت میلیون‌ها غیرشهروند در آمریکا که به دلیل دیدگاه‌های سیاسی خود با خطر بازداشت مواجه‌اند، تأثیر بگذارد."
+],
+"fingerprint": "bd848191a88cdecc7773e2fbbe799dbe5a0c175a73f21861244ea831cdb630f6"
 }
 ],
 "uncertain": [
@@ -4758,9 +4733,9 @@
 }
 ],
 "sent_times": [
-1797383815.1477308,
-1797383817.5576096,
-1797383819.9772341
+1797385539.8114073,
+1797385542.2271404,
+1797385544.624657
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
