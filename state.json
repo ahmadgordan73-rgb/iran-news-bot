@@ -1,8 +1,5 @@
 {
 "seen": {
-"931e3313f33e": 1797138943.9730525,
-"f2dc68ae188e": 1797138944.8610013,
-"68f1afbfd230": 1797138944.8610024,
 "c4391af15ef6": 1797139846.3081005,
 "f79a616725c5": 1797139846.9492276,
 "b93c467d51ef": 1797139846.9492297,
@@ -3195,12 +3192,18 @@
 "e7c98a171ce9": 1797397263.2294674,
 "a394e5e7b1ca": 1797397268.5707889,
 "af5b6ae038e1": 1797397268.5707898,
-"9ae8bc405815": 1797397268.57079
+"9ae8bc405815": 1797397268.57079,
+"567acd2e8950": 1797398141.917397,
+"af4c99218e70": 1797398141.9173982,
+"3d84a13f2702": 1797398141.9173987,
+"202af8715001": 1797398141.9173994,
+"1e5aa2858a3e": 1797398141.9174,
+"db953d8e2c49": 1797398141.9174001,
+"a207a829f5a8": 1797398141.9174006
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran briefly arrests woman activist critical of hijab relaxation: reports",
 "Iran-backed Kataib Hezbollah brigades ordered to disband by Iraqi PM, marked as outlaws",
 "Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
 "Detainees admit getting $25 a day to join protests by Hezbollah",
@@ -3259,11 +3262,12 @@
 "Trump expresses openness to holding AI guardrail talks but denies urgency for overregulation",
 "'Join Abraham Accords': Pro-Qatar campaign by Netanyahu associates pushed for normalization with Israel",
 "Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
-"US confirms it has renewed $20 billion currency swap lifeline for Argentina as debt default fears mount"
+"US confirms it has renewed $20 billion currency swap lifeline for Argentina as debt default fears mount",
+"Three Salvadoran soldiers killed in Haiti amid anti-gang offensive"
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 91,
+"gemini-3.1-flash-lite": 93,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
@@ -3296,16 +3300,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "f58fc7c8d5b7",
-"source": "Arab News",
-"fa_title": "بازداشت و آزادی سریع یک فعال زن منتقد کاهش سخت‌گیری حجاب در ایران",
-"paras": [
-"گزارش‌ها حاکی از آن است که مقامات ایران مهری طالبی دارستانی، فعال زن اصولگرا و از منتقدان سرسخت کاهش سخت‌گیری‌ها در قبال حجاب اجباری را بازداشت و سپس به سرعت با تودیع وثیقه آزاد کرده‌اند.",
-"این بازداشت کوتاه مدت در برهه‌ای از افزایش تنش‌ها در ایران میان طیف‌های اصولگرا و نیروهای معتدل‌تر حامی مسعود پزشکیان صورت گرفته است."
-],
-"fingerprint": "1d65cc473f1b14d2f7d3af27709fa58dfba7e9114b671544a55f1ce27701f222"
-},
 {
 "id": "d7d48ea0ea4e",
 "source": "Jerusalem Post",
@@ -3920,6 +3914,17 @@
 "این اقدام در حالی صورت می‌گیرد که اقتصاد آرژانتین با رکود و افزایش هزینه‌های استقراض دست‌وپنج نرم می‌کند و دولت میلی برای بازپرداخت بیش از ۲۰ میلیارد دلار بدهی در سال آینده تحت فشار است. همزمان، صندوق بین‌المللی پول نیز با تأیید آخرین بررسی برنامه وام ۲۰ میلیارد دلاری خود، حدود ۹۰۰ میلیون دلار دیگر را برای آرژانتین آزاد کرد."
 ],
 "fingerprint": "199c640de24ecd12a00d6af1350724e80f4c5fba7777de0e0239983a68e81ab1"
+},
+{
+"id": "1e5aa2858a3e",
+"source": "Al Jazeera",
+"fa_title": "کشته شدن سه نظامی السالوادوری در درگیری با گروه‌های تبهکار در هائیتی",
+"paras": [
+"ارتش السالوادور اعلام کرد که سه تن از نیروهای نظامی این کشور در جریان درگیری با گروه‌های تبهکار در هائیتی کشته شده‌اند. دولت هائیتی ضمن ابراز خشم از این حمله، بر عزم خود برای برقراری نظم و امنیت در سراسر قلمرو این کشور تأکید کرد.",
+"رئیس‌جمهور السالوادور در اواخر اکتبر بیش از ۲۵۰۰ نیروی نظامی را برای نجات چهار خلبان السالوادوری که پس از کمین گروه‌های تبهکار در پورتو پرنس مفقود شده بودند، به هائیتی اعزام کرده بود. این اقدام بخشی از تلاش‌های دولت السالوادور برای صادرات سیاست‌های سخت‌گیرانه امنیتی به هائیتی است.",
+"همزمان، سازمان ملل متحد نسبت به تلفات سنگین غیرنظامیان در جریان عملیات‌های امنیتی اخیر در هائیتی ابراز نگرانی کرد. طبق گزارش‌ها، در عملیات‌های هفته‌های اخیر در منطقه کارفور، دست‌کم ۲۹۷ نفر کشته و ۱۵۰ تن دیگر زخمی شده‌اند که منجر به آوارگی حدود ۱۶ هزار غیرنظامی شده است."
+],
+"fingerprint": "d3b152528c8f62bca327a9bf3167017d138e7af8aa435683dc9d2d239a88ac8b"
 }
 ],
 "uncertain": [
@@ -4577,7 +4582,8 @@
 }
 ],
 "sent_times": [
-1797397275.311666
+1797397275.311666,
+1797398145.275593
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
