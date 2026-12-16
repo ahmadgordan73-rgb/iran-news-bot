@@ -1,10 +1,5 @@
 {
 "seen": {
-"dcdcd5642cd6": 1797131740.780472,
-"107434c9a806": 1797131740.7804732,
-"30a8686c2c95": 1797131740.780474,
-"cdb93581d2a4": 1797131740.7804747,
-"c692175a94a6": 1797131740.7804754,
 "1f4e18f40334": 1797132646.9535062,
 "947e6541df68": 1797132648.105409,
 "94bc62a8cde7": 1797132648.10541,
@@ -3190,10 +3185,41 @@
 "ebfee5e362f4": 1797389142.3573463,
 "0d7d54787201": 1797390054.7040637,
 "cc56f80a24b5": 1797390057.5614998,
-"2a0e9f167be0": 1797390057.5615015
+"2a0e9f167be0": 1797390057.5615015,
+"24b74e6742f6": 1797390945.6309733,
+"ed164628d36e": 1797390945.630975,
+"b883819d51f0": 1797390945.6309755,
+"d959cdf5961e": 1797390945.6309762,
+"99df9da25a85": 1797390945.6309774,
+"0741b431e82e": 1797390945.6309779,
+"3b0a2d8a1358": 1797390945.6309783,
+"67be05da677b": 1797390945.6309786
 },
 "pending": [],
 "ready": [
+{
+"id": "3b0a2d8a1358",
+"url": "https://www.timesofisrael.com/these-elderly-rabbis-helped-make-eisenkots-government-and-could-also-break-it/",
+"title": "These elderly rabbis helped make Eisenkot’s government — and could also break it",
+"summary": "Lithuanian Rabbi Dov Lando and Hasidic Gur Rebbe Yaakov Aryeh Alter have been the driving forces behind UTJ's break with Netanyahu, after losing faith in him for not meeting their demands on Haredi conscription issue",
+"ts": 1797389818.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797390945.63097,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "نقش خاخام‌های ارشد در تزلزل کابینه نتانیاهو",
+"paras": [
+"دو تن از رهبران مذهبی ارشد اسرائیل، خاخام «دو لاندو» و «یعقوب آریه آلتر»، به عنوان عوامل اصلی در تصمیم حزب «یهودیت توراتی» برای قطع همکاری با کابینه بنیامین نتانیاهو شناخته می‌شوند.",
+"این دو چهره مذهبی پس از آنکه نتانیاهو در تحقق مطالبات آن‌ها در خصوص معافیت طلاب حریدی از خدمت سربازی ناکام ماند، حمایت خود را از او سلب کرده‌اند که این امر می‌تواند ثبات دولت فعلی را با چالش جدی مواجه کند."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "1bbe4efac316",
 "url": "https://www.arabnews.com/world/pakistan-military-says-10-civilians-1-soldier-killed-in-militant-attack-in-southwest-3016632",
@@ -3282,7 +3308,7 @@
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 77,
+"gemini-3.1-flash-lite": 79,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
