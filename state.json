@@ -1,16 +1,5 @@
 {
 "seen": {
-"80bdc67550f7": 1797161444.7295084,
-"412bbb77b266": 1797161444.7295136,
-"061ac3e6e842": 1797161444.7295194,
-"e439cdecb874": 1797161444.7295556,
-"1a478ad3efb3": 1797161444.7295613,
-"13c6c21802f7": 1797161444.7295842,
-"b881c2174033": 1797161444.7296548,
-"469430c016a6": 1797161444.7297008,
-"7fac8632e4e3": 1797161447.5467122,
-"3d5d7a6a2061": 1797161447.5467138,
-"bc1c1a91ec00": 1797161447.5467143,
 "20b7fd4f9f77": 1797162338.1746368,
 "e8b0ce117df3": 1797162338.1746376,
 "e1aad8f13447": 1797162338.174638,
@@ -3234,7 +3223,16 @@
 "4357332464e2": 1797419740.9041922,
 "25e6e701734b": 1797419740.9041924,
 "ea3193754d1c": 1797419740.904193,
-"f271831054ba": 1797419740.9041932
+"f271831054ba": 1797419740.9041932,
+"858259c7bcd7": 1797420649.975684,
+"da643bf1666d": 1797420649.9756854,
+"9d4bf1868b9c": 1797420649.9756858,
+"41e1b586f1ef": 1797420649.9756863,
+"971dcd79424b": 1797420649.975687,
+"ead61c4573b9": 1797420649.9756873,
+"46bea4df72e6": 1797420649.9756877,
+"575d5b30ee90": 1797420649.9756882,
+"d79c3e783a64": 1797420649.975689
 },
 "pending": [
 {
@@ -3471,88 +3469,104 @@
 "added": 1797415254.451847,
 "rank": 8,
 "priority": "normal"
-}
-],
-"ready": [
-{
-"id": "17bb2ca80563",
-"url": "https://www.forbes.com/sites/marktemnycky/2026/12/16/un-says-attacks-on-ukraine-intensify-as-russia-raises-defense-budget/",
-"title": "UN Says Attacks On Ukraine Intensify As Russia Raises Defense Budget",
-"summary": "The United Nations has reported intensified attacks on Ukraine throughout 2026. Meanwhile, Russian President Vladimir Putin signed a record defense budget for 2027.",
-"ts": 1797418800,
-"date_verified": true,
-"img": "https://imageio.forbes.com/specials-images/imageserve/6b207a4e4beae76bcd15de24/0x0.jpg",
-"source": "Forbes",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797419740.9041755,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "افزایش حملات به اوکراین هم‌زمان با تصویب بودجه دفاعی رکوردشکن روسیه",
-"paras": [
-"سازمان ملل متحد از شدت گرفتن حملات به اوکراین در طول سال ۲۰۲۶ خبر داده است. در همین حال، ولادیمیر پوتین، رئیس‌جمهور روسیه، بودجه دفاعی بی‌سابقه‌ای را برای سال ۲۰۲۷ امضا کرده است."
-],
-"format_version": 3,
-"short_format": true
 },
 {
-"id": "bc36efca3c6e",
-"url": "https://www.al-monitor.com/originals/2026/12/france-circulates-final-lebanon-resolution-eyeing-thursday-un-vote",
-"title": "France circulates final Lebanon resolution eyeing Thursday UN vote",
-"summary": "PARIS, Dec 16 (Reuters) - The UN Security Council could vote as early as Thursday on a revised resolution setting out the final stages of the withdrawal of peacekeepers from Lebanon, with new provisions to protect personnel and limits on their responsibilities. The draft, seen by Reuters, was placed under a final silence procedure by 1000 New York time (1500 GMT) on Wednesday, diplomats said, meaning that unless any council member objects it could then go to a vote.",
+"id": "d79c3e783a64",
+"url": "https://www.al-monitor.com/originals/2026/12/israeli-pm-eisenkot-vows-crackdown-racist-anti-government-protests-turn-violent",
+"title": "Israeli PM Eisenkot vows crackdown as 'racist' anti-government protests turn violent",
+"summary": "By Maayan Lubell JERUSALEM, Dec 16 (Reuters) - Israeli Prime Minister Gadi Eisenkot vowed on Wednesday to crack down on anti-government protests that have become violent as demonstrators in Jerusalem blocked roads and attacked motorists overnight. The demonstration followed a similar though larger one in Tel Aviv on Saturday night, after former Prime Minister Benjamin Netanyahu urged protests against Israel's new government and its reliance on backing from Arab-led parties in parliament.",
 "ts": 1797417991,
 "date_verified": true,
-"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-16T103525Z_1_LYNXNPEMBF108_RTROPTP_3_IRAN-CRISIS-LEBANON-PEACKEEPERS.JPG?h=603532df&itok=XoFnGTuf",
+"img": "",
 "source": "Al-Monitor",
 "country": "آمریکا",
 "lang": "انگلیسی",
-"added": 1797418865.5310457,
+"added": 1797420649.975669,
 "rank": 0,
 "priority": "normal",
-"update_of": "60a6b662d835",
+"update_of": "c471246a0383",
 "previous_post": {
-"id": "60a6b662d835",
-"fa_title": "احتمال رای‌گیری شورای امنیت درباره خروج نیروهای حافظ صلح از لبنان",
+"id": "c471246a0383",
+"fa_title": "وعده نخست‌وزیر جدید اسرائیل برای مقابله با خشونت علیه اعراب",
 "paras": [
-"شورای امنیت سازمان ملل متحد ممکن است روز پنجشنبه درباره قطعنامه نهایی مربوط به مراحل پایانی خروج نیروهای حافظ صلح از لبنان رای‌گیری کند. این پیش‌نویس، تاریخ ۳۱ دسامبر را به عنوان پایان ماموریت این نیروها حفظ کرده است.",
-"در این قطعنامه جدید، محدودیت‌هایی برای وظایف نیروهای سازمان ملل در حین عقب‌نشینی در نظر گرفته شده و تدابیری برای حفاظت از پرسنل پیش‌بینی شده است. دولت لبنان پیش‌تر نسبت به ایجاد خلأ امنیتی در پی خروج این نیروها هشدار داده و خواستار تمدید ماموریت آن‌ها شده بود."
+"گادی ایزنکوت، نخست‌وزیر جدید اسرائیل، متعهد شد با اقدامات خشونت‌آمیز و نژادپرستانه علیه شهروندان عرب برخورد کند. این تصمیم در پی تظاهرات معترضان راست‌گرا و حامیان بنیامین نتانیاهو در اورشلیم و تل‌آویو اتخاذ شد که طی آن شعارهایی علیه اعراب سر داده شد.",
+"ایزنکوت این حوادث را ناشی از تحریکات و قطبی‌سازی‌های سال‌های اخیر دانست و اعلام کرد به وزیر امنیت عمومی جدید دستور داده است تا با معترضان خشونت‌طلب با قاطعیت برخورد کرده و عاملان اغتشاشات را بازداشت کند.",
+"نتانیاهو و متحدانش مشروعیت دولت ایزنکوت را به دلیل اتکا به آرای نمایندگان عرب به چالش کشیده‌اند. این در حالی است که کابینه جدید اسرائیل روز دوشنبه به اتفاق آرا به تشکیل کمیته تحقیق دولتی درباره شکست‌های امنیتی حادثه ۷ اکتبر ۲۰۲۳ رای داد."
 ]
-},
-"limited_access": false,
-"fa_title": "ارائه پیش‌نویس نهایی قطعنامه خروج نیروهای سازمان ملل از لبنان توسط فرانسه",
-"paras": [
-"شورای امنیت سازمان ملل متحد خود را برای رای‌گیری درباره پیش‌نویس اصلاح‌شده قطعنامه خروج نیروهای حافظ صلح (یونیفل) از لبنان آماده می‌کند. این متن جدید که توسط فرانسه و با اعمال تغییرات پیشنهادی آمریکا، روسیه و چین تنظیم شده، تا ساعت ۱۰ صبح به وقت نیویورک تحت فرایند تنفس نهایی قرار گرفته است و در صورت عدم اعتراض اعضا به رای گذاشته می‌شود.",
-"این قطعنامه تایید می‌کند که ماموریت نیروهای یونیفل در ۳۱ دسامبر به پایان می‌رسد، اما اجازه انجام فعالیت‌های محدود را در طول روند عقب‌نشینی به این نیروها می‌دهد. ژن نوئل بارو، وزیر امور خارجه فرانسه، اعلام کرد هدف از این مذاکرات انجام یک خروج مسئولانه و منظم است تا از ایجاد خلا امنیتی جدید در لبنان جلوگیری شود.",
-"نیروهای یونیفل از سال ۱۹۷۸ در جنوب لبنان مستقر هستند، اما شورای امنیت سال گذشته دستور آغاز خروج آن‌ها را در پایان سال ۲۰۲۶ صادر کرد. با وجود درخواست دولت لبنان برای تتمدید ماموریت به دلیل نگرانی از خلا امنیتی پس از درگیری‌های اخیر با اسرائیل، مخالفت آمریکا و اسرائیل باعث شد فرانسه طرحی میانه‌رو برای حفظ برخی وظایف کوتاه‌مدت یونیفل و هموار کردن مسیر پشتیبانی‌های بین‌المللی بعدی ارائه دهد."
-],
-"format_version": 3,
-"short_format": false
+}
 },
 {
-"id": "7ec7d3d0c86c",
-"url": "https://www.defensenews.com/global/europe/2026/12/16/zelenskyy-says-he-would-be-willing-to-step-down-if-russia-ends-the-war/",
-"title": "Zelenskyy says he would be willing to step down if Russia ends the war",
-"summary": "KYIV — Ukrainian President Volodymyr Zelenskyy said on Tuesday he would be willing to step down and not seek re-election if it would end the war with Russia, but he accused Kremlin leader Vladimir Putin of raising “crazy” questions about his legitimacy just to avoid peace talks. Putin, addressing a G20 leaders’ summit in Miami on Monday via video link, said that Ukraine needed a legitimate government before any peace treaty could be signed to end the conflict, which began with Russia’s full-scale invasion of Ukraine in February 2022. Zelenskyy’s five-year term officially ended in 2024, but Ukraine’s martial law forbids holding elections during wartime. Polls have found that most Ukrainians do not want elections until the conflict is over. Organizing a vote would be extremely difficult because much of Ukraine’s territory is occupied and its population displaced. Any election would require a ceasefire of at least 60 to 90 days, Zelenskyy said. But if his departure would really help bring about the end of the war, he was ready to walk away immediately. Related Ukraine’s Zelenskyy says US decisions on Ukraine hard to explain Ukrainian President Volodymyr Zelenskyy laments delayed arms shipments, saying the Trump administration is dragging its feet. “The problem is me or elections? So if the question is me, we can manage it another way,” Zelenskyy told Reuters. “He (Putin) can stop the war. They can give security guarantees. I will go out and will say that I will never go to elections.” However, Zelenskyy said he did not believe that Putin was sincere about wanting to end the war, and he accused the Russian leader of sending “crazy messages” about his government’s legitimacy as a distraction. “He demonstrates that he’s in each day’s search how to find reasons not to end the war,” Zelenskyy said. “Everybody sees it. It can be funny if it’s not about people’s lives. It’s really looking like kindergarten; he’s too old for kindergarten.” ‘Ready for this tango’ The Ukrainian president thanked European leaders for voicing their support at the G20 summit. And he also expressed his gratitude toward U.S. President Donald Trump, who hosted the Miami meeting, for helping to clinch a major prisoner-of-war swap with Russia, which began on Tuesday. Zelenskyy said Trump had urged him in a call on Friday to travel to Moscow to meet with Putin, but he had declined: “I said, ‘Look, it’s not serious … He (Putin) will never come to Kyiv. I will never come to Moscow.'” Zelenskyy said he told Trump he was willing to meet with Putin in any neutral country, or even to hold talks via a video link. Putin, in his video address on Monday, said Russia was ready to work with Ukraine, the United States and Europe on a peace settlement. Upcoming Christmas and New Year ceasefires, also brokered by the U.S. leader, offered an opportunity to move afterwards towards a fresh round of talks, Zelenskyy said. Discussions last month in Abu Dhabi failed to reach any breakthroughs. Related Trump says Turkey made a deal to get rid of Russian S-400 missile defenses President Donald Trump said on Monday that Turkey has made a deal to get rid of its Russian S-400 missile defenses that paves the way for the possible and long-anticipated U.S. sale of F-35 fighter jets to Ankara. However, Ukraine would not surrender the remainder of its eastern Donbas region, he insisted, adding it was “a pity” U.S. officials believed Russia’s promises that it would end the war if Kyiv did so. In recent days, Trump has pressed Zelenskyy to make concessions to reach a peace deal, saying at the G20 meeting in Miami, “It takes two to tango.” “We are ready for this tango,” Zelenskyy said, adding he was willing to compromise by freezing the conflict on its current front line. But, he said, the U.S. found it simpler to push Ukraine towards greater concessions, rather than pressing Putin for a “fair ending” to the war. “It’s not a secret that the United States team is trying to save his (Putin’s) face politically,” Zelenskyy said. “It’s a huge, historical mistake.” No Patriots since September Russia’s advances along the 1,200-km (750-mile) front line have slowed sharply this year. After nearly five years of war, Moscow controls about 20% ​of Ukrainian territory, much of it seized before the full-scale invasion in 2022. Meanwhile, Russia has stepped up its missile and drone attacks on Ukrainian cities since the summer. Zelenskyy said that, since September, the United States has not supplied Ukraine with any more Patriot interceptors, the only weapons in Kyiv’s arsenal capable of stopping Russia’s ballistic missiles. Deliveries of NASAMS, a short- to medium-range air defense system, have also been delayed, he added. “I hope the American side at least will decide … to deliver,” Zelenskyy said, adding he had discussed this with Trump. “We need it for surviving.” Ukraine’s peace negotiators will travel to the border with Belarus on Wednesday with the aim of holding talks with U.S. peace en",
-"ts": 1797417460,
+"id": "ead61c4573b9",
+"url": "https://www.euronews.com/video/2026/12/16/russia-ukraine-prisoner-exchange-continues-with-3404-releases-planned",
+"title": "Russia-Ukraine prisoner exchange continues with 3,404 releases planned",
+"summary": "Freed Russian soldiers celebrated their return to Moscow as Ukrainian prisoners of war arrived in Belarus. The operation is expected to secure the release of 3,404 servicemen from both sides.",
+"ts": 1797419934,
 "date_verified": true,
-"img": "https://one.sightlinemg.com/wp-content/uploads/2026/12/GettyImages-2308180009.jpg",
-"source": "Defense News",
-"country": "آمریکا",
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
 "lang": "انگلیسی",
-"added": 1797417950.7527514,
-"rank": 0,
+"added": 1797420649.9756758,
+"rank": 1,
 "priority": "normal",
-"limited_access": false,
-"fa_title": "اعلام آمادگی زلنسکی برای کناره‌گیری در صورت پایان جنگ با روسیه",
+"update_of": "9cc7843ce041",
+"previous_post": {
+"id": "9cc7843ce041",
+"fa_title": "حملات موشکی جدید روسیه به چند استان اوکراین همزمان با تبادل گسترده اسرا",
 "paras": [
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، اعلام کرد که اگر این اقدام به جنگ با روسیه پایان دهد، حاضر است از سمت خود استعفا دهد و در انتخابات بعدی شرکت نکند. با این حال، وی ولادیمیر پوتین را متهم کرد که برای فرار از مذاکرات صلح، موضوعات بی‌پایه‌ای درباره مشروعیت دولت اوکراین مطرح می‌کند. پوتین پیش‌تر در نشست G20 اعلام کرده بود که پیش از امضای هرگونه پیمان صلح، اوکراین به یک دولت مشروع نیاز دارد.",
-"زلنسکی با اشاره به اینکه پوتین با مطرح کردن ادعاهای گوناگون صرفاً به دنبال یافتن بهانه‌ای برای ادامه جنگ است، تاکید کرد اوکراین حاضر به واگذاری باقی‌مانده مناطق شرقی دونباس نیست. وی همچنین از دونالد ترامپ، رئیس‌جمهور آمریکا، برای میانجی‌گری در تبادل بزرگ اسرا تشکر کرد اما پیشنهاد وی برای سفر به موسکو جهت دیدار با پوتین را رد و اعلام کرد تنها حاضر به دیدار در یک کشور بیطرف یا از طریق ویدیوکنفرانس است.",
-"رئیس‌جمهور اوکراین همچنین هشدار داد که از ماه سپتامبر تاکنون، ایالات متحده هیچ موشک پدافندی پاتریوت جدیدی به اوکراین تحویل نداده است؛ سامانه‌ای که تنها سلاح کی‌یف برای مقابله با موشک‌های بالستیک روسیه محسوب می‌شود. وی افزود تحویل سامانه‌های کوتاه‌برد و میان‌برد ناسامس نیز با تاخیر مواجه شده و اوکراین برای بقای خود به دریافت این تجهیزات حیاتی نیاز مبرم دارد."
-],
-"format_version": 3,
-"short_format": false
+"همزمان با آغاز بزرگ‌ترین فرآیند تبادل اسرای جنگی میان روسیه و اوکراین با میانجی‌گری آمریکا، ارتش روسیه حملات موشکی جدیدی را علیه زیرساخت‌های اوکراین انجام داد. این حملات علاوه بر کی‌یف، مناطق دنیپروپتروفسک، زاپروژیا و کیرووهراد را نیز هدف قرار داد و دست‌کم ۱۱ کشته و ۲۰ مجروح برجای گذاشت.",
+"وزارت دفاع روسیه اعلام کرد در این حملات یک پست توزیع برق در کی‌یف و یک پالایشگاه نفت در استان سومی را هدف قرار داده است. ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، مسکو را به تلاش برای تخریب روند مذاکرات صلح متهم کرد و خواستار افزایش حمایت‌های بین‌المللی از کشورش شد.",
+"این حملات موشکی در حالی صورت گرفت که نمایندگان ویژه رئیس‌جمهور ترامپ برای نظارت بر مرحله نهایی تبادل صدها اسیر وارد بلاروس شده‌اند. در نخستین مرحله این توافق که در ابوظبی نهایی شد، بیش از ۵۰۰ اسیر از دو طرف در منطقه مرزی بلاروس آزاد شدند."
+]
+}
 },
+{
+"id": "9d4bf1868b9c",
+"url": "https://www.euronews.com/video/2026/12/16/its-easy-and-it-hurts-why-hackers-are-targeting-europes-essential-services",
+"title": "'It's easy and it hurts': Why hackers are targeting Europe’s essential services",
+"summary": "Cyberattacks on essential services like supermarkets and blood banks are becoming increasingly frequent. With suspicion falling on hacking groups linked to Russia, Iran and China, we ask cybersecurity expert Jérémy Grandclaudon how prepared Europe is to confront this growing threat.",
+"ts": 1797420103,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797420649.9756792,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "41e1b586f1ef",
+"url": "https://www.euronews.com/2026/12/16/finland-to-boost-counter-drone-capability-with-new-system-on-border-with-russia",
+"title": "Finland to boost counter-drone capability with new system on border with Russia",
+"summary": "Finland shares a 1,340-kilometre border with Russia and ended decades of neutrality by joining the NATO military alliance in 2023.",
+"ts": 1797420102,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797420649.975681,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "971dcd79424b",
+"url": "https://www.arabnews.com/middle-east/liberia-considers-joining-stabilization-force-for-gaza-after-delegation-visits-israel-3016688",
+"title": "Liberia considers joining stabilization force for Gaza after delegation visits Israel",
+"summary": "Liberia is weighing the prospect of joining an international stabilization force in Gaza following a visit by a military delegation to Israel. The discussions aimed to explore Liberia’s potential contributions and coordination of humanitarian efforts.",
+"ts": 1797419954.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797420649.975682,
+"rank": 4,
+"priority": "normal"
+}
+],
+"ready": [
 {
 "id": "3dddce6c39ee",
 "url": "https://www.france24.com/en/video/20261216-hundreds-of-thousands-flee-as-fighting-between-houthis-and-s-arabia-intensifies",
@@ -3725,9 +3739,6 @@
 }
 ],
 "posted_titles": [
-"Trump ‘totally rejects’ global AI rules, favours US-China approach",
-"US government presses forward with deportations to Iran",
-"Iran war live: Tehran moves to ‘break’ US blockade as orders go out",
 "Trump Says He Doesn’t Want To Make Money From G20 Leaders Staying At His Resort",
 "G20 declaration fails to mention ‘Ukraine’ for first time since full-scale war began",
 "Grand jury refused to indict ex-FBI chief Comey in classified leak case, prosecutor says",
@@ -3784,11 +3795,14 @@
 "France circulates final Lebanon peacekeeping resolution eyeing Thursday UN vote",
 "Families of Sailors Killed in the Strait of Hormuz Face Hurdles to Bring Them Home",
 "Iranian analysts say new protests are possible as living costs soar",
-"Indian firm unveils system to defend bases from drone swarms"
+"Indian firm unveils system to defend bases from drone swarms",
+"UN Says Attacks On Ukraine Intensify As Russia Raises Defense Budget",
+"France circulates final Lebanon resolution eyeing Thursday UN vote",
+"Zelenskyy says he would be willing to step down if Russia ends the war"
 ],
 "usage": {
 "day": "2026-12-16",
-"gemini-3.1-flash-lite": 15,
+"gemini-3.1-flash-lite": 16,
 "gemini-3.6-flash": 6
 },
 "exhausted": {},
@@ -3812,37 +3826,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "10ceae85823f",
-"source": "France 24",
-"fa_title": "مخالفت دونالد ترامپ با مقررات جهانی هوش مصنوعی",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، درخواست‌ها برای وضع مقررات بین‌المللی در حوزه هوش مصنوعی را رد کرد. او تأکید کرد که واشنگتن و پکن باید در تعیین چارچوب‌های حفاظتی این فناوری پیشگام باشند.",
-"این موضع‌گیری ترامپ، او را در برابر سایر رهبران گروه ۲۰ قرار داده است که نسبت به سرعت رشد هوش مصنوعی و خطرات ناشی از آن هشدار می‌دهند."
-],
-"fingerprint": "8fdf89e67799ae1b7294fc29155ded28d6e9d8f334e06642018e9202feeb1dec"
-},
-{
-"id": "e2e3e873deec",
-"source": "The New Arab",
-"fa_title": "ادامه پروازهای اخراج پناهجویان ایرانی از آمریکا",
-"paras": [
-"یک پرواز حامل پناهجویان ایرانی، بامداد سه‌شنبه از لوئیزیانا به مقصد عمان برخاست. این هواپیما که ظرفیت ۱۴ نفر را دارد، نخستین گروه اخراجی‌ها پس از آغاز جنگ ایران و اسرائیل در فوریه را حمل می‌کند.",
-"وکلای مدافع این افراد، این اقدام دولت ترامپ را با وجود هشدارهای حقوقی و شرایط امنیتی، شکنجه روانی خوانده‌اند. این در حالی است که تلاش‌های قبلی برای اخراج این افراد از طریق پاکستان با شکست مواجه شده بود."
-],
-"fingerprint": "3b3450f34c58f63c5acdec4f843cfddc7e4c0577d6db83847d88465a0f3a94fa"
-},
-{
-"id": "92d787f66c78",
-"source": "Al Jazeera",
-"fa_title": "آغاز اقدامات برای شکستن محاصره دریایی آمریکا",
-"paras": [
-"محسن رضایی، رئیس دبیرخانه شورای عالی هماهنگی اقتصادی سران قوا، اعلام کرد که اقدامات برای شکستن محاصره دریایی آمریکا آغاز شده است. وی تأکید کرد که نیروهای مسلح دستورات لازم را دریافت کرده و این مراحل را طبق زمان‌بندی مشخص اجرا خواهند کرد.",
-"در همین حال، سپاه پاسداران انقلاب اسلامی با انتقاد از عملکرد واشنگتن، اعلام کرد که ایالات متحده به تعهدات خود برای تضمین امنیت کشتیرانی پایبند نیست.",
-"سپاه پاسداران همچنین واشنگتن را متهم کرد که با اعمال فشار بر مالکان نفت‌کش‌ها، آن‌ها را وادار به پذیرش ریسک‌های امنیتی کرده که خودِ آمریکا عامل ایجاد آن بوده است."
-],
-"fingerprint": "a1e77e97e673df83c82e7ab5577a526313b1c893ea652c9f3bd73f11343ff4d2"
-},
 {
 "id": "2a7a99b7b909",
 "source": "Forbes",
@@ -4451,6 +4434,37 @@
 "این سامانه در نسخه‌های قابل حمل توسط سرباز، نصب روی خودرو و سایت‌های ثابت ارائه شده است. توسعه این فناوری در هند پس از درگیری‌های سال ۲۰۲۵ با پاکستان و مواجهه با موج‌های پهپادی صورت گرفته که در آن هندی‌ها از طیف گسترده‌ای از موشک‌های پدافندی استفاده کردند."
 ],
 "fingerprint": "38a073ee80f4181157de49014ae61ba6a559675cdb8ff02f5f4440ce08fd652f"
+},
+{
+"id": "17bb2ca80563",
+"source": "Forbes",
+"fa_title": "افزایش حملات به اوکراین هم‌زمان با تصویب بودجه دفاعی رکوردشکن روسیه",
+"paras": [
+"سازمان ملل متحد از شدت گرفتن حملات به اوکراین در طول سال ۲۰۲۶ خبر داده است. در همین حال، ولادیمیر پوتین، رئیس‌جمهور روسیه، بودجه دفاعی بی‌سابقه‌ای را برای سال ۲۰۲۷ امضا کرده است."
+],
+"fingerprint": "930331437d5730580f2dfe2f9c1a35f42743c2b06ff8bda83b5a9412835dbb87"
+},
+{
+"id": "bc36efca3c6e",
+"source": "Al-Monitor",
+"fa_title": "ارائه پیش‌نویس نهایی قطعنامه خروج نیروهای سازمان ملل از لبنان توسط فرانسه",
+"paras": [
+"شورای امنیت سازمان ملل متحد خود را برای رای‌گیری درباره پیش‌نویس اصلاح‌شده قطعنامه خروج نیروهای حافظ صلح (یونیفل) از لبنان آماده می‌کند. این متن جدید که توسط فرانسه و با اعمال تغییرات پیشنهادی آمریکا، روسیه و چین تنظیم شده، تا ساعت ۱۰ صبح به وقت نیویورک تحت فرایند تنفس نهایی قرار گرفته است و در صورت عدم اعتراض اعضا به رای گذاشته می‌شود.",
+"این قطعنامه تایید می‌کند که ماموریت نیروهای یونیفل در ۳۱ دسامبر به پایان می‌رسد، اما اجازه انجام فعالیت‌های محدود را در طول روند عقب‌نشینی به این نیروها می‌دهد. ژن نوئل بارو، وزیر امور خارجه فرانسه، اعلام کرد هدف از این مذاکرات انجام یک خروج مسئولانه و منظم است تا از ایجاد خلا امنیتی جدید در لبنان جلوگیری شود.",
+"نیروهای یونیفل از سال ۱۹۷۸ در جنوب لبنان مستقر هستند، اما شورای امنیت سال گذشته دستور آغاز خروج آن‌ها را در پایان سال ۲۰۲۶ صادر کرد. با وجود درخواست دولت لبنان برای تتمدید ماموریت به دلیل نگرانی از خلا امنیتی پس از درگیری‌های اخیر با اسرائیل، مخالفت آمریکا و اسرائیل باعث شد فرانسه طرحی میانه‌رو برای حفظ برخی وظایف کوتاه‌مدت یونیفل و هموار کردن مسیر پشتیبانی‌های بین‌المللی بعدی ارائه دهد."
+],
+"fingerprint": "49fa40b064650469313c552ac4c3d233be60a3a339bfabe5b938625221e76e1e"
+},
+{
+"id": "7ec7d3d0c86c",
+"source": "Defense News",
+"fa_title": "اعلام آمادگی زلنسکی برای کناره‌گیری در صورت پایان جنگ با روسیه",
+"paras": [
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، اعلام کرد که اگر این اقدام به جنگ با روسیه پایان دهد، حاضر است از سمت خود استعفا دهد و در انتخابات بعدی شرکت نکند. با این حال، وی ولادیمیر پوتین را متهم کرد که برای فرار از مذاکرات صلح، موضوعات بی‌پایه‌ای درباره مشروعیت دولت اوکراین مطرح می‌کند. پوتین پیش‌تر در نشست G20 اعلام کرده بود که پیش از امضای هرگونه پیمان صلح، اوکراین به یک دولت مشروع نیاز دارد.",
+"زلنسکی با اشاره به اینکه پوتین با مطرح کردن ادعاهای گوناگون صرفاً به دنبال یافتن بهانه‌ای برای ادامه جنگ است، تاکید کرد اوکراین حاضر به واگذاری باقی‌مانده مناطق شرقی دونباس نیست. وی همچنین از دونالد ترامپ، رئیس‌جمهور آمریکا، برای میانجی‌گری در تبادل بزرگ اسرا تشکر کرد اما پیشنهاد وی برای سفر به موسکو جهت دیدار با پوتین را رد و اعلام کرد تنها حاضر به دیدار در یک کشور بیطرف یا از طریق ویدیوکنفرانس است.",
+"رئیس‌جمهور اوکراین همچنین هشدار داد که از ماه سپتامبر تاکنون، ایالات متحده هیچ موشک پدافندی پاتریوت جدیدی به اوکراین تحویل نداده است؛ سامانه‌ای که تنها سلاح کی‌یف برای مقابله با موشک‌های بالستیک روسیه محسوب می‌شود. وی افزود تحویل سامانه‌های کوتاه‌برد و میان‌برد ناسامس نیز با تاخیر مواجه شده و اوکراین برای بقای خود به دریافت این تجهیزات حیاتی نیاز مبرم دارد."
+],
+"fingerprint": "cda1c794a5a5b98d57dd133fc16eb368d519e3962fbc0600f6d60f5cc25dd418"
 }
 ],
 "uncertain": [
@@ -5108,9 +5122,9 @@
 }
 ],
 "sent_times": [
-1797418866.10869,
-1797418868.676466,
-1797418871.2586474
+1797420650.5049887,
+1797420652.8647947,
+1797420655.2708666
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
