@@ -1,14 +1,5 @@
 {
 "seen": {
-"ccb6d3c1cc14": 1797153337.3899996,
-"16fa8f5d0fbf": 1797153337.3900044,
-"53e34e148634": 1797153337.3901188,
-"08f37ebe0bfb": 1797153338.1996653,
-"94953fbccd56": 1797153338.199667,
-"4cdf97037a56": 1797153338.1996677,
-"ae09116123bc": 1797153338.1996682,
-"7b51a1de0438": 1797153338.1996686,
-"d8e2db3ec5b3": 1797153338.199669,
 "47281a32a178": 1797154248.372659,
 "125f1c821d74": 1797154248.3730295,
 "35e63d008a56": 1797154249.9447367,
@@ -3214,9 +3205,71 @@
 "53bdb42f3aac": 1797411650.201191,
 "c22ab5e8ca2d": 1797411650.201192,
 "6e399e5a4603": 1797411658.7243214,
-"63e1fd7817ef": 1797411658.7243226
+"63e1fd7817ef": 1797411658.7243226,
+"c4c5d7b58f74": 1797412539.8501394,
+"9cc7843ce041": 1797412539.8501406,
+"1b025cc936eb": 1797412539.8501415,
+"288a1693a154": 1797412539.850142,
+"1bdeff9c0e9a": 1797412539.8501422,
+"d5633d77abc1": 1797412539.850143
 },
-"pending": [],
+"pending": [
+{
+"id": "9cc7843ce041",
+"url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+"title": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+"summary": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
+"ts": 1797412313,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797412539.850128,
+"rank": 0,
+"priority": "urgent",
+"update_of": "b34c32b1a379",
+"previous_post": {
+"id": "b34c32b1a379",
+"fa_title": "افزایش تلفات حملات موشکی روسیه به کی‌یف همزمان با تبادل اسرا",
+"paras": [
+"حملات موشکی اخیر روسیه به پایتخت اوکراین منجر به کشته شدن دست‌کم ۱۲ نفر شد. در این حملات که با واکنش تند مقامات اوکراینی همراه بود، ۹ نفر نیز به شدت مجروح شدند که سه تن از آنان کودک هستند.",
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، مسکو را به تضعیف تلاش‌های صلح متهم کرد. این حملات در حالی صورت گرفت که فرآیند تبادل گسترده اسرا میان روسیه و اوکراین با حمایت ایالات متحده در جریان بوده است.",
+"اطلاعات جدید نشان می‌دهد که آمار تلفات نسبت به گزارش‌های اولیه افزایش یافته و به ۱۲ کشته رسیده است، در حالی که پیش‌تر گزارش‌ها از کشته شدن ۷ نفر حکایت داشتند."
+]
+}
+},
+{
+"id": "c4c5d7b58f74",
+"url": "https://defence-blog.com/u-s-army-asks-industry-for-a-common-lasso-drone-controller/",
+"title": "U.S. Army asks industry for a common LASSO drone controller",
+"summary": "The U.S. Army is looking for a single controller that soldiers could use to operate loitering munitions built by different manufacturers, opening a new area of competition within its LASSO strike drone program. Army Contracting Command at Aberdeen Proving Ground, Maryland, outlined the plan in a request for information issued on December 15 under the […]",
+"ts": 1797412458,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797412539.8501356,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "1bdeff9c0e9a",
+"url": "https://www.aljazeera.com/news/2026/12/16/mapping-the-growing-threats-facing-mosques-across-the-us?traffic_source=rss",
+"title": "Mapping the growing threats facing mosques across the US",
+"summary": "Attacks and threats have more than doubled this year, most recently with a gunman killing a volunteer in Milwaukee.",
+"ts": 1797411393,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797412539.8501382,
+"rank": 2,
+"priority": "normal"
+}
+],
 "ready": [
 {
 "id": "f0489e0d114b",
@@ -3378,7 +3431,7 @@
 ],
 "usage": {
 "day": "2026-12-16",
-"gemini-3.1-flash-lite": 5,
+"gemini-3.1-flash-lite": 6,
 "gemini-3.6-flash": 4
 },
 "exhausted": {},
