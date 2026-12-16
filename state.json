@@ -1,7 +1,5 @@
 {
 "seen": {
-"e22db4233880": 1797138054.2229927,
-"d9124c20c65b": 1797138054.2229948,
 "931e3313f33e": 1797138943.9730525,
 "f2dc68ae188e": 1797138944.8610013,
 "68f1afbfd230": 1797138944.8610024,
@@ -3193,12 +3191,15 @@
 "157834bff1c5": 1797396332.7304113,
 "4681ff5a2730": 1797396342.1948345,
 "9619484387d8": 1797396342.1948352,
-"5260f22b3853": 1797396342.1948354
+"5260f22b3853": 1797396342.1948354,
+"e7c98a171ce9": 1797397263.2294674,
+"a394e5e7b1ca": 1797397268.5707889,
+"af5b6ae038e1": 1797397268.5707898,
+"9ae8bc405815": 1797397268.57079
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Turkey will 'quickly receive' F-35 warplanes, Trump says",
 "Iran briefly arrests woman activist critical of hijab relaxation: reports",
 "Iran-backed Kataib Hezbollah brigades ordered to disband by Iraqi PM, marked as outlaws",
 "Leaders sign historic Trump Route Accords Declaration to reinforce key Eurasian transit project",
@@ -3257,11 +3258,12 @@
 "General Atomics bets $600 million of its own money to restart Reaper fleet production",
 "Trump expresses openness to holding AI guardrail talks but denies urgency for overregulation",
 "'Join Abraham Accords': Pro-Qatar campaign by Netanyahu associates pushed for normalization with Israel",
-"Tech firms say they busted recruitment campaign for Russia’s war in Ukraine"
+"Tech firms say they busted recruitment campaign for Russia’s war in Ukraine",
+"US confirms it has renewed $20 billion currency swap lifeline for Argentina as debt default fears mount"
 ],
 "usage": {
 "day": "2026-12-15",
-"gemini-3.1-flash-lite": 89,
+"gemini-3.1-flash-lite": 91,
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash-lite": 9,
@@ -3294,17 +3296,6 @@
 "flash": "gemini-3.7-flash"
 },
 "posted_events": [
-{
-"id": "af900e84b060",
-"source": "Middle East Eye",
-"fa_title": "جزئیات جدید ترامپ از تحویل سریع اف-۳۵ و فروش اس-۴۰۰ ترکیه به کشور ثالث",
-"paras": [
-"دونالد ترامپ در حاشیه اجلاس گروه ۲۰ به رجب طیب اردوغان گفت که ترکیه تعداد زیادی جنگنده اف-۳۵ را که پیش‌تر ساخته شده‌اند به‌سرعت دریافت خواهد کرد، زیرا این کشور به‌طور کامل واجد شرایط شناخته شده است.",
-"ترامپ تایید کرد که ترکیه سامانه‌های اس-۴۰۰ روسی را فروخته یا به کشور دیگری واگذار کرده است. طبق گزارش‌های منتشر شده، ترکیه توافق کرده این سامانه‌ها را به اندونزی بفروشد.",
-"این خروج کامل سامانه‌های اس-۴۰۰ از در اختیار داشتن ترکیه، گام نهایی برای پایان دادن به پرونده چندساله میان این دو عضو ناتو محسوب می‌شود."
-],
-"fingerprint": "efd25c8dd62116e9dab7d22ab2eb54e5424bbbee5f389920b3a987f79645d75a"
-},
 {
 "id": "f58fc7c8d5b7",
 "source": "Arab News",
@@ -3918,6 +3909,17 @@
 "بر اساس برآوردهای اوپن‌ای‌آی، این شبکه از سال ۲۰۲۵ تاکنون حدود ۷۰ نفر را جذب کرده است. آنتروپیک نیز اعلام کرد شواهدی در اختیار دارد که نشان می‌دهد دست‌کم ۶۱ نفر برای دریافت ویزا اقدام کرده، ۱۵ نفر به روسیه سفر کرده و یک نفر نیز به عضویت نیروهای مسلح روسیه درآمده است. این شرکت‌ها اعلام کردند حساب‌های کاربری مرتبط با این عملیات را به دلیل نقض قوانین خدمات خود مسدود کرده‌اند."
 ],
 "fingerprint": "4cd1cd9e308cd0d92acc31a51fce675eaf7d82c6cd67209513db9d11ed4b24f2"
+},
+{
+"id": "af5b6ae038e1",
+"source": "Euronews",
+"fa_title": "تمدید خط اعتباری ۲۰ میلیارد دلاری آمریکا برای آرژانتین",
+"paras": [
+"دولت دونالد ترامپ خط اعتباری سوآپ ارزی ۲۰ میلیارد دلاری خود با آرژانتین را تا زمان برگزاری انتخابات ریاست‌جمهوری سال آینده این کشور تمدید کرد. اسکات بسنت، وزیر خزانه‌داری آمریکا، در حاشیه اجلاس گروه ۲۰ در فلوریدا، این تمدید را در راستای حمایت از دولت خاویر میلی، رئیس‌جمهور آرژانتین و متحد نزدیک ترامپ، تأیید کرد.",
+"این توافق به بانک مرکزی آرژانتین امکان می‌دهد تا در صورت بروز بحران ارزی و برای دفاع از ارزش پزو، به دلار دسترسی پیدا کند، هرچند استفاده از این منابع نیازمند تأیید نهایی واشنگتن است. لوئیس کاپوتو، وزیر اقتصاد آرژانتین، اعلام کرد که این تمدید تا اکتبر سال آینده اعتبار دارد و هدف آن ایجاد اطمینان در بازارهای مالی در مواجهه با فشارهای بدهی است.",
+"این اقدام در حالی صورت می‌گیرد که اقتصاد آرژانتین با رکود و افزایش هزینه‌های استقراض دست‌وپنج نرم می‌کند و دولت میلی برای بازپرداخت بیش از ۲۰ میلیارد دلار بدهی در سال آینده تحت فشار است. همزمان، صندوق بین‌المللی پول نیز با تأیید آخرین بررسی برنامه وام ۲۰ میلیارد دلاری خود، حدود ۹۰۰ میلیون دلار دیگر را برای آرژانتین آزاد کرد."
+],
+"fingerprint": "199c640de24ecd12a00d6af1350724e80f4c5fba7777de0e0239983a68e81ab1"
 }
 ],
 "uncertain": [
@@ -4575,9 +4577,7 @@
 }
 ],
 "sent_times": [
-1797395455.5942056,
-1797395458.1784241,
-1797396345.0724123
+1797397275.311666
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
