@@ -1,14 +1,5 @@
 {
 "seen": {
-"567e001eed7a": 1797234336.2591307,
-"1f4a8046d8b2": 1797234336.2591314,
-"3e6791796aaa": 1797234336.2591321,
-"c8f4f34f3097": 1797234336.2591326,
-"b2b210a4f8f6": 1797234336.2591329,
-"578c39aa64be": 1797234336.259133,
-"8bdb0ff903e5": 1797234336.2591333,
-"5dbc036a7201": 1797234336.2591336,
-"2b1d6d46112f": 1797234336.259134,
 "2708915aa238": 1797235256.3737714,
 "666b32b85d46": 1797235256.3737726,
 "162caf2acfaf": 1797235256.3737738,
@@ -3444,7 +3435,13 @@
 "78f972baec41": 1797492656.0572019,
 "2ad85debe146": 1797492656.0572023,
 "8f4669c3fb2d": 1797492656.057203,
-"9566e189ef52": 1797492656.057204
+"9566e189ef52": 1797492656.057204,
+"71c71d69458f": 1797493550.0121255,
+"937b5afbb59a": 1797493550.0121262,
+"44b1f91b2d13": 1797493550.012127,
+"f3e48d66dc71": 1797493550.0121276,
+"32ee26d6d52e": 1797493550.0121284,
+"65712f2e0870": 1797493550.0121288
 },
 "pending": [
 {
@@ -3460,6 +3457,66 @@
 "lang": "انگلیسی",
 "added": 1797492656.0571966,
 "rank": 8,
+"priority": "normal"
+},
+{
+"id": "32ee26d6d52e",
+"url": "https://nypost.com/2026/12/17/us-news/us-warns-americans-in-one-nation-of-aerial-attack-threats-stay-away-from-glass-doors/",
+"title": "US warns Americans in one nation of aerial attack threats: ‘Stay away from glass doors’",
+"summary": "Security alert cited escalating threats from Iran and Iranian-backed Houthis.",
+"ts": 1797493059,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152431071.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797493550.012116,
+"rank": 0,
+"priority": "urgent"
+},
+{
+"id": "44b1f91b2d13",
+"url": "https://defence-blog.com/eu-to-spend-43-million-on-european-made-laser-weapons/",
+"title": "EU to spend $43 million on European-made laser weapons",
+"summary": "The European Commission plans to spend $43 million (€40 million) on high-power laser weapons built on European technology, part of an effort to counter drones without depending on foreign suppliers. The money is included in the European Defence Fund’s 2027 program, adopted Wednesday, which supports joint weapons research and development by companies and institutes from […]",
+"ts": 1797493263,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797493550.0121217,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "937b5afbb59a",
+"url": "https://nosi.org/2026/12/17/uk-to-train-ukrainian-pilots-on-german-submarine-hunting-helicopters/",
+"title": "UK to Train Ukrainian Pilots on German Submarine-Hunting Helicopters",
+"summary": "United24 – Ukrainian pilots are set to undergo training in the United Kingdom on German Westland Sea Lynx Mk 88A naval helicopters ahead of their planned transfer to Ukraine. (Thanks to Alain)",
+"ts": 1797493419,
+"date_verified": true,
+"img": "https://2.gravatar.com/avatar/b788c136c272484654e7bee8b3787971bce7784a708e3dff6f3825ea2f5c4412?s=96&d=identicon&r=G",
+"source": "NOSI",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797493550.0121233,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "71c71d69458f",
+"url": "https://nosi.org/2026/12/17/his-majestys-canadian-ship-regina-returns-from-operations-horizon-and-neon/",
+"title": "His Majesty’s Canadian Ship Regina returns from Operations HORIZON and NEON",
+"summary": "ReadyAyeReady – On December 15, 2026 , His Majesty’s Canadian Ship (HMCS) Regina returned to its home port of Esquimalt, British Columbia, following a six-month deployment to the Indo-Pacific region in support of Operations HORIZON and NEON.",
+"ts": 1797493493,
+"date_verified": true,
+"img": "https://2.gravatar.com/avatar/b788c136c272484654e7bee8b3787971bce7784a708e3dff6f3825ea2f5c4412?s=96&d=identicon&r=G",
+"source": "NOSI",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797493550.012124,
+"rank": 3,
 "priority": "normal"
 }
 ],
@@ -3648,7 +3705,7 @@
 ],
 "usage": {
 "day": "2026-12-16",
-"gemini-3.1-flash-lite": 84,
+"gemini-3.1-flash-lite": 85,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 2,
 "gemini-3.8-flash": 7,
