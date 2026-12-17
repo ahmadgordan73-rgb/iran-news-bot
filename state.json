@@ -1,14 +1,5 @@
 {
 "seen": {
-"4f5ed1e559c3": 1797264935.0946414,
-"7710aac72718": 1797264940.6064484,
-"ec811a4e2bb6": 1797264940.6064494,
-"b416681dc6c4": 1797264940.60645,
-"f6c7382a7683": 1797264940.6064508,
-"0481f42773d7": 1797264940.6064515,
-"9de08d9ec62f": 1797264940.6064517,
-"b00aba4a0d71": 1797264940.6064525,
-"597868bc40fc": 1797264940.6064527,
 "d273902a7c6c": 1797265842.7178874,
 "32d81623555c": 1797265842.7182417,
 "b8af66ed3093": 1797265842.7184083,
@@ -3555,7 +3546,14 @@
 "bc9794dfb94a": 1797523263.6394672,
 "b95c9d076cbf": 1797523263.6394675,
 "1975feacad8d": 1797523263.6394682,
-"b3dda9b1c083": 1797523263.639469
+"b3dda9b1c083": 1797523263.639469,
+"217fa8588ba5": 1797524148.0757725,
+"1705b1fb26f8": 1797524148.0757737,
+"b3f5eba02df6": 1797524148.0757742,
+"a5500e842a4b": 1797524148.0757744,
+"e985e9aee80a": 1797524148.0757747,
+"a92822209ebb": 1797524148.075775,
+"5e5f07106023": 1797524148.0757759
 },
 "pending": [
 {
@@ -3954,21 +3952,6 @@
 "priority": "normal"
 },
 {
-"id": "b4eef7a5bff3",
-"url": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
-"title": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
-"summary": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
-"ts": 1797502211,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797503453.2269187,
-"rank": 3,
-"priority": "normal"
-},
-{
 "id": "12343f72980e",
 "url": "https://www.defensenews.com/video/2026/12/17/hegseth-announces-expansion-of-drone-dominance-program-to-8-categories/",
 "title": "Hegseth announces expansion of Drone Dominance program to 8 categories",
@@ -4218,21 +4201,6 @@
 "priority": "normal"
 },
 {
-"id": "74c9ac4e9787",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/far-right-group-submits-plans-new-israeli-settlement-sheikh-jarrah-0",
-"title": "Far-right group submits plans for new Israeli settlement in Sheikh Jarrah",
-"summary": "Far-right group submits plans for new Israeli settlement in Sheikh Jarrah A far-right Israeli settler organisation has submitted plans to establish a new settlement in Sheikh Jarrah, a Palestinian neighbourhood in occupied East Jerusalem. Haaretz reported on Wednesday that Amana, a group which is sanctioned by the UK, the European Union, Australia and Canada, submitted plans - including drawings - to the Jerusalem municipality to build 122 housing units near the historic residence of Jerusalem's former grand mufti Amin al-Husseini. The proposed development would involve demolishing several existing structures near Husseini's residence, while the historic building itself would be converted into a synagogue or kindergarten. According to Haaretz, Amana plans to construct three buildings of five, 10 and 12 storeys, all of which would house Israeli settlers. The Jerusalem municipality is due to discuss the plans next week, it reported. Read more: Far-right group submits plans for new Israeli settlement in Sheikh Jarrah",
-"ts": 1797502077,
-"date_verified": true,
-"img": "",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797502538.4275842,
-"rank": 4,
-"priority": "normal"
-},
-{
 "id": "a7f0de466ca7",
 "url": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says",
 "title": "US to indict Alice Huang, Chinese businesswoman in Nvidia scandal, commerce secretary says",
@@ -4379,21 +4347,6 @@
 "country": "اسرائیل",
 "lang": "انگلیسی",
 "added": 1797506139.760825,
-"rank": 5,
-"priority": "normal"
-},
-{
-"id": "b51c2479aadb",
-"url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
-"title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-"summary": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
-"ts": 1797502049,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797503453.2269213,
 "rank": 5,
 "priority": "normal"
 },
@@ -4801,7 +4754,8 @@
 "gemini-3.5-flash": 3,
 "gemini-3.6-flash": 4,
 "gemini-3.7-flash": 1,
-"gemini-3.8-flash": 1
+"gemini-3.8-flash": 1,
+"gemini-3.5-flash-lite": 1
 },
 "exhausted": {
 "gemini-3.6-flash": true
@@ -4822,7 +4776,7 @@
 },
 "last_alert": 1797506140.502769,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
