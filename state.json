@@ -1,8 +1,5 @@
 {
 "seen": {
-"204f835fffef": 1797228059.6157813,
-"40c48f7d4d8d": 1797228062.197987,
-"03467cb53e8b": 1797228062.1979883,
 "617d6ef7be4d": 1797228937.335177,
 "f3291855738d": 1797228937.3351786,
 "05436d5160aa": 1797228937.3351793,
@@ -3458,12 +3455,14 @@
 "cb492cb44d28": 1797486352.390299,
 "3d9b726b7403": 1797486352.3902996,
 "41f9a606b887": 1797486352.390302,
-"b5e0e8ab8fa7": 1797486352.3903024
+"b5e0e8ab8fa7": 1797486352.3903024,
+"09694ced3cd7": 1797487257.7605135,
+"cb1ce8fc09b1": 1797487257.7605147,
+"6580e2b8d40c": 1797487257.760515
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"UKMTO reports debris falling near UAE’s Fujairah anchorage",
 "Israeli army preventing Syrian ambulances from reaching UN position",
 "Death toll from Israeli strike on UN peacekeepers rises to three",
 "Israeli shelling kills three UN peacekeepers in southern Syria",
@@ -3522,7 +3521,8 @@
 "Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says",
 "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
 "Iraqi PM escalates crackdown on powerful Iran-backed militia, ordering 3 brigades to disband",
-"Nepal calls for immediate investigation into shell fired by IDF that killed four UN peacekeepers"
+"Nepal calls for immediate investigation into shell fired by IDF that killed four UN peacekeepers",
+"Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups"
 ],
 "usage": {
 "day": "2026-12-16",
@@ -3531,7 +3531,7 @@
 "gemini-3.5-flash": 2,
 "gemini-3.8-flash": 7,
 "gemini-3.7-flash": 1,
-"gemini-3.5-flash-lite": 26
+"gemini-3.5-flash-lite": 28
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3559,17 +3559,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "fff304a76aed",
-"source": "Middle East Eye",
-"fa_title": "گزارش سازمان تجارت دریایی بریتانیا از سقوط اشیاء ناشناس در نزدیکی فجیره",
-"paras": [
-"سازمان تجارت دریایی بریتانیا (UKMTO) روز سه‌شنبه از دریافت گزارش‌هایی مبنی بر وقوع حادثه‌ای در نزدیکی لنگرگاه فجیره در امارات متحده عربی خبر داد.",
-"طبق اعلام این سازمان، چندین کشتی گزارش داده‌اند که بقایای اشیاء ناشناسی بر روی عرشه آن‌ها سقوط کرده است. این حادثه منجر به وارد آمدن خسارات جزئی به این شناورها شده است.",
-"سازمان تجارت دریایی بریتانیا جزئیات بیشتری درباره ماهیت این اشیاء یا عامل پرتاب آن‌ها ارائه نکرده و تحقیقات در این زمینه در جریان است. هشدارهای امنیتی لازم به شناورهای عبوری از این منطقه داده شده است."
-],
-"fingerprint": "3dc59021b6e4e135ed95f60c3b33222a8030b2afd0f8da2793394506ec822b7c"
-},
 {
 "id": "260dfb672e5d",
 "source": "Middle East Eye",
@@ -4182,6 +4171,17 @@
 "بر اساس اعلام ارتش نپال، علاوه بر کشته‌شدگان، ۱۱ صلح‌بان دیگر این کشور نیز در جریان حمله زخمی شده‌اند که برخی از آن‌ها برای درمان به بیمارستان‌های اسرائیل منتقل شده‌اند. ارتش اسرائیل ضمن ابراز تأسف و اعلام اینکه این حمله غیرعمدی بوده، دستور تحقیق درباره آن را صادر کرده است."
 ],
 "fingerprint": "48df413eaa7f52aae886da29f32b581c742e7d6eed98085a38484938dce5aa5a"
+},
+{
+"id": "6580e2b8d40c",
+"source": "Al Jazeera",
+"fa_title": "تشدید تنش‌ها در عراق پس از دستور انحلال سه تیپ کتائب حزب‌الله",
+"paras": [
+"علی الزیدی، نخست‌وزیر عراق، در ادامه تلاش‌ها برای مهار گروه‌های مسلح و انحصار قدرت در دست دولت، دستور انحلال سه تیپ وابسته به گروه کتائب حزب‌الله را صادر کرد. این تصمیم پس از آن اتخاذ شد که این گروه از تخلیه منطقه جرف الصخر سر باز زد.",
+"نخست‌وزیر عراق از نیروهای این تیپ‌ها خواسته است تا به سازمان الحشد الشعبی (نیروهای بسیج مردمی) ملحق شوند. این اقدام دولت بغداد با واکنش‌های متفاوتی در سپهر سیاسی عراق مواجه شده و شکاف‌هایی را در میان احزاب چارچوب هماهنگی شیعی ایجاد کرده است.",
+"با وجود نارضایتی برخی جریان‌های سیاسی و حزب کتائب حزب‌الله، دولت بغداد تأکید کرده است که انحصار استفاده از زور باید منحصراً در اختیار دولت باشد. در مقابل، این سیاست‌ها با استقبال گسترده مردمی و حمایت چهره‌هایی چون مقتدی صدر مواجه شده است."
+],
+"fingerprint": "cd128798c897a19449a68f7ebcfd10482d0c76d592acc0eafa22cdfbcb339915"
 }
 ],
 "uncertain": [
@@ -4894,7 +4894,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797487260.3827577
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
