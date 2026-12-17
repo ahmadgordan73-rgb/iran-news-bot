@@ -1,17 +1,5 @@
 {
 "seen": {
-"86609b6c19cd": 1797258644.7527888,
-"41ddc4bfb4e6": 1797258644.7528315,
-"eb3ce651093a": 1797258644.7531025,
-"1838fdb1e2d9": 1797258644.753104,
-"0246622d0073": 1797258652.4744582,
-"155247d6d69d": 1797258652.4744592,
-"3de0b8489036": 1797258652.4744596,
-"a9bc9e34b940": 1797258652.4744601,
-"3ce31cf60d7b": 1797258652.4744604,
-"48e1dc71ee7f": 1797258652.4744608,
-"9e4d7aa3576e": 1797258652.474461,
-"b43ee4d57a7e": 1797258652.4744618,
 "ff7a3df56c85": 1797259534.2007756,
 "8aee28e3783d": 1797259534.2007794,
 "4d17df94b6fe": 1797259534.2007825,
@@ -3517,7 +3505,15 @@
 "a38ec4f64e4c": 1797516950.2404456,
 "376c4c742419": 1797516950.2404459,
 "8ee8cf21066f": 1797516950.240446,
-"73fa85962f81": 1797516950.2404468
+"73fa85962f81": 1797516950.2404468,
+"af15fdbc6a2f": 1797517851.7919302,
+"6e998c374e9e": 1797517854.5083075,
+"9a7d414ce9ea": 1797517854.5083086,
+"e86c6f560b76": 1797517854.508309,
+"9b20fd023f3f": 1797517854.5083094,
+"b01996912037": 1797517854.5083098,
+"b516d8127d1a": 1797517854.5083098,
+"9a4ebbac67c6": 1797517854.50831
 },
 "pending": [
 {
@@ -3994,21 +3990,6 @@
 "priority": "normal"
 },
 {
-"id": "d1bf41ab6228",
-"url": "https://www.timesofisrael.com/haredi-party-head-vows-to-stick-with-eisenkot-admits-draft-exemption-is-not-guaranteed/",
-"title": "Haredi party head vows to stick with Eisenkot, admits draft exemption is not guaranteed",
-"summary": "UTJ chief Yaakov Asher defends joining government, hopes rebel MKs, Shas will follow suit; acknowledges military exemption bill won't pass before state budget, but doesn't fear new election",
-"ts": 1797495386.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797497150.2798247,
-"rank": 4,
-"priority": "normal"
-},
-{
 "id": "3923c50bbfbf",
 "url": "https://defence-blog.com/poland-builds-new-combat-vehicles-faster-than-planned/",
 "title": "Poland builds new combat vehicles faster than planned",
@@ -4247,6 +4228,36 @@
 "added": 1797515144.0529802,
 "rank": 7,
 "priority": "normal"
+},
+{
+"id": "6e998c374e9e",
+"url": "https://www.al-monitor.com/originals/2026/12/palestinians-expect-reprieve-no-deep-rooted-change-new-israel-govt",
+"title": "Palestinians expect reprieve, no deep-rooted change with new Israel govt",
+"summary": "In its first days in power, Israel's new government has pledged to curb soaring settler violence against Palestinians in the occupied West Bank and acknowledged what it called the \"human tragedy\" in war-shattered Gaza. It marks a sharp shift in tone from the former hard-right government of Benjamin Netanyahu, whose ministers openly called for the West Bank's annexation, Jewish resettlement of Gaza, and for Palestinians in both territories to leave.",
+"ts": 1797517822,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797517854.5083008,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "b01996912037",
+"url": "https://www.jpost.com/middle-east/article-918568",
+"title": "Iran's diplomatic push in Africa signals bid to reverse isolation from West, Middle East - analysis",
+"summary": "Tehran has not kept the trip to Africa secret. Iran is trying to show it can regain and expand its influence, and that these countries are willing to engage openly with Iranian officials.",
+"ts": 1797516983,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797517854.508306,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4441,7 +4452,7 @@
 ],
 "usage": {
 "day": "2026-12-17",
-"gemini-3.1-flash-lite": 28,
+"gemini-3.1-flash-lite": 29,
 "gemini-3.5-flash": 2,
 "gemini-3.6-flash": 4,
 "gemini-3.7-flash": 1,
