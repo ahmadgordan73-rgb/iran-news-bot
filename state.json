@@ -3439,7 +3439,12 @@
 "36a7fbb4e3e0": 1797478260.2207987,
 "0b8533b84af1": 1797479149.2686176,
 "d1ccd94bb458": 1797479149.2686195,
-"9fd9c982169f": 1797479149.2686198
+"9fd9c982169f": 1797479149.2686198,
+"eab43dc95b7a": 1797480051.6906655,
+"37010966b8fc": 1797480052.8459692,
+"497bcff29f22": 1797480052.8459709,
+"0b67cd8fd441": 1797480052.845971,
+"49ed227058e1": 1797480052.8459723
 },
 "pending": [],
 "ready": [],
@@ -3512,7 +3517,7 @@
 "gemini-3.5-flash": 2,
 "gemini-3.8-flash": 7,
 "gemini-3.7-flash": 1,
-"gemini-3.5-flash-lite": 16
+"gemini-3.5-flash-lite": 17
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3536,7 +3541,7 @@
 },
 "last_alert": 1797441347.8372865,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
@@ -4873,9 +4878,7 @@
 "short_format": true
 }
 ],
-"sent_times": [
-1797478265.1267874
-],
+"sent_times": [],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
