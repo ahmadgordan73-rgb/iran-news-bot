@@ -1,12 +1,5 @@
 {
 "seen": {
-"14ee51a23065": 1797237052.1014566,
-"07927c94b5ea": 1797237052.1014755,
-"755fe7839344": 1797237053.3453758,
-"b435a2222b66": 1797237053.3453765,
-"bb60979c1a40": 1797237053.3453777,
-"9669949f623d": 1797237053.3453786,
-"3678e6b52ef3": 1797237053.3453789,
 "b8202a2a850c": 1797237948.754285,
 "2017dafcd764": 1797237948.7542858,
 "dc0dae71232b": 1797237948.7542863,
@@ -3452,7 +3445,22 @@
 "fed7f3592819": 1797495345.207435,
 "dfec3a7bed0e": 1797495345.2074354,
 "6b523d90eb9f": 1797495345.2074358,
-"91866f9bf27b": 1797495345.207436
+"91866f9bf27b": 1797495345.207436,
+"4609c7948fdd": 1797496249.5189674,
+"5d479f2f872a": 1797496260.032443,
+"b03a52315cff": 1797496260.032444,
+"d41c882cee22": 1797496260.0324445,
+"dacadd18a747": 1797496260.032445,
+"7d9abda1595e": 1797496260.0324452,
+"b84ab783fac9": 1797496260.0324457,
+"012aba669683": 1797496260.032446,
+"520f6c06212c": 1797496260.0324464,
+"712d518c9e0d": 1797496260.0324466,
+"36450e47b58c": 1797496260.0324469,
+"c4c122eb42d0": 1797496260.0324473,
+"e646c09f63fa": 1797496260.0324478,
+"956570181df3": 1797496260.032448,
+"8893c90bdbde": 1797496260.0324483
 },
 "pending": [
 {
@@ -3592,6 +3600,66 @@
 "lang": "انگلیسی",
 "added": 1797492656.0571966,
 "rank": 8,
+"priority": "normal"
+},
+{
+"id": "c4c122eb42d0",
+"url": "https://www.arabnews.com/middle-east/us-presses-eisenkot-to-free-1bn-in-palestinian-funds-for-gaza-ahead-of-trump-meeting-3016807",
+"title": "US presses Eisenkot to free $1bn in Palestinian funds for Gaza ahead of Trump meeting",
+"summary": "The Trump administration is pressing Israeli Prime Minister Gadi Eisenkot's government to release $1 billion in withheld Palestinian funds for Gaza, days before he is expected to meet US President Donald Trump, Israeli media reported. Israel's Channel 12 reported on Wednesday that Washington was exerting pressure through the US-led Board of Peace to release funds withheld by Israel, which cites Palestinian Authority payments to the families of Palestinians imprisoned or killed by Israel. The",
+"ts": 1797494805.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797496260.0324352,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "b84ab783fac9",
+"url": "https://defence-blog.com/israeli-military-to-get-more-smart-shooter-remote-gun-systems/",
+"title": "Israeli military to get more Smart Shooter remote gun systems",
+"summary": "Israel’s military will receive more remotely controlled weapon aiming systems under a new contract worth about NIS 8.5 million ($2.5 million), Israeli company Smart Shooter said on Thursday. The contract with Israel’s Ministry of Defense covers electro-optical fire control systems, which use cameras and computer processing to help an operator find, follow and hit a […]",
+"ts": 1797495587,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797496260.0324392,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "dacadd18a747",
+"url": "https://defence-blog.com/nato-rq-4d-phoenix-spy-drone-circles-over-the-black-sea/",
+"title": "NATO RQ-4D Phoenix spy drone circles over the Black Sea",
+"summary": "A NATO RQ-4D Phoenix, a surveillance drone with wings wider than those of a Boeing 737 airliner, flew repeated loops over the southern Black Sea north of Turkey on Thursday, flight-tracking data showed. The unarmed aircraft used the call sign MAGMA10 and approached the area from the west before settling into a long east-west pattern […]",
+"ts": 1797495978,
+"date_verified": true,
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797496260.0324411,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "36450e47b58c",
+"url": "https://www.aljazeera.com/opinions/2026/12/17/lebanon-restoring-sovereignty-and-securing-justice?traffic_source=rss",
+"title": "Lebanon: Restoring sovereignty and securing justice",
+"summary": "A UN report on Israeli violations must pave the way for accountability and the safe return of displaced Lebanese.",
+"ts": 1797494955,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797496260.032442,
+"rank": 3,
 "priority": "normal"
 }
 ],
@@ -3733,7 +3801,7 @@
 ],
 "usage": {
 "day": "2026-12-17",
-"gemini-3.1-flash-lite": 2,
+"gemini-3.1-flash-lite": 3,
 "gemini-3.5-flash": 1
 },
 "exhausted": {},
