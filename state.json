@@ -1,7 +1,5 @@
 {
 "seen": {
-"a285c356fd11": 1797290134.3603425,
-"a117aa13d5b1": 1797290134.3603435,
 "1c928566f9cb": 1797291048.8494902,
 "b9561b2b6038": 1797291048.8497665,
 "7a26a18547ae": 1797291052.1871674,
@@ -3598,7 +3596,17 @@
 "65f81397ddb9": 1797548460.0823693,
 "75eef53bd9ed": 1797548460.0823698,
 "4e1e4b04a5ec": 1797548460.0823705,
-"f4261a808291": 1797548460.0823712
+"f4261a808291": 1797548460.0823712,
+"5412038542bf": 1797549343.2736082,
+"2252e0b939a6": 1797549343.2736099,
+"d4dfcf631718": 1797549343.2736115,
+"57d93d8acf28": 1797549343.2736273,
+"4e3deff57ab2": 1797549343.2736635,
+"a67005873777": 1797549348.0690951,
+"86ffb81c63ef": 1797549348.0690958,
+"9ddde8830516": 1797549348.0690968,
+"da65e042e1cf": 1797549348.069097,
+"256d2a8c57e1": 1797549348.0690973
 },
 "pending": [
 {
@@ -3895,6 +3903,36 @@
 "added": 1797548460.0823655,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "86ffb81c63ef",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says",
+"title": "UN vote on Lebanon peacekeeper proposal expected Friday, report says",
+"summary": "UN vote on Lebanon peacekeeper proposal expected Friday, report says The United Nations Security Council is expected to vote on Friday on a French-drafted proposal on the final withdrawal and transition of the United Nations Interim Force in Lebanon (Unifil), Al Jazeera reported, citing diplomatic sources. The draft resolution calls for a gradual drawdown of Unifil troops, but allows forces to carry out tasks during the drawdown period, the sources said. Read more: What is Unifil and why is it leaving Lebanon?",
+"ts": 1797548825,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797549348.0690892,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "9ddde8830516",
+"url": "https://nypost.com/2026/12/17/us-news/chinas-artex-breaches-81-us-government-servers-report/",
+"title": "Chinese ‘Terminator’ bot ARTEX breaches 81 US government servers in ‘unprecedented’ AI crime wave",
+"summary": "The attackers planted malware on government computers, gained unrestricted control over at least 31 servers, and stole login credentials, Infrawatch reported.",
+"ts": 1797548495,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fstaff-member-works-data-room-152483919.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797549348.069094,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4088,7 +4126,7 @@
 ],
 "usage": {
 "day": "2026-12-17",
-"gemini-3.1-flash-lite": 66,
+"gemini-3.1-flash-lite": 67,
 "gemini-3.5-flash": 3,
 "gemini-3.6-flash": 4,
 "gemini-3.7-flash": 1,
