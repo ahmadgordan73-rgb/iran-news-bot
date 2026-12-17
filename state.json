@@ -1,16 +1,5 @@
 {
 "seen": {
-"326f2f4006f2": 1797221737.7300944,
-"69dbe4d2ca5b": 1797221737.7300966,
-"33bde7062a5b": 1797221741.8847008,
-"2f1e72652be9": 1797221741.8847015,
-"254a73bda3c0": 1797221741.8847022,
-"cf27ed2485fa": 1797221741.8847024,
-"9d523dd5f1ec": 1797221741.884703,
-"77f288bda22a": 1797222642.982965,
-"0401dad94a87": 1797222646.9013093,
-"cc39a14980ea": 1797222646.9013102,
-"ab386c35846f": 1797222646.901311,
 "f43cb06b0d59": 1797223534.192222,
 "a7bb7c91b83f": 1797223536.9252868,
 "7dc69c689f3e": 1797223536.9252882,
@@ -3446,12 +3435,16 @@
 "49ed227058e1": 1797480052.8459723,
 "9a7596bfdbf2": 1797480934.7993248,
 "8015795e66e9": 1797480934.7993267,
-"aab60c6ea2ab": 1797480934.7993271
+"aab60c6ea2ab": 1797480934.7993271,
+"66fa9eae90c9": 1797481851.5156217,
+"178cf9c2a36a": 1797481851.5156229,
+"d9be55bcbf7b": 1797481851.5156236,
+"6441d155ca2d": 1797481851.515624,
+"bdf2cf67b740": 1797481851.5156243
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israeli says military 'inadvertently' hit UN post in Syria, killing two peacekeepers",
 "Oil rises on Iran blockade challenge, tanker attacks off Iraq and Saudi Arabia",
 "Turkiye’s Erdogan says in talks with Indonesia, Russia over S-400 missile systems",
 "This move could end Netanyahu's hopes of a comeback",
@@ -3510,7 +3503,8 @@
 "Senators prepared to work through weekend as NDAA remains unresolved",
 "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
 "Anti-government rioters target Arab drivers in north; Golan slams ‘Jewish terror’",
-"Army’s new munitions tracker uses AI to forecast usage, solve problems"
+"Army’s new munitions tracker uses AI to forecast usage, solve problems",
+"Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says"
 ],
 "usage": {
 "day": "2026-12-16",
@@ -3519,7 +3513,7 @@
 "gemini-3.5-flash": 2,
 "gemini-3.8-flash": 7,
 "gemini-3.7-flash": 1,
-"gemini-3.5-flash-lite": 18
+"gemini-3.5-flash-lite": 20
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3547,16 +3541,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "c97b0f67427e",
-"source": "France 24",
-"fa_title": "هویت دو نیروی صلح‌بان کشته‌شده سازمان ملل در سوریه مشخص شد",
-"paras": [
-"ارتش اسرائیل اعلام کرد که اصابت گلوله توپخانه این کشور به پایگاه نیروهای سازمان ملل در منطقه جبل‌الشیخ که منجر به کشته شدن دو نیروی صلح‌بان شد، غیرعمدی بوده است.",
-"منابع رسمی تایید کردند که این دو نیروی جان‌باخته از اتباع کشور نپال بوده‌اند. ارتش اسرائیل ضمن ابراز تاسف از این حادثه، تحقیقات فوری درباره ابعاد آن را آغاز کرده است."
-],
-"fingerprint": "8441979f44da3566abd19796a6dabb564a467ee9ba520ad1c08ea6cbbfdf20f4"
-},
 {
 "id": "771a92a86241",
 "source": "Al-Monitor",
@@ -4168,6 +4152,17 @@
 "از دیگر قابلیت‌های این سامانه، وجود یک دستیار هوش مصنوعی است که با استفاده از داده‌های پیشین و تجربیات کاربران، به پرسش‌های یگان‌ها پاسخ می‌دهد. ارتش آمریکا در حال توسعه قابلیت‌های جدیدی برای این سامانه است تا امکان مدیریت یکپارچه پروفایل مهمات یگان‌ها را از زمان استقرار در پایگاه اصلی تا حین مأموریت‌های عملیاتی در مناطق دوردست فراهم کند."
 ],
 "fingerprint": "ce05fbc584bafa29b90ed453fed6251b34738c2bf74e57769d211b2be582d80a"
+},
+{
+"id": "d9be55bcbf7b",
+"source": "Euronews",
+"fa_title": "واکنش‌های جهانی و دستور تحقیق نخست‌وزیر اسرائیل درباره کشته شدن صلح‌بانان سازمان ملل",
+"paras": [
+"اتحادیه اروپا از دستور گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، برای تحقیق درباره حمله توپخانه‌ای به تاسیسات سازمان ملل در سوریه استقبال و ابراز تاسف کرد. در این حمله که به گفته ارتش اسرائیل به اشتباه انجام شد، چهار صلح‌بان نپالی کشته و شماری دیگر زخمی شدند.",
+"آیزنکوت ضمن ابراز تاسف عمیق از این رویداد، بر تعهد اسرائیل به امنیت پرسنل سازمان ملل تاکید کرد. یائیر لاپید، وزیر خارجه اسرائیل نیز در تماس با همتا نپالی خود، مراتب تسلیت خود را ابراز داشت، در حالی که وزیر خارجه نپال این حمله را نقض فاحش حقوق بین‌الملل خواند.",
+"مجروحان این حادثه با بالگرد و آمبولانس برای درمان به بیمارستانی در شهر صفد در شمال اسرائیل منتقل شدند. ارتش اسرائیل مدعی شد گلوله شلیک شده از هدف منحرف شده بوده، اما سوریه اعلام کرد نیروهای اسرائیلی مانع از دسترسی آمبولانس‌های سوری به محل حادثه شده‌اند."
+],
+"fingerprint": "4d388df5d034f63fc77132a4a49754d4419c41aa4ed52713a3360e3a28e00418"
 }
 ],
 "uncertain": [
@@ -4880,7 +4875,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797481853.4429555
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
