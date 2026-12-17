@@ -1,11 +1,5 @@
 {
 "seen": {
-"a854d74b3d19": 1797207334.2669585,
-"19f1765c2beb": 1797207334.2671173,
-"99a3248b28b1": 1797207334.2671916,
-"cb2ea303fa5e": 1797207334.267261,
-"4b2b9c023ba9": 1797207335.1443825,
-"25c1253500c5": 1797207335.1443834,
 "0f2724c4617f": 1797208243.9567127,
 "b4d2e71bddf7": 1797208243.9569285,
 "16d77d5b0da1": 1797208248.674867,
@@ -3453,12 +3447,21 @@
 "29cba2212428": 1797465659.0921445,
 "fa943cb54139": 1797465659.092146,
 "6032a1f51960": 1797465659.0921466,
-"7a2adbfa0551": 1797465659.0921469
+"7a2adbfa0551": 1797465659.0921469,
+"4a0530ced7fa": 1797466541.7803283,
+"e4e2ad484bd4": 1797466541.7803292,
+"634295db04a0": 1797466541.7803295,
+"20ee22345e55": 1797466541.7803304,
+"63e3fb5d0a19": 1797466541.7803314,
+"c7567ca66756": 1797466541.7803319,
+"d84130de5c02": 1797466541.7803323,
+"1a060f2aa017": 1797466541.7803328,
+"74e27c37b9eb": 1797466541.7803333,
+"ca36951ff48f": 1797466541.7803335
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Two oil tankers hit by drones near Iraq’s Basra port, third targeted further offshore",
 "Drones strike two oil tankers near Iraq's Basra port, setting one ablaze as crews evacuate",
 "Iranian army official warns of attacks on US ships enforcing blockade",
 "After Trump request, Saudis said to reiterate no Israel ties without path to Palestinian state",
@@ -3517,16 +3520,17 @@
 "Army names Lockheed ‘deployment manager’ for Next Gen Command and Control",
 "Accused fraudster used as conduit to Iran met with Vance and Bessent",
 "Hybrid war: 'we have to have consequences that matter to Russia', former CIA officer says",
-"Jenin refugee camp faces Israeli land-seizure threat amid ongoing military campaign"
+"Jenin refugee camp faces Israeli land-seizure threat amid ongoing military campaign",
+"EU leaders show support for Zelensky after Trump’s G20 criticism"
 ],
 "usage": {
 "day": "2026-12-16",
 "gemini-3.1-flash-lite": 57,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 2,
-"gemini-3.8-flash": 6,
+"gemini-3.8-flash": 7,
 "gemini-3.7-flash": 1,
-"gemini-3.5-flash-lite": 11
+"gemini-3.5-flash-lite": 12
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3553,16 +3557,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "1e51eee80737",
-"source": "Arab News",
-"fa_title": "حمله پهپادی به دو نفتکش خارجی در نزدیکی بندر بصره عراق",
-"paras": [
-"به گزارش خبرگزاری رسمی عراق و تأیید خلية الإعلام الأمني این کشور، دو نفتکش خارجی در آب‌های سرزمینی عراق در نزدیکی بندر بصره هدف حملات پهپادی قرار گرفتند.",
-"همچنین گزارش‌ها از هدف قرار گرفتن نفتکش سومی در فاصله‌ای دورتر از سواحل عراق خبر می‌دهند."
-],
-"fingerprint": "9810140696ae4aae2d40fb28103d1dd32588302753d664a2191f7faf38b254d2"
-},
 {
 "id": "eb56c1e8b22d",
 "source": "Jerusalem Post",
@@ -4175,6 +4169,16 @@
 "این تصمیم در پی عملیات گسترده نظامی در ژانویه ۲۰۲۵ رخ می‌دهد که به آوارگی حدود ۲۱ هزار تن از ساکنان اردوگاه انجامید. بر اساس این دستور، مالکان تنها هفت روز برای اعتراض یا پیگیری غرامت مهلت دارند."
 ],
 "fingerprint": "a6a4f1d1a28af6690ed25459cbfbcf8aa909d8cfd6a1b604a724341c8254a374"
+},
+{
+"id": "e4e2ad484bd4",
+"source": "Arab News",
+"fa_title": "حمایت سران اتحادیه اروپا از زلنسکی در واکنش به مواضع ترامپ",
+"paras": [
+"سران اتحادیه اروپا در نشستی در بروکسل با دعوت غیرمنتظره از ولودیمیر زلنسکی، همبستگی خود را با رئیس‌جمهور اوکراین به نمایش گذاشتند. این اقدام پس از آن صورت گرفت که دونالد ترامپ در نشست سران گروه ۲۰ تمایل زلنسکی به صلح را زیر سوال برده بود.",
+"شماری از نخست‌وزیران کشورهای عضو اتحادیه اروپا با ادعای ترامپ مبنی بر اینکه پوتین خواهان توافق برای پایان جنگ است اما زلنسکی مایل نیست، مخالفت کردند. ترامپ پیش‌تر از ولادیمیر پوتین نیز برای گفتگو دعوت کرده بود."
+],
+"fingerprint": "4d151aa2329efb23e86e66051075e8927f95d6a5d3219ec3dc9558e758241a6c"
 }
 ],
 "uncertain": [
@@ -4888,7 +4892,7 @@
 }
 ],
 "sent_times": [
-1797464762.2676995
+1797466550.3049362
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
