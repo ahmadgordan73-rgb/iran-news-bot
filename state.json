@@ -1,11 +1,5 @@
 {
 "seen": {
-"a0c8bef22b59": 1797226241.484212,
-"a7355b31f91c": 1797226245.4415646,
-"bb184ed27af8": 1797226245.4415655,
-"256272414ee0": 1797226245.4415693,
-"e280cedc6b9c": 1797226245.4415703,
-"da2c742ae88b": 1797226245.4415708,
 "9db946c5b98f": 1797227134.721381,
 "7bae6b1a43a9": 1797227134.7213821,
 "8506576c0e66": 1797227134.7213826,
@@ -3447,12 +3441,18 @@
 "929abb0661ac": 1797484539.6799939,
 "e1b0669d0602": 1797484539.6799943,
 "678d00f8d8d5": 1797484539.6799948,
-"bdd0dea68a4d": 1797484539.6799955
+"bdd0dea68a4d": 1797484539.6799955,
+"50c203831054": 1797485443.1457715,
+"8788b27259fc": 1797485443.6978245,
+"38f7f99110aa": 1797485443.697826,
+"d4202056b028": 1797485443.6978264,
+"7d42ae9da335": 1797485443.6978266,
+"e931170ff6dc": 1797485443.697827,
+"9f350dc20889": 1797485443.6978273
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"This move could end Netanyahu's hopes of a comeback",
 "UKMTO reports debris falling near UAE’s Fujairah anchorage",
 "Israeli army preventing Syrian ambulances from reaching UN position",
 "Death toll from Israeli strike on UN peacekeepers rises to three",
@@ -3511,7 +3511,8 @@
 "Army’s new munitions tracker uses AI to forecast usage, solve problems",
 "Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says",
 "Nepal calls for investigation of deadly Israeli strike on UN peacekeepers in Syria",
-"Iraqi PM escalates crackdown on powerful Iran-backed militia, ordering 3 brigades to disband"
+"Iraqi PM escalates crackdown on powerful Iran-backed militia, ordering 3 brigades to disband",
+"Nepal calls for immediate investigation into shell fired by IDF that killed four UN peacekeepers"
 ],
 "usage": {
 "day": "2026-12-16",
@@ -3520,7 +3521,7 @@
 "gemini-3.5-flash": 2,
 "gemini-3.8-flash": 7,
 "gemini-3.7-flash": 1,
-"gemini-3.5-flash-lite": 24
+"gemini-3.5-flash-lite": 26
 },
 "exhausted": {
 "gemini-3.6-flash": true,
@@ -3548,16 +3549,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "b09ab07b90f6",
-"source": "Haaretz",
-"fa_title": "چالش‌های ائتلاف نتانیاهو بر سر معافیت‌های سربازی حریدی‌ها",
-"paras": [
-"گزارش‌ها حاکی از آن است که ائتلاف گادی آیزنکوت با چالش‌های جدی در خصوص شریک حریدی خود مواجه است. امتیازات گسترده‌ای که به این جریان داده شده، از جمله توقف طرح سربازی اجباری برای مردان حریدی و تداوم بودجه مدارس آن‌ها بدون آموزش دروس پایه، وضعیت سیاسی نتانیاهو را شکننده کرده است.",
-"این توافقات که به عنوان نقطه ضعف ائتلاف شناخته می‌شود، امیدهای بنیامین نتانیاهو برای بازگشت قدرتمندانه به عرصه سیاسی را با موانع جدی روبرو کرده است."
-],
-"fingerprint": "622608df8b21e30934269b7ffe394a19f2471a1ed3deec1c44a917c7a14aa910"
-},
 {
 "id": "fff304a76aed",
 "source": "Middle East Eye",
@@ -4170,6 +4161,17 @@
 "به گفته مقام‌های امنیتی، این تصمیم پس از آن اتخاذ شد که این گروه از دستور تخلیه مواضع خود در منطقه تحت کنترلش سر باز زد."
 ],
 "fingerprint": "865f535469bf1d113be96e78b7391c11213c485517834f969bc6c92fc62af00b"
+},
+{
+"id": "38f7f99110aa",
+"source": "Jerusalem Post",
+"fa_title": "درخواست نپال برای تحقیق فوری درباره حمله ارتش اسرائیل به صلح‌بانان سازمان ملل",
+"paras": [
+"وزارت خارجه نپال خواستار انجام تحقیقات فوری و همه‌جانبه درباره کشته شدن چهار تبعه این کشور شد که به عنوان صلح‌بان سازمان ملل در جنوب سوریه فعالیت می‌کردند. این افراد در پی اصابت گلوله توپ ارتش اسرائیل به یک تأسیسات سازمان ملل در منطقه حائل بلندی‌های جولان جان خود را از دست دادند.",
+"وزارت خارجه نپال ضمن محکوم کردن شدید این حمله، آن را نقض فاحش قوانین بین‌المللی و اصول منشور سازمان ملل خواند و تأکید کرد که نباید هیچ‌گونه مصونیتی برای حملات علیه صلح‌بانان وجود داشته باشد. وزیر خارجه نپال نیز در این زمینه با همتا اسرائیلی خود گفتگو کرد.",
+"بر اساس اعلام ارتش نپال، علاوه بر کشته‌شدگان، ۱۱ صلح‌بان دیگر این کشور نیز در جریان حمله زخمی شده‌اند که برخی از آن‌ها برای درمان به بیمارستان‌های اسرائیل منتقل شده‌اند. ارتش اسرائیل ضمن ابراز تأسف و اعلام اینکه این حمله غیرعمدی بوده، دستور تحقیق درباره آن را صادر کرده است."
+],
+"fingerprint": "48df413eaa7f52aae886da29f32b581c742e7d6eed98085a38484938dce5aa5a"
 }
 ],
 "uncertain": [
@@ -4883,8 +4885,7 @@
 }
 ],
 "sent_times": [
-1797483655.797691,
-1797483658.2123964
+1797485445.4788144
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
