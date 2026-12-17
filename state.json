@@ -1,14 +1,5 @@
 {
 "seen": {
-"ba19b4c6471a": 1797231651.4591267,
-"e35aaa464843": 1797231651.4591277,
-"a91b825d0b03": 1797231651.4591281,
-"b1488c1193ad": 1797231651.4591284,
-"814965554f61": 1797231651.4591286,
-"a80d80843528": 1797231651.4591293,
-"7dfcaf01ad60": 1797231651.4591298,
-"75e41e5ad8f1": 1797231651.4591308,
-"cb82f0e65c04": 1797231651.4591315,
 "5200d44ceed5": 1797232542.9067297,
 "46dd324a2859": 1797232542.9070544,
 "79d77982a636": 1797232542.9074707,
@@ -3450,12 +3441,14 @@
 "6754efc4badb": 1797489942.9837596,
 "b1d361c613f3": 1797489942.9837604,
 "2ba85bd2f558": 1797489942.983761,
-"270909b39f2f": 1797489942.9837615
+"270909b39f2f": 1797489942.9837615,
+"13ce2eb84b94": 1797490877.6177666,
+"165c978bac52": 1797490883.7579517,
+"c54a45a6088a": 1797490883.7579527
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israeli shelling kills three UN peacekeepers in southern Syria",
 "What is TRIPP, the trade corridor Trump expanded at the G20?",
 "New public security minister Yair Golan vows to improve conditions for Palestinian detainees",
 "The risks of 'no war, no peace' between Washington and Tehran",
@@ -3514,11 +3507,12 @@
 "Nepal calls for immediate investigation into shell fired by IDF that killed four UN peacekeepers",
 "Iraq’s al-Zaidi wins support with bid to tackle corruption and armed groups",
 "Australia Taps Austal to Plan Local Build of Eight Mogami-Class Frigates",
-"The Promise And Peril Of Battlefield AI"
+"The Promise And Peril Of Battlefield AI",
+"Saudi Arabia condemns Israeli shelling of UN peacekeeping facility in southern Syria"
 ],
 "usage": {
 "day": "2026-12-16",
-"gemini-3.1-flash-lite": 78,
+"gemini-3.1-flash-lite": 80,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 2,
 "gemini-3.8-flash": 7,
@@ -3551,16 +3545,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "dc6c29098fde",
-"source": "The New Arab",
-"fa_title": "شهادت ۳ صلح‌بان نپالی در حمله توپخانه‌ای اسرائیل در جنوب سوریه",
-"paras": [
-"بر اثر گلوله‌باران پایگاه نیروهای حافظ صلح سازمان ملل (اندوف) در منطقه حَضَر در دامنه‌های جبل‌الشیخ توسط ارتش اسرائیل، ۳ نیروی نپالی این نهاد جان باختند و چندین نفر دیگر زخمی شدند. شمار تلفات پس از مرگ یکی از مجروحان هنگام انتقال هوایی افزایش یافت.",
-"وزارت خارجه سوریه با محکومیت شدید این حمله، آن را نقض آشکار مصونیت مقرهای بین‌المللی و حاکمیت ملی خود خواند و خواستار توقف تجاوزات و خروج نیروهای اشغالگر شد. در مقابل، ارتش اسرائیل مدعی شد این حمله حین عملیات نظامی و به صورت اشتباهی رخ داده است."
-],
-"fingerprint": "4270268249bc9b21c4d57ae8b846c8e407c9dcc99d459db0b2889ea401e07860"
-},
 {
 "id": "7500c7f6b322",
 "source": "The New Arab",
@@ -4176,6 +4160,16 @@
 "چهار عامل ریسک اصلی شامل اخلاق، مسیریابی و موقعیت‌یابی، امنیت سایبری و ایمنی، مسائلی هستند که باید در توسعه این سلاح‌ها لحاظ شوند. نادیده گرفتن این موارد در تلاش برای پیشی گرفتن از رقبا، می‌تواند منجر به وضعیتی شود که در آن نیروهای نظامی به جای تکیه بر توانمندی‌های خود، قربانی پیچیدگی‌های غیرقابل کنترل سامانه‌های هوشمند شوند."
 ],
 "fingerprint": "dbc05f4d987f8250ca08dd516e1e46f9a9551bb41e8c0ffa55683eb19fe8f53f"
+},
+{
+"id": "165c978bac52",
+"source": "Arab News",
+"fa_title": "محکومیت حمله اسرائیل به پایگاه نیروهای حافظ صلح سازمان ملل توسط عربستان",
+"paras": [
+"وزارت امور خارجه عربستان سعودی با صدور بیانیه‌ای، حمله توپخانه‌ای نیروهای اسرائیلی به یکی از تأسیسات نیروهای حافظ صلح سازمان ملل (UNDOF) در منطقه حائل در جنوب سوریه را به‌شدت محکوم کرد.",
+"در این بیانیه آمده است که این اقدام نظامی منجر به کشته و زخمی شدن تعدادی از نیروهای حافظ صلح شده است. ریاض ضمن رد قاطعانه این‌گونه تجاوزات، آن را نقض حاکمیت سوریه و تضعیف امنیت منطقه دانست."
+],
+"fingerprint": "510944316b5ac4e5e44f7598a3c2f15c1bee2996220c41e56c56f25a31903439"
 }
 ],
 "uncertain": [
@@ -4888,7 +4882,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797490887.192796
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
