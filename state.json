@@ -1,16 +1,5 @@
 {
 "seen": {
-"1c928566f9cb": 1797291048.8494902,
-"b9561b2b6038": 1797291048.8497665,
-"7a26a18547ae": 1797291052.1871674,
-"f1eb1aa10c53": 1797291052.1871693,
-"66964f4cb61e": 1797291052.1871696,
-"fafb1bf27892": 1797291052.1871698,
-"9b458d4cd999": 1797291052.1871705,
-"e3f54c033426": 1797291052.187171,
-"021fd177559f": 1797291052.1871712,
-"71d16927b79e": 1797291052.1871717,
-"3220c9975c95": 1797291052.187172,
 "807be34a61cf": 1797291944.8267412,
 "264f6f24689d": 1797291944.8267453,
 "6ad2b0d5c70a": 1797291944.8268025,
@@ -3606,7 +3595,12 @@
 "86ffb81c63ef": 1797549348.0690958,
 "9ddde8830516": 1797549348.0690968,
 "da65e042e1cf": 1797549348.069097,
-"256d2a8c57e1": 1797549348.0690973
+"256d2a8c57e1": 1797549348.0690973,
+"0f146f417c97": 1797550256.245574,
+"5de610d68731": 1797550256.245575,
+"da699e232bd3": 1797550256.2455757,
+"1b0b8170f40c": 1797550256.2455761,
+"4d737b1f5b38": 1797550256.2455766
 },
 "pending": [
 {
@@ -3933,86 +3927,39 @@
 "added": 1797549348.069094,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "da699e232bd3",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-attack-houthis-west-taiz",
+"title": "Yemeni government forces attack Houthis west of Taiz",
+"summary": "Yemeni government forces attack Houthis west of Taiz Yemeni government forces' warplanes targeted Houthi sites in Sailat al-Kassara and around al-Midan Hill, areas west of Taiz, according to the Taiz Axis Media Centre.",
+"ts": 1797549570,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797550256.245568,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "5de610d68731",
+"url": "https://nypost.com/2026/12/17/us-news/howard-lutnick-passes-the-buck-denies-blame-for-nvidia-ai-chip-scandal/",
+"title": "Howard Lutnick passes the buck, denies blame for Nvidia AI chip scandal at tense Senate grilling",
+"summary": "WASHINGTON — Commerce Secretary Howard Lutnick testified Thursday to the Senate Banking Committee that he was blameless in the scandal around the mass diversion of Nvidia’s advanced artificial intelligence chips to China. Lutnick’s fiery three-hour appearance on Capitol Hill featured his indignant rejection of Treasury Secretary Scott Bessent’s charge that he was slow to act...",
+"ts": 1797549888,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fwashington-dc-united-states-secretary-152501249.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797550256.2455723,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "153f8c12d9e4",
-"url": "https://www.timesofisrael.com/uk-imprisons-two-iranian-spies-for-targeting-london-based-journalists/",
-"title": "UK imprisons two Iranian spies for targeting London-based journalists",
-"summary": "British court gives one of the convicts longer sentence for plotting 'serious violence' against Iran International correspondents and founding member of UK Lawyers for Israel",
-"ts": 1797544018.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797545742.5897455,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "محکومیت دو جاسوس ایرانی در بریتانیا به اتهام هدف قرار دادن خبرنگاران",
-"paras": [
-"دادگاهی در بریتانیا دو جاسوس ایرانی را به دلیل توطئه علیه خبرنگاران مستقر در لندن محکوم کرد. یکی از این افراد به دلیل برنامه‌ریزی برای اعمال خشونت جدی علیه خبرنگاران شبکه ایران اینترنشنال و یکی از اعضای موسس گروه «وکلای بریتانیایی برای اسرائیل» به مجازات سنگین‌تری محکوم شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "017c3c59794f",
-"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-18/ty-article/.premium/zelenskyy-invites-eisenkot-to-ukraine-after-good-first-conversation/000001a2-8602-de8a-abe2-9e1255670000",
-"title": "Zelenskyy invites Eisenkot to Ukraine after 'good first conversation'",
-"summary": "'Strong countries should cooperate, especially in the field of security,' Zelenskyy says after the call. Eisenkot also thanked Italy's Meloni for pledging to work against sanctions on Israel",
-"ts": 1797546128,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-7fe0-df23-afba-7ffcad7b0001/12/d3/18a09f43420aa8a35cf8528438de/455578.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797547542.4156804,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "دعوت زلنسکی از گادی آیزنکوت برای سفر به اوکراین",
-"paras": [
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، پس از نخستین گفتگوی تلفنی با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، از وی برای سفر به اوکراین دعوت کرد. زلنسکی بر لزوم همکاری کشورهای قدرتمند، به‌ویژه در حوزه امنیتی تاکید کرد.",
-"آیزنکوت نیز در این تماس از جورجا ملونی، نخست‌وزیر ایتالیا، به دلیل تعهدش برای مقابله با تحریم‌های ضد اسرائیلی قدردانی کرد. این گفتگوها در چارچوب رایزنی‌های آیزنکوت با رهبران جهان پس از تصدی پست نخست‌وزیری انجام شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "c3aa6e3cffbb",
-"url": "https://www.newarab.com/news/trumps-board-peace-signs-egypt-deal-train-new-gaza-police",
-"title": "Trump's Board of Peace signs Egypt deal to train new Gaza police",
-"summary": "US President Donald Trump's Board of Peace and a US-backed Palestinian administration have signed an agreement with Egypt to train a new civilian police force for Gaza , the board said on Thursday, a step toward establishing security arrangements to replace Hamas rule of the war-ravaged territory. The US-backed National Committee for the Administration of Gaza, established to take over the territory's administration from Hamas, opened recruitment for the new police force in February, drawing about 2,000 applications within hours. The police force is intended to help the new administration establish control over Gaza, but questions about who will serve in it, how it will operate and what role Hamas might retain have complicated efforts to put the plan into effect. Hamas officials have repeatedly said they are ready to hand over Gaza's administration to the NCAG, but during negotiations over the peace agreement they demanded the new administration retain Hamas-appointed public employees, including dozens of police officers. Deal follows change of Israeli leadership The signing with Egypt took place on Thursday, a week after Israel's Gadi Eisenkot took office as prime minister, the board said in a statement. A former military chief, Eisenkot has pledged to honor commitments made under Benjamin Netanyahu, the Israeli prime minister he ousted. Trump launched the Board of Peace in January 2026 to oversee Gaza's administration, security and reconstruction after Israel's war on the enclave, which has killed over 74,000 Palestinians. Eisenkot's office said he would meet Trump in Florida on Tuesday. The board statement did not say when the force would be deployed. Two Egyptian security sources said Egypt had trained an initial group of Palestinian recruits in March, but a second round planned for October was postponed for reasons related to Israel. Neither Hamas nor the Israeli prime minister's office immediately responded to requests for comment. Egyptian sources confirmed to Reuters the deal had been signed. 3,000 trainees expected The two sources said that, under the peace plan, Egypt is expected to train around 3,000 Palestinians to join the Palestinian police force in Gaza. The sources also said Egyptian, Israeli, Qatari and US officials held telephone discussions a week ago, during which the issue was raised alongside other matters related to the peace plan. The Israeli side agreed to proceed, the sources said, but no date has been set for implementation. Nickolay Mladenov, the Board of Peace high representative for Gaza, said that building the police force was an \"important step\" and that \"demilitarization and the restoration of law and order in Gaza must go hand in hand.\"",
-"ts": 1797545555.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797546658.5937738,
-"rank": 1,
-"priority": "normal",
-"update_of": "a9cbf4242a70",
-"previous_post": {
-"id": "a9cbf4242a70",
-"fa_title": "توافق برای آموزش پلیس جدید غزه در مصر تحت نظارت شورای صلح ترامپ",
-"paras": [
-"دولت مصر توافق‌نامه‌ای را با «شورای صلح» دونالد ترامپ و کمیته ملی اداره غزه برای آموزش نیروی پلیس غیرنظامی جدید در نوار غزه امضا کرد.",
-"این اقدام در حالی صورت می‌گیرد که مقامات اسرائیلی اخیراً با نمایندگان شورای صلح و کمیته تکنوکرات فلسطینی در ابوظبی دیدار کرده‌اند تا جزئیات طرح مدیریت غزه را پیش ببرند."
-]
-},
-"limited_access": true,
-"fa_title": "توافق شورای صلح ترامپ و مصر برای آموزش پلیس جدید غزه",
-"paras": [
-"«شورای صلح» دونالد ترامپ و کمیته تحت حمایت آمریکا برای اداره غزه، توافقی را با مصر امضا کردند تا یک نیروی پلیس غیرنظامی جدید برای نوار غزه آموزش داده شود. هدف از این طرح، جایگزینی حاکمیت حماس و برقراری نظم در این منطقه جنگ‌زده اعلام شده است.",
-"بر اساس این توافق، مصر آموزش حدود ۳۰۰۰ نیروی فلسطینی را بر عهده خواهد داشت. این اقدام یک هفته پس از آغاز به کار گادی آیزنکوت به عنوان نخست‌وزیر اسرائیل صورت می‌گیرد؛ آیزنکوت قرار است سه‌شنبه در فلوریدا با ترامپ دیدار کند."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "ccaeddf0191d",
 "url": "https://www.al-monitor.com/originals/2026/12/ukraines-zelenskiy-speaks-new-israeli-pm-eisenkot",
@@ -4063,9 +4010,6 @@
 }
 ],
 "posted_titles": [
-"\"Disgust\": Republicans rage over Trump's Epstein act veto",
-"Ukrainian Prisoners of War Return to Ukraine as Part of Major Swap Overseen in Belarus",
-"Germany signs $4.9 billion deal for Israeli EXTRA missiles",
 "Iraqi forces seize 181 drones on outskirts of Baghdad",
 "Exclusive: Israeli soldiers using Xbox and Logitech gamepads to control drones and bulldozers",
 "Syria says Israeli attacks threaten regional stability after UN peacekeepers killed",
@@ -4122,11 +4066,14 @@
 "Scoop: Trump hires 'true MAGA warrior' Caroline Wren",
 "China sought safe transit from Houthis for Red Sea oil shipments: Report",
 "US Congress override veto of Epstein bill",
-"'So Help Me God': New Hegseth Memo Enforces Mandatory Religious Language Across Military For Oaths"
+"'So Help Me God': New Hegseth Memo Enforces Mandatory Religious Language Across Military For Oaths",
+"UK imprisons two Iranian spies for targeting London-based journalists",
+"Zelenskyy invites Eisenkot to Ukraine after 'good first conversation'",
+"Trump's Board of Peace signs Egypt deal to train new Gaza police"
 ],
 "usage": {
 "day": "2026-12-17",
-"gemini-3.1-flash-lite": 67,
+"gemini-3.1-flash-lite": 68,
 "gemini-3.5-flash": 3,
 "gemini-3.6-flash": 4,
 "gemini-3.7-flash": 1,
@@ -4159,36 +4106,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "025260ba46db",
-"source": "Axios",
-"fa_title": "خشم جمهوری‌خواهان از وتوی لایحه اسناد اپستین توسط ترامپ",
-"paras": [
-"در پی وتوی لایحه شفافیت اسناد جفری اپستین توسط دونالد ترامپ، شماری از نمایندگان جمهوری‌خواه با ابراز خشم، متعهد به تلاش برای ابطال این وتو شدند. نمایندگانی همچون تیم برچت و سناتور تام کاتن، ضمن محکوم کردن این اقدام، خواستار رای‌گیری فوری برای تبدیل این لایحه به قانون شدند.",
-"ترامپ این لایحه را غیرقانونی و اتلاف منابع وزارت دادگستری خوانده است. با این حال، مجلس نمایندگان قرار است روز پنجشنبه برای ابطال وتوی رئیس‌جمهور رای‌گیری کند؛ برای موفقیت این طرح، کسب دو سوم آرا در هر دو مجلس ضروری است."
-],
-"fingerprint": "d2a30320875acef368e4055ebc141e1909e9ee267305fa678f67a03b9cced3a1"
-},
-{
-"id": "e5a9ecb2c6b4",
-"source": "Military.com",
-"fa_title": "بزرگترین تبادل اسرای جنگی میان روسیه و اوکراین",
-"paras": [
-"روسیه و اوکراین در معامله‌ای با نظارت نمایندگان آمریکا، ۵۰۲ اسیر را از هر طرف مبادله کردند. این اقدام که بزرگترین تبادل اسرا در طول جنگ پنج‌ساله اخیر محسوب می‌شود، مجموع اسرای آزاد شده در دو روز گذشته را به بیش از ۲۰۰۰ نفر رساند."
-],
-"fingerprint": "1a28c990d9a2a7031cd0f128df88f8efdf83722ba505050884834619d2719cd3"
-},
-{
-"id": "bc572ac6cddc",
-"source": "Defence Blog",
-"fa_title": "قرارداد ۴.۹ میلیارد دلاری آلمان برای خرید موشک‌های اسرائیلی",
-"paras": [
-"آلمان قراردادی به ارزش حدود ۴.۹ میلیارد دلار برای خرید موشک‌های هدایت‌شونده «اکسترا» (EXTRA) با طراحی اسرائیل امضا کرد. این قرارداد شامل تامین موشک‌ها، راکت‌های آموزشی و ایجاد خط تولید این تسلیحات در خاک آلمان است. شرکت البیت سیستمز این توافق را بزرگترین بسته قراردادی در تاریخ خود توصیف کرده است.",
-"موشک‌های اکسترا که دارای کلاهک ۱۲۰ کیلوگرمی هستند، بردی تا ۱۵۰ کیلومتر دارند و از پرتابگرهای «یوروپالس» شلیک می‌شوند. این خرید در دو بخش انجام می‌شود؛ بخش اول به ارزش ۹۵۵ میلیون دلار برای تامین مستقیم موشک‌ها طی چهار سال و بخش دوم به ارزش ۳.۹۶ میلیارد دلار برای انتقال فناوری و راه‌اندازی خط تولید در آلمان با همکاری شرکت دیل دیفنس است.",
-"این همکاری نظامی که بخشی از توافق گسترده‌تر آلمان با شرکت‌های دفاعی است، توان توپخانه‌ای آلمان را به میزان قابل توجهی ارتقا می‌دهد. روابط تسلیحاتی دو کشور که از دهه ۱۹۵۰ آغاز شده، در سال‌های اخیر با خرید سامانه پدافندی «پیکان ۳» توسط آلمان به ارزش ۶.۷ میلیارد دلار، تقویت شده است."
-],
-"fingerprint": "831be823c71057df30f563a7781f325ed96b6eab2963a1ffa76549c3a891d269"
-},
 {
 "id": "e3bacd1a57c2",
 "source": "Arab News",
@@ -4787,6 +4704,35 @@
 "این اقدام با انتقادات گسترده‌ای از سوی گروه‌های مدافع آزادی مذهبی مواجه شده است. مایک واینستین، رئیس بنیاد آزادی مذهبی نظامی، این دستور را در راستای تلاش‌های هگست برای ترویج ناسیونالیسم مسیحی در پنتاگون توصیف کرده و گزارش داده که صدها شکایت از سوی نظامیان دریافت کرده است."
 ],
 "fingerprint": "3e68c6b9d42f6ed234575a4257d29b6d50e0e2145e40c5aed0278bc34d74bac8"
+},
+{
+"id": "153f8c12d9e4",
+"source": "Times of Israel",
+"fa_title": "محکومیت دو جاسوس ایرانی در بریتانیا به اتهام هدف قرار دادن خبرنگاران",
+"paras": [
+"دادگاهی در بریتانیا دو جاسوس ایرانی را به دلیل توطئه علیه خبرنگاران مستقر در لندن محکوم کرد. یکی از این افراد به دلیل برنامه‌ریزی برای اعمال خشونت جدی علیه خبرنگاران شبکه ایران اینترنشنال و یکی از اعضای موسس گروه «وکلای بریتانیایی برای اسرائیل» به مجازات سنگین‌تری محکوم شده است."
+],
+"fingerprint": "7be69e917b7ce85ff17a1be9879861e1cd1cbbb86f188c944e027b21cef9a3bd"
+},
+{
+"id": "017c3c59794f",
+"source": "Haaretz",
+"fa_title": "دعوت زلنسکی از گادی آیزنکوت برای سفر به اوکراین",
+"paras": [
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، پس از نخستین گفتگوی تلفنی با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، از وی برای سفر به اوکراین دعوت کرد. زلنسکی بر لزوم همکاری کشورهای قدرتمند، به‌ویژه در حوزه امنیتی تاکید کرد.",
+"آیزنکوت نیز در این تماس از جورجا ملونی، نخست‌وزیر ایتالیا، به دلیل تعهدش برای مقابله با تحریم‌های ضد اسرائیلی قدردانی کرد. این گفتگوها در چارچوب رایزنی‌های آیزنکوت با رهبران جهان پس از تصدی پست نخست‌وزیری انجام شده است."
+],
+"fingerprint": "1a5eaa0563f02b10cd1a7509c8ee49f68f1279e0b254caef129e6343452d8fe8"
+},
+{
+"id": "c3aa6e3cffbb",
+"source": "The New Arab",
+"fa_title": "توافق شورای صلح ترامپ و مصر برای آموزش پلیس جدید غزه",
+"paras": [
+"«شورای صلح» دونالد ترامپ و کمیته تحت حمایت آمریکا برای اداره غزه، توافقی را با مصر امضا کردند تا یک نیروی پلیس غیرنظامی جدید برای نوار غزه آموزش داده شود. هدف از این طرح، جایگزینی حاکمیت حماس و برقراری نظم در این منطقه جنگ‌زده اعلام شده است.",
+"بر اساس این توافق، مصر آموزش حدود ۳۰۰۰ نیروی فلسطینی را بر عهده خواهد داشت. این اقدام یک هفته پس از آغاز به کار گادی آیزنکوت به عنوان نخست‌وزیر اسرائیل صورت می‌گیرد؛ آیزنکوت قرار است سه‌شنبه در فلوریدا با ترامپ دیدار کند."
+],
+"fingerprint": "1ed5ddcb970050453be2de2490aa26d25c99d9462bfee658a47650780c84a498"
 }
 ],
 "uncertain": [
@@ -5532,9 +5478,9 @@
 }
 ],
 "sent_times": [
-1797548460.5017061,
-1797548462.8919585,
-1797548465.3328824
+1797550256.6419642,
+1797550259.0008352,
+1797550261.3639307
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
