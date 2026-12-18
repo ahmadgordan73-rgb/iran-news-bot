@@ -1,13 +1,5 @@
 {
 "seen": {
-"85fce92ddad9": 1797296450.3695138,
-"b4c391187d37": 1797296450.3695338,
-"1732c4ccc440": 1797296455.6315184,
-"7466fdc75da9": 1797296455.6315193,
-"a6ab4b6a60a5": 1797296455.6315196,
-"7fcea8db89ab": 1797296455.63152,
-"7c1a1c789d07": 1797296455.6315207,
-"eb5ea4ccff20": 1797296455.631521,
 "1ea7e66b56c5": 1797297340.3540843,
 "5601b147bdef": 1797297340.354086,
 "843935eaf79e": 1797297340.3540869,
@@ -3587,7 +3579,17 @@
 "c698d870cbc4": 1797554766.8564513,
 "0aa0330bd9b5": 1797554766.8564517,
 "0ca54fc11027": 1797554766.856452,
-"96bff36a4352": 1797554766.856453
+"96bff36a4352": 1797554766.856453,
+"dc581d741684": 1797555652.1554618,
+"e588fdfa25e3": 1797555657.0020442,
+"827fda0e4630": 1797555657.002045,
+"4b428acf1bcb": 1797555657.0020459,
+"c7ad26015a5e": 1797555657.002046,
+"708834ad3c72": 1797555657.0020463,
+"e80d4bd0dd38": 1797555657.0020468,
+"b5b4a1442e6f": 1797555657.0020473,
+"03c63dd3fbdc": 1797555657.0020475,
+"808f45b522c0": 1797555657.0020483
 },
 "pending": [
 {
@@ -3780,58 +3782,89 @@
 "priority": "normal",
 "limited_access": false,
 "format_retries": 1
+},
+{
+"id": "708834ad3c72",
+"url": "https://www.al-monitor.com/originals/2026/12/britains-miliband-visit-berlin-iran-talks",
+"title": "Britain's Miliband to visit Berlin for Iran talks",
+"summary": "Dec 18 (Reuters) - British Foreign Secretary Ed Miliband will travel to Berlin on Friday for talks with European and Middle Eastern counterparts aimed at securing a diplomatic resolution to the conflict involving Iran and restoring safe navigation through the Strait of Hormuz, the British government said. The talks come amid escalating tensions in the Middle East, where Iranian attacks on commercial shipping have disrupted a vital global energy route, while diplomatic efforts to end the conflict remain stalled.",
+"ts": 1797554787,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797555657.0020301,
+"rank": 0,
+"priority": "normal",
+"update_of": "3b7adc77c943",
+"previous_post": {
+"id": "3b7adc77c943",
+"fa_title": "حمله گسترده به نفتکش‌ها در تنگه هرمز در واکنش به محاصره آمریکا",
+"paras": [
+"در یک رویداد بی‌سابقه در طول یک روز، دست‌کم هشت نفتکش در سراسر خلیج فارس و در نزدیکی سواحل عمان در تنگه هرمز هدف حمله قرار گرفتند. این حملات در واکنش به آنچه محاصره دریایی آمریکا خوانده شده، صورت گرفته است.",
+"مسعود پزشکیان، رئیس‌جمهور ایران، در واکنش به این شرایط، از شهروندان خواست تا در بحبوحه بحران انرژی ناشی از جنگ، از دولت حمایت کنند. وی هشدار داد که جنگ اقتصادی آمریکا با تخریب زیرساخت‌ها، سختی‌ها و بیکاری بیشتری نسبت به حملات نظامی مستقیم به کشور تحمیل می‌کند.",
+"این رخداد در حالی است که پیش‌تر گزارش‌هایی از اصابت ترکش‌های ناشناس به برخی شناورها در بندر فجیره منتشر شده بود، اما تحولات جدید نشان‌دهنده گسترش و شدت‌گیری قابل‌توجه تنش‌های دریایی در منطقه است."
+]
+}
+},
+{
+"id": "e80d4bd0dd38",
+"url": "https://www.newarab.com/news/israel-signs-5-billion-missile-deal-germany",
+"title": "Israel signs $5 billion missile deal with Germany",
+"summary": "Israel has signed a deal worth about $5 billion to supply Germany with missiles, the defence ministry said on Thursday, calling it one of Israel's largest-ever defence export agreements. The deal will see the German army equipped with surface-to-surface precision missiles with a range of up to 150 kilometres (93 miles), as well as training missiles, the Israeli defence ministry said in a statement. It consists of two agreements, with the first signed between the Israeli and German defence ministries and worth around $955 million. That agreement \"will enable the German Armed Forces to declare operational capability and will meet their needs until a local missile production line is established in Germany,\" the statement said. The second agreement is a commercial contact between Israel's Elbit Systems, Germany's Diehl Defence and the German defence ministry, worth approximately $4 billion. That part of the deal will establish local production infrastructure in Germany and \"supply precision surface-to-surface missiles and training missiles in serial quantities\". \"This historic deal joins a series of major strategic agreements signed between Israel and Germany in recent years,\" the defence ministry said. \"It also underscores Israel's standing as a strategic partner and a provider of advanced defence and technological solutions,\" it added. In 2023, Israel signed a deal with Germany to provide the Arrow 3 anti-ballistic missile defence system, which was expanded in December 2025 for a total value of $6.5 billion -- the country's largest-ever military export contract.",
+"ts": 1797554345.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797555657.002037,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "c7ad26015a5e",
+"url": "https://www.forbes.com/sites/kevinholdenplatt/2026/12/17/jared-kushner-peace-talks-spark-putins-praise-but-congresss-pushback/",
+"title": "Jared Kushner Peace Talks Spark Putin’s Praise But Congress’s Pushback",
+"summary": "Following the Democrats’ triumph in federal elections, Congress can step up support for blitzed Ukraine and oppose the pro-Putin peace talks now headed by Jared Kushner.",
+"ts": 1797554914,
+"date_verified": true,
+"img": "https://imageio.forbes.com/specials-images/imageserve/6b245dcd93b796eb48cc56d7/0x0.jpg",
+"source": "Forbes",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797555657.0020401,
+"rank": 2,
+"priority": "normal",
+"update_of": "65f81397ddb9",
+"previous_post": {
+"id": "65f81397ddb9",
+"fa_title": "انتقاد سناتور آمریکایی از میانجی‌های ترامپ در پرونده اوکراین",
+"paras": [
+"سناتور تام تیلیس از جرد کوشنر و استیو ویتکاف، نمایندگان ویژه دونالد ترامپ برای میانجی‌گری میان روسیه و اوکراین، به دلیل خودداری از توصیف حمله روسیه به اوکراین به عنوان «تهاجم غیرقانونی» به شدت انتقاد کرد.",
+"تیلیس با اشاره به اینکه این اقدام روسیه اشغال غیرقانونی یک کشور مستقل است، رویکرد دولت ترامپ در قبال ولادیمیر پوتین را «مرگبار» خواند. کوشنر و ویتکاف در پاسخ به سوالات خبرنگاران، نقش خود را صرفاً میانجی‌گر برای پایان دادن به جنگ توصیف کرده و از اظهارنظر سیاسی خودداری کردند.",
+"این سناتور جمهوری‌خواه همچنین سپردن مذاکرات صلح به افراد غیردولتی را ایده‌ای نادرست دانست و ابراز امیدواری کرد که کنگره آینده با اعمال فشارهای اقتصادی و حمایت نظامی از اوکراین، به شکست پوتین کمک کند."
+]
+}
+},
+{
+"id": "03c63dd3fbdc",
+"url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+"title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+"summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+"ts": 1797553968,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797555657.0020432,
+"rank": 3,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "9ddde8830516",
-"url": "https://nypost.com/2026/12/17/us-news/chinas-artex-breaches-81-us-government-servers-report/",
-"title": "Chinese ‘Terminator’ bot ARTEX breaches 81 US government servers in ‘unprecedented’ AI crime wave",
-"summary": "The attackers planted malware on government computers, gained unrestricted control over at least 31 servers, and stole login credentials, Infrawatch reported.",
-"ts": 1797548495,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fstaff-member-works-data-room-152483919.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797549348.069094,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "نفوذ ابزار هکری چینی به ۸۱ سرور دولتی آمریکا با استفاده از هوش مصنوعی",
-"paras": [
-"پژوهشگران امنیتی از نفوذ یک ابزار هکری جدید مبتنی بر هوش مصنوعی با نام «آرتکس» به بیش از ۸۱ سرور دولتی آمریکا در یک روز خبر دادند. این حملات هفت آژانس فدرال و سه دادگاه فدرال را هدف قرار داده است.",
-"ابزار آرتکس که توسط یک توسعه‌دهنده چینی ساخته شده، به کاربران اجازه می‌دهد با استفاده از زبان ساده و بدون نیاز به دانش فنی پیچیده، آسیب‌پذیری‌های امنیتی را شناسایی و از آن‌ها سوءاستفاده کنند. این ابزار به مهاجمان امکان سرقت اسناد حساس، تغییر سوابق یا گروگان‌گیری سیستم‌های رایانه‌ای را می‌دهد.",
-"طبق گزارش‌ها، این ابزار پیش‌تر در گیت‌هاب منتشر شده بود و اکنون در دارک‌وب گسترش یافته است. گروه‌های هکری چینی از جمله «واپور پاندا» از این فناوری برای هدف قرار دادن صدها سازمان در سراسر جهان، از جمله نهادهای نظامی و دفاعی، استفاده کرده‌اند."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "ee3bac2870b2",
-"url": "https://www.defensedaily.com/lockheed-martin-wins-contract-to-prototype-guam-battle-management/missile-defense/",
-"title": "Lockheed Martin Wins Contract To Prototype Guam Battle Management",
-"summary": "The U.S. Army Portfolio Acquisition Executive Fires awarded Lockheed Martin [LMT] a $34 million Other Transaction Agreement (OTA) contract to develop a prototype battle management suite for the Guam Defense […]",
-"ts": 1797547084,
-"date_verified": true,
-"img": "https://www.defensedaily.com/wp-content/uploads/2026/12/guam-navy-photo.jpg",
-"source": "Defense Daily",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797547542.4156826,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1,
-"fa_title": "قرارداد ۳۴ میلیون دلاری لاکهید مارتین برای سامانه دفاعی گوام",
-"paras": [
-"شرکت لاکهید مارتین موفق به دریافت یک قرارداد ۳۴ میلیون دلاری برای توسعه نمونه اولیه سامانه مدیریت نبرد جهت دفاع از گوام شد. این پروژه با هدف ایجاد یک شبکه یکپارچه برای ۲۲ سامانه تسلیحاتی مختلف در شاخه‌های نظامی آمریکا از جمله ارتش، نیروی دریایی، نیروی هوایی، نیروی فضایی و آژانس دفاع موشکی تعریف شده است.",
-"این قرارداد که تحت نظارت دفتر برنامه مشترک سامانه دفاعی گوام اجرا می‌شود، بر ایجاد یک «ستون فقرات یکپارچه‌سازی» متمرکز است. هدف نهایی این طرح، هماهنگ‌سازی قابلیت‌های دفاعی در برابر تهدیدات احتمالی در منطقه استراتژیک گوام است.",
-"علاوه بر این، در لایحه جدید سیاست دفاعی آمریکا، مجوزهای متعددی برای خرید تجهیزات نظامی از جمله خودروهای پیاده‌نظام و بالگردهای آپاچی صادر شده است. همچنین رئیس‌جمهور ترامپ با امضای قطعنامه جدید، بودجه دولت را تا ۱۹ مارس تمدید کرد که شامل تخصیص میلیاردها دلار بودجه اضافی برای بخش‌های دفاعی است."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "c7c603cb8037",
 "url": "https://www.arabnews.com/middle-east/israels-new-government-is-reversing-some-netanyahu-policies-hoping-to-ease-its-isolation-3016925",
@@ -3912,8 +3945,6 @@
 }
 ],
 "posted_titles": [
-"Trump Defends ‘Courageous’ Veto Of ‘Completely Unconstitutional’ Epstein Files Bill",
-"Dozens of Iraqi fighters head to bases for reassignment: state media",
 "Europe Is Speed-Building an Alternative to US-Made Patriot Batteries. Here’s Why",
 "Trump's Epstein veto overridden by House",
 "السعودية توقع خطاب عرض بقيمة 24.3 مليار دولار لشراء مقاتلات “إف-35”",
@@ -3971,11 +4002,13 @@
 "GOP senator slams Kushner, Witkoff for refusing to say Russia invaded Ukraine",
 "Ukraine's Zelenskiy speaks to new Israeli PM Eisenkot",
 "UN vote on Lebanon peacekeeper proposal expected Friday, report says",
-"Iran war live: Eight oil tankers hit in Hormuz in record single-day toll"
+"Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+"Lockheed Martin Wins Contract To Prototype Guam Battle Management",
+"Chinese ‘Terminator’ bot ARTEX breaches 81 US government servers in ‘unprecedented’ AI crime wave"
 ],
 "usage": {
 "day": "2026-12-17",
-"gemini-3.1-flash-lite": 75,
+"gemini-3.1-flash-lite": 76,
 "gemini-3.5-flash": 3,
 "gemini-3.6-flash": 4,
 "gemini-3.7-flash": 1,
@@ -4008,26 +4041,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "7a7dd5508d94",
-"source": "Forbes",
-"fa_title": "دفاع ترامپ از وتوی لایحه اسناد اپستین",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، در اظهاراتی وتوی خود علیه لایحه دوحزبی اسناد اپستین را «شجاعانه» توصیف کرد.",
-"وی تأکید کرد که در صورت ارائه مجدد این لایحه، بار دیگر آن را وتو خواهد کرد."
-],
-"fingerprint": "508ae5bb2f41dc22479a91946e957512af4baeecfec733f6025a98c1b0b1704e"
-},
-{
-"id": "c2675076a4c1",
-"source": "Arab News",
-"fa_title": "جزئیات جدید از روند خلع سلاح کتائب حزب‌الله در عراق",
-"paras": [
-"منابع امنیتی عراق گزارش دادند که ۷۹ عضو کتائب حزب‌الله در مناطق عکاشات و القائم، به پایگاه‌های جدید منتقل شده‌اند. طبق دستور دولت، نیروها باید به واحدهای دیگر حشدالشعبی بپیوندند یا در غیر این صورت «قانون‌شکن» محسوب خواهند شد.",
-"این جابه‌جایی‌ها در آستانه ضرب‌الاجل دولت برای تخلیه کامل مواضع این گروه در جرف‌الصخر انجام می‌شود. تصاویر منتشر شده، نیروهای این گروه را در حال ترک منطقه نشان می‌دهد."
-],
-"fingerprint": "ba804d093b4f11c931382e9639158dc21064123674bd73185a244a305b9c1fb6"
-},
 {
 "id": "6e650e980559",
 "source": "Military.com",
@@ -4638,6 +4651,28 @@
 "این رخداد در حالی است که پیش‌تر گزارش‌هایی از اصابت ترکش‌های ناشناس به برخی شناورها در بندر فجیره منتشر شده بود، اما تحولات جدید نشان‌دهنده گسترش و شدت‌گیری قابل‌توجه تنش‌های دریایی در منطقه است."
 ],
 "fingerprint": "d4a04d9f618201712c45868ccddbe63878ac70c7383c3b9bb55d5bbf0c76fb5c"
+},
+{
+"id": "ee3bac2870b2",
+"source": "Defense Daily",
+"fa_title": "قرارداد ۳۴ میلیون دلاری لاکهید مارتین برای سامانه دفاعی گوام",
+"paras": [
+"شرکت لاکهید مارتین موفق به دریافت یک قرارداد ۳۴ میلیون دلاری برای توسعه نمونه اولیه سامانه مدیریت نبرد جهت دفاع از گوام شد. این پروژه با هدف ایجاد یک شبکه یکپارچه برای ۲۲ سامانه تسلیحاتی مختلف در شاخه‌های نظامی آمریکا از جمله ارتش، نیروی دریایی، نیروی هوایی، نیروی فضایی و آژانس دفاع موشکی تعریف شده است.",
+"این قرارداد که تحت نظارت دفتر برنامه مشترک سامانه دفاعی گوام اجرا می‌شود، بر ایجاد یک «ستون فقرات یکپارچه‌سازی» متمرکز است. هدف نهایی این طرح، هماهنگ‌سازی قابلیت‌های دفاعی در برابر تهدیدات احتمالی در منطقه استراتژیک گوام است.",
+"علاوه بر این، در لایحه جدید سیاست دفاعی آمریکا، مجوزهای متعددی برای خرید تجهیزات نظامی از جمله خودروهای پیاده‌نظام و بالگردهای آپاچی صادر شده است. همچنین رئیس‌جمهور ترامپ با امضای قطعنامه جدید، بودجه دولت را تا ۱۹ مارس تمدید کرد که شامل تخصیص میلیاردها دلار بودجه اضافی برای بخش‌های دفاعی است."
+],
+"fingerprint": "03adc66228559e28c85950bc334db0a0b47be134040503526e54fb32f3575e53"
+},
+{
+"id": "9ddde8830516",
+"source": "New York Post",
+"fa_title": "نفوذ ابزار هکری چینی به ۸۱ سرور دولتی آمریکا با استفاده از هوش مصنوعی",
+"paras": [
+"پژوهشگران امنیتی از نفوذ یک ابزار هکری جدید مبتنی بر هوش مصنوعی با نام «آرتکس» به بیش از ۸۱ سرور دولتی آمریکا در یک روز خبر دادند. این حملات هفت آژانس فدرال و سه دادگاه فدرال را هدف قرار داده است.",
+"ابزار آرتکس که توسط یک توسعه‌دهنده چینی ساخته شده، به کاربران اجازه می‌دهد با استفاده از زبان ساده و بدون نیاز به دانش فنی پیچیده، آسیب‌پذیری‌های امنیتی را شناسایی و از آن‌ها سوءاستفاده کنند. این ابزار به مهاجمان امکان سرقت اسناد حساس، تغییر سوابق یا گروگان‌گیری سیستم‌های رایانه‌ای را می‌دهد.",
+"طبق گزارش‌ها، این ابزار پیش‌تر در گیت‌هاب منتشر شده بود و اکنون در دارک‌وب گسترش یافته است. گروه‌های هکری چینی از جمله «واپور پاندا» از این فناوری برای هدف قرار دادن صدها سازمان در سراسر جهان، از جمله نهادهای نظامی و دفاعی، استفاده کرده‌اند."
+],
+"fingerprint": "ec392490f4b61943be9adbd07c1b8635f55bf5d9e82f00b224f32ca5c05ac97c"
 }
 ],
 "uncertain": [
@@ -5383,8 +5418,9 @@
 }
 ],
 "sent_times": [
-1797553878.808849,
-1797554774.3963428
+1797554774.3963428,
+1797555657.4151065,
+1797555659.7867928
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
