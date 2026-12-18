@@ -1,32 +1,5 @@
 {
 "seen": {
-"572ec2929d3a": 1797345953.120805,
-"dc1dfebbacc1": 1797345953.1208067,
-"3cfa4f0bc90a": 1797345953.1208074,
-"4a3c9787468f": 1797345953.1208076,
-"72b6f8be5f95": 1797345953.1208081,
-"b7003186c444": 1797345953.1208086,
-"ed3c5279e852": 1797345953.1208093,
-"1882c35f1f73": 1797345953.1208096,
-"5ccc50637af1": 1797345953.1208098,
-"9df44889fce7": 1797345953.1208103,
-"8471beab3d62": 1797345953.1208105,
-"f81580782ace": 1797345953.1208107,
-"8a938b8f551c": 1797345953.120811,
-"4bb82a4a6187": 1797345953.1208115,
-"9c4a86b32614": 1797346853.0979233,
-"1e2fd6bca59c": 1797346853.0979247,
-"ee9aa2dd2ab7": 1797346853.097954,
-"a712fe0c806a": 1797346858.4014964,
-"0e1cea5d603b": 1797346858.4014978,
-"d65f339ecdd2": 1797346858.4014986,
-"56c53c7345b2": 1797346858.401499,
-"e59059b904b7": 1797346858.4014997,
-"385fd555a024": 1797346858.4015,
-"ab4af6450713": 1797346858.4015007,
-"1fc39b38bb6d": 1797346858.4015012,
-"c1e5c15f3731": 1797346858.4015017,
-"0dea99a8cb66": 1797346858.401502,
 "d8a0c1c7be2e": 1797347737.8424747,
 "8c7841a98085": 1797347737.8428538,
 "6ebc71786af9": 1797347745.0085294,
@@ -3620,7 +3593,41 @@
 "e02e661ed4ba": 1797605148.4460168,
 "1fb680211ce3": 1797605148.4460175,
 "d08be2953f03": 1797605148.4460182,
-"f7c98398c87e": 1797605148.446019
+"f7c98398c87e": 1797605148.446019,
+"04a2d02cd25f": 1797606062.3541188,
+"e7b11a0e0aa8": 1797606062.3547878,
+"799a7e95ac2e": 1797606062.3547893,
+"49fdde9ed7ce": 1797606062.3547904,
+"046d9df767bd": 1797606062.3547919,
+"f212c4471a8e": 1797606062.3547933,
+"2e21d3affb1e": 1797606062.3547943,
+"0bbab77daa37": 1797606062.3547952,
+"7642004c0a5f": 1797606062.3547966,
+"aeb3945311de": 1797606062.3547976,
+"42287ccf0110": 1797606062.3547986,
+"7854d1798590": 1797606062.3547995,
+"591aaa3ba0d9": 1797606062.354801,
+"e0aa3d66307f": 1797606096.7187579,
+"e63c5684ae34": 1797606096.7187598,
+"9af6493b673b": 1797606096.71876,
+"7395ebeae718": 1797606096.7187607,
+"6c8663fb06bd": 1797606096.718761,
+"2214fa61364a": 1797606096.7187614,
+"3e8512f00541": 1797606096.7187622,
+"ce3efa7a7536": 1797606096.7187624,
+"55fd060f583a": 1797606096.718763,
+"4029859054ae": 1797606096.7187636,
+"b59af561baf4": 1797606096.718764,
+"6af204f46bef": 1797606096.7187643,
+"d1ae3798838d": 1797606096.7187648,
+"f58a511ce9f6": 1797606096.7187653,
+"bc26a09e108d": 1797606096.7187657,
+"10e58dbb820d": 1797606096.718767,
+"205b695c8110": 1797606096.718767,
+"2eb47d57bc8d": 1797606096.7187672,
+"1063c5db655f": 1797606096.7187674,
+"a7d079ca9d10": 1797606096.718768,
+"dfdca37c2cb7": 1797606096.7187684
 },
 "pending": [
 {
@@ -4393,89 +4400,104 @@
 "added": 1797605148.4460092,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "a7d079ca9d10",
+"url": "https://www.al-monitor.com/originals/2026/12/iraqi-leader-visits-militia-stronghold-after-ordering-fighters-disarm",
+"title": "Iraqi leader visits militia stronghold after ordering fighters to disarm",
+"summary": "By Maher Nazeh, Muayad Hameed, Ahmed Saeed and Eman Abouhassira JURF AL-SAKHAR, Iraq, Dec 18 (Reuters) - Iraqi Prime Minister Ali al-Zaidi visited a town long held by Iran's most powerful militia ally on Friday and declared that all armed groups were now under his own command, as a deadline expired for fighters to disband and hand over weapons. Reuters saw him arrive in the Euphrates River valley town of Jurf al-Sakhar, long a stronghold of the heavily armed Kataib Hezbollah militia, where his office said he met with local notables.",
+"ts": 1797594390,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797606096.7187443,
+"rank": 0,
+"priority": "normal",
+"update_of": "91027158a30c",
+"previous_post": {
+"id": "91027158a30c",
+"fa_title": "ضرب‌الاجل دولت عراق برای خلع سلاح کتائب حزب‌الله",
+"paras": [
+"نیروهای امنیتی عراق در راستای تلاش دولت برای اعمال حاکمیت مرکزی، به سمت منطقه جرف الصخر حرکت کردند. این اقدام در حالی صورت می‌گیرد که ضرب‌الاجل ۷۲ ساعته دولت برای خروج شبه‌نظامیان از این منطقه و تحویل سلاح‌هایشان به پایان رسیده است.",
+"نخست‌وزیر عراق دستور داده است که سه تیپ از نیروهای کتائب به اردوگاه‌های دولتی منتقل شده و تحت نظر حشدالشعبی قرار گیرند. افرادی که از این دستور سرپیچی کنند، با پیگرد قانونی و حکم بازداشت مواجه خواهند شد. پیش‌تر گزارش شده بود که حدود ۲۰۰۰ نیروی مسلح در این منطقه حضور دارند.",
+"در تحولی دیگر، سرویس مبارزه با تروریسم عراق از کشف ۱۸۱ پهپاد در انباری در حومه بغداد خبر داد که برخی از آن‌ها مدل‌های ایرانی هستند. این کشف در حالی رخ می‌دهد که تنش‌ها در منطقه و حملات به نفت‌کش‌ها در آب‌های عراق افزایش یافته است."
+]
+}
+},
+{
+"id": "e0aa3d66307f",
+"url": "https://www.euronews.com/video/2026/12/18/fire-breaks-out-near-lebanese-government-hq-as-hezbollah-supporters-protest-in-beirut",
+"title": "Fire breaks out near Lebanese government HQ as Hezbollah supporters protest in Beirut",
+"summary": "Hezbollah supporters fired fireworks at security forces in Beirut, sparking a blaze near the Grand Serail amid protests over an explosives case.",
+"ts": 1797605864,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797606096.7187507,
+"rank": 1,
+"priority": "normal",
+"update_of": "04b06dc06c1c",
+"previous_post": {
+"id": "04b06dc06c1c",
+"fa_title": "تداوم ناآرامی‌ها در لبنان و تنش میان حزب‌الله و دولت",
+"paras": [
+"ناآرامی‌های ناشی از تقابل حزب‌الله و دولت لبنان بر سر سلاح‌های این گروه، فضای تعطیلات سال نو را تحت‌الشعاع قرار داده است. حامیان حزب‌الله با مسدود کردن جاده‌های منتهی به بیروت و پرتاب مواد آتش‌زا به سمت نیروهای امنیتی، تنش‌ها را افزایش داده‌اند که منجر به کاهش ورود گردشگران و آسیب به اقتصاد کشور شده است.",
+"دولت لبنان که پیش‌تر فعالیت‌های نظامی حزب‌الله را ممنوع کرده بود، با وجود فشارهای اقتصادی و اعتراضات، از موضع خود عقب‌نشینی نکرده است. نخست‌وزیر لبنان تأکید کرده است که مردم این کشور بهای سنگینی برای جنگ‌ها و بحران‌های اخیر پرداخته‌اند و دولت به دنبال بازگرداندن حاکمیت قانون است.",
+"حزب‌الله اعلام کرده است که به اعتراضات خود ادامه خواهد داد و این مبارزه را برای بقای خود حیاتی می‌داند. طبق گزارش‌های رسمی، در جریان درگیری‌های اخیر میان حامیان این گروه و نیروهای امنیتی، حدود ۱۸۰ تن از نیروهای امنیتی مجروح شده‌اند."
+]
+}
+},
+{
+"id": "2214fa61364a",
+"url": "https://www.france24.com/en/tv-shows/talking-europe/20261218-we-need-a-shield-for-our-operations-in-the-eu-international-criminal-court-judge-guillou",
+"title": "'We need a shield for our operations in the EU': International Criminal Court judge Guillou",
+"summary": "This year's Sakharov Prize, the EU's top human rights accolade, was awarded to the International Criminal Court and its officials. With their decision to honour the court, members of the European Parliament sent a clear message to the Trump administration: the EU stands by the ICC's mission, and applauds the court's rejection of bullying and sanctions ordered by the White House. We spoke to one of the ICC's judges, Nicolas Guillou, who was in Strasbourg to receive the prize, and talked about how the both the ICC and the EU can become less vulnerable to US pressure in the future.",
+"ts": 1797605658,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/7221437a-fa2f-11f1-a495-b345180e84f4/w:1024/p:16x9/GUILLOU-PLAN-GUILLOU2.png",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797606096.7187538,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "b59af561baf4",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
+"title": "Al Jazeera tracks growth of Israeli weapons factories overseas",
+"summary": "Al Jazeera tracks growth of Israeli weapons factories overseas.",
+"ts": 1797605182,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797606096.7187552,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "6af204f46bef",
+"url": "https://www.timesofisrael.com/us-muslim-leaders-call-for-increased-mosque-security-after-deadly-attacks/",
+"title": "US Muslim leaders call for increased mosque security after deadly attacks",
+"summary": "Following attacks in Milwaukee and San Diego, advocates warn Islamic institutions are being overlooked for government security grants amid rising anti-Muslim threats",
+"ts": 1797605036.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797606096.7187562,
+"rank": 4,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "aa9c7be0f499",
-"url": "https://www.arabnews.com/middle-east/lebanon-seeks-new-multinational-force-as-un-mandate-nears-end-3016962",
-"title": "Lebanon seeks new multinational force as UN mandate nears end",
-"summary": "Lebanon’s President Joseph Aoun requests a multinational force to support the Lebanese army in the south after the UN mission concludes. The aim is to disarm Hezbollah and manage Lebanese territory along the border with Israel.",
-"ts": 1797595898.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797597058.7393348,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "درخواست لبنان برای تشکیل نیروی چندملیتی جدید در مرزهای جنوبی",
-"paras": [
-"ژوزف عون، رئیس‌جمهور لبنان، با نزدیک شدن به پایان ماموریت نیروهای سازمان ملل، خواستار تشکیل یک نیروی چندملیتی جدید برای حمایت از ارتش این کشور شد.",
-"هدف از این درخواست، کمک به ارتش لبنان برای خلع سلاح حزب‌الله و مدیریت مناطق مرزی هم‌مرز با اسرائیل اعلام شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "030f0742ced1",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-fire-stun-grenades-palestinians-protesting-illegal",
-"title": "Israeli forces fire stun grenades at Palestinians protesting illegal settlements",
-"summary": "Israeli forces fire stun grenades at Palestinians protesting illegal settlements Israeli troops have fired stun grenades at Palestinians rallying against Israel’s seizure of their land for illegal settlements in the occupied West Bank. Residents of two villages west of Ramallah, Deir Ibzi’ and Ein Arik, took to the streets following Friday prayers. Israeli troops stormed the area, encircled a mosque and a school and fired stun grenades at demonstrators. Deir Ibzi’s village council organised the rally to oppose the activities of Libi, an Israeli company that builds infrastructure for illegal settlements. The UK, Australia and Canada have imposed sanctions on Libi in recent months for its role in expanding Israeli settlements. Despite those measures, Libi continues to seize Palestinian farmland and carve out roads for new settlement projects across villages west of Ramallah.",
-"ts": 1797601409,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20line%20up%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%2017%20December%20%202026%20%28AFP%29.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797601544.809218,
-"rank": 2,
-"priority": "normal",
-"update_of": "51c024831352",
-"previous_post": {
-"id": "51c024831352",
-"fa_title": "بازداشت ۱۱ نفر در جریان خشونت‌های تظاهرات راست‌گرایان در قدس",
-"paras": [
-"پلیس اسرائیل از بازداشت دست‌کم ۱۱ نفر در جریان تظاهرات راست‌گرایان مخالف دولت در قدس خبر داد. این ناآرامی‌ها که با خشونت علیه خبرنگاران، نیروهای پلیس و شهروندان فلسطینی همراه بود، منجر به حمله به تیم‌های خبری و آسیب به زیرساخت‌های شهری از جمله ایستگاه‌های قطار سبک شد.",
-"یائیر گولان، وزیر امنیت عمومی اسرائیل، بنیامین نتانیاهو را به تحریک به خشونت و حمله به دموکراسی متهم کرد. این در حالی است که گادی آیزنکوت، نخست‌وزیر اسرائیل، پیش‌تر این اقدامات را خشونت‌های نژادپرستانه توصیف کرده بود. تنش‌ها در پی تشکیل دولت اقلیت و حمایت پارلمانی نمایندگان عرب از کابینه آیزنکوت تشدید شده است.",
-"در تحولی جدید، گزارش‌ها حاکی از آن است که ده‌ها تن از معترضان یهودی ارتدوکس در خیابان بار ایلان قدس دست به شورش زده، سطل‌های زباله و ایستگاه‌ها را به آتش کشیده و یک خودرو را واژگون کردند. پلیس برای متفرق کردن تجمع‌کنندگان مجبور به مداخله و استقرار واحدهای گارد مرزی شد."
-]
-},
-"limited_access": false,
-"fa_title": "یورش نیروهای اسرائیلی به تظاهرات معترضان به شهرک‌سازی در کرانه باختری",
-"paras": [
-"نیروهای نظامی اسرائیل با شلیک نارنجک‌های صوتی، معترضان فلسطینی را که علیه مصادره زمین‌های خود برای شهرک‌سازی‌های غیرقانونی در کرانه باختری راهپیمایی کرده بودند، هدف قرار دادند.",
-"این درگیری‌ها پس از نماز جمعه و در پی راهپیمایی ساکنان دو روستای دیر ابزیع و عین عریک در غرب رام‌الله رخ داد که طی آن نظامیان اسرائیلی یک مسجد و یک مدرسه را محاصره کردند.",
-"این راهپیمایی در اعتراض به اقدامات شرکت اسرائیلی «لیبی» برگزار شد که زیرساخت‌های شهرک‌های غیرقانونی را می‌سازد؛ شرکتی که با وجود تحریم‌های اخیر بریتانیا، استرالیا و کانادا، همچنان به مصادره اراضی کشاورزی ادامه می‌دهد."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "5f12aee96090",
-"url": "https://news.usni.org/2026/12/18/fincantieri-marine-group-awarded-4-landing-ship-mediums-in-1-2b-deal",
-"title": "Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal",
-"summary": "LST-100 Fincantieri Marine Group will build four McClung-class Landing Ship Mediums as part of a $1.2 billion deal with vessel construction manager TOTE Services, both companies announced on Friday morning. Under the deal, Fincantieri Marinette Marine shipyard in Wisconsin “will build the first ship of the class and set the program’s production baseline,” reads a statement from TOTE. “That work includes finalizing the construction approach, supporting lead-yard procurement activities, establishing the fleetwide test program, and applying best practices from each participating shipyard to build the LSM.” TOTE Services, based in Jacksonville, Fla., was awarded a $2.2 billion contract in July to act as the Landing Ship Medium vessel construction manager for up to eight hulls. “The Navy and Marine Corps have made clear the need to deliver more ships faster, and we understand the responsibility that comes with being selected as lead shipyard for this important program,” said George Moutafis, CEO of Fincantieri Marine Group. “The investments we have made in our Wisconsin shipyards, our people and advanced manufacturing technologies have prepared us for this opportunity. Working closely with TOTE Services and our industry partners, we are ready to demonstrate what modern American shipbuilding can deliver.” USNI News graphic Under the VCM construct, the Navy awards the contract directly to the vessel construction manager. The VCM then finds the shipyards to build the design. TOTE was the VCM for the Maritime Administration’s National Security Multi-Mission Ships, which serve as training ships for American maritime colleges. The LSM design is based on Dutch shipbuilder Damen’s LST-100 design, which is currently in service with the Nigerian Navy and is also planned for the Royal Australian Navy. The Navy bought the rights to the design package for $17 million, USNI News has reported. The Navy is considering buying between 18 and 35 of the 4,000-ton LSMs to ferry Marine Littoral Regiments as part of the service’s Force Design campaign. The program went through several iterations before the Navy settled on the Damen design earlier this year. Friday’s contract follows an October award of $269 million to Hanwha Defense USA’s Philly Shipyard for the construction of one LSM, with options for three more. Bollinger Houma in Louisiana is also under consideration to build LSMs, and negotiations are ongoing, TOTE said in its press release.",
-"ts": 1797600368,
-"date_verified": true,
-"img": "",
-"source": "USNI News",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797600677.0669675,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "قرارداد ۱.۲ میلیارد دلاری برای ساخت ۴ شناور آبی‌خاکی جدید نیروی دریایی آمریکا",
-"paras": [
-"گروه تفنگداران دریایی فینکانتیری طی قراردادی ۱.۲ میلیارد دلاری با شرکت مدیریت ساخت TOTE Services، چهار شناور متوسط آبی‌خاکی (LSM) از کلاس مک‌کلانگ برای نیروی دریایی آمریکا خواهد ساخت.",
-"این شناورها با طراحی ۴ هزار تنی بر اساس طرح LST-100 ساخته می‌شوند و نیروی دریایی آمریکا در نظر دارد بین ۱۸ تا ۳۵ فروند از آن‌ها را برای جابه‌جایی هنگ‌های ساحلی تفنگداران دریایی خریداری کند."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "816d7e492037",
 "url": "https://defence-blog.com/u-s-air-force-to-replace-1980s-pilot-helmet-in-83-4m-deal/",
@@ -4502,9 +4524,6 @@
 }
 ],
 "posted_titles": [
-"Albanese defends intelligence funding as Coalition questions Bondi findings",
-"When GPS Becomes Unreliable: Testing Autonomous Drone Resilience and Mission Readiness in Contested Environments",
-"Nepalis protest at Israeli embassy against strike that killed peacekeepers",
 "“جنرال أتوميكس” تعيد فتح خط إنتاج مسيرات “MQ-9A Reaper”",
 "Analysis-Iran's economy is under siege, but resisting collapse",
 "Iran's economy is under siege, but resisting collapse for now - analysis",
@@ -4561,12 +4580,15 @@
 "Eisenkot says Israel won’t leave Gaza for ‘foreseeable future’",
 "Why ‘selective’ cooperation works for Turkiye, Egypt",
 "UAE welcomes Israel’s new foreign minister as Palestinian baby freezes to death in Gaza",
-"Trump Dismisses Tammy Bruce as Deputy US Ambassador at the UN After Turmoil, Official Says"
+"Trump Dismisses Tammy Bruce as Deputy US Ambassador at the UN After Turmoil, Official Says",
+"Fincantieri Marine Group Awarded 4 Landing Ship Mediums in $1.2B Deal",
+"Israeli forces fire stun grenades at Palestinians protesting illegal settlements",
+"Lebanon seeks new multinational force as UN mandate nears end"
 ],
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 30,
+"gemini-3.1-flash-lite": 31,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 2
 },
@@ -4593,38 +4615,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "0a0a12a45dff",
-"source": "ABC News",
-"fa_title": "تزریق بودجه ۳۱۰ میلیون دلاری به سازمان اطلاعات استرالیا پس از حمله بوندی",
-"paras": [
-"دولت استرالیا در واکنش به گزارش کمیسیون سلطنتی درباره یهودی‌ستیزی، از اختصاص بودجه اضافی ۳۱۰ میلیون دلاری به سازمان اطلاعات امنیتی استرالیا (ASIO) خبر داد. نخست‌وزیر آنتونی آلبانیزی با دفاع از این تصمیم، تأکید کرد که این بودجه نه به معنای پذیرش شکست اطلاعاتی در پیشگیری از حمله تروریستی بوندی، بلکه برای تقویت توانمندی‌ها در برابر تهدیدات فزاینده افراط‌گرایی خشونت‌آمیز در آینده است.",
-"کمیسیون سلطنتی در گزارش نهایی خود اعلام کرد که هیچ مبنای منطقی برای اثبات شکست اطلاعاتی که منجر به وقوع حمله بوندی شده باشد، وجود ندارد. با این حال، این گزارش بر لزوم اصلاحات ساختاری در نحوه اشتراک‌گذاری اطلاعات میان نهادهای امنیتی، حذف موانع دسترسی به اطلاعات جنایی و سرمایه‌گذاری بر هوش مصنوعی برای شناسایی تهدیدات نوظهور تأکید کرده است.",
-"در حالی که دولت بر نگاه به آینده و افزایش ریسک‌های امنیتی تأکید دارد، اپوزیسیون دولت را به نادیده گرفتن برخی کوتاهی‌ها متهم کرده است. آنگوس تیلور، رهبر اپوزیسیون، ضمن انتقاد از روند کمیسیون، مدعی شد که اقدامات بیشتری برای جلوگیری از حمله بوندی ممکن بود. وزیر کشور استرالیا نیز اعلام کرد که از زمان حادثه بوندی، مقامات امنیتی تاکنون شش توطئه بزرگ برای ایجاد تلفات جمعی را خنثی کرده‌اند."
-],
-"fingerprint": "eb8180d0d667984ce06728f94161de02715e5143793739e88445f4d94603f523"
-},
-{
-"id": "e8a2fc2184a9",
-"source": "Small Wars Journal",
-"fa_title": "چالش‌های ناوبری پهپادهای خودکار در محیط‌های فاقد سیگنال GPS",
-"paras": [
-"وابستگی پهپادهای خودکار به سیگنال‌های جی‌پی‌اس برای ناوبری و اجرای ماموریت، به یک ریسک عملیاتی جدی در محیط‌های نظامی تبدیل شده است. در شرایطی که دشمن با استفاده از جنگ الکترونیک، پارازیت یا جعل سیگنال (Spoofing) دسترسی به ماهواره را مختل می‌کند، پهپادها با خطر انحراف از مسیر یا شکست در ماموریت مواجه می‌شوند.",
-"کارشناسان نظامی بر این باورند که صرفاً تکیه بر جی‌پی‌اس کافی نیست و سیستم‌های خودکار باید به قابلیت‌های «تلفیق حسگر» مجهز شوند. استفاده از واحدهای اندازه‌گیری اینرسی (IMU)، ناوبری بصری-اینرسی و داده‌های لیدار، از جمله راهکارهایی است که برای کاهش وابستگی به ماهواره پیشنهاد شده است، هرچند این روش‌ها نیز محدودیت‌های خاص خود را در شرایط جوی نامساعد دارند.",
-"برای سازمان‌های دفاعی، مسئله اصلی ایجاد معماری ناوبری مقاوم است که بتواند در صورت قطع سیگنال‌های ماهواره‌ای، با تشخیص خطا و ارزیابی اطمینان، ماموریت را به‌طور ایمن به پایان برساند. سیستم‌های خودکار باید بتوانند در محیط‌های پیچیده و بدون دسترسی به جی‌پی‌اس، با تکیه بر داده‌های محیطی، موقعیت خود را تخمین زده و تصمیمات عملیاتی را بدون دخالت مستقیم انسان اتخاذ کنند."
-],
-"fingerprint": "53461e818ac07c0633fd07298a7fcedae1602f37c24610d6437fcf646bbc80f1"
-},
-{
-"id": "4f5a0abfee26",
-"source": "Arab News",
-"fa_title": "تجمع اعتراضی در کاتماندو علیه حمله اسرائیل به نیروهای حافظ صلح",
-"paras": [
-"در پی کشته شدن چهار نیروی حافظ صلح نپالی بر اثر حمله توپخانه‌ای اسرائیل در منطقه حائل جولان، ده‌ها تن از شهروندان نپالی با تجمع مقابل سفارت اسرائیل در کاتماندو، خشم خود را نسبت به این اقدام ابراز کردند.",
-"علاوه بر کشته‌شدگان، این حمله توپخانه‌ای منجر به مجروح شدن ۱۱ نیروی دیگر از گردان حافظ صلح نپال در منطقه حائل جولان شده است که این موضوع واکنش‌های اعتراضی در نپال را به همراه داشته است."
-],
-"fingerprint": "c2896989dd9294690a69e17b2dfe9a7a8146a0f6e55448ed7c3d166f91ade472"
-},
 {
 "id": "381010c65015",
 "source": "SdArabia",
@@ -5225,6 +5215,37 @@
 "یک مقام آمریکایی اعلام کرد دونالد ترامپ، تامی بروس، معاون نماینده آمریکا در سازمان ملل را در پی گزارش‌ها درباره تنش‌های داخلی در نمایندگی این کشور برکنار کرده است."
 ],
 "fingerprint": "e03de4a3cccefe6c9d8e793d15e0201d4dee2d5bd57781ba64f829dd0882c42f"
+},
+{
+"id": "5f12aee96090",
+"source": "USNI News",
+"fa_title": "قرارداد ۱.۲ میلیارد دلاری برای ساخت ۴ شناور آبی‌خاکی جدید نیروی دریایی آمریکا",
+"paras": [
+"گروه تفنگداران دریایی فینکانتیری طی قراردادی ۱.۲ میلیارد دلاری با شرکت مدیریت ساخت TOTE Services، چهار شناور متوسط آبی‌خاکی (LSM) از کلاس مک‌کلانگ برای نیروی دریایی آمریکا خواهد ساخت.",
+"این شناورها با طراحی ۴ هزار تنی بر اساس طرح LST-100 ساخته می‌شوند و نیروی دریایی آمریکا در نظر دارد بین ۱۸ تا ۳۵ فروند از آن‌ها را برای جابه‌جایی هنگ‌های ساحلی تفنگداران دریایی خریداری کند."
+],
+"fingerprint": "71478a1e507cfe312c9cd6bac25bea3105dbc6bec00f746548875f2493d6efba"
+},
+{
+"id": "030f0742ced1",
+"source": "Middle East Eye",
+"fa_title": "یورش نیروهای اسرائیلی به تظاهرات معترضان به شهرک‌سازی در کرانه باختری",
+"paras": [
+"نیروهای نظامی اسرائیل با شلیک نارنجک‌های صوتی، معترضان فلسطینی را که علیه مصادره زمین‌های خود برای شهرک‌سازی‌های غیرقانونی در کرانه باختری راهپیمایی کرده بودند، هدف قرار دادند.",
+"این درگیری‌ها پس از نماز جمعه و در پی راهپیمایی ساکنان دو روستای دیر ابزیع و عین عریک در غرب رام‌الله رخ داد که طی آن نظامیان اسرائیلی یک مسجد و یک مدرسه را محاصره کردند.",
+"این راهپیمایی در اعتراض به اقدامات شرکت اسرائیلی «لیبی» برگزار شد که زیرساخت‌های شهرک‌های غیرقانونی را می‌سازد؛ شرکتی که با وجود تحریم‌های اخیر بریتانیا، استرالیا و کانادا، همچنان به مصادره اراضی کشاورزی ادامه می‌دهد."
+],
+"fingerprint": "c6563f17b8e37b29941f46aca45eb0c8bf2c39c67c4ab64a1e8e2e1558cc6adc"
+},
+{
+"id": "aa9c7be0f499",
+"source": "Arab News",
+"fa_title": "درخواست لبنان برای تشکیل نیروی چندملیتی جدید در مرزهای جنوبی",
+"paras": [
+"ژوزف عون، رئیس‌جمهور لبنان، با نزدیک شدن به پایان ماموریت نیروهای سازمان ملل، خواستار تشکیل یک نیروی چندملیتی جدید برای حمایت از ارتش این کشور شد.",
+"هدف از این درخواست، کمک به ارتش لبنان برای خلع سلاح حزب‌الله و مدیریت مناطق مرزی هم‌مرز با اسرائیل اعلام شده است."
+],
+"fingerprint": "f107a777ebeaf99dd73bf15ed85e9285b054a829ce5988926b33dc737245d709"
 }
 ],
 "uncertain": [
@@ -5970,9 +5991,9 @@
 }
 ],
 "sent_times": [
-1797604261.3041415,
-1797604263.7471948,
-1797604266.1897612
+1797606097.0949626,
+1797606099.460455,
+1797606102.0097518
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
