@@ -3653,12 +3653,18 @@
 "a8f316fec9c3": 1797570941.8498654,
 "b147ca94e5bb": 1797570941.849866,
 "b815520ba3c9": 1797571845.5438626,
-"2676cdca929f": 1797572766.1134508
+"2676cdca929f": 1797572766.1134508,
+"7e54f47f4792": 1797573648.4927197,
+"42b1be9abe42": 1797573648.4927957,
+"550408bc1f14": 1797573648.492798,
+"43908a5cd12a": 1797573652.8289244,
+"4e1933b3eda2": 1797573652.8289256,
+"e36d6442c921": 1797573652.8289266,
+"721dd6bef3a3": 1797573652.8289273
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Trump fires Tammy Bruce from her UN post",
 "Gaza: Displaced families struggle to keep their belongings dry",
 "UN envoys demand Israeli withdrawal from Syria after peacekeepers killed",
 "Senator says Army chief’s nomination held due to lack of confidence in Hegseth",
@@ -3717,11 +3723,12 @@
 "Three people killed in latest US military strike on boat accused of smuggling drugs in the Caribbean Sea",
 "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
 "“لوكهيد مارتن” تنجح في اختبار إطلاق صاروخ “PrSM 4” من منظومة “هيمارس”",
-"Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high"
+"Japan's central bank raises benchmark interest rate in bid to stabilise inflation marking new 31-year high",
+"Wizz Air flight to Tel Aviv turns back to Rome after mystery torch found in co-pilot’s bag"
 ],
 "usage": {
 "day": "2026-12-17",
-"gemini-3.1-flash-lite": 99,
+"gemini-3.1-flash-lite": 101,
 "gemini-3.5-flash": 3,
 "gemini-3.6-flash": 4,
 "gemini-3.7-flash": 1,
@@ -3754,16 +3761,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "3509640efb8b",
-"source": "Axios",
-"fa_title": "برکناری تامی بروس از سمت معاونت نمایندگی آمریکا در سازمان ملل",
-"paras": [
-"دونالد ترامپ، تامی بروس، دومین مقام ارشد نمایندگی آمریکا در سازمان ملل را از سمت خود برکنار کرد. گزارش‌ها حاکی از آن است که این تصمیم به دلیل رفتارهای تنش‌زا و گمانه‌زنی‌ها درباره درز اطلاعات به رسانه‌ها اتخاذ شده است.",
-"بروس که از حامیان رسانه‌ای ترامپ بود، متهم شده است که با رفتارهای خود باعث ایجاد مشکلاتی در هیئت نمایندگی آمریکا شده است. او در پیامی در شبکه اجتماعی ایکس، برکناری خود را تأیید کرد."
-],
-"fingerprint": "3a9feaadc73712855f34dcc999417641d8fcd9dc84890abfc41fb4b0751c482b"
-},
 {
 "id": "7f2b0b1dd47f",
 "source": "Euronews",
@@ -4387,6 +4384,17 @@
 "بانک مرکزی ژاپن همچنین تقاضای قوی ناشی از سرمایه‌گذاری در حوزه هوش مصنوعی و اقدامات دولتی برای رشد اقتصادی را از دلایل این تغییر سیاست پولی عنوان کرده است. نخست‌وزیر ژاپن، سانائه تاکایچی، پیش‌تر وعده داده بود که سیاست‌های اقتصادی خود را بر بازسازی قدرت صنعتی و مقابله با بحران هزینه‌های زندگی متمرکز کند."
 ],
 "fingerprint": "ba0a3a0be6188ed9604363a425cb2684d5e7f2635d54f22a477762a8623a386b"
+},
+{
+"id": "43908a5cd12a",
+"source": "AIRLIVE",
+"fa_title": "بازگشت پرواز ویز ایر به رم پس از کشف شیء مشکوک در کیف کمک‌خلبان",
+"paras": [
+"یک فروند هواپیمای ایرباس A321neo متعلق به شرکت ویز ایر که از رم عازم تل‌آویو بود، به دلیل کشف یک چراغ‌قوه ناشناس در کیف کمک‌خلبان، مجبور به بازگشت به فرودگاه مبدأ شد. این پرواز که روز پنجشنبه انجام می‌شد، حدود ۳۰ دقیقه پس از برخاستن و در نزدیکی سورنتو تغییر مسیر داد.",
+"کاپیتان پرواز پس از آنکه کمک‌خلبان اعلام کرد چراغ‌قوه متعلق به او نیست، تصمیم گرفت برای رعایت پروتکل‌های ایمنی پرواز را نیمه‌کاره رها کرده و به فرودگاه فیومیچینو رم بازگردد. هواپیما پس از حدود ۷۶ دقیقه پرواز، به سلامت در رم به زمین نشست.",
+"پس از فرود، پلیس ایتالیا هواپیما را بازرسی کرد که در نهایت هیچ مورد خطرناک یا مشکوکی یافت نشد. شرکت ویز ایر اعلام کرد که اگرچه این شیء خطرناک به نظر نمی‌رسید، اما تحقیقات داخلی برای چگونگی ورود آن به کیف کمک‌خلبان آغاز شده و خدمه پرواز نیز تعویض شدند."
+],
+"fingerprint": "1ed70011247bcd4d17db4bded38993a77c3ab19fd3151a9fb4a647261a295f2b"
 }
 ],
 "uncertain": [
@@ -5132,7 +5140,8 @@
 }
 ],
 "sent_times": [
-1797572768.6289985
+1797572768.6289985,
+1797573655.1174645
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
