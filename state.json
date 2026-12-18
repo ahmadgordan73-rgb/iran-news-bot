@@ -1,15 +1,5 @@
 {
 "seen": {
-"29fa56c03961": 1797325273.8342335,
-"64a3a56cdc9e": 1797325273.834235,
-"981db4b1e5bb": 1797325273.8342354,
-"a4714ba5d274": 1797325273.834236,
-"cf6229d915b8": 1797325273.8342361,
-"91b150acf52d": 1797325273.8342364,
-"5c8747a0756c": 1797325273.8342369,
-"fa65baed7b4c": 1797325273.834237,
-"25bc040ec0bc": 1797325273.834238,
-"7110e7aff429": 1797325273.8342385,
 "5a097e76ebb0": 1797326139.478995,
 "5301c71fa6d4": 1797326139.4791808,
 "1088e2365931": 1797326143.2005103,
@@ -3641,26 +3631,42 @@
 "64fe25e301f6": 1797583546.0811946,
 "5356b41b2ec1": 1797583546.081195,
 "01cd84fd7f07": 1797583546.0811958,
-"9f5114233f0f": 1797583546.0811968
+"9f5114233f0f": 1797583546.0811968,
+"ee0e17c23547": 1797584455.912913,
+"b263fc68f7f0": 1797584455.9134576,
+"517477104040": 1797584458.8642392,
+"715962ec4148": 1797584458.86424,
+"fb657d7c5280": 1797584458.8642404,
+"b679146c3229": 1797584458.8642411,
+"f67ff557f41b": 1797584458.8642416,
+"c66bca08715b": 1797584458.864242
 },
-"pending": [
-{
-"id": "e77d8970fa03",
-"url": "https://www.arabnews.com/middle-east/iran-warns-over-high-gas-consumption-extends-online-classes-amid-shortages-3016946",
-"title": "Iran warns over high gas consumption, extends online classes amid shortages",
-"summary": "Iran’s national gas company issued a warning regarding high household gas consumption, which could impact fuel supplies to power plants and industry. Online classes have been extended due to these shortages.",
-"ts": 1797583142.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797583546.0811887,
-"rank": 0,
-"priority": "normal"
-}
-],
+"pending": [],
 "ready": [
+{
+"id": "b679146c3229",
+"url": "https://www.euronews.com/2026/12/18/finland-warns-russian-intelligence-tried-to-hijack-officials-signal-accounts",
+"title": "Finland warns Russian intelligence tried to hijack officials’ Signal accounts",
+"summary": "Russian agents allegedly used phishing messages posing as Signal Support or trusted contacts to target government employees working on foreign and security policy, according to Finland’s intelligence service.",
+"ts": 1797583762,
+"date_verified": true,
+"img": "https://images.euronews.com/articles/stories/10/04/02/96/1200x675_cmsv2_06dc1b9e-d1a7-5e5e-9864-f32f36d7c859-10040296.jpg",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797584458.864238,
+"rank": 3,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "هشدار فنلاند درباره تلاش جاسوسی روسیه از حساب‌های سیگنال مقامات",
+"paras": [
+"سرویس امنیت و اطلاعات فنلاند اعلام کرد دستگاه‌های اطلاعاتی روسیه تلاش کرده‌اند به حساب‌های کاربری پیام‌رسان سیگنال متعلق به کارمندان دولت فنلاند که در حوزه سیاست خارجی و امنیتی فعال هستند، نفوذ کنند.",
+"به گفته این نهاد امنیتی، عاملان این حملات سایبری با ارسال پیام‌های فیشینگ تحت عنوان پشتیبانی سیگنال یا هویت‌های جعلی، اقدام به فرستادن لینک و کدهای QR آلوده برای دسترسی به حساب‌های کاربری کرده‌اند.",
+"هم‌زمان، ارزیابی‌های استخباراتی دانمارک نیز نشان می‌دهد که روسیه در حال تقویت نیروها و تجهیزات نظامی خود در منطقه دریاچه بالتیک و کالینینگراد است که احتمال مواجهه نظامی با ناتو در این منطقه را افزایش می‌دهد."
+],
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "0bedd1bf1f9a",
 "url": "https://nypost.com/2026/12/18/us-news/ilhan-omars-puzzling-deflection-turns-tables-on-trump-admin-when-pressed-on-sealed-docs-case/",
@@ -3711,9 +3717,6 @@
 }
 ],
 "posted_titles": [
-"Scoop: Trump hires 'true MAGA warrior' Caroline Wren",
-"China sought safe transit from Houthis for Red Sea oil shipments: Report",
-"US Congress override veto of Epstein bill",
 "'So Help Me God': New Hegseth Memo Enforces Mandatory Religious Language Across Military For Oaths",
 "UK imprisons two Iranian spies for targeting London-based journalists",
 "Zelenskyy invites Eisenkot to Ukraine after 'good first conversation'",
@@ -3770,13 +3773,16 @@
 "British drone boat maker to invest $50M in new Florida plant",
 "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
 "North Korea’s Emerging Drone-Enabled Way of War",
-"U.S. Army hands Dronebuster maker DZYNE $500M counter-drone deal"
+"U.S. Army hands Dronebuster maker DZYNE $500M counter-drone deal",
+"Iran warns over high gas consumption, extends online classes amid shortages",
+"Japan to Build VLS Submarines, Consider Nuclear Propulsion and Cut Surface Fleet Target",
+"Police brace for violence as Netanyahu set to appear at right-wing rally Saturday night"
 ],
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 4,
-"gemini-3.6-flash": 2
+"gemini-3.1-flash-lite": 5,
+"gemini-3.6-flash": 3
 },
 "exhausted": {},
 "models": {
@@ -3799,37 +3805,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "a576a366ec88",
-"source": "Axios",
-"fa_title": "استخدام کارولین رن در تیم ارشد کاخ سفید",
-"paras": [
-"دونالد ترامپ، کارولین رن، از چهره‌های وفادار به جریان «ماگا» را به عنوان دستیار ارشد خود در کاخ سفید منصوب کرد. رن در این سمت، مسئولیت تعامل با سازمان‌های محافظه‌کار و همکاری با تیم‌های سیاسی و ارتباطاتی را بر عهده خواهد داشت.",
-"این انتصاب با حمایت استیون میلر، مشاور ارشد ترامپ، صورت گرفته است. رن که پیش‌تر در جمع‌آوری کمک‌های مالی برای تجمع ۶ ژانویه ۲۰۲۱ نقش داشت، به عنوان یکی از چهره‌های تندرو و وفادار به ترامپ شناخته می‌شود که قرار است در تیم جدید کاخ سفید فعالیت کند."
-],
-"fingerprint": "2658dff0071bc45ce4ceb6a856e3b1b95229134b2bfd4eb33816f9efe3148902"
-},
-{
-"id": "77d1b3da53c3",
-"source": "Middle East Eye",
-"fa_title": "گزارش بلومبرگ از توافق چین با انصارالله یمن برای عبور ایمن کشتی‌های نفتی",
-"paras": [
-"بر اساس گزارش بلومبرگ، چین با انصارالله یمن برای تضمین عبور ایمن کشتی‌های نفتی خود از دریای سرخ به توافق رسیده است. این توافق شامل تعهد پکن به عدم اخلال در ارسال فناوری‌های دومنظوره‌ای است که انصارالله از آن‌ها برای ساخت موشک‌های بالستیک و کروز استفاده می‌کند.",
-"اگرچه جزئیات دقیق قطعات ارسالی چین مشخص نیست، اما مقامات آمریکایی پیش‌تر بارها نسبت به استفاده از قطعات چینی در ساخت پهپادها و سایر تسلیحات انصارالله ابراز نگرانی کرده‌اند. با توجه به سلطه بخش صنعتی چین بر بازارهای جهانی، استفاده از قطعات این کشور در صنایع نظامی موضوع عجیبی محسوب نمی‌شود.",
-"در همین حال، گزارش‌ها حاکی از افزایش کمک‌های نظامی مستقیم چین به ایران است. طبق اطلاعات میدل ایست آی، پکن در تابستان ۲۰۲۵ سامانه‌های موشکی سطح‌به‌هوا به ایران ارسال کرده و درست پیش از حملات آمریکا و اسرائیل به ایران، پهپادهای مسلح نیز در اختیار تهران قرار داده است."
-],
-"fingerprint": "c46a14b9665e536e8aa3588ed09e3ac9828fb44a0f511d9db9c347d13c139af8"
-},
-{
-"id": "4d633025f791",
-"source": "France 24",
-"fa_title": "کنگره آمریکا وتوی ترامپ درباره لایحه اسناد اپستین را شکست",
-"paras": [
-"کنگره آمریکا با اکثریت قاطع آرا، وتوی دونالد ترامپ بر لایحه «شفافیت اسناد اپستین» را لغو کرد. این اقدام که با همراهی نمایندگان دموکرات و جمهوری‌خواه صورت گرفت، به معنای تبدیل شدن این لایحه به قانون است که دولت را ملزم به انتشار تمامی اسناد مرتبط با جفری اپستین می‌کند.",
-"ترامپ پیش‌تر با استدلال‌هایی مبنی بر خطرناک بودن تمرکز بر این پرونده، این لایحه را وتو کرده بود، اما مجلس نمایندگان با ۴۱۵ رای موافق در برابر ۵ مخالف و مجلس سنا با ۹۸ رای موافق در برابر ۱ مخالف، وتوی او را نادیده گرفتند."
-],
-"fingerprint": "234020cd4b77ecd71e422258dd3653934c2caaaeb8c32b4c88b7ec5c799f6621"
-},
 {
 "id": "fd282d76ccf0",
 "source": "Military.com",
@@ -4436,6 +4411,36 @@
 "شرکت سازنده بیش از هر چیز برای سامانه اخلالگر دستی «درون‌باستر» (Dronebuster) شناخته می‌شود که برای قطع ارتباط رادیویی و سیگنال‌های ماهواره‌ای پهپادها به‌کار می‌رود. این تجهیزات در لایه‌های مختلف پدافندی برای حفاظت از پایگاه‌های نظامی آمریکا استفاده خواهند شد."
 ],
 "fingerprint": "5a02222572593c823dedf86fdcda04d59b81d90e0ad814da779335c72a4b495f"
+},
+{
+"id": "e77d8970fa03",
+"source": "Arab News",
+"fa_title": "هشدار شرکت گاز ایران درباره مصرف بالا و تمدید غیرحضوری شدن کلاس‌ها",
+"paras": [
+"شرکت ملی گاز ایران نسبت به مصرف بالای گاز خانگی هشدار داد و اعلام کرد این موضوع می‌تواند سوخت‌رسانی به نیروگاه‌ها و صنایع را با مشکل مواجه کند. در پی این کمبودها، کلاس‌های آموزشی به‌صورت غیرحضوری تمدید شده است."
+],
+"fingerprint": "f1b6f51847c46eec3fa640ea6f1634ecfc953ce442cb2f29a92bf9baa9df7f0c"
+},
+{
+"id": "715962ec4148",
+"source": "Naval News",
+"fa_title": "تغییر بزرگ در راهبرد دفاعی ژاپن با ساخت زیردریایی‌های موشک‌انداز",
+"paras": [
+"دولت ژاپن در قالب بازنگری اسناد امنیت ملی و برنامه جدید ساخت‌وساز دفاعی پنج‌ساله، از تغییرات اساسی در نیروی دفاع‌ازخود دریایی این کشور خبر داد. این برنامه شامل ساخت زیردریایی‌های مجهز به سیستم پرتاب عمودی (VLS) و بررسی بکارگیری پیشرانه هسته‌ای است.",
+"بر اساس برنامه جدید، توکیو قصد دارد سه فروند زیردریایی مجهز به پرتابگر عمودی برای شلیک موشک‌های کروز مافوق صوت بسازد و تصمیم‌گیری درباره هسته‌ای بودن پیشرانه آنها تا سال مالی ۲۰۲۷ انجام خواهد شد. اولین زیردریایی از این کلاس قرار است تا پایان سال مالی ۲۰۳۵ وارد خدمت شود.",
+"همچنین در این راهبرد دفاعی جدید، تعداد ناوهای جنگی سطحی ژاپن کاهش یافته و در مقابل، استفاده از سامانه‌های بدون سرنشین هدایت‌پذیر از راه دور و پهپادهای شناسایی دریایی به شدت گسترش خواهد یافت."
+],
+"fingerprint": "1e36beb6d32f6b7646e7419ef00cc3161d67ef3d77e9f80f27dd6027b1be7d2d"
+},
+{
+"id": "c66bca08715b",
+"source": "Times of Israel",
+"fa_title": "آماده‌باش پلیس اسرائیل در آستانه سخنرانی نتانیاهو در تجمع راست‌گرایان",
+"paras": [
+"پلیس اسرائیل حدود ۱۰۰۰ نیروی نظامی و انتظامی را در تل‌آویو مستقر کرده است تا از بروز خشونت‌های احتمالی در جریان تجمع احزاب راست‌گرا که قرار است بنیامین نتانیاهو در آن سخنرانی کند، جلوگیری کند.",
+"در همین حال، رهبران اپوزیسیون ضمن محکوم کردن خشونت‌ها، از هواداران خود خواسته‌اند در تظاهرات اعتراضی شرکت کنند."
+],
+"fingerprint": "86bf68470201a4d7f91d9f5cac21ff80fc5e8c2218399d32f44b380b62b6786e"
 }
 ],
 "uncertain": [
@@ -5181,9 +5186,9 @@
 }
 ],
 "sent_times": [
-1797583546.8188043,
-1797583549.3737624,
-1797583551.9602132
+1797584501.9942784,
+1797584504.6734636,
+1797584507.2579057
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
