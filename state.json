@@ -1,6 +1,5 @@
 {
 "seen": {
-"04a2d02cd25f": 1797345947.452688,
 "572ec2929d3a": 1797345953.120805,
 "dc1dfebbacc1": 1797345953.1208067,
 "3cfa4f0bc90a": 1797345953.1208074,
@@ -3608,7 +3607,20 @@
 "3435dab6b60d": 1797604260.7414732,
 "52aaa1f7e8b4": 1797604260.7414734,
 "26f478ec1f99": 1797604260.7414742,
-"108b86102621": 1797604260.7414746
+"108b86102621": 1797604260.7414746,
+"77655a992b33": 1797605143.211569,
+"706c0cfa08c3": 1797605148.4460113,
+"f54d5f0a4e88": 1797605148.4460127,
+"4aa8531fd5ab": 1797605148.446013,
+"594cb5a743e4": 1797605148.4460137,
+"8a1bfb477f41": 1797605148.446014,
+"6c7047d1e458": 1797605148.4460144,
+"b2764954b3c1": 1797605148.4460146,
+"41f3c4b20193": 1797605148.446016,
+"e02e661ed4ba": 1797605148.4460168,
+"1fb680211ce3": 1797605148.4460175,
+"d08be2953f03": 1797605148.4460182,
+"f7c98398c87e": 1797605148.446019
 },
 "pending": [
 {
@@ -4342,6 +4354,45 @@
 "added": 1797604260.7414641,
 "rank": 0,
 "priority": "normal"
+},
+{
+"id": "f54d5f0a4e88",
+"url": "https://www.arabnews.com/middle-east/al-zaidi-declares-theres-no-place-for-armed-factions-in-iraq-during-visit-to-iran-backed-militia-stronghold-3016961",
+"title": "Al-Zaidi declares there’s ‘no place for armed factions in Iraq’ during visit to Iran-backed militia stronghold",
+"summary": "Iraqi security forces have moved into an area controlled by a powerful Shiite militia, ahead of a deadline for the group to disarm. The move follows demands by the US-backed leader for militias to disband and surrender their weapons.",
+"ts": 1797604666.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797605148.446001,
+"rank": 0,
+"priority": "normal",
+"update_of": "4f9db00d26bf",
+"previous_post": {
+"id": "4f9db00d26bf",
+"fa_title": "استقرار نیروهای امنیتی عراق در پایگاه کتائب حزب‌الله",
+"paras": [
+"نیروهای امنیتی عراق در آستانه پایان ضرب‌الاجل دولت برای خروج شبه‌نظامیان و تحویل سلاح، به سمت منطقه جرف الصخر، از پایگاه‌های اصلی کتائب حزب‌الله حرکت کردند. نخست‌وزیر عراق در تلاش برای اعمال کنترل مرکزی، این گروه مسلح را تحت فشار قرار داده است.",
+"طبق دستور دولت، سه تیپ از نیروهای کتائب باید به اردوگاه‌های تعیین‌شده منتقل شده و خود را به نیروهای حشدالشعبی معرفی کنند. در صورت عدم تمکین، این افراد با پیگرد قانونی و حکم بازداشت مواجه خواهند شد."
+]
+}
+},
+{
+"id": "706c0cfa08c3",
+"url": "https://www.arabnews.com/world/brazil-orders-16-gripen-fighter-jets-from-saab-for-21-bn-3016978",
+"title": "Brazil orders 16 Gripen fighter jets from Saab for $2.1 bn",
+"summary": "STOCKHOLM: Swedish defense group Saab said Friday that Brazil had ordered 16 more Gripen E fighter jets for 22.6 billion kronor ($2.1 billion), on top of 36 already ordered in 2014. “This contract amendment deepens Saab’s strategic partnership with Brazil and significantly expands Brazil’s Gripen fleet, enhancing its long-term air power capabilities,” Micael Johansson, CEO of Saab, said in a statement. “Over the past decade, the industrial capabilities developed through the Gripen program hav",
+"ts": 1797604689.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797605148.4460092,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4515,7 +4566,7 @@
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 29,
+"gemini-3.1-flash-lite": 30,
 "gemini-3.6-flash": 6,
 "gemini-3.5-flash": 2
 },
