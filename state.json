@@ -1,7 +1,5 @@
 {
 "seen": {
-"49b5e2e956d0": 1797300050.5140078,
-"5247911a3bf1": 1797300050.5140092,
 "e5505c436635": 1797300943.329167,
 "b6a21e79ea01": 1797300943.3291683,
 "32f89ace152d": 1797300943.3291688,
@@ -3588,7 +3586,12 @@
 "efef23f7a294": 1797557455.709317,
 "a08866a15c12": 1797558353.7936802,
 "19e889c77454": 1797558357.924258,
-"18a695fb61bd": 1797558357.9242594
+"18a695fb61bd": 1797558357.9242594,
+"c056c8e4ed52": 1797559280.7595897,
+"25c8d5f9416f": 1797559280.7595909,
+"d45b9e87258a": 1797559280.7595913,
+"d4dbc65184fc": 1797559280.7595918,
+"00f74acd3436": 1797559280.7595925
 },
 "pending": [
 {
@@ -3792,81 +3795,24 @@
 "added": 1797558357.924254,
 "rank": 0,
 "priority": "normal"
+},
+{
+"id": "25c8d5f9416f",
+"url": "https://www.jpost.com/middle-east/article-918617",
+"title": "Alleged Hamas West Bank chief indicted for running terror network from prison, contact with Sinwar",
+"summary": "Weeks before October 7, Saleh al-Arouri told Kitawi to hold off on a hunger strike because \"something big is about to happen soon.\"",
+"ts": 1797558618,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797559280.7595856,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "e80d4bd0dd38",
-"url": "https://www.newarab.com/news/israel-signs-5-billion-missile-deal-germany",
-"title": "Israel signs $5 billion missile deal with Germany",
-"summary": "Israel has signed a deal worth about $5 billion to supply Germany with missiles, the defence ministry said on Thursday, calling it one of Israel's largest-ever defence export agreements. The deal will see the German army equipped with surface-to-surface precision missiles with a range of up to 150 kilometres (93 miles), as well as training missiles, the Israeli defence ministry said in a statement. It consists of two agreements, with the first signed between the Israeli and German defence ministries and worth around $955 million. That agreement \"will enable the German Armed Forces to declare operational capability and will meet their needs until a local missile production line is established in Germany,\" the statement said. The second agreement is a commercial contact between Israel's Elbit Systems, Germany's Diehl Defence and the German defence ministry, worth approximately $4 billion. That part of the deal will establish local production infrastructure in Germany and \"supply precision surface-to-surface missiles and training missiles in serial quantities\". \"This historic deal joins a series of major strategic agreements signed between Israel and Germany in recent years,\" the defence ministry said. \"It also underscores Israel's standing as a strategic partner and a provider of advanced defence and technological solutions,\" it added. In 2023, Israel signed a deal with Germany to provide the Arrow 3 anti-ballistic missile defence system, which was expanded in December 2025 for a total value of $6.5 billion -- the country's largest-ever military export contract.",
-"ts": 1797554345.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797555657.002037,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "قرارداد ۵ میلیارد دلاری اسرائیل برای فروش موشک به آلمان",
-"paras": [
-"وزارت دفاع اسرائیل از امضای قرارداد ۵ میلیارد دلاری برای تأمین موشک‌های دقیق سطح‌به‌سطح برای ارتش آلمان خبر داد. این قرارداد شامل دو بخش است که بخشی از آن به ایجاد زیرساخت تولید داخلی در آلمان اختصاص دارد.",
-"این توافق که یکی از بزرگ‌ترین قراردادهای صادرات دفاعی اسرائیل محسوب می‌شود، شامل موشک‌های دقیق با برد ۱۵۰ کیلومتر و موشک‌های آموزشی است. این اقدام در ادامه همکاری‌های راهبردی دو کشور و پس از قراردادهای پیشین در حوزه پدافند هوایی صورت می‌گیرد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "fec2ea46ed6a",
-"url": "https://nypost.com/2026/12/17/business/trump-takes-swipe-at-fed-chief-kevin-warsh-for-first-time-for-not-cutting-rates-disappointed/",
-"title": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: ‘Disappointed’",
-"summary": "The remarks appeared to mark a shift in tone from Trump, who last week called Warsh a \"good man.\"",
-"ts": 1797552747,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ffederal-reserve-chair-kevin-warsh-152305333.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797552946.2050219,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1,
-"fa_title": "انتقاد ترامپ از رئیس فدرال رزرو به دلیل عدم کاهش نرخ بهره",
-"paras": [
-"دونالد ترامپ برای نخستین بار از کوین وارش، رئیس فدرال رزرو که خود او را منصوب کرده، به دلیل عدم کاهش نرخ بهره انتقاد کرد. ترامپ در مجمع تجاری آمریکا در فلوریدا گفت که از عملکرد فدرال رزرو ناامید شده و معتقد است که آن‌ها باید نرخ بهره را کاهش دهند.",
-"رئیس‌جمهور آمریکا با سیاسی خواندن فدرال رزرو، تأکید کرد که کاهش نرخ بهره برای پرداخت بدهی‌های ملی ضروری است. این اظهارات در حالی مطرح می‌شود که فدرال رزرو از ماه سپتامبر دو بار نرخ بهره را افزایش داده و سیگنال‌هایی مبنی بر افزایش بیشتر در سال آینده ارسال کرده است.",
-"ترامپ پیش‌تر کوین وارش را فردی مناسب برای این جایگاه توصیف کرده بود، اما اکنون لحن خود را تغییر داده است. با این حال، ناظران معتقدند سرخوردگی ترامپ از وارش در مقایسه با فشارهای شدید او بر جروم پاول، رئیس پیشین فدرال رزرو، همچنان ملایم‌تر است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "2c5e510daee8",
-"url": "https://www.twz.com/land/germany-orders-new-highly-mobile-patriot-launchers-informed-by-ukrainian-sambush-tactics",
-"title": "Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
-"summary": "Raytheon has received a contract worth nearly $2 billion to supply new upgraded truck-based Patriot surface-to-air missile systems to Germany. The company says the improvements leverage lessons learned from the ongoing conflict in Ukraine. The Ukrainian armed forces have at times pushed Patriot systems very far forward to reach deeper into Russian-controlled territory and maneuvered them into position to ambush enemy aircraft. Being able to more readily position and reposition firing batteries also helps greatly with increasing the survivability of the launchers and the weapons they carry. Germany (or what was then West Germany) has been an operator of Patriot since the late 1980s. The German version of the system has notably included launchers mounted on 8×8 MAN trucks since it was first introduced. Several other countries subsequently acquired Patriot systems that used these truck-mounted launchers. This includes Israel , which retired its Patriots last year , and now Ukraine , among others. A German Patriot launcher mounted on an 8×8 MAN truck. Bundeswehr There are more versions of the Patriot system in circulation that use trailer-mounted launchers, which are in service with the U.S. Army as well as Ukraine. The U.S. Army has more recently been pursuing an entirely new family of mobile missile launchers with autonomous capabilities , versions of which could be able to fire Patriot interceptors, as part of a program called the Common Autonomous Multi-Domain Launcher (CAML). A complete Patriot system , or fire unit, also includes a multi-function radar (originally the AN/MPQ-53, and more commonly the AN/MPQ-65 today), as well as other fire control, communications, and support equipment. All of these elements have historically been mounted on a combination of trucks and trailers, as well. A graphic offering a general sense of all of the components of a typical U.S. Army Patriot battery. via GlobalSecurity.org Existing German Patriot fire units feature radars also mounted on 8×8 MAN trucks, as seen here. Bundeswehr “Building on Germany’s proven Patriot configuration and informed by operational lessons from Ukraine, the upgraded fire units will increase mobility, allowing forces to deploy quickly, reposition rapidly and operate with greater flexibility in contested environments,” per a press release Raytheon put out today. “Under the contract, Raytheon will modernize the system with next-generation power technology for launchers, radars and engagement control systems.” How significantly different the various components of the new truck-mounted Patriot fire units for Germany will be compared to their predecessors remains to be seen. The emphasis for these upgrades, however, is clearly on increasing operational maneuverability, and the flexibility and other benefits that come with that. On and off since at least 2023, Ukraine has employed Patriot in a far more mobile manner than has historically been associated with the system. Truck-mounted launchers, including ones supplied directly from Germany, have been key to these tactics. This has allowed Ukrainian forces to hold Russian aircraft at risk in areas deeper over occupied territory or inside that country’s airspace proper, as well as catch them off guard. A screen capture from a previously released Ukrainian Air Force video showing kill markings on a portion of a Ukrainian Patriot air defense system. Silhouettes of three Russian helicopters and two Russian combat jets all show the date May 13, 2023 (130523). Ukrainian authorities subsequently said all of those aircraft and helicopters were shot down inside Russian airspace. Defense Industry of Ukraine image “They have probably about a battalion of Patriots operating in Ukraine right now,” U.S. Army Col. Rosanna Clemente, then-Assistant Chief of Staff at the 10th Army Air and Missile Defense Command, explained during a panel at the United States Field Artillery Association’s Fires Symposium in 2024. “Some of it’s being used to protect static sites and critical national infrastructure. Others are being moved around and doing some really, really historic things that I’ve [sic] haven’t seen in 22 years of being an air defender, and one of them is a SAMbush.” The term ‘SAMbush’ is a portmanteau of SAM (surface-to-air missile) and ambush. “They’re doing that with extremely mobile Patriot systems that were donated by the Germans, because the systems are all mounted on the trucks,” Col. Clemente continued. “So they’re moving around and they’re using these types of systems, bringing them close to the plot … and stretching the very, very edges of the kinematic capabilities of that system.” At that time, she highlighted how Ukrainian forces had leveraged these tactics to bring down one of Russia’s prized A-50 Mainstay airborne early warning and control aircraft, as well as a Su-27 Flanker fighter. By that point, air defenders in Ukraine had utilized Patriot systems in this way against tactical jets flying over the nor",
-"ts": 1797555960,
-"date_verified": true,
-"img": "https://www.twz.com/wp-content/uploads/2026/12/germany-patriot-system-upgrade-plans-ukraine-lessons.jpg?quality=85",
-"source": "The War Zone",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797556545.2878435,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "آلمان سامانه‌های پدافندی پاتریوت را با الگوبرداری از تاکتیک‌های اوکراین ارتقا می‌دهد",
-"paras": [
-"شرکت ریتون قراردادی ۲ میلیارد دلاری برای تحویل سامانه‌های پدافند موشکی پاتریوت ارتقایافته به آلمان امضا کرد. این سامانه‌ها که بر روی کامیون نصب می‌شوند، با هدف افزایش تحرک و قابلیت جابه‌جایی سریع در محیط‌های عملیاتی طراحی شده‌اند.",
-"این ارتقا بر اساس درس‌های آموخته‌شده از جنگ اوکراین صورت می‌گیرد. ارتش اوکراین با استفاده از پاتریوت‌های متحرک، تاکتیکی موسوم به «کمین پدافندی» یا «سم‌بوش» را اجرا کرده که به آن‌ها اجازه می‌دهد سامانه‌ها را به خطوط مقدم نزدیک کرده و هواگردهای روسی را غافلگیر کنند.",
-"مقامات نظامی تأکید کرده‌اند که افزایش تحرک، بقای سامانه‌های پدافندی را در محیط‌های پرخطر افزایش می‌دهد. آلمان از دهه ۱۹۸۰ کاربر پاتریوت بوده و اکنون با بهره‌گیری از فناوری‌های جدید و تجربیات میدانی اوکراین، به دنبال بازسازی و نوسازی ناوگان پدافندی خود است."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "c7ad26015a5e",
 "url": "https://www.forbes.com/sites/kevinholdenplatt/2026/12/17/jared-kushner-peace-talks-spark-putins-praise-but-congresss-pushback/",
@@ -3982,9 +3928,6 @@
 }
 ],
 "posted_titles": [
-"Iran warns retaliation could extend beyond Middle East as it unveils AI combat drone",
-"Saudi defense minister arrives in London on official visit",
-"UN chief 'strongly condemns' killing of peacekeepers in Syria",
 "U.S. startup to build Ukraine’s Vampire drone for Pentagon",
 "Iraq seizes hundreds of drones amid efforts to rein Iranian-backed militias",
 "Pro-Netanyahu protesters plan nationwide roadblocks across Israel",
@@ -4041,11 +3984,14 @@
 "Israel’s new government is reversing some Netanyahu policies, hoping to ease its isolation",
 "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
 "Britain's Miliband to visit Berlin for Iran talks",
-"At least 25 arrested as right-wing rioters block roads; some attack reporters, chant anti-Arab slogans"
+"At least 25 arrested as right-wing rioters block roads; some attack reporters, chant anti-Arab slogans",
+"Israel signs $5 billion missile deal with Germany",
+"Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: ‘Disappointed’",
+"Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics"
 ],
 "usage": {
 "day": "2026-12-17",
-"gemini-3.1-flash-lite": 80,
+"gemini-3.1-flash-lite": 81,
 "gemini-3.5-flash": 3,
 "gemini-3.6-flash": 4,
 "gemini-3.7-flash": 1,
@@ -4078,37 +4024,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "03ad8c3f6d95",
-"source": "Middle East Eye",
-"fa_title": "رونمایی ایران از پهپاد آرش-۲ مجهز به هوش مصنوعی و هشدار پاسخ فرامنطقه‌ای",
-"paras": [
-"امیر سرتیپ محمد اکرمی‌نیا، سخنگوی ارتش جمهوری اسلامی ایران، هشدار داد که در صورت بروز هرگونه تجاوز جدید یا محاسبات غلط از سوی دشمنان، پاسخ ایران محدود به جغرافیای منطقه نخواهد بود و از تسلیحات ساخت بومی استفاده خواهد شد.",
-"همزمان با این هشدار، ایران از نسخه جدید پهپاد رزمی «آرش-۲» مجهز به هوش مصنوعی رونمایی کرد. سخنگوی ارتش نقش این پهپاد را در بازدارندگی نظامی مؤثر دانست و بر ادامه توسعه سریع توان پهپادی کشور تأکید نمود.",
-"این اظهارات و رونمایی دفاعی در شرایطی مطرح می‌شود که مقامات نظامی ایران بر تقویت توانمندی‌های رزمی و پاسخ قاطع به تهدیدات خارجی تأکید دارند."
-],
-"fingerprint": "6411a2997ec40193340065799b8a97e7de5e9a7b8b8978b164e620dca88185ce"
-},
-{
-"id": "436ee671302d",
-"source": "Arab News",
-"fa_title": "ورود وزیر دفاع عربستان سعودی به لندن برای رایزنی‌های رسمی",
-"paras": [
-"شاهزاده خالد بن سلمان، وزیر دفاع عربستان سعودی، طی یک سفر رسمی وارد لندن شد. هدف از این سفر بررسی روابط دوجانبه، راه‌های گسترش همکاری‌های دفاعی و گفتگو درباره آخرین تحولات منطقه‌ای و بین‌المللی اعلام شده است."
-],
-"fingerprint": "afd44633c1371a46330a26b88ba37c07dab2f82b12b034756afa514dd453da52"
-},
-{
-"id": "2ac0c00b9faa",
-"source": "Al-Monitor",
-"fa_title": "واکنش سازمان ملل به کشته شدن نیروهای حافظ صلح در سوریه توسط اسرائیل",
-"paras": [
-"آنتونیو گوترش، دبیرکل سازمان ملل متحد، کشته شدن چهار نیروی حافظ صلح نپالی توسط نیروهای اسرائیلی در داخل سوریه را به شدت محکوم کرد. این حادثه در منطقه حائل تحت نظارت سازمان ملل رخ داده و بار دیگر حضور نظامی اسرائیل در این منطقه را مورد توجه قرار داده است.",
-"در نشست شورای امنیت که برای تمدید شش‌ماهه مأموریت نیروهای حافظ صلح برگزار شد، چین و روسیه به شدت از اقدامات اسرائیل انتقاد کردند. نماینده روسیه خواستار پایان حضور نظامی غیرقانونی اسرائیل در منطقه حائل و توقف حملات هوایی به خاک سوریه شد. نماینده سوریه نیز تأکید کرد که سیاست‌های دولت پیشین اسرائیل عامل اصلی این حوادث است.",
-"دنی دانون، سفیر اسرائیل در سازمان ملل، ضمن اشاره به تخلیه مجروحان به بیمارستان‌های اسرائیل، مدعی شد که این نیروها در حین عملیات علیه آنچه «تروریست‌های مسلح» در نزدیکی مرز خواند، درگیر شده‌اند. اسرائیل دو سال پیش و پس از سقوط بشار اسد، با اعلام «منطقه امنیتی»، نیروهای خود را به این منطقه حائل اعزام کرده بود."
-],
-"fingerprint": "de138e209e923dbbe016d4f37aabdc584ad2b9047731151d784ce5568c079a49"
-},
 {
 "id": "251b65bc5919",
 "source": "Defence Blog",
@@ -4708,6 +4623,38 @@
 "این اعتراضات که با درگیری با نیروهای پلیس همراه بود، بخشی از موج جدید ناآرامی‌های داخلی در اسرائیل است که در آن معترضان علیه سیاست‌های دولت شعار سر می‌دهند."
 ],
 "fingerprint": "d77ceeab72a6cc2e51787a6ac04a60e5814ba657dd0d7f017a514c9ba3e7c344"
+},
+{
+"id": "e80d4bd0dd38",
+"source": "The New Arab",
+"fa_title": "قرارداد ۵ میلیارد دلاری اسرائیل برای فروش موشک به آلمان",
+"paras": [
+"وزارت دفاع اسرائیل از امضای قرارداد ۵ میلیارد دلاری برای تأمین موشک‌های دقیق سطح‌به‌سطح برای ارتش آلمان خبر داد. این قرارداد شامل دو بخش است که بخشی از آن به ایجاد زیرساخت تولید داخلی در آلمان اختصاص دارد.",
+"این توافق که یکی از بزرگ‌ترین قراردادهای صادرات دفاعی اسرائیل محسوب می‌شود، شامل موشک‌های دقیق با برد ۱۵۰ کیلومتر و موشک‌های آموزشی است. این اقدام در ادامه همکاری‌های راهبردی دو کشور و پس از قراردادهای پیشین در حوزه پدافند هوایی صورت می‌گیرد."
+],
+"fingerprint": "37f1defadcdbb91c862b4c2fae7947de93d7b26fe5f246711b6da2903a9981cd"
+},
+{
+"id": "fec2ea46ed6a",
+"source": "New York Post",
+"fa_title": "انتقاد ترامپ از رئیس فدرال رزرو به دلیل عدم کاهش نرخ بهره",
+"paras": [
+"دونالد ترامپ برای نخستین بار از کوین وارش، رئیس فدرال رزرو که خود او را منصوب کرده، به دلیل عدم کاهش نرخ بهره انتقاد کرد. ترامپ در مجمع تجاری آمریکا در فلوریدا گفت که از عملکرد فدرال رزرو ناامید شده و معتقد است که آن‌ها باید نرخ بهره را کاهش دهند.",
+"رئیس‌جمهور آمریکا با سیاسی خواندن فدرال رزرو، تأکید کرد که کاهش نرخ بهره برای پرداخت بدهی‌های ملی ضروری است. این اظهارات در حالی مطرح می‌شود که فدرال رزرو از ماه سپتامبر دو بار نرخ بهره را افزایش داده و سیگنال‌هایی مبنی بر افزایش بیشتر در سال آینده ارسال کرده است.",
+"ترامپ پیش‌تر کوین وارش را فردی مناسب برای این جایگاه توصیف کرده بود، اما اکنون لحن خود را تغییر داده است. با این حال، ناظران معتقدند سرخوردگی ترامپ از وارش در مقایسه با فشارهای شدید او بر جروم پاول، رئیس پیشین فدرال رزرو، همچنان ملایم‌تر است."
+],
+"fingerprint": "98d81462461f243b5c2e19ff88c376a29633e88d284d494996da7faab5de2893"
+},
+{
+"id": "2c5e510daee8",
+"source": "The War Zone",
+"fa_title": "آلمان سامانه‌های پدافندی پاتریوت را با الگوبرداری از تاکتیک‌های اوکراین ارتقا می‌دهد",
+"paras": [
+"شرکت ریتون قراردادی ۲ میلیارد دلاری برای تحویل سامانه‌های پدافند موشکی پاتریوت ارتقایافته به آلمان امضا کرد. این سامانه‌ها که بر روی کامیون نصب می‌شوند، با هدف افزایش تحرک و قابلیت جابه‌جایی سریع در محیط‌های عملیاتی طراحی شده‌اند.",
+"این ارتقا بر اساس درس‌های آموخته‌شده از جنگ اوکراین صورت می‌گیرد. ارتش اوکراین با استفاده از پاتریوت‌های متحرک، تاکتیکی موسوم به «کمین پدافندی» یا «سم‌بوش» را اجرا کرده که به آن‌ها اجازه می‌دهد سامانه‌ها را به خطوط مقدم نزدیک کرده و هواگردهای روسی را غافلگیر کنند.",
+"مقامات نظامی تأکید کرده‌اند که افزایش تحرک، بقای سامانه‌های پدافندی را در محیط‌های پرخطر افزایش می‌دهد. آلمان از دهه ۱۹۸۰ کاربر پاتریوت بوده و اکنون با بهره‌گیری از فناوری‌های جدید و تجربیات میدانی اوکراین، به دنبال بازسازی و نوسازی ناوگان پدافندی خود است."
+],
+"fingerprint": "dbea93cf9fce51d2965f29d5ab37ab7c0f82bcef77114ceb8c176007f81439fb"
 }
 ],
 "uncertain": [
@@ -5453,9 +5400,9 @@
 }
 ],
 "sent_times": [
-1797557470.173775,
-1797557472.6868532,
-1797557475.190358
+1797559281.300893,
+1797559283.8544807,
+1797559286.5863051
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
