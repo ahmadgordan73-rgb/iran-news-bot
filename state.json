@@ -1,8 +1,5 @@
 {
 "seen": {
-"ffeb2b14e997": 1797293739.3408487,
-"7f82f73fd9d5": 1797293739.3408499,
-"34169e4d2fc5": 1797293739.3408506,
 "e13bf3308a79": 1797294648.2464757,
 "7658b6c5bac4": 1797294648.2465425,
 "759e55077a24": 1797294654.9904392,
@@ -3587,7 +3584,17 @@
 "6b1e2ac6a7f1": 1797551142.5576255,
 "6eade842df45": 1797552062.405812,
 "7fbbf9c595de": 1797552069.7002008,
-"cf7cd24e6ba7": 1797552069.7002027
+"cf7cd24e6ba7": 1797552069.7002027,
+"a96d83860a0a": 1797552942.0300329,
+"fec2ea46ed6a": 1797552946.2050245,
+"465d33dab316": 1797552946.2050257,
+"1556f124c876": 1797552946.2050266,
+"7f27f9987241": 1797552946.205027,
+"ad4e6994f8c4": 1797552946.205028,
+"37b5238a3a6d": 1797552946.2050283,
+"3b7adc77c943": 1797552946.205029,
+"dfac54dfc10a": 1797552946.2050295,
+"01ad771b4be4": 1797552946.20503
 },
 "pending": [
 {
@@ -3839,6 +3846,46 @@
 "priority": "normal",
 "limited_access": false,
 "format_retries": 1
+},
+{
+"id": "3b7adc77c943",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+"title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+"summary": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+"ts": 1797552000,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797552946.2050142,
+"rank": 0,
+"priority": "urgent",
+"update_of": "251f18c9f835",
+"previous_post": {
+"id": "251f18c9f835",
+"fa_title": "گزارش UKMTO از اصابت ترکش‌های ناشناس به نفتکش‌ها در بندر فجیره",
+"paras": [
+"سازمان عملیات تجارت دریایی بریتانیا (UKMTO) اعلام کرد گزارش‌هایی مبنی بر وقوع حمله در لنگرگاه بندر فجیره امارات دریافت کرده است. طبق این گزارش، چندین کشتی از برخورد ترکش‌های ناشی از پرتابه‌های ناشناس به عرشه خود خبر داده‌اند.",
+"این سازمان تأیید کرده است که این برخوردها باعث بروز خسارات جزئی به شناورهای مذکور شده است. مقامات در حال بررسی این حادثه هستند و به کشتی‌های عبوری توصیه شده با احتیاط کامل در منطقه تردد کنند.",
+"این حادثه در حالی رخ می‌دهد که تنش‌های دریایی در منطقه خلیج فارس افزایش یافته است. به تمامی شناورها ابلاغ شده است هرگونه فعالیت مشکوک را فوراً به مرکز عملیات تجارت دریایی بریتانیا گزارش دهند."
+]
+}
+},
+{
+"id": "fec2ea46ed6a",
+"url": "https://nypost.com/2026/12/17/business/trump-takes-swipe-at-fed-chief-kevin-warsh-for-first-time-for-not-cutting-rates-disappointed/",
+"title": "Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: ‘Disappointed’",
+"summary": "The remarks appeared to mark a shift in tone from Trump, who last week called Warsh a \"good man.\"",
+"ts": 1797552747,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ffederal-reserve-chair-kevin-warsh-152305333.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797552946.2050219,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4027,7 +4074,7 @@
 ],
 "usage": {
 "day": "2026-12-17",
-"gemini-3.1-flash-lite": 71,
+"gemini-3.1-flash-lite": 72,
 "gemini-3.5-flash": 3,
 "gemini-3.6-flash": 4,
 "gemini-3.7-flash": 1,
