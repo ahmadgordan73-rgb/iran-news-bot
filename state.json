@@ -1,14 +1,5 @@
 {
 "seen": {
-"dec212db05bc": 1797321648.0861309,
-"e109cdc4eb00": 1797321648.0866177,
-"bf025dec337e": 1797321649.6791062,
-"4e030acd2ba5": 1797321649.6791077,
-"53f587e94a7c": 1797321649.6791081,
-"e4e5061d0711": 1797321649.6791089,
-"35d8829b5fad": 1797321649.6791093,
-"80e27a0ffcd0": 1797321649.6791103,
-"fa52d417cfd0": 1797321649.679111,
 "ab1d644a9587": 1797322543.2146027,
 "b34d797d7dda": 1797322543.2146034,
 "da516a4b580c": 1797322543.2146041,
@@ -3636,13 +3627,40 @@
 "9bfe38ccec6b": 1797579944.9891875,
 "834888860263": 1797579944.989189,
 "ebe84aae754a": 1797579944.9891896,
-"8f083db9e789": 1797579944.98919
+"8f083db9e789": 1797579944.98919,
+"3b41a03e3373": 1797580856.0403533,
+"2c9af5e9df6d": 1797580857.0212655,
+"29b8e4f778fb": 1797580857.0212665,
+"956f94d92afe": 1797580857.0212672,
+"1b6af5a801dd": 1797580857.0212681,
+"64e85510100e": 1797580857.0212688,
+"2e7cb6b0b390": 1797580857.0212696,
+"b3289cbcfac0": 1797580857.02127,
+"840ddeb66efd": 1797580857.0212703,
+"a39a6a71f253": 1797580857.0212708,
+"9ad70d0ba103": 1797580857.0212712,
+"857c43bfdd8a": 1797580857.0212722
 },
-"pending": [],
+"pending": [
+{
+"id": "857c43bfdd8a",
+"url": "https://www.al-monitor.com/originals/2026/12/nepal-minister-visit-syria-israel-amid-protests-over-peacekeeper-deaths",
+"title": "Nepal minister to visit Syria, Israel amid protests over peacekeeper deaths",
+"summary": "By Gopal Sharma KATHMANDU, Dec 18 (Reuters) - Nepal said on Friday its foreign minister would visit Syria and Israel for talks, as dozens protested outside the Israeli embassy in Kathmandu after an Israeli artillery strike killed four Nepali UN peacekeepers in southern Syria. Shisir Khanal will hold high-level meetings with officials in both countries, the foreign ministry said in a statement, two days after the deadliest incident in decades for the UN Disengagement Observer Forces, which also injured 11.",
+"ts": 1797576390,
+"date_verified": true,
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-18T061437Z_2_LYNXNPEMBH0G1_RTROPTP_3_SYRIA-SECURITY-ISRAEL-UN.JPG?h=c9f93661&itok=0-4aLXi6",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797580857.0212638,
+"rank": 2,
+"priority": "normal",
+"limited_access": false
+}
+],
 "ready": [],
 "posted_titles": [
-"Lost Drones, Not Sea Mines, Now Black Sea’s Most Common Unexploded Ordnance Threat",
-"From Taurus to Leopards: Germany splashes $22 billion on major defense programs",
 "Inside a deceptive, global, AI-powered Russian recruiting campaign",
 "New Epstein files bill becomes law after US Congress overrides Trump veto",
 "IDF: Shell that killed four UN personnel in Syria was 'severe operational failure'",
@@ -3700,25 +3718,18 @@
 "“جنرال أتوميكس” تعيد فتح خط إنتاج مسيرات “MQ-9A Reaper”",
 "Analysis-Iran's economy is under siege, but resisting collapse",
 "Iran's economy is under siege, but resisting collapse for now - analysis",
-"Israel’s secretive rocket test leaves trail seen from Cyprus"
+"Israel’s secretive rocket test leaves trail seen from Cyprus",
+"UN envoys demand accountability over Israeli killing of peacekeepers",
+"Russia gets more Su-30SM2 fighter jets from Siberian factory"
 ],
 "usage": {
-"day": "2026-12-17",
-"gemini-3.1-flash-lite": 106,
-"gemini-3.5-flash": 3,
-"gemini-3.6-flash": 4,
-"gemini-3.7-flash": 1,
-"gemini-3.8-flash": 1,
-"gemini-3.5-flash-lite": 12
+"day": "2026-12-18",
+"gemini-3.5-flash-lite": 1,
+"gemini-3.1-flash-lite": 1
 },
-"exhausted": {
-"gemini-3.6-flash": true,
-"gemini-3.5-flash": true,
-"gemini-3.8-flash": true,
-"gemini-3.7-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-12-17",
+"day": "2026-12-18",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
@@ -3733,32 +3744,10 @@
 },
 "last_alert": 1797525072.3735898,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "f15a372c1afd",
-"source": "The War Zone",
-"fa_title": "پهپادهای سرنگون‌شده؛ تهدید اصلی در دریای سیاه",
-"paras": [
-"گزارش جدید شرکت امنیتی «آمبری» نشان می‌دهد که پهپادهای هوایی و دریایی سرنگون‌شده، اکنون جایگزین مین‌های دریایی به عنوان اصلی‌ترین تهدید مهمات عمل‌نکرده در دریای سیاه شده‌اند. طبق این گزارش، ۷۳ درصد از حوادث مرتبط با مهمات در سال جاری مربوط به پهپادها بوده است.",
-"افزایش حملات به کشتی‌های تجاری، استفاده گسترده از پهپادهای دریایی توسط اوکراین و روسیه، و اقدامات متقابل دفاعی، منجر به سقوط و سرگردانی تعداد زیادی از این تجهیزات در دریا شده است. این پهپادها که اغلب سالم یا مسلح باقی می‌مانند، اکنون به خطری جدی برای کشتیرانی و غواصان نیروی دریایی، به‌ویژه در سواحل رومانی، بلغارستان و ترکیه تبدیل شده‌اند.",
-"بر اساس داده‌های آمبری، تهدیدات ناشی از این مهمات از مناطق شمالی و شرقی دریای سیاه به سمت غرب و جنوب گسترش یافته است. غواصان نیروی دریایی که پیش‌تر برای خنثی‌سازی مین‌های دریایی آموزش دیده بودند، اکنون به طور فزاینده‌ای با چالش مقابله با پهپادهای هوایی و دریایی سرگردان در مسیرهای کشتیرانی مواجه هستند."
-],
-"fingerprint": "0937223b9ac822e2a81fc971aa0312875c0e5a396298a9111086d92c76057518"
-},
-{
-"id": "a0be1b437784",
-"source": "Breaking Defense",
-"fa_title": "سرمایه‌گذاری ۲۲ میلیارد دلاری آلمان در پروژه‌های کلان دفاعی",
-"paras": [
-"کمیته بودجه پارلمان آلمان با تصویب ۱۵ قرارداد دفاعی به ارزش ۲۲.۲ میلیارد دلار، گام بزرگی برای نوسازی توان نظامی این کشور برداشت. این خریدها شامل موشک‌های کروز تائوروس، تانک‌های پیشرفته لئوپارد ۲ و جت‌های تجاری گلوبال ۸۰۰۰ برای نیروی هوایی آلمان است.",
-"بر اساس این مصوبه، آلمان با همکاری سوئد و اسپانیا، تولید سری موشک‌های کروز «تائوروس نئو» را برای تقویت قابلیت‌های ضربتی دقیق خود آغاز خواهد کرد. همچنین، خرید تانک‌های لئوپارد ۲ و راه‌اندازی شبکه حسگرها و تسلیحات فضایی از دیگر اولویت‌های این بسته دفاعی است که حوزه‌های هوایی، زمینی، دریایی و سایبری را پوشش می‌دهد.",
-"علاوه بر این، برلین سفارش خرید ۶ جت تجاری گلوبال ۸۰۰۰ برای عملیات‌های سیاسی و پارلمانی نیروی هوایی را نهایی کرده است که تحویل آن‌ها بین سال‌های ۲۰۲۸ تا ۲۰۲۹ انجام خواهد شد. این اقدامات بخشی از برنامه گسترده آلمان برای اجرای ۹۳ پروژه تسلیحاتی بزرگ در سال جاری با بودجه‌ای بالغ بر ۶۰.۵ میلیارد یورو است."
-],
-"fingerprint": "deab33e30b6378cd47d3b3516a5c674f42d17e5bc41d051afd0b8515e19bf0cf"
-},
 {
 "id": "daca592c551d",
 "source": "Defense One",
@@ -4373,6 +4362,28 @@
 "اسرائیل معمولاً در اعلام چنین آزمایش‌هایی جزئیاتی ارائه نمی‌کند. تحلیلگران خارجی چنین پرتاب‌هایی را به موشک‌های بالستیک خانواده جریکو نسبت می‌دهند. این دومین رویداد موشکی اعلام‌شده توسط وزارت جنگ اسرائیل در ماه جاری میلادی است."
 ],
 "fingerprint": "b0123fda3915d7aacd1b8fa0df8112f5043cab6c1edf9c6ffabb061ac5e04146"
+},
+{
+"id": "956f94d92afe",
+"source": "Al Jazeera",
+"fa_title": "واکنش نپال به کشته شدن صلح‌بانان سازمان ملل در سوریه توسط اسرائیل",
+"paras": [
+"در پی حمله توپخانه‌ای ارتش اسرائیل به یک مرکز سازمان ملل در سوریه که منجر به کشته شدن چهار صلح‌بان نپالی شد، دولت نپال خواستار تحقیقات مستقل و پاسخگویی عاملان این حادثه شد. این مرگبارترین حادثه برای نیروهای حافظ صلح سازمان ملل در دهه‌های اخیر در منطقه محسوب می‌شود.",
+"وزیر امور خارجه نپال در سفری دیپلماتیک راهی سوریه و اسرائیل شده است تا ضمن پیگیری این پرونده، با مقامات ارشد دو کشور دیدار و از صلح‌بانان مجروح نپالی که در بیمارستان‌های این مناطق بستری هستند، عیادت کند. معترضان در کاتماندو نیز با تجمع مقابل سفارت اسرائیل، خواستار توقف حملات به نیروهای حافظ صلح شدند.",
+"ارتش اسرائیل ضمن ابراز تأسف، مدعی شده است که این حمله غیرعمدی بوده و دستور انجام تحقیقات در این زمینه را صادر کرده است. با این حال، وزارت امور خارجه نپال با تاکید بر لزوم عدم مصونیت عاملان چنین حملاتی، خواستار بررسی دقیق این رخداد توسط اسرائیل و سازمان ملل متحد شده است."
+],
+"fingerprint": "84e41df368ea45a1fd2b0075e5a660ce7f6d401bd80aa476e6743aa092305d50"
+},
+{
+"id": "29b8e4f778fb",
+"source": "Defence Blog",
+"fa_title": "تحویل سری جدید جنگنده‌های سوخو ۳۰ اس‌ام ۲ به نیروی هوایی روسیه",
+"paras": [
+"شرکت دولتی روستک روسیه از تحویل محموله جدیدی از جنگنده‌های ارتقایافته سوخو ۳۰ اس‌ام ۲ به وزارت دفاع این کشور خبر داد. این جنگنده‌ها که در کارخانه هوانوردی ایرکوتسک در سیبری تولید شده‌اند، پس از پشت سر گذاشتن تمامی آزمایش‌های کارخانه‌ای و پروازی، به یگان‌های عملیاتی ملحق شدند.",
+"مقامات شرکت روستک مدعی هستند که این نسخه مدرن‌سازی شده، با بهره‌گیری از رادار قدرتمندتر، سیستم‌های رایانه‌ای دیجیتال جدید و توان حمل تسلیحات سنگین‌تر، کارایی خود را در شرایط رزمی واقعی به اثبات رسانده است. این شرکت همچنین ادعا کرده که این جنگنده‌ها در مقابله با قایق‌های بدون سرنشین دشمن عملکرد موثری داشته‌اند.",
+"سوخو ۳۰ اس‌ام ۲ به عنوان یکی از پیشرفته‌ترین جنگنده‌های نیروی هوافضای روسیه، برای عملیات‌های تهاجمی علیه اهداف زمینی، هوایی و دریایی طراحی شده است. با وجود تداوم تولید، گزارش‌های منابع دفاعی حاکی از آن است که روند تحویل این مدل به نیروهای مسلح روسیه در سال ۲۰۲۵ محدود بوده است."
+],
+"fingerprint": "0f1a5fa09d17dd76f8a5a551824c5522ef3a8609a0091f61460076c260618b95"
 }
 ],
 "uncertain": [
@@ -5118,7 +5129,8 @@
 }
 ],
 "sent_times": [
-1797579946.953459
+1797581060.8907611,
+1797581063.3683188
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
