@@ -1,11 +1,5 @@
 {
 "seen": {
-"06a2896def5c": 1797299136.831283,
-"a198dbba30e6": 1797299143.2530217,
-"fa7255bea41c": 1797299143.253023,
-"60d1ab393e50": 1797299143.2530231,
-"8f0255575d43": 1797299143.253024,
-"3a3e6db21ee3": 1797299143.2530243,
 "49b5e2e956d0": 1797300050.5140078,
 "5247911a3bf1": 1797300050.5140092,
 "e5505c436635": 1797300943.329167,
@@ -3591,7 +3585,10 @@
 "32ba06920a51": 1797556545.2878478,
 "17534cad3896": 1797556545.287848,
 "e2cd750e16d4": 1797556545.2878482,
-"efef23f7a294": 1797557455.709317
+"efef23f7a294": 1797557455.709317,
+"a08866a15c12": 1797558353.7936802,
+"19e889c77454": 1797558357.924258,
+"18a695fb61bd": 1797558357.9242594
 },
 "pending": [
 {
@@ -3780,6 +3777,21 @@
 "priority": "normal",
 "limited_access": false,
 "format_retries": 1
+},
+{
+"id": "18a695fb61bd",
+"url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss",
+"title": "Canada suggests Iran link to Toronto shootings, offers few details",
+"summary": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+"ts": 1797557331,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797558357.924254,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -4033,7 +4045,7 @@
 ],
 "usage": {
 "day": "2026-12-17",
-"gemini-3.1-flash-lite": 79,
+"gemini-3.1-flash-lite": 80,
 "gemini-3.5-flash": 3,
 "gemini-3.6-flash": 4,
 "gemini-3.7-flash": 1,
