@@ -1,19 +1,5 @@
 {
 "seen": {
-"4259d8ef13f5": 1797378337.8549078,
-"3f25870f62b4": 1797378337.8549094,
-"a099aa4872d9": 1797378337.854911,
-"721a6cd0bbf0": 1797378337.854961,
-"9238e81a4dca": 1797378337.8549798,
-"1ad5e0d2e3d7": 1797378337.854981,
-"ee7b14dff891": 1797378337.8549876,
-"e3667b2c987d": 1797378342.900613,
-"c6d1837b195e": 1797378342.9006145,
-"f9042e025da8": 1797378342.9006157,
-"b419fb7c4f03": 1797378342.9006162,
-"3760d7cccbb4": 1797378342.900617,
-"c6fc2f88f6f6": 1797378342.9006178,
-"c865a7ff6635": 1797378342.9006183,
 "1f957c79610b": 1797379257.473876,
 "1685fcbe0c19": 1797379257.4738767,
 "2f946ebfab88": 1797379257.4738777,
@@ -3543,7 +3529,10 @@
 "1ed8a3d41a9c": 1797636674.7305312,
 "c063edf98118": 1797636674.7305322,
 "6c16fe8316cd": 1797636674.7305326,
-"9667e240fb59": 1797636674.7305334
+"9667e240fb59": 1797636674.7305334,
+"a76124248f4e": 1797637549.3522372,
+"40461f6e91f9": 1797637549.3522387,
+"245b02c758d7": 1797637549.3522398
 },
 "pending": [
 {
@@ -3574,6 +3563,51 @@
 "lang": "انگلیسی",
 "added": 1797636674.7305272,
 "rank": 1,
+"priority": "normal"
+},
+{
+"id": "40461f6e91f9",
+"url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+"title": "Drones hit three ships off Romania, leaving one captain missing",
+"summary": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+"ts": 1797636298,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797637549.3522267,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "a76124248f4e",
+"url": "https://nypost.com/2026/12/18/us-news/pete-hegseth-touts-four-bs-at-amfest-26-speech-bibles-babies-borders-and-bullets/",
+"title": "Pete Hegseth tells TPUSA the ‘four Bs’ to success at AmFest 26 honoring Charlie Kirk",
+"summary": "It's not the first time the war secretary has delivered speeches in his personal capacity, nor the first where he's shared the stage with potential 2028 GOP presidential candidates.",
+"ts": 1797637271,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fus-defense-secretary-pete-hegseth-152582665.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797637549.3522334,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "245b02c758d7",
+"url": "https://www.defenseone.com/technology/2026/12/armys-divers-are-putting-underwater-robots-work/417910/",
+"title": "Army’s divers are putting underwater robots to work",
+"summary": "Didn’t know the service had divers? They help its hundreds of ocean-going ships.",
+"ts": 1797636144,
+"date_verified": true,
+"img": "https://cdn.defenseone.com/media/img/cd/2026/12/18/9636991/large.jpg",
+"source": "Defense One",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797637549.352236,
+"rank": 2,
 "priority": "normal"
 }
 ],
@@ -3713,7 +3747,7 @@
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 78,
+"gemini-3.1-flash-lite": 79,
 "gemini-3.6-flash": 7,
 "gemini-3.5-flash": 2
 },
