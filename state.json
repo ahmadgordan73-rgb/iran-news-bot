@@ -1,14 +1,5 @@
 {
 "seen": {
-"c870324fbc98": 1797335134.5918279,
-"b69f32106459": 1797335134.5918987,
-"811540bb32b2": 1797335146.1889482,
-"a516b94fe828": 1797335146.1889493,
-"799a7e95ac2e": 1797335146.1889496,
-"50994b114b9c": 1797335146.1889498,
-"ef4a3a05d1c3": 1797335146.1889505,
-"3dd5851abd48": 1797335146.1889513,
-"bf0395659af2": 1797335146.1889515,
 "6317c0b4f7d1": 1797336050.7536378,
 "4c2762168d80": 1797336059.2699177,
 "1cb6f488e944": 1797336059.2699184,
@@ -3625,7 +3616,21 @@
 "979f5ca8007f": 1797593464.4126704,
 "b1dc3069e2ee": 1797593464.412671,
 "4f9db00d26bf": 1797593464.4126713,
-"0a6bac5e93d9": 1797593464.4126718
+"0a6bac5e93d9": 1797593464.4126718,
+"6fcbb27f7cf9": 1797594340.494915,
+"bc3ae20c0b5d": 1797594340.494917,
+"24ab382e2c45": 1797594340.4949183,
+"343fac1d5762": 1797594340.4949203,
+"70a4aa088c8b": 1797594340.495057,
+"0d1d4fd253fe": 1797594343.9017923,
+"8fe223b008c5": 1797594343.9017932,
+"91027158a30c": 1797594343.9017935,
+"1d78620b2db6": 1797594343.901794,
+"edf3e4e39bd7": 1797594343.9017947,
+"f0161bd6c6de": 1797594343.901795,
+"45d2eb5da96f": 1797594343.9017956,
+"48c212c49db0": 1797594343.9017963,
+"47904abb67dc": 1797594343.9017966
 },
 "pending": [
 {
@@ -3807,108 +3812,48 @@
 "added": 1797593464.4126642,
 "rank": 6,
 "priority": "normal"
+},
+{
+"id": "91027158a30c",
+"url": "https://www.jpost.com/middle-east/article-918646",
+"title": "Iraqi security forces deploy at Kataib Hezbollah bastion ahead of deadline to disarm",
+"summary": "Iraqi Prime Minister Ali al-Zaidi has been cracking down on Kataib Hezbollah in his drive to assert more central control following an oil smuggling case which raised questions over his authority.",
+"ts": 1797593962,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797594343.9017825,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "1d78620b2db6",
+"url": "https://www.arabnews.com/world/indonesia-urges-accountability-in-deadly-israeli-strike-on-un-peacekeepers-in-syria-3016956",
+"title": "Indonesia urges accountability in deadly Israeli strike on UN peacekeepers in Syria",
+"summary": "Indonesia has called for accountability and an impartial investigation into an Israeli artillery strike that killed four Nepalese peacekeepers in Syria, emphasizing that attacks on UN personnel are unacceptable and could constitute war crimes. The Indonesian Ministry of Foreign Affairs highlighted the need to respect Syria’s sovereignty and the mandate of UN peacekeeping forces, reaffirming solidarity with Nepal, a major contributor to these missions.",
+"ts": 1797593829.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797594343.901788,
+"rank": 1,
+"priority": "normal",
+"update_of": "4f5a0abfee26",
+"previous_post": {
+"id": "4f5a0abfee26",
+"fa_title": "تجمع اعتراضی در کاتماندو علیه حمله اسرائیل به نیروهای حافظ صلح",
+"paras": [
+"در پی کشته شدن چهار نیروی حافظ صلح نپالی بر اثر حمله توپخانه‌ای اسرائیل در منطقه حائل جولان، ده‌ها تن از شهروندان نپالی با تجمع مقابل سفارت اسرائیل در کاتماندو، خشم خود را نسبت به این اقدام ابراز کردند.",
+"علاوه بر کشته‌شدگان، این حمله توپخانه‌ای منجر به مجروح شدن ۱۱ نیروی دیگر از گردان حافظ صلح نپال در منطقه حائل جولان شده است که این موضوع واکنش‌های اعتراضی در نپال را به همراه داشته است."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "d14ee1d2d08d",
-"url": "https://www.aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade?traffic_source=rss",
-"title": "How long can US hold out in Hormuz as Iran pushes back against blockade?",
-"summary": "A surge in tanker strikes and a US aircraft carrier kept at sea raise questions over how long the US can last.",
-"ts": 1797590135,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b24b369263c-1797567337.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797591663.5538404,
-"rank": 1,
-"priority": "normal",
-"update_of": "6b49698e6cbc",
-"previous_post": {
-"id": "6b49698e6cbc",
-"fa_title": "حمله به چند نفتکش در تنگه هرمز و اعلام مرحله جدید کنترل ترافیک دریایی توسط سپاه",
-"paras": [
-"حداقل شش نفتکش طی روزهای چهارشنبه و پنجشنبه در تنگه هرمز، خلیج فارس و دریای عمان هدف حمله قرار گرفتند؛ هم‌زمان سپاه پاسداران از آغاز «مرحله جدیدی از مدیریت و کنترل ترافیک دریایی» در این راهآبی حیاتی خبر داد. نیروی دریایی سپاه اعلام کرد این نفتکش‌ها هنگام تلاش برای عبور از مسیرهای غیرمجاز با مین‌های دریایی برخورد کرده‌اند، اما سنتکام این ادعا را رد کرده و مدعی شد مسیرهای اصلی کشتی‌رانی پیش‌تر از مین پاکسازی شده‌اند.",
-"طبق گزارش‌های دریایی، نفتکش دایموند شاین با پرچم لیبریا و نفتکش نویگیت پرستیژ با پرچم سنگاپور دچار آتش‌سوزی شدند. همچنین سه نفتکش دیگر در نزدیکی بندر فجیره امارات هدف قرار گرفتند که پیش از این، مدیریت راهکارهای آبی ایران از اتخاذ اقدامات تنبیهی علیه تمامی شناورهای شرکت مالک آنها به دلیل نقض قوانین عبور خبر داده بود.",
-"در رویدادی مرتبط، مقامات عراقی از حمله پهپادی به دو نفتکش در نزدیکی ترمینال نفتی بصره خبر داده و آن را تجاوز به حاکمیت خود خواندند. هم‌زمان، دفتر امنیتی نخست‌وزیر عراق از ضبط شش پهپاد حدید-۱۱۰ ساخت ایران در جنوب این کشور خبر داد. این تحولات پس از آن رخ می‌دهد که دبیر شورای عالی امنیت ملی ایران از آغاز اقدامات برای شکستن محاصره دریایی آمریکا خبر داده بود."
-]
-},
-"limited_access": false,
-"fa_title": "ارزیابی تحلیلی از تشدید درگیری‌ها و مقابله ایران با محاصره دریایی آمریکا",
-"paras": [
-"تحلیلگران نظامی اعلام کردند سپاه پاسداران در یک روز به رکورد هدف قرار دادن هشت نفتکش در تنگه هرمز دست یافته و نهاد امنیت دریانوردی بریتانیا نیز ثبت ۹۳ حمله در سه ماه اخیر را گزارش کرده است. دونالد ترامپ این محاصره را مؤثرترین محاصره تاریخ خوانده و اعلام کرده دیگر تمایلی به توافق برای پایان جنگ ندارد.",
-"کارشناسان امنیتی معتقدند ایران پس از ۱۰ ماه ارزیابی رفتار نیروی دریایی آمریکا، به دنبال اثبات این واقعیت است که تضمین‌های امنیتی واشنگتن برای شرکت‌های بیمه و صاحبان کشتی‌ها از نظر تجاری غیرقابل اعتماد است. صادرات نفت خلیج فارس با وجود کاهش شدید عبور نفتکش‌ها، به حدود ۸۰ درصد سطح پیش از جنگ رسیده است.",
-"بر اساس راهبرد جدید مدیریت تنگه هرمز که توسط رئیس مجلس ایران نیز بر آن تأکید شده، عبور شناورها مستلزم هماهنگی کامل با مقامات ایرانی و پرهیز از عبور از مسیرهای غیرمجاز اعلام شده است تا ناکارآمدی فشار اقتصادی آمریکا به اثبات برسد."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "24a62ae5d3f2",
-"url": "https://www.france24.com/en/video/20261218-right-wing-israelis-protest-against-eisenkot-s-new-government",
-"title": "Right-wing Israelis protest against Eisenkot's new government",
-"summary": "Israeli police fire water cannons and stun grenades to disperse hundreds of protesters demonstrating against the new government of Prime Minister Gadi Eisenkot and in support of former leader Benjamin Netanyahu. Netanyahu has called for nationwide demonstrations to bring down Eisenkot, who ousted him a week ago with a broad left-to-right coalition and needed to rely on votes from lawmakers from the country's Arab minority, who make up 20 percent of the population.",
-"ts": 1797591802,
-"date_verified": true,
-"img": "https://s.france24.com/media/display/536442d4-facf-11f1-9c09-93f4f5b28d02/w:1024/p:16x9/EN-20261218-111044-111229-CS.jpg",
-"source": "France 24",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797592544.8551016,
-"rank": 2,
-"priority": "normal",
-"update_of": "0ab5dc825778",
-"previous_post": {
-"id": "0ab5dc825778",
-"fa_title": "تشدید خشونت در اعتراضات ضد دولتی اسرائیل و بازداشت معترضان",
-"paras": [
-"پلیس اسرائیل در جریان اعتراضات گسترده علیه دولت در بیت‌المقدس، با استفاده از ماشین‌های آب‌پاش و نارنجک‌های صوتی، اقدام به سرکوب معترضان و بازداشت دست‌کم پنج نفر کرد. این درگیری‌ها در حالی رخ داده که فضای سیاسی داخلی اسرائیل به شدت ملتهب است.",
-"بنیامین نتانیاهو که پیش‌تر خواستار برگزاری تظاهرات برای سرنگونی دولت جدید شده بود، در چرخشی آشکار، خشونت‌های رخ‌داده در این تظاهرات را محکوم کرد. این تداوم ناآرامی‌ها نشان‌دهنده شکاف عمیق در ساختار سیاسی و امنیتی اسرائیل است.",
-"مقایسه با گزارش پیشین نشان می‌دهد که دامنه بازداشت‌ها و نوع برخورد پلیس تغییر کرده و اکنون به استفاده از تجهیزات ضدشورش مانند نارنجک‌های صوتی منجر شده است."
-]
-},
-"limited_access": true,
-"fa_title": "تظاهرات معترضان راست‌گرا در اسرائیل علیه دولت جدید گادی آیزنکوت",
-"paras": [
-"معترضان راست‌گرا و حامیان بنیامین نتانیاهو در اعتراض به تشکیل دولت جدید به نخست‌وزیری گادی آیزنکوت دست به تظاهرات زدند که با استفاده پلیس از ماشین‌های آب‌پاش و نارنجک صوتی مواجه شد.",
-"آیزنکوت یک هفته پیش موفق شد با ائتلافی از احزاب چپ و راست و تکیه بر رأی نمایندگان اقلیت عرب اسرائیل که ۲۰ درصد جمعیت را تشکیل می‌دهند، نتانیاهو را از قدرت برکنار کند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "b6ab461d4ed1",
-"url": "https://www.timesofisrael.com/haredi-rioters-damage-light-rail-infrastructure-set-fire-to-stations-in-jerusalem/",
-"title": "Haredi rioters damage light rail infrastructure, set fire to stations in Jerusalem",
-"summary": "Police say two guards lightly wounded in protest against rail expansion in ultra-Orthodox area; officers reportedly storm Gur Hasidic sect's yeshiva as rioters barricade themselves inside",
-"ts": 1797590377.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797591663.553844,
-"rank": 2,
-"priority": "normal",
-"update_of": "17534cad3896",
-"previous_post": {
-"id": "17534cad3896",
-"fa_title": "گزارش از تهدیدات علیه یهودیان استرالیا و ناآرامی در قدس",
-"paras": [
-"گزارش نهایی تحقیقات درباره یهودی‌ستیزی در استرالیا نشان می‌دهد که یهودیان این کشور پس از حادثه تیراندازی در «بوندی»، با تهدیدات جدی و مستمر مواجه هستند. این گزارش تأکید کرده است که هیچ مبنای منطقی برای اثبات شکست اطلاعاتی در جلوگیری از این حمله تروریستی وجود ندارد.",
-"همزمان در قدس، پلیس اسرائیل گزارش داد که معترضان حریدی با حمله به زیرساخت‌های قطار شهری، اقدام به آتش زدن ایستگاه‌ها کرده‌اند."
-]
-},
-"limited_access": true,
-"fa_title": "زخمی شدن دو نگهبان و یورش پلیس به مدرسه دینی در جریان ناآرامی‌های قدس",
-"paras": [
-"در جریان اعتراضات معترضان حریدی به توسعه قطار شهری در قدس، دو نگهبان به صورت سطحی زخمی شدند و به زیرساخت‌ها آسیب وارد شد.",
-"پلیس اسرائیل در پی سنگربندی معترضان، به مدرسه دینی متعلق به فرقه حسیدی گور یورش برد."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "ee6e976061d4",
 "url": "https://defence-blog.com/albania-signs-deal-to-buy-its-first-himars-rocket-launchers/",
@@ -3959,9 +3904,6 @@
 }
 ],
 "posted_titles": [
-"Trump takes swipe at Fed chief Kevin Warsh for first time for not cutting rates: ‘Disappointed’",
-"Germany Orders New Highly Mobile Patriot Launchers Informed By Ukrainian ‘SAMbush’ Tactics",
-"Jared Kushner Peace Talks Spark Putin’s Praise But Congress’s Pushback",
 "Israeli forces detain six Palestinians, including two schoolgirls, in West Bank",
 "Saudi and UK defense ministers discuss regional security in London talks",
 "Alleged Hamas West Bank chief indicted for running terror network from prison, contact with Sinwar",
@@ -4018,12 +3960,15 @@
 "Jackal factory lined up to build British Army’s Patria 6×6",
 "Standing Up a Coalition Is the Easy Part",
 "Ukraine strikes key bridge that connects Russia with Crimea",
-"The Iran War Is Reshaping Southern Africa’s Energy And Trade Corridors"
+"The Iran War Is Reshaping Southern Africa’s Energy And Trade Corridors",
+"Right-wing Israelis protest against Eisenkot's new government",
+"Haredi rioters damage light rail infrastructure, set fire to stations in Jerusalem",
+"How long can US hold out in Hormuz as Iran pushes back against blockade?"
 ],
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 16,
+"gemini-3.1-flash-lite": 17,
 "gemini-3.6-flash": 4,
 "gemini-3.5-flash": 2
 },
@@ -4048,38 +3993,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "fec2ea46ed6a",
-"source": "New York Post",
-"fa_title": "انتقاد ترامپ از رئیس فدرال رزرو به دلیل عدم کاهش نرخ بهره",
-"paras": [
-"دونالد ترامپ برای نخستین بار از کوین وارش، رئیس فدرال رزرو که خود او را منصوب کرده، به دلیل عدم کاهش نرخ بهره انتقاد کرد. ترامپ در مجمع تجاری آمریکا در فلوریدا گفت که از عملکرد فدرال رزرو ناامید شده و معتقد است که آن‌ها باید نرخ بهره را کاهش دهند.",
-"رئیس‌جمهور آمریکا با سیاسی خواندن فدرال رزرو، تأکید کرد که کاهش نرخ بهره برای پرداخت بدهی‌های ملی ضروری است. این اظهارات در حالی مطرح می‌شود که فدرال رزرو از ماه سپتامبر دو بار نرخ بهره را افزایش داده و سیگنال‌هایی مبنی بر افزایش بیشتر در سال آینده ارسال کرده است.",
-"ترامپ پیش‌تر کوین وارش را فردی مناسب برای این جایگاه توصیف کرده بود، اما اکنون لحن خود را تغییر داده است. با این حال، ناظران معتقدند سرخوردگی ترامپ از وارش در مقایسه با فشارهای شدید او بر جروم پاول، رئیس پیشین فدرال رزرو، همچنان ملایم‌تر است."
-],
-"fingerprint": "98d81462461f243b5c2e19ff88c376a29633e88d284d494996da7faab5de2893"
-},
-{
-"id": "2c5e510daee8",
-"source": "The War Zone",
-"fa_title": "آلمان سامانه‌های پدافندی پاتریوت را با الگوبرداری از تاکتیک‌های اوکراین ارتقا می‌دهد",
-"paras": [
-"شرکت ریتون قراردادی ۲ میلیارد دلاری برای تحویل سامانه‌های پدافند موشکی پاتریوت ارتقایافته به آلمان امضا کرد. این سامانه‌ها که بر روی کامیون نصب می‌شوند، با هدف افزایش تحرک و قابلیت جابه‌جایی سریع در محیط‌های عملیاتی طراحی شده‌اند.",
-"این ارتقا بر اساس درس‌های آموخته‌شده از جنگ اوکراین صورت می‌گیرد. ارتش اوکراین با استفاده از پاتریوت‌های متحرک، تاکتیکی موسوم به «کمین پدافندی» یا «سم‌بوش» را اجرا کرده که به آن‌ها اجازه می‌دهد سامانه‌ها را به خطوط مقدم نزدیک کرده و هواگردهای روسی را غافلگیر کنند.",
-"مقامات نظامی تأکید کرده‌اند که افزایش تحرک، بقای سامانه‌های پدافندی را در محیط‌های پرخطر افزایش می‌دهد. آلمان از دهه ۱۹۸۰ کاربر پاتریوت بوده و اکنون با بهره‌گیری از فناوری‌های جدید و تجربیات میدانی اوکراین، به دنبال بازسازی و نوسازی ناوگان پدافندی خود است."
-],
-"fingerprint": "dbea93cf9fce51d2965f29d5ab37ab7c0f82bcef77114ceb8c176007f81439fb"
-},
-{
-"id": "c7ad26015a5e",
-"source": "Forbes",
-"fa_title": "ستایش پوتین از مذاکرات صلح کوشنر و واکنش منفی کنگره",
-"paras": [
-"در حالی که جرد کوشنر، نماینده ویژه دونالد ترامپ، هدایت مذاکرات صلح را بر عهده دارد، ولادیمیر پوتین از این تلاش‌ها استقبال و ستایش کرده است. با این حال، این روند با مخالفت‌های جدی در کنگره آمریکا مواجه شده است.",
-"پس از پیروزی دموکرات‌ها در انتخابات فدرال، نمایندگان کنگره قصد دارند حمایت‌های خود از اوکراین را افزایش داده و در برابر مذاکرات صلح تحت هدایت کوشنر که از نظر آن‌ها با رویکرد پوتین همسو است، ایستادگی کنند."
-],
-"fingerprint": "2efa2ac932521e79c9aa2bf15e57ceee486523c20aeba749f97db6e3716337c1"
-},
 {
 "id": "ccf418eb7bcf",
 "source": "Middle East Eye",
@@ -4689,6 +4602,37 @@
 "این تحولات شامل پیشرفت‌های اورانیوم در مالاوی و ساخت ترمینال غلات ۴۰ میلیون یورویی ناکالا در موزامبیک می‌شود که خطوط مبادلات تجاری غذا و انرژی را بازتعریف می‌کنند."
 ],
 "fingerprint": "265b0526be2b114ef3a916a1c53ae4f5d845529e5325034356465515bbd4557e"
+},
+{
+"id": "24a62ae5d3f2",
+"source": "France 24",
+"fa_title": "تظاهرات معترضان راست‌گرا در اسرائیل علیه دولت جدید گادی آیزنکوت",
+"paras": [
+"معترضان راست‌گرا و حامیان بنیامین نتانیاهو در اعتراض به تشکیل دولت جدید به نخست‌وزیری گادی آیزنکوت دست به تظاهرات زدند که با استفاده پلیس از ماشین‌های آب‌پاش و نارنجک صوتی مواجه شد.",
+"آیزنکوت یک هفته پیش موفق شد با ائتلافی از احزاب چپ و راست و تکیه بر رأی نمایندگان اقلیت عرب اسرائیل که ۲۰ درصد جمعیت را تشکیل می‌دهند، نتانیاهو را از قدرت برکنار کند."
+],
+"fingerprint": "e5b5b9da085d50bb1568ac08ef5be76cfa234191f9089a6e3c17b6e666f8d1c5"
+},
+{
+"id": "b6ab461d4ed1",
+"source": "Times of Israel",
+"fa_title": "زخمی شدن دو نگهبان و یورش پلیس به مدرسه دینی در جریان ناآرامی‌های قدس",
+"paras": [
+"در جریان اعتراضات معترضان حریدی به توسعه قطار شهری در قدس، دو نگهبان به صورت سطحی زخمی شدند و به زیرساخت‌ها آسیب وارد شد.",
+"پلیس اسرائیل در پی سنگربندی معترضان، به مدرسه دینی متعلق به فرقه حسیدی گور یورش برد."
+],
+"fingerprint": "3607ecd8b5802644cbd34f456fe61cc80eb4b0e1b8639fb52c69f0f58b342b3a"
+},
+{
+"id": "d14ee1d2d08d",
+"source": "Al Jazeera",
+"fa_title": "ارزیابی تحلیلی از تشدید درگیری‌ها و مقابله ایران با محاصره دریایی آمریکا",
+"paras": [
+"تحلیلگران نظامی اعلام کردند سپاه پاسداران در یک روز به رکورد هدف قرار دادن هشت نفتکش در تنگه هرمز دست یافته و نهاد امنیت دریانوردی بریتانیا نیز ثبت ۹۳ حمله در سه ماه اخیر را گزارش کرده است. دونالد ترامپ این محاصره را مؤثرترین محاصره تاریخ خوانده و اعلام کرده دیگر تمایلی به توافق برای پایان جنگ ندارد.",
+"کارشناسان امنیتی معتقدند ایران پس از ۱۰ ماه ارزیابی رفتار نیروی دریایی آمریکا، به دنبال اثبات این واقعیت است که تضمین‌های امنیتی واشنگتن برای شرکت‌های بیمه و صاحبان کشتی‌ها از نظر تجاری غیرقابل اعتماد است. صادرات نفت خلیج فارس با وجود کاهش شدید عبور نفتکش‌ها، به حدود ۸۰ درصد سطح پیش از جنگ رسیده است.",
+"بر اساس راهبرد جدید مدیریت تنگه هرمز که توسط رئیس مجلس ایران نیز بر آن تأکید شده، عبور شناورها مستلزم هماهنگی کامل با مقامات ایرانی و پرهیز از عبور از مسیرهای غیرمجاز اعلام شده است تا ناکارآمدی فشار اقتصادی آمریکا به اثبات برسد."
+],
+"fingerprint": "c66380db64fa47cb1ad10816521b7854a1f8faae6a4c3db408ac9cd379d3d878"
 }
 ],
 "uncertain": [
@@ -5434,9 +5378,9 @@
 }
 ],
 "sent_times": [
-1797592590.4155443,
-1797592592.8556979,
-1797592595.4154444
+1797594344.2956762,
+1797594346.719779,
+1797594349.2048466
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
