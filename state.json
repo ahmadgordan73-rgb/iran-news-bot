@@ -1,9 +1,5 @@
 {
 "seen": {
-"e7c98a171ce9": 1797397263.2294674,
-"a394e5e7b1ca": 1797397268.5707889,
-"af5b6ae038e1": 1797397268.5707898,
-"9ae8bc405815": 1797397268.57079,
 "567acd2e8950": 1797398141.917397,
 "af4c99218e70": 1797398141.9173982,
 "3d84a13f2702": 1797398141.9173987,
@@ -3497,12 +3493,15 @@
 "bd0755e5894a": 1797653744.3544106,
 "546a53db663a": 1797654648.0914264,
 "b8a6c918c6f5": 1797654650.2116365,
-"9b9db43dfad9": 1797655552.6927512
+"9b9db43dfad9": 1797655552.6927512,
+"157834bff1c5": 1797656470.7368908,
+"19b62c8c0410": 1797656470.7370265,
+"1b7365d92e22": 1797656472.9700997,
+"2a58502ed33d": 1797656472.9701006
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israel strike on peacekeepers in Syria: What the investigation shows so far",
 "UN Security Council adopts resolution on gradual withdrawal of peacekeepers from Lebanon",
 "New Israeli primer vows to continue occupying Gaza and striking the besieged Strip",
 "UN Security Council backs plan to delay full withdrawal of peacekeepers from Lebanon",
@@ -3561,12 +3560,13 @@
 "At least 200 ships hit in Hormuz, 27 seafarers killed since Iran war started",
 "US reportedly weighing sanctions aimed at dismantling UNRWA, in nod to new Israeli gov’t",
 "US senator condemns State Department's 'disregard' for Israel arms sale concerns",
-"Japan approves major defence spending boost in response to 'strong sense of crisis'"
+"Japan approves major defence spending boost in response to 'strong sense of crisis'",
+"'Number of mines equals the number of fish': Iran releases video of Hormuz mines"
 ],
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 103,
+"gemini-3.1-flash-lite": 105,
 "gemini-3.6-flash": 7,
 "gemini-3.5-flash": 2
 },
@@ -3596,17 +3596,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "03ef7c31ae7c",
-"source": "Al Jazeera",
-"fa_title": "جزئیات جدید از حمله اسرائیل به نیروهای حافظ صلح در سوریه",
-"paras": [
-"ارتش اسرائیل در گزارش اولیه خود اعلام کرد که کشته شدن چهار نیروی حافظ صلح نپالی در جنوب سوریه، ناشی از یک «خطای ناخواسته» بوده است. طبق این گزارش، یک گلوله توپخانه به دلیل خطای انسانی در ورود داده‌ها و عوامل محیطی، از مسیر اصلی منحرف شده و به جای هدف نظامی، به مقر سازمان ملل اصابت کرده است.",
-"این حادثه که مرگبارترین حمله به نیروهای حافظ صلح در دهه‌های اخیر محسوب می‌شود، با واکنش‌های گسترده بین‌المللی مواجه شد. ۷۵ کشور در بیانیه‌ای مشترک در سازمان ملل، خواستار تحقیقات شفاف و اجرای کامل توافق سال ۱۹۷۴ شدند، در حالی که معترضان در کاتماندو علیه اسرائیل دست به تجمع زدند.",
-"وزیر خارجه نپال برای پیگیری این حادثه عازم سوریه و اسرائیل شده است. در همین حال، مقامات سوری ادعای اسرائیل مبنی بر «اشتباه بودن» حمله را رد کرده و آن را بخشی از تجاوزات مکرر ارتش اسرائیل به خاک سوریه دانسته‌اند."
-],
-"fingerprint": "5b9ffa96be405920f6814a427b3faafa5eb86d7444db9071d3de9a470f0bc598"
-},
 {
 "id": "e9af9d4a8efd",
 "source": "Middle East Eye",
@@ -4230,6 +4219,17 @@
 "این تصمیم با واکنش تند چین و کره شمالی مواجه شده است. پکن، توکیو را به احیای نظامی‌گری و تهدید صلح منطقه متهم کرد، در حالی که رسانه‌های دولتی کره شمالی نیز ژاپن را به عنوان یک «دولت جنگ‌طلب» توصیف کرده و نسبت به هدف قرار دادن سایت‌های نظامی این کشور هشدار دادند."
 ],
 "fingerprint": "e63047b3875ddcc0b67bb2ea305aaa351529e05f5c463864cef9a7b36b46e8e3"
+},
+{
+"id": "1b7365d92e22",
+"source": "Middle East Eye",
+"fa_title": "انتشار تصاویر جدید از مین‌های دریایی ایران در تنگه هرمز",
+"paras": [
+"صداوسیمای جمهوری اسلامی ایران برای نخستین بار تصاویری از مین‌های دریایی مورد استفاده نیروهای نظامی کشور در منطقه تنگه هرمز را منتشر کرد. این اقدام در راستای نمایش توانمندی‌های دفاعی در این آبراه راهبردی صورت گرفته است.",
+"فرمانده نظامی بخش تنگه هرمز در اظهاراتی پیرامون این تجهیزات نظامی، با اشاره به گستردگی مین‌گذاری‌ها در این منطقه، از استعاره‌ای برای توصیف حجم مین‌های مستقر شده استفاده کرد و تعداد آن‌ها را با تعداد ماهی‌های موجود در آن بخش از دریا مقایسه کرد.",
+"این گزارش تصویری که توسط رسانه ملی منتشر شده، بر آمادگی و حضور فعال نیروهای دریایی ایران در تنگه هرمز تأکید دارد. انتشار این تصاویر در حالی است که پیش‌تر نیز هشدارهایی از سوی نهادهای نظامی درباره نظارت هوشمند بر تردد شناورها در این منطقه صادر شده بود."
+],
+"fingerprint": "374aca5ff7bc5d49ff029dacb111b7d2b1232ae74d33e0ed9f858756f1a60612"
 }
 ],
 "uncertain": [
@@ -4972,7 +4972,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797656475.147259
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
