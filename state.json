@@ -1,15 +1,5 @@
 {
 "seen": {
-"a826d843c7c0": 1797417050.5521646,
-"526963bd3b9d": 1797417050.552166,
-"2bea1834b20d": 1797417050.5521662,
-"1bfe6893af40": 1797417050.5521667,
-"4a3eac230b87": 1797417050.552167,
-"73aee07def04": 1797417050.5521674,
-"44919ccfccd8": 1797417050.5521677,
-"e3388bbc1c40": 1797417050.5521681,
-"5a29290913e4": 1797417050.5521688,
-"de1d71bd13e4": 1797417050.5521693,
 "a48ea2e493b9": 1797417936.791986,
 "9ee04bb16a6a": 1797417950.7527626,
 "7ec7d3d0c86c": 1797417950.7527637,
@@ -3466,34 +3456,18 @@
 "487826846e14": 1797675346.0474184,
 "bbf1f49300e0": 1797675346.0474195,
 "2a8ed7eb9cc2": 1797675346.0474203,
-"09f836bfcd3a": 1797675346.047421
+"09f836bfcd3a": 1797675346.047421,
+"32e9798d36a9": 1797676262.7020295,
+"684af6a7351d": 1797676262.702387,
+"81bb6e04b1cb": 1797676262.702389,
+"3f3624731041": 1797676262.7023904,
+"8ec78d7641eb": 1797676267.8501847,
+"0666c5742450": 1797676267.8501859,
+"3d9ae5acb1d5": 1797676267.8501866,
+"66227142906c": 1797676267.8501868
 },
 "pending": [],
 "ready": [
-{
-"id": "eb77ca3bd15d",
-"url": "https://defence-blog.com/u-s-paratroopers-train-on-starlink-linked-hybrid-drone-in-europe/",
-"title": "U.S. paratroopers train on Starlink-linked hybrid drone in Europe",
-"summary": "A U.S. drone maker says it is training American paratroopers in Europe to fly its long-endurance Skyfront Perimeter 8 drone “in rain, snow, and ice,” with the aircraft linked through Starlink satellite internet and Silvus Technologies military radios. Troy Mestler, chief executive of California-based Skyfront, wrote on Friday that the company was “Training the US […]",
-"ts": 1797675231,
-"date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4112.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1797675346.0474133,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "آموزش چتربازان آمریکایی در اروپا با پهپاد هیبریدی متصل به استارلینک",
-"paras": [
-"شرکت آمریکایی اسکای‌فرانت اعلام کرد در حال آموزش نیروهای تیپ ۱۷۳ هوابرد ارتش آمریکا در اروپا برای هدایت پهپاد هیبریدی «پریمیتر ۸» در شرایط دشوار آب‌وهوایی مانند باران، برف و یخ است. این پهپاد از شبکه ماهواره‌ای استارلینک و رادیوهای نظامی سیلووس برای ارتباطات پایداری بهره می‌برد.",
-"پهپاد پریمیتر ۸ دارای هشت روتور و یک موتور بنزینی کوچک است که باتری‌های آن را در حین پرواز شارژ می‌کند. این طراحی ترکیبی امکان پرواز مداوم تا حدود ۵ ساعت را فراهم می‌سازد. مجهز بودن به ارتباط ماهواره‌ای به این پهپاد اجازه می‌دهد تصاویر و داده‌ها را از فواصل دور به مقر فرماندهی ارسال کند.",
-"این پروازها علاوه بر ماموریت‌های شناسایی و تصویربرداری، به عنوان رله ارتباطی برای گسترش برد رادیویی نیروهای پیاده و خودروهای نظامی در روی زمین عمل می‌کنند. برنامه‌های آموزشی اخیر در اروپا در پی قرارداد پیشین این شرکت با ارتش آمریکا برای ادغام این سیستم در شبکه فرماندهی صورت می‌گیرد."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "302d1c179331",
 "url": "https://www.jpost.com/middle-east/iran-news/article-918688",
@@ -3566,7 +3540,6 @@
 }
 ],
 "posted_titles": [
-"Trump threatens to pull US troops from South Korea unless the two countries reach a deal on trade and military costs",
 "Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
 "Besieged Taiz in Yemen faces healthcare collapse as UN warns 12 hospitals could close",
 "Houthi shelling kills two, including child, in Yemen's besieged Taiz",
@@ -3625,7 +3598,8 @@
 "Trump admin bypasses Congress to push through $7 billion in arms sales to Israel",
 "Hezbollah says UN resolution disregards Israel's occupation of south Lebanon",
 "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
-"Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS"
+"Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS",
+"U.S. paratroopers train on Starlink-linked hybrid drone in Europe"
 ],
 "usage": {
 "day": "2026-12-19",
@@ -3633,7 +3607,7 @@
 "gemini-3.8-flash": 1,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 3,
-"gemini-3.1-flash-lite": 3
+"gemini-3.1-flash-lite": 4
 },
 "exhausted": {},
 "models": {
@@ -3656,15 +3630,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "3fd3f2636b3c",
-"source": "Arab News",
-"fa_title": "تهدید ترامپ به خروج نیروهای آمریکایی از کره جنوبی در صورت عدم توافق مالی",
-"paras": [
-"دونالد ترامپ تهدید کرده است که در صورت عدم دستیابی به توافق جدید میان واشنگتن و سئول در خصوص هزینه‌های نظامی و مسائل تجاری، نیروهای نظامی ایالات متحده را از کره جنوبی خارج خواهد کرد."
-],
-"fingerprint": "77edb3bed3b4053bcaf5b92731ef73607b622f1aa7a15cc168205ed9d830302e"
-},
 {
 "id": "bc2a17488fe5",
 "source": "Arab News",
@@ -4287,6 +4252,17 @@
 "در این پروژه نوسازی علاوه بر نصب سیلوهای پرتاب عمودی، رادارهای آرایه فازیو فعال ۳D مدل Type 997 Artisan ساخت شرکت BAE Systems جایگزین رادارهای قدیمی فرانسوی شده‌اند تا توانمندی شناسایی و پدافندی این ناوچه‌ها در برابر تهدیدات مدرن به‌طور چشمگیری ارتقا یابد."
 ],
 "fingerprint": "750256129b3c8982aa063959561bbfe32e8472973b655e065f5156ac0edf2a22"
+},
+{
+"id": "eb77ca3bd15d",
+"source": "Defence Blog",
+"fa_title": "آموزش چتربازان آمریکایی در اروپا با پهپاد هیبریدی متصل به استارلینک",
+"paras": [
+"شرکت آمریکایی اسکای‌فرانت اعلام کرد در حال آموزش نیروهای تیپ ۱۷۳ هوابرد ارتش آمریکا در اروپا برای هدایت پهپاد هیبریدی «پریمیتر ۸» در شرایط دشوار آب‌وهوایی مانند باران، برف و یخ است. این پهپاد از شبکه ماهواره‌ای استارلینک و رادیوهای نظامی سیلووس برای ارتباطات پایداری بهره می‌برد.",
+"پهپاد پریمیتر ۸ دارای هشت روتور و یک موتور بنزینی کوچک است که باتری‌های آن را در حین پرواز شارژ می‌کند. این طراحی ترکیبی امکان پرواز مداوم تا حدود ۵ ساعت را فراهم می‌سازد. مجهز بودن به ارتباط ماهواره‌ای به این پهپاد اجازه می‌دهد تصاویر و داده‌ها را از فواصل دور به مقر فرماندهی ارسال کند.",
+"این پروازها علاوه بر ماموریت‌های شناسایی و تصویربرداری، به عنوان رله ارتباطی برای گسترش برد رادیویی نیروهای پیاده و خودروهای نظامی در روی زمین عمل می‌کنند. برنامه‌های آموزشی اخیر در اروپا در پی قرارداد پیشین این شرکت با ارتش آمریکا برای ادغام این سیستم در شبکه فرماندهی صورت می‌گیرد."
+],
+"fingerprint": "486c2f5a233b4fabce20aa2a23f70b33964e9f3069173b6fb1b799d2fd0ca0ff"
 }
 ],
 "uncertain": [
@@ -5031,9 +5007,9 @@
 }
 ],
 "sent_times": [
-1797674877.6446166,
 1797675371.9311287,
-1797675374.4529645
+1797675374.4529645,
+1797676268.4739585
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
