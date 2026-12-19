@@ -1,22 +1,5 @@
 {
 "seen": {
-"a46c747ad57e": 1797436928.8547194,
-"bfe4e51e1707": 1797436928.854721,
-"32621fcf5071": 1797436928.8547213,
-"ec9f3c57461c": 1797436928.854722,
-"8d550bd6aeac": 1797436928.8547232,
-"6332cd9a7648": 1797436928.8547242,
-"8f785622f26b": 1797436928.8547246,
-"e238526fc106": 1797436928.854725,
-"057613a59c92": 1797436928.8547251,
-"2c8c47d0d71d": 1797436928.8547256,
-"77f100854b88": 1797436928.854726,
-"2bf203236aa6": 1797436928.8547263,
-"8eb2ff1b7e7e": 1797436928.854727,
-"85b919f56f2d": 1797436928.8547273,
-"9bdd9e9385d0": 1797436928.8547277,
-"2bcc331211c3": 1797436928.8547282,
-"771a92a86241": 1797436928.8547285,
 "2122eea241b1": 1797437758.3259528,
 "f03cbdb17a97": 1797437784.5904405,
 "1a86ec28604d": 1797437784.5904415,
@@ -3359,9 +3342,35 @@
 "2216d25cb2c5": 1797696067.9763277,
 "59a0c2bae53b": 1797696067.976328,
 "098808dc5b3c": 1797696067.9763281,
-"c93153b2c2fd": 1797696067.9763286
+"c93153b2c2fd": 1797696067.9763286,
+"41eba5aac9e9": 1797696948.9970431,
+"313fe8e74d46": 1797696948.9970453,
+"5af1be30aa2a": 1797696948.9972048,
+"f20eb367776d": 1797696950.2734356,
+"e4633e19c39b": 1797696950.2734363,
+"a0044f295065": 1797696950.273437,
+"13dd2bec4d02": 1797696950.2734377,
+"dbe8216949b1": 1797696950.273438,
+"e0df61b5482f": 1797696950.2734382
 },
 "pending": [
+{
+"id": "61e7ead9e5f7",
+"url": "https://www.euronews.com/2026/12/19/five-injured-in-fire-at-safrans-seveso-classified-site-in-alsace",
+"title": "Five injured in fire at Safran’s Seveso-classified site in Alsace",
+"summary": "More than 71 firefighters were mobilised to tackle a fire at Safran’s Seveso-classified site in Molsheim, Alsace. Five people were injured, while the cause of the blaze remains unknown.",
+"ts": 1797695359,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797696067.9763227,
+"rank": 4,
+"priority": "normal"
+}
+],
+"ready": [
 {
 "id": "8c937cbc44c8",
 "url": "https://www.military.com/video/iraqi-prime-minister-visits-stronghold-of-iran-backed-group-as-ultimatum-ends",
@@ -3385,30 +3394,38 @@
 "در پی این دستور، نیروهای کتائب حزب‌الله از شهر استراتژیک «جرف‌الصخر» در جنوب بغداد که از سال ۲۰۱۴ تحت کنترل آن‌ها بود، عقب‌نشینی کردند. مقامات عراقی اعلام کرده‌اند که در بازرسی از انبارهای این گروه در حومه بغداد و استان‌های مثنی و واسط، علاوه بر پهپادهای حدید-۱۱۰، تعداد ۱۸۱ فروند پهپاد از انواع مختلف، موشک‌های زمین‌به‌زمین، مواد منفجره و قطعات یدکی پهپاد کشف و توقیف شده است.",
 "کتائب حزب‌الله که از قدرتمندترین گروه‌های همسو با ایران در عراق محسوب می‌شود، در سال ۲۰۱۴ توسط ابومهدی المهندس تأسیس شد و اکنون بخشی از «مقاومت اسلامی در عراق» است. دولت عراق تأکید کرده است که تمامی گروه‌های مسلح باید تحت نظارت «حشدالشعبی» فعالیت کنند و هیچ گروهی نباید خارج از این چارچوب تسلیحات نظامی در اختیار داشته باشد."
 ]
-}
+},
+"limited_access": true,
+"fa_title": "بازدید نخست‌وزیر عراق از پایگاه کتائب حزب‌الله در جرف‌الصخر",
+"paras": [
+"علی الزیدی، نخست‌وزیر عراق، از منطقه «جرف‌الصخر» در جنوب بغداد بازدید کرد. این منطقه به عنوان یکی از پایگاه‌های اصلی گروه کتائب حزب‌الله شناخته می‌شود.",
+"این بازدید در حالی صورت گرفته که ضرب‌الاجل دولت عراق برای ساماندهی گروه‌های مسلح و تحویل تسلیحات آن‌ها به پایان رسیده است. خبرگزاری رسمی عراق این خبر را گزارش کرده است."
+],
+"format_version": 3,
+"short_format": true
 },
 {
-"id": "098808dc5b3c",
-"url": "https://www.haaretz.com/israel-news/2026-12-19/ty-article/.premium/tens-of-thousands-expected-at-pro-netanyahu-rallies-after-week-of-violent-unrest/000001a2-8eb0-deb3-adbe-cef5c15f0000",
-"title": "Tens of thousands expected at pro-Netanyahu rallies nationwide after week of violent unrest",
-"summary": "Police will deploy nearly twice as many officers as last Saturday, when protesters attacked at least six Arab drivers. Nearly 100 protesters have been arrested nationwide since then",
-"ts": 1797694646,
+"id": "13dd2bec4d02",
+"url": "https://www.arabnews.com/middle-east/yemeni-army-claims-402-houthis-killed-in-1323-operations-across-front-lines-3017086",
+"title": "Yemeni army claims 402 Houthis killed in 1,323 operations across front lines",
+"summary": "ADEN: Yemen’s armed forces say they have carried out 1,323 operations against Houthi forces across several front lines, claiming that 402 field commanders and fighters have been killed and 49 military assets destroyed or disabled. The figures, announced by the military spokesperson, cover operations in Taiz, Marib, Al-Jawf, Hajjah, Lahj, Shabwa and Al-Dhale over the past hours. The operations comprised 30 airstrikes, 1,210 artillery strikes, 21 drone attacks, 28 rocket-launcher strikes and 34",
+"ts": 1797696062.0,
 "date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-8eb8-d92c-a9e3-debb14c00000/71/a9/402d9326410ba5bd35ca8762f16b/527427.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
 "lang": "انگلیسی",
-"added": 1797696067.9763172,
-"rank": 1,
+"added": 1797696950.2734323,
+"rank": 2,
 "priority": "normal",
-"update_of": "bbf1f49300e0",
-"previous_post": {
-"id": "bbf1f49300e0",
-"fa_title": "آماده‌باش در اسرائیل برای تظاهرات معترضان به رهبری نتانیاهو",
+"limited_access": true,
+"fa_title": "ادعای ارتش یمن درباره کشته شدن ۴۰۲ نیروی انصارالله در عملیات‌های اخیر",
 "paras": [
-"اسرائیل خود را برای تظاهرات جدیدی در تل‌آویو که با سازمان‌دهی بنیامین نتانیاهو، نخست‌وزیر سابق، علیه دولت گادی آیزنکوت برنامه‌ریزی شده است، آماده می‌کند. خشونت‌آمیز بودن تظاهرات‌های قبلی باعث بروز نگرانی‌های امنیتی شده است."
-]
-}
+"سخنگوی ارتش یمن اعلام کرد که نیروهای دولتی طی عملیات‌های اخیر در جبهه‌های تعز، مأرب، الجوف، حجه، لحج، شبوه و الضالع، ۴۰۲ تن از نیروها و فرماندهان انصارالله یمن را کشته‌اند.",
+"طبق این گزارش، ارتش یمن مدعی انجام ۱۳۲۳ عملیات شامل ۳۰ حمله هوایی، ۱۲۱۰ حمله توپخانه‌ای، ۲۱ حمله پهپادی و ۲۸ حمله موشکی شده است که منجر به انهدام ۴۹ تجهیزات نظامی این جنبش شده است."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "1185c597736d",
@@ -3417,13 +3434,22 @@
 "summary": "The Iran-aligned Houthis said among the stations it hit was one in Al Madaya, which it said it had struck for a second time.",
 "ts": 1797695994,
 "date_verified": true,
-"img": "",
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749972",
 "source": "Jerusalem Post",
 "country": "اسرائیل",
 "lang": "انگلیسی",
 "added": 1797696067.9763203,
 "rank": 2,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "ادعای انصارالله یمن درباره حمله به ایستگاه‌های برق در جازان عربستان",
+"paras": [
+"انصارالله یمن روز شنبه اعلام کرد که سه ایستگاه برق را در منطقه جازان در جنوب غربی عربستان هدف قرار داده است. این گروه مدعی شد که ایستگاه «المادیه» برای دومین بار مورد حمله قرار گرفته است.",
+"عربستان سعودی هنوز این حملات را تأیید نکرده است، اما روز جمعه اعلام کرده بود که یک پرتابه هوایی به ایستگاهی در این منطقه برخورد کرده که باعث آتش‌سوزی در یک ترانسفورماتور و اختلال موقت در برق‌رسانی شده است.",
+"انصارالله یمن همچنین مدعی شده است که روز جمعه حملاتی را علیه تأسیسات نفت و گاز و ایستگاه‌های برق در نقاط مختلف عربستان، از جمله ریاض و استان شرقی این کشور انجام داده است."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "485c0faf18ae",
@@ -3438,25 +3464,18 @@
 "lang": "انگلیسی",
 "added": 1797696067.9763217,
 "rank": 3,
-"priority": "normal"
-},
-{
-"id": "61e7ead9e5f7",
-"url": "https://www.euronews.com/2026/12/19/five-injured-in-fire-at-safrans-seveso-classified-site-in-alsace",
-"title": "Five injured in fire at Safran’s Seveso-classified site in Alsace",
-"summary": "More than 71 firefighters were mobilised to tackle a fire at Safran’s Seveso-classified site in Molsheim, Alsace. Five people were injured, while the cause of the blaze remains unknown.",
-"ts": 1797695359,
-"date_verified": true,
-"img": "",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797696067.9763227,
-"rank": 4,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "نشست آلمان برای بررسی امنیت دریانوردی در خاورمیانه و دریای سیاه",
+"paras": [
+"یوهان وادفول، وزیر خارجه آلمان، میزبان نشستی برای بررسی آزادی ناوبری و حفاظت از مسیرهای تجاری دریایی در خاورمیانه و دریای سیاه است.",
+"در این نشست، محور اصلی گفتگوها چالش‌های امنیتی در آب‌های استراتژیک جهان خواهد بود. وادفول در اظهارات خود، حملات روسیه، ایران و انصارالله یمن را عامل اصلی اختلالات گسترده در کشتیرانی بین‌المللی دانست.",
+"این نشست با حضور قدرت‌های منطقه‌ای و اروپایی برگزار می‌شود تا راهکارهای مشترک برای مقابله با تهدیدات علیه امنیت دریایی و تضمین جریان آزاد تجارت جهانی مورد بحث و تبادل نظر قرار گیرد."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
-"ready": [],
 "posted_titles": [
 "Large number of Israeli soldiers deployed across West Bank, Israeli media reports",
 "Israel tightens military measures across occupied West Bank, report says",
@@ -3525,7 +3544,7 @@
 "gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 6,
-"gemini-3.1-flash-lite": 33
+"gemini-3.1-flash-lite": 35
 },
 "exhausted": {
 "gemini-3.7-flash": true,
