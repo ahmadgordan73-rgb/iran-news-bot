@@ -1,11 +1,5 @@
 {
 "seen": {
-"7d42ddd21797": 1797418865.5310593,
-"c93c42e7f8aa": 1797418865.5310605,
-"3f28c9d1ca92": 1797418865.531061,
-"3dddce6c39ee": 1797418865.5310614,
-"175857d7b249": 1797418865.5310616,
-"bc36efca3c6e": 1797418865.5310621,
 "98227ed38051": 1797419739.5141997,
 "fe0bbaa4bb2d": 1797419739.5142376,
 "30eed5f11e9b": 1797419739.514443,
@@ -3460,25 +3454,15 @@
 "73aee07def04": 1797677143.853619,
 "b7fad789b26a": 1797677146.3974848,
 "e7419eabbbd1": 1797677146.3974857,
-"5de8ed1904c6": 1797677146.397486
+"5de8ed1904c6": 1797677146.397486,
+"a48ea2e493b9": 1797678059.5607293,
+"0b9be68be4b6": 1797678059.5607784,
+"cec63d3f6aef": 1797678067.0875018,
+"33c1ae529a16": 1797678067.0875025,
+"8697825ea402": 1797678067.0875034,
+"b9ede1a99412": 1797678067.0875041
 },
-"pending": [
-{
-"id": "b7fad789b26a",
-"url": "https://www.haaretz.com/israel-news/israel-security/2026-12-19/ty-article/.premium/israels-yair-golan-denies-plan-to-ease-palestinian-prisoners-conditions/000001a2-8d7f-d92c-a9e3-dffffdaf0000",
-"title": "Public Security Minister Yair Golan denies plans to ease Palestinian prisoners' conditions",
-"summary": "Speaking to a bereaved father, Israel's new public security minister said he wouldn't deviate by a 'millimeter' from what Israeli and international law permit. Golan had told The Guardian he would review detention policy 'as soon as possible'",
-"ts": 1797676957,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-8ddc-dbce-a3e2-fffcf2ee0001/d8/e5/64e1712c4785ad432ca5ccfaed43/public-security-minister-yair-golan-with-israel-prison-service-officials.jfif?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797677146.3974812,
-"rank": 0,
-"priority": "normal"
-}
-],
+"pending": [],
 "ready": [
 {
 "id": "1c06b3cc0bc4",
@@ -3506,9 +3490,6 @@
 }
 ],
 "posted_titles": [
-"Houthi shelling kills two, including child, in Yemen's besieged Taiz",
-"L3Harris Breaks Ground On Major Rocket Motor Facility Expansion In Virginia",
-"‘Fulfill the Demands of Our Country’",
 "Trump brokers ‘unity’ meeting between Lutnick, Bessent after fiery disagreements over Nvidia scandal",
 "Trump administration cannot detain migrants at Guantanamo: US judge",
 "Cuba’s GDP collapses, US imposes new sanctions: What we know",
@@ -3565,15 +3546,18 @@
 "Taiwan’s Kang Ding-class Frigate Seen With New Hua Yang VLS",
 "U.S. paratroopers train on Starlink-linked hybrid drone in Europe",
 "US Treasury lifts Iran-related sanctions on six companies, nine tankers",
-"Israel braces for new Netanyahu-backed protest on Saturday"
+"Israel braces for new Netanyahu-backed protest on Saturday",
+"Public Security Minister Yair Golan denies plans to ease Palestinian prisoners' conditions",
+"Trump administration moves to send Israel $7 billion in arms",
+"Israel kills several members of Gaza family in strike: hospital"
 ],
 "usage": {
 "day": "2026-12-19",
 "gemini-3.5-flash-lite": 10,
 "gemini-3.8-flash": 1,
 "gemini-3.7-flash": 2,
-"gemini-3.6-flash": 3,
-"gemini-3.1-flash-lite": 5
+"gemini-3.6-flash": 4,
+"gemini-3.1-flash-lite": 6
 },
 "exhausted": {},
 "models": {
@@ -3596,38 +3580,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "4413670d21cd",
-"source": "Middle East Eye",
-"fa_title": "کشته و زخمی شدن غیرنظامیان در حملات توپخانه‌ای انصارالله یمن به تعز",
-"paras": [
-"دفتر رسیدگی به محاصره تعز وابسته به دولت یمن اعلام کرد که در پی حملات توپخانه‌ای نیروهای انصارالله یمن به محله‌های غربی این شهر، دو نفر از جمله یک کودک جان باختند و شش تن دیگر مجروح شدند.",
-"در واکنش به این حملات، سخنگوی نیروهای مسلح وابسته به دولت یمن از انجام حملات پهپادی به مواضع و تجمعات انصارالله در تعز خبر داد. همچنین حملات هوایی به مسیرهای تدارکاتی این گروه همچنان ادامه دارد.",
-"در همین حال، وزارت ارتباطات یمن اعلام کرد برای مقابله با قطع خدمات تلفن و اینترنت در تعز که هفته گذشته توسط انصارالله صورت گرفت، هزینه‌ی اشتراک اینترنت ماهواره‌ای استارلینک را برای سه ماه تقبل می‌کند تا دسترسی بیش از چهار میلیون نفر به شبکه برقرار شود."
-],
-"fingerprint": "74da4f83aff0dd4e25f404d6692361b7cd7dd05432c73205a647c56d7bf5abd5"
-},
-{
-"id": "cecd6c3ce42c",
-"source": "Defense Daily",
-"fa_title": "سرمایه‌گذاری ۱.۳ میلیارد دلاری برای توسعه تولید موتورهای موشکی در آمریکا",
-"paras": [
-"شرکت فناوری‌های ال۳هریس عملیات اجرایی پروژه ۱.۳ میلیارد دلاری خود را در ویرجینیا آغاز کرد. هدف از این طرح پنج‌ساله، سه‌برابر کردن ظرفیت تولید موتورهای موشکی سوخت جامد برای پاسخ به تقاضای فزاینده سامانه‌های موشکی اعلام شده است.",
-"این پروژه با عنوان «تسهیلات پیشرفته پیشران ویرجینیا»، حدود ۸۰۰ هزار فوت مربع به فضای فعلی این شرکت اضافه خواهد کرد. این مرکز در حال حاضر بر تحقیقات پیشران و تولید موتورهای موشکی سوخت جامد در مقیاس کوچک تا متوسط متمرکز است.",
-"این توسعه در حالی صورت می‌گیرد که کنگره آمریکا در حال نهایی‌سازی بودجه‌های دفاعی برای سال ۲۰۲۷ است و دولت ترامپ نیز اخیراً قانون تمدید بودجه دولت را برای تداوم فعالیت‌های جاری تا اواسط مارس امضا کرده است."
-],
-"fingerprint": "1ae448a04aa9204013d01f774d24387140c9bff474186ed542b1fee82c7d970f"
-},
-{
-"id": "be82d99479fa",
-"source": "USNI News",
-"fa_title": "چالش‌های عملیاتی و نگهداری ناوگان دریایی آمریکا در خاورمیانه",
-"paras": [
-"دریاسالار کارل توماس، فرمانده نیروهای ناوگان آمریکا، با اشاره به فشار عملیاتی بالا در خاورمیانه و ونزوئلا، از تلاش برای بازنگری در مدل‌های نگهداری ناوها و ناوشکن‌ها خبر داد. وی تأکید کرد که مدل‌های سنتی نگهداری کشتی‌ها در این شرایط عملیاتی پاسخگو نیست.",
-"فرماندهی ناوگان آمریکا در حال حاضر با چالش‌های فنی در رادارهای ناوشکن‌های کلاس آرلی‌برک مواجه است و برای تأمین قطعات قدیمی با شرکت لاکهید مارتین همکاری می‌کند. همچنین استراتژی جدیدی برای کوتاه‌تر کردن دوره‌های تعمیرات و افزایش آمادگی رزمی در دستور کار قرار گرفته است."
-],
-"fingerprint": "6a11cae5283bbb7811e1648b974c7be7b1204b12534db36ea9da42bf6b3bbc0b"
-},
 {
 "id": "5f1b341d2132",
 "source": "New York Post",
@@ -4230,6 +4182,37 @@
 "اسرائیل خود را برای تظاهرات جدیدی در تل‌آویو که با سازمان‌دهی بنیامین نتانیاهو، نخست‌وزیر سابق، علیه دولت گادی آیزنکوت برنامه‌ریزی شده است، آماده می‌کند. خشونت‌آمیز بودن تظاهرات‌های قبلی باعث بروز نگرانی‌های امنیتی شده است."
 ],
 "fingerprint": "78e9831a48dfa1d2609b4f3206a6cc7134ae643c4b41caea2b63436275d14e8c"
+},
+{
+"id": "b7fad789b26a",
+"source": "Haaretz",
+"fa_title": "تکذیب برنامه‌ریزی برای کاهش سخت‌گیری‌ها علیه زندانیان فلسطینی",
+"paras": [
+"یائیر گولان، وزیر امنیت عمومی جدید اسرائیل، اعلام کرد هیچ قصدی برای تغییر یا سهولت در شرایط نگهداری بازداشت‌شدگان و زندانیان امنیتی فلسطینی در زندان‌های این رژیم ندارد.",
+"گولان در گفتگو با پدر یکی از کشته‌شدگان اظهار داشت که حتی یک میلی‌متر از فراتر از آنچه قوانین داخلی و بین‌المللی اجازه می‌دهند انحراف نخواهد داشت؛ این در حالی است که وی پیش‌تر به گاردین گفته بود سیاست‌های بازداشت را بررسی می‌کند."
+],
+"fingerprint": "1d2203c6bc6ab312596922adad6d0342ce11a3e4e63c35959319d0b9f905263a"
+},
+{
+"id": "8697825ea402",
+"source": "The New Arab",
+"fa_title": "جزئیات تازه از تسریع فروش ۷.۷ میلیارد دلار سلاح به اسرائیل و چند کشور دیگر",
+"paras": [
+"وزارت خارجه آمریکا به کنگره اعلام کرد که در حال پیشبرد ۱۳ فقره قرارداد فروش تسلیحات به ارزش کل ۷.۷۷۵ میلیارد دلار به چهار کشور است. جازین شاهین، سناتور دموکرات، تایید کرد که ۶ میلیارد دلار از این تسلیحات تهاجمی به اسرائیل اختصاص دارد و اقدام دولت را محکوم کرد.",
+"بر اساس گزارش‌ها، تسلیحات ارسالی برای اسرائیل شامل ده‌ها هزار بمب سنگین و تجهیزات حملات هوایی است. همچنین وزارت خارجه آمریکا موافقت کنگره را برای فروش سلاح به امارات متحده عربی، السالوادور و گرجستان نیز دور زده است."
+],
+"fingerprint": "cc319940eb8038734ec10486aadd07a0a51a28b736fc2a4039e1af40b4147171"
+},
+{
+"id": "cec63d3f6aef",
+"source": "Middle East Eye",
+"fa_title": "شهادت اعضای یک خانواده فلسطینی در حمله هوایی اسرائیل به مرکز غزه",
+"paras": [
+"در جریان حمله هوایی ارتش اسرائیل به اردوگاه آوارگان المغازی در مرکز نوار غزه، یک مرد فلسطینی ۴۶ ساله به همراه همسر ۴۳ ساله و دختر ۱۴ ساله‌اش به شهادت رسیدند.",
+"بیمارستان الاقصی در دیرالبلح و سازمان دفاع مدنی غزه گزارش دادند که در این حمله منزل این خانواده به طور کامل ویران شد و چهار نفر دیگر از جمله دختر ۱۲ ساله این خانواده نیز زخمی شدند.",
+"حملات ارتش اسرائیل به نوار غزه در حالی ادامه دارد که توافق آتش‌بس سال ۲۰۲۵ با پادرمیانی آمریکا به امضا رسیده و دولت جدیدی نیز در اسرائیل روی کار آمده است."
+],
+"fingerprint": "0bce32c283577e9dc7f22ee230d693087a0159ecc86b67ea7ab9d8e0bd97f391"
 }
 ],
 "uncertain": [
@@ -4974,9 +4957,9 @@
 }
 ],
 "sent_times": [
-1797676268.4739585,
-1797677146.9108312,
-1797677149.416031
+1797678092.1407387,
+1797678094.71228,
+1797678097.261239
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
