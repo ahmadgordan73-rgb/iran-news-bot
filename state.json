@@ -1,23 +1,5 @@
 {
 "seen": {
-"9458c326dfc4": 1797405345.5149155,
-"86ea9684bec0": 1797405348.9980607,
-"537570d9f698": 1797405348.9980617,
-"22eb497080aa": 1797405348.9980621,
-"1df4c37546e6": 1797405348.9980628,
-"29c971b63f04": 1797405348.998063,
-"cef12d868aa4": 1797405348.998064,
-"9e4d30e5e76c": 1797405348.998065,
-"8a7ca8f0bbdd": 1797405348.9980657,
-"19008dfb0da3": 1797406245.8853695,
-"6a1eb06f1f98": 1797406246.9836535,
-"e88cf82acb9a": 1797406246.9836547,
-"d803a0800233": 1797406246.9836564,
-"9ef4f4aa315c": 1797406246.983657,
-"3ccb0f1eb275": 1797406246.9836571,
-"696e9a5db140": 1797406246.9836578,
-"80abc74de5e1": 1797406246.983658,
-"e175fea7821c": 1797406246.9836586,
 "d9137e963e44": 1797407140.6491308,
 "457aebd08732": 1797407140.6491325,
 "50ea352200e7": 1797407140.649133,
@@ -3488,36 +3470,13 @@
 "0e25d5eb0189": 1797664541.2495852,
 "a5e41a92749e": 1797664541.2495859,
 "fce4e3815f8d": 1797664541.2495863,
-"b21e364da5e1": 1797664541.2495873
+"b21e364da5e1": 1797664541.2495873,
+"c37139b02532": 1797665455.3193636,
+"2a6509323435": 1797665455.3193657
 },
 "pending": [],
-"ready": [
-{
-"id": "0e25d5eb0189",
-"url": "https://www.arabnews.com/middle-east/al-alimi-yemen-will-not-become-a-platform-for-cross-border-terrorism-3017046",
-"title": "Al-Alimi: Yemen will not become a platform for cross-border terrorism",
-"summary": "Yemen's Presidential Leadership Council President Rashad Al-Alimi emphasized the importance of restoring state institutions and ending the Houthi coup for sustainable peace, asserting that Yemen will not become a hub for cross-border terrorism. He criticized the Houthis for their disconnect from modern needs and their role in perpetuating violence while urging political and cultural elites to prioritize the future of Yemeni generations.",
-"ts": 1797664288.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797664541.2495832,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "رشاد العلیمی: یمن به پایگاهی برای تروریسم فرامرزی تبدیل نخواهد شد",
-"paras": [
-"رشاد العلیمی، رئیس شورای رهبری ریاست‌جمهوری یمن، بر لزوم احیای نهادهای دولتی و پایان دادن به اقدامات انصارالله یمن برای دستیابی به صلح پایدار تأکید کرد. او تصریح کرد که یمن هرگز به بستری برای فعالیت‌های تروریستی فرامرزی تبدیل نخواهد شد.",
-"العلیمی با انتقاد از رویکرد انصارالله یمن، آن‌ها را به تداوم خشونت و ناتوانی در درک نیازهای دنیای امروز متهم کرد و از نخبگان سیاسی و فرهنگی خواست تا آینده نسل‌های یمنی را در اولویت قرار دهند."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Saudi foreign minister joins regional counterparts in Berlin for talks on Gaza",
 "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade",
 "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
 "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
@@ -3576,12 +3535,13 @@
 "Large number of Israeli soldiers deployed across West Bank, Israeli media reports",
 "Israel tightens military measures across occupied West Bank, report says",
 "Saudi authorities issue all-clear for Jazan, Najran provinces after danger alerts",
-"Israeli strike on UNDOF was deliberate — Syrian politicians and analysts"
+"Israeli strike on UNDOF was deliberate — Syrian politicians and analysts",
+"Al-Alimi: Yemen will not become a platform for cross-border terrorism"
 ],
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 118,
+"gemini-3.1-flash-lite": 119,
 "gemini-3.6-flash": 7,
 "gemini-3.5-flash": 2
 },
@@ -3611,16 +3571,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "21f04518269c",
-"source": "Arab News",
-"fa_title": "نشست وزرای خارجه کشورهای منطقه در برلین برای بررسی بحران غزه",
-"paras": [
-"فیصل بن فرحان، وزیر خارجه عربستان سعودی، در برلین با همتایان خود از پاکستان، اردن، مصر و ترکیه دیدار کرد. محور اصلی این گفتگوها، بررسی بحران انسانی در نوار غزه و تحولات جاری در سرزمین‌های اشغالی فلسطین بود.",
-"در این نشست علاوه بر وزرای خارجه این کشورها، نمایندگانی از سازمان همکاری اسلامی نیز حضور داشتند تا درباره راهکارهای منطقه‌ای برای وضعیت غزه تبادل نظر کنند."
-],
-"fingerprint": "552ea97831f66d711833fb3bd43b7b0d6861e735d9603b9e9fc12bbb73807a8d"
-},
 {
 "id": "f15279eefec4",
 "source": "Middle East Eye",
@@ -4246,6 +4196,16 @@
 "به گفته این منابع، هدف اسرائیل از این حمله، ارسال پیامی مبنی بر پایان توافق‌نامه سال ۱۹۷۴ جداسازی نیروها بوده است. آن‌ها همچنین با انتقاد از سکوت جامعه جهانی، نسبت به استانداردهای دوگانه در محکومیت حملات علیه نیروهای حافظ صلح در مقایسه با غیرنظامیان سوری اعتراض کردند. در این حمله چهار نیروی حافظ صلح اهل نپال کشته شدند."
 ],
 "fingerprint": "ddea581c833605d164d944592b47e4b9c33641dd50281b8adc46386a7275e2a6"
+},
+{
+"id": "0e25d5eb0189",
+"source": "Arab News",
+"fa_title": "رشاد العلیمی: یمن به پایگاهی برای تروریسم فرامرزی تبدیل نخواهد شد",
+"paras": [
+"رشاد العلیمی، رئیس شورای رهبری ریاست‌جمهوری یمن، بر لزوم احیای نهادهای دولتی و پایان دادن به اقدامات انصارالله یمن برای دستیابی به صلح پایدار تأکید کرد. او تصریح کرد که یمن هرگز به بستری برای فعالیت‌های تروریستی فرامرزی تبدیل نخواهد شد.",
+"العلیمی با انتقاد از رویکرد انصارالله یمن، آن‌ها را به تداوم خشونت و ناتوانی در درک نیازهای دنیای امروز متهم کرد و از نخبگان سیاسی و فرهنگی خواست تا آینده نسل‌های یمنی را در اولویت قرار دهند."
+],
+"fingerprint": "b40795f9381319959edbb221d9dbcc35db1af6a80c50575300f1337f135262df"
 }
 ],
 "uncertain": [
@@ -4989,9 +4949,7 @@
 }
 ],
 "sent_times": [
-1797663684.7196743,
-1797663687.2948337,
-1797664543.440479
+1797665455.841397
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
