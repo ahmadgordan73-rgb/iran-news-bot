@@ -3483,12 +3483,40 @@
 "db63d76daf8c": 1797663678.8055665,
 "d4e114fe8b2d": 1797663678.8055668,
 "cbd84143b6d4": 1797663678.8055673,
-"53245e90ccc3": 1797663678.8055677
+"53245e90ccc3": 1797663678.8055677,
+"5f31036886c8": 1797664538.5864098,
+"0e25d5eb0189": 1797664541.2495852,
+"a5e41a92749e": 1797664541.2495859,
+"fce4e3815f8d": 1797664541.2495863,
+"b21e364da5e1": 1797664541.2495873
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "0e25d5eb0189",
+"url": "https://www.arabnews.com/middle-east/al-alimi-yemen-will-not-become-a-platform-for-cross-border-terrorism-3017046",
+"title": "Al-Alimi: Yemen will not become a platform for cross-border terrorism",
+"summary": "Yemen's Presidential Leadership Council President Rashad Al-Alimi emphasized the importance of restoring state institutions and ending the Houthi coup for sustainable peace, asserting that Yemen will not become a hub for cross-border terrorism. He criticized the Houthis for their disconnect from modern needs and their role in perpetuating violence while urging political and cultural elites to prioritize the future of Yemeni generations.",
+"ts": 1797664288.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797664541.2495832,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "رشاد العلیمی: یمن به پایگاهی برای تروریسم فرامرزی تبدیل نخواهد شد",
+"paras": [
+"رشاد العلیمی، رئیس شورای رهبری ریاست‌جمهوری یمن، بر لزوم احیای نهادهای دولتی و پایان دادن به اقدامات انصارالله یمن برای دستیابی به صلح پایدار تأکید کرد. او تصریح کرد که یمن هرگز به بستری برای فعالیت‌های تروریستی فرامرزی تبدیل نخواهد شد.",
+"العلیمی با انتقاد از رویکرد انصارالله یمن، آن‌ها را به تداوم خشونت و ناتوانی در درک نیازهای دنیای امروز متهم کرد و از نخبگان سیاسی و فرهنگی خواست تا آینده نسل‌های یمنی را در اولویت قرار دهند."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"UN Security Council backs phased UNIFIL exit from Lebanon",
 "Saudi foreign minister joins regional counterparts in Berlin for talks on Gaza",
 "US issues new Iran-related sanctions targeting petroleum and petrochemical products trade",
 "U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
@@ -3547,12 +3575,13 @@
 "Rubio clears way to deport Somali refugees without permanent residence",
 "Large number of Israeli soldiers deployed across West Bank, Israeli media reports",
 "Israel tightens military measures across occupied West Bank, report says",
-"Saudi authorities issue all-clear for Jazan, Najran provinces after danger alerts"
+"Saudi authorities issue all-clear for Jazan, Najran provinces after danger alerts",
+"Israeli strike on UNDOF was deliberate — Syrian politicians and analysts"
 ],
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 116,
+"gemini-3.1-flash-lite": 118,
 "gemini-3.6-flash": 7,
 "gemini-3.5-flash": 2
 },
@@ -3582,17 +3611,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "79d60cfe12ff",
-"source": "Al-Monitor",
-"fa_title": "جزئیات جدید از قطعنامه شورای امنیت برای خروج مرحله‌ای یونیفل از لبنان",
-"paras": [
-"شورای امنیت سازمان ملل با تصویب قطعنامه‌ای، جزئیات خروج نیروهای حافظ صلح (یونیفل) از لبنان را در طول سال ۲۰۲۷ مشخص کرد. این تصمیم که پس از مذاکرات فرانسه با آمریکا و دیگر اعضا اتخاذ شد، به جای خروج فوری پس از پایان مأموریت در ۳۱ دسامبر، بر یک خروج مرحله‌ای و وابسته به شرایط امنیتی تأکید دارد.",
-"نواف سلام، نخست‌وزیر لبنان، ضمن استقبال از این قطعنامه، آن را کمتر از انتظارات لبنان برای برقراری آتش‌بس دائمی دانست، اما تأکید کرد که این طرح با حفظ برخی وظایف یونیفل از جمله مین‌روبی و هماهنگی میان ارتش لبنان و اسرائیل، از ایجاد خلاء امنیتی در جنوب رود لیتانی جلوگیری می‌کند.",
-"ژان نوئل بارو، وزیر خارجه فرانسه، نیز اعلام کرد که این قطعنامه امکان خروج منظم یونیفل را فراهم کرده و راه را برای مراحل بعدی تعامل بین‌المللی در کنار لبنان هموار می‌سازد. این قطعنامه همچنین خواستار حمایت مالی و نظامی قوی‌تر از ارتش لبنان و تصمیم‌گیری درباره حمایت‌های چندجانبه تا پایان مارس شده است."
-],
-"fingerprint": "2afa350c7a5c1029e146a46cbbcc067d1f908b4eb0b44112ccbdcee7379186e6"
-},
 {
 "id": "21f04518269c",
 "source": "Arab News",
@@ -4218,6 +4236,16 @@
 "در این اطلاعیه تأکید شده است که در صورت بروز هرگونه وضعیت اضطراری، شهروندان می‌توانند با شماره ۹۹۸ تماس بگیرند. جزئیات بیشتری درباره ماهیت این خطر احتمالی از سوی مقامات سعودی منتشر نشده است."
 ],
 "fingerprint": "28fcbc0e365683fcb3f9455631a1a3ba938858994ac091c170bbf46728ab4859"
+},
+{
+"id": "a5e41a92749e",
+"source": "Arab News",
+"fa_title": "تحلیلگران سوری: حمله اسرائیل به نیروهای حافظ صلح سازمان ملل عمدی بود",
+"paras": [
+"سیاستمداران و تحلیلگران سوری با رد ادعای تصادفی بودن حمله اخیر اسرائیل به یکی از مواضع نیروهای حافظ صلح سازمان ملل (UNDOF) در بلندی‌های جولان، تأکید کردند که این اقدام عامدانه بوده است.",
+"به گفته این منابع، هدف اسرائیل از این حمله، ارسال پیامی مبنی بر پایان توافق‌نامه سال ۱۹۷۴ جداسازی نیروها بوده است. آن‌ها همچنین با انتقاد از سکوت جامعه جهانی، نسبت به استانداردهای دوگانه در محکومیت حملات علیه نیروهای حافظ صلح در مقایسه با غیرنظامیان سوری اعتراض کردند. در این حمله چهار نیروی حافظ صلح اهل نپال کشته شدند."
+],
+"fingerprint": "ddea581c833605d164d944592b47e4b9c33641dd50281b8adc46386a7275e2a6"
 }
 ],
 "uncertain": [
@@ -4962,7 +4990,8 @@
 ],
 "sent_times": [
 1797663684.7196743,
-1797663687.2948337
+1797663687.2948337,
+1797664543.440479
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
