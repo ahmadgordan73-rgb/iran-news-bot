@@ -1,23 +1,5 @@
 {
 "seen": {
-"9a6295455974": 1797415250.6450987,
-"5ba9d36202c1": 1797415250.6452026,
-"cc34aedd9014": 1797415250.6452405,
-"cee2ac521d0d": 1797415250.6458397,
-"32e2a7b1f74e": 1797415254.4518483,
-"56a9d46f28da": 1797415254.4518495,
-"36392a3d02b6": 1797415254.4518502,
-"18a3c28a90b1": 1797415254.4518507,
-"0464bc4c086b": 1797415254.451851,
-"7f59a2ec7c26": 1797415254.4518514,
-"60a6b662d835": 1797415254.4518518,
-"2a7e3e585288": 1797415254.451852,
-"5bf8e756fbfd": 1797415254.4518528,
-"b88b9055f80e": 1797415254.4518533,
-"3b18e7d76382": 1797415254.4518535,
-"89373dbe09ca": 1797415254.4518538,
-"91680ce970b4": 1797415254.4518542,
-"aee57ff282d5": 1797415254.4518547,
 "3affbefd9bab": 1797416141.713156,
 "c87162bc2e78": 1797416141.7131572,
 "32e9798d36a9": 1797416141.7131577,
@@ -3475,7 +3457,18 @@
 "302d1c179331": 1797673543.1917746,
 "431c9da9ff62": 1797673543.191775,
 "8b54a0dbf65f": 1797673543.191776,
-"ef7ff182736a": 1797673543.1917763
+"ef7ff182736a": 1797673543.1917763,
+"47281a32a178": 1797674473.4086137,
+"f29af584034d": 1797674473.4086792,
+"bda3caa0cc17": 1797674473.4086807,
+"86ea9684bec0": 1797674473.4086826,
+"a83786dda121": 1797674473.4087768,
+"c648fabbc364": 1797674473.4087775,
+"30cef5fad5a4": 1797674473.4088216,
+"3c29a2433bcc": 1797674479.9885614,
+"a9b7b692ac39": 1797674479.9885623,
+"af22f3d8ab4e": 1797674479.9885633,
+"dcc8e62f50f5": 1797674479.9885638
 },
 "pending": [],
 "ready": [
@@ -3529,7 +3522,6 @@
 }
 ],
 "posted_titles": [
-"Swarm-Zapping High-Power Microwave Weapon To Make First U.S. Base Deployment",
 "Colombia seeks Ukraine’s help to build anti-drone shield",
 "US adds 47 entities to trade blacklist, including Megaspeed subsidiary",
 "Trump threatens to pull US troops from South Korea unless the two countries reach a deal on trade and military costs",
@@ -3588,14 +3580,16 @@
 "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
 "Ships in Hormuz hit by strikes, not mines: sources, AFP analysis",
 "Israel launches large-scale ‘military operation’ in occupied West Bank",
-"Trump admin bypasses Congress to push through $7 billion in arms sales to Israel"
+"Trump admin bypasses Congress to push through $7 billion in arms sales to Israel",
+"Hezbollah says UN resolution disregards Israel's occupation of south Lebanon"
 ],
 "usage": {
 "day": "2026-12-19",
 "gemini-3.5-flash-lite": 10,
 "gemini-3.8-flash": 1,
 "gemini-3.7-flash": 2,
-"gemini-3.6-flash": 2
+"gemini-3.6-flash": 2,
+"gemini-3.1-flash-lite": 2
 },
 "exhausted": {},
 "models": {
@@ -3612,23 +3606,12 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1797612356.8185499,
+"last_alert": 1797674880.8797328,
 "preferred_models": {
-"lite": "gemini-3.5-flash-lite",
+"lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "a06986746810",
-"source": "The War Zone",
-"fa_title": "استقرار سلاح مایکروویو پرقدرت آمریکا برای مقابله با پهپادها",
-"paras": [
-"شرکت اپیروس اعلام کرد که سامانه مایکروویو پرقدرت «لئونیداس» برای نخستین بار در یکی از پایگاه‌های داخلی آمریکا مستقر خواهد شد. این سلاح که با استفاده از نیمه‌هادی‌های نیترید گالیم، پهپادها را با پالس‌های الکترومغناطیسی از کار می‌اندازد، قرار است تا کریسمس عملیاتی شود.",
-"این سامانه در قالب یک برنامه آزمایشی مشترک با نهادهای نظامی آمریکا، برای مقابله با دسته‌های پهپادی انتخاب شده است. اپراتورهای گارد ملی ارتش آمریکا با آموزش‌های ارائه‌شده توسط شرکت سازنده، هدایت این سلاح را بر عهده خواهند داشت. این استقرار شش‌ماهه، بخشی از تلاش پنتاگون برای جمع‌آوری داده‌های عملیاتی و ارزیابی کارایی این سلاح در دفاع از پایگاه‌هاست.",
-"لئونیداس پیش‌تر در آزمایش‌های کوتاه‌مدت در خاورمیانه و فیلیپین حضور داشته، اما این نخستین بار است که در یک محیط عملیاتی تولیدی در داخل آمریکا به کار گرفته می‌شود. این سامانه با قابلیت شناسایی هوشمند و مقابله با دسته‌های پهپادی، به عنوان راهکاری برای محیط‌هایی که استفاده از تسلیحات جنبشی در آن‌ها محدودیت دارد، معرفی شده است."
-],
-"fingerprint": "6dde2ace8f907f435e677bf6ad6480ba70f2454516c9ff53d9fb24991f9bf44f"
-},
 {
 "id": "4ddca2a106b7",
 "source": "Arab News",
@@ -4248,32 +4231,20 @@
 "روزنامه نیویورک تایمز گزارش داد دولت دونالد ترامپ با وجود مخالفت‌های نمایندگان ارشد دموکرات، در حال پیشبرد قرارداد فروش نزدیک به ۷ میلیارد دلار تسلیحات تهاجمی به اسرائیل است. بر اساس این گزارش، زمان‌بندی اعلام رسمی به کنگره به‌گونه‌ای تنظیم شده تا قانون‌گذاران فرصت بسیار کمی برای مسدود کردن این معامله داشته باشند."
 ],
 "fingerprint": "ebb01390eaf6fbf8ce45b44926abe63df58da34083abda8e8716cf5c8b09b22d"
+},
+{
+"id": "af22f3d8ab4e",
+"source": "Middle East Eye",
+"fa_title": "حزب‌الله: قطعنامه شورای امنیت نادیده‌گرفتن اشغالگری اسرائیل در جنوب لبنان است",
+"paras": [
+"حزب‌الله لبنان در بیانیه‌ای تصمیم اخیر شورای امنیت سازمان ملل مبنی بر تمدید فعالیت نیروهای حافظ صلح در این کشور را محکوم کرد. این جنبش اعلام کرد که این قطعنامه، واقعیت اشغال بخش‌هایی از جنوب لبنان توسط اسرائیل را نادیده گرفته است.",
+"در بیانیه حزب‌الله آمده است که این تصمیم، یک نقطه عطف بسیار خطرناک در رویکرد بین‌المللی نسبت به تجاوزات اسرائیل علیه لبنان محسوب می‌شود. این گروه تأکید کرد که مواضع اتخاذ شده در این قطعنامه، ریشه اصلی بحران یعنی تداوم اشغالگری و نقض حاکمیت لبنان را نادیده می‌گیرد.",
+"این واکنش حزب‌الله در حالی مطرح می‌شود که شورای امنیت در نشست اخیر خود، مجوز تمدید فعالیت نیروهای حافظ صلح سازمان ملل (یونیفل) را در چارچوب خروج مرحله‌ای آن‌ها صادر کرده است."
+],
+"fingerprint": "3321ff54f8959d16754b2fc8368d863b89b222a160b36d63824149f8482ad4b4"
 }
 ],
 "uncertain": [
-{
-"id": "8b72c70b11e3",
-"url": "https://www.newarab.com/news/iran-reveals-new-underground-missile-city-warning-us",
-"title": "Iran reveals new underground 'missile city' in warning to US",
-"summary": "Iran has unveiled a new underground \"missile city\" housing ballistic and cruise missiles, warning that any renewed attacks by the US and Israel would trigger a military response extending beyond the region. The facility, operated by the Islamic Revolutionary Guard Corps (IRGC) Aerospace Force, contains various types of missiles and launch platforms, according to Iran's semi-official Tasnim news agency. The announcement came during a visit by Major General Ali Abdollahi, chief of staff of Iran's armed forces, and Brigadier General Amir Ali Hajizadeh, commander of the IRGC Aerospace Force. Iranian media released footage showing the two commanders touring extensive underground tunnels and facilities lined with missiles and launchers mounted on military vehicles. The unveiling comes as tensions with Washington and Israel continue, with Iranian military officials warning of previously undisclosed capabilities that could be deployed in another round of fighting. However, the footage had been edited and partially blurred, making it impossible to independently identify the missiles displayed or assess their operational capabilities. Iran's IRGC says it has unveiled a new underground \"missile city,\" with the IRGC-affiliated Tasnim releasing footage of Armed Forces Chief Major General Ali Abdollahi and Aerospace Force Commander Brigadier General Seyed Majid Mousavi inspecting the site. https://t.co/wuTn1kKc9O — Ariel Oseran أريئل أوسيران (@ariel_oseran) November 10, 2026 Iran warns of retaliation beyond Middle East Speaking during the visit, Abdollahi warned that any further military action against Iran would provoke retaliation extending beyond the region. \"If the enemy wants to commit any foolish act, our response will go beyond the borders of the region,\" he said. According to Iran's Mehr news agency, Abdollahi also warned that the country's advanced missiles would surprise its adversaries with their impact on the battlefield. He suggested Tehran possessed additional military capabilities that could be deployed in any future confrontation. The warnings follow comments by IRGC spokesperson Brigadier General Hossein Mohibbi on Saturday, when he announced preparations to unveil a new underground missile city and other military developments. Mohibbi said the IRGC Aerospace Force had relocated missile and drone production lines from above-ground facilities to fortified underground sites, in an apparent effort to protect them from aerial attacks. Iran lifts restrictions on missile range In a separate announcement, Mohibbi said Tehran had removed restrictions on the range of its missiles, according to the Associated Press. Iran had previously maintained a self-imposed maximum missile range of 2,000 kilometres, but officials did not specify how far its weapons could now travel following the removal of those limits. The announcement marks a significant shift in Tehran's stated missile policy as military tensions with the US and Israel persist. Mohibbi also suggested that Iran could unveil previously undisclosed weapons and capabilities if a third round of fighting erupted with Washington and Israel. He said Iranian forces had developed technologies designed to reduce the radar signatures of missiles and drones, potentially improving their ability to penetrate advanced air defence systems. The IRGC spokesperson further claimed that its Aerospace Force had shot down more than 260 hostile aircraft and drones during confrontations with the US and Israel . He said these included F-35, F-16 and F-18 fighter jets, alongside various types of unmanned aircraft.",
-"ts": 1794400411.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1794401155.5012047,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "رونمایی از شهر موشکی جدید زیرزمینی و لغو محدودیت برد موشک‌های ایران",
-"paras": [
-"سپاه پاسداران از یک شهر موشکی جدید زیرزمینی شامل موشک‌های بالستیک و کروز رونمایی کرد. مقامات نظامی ایران هشدار دادند که در صورت هرگونه اقدام خصمانه، پاسخ ایران فراتر از مرزهای منطقه خواهد بود.",
-"سخنگوی هوافضای سپاه همچنین از لغو خودخواسته محدودیت برد موشک‌های ایران خبر داد. علاوه بر این، گزارش‌ها حاکی از انتقال خطوط تولید موشک و پهپاد به تأسیسات مستحکم زیرزمینی برای مصونیت از حملات هوایی است."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "b1daae997b31",
 "url": "https://www.al-monitor.com/originals/2026/11/iran-steps-hormuz-bahrain-attacks-us-hits-qeshm-again-what-know",
@@ -4988,12 +4959,34 @@
 ],
 "format_version": 3,
 "short_format": true
+},
+{
+"id": "a9b7b692ac39",
+"url": "https://defence-blog.com/lithuanian-firm-keeps-testing-its-quiet-electric-attack-drone/",
+"title": "Lithuanian firm keeps testing its quiet electric attack drone",
+"summary": "A Lithuanian electric strike drone has flown 250 km (155 miles) in near-freezing, damp weather, its maker AMI WINGS said this week, in a test run at a temperature of +1°C (34°F) and 98% humidity, conditions that usually drain batteries and load wings with moisture. The company said its AMIWINGS W-1E “completed a 250 km […]",
+"ts": 1797673701,
+"date_verified": true,
+"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4110.jpg",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1797674479.98856,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "رکورد جدید پهپاد تهاجمی الکتریکی لیتوانی در شرایط آب‌وهوایی سرد",
+"paras": [
+"شرکت نوپای لیتوانیایی «ای‌ام‌آی وینگز» اعلام کرد که پهپاد تهاجمی الکتریکی مدل W-1E موفق شده است مسافت ۲۵۰ کیلومتری را در شرایط جوی سرد و مرطوب با دمای ۱ درجه سانتی‌گراد و رطوبت ۹۸ درصد با موفقیت طی کند.",
+"این دستاورد در حالی ثبت شده که این پهپاد در آزمایش قبلی خود در اوایل ماه جاری، مسافت ۱۷۰ کیلومتر را با حمل ۱۰ کیلوگرم محموله پیموده بود. افزایش ۸۰ کیلومتری برد پروازی در شرایطی که معمولاً عملکرد باتری‌ها به دلیل سرما کاهش می‌یابد، نشان‌دهنده بهبود کارایی این پرنده بدون سرنشین است.",
+"سازنده این پهپاد با اشاره به ویژگی‌هایی نظیر امضای راداری پایین و موتور الکتریکی کم‌صدا، اعلام کرده که مدل W-1E برای تولید انبوه طراحی شده است. این شرکت همچنین در حال توسعه خانواده‌ای از پهپادهای تهاجمی دوربرد با هدایت ماهواره‌ای است که شامل مدل‌های بزرگ‌تر و حتی نسخه‌های جت می‌شود."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
 "sent_times": [
-1797672853.508498,
-1797672855.8521354,
-1797673572.296007
+1797674877.6446166
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
