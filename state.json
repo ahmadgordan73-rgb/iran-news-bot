@@ -1,13 +1,5 @@
 {
 "seen": {
-"24b74e6742f6": 1797390945.6309733,
-"ed164628d36e": 1797390945.630975,
-"b883819d51f0": 1797390945.6309755,
-"d959cdf5961e": 1797390945.6309762,
-"99df9da25a85": 1797390945.6309774,
-"0741b431e82e": 1797390945.6309779,
-"3b0a2d8a1358": 1797390945.6309783,
-"67be05da677b": 1797390945.6309786,
 "c692175a94a6": 1797391843.6404915,
 "0a677b1c5d93": 1797391843.6404953,
 "e2cc3c883e72": 1797391845.9179018,
@@ -3515,9 +3507,11 @@
 "d1fb889593d5": 1797649260.6037784,
 "746e28455779": 1797649260.6037786,
 "f871817fe13c": 1797649260.6037798,
-"c9ddf6fa4de5": 1797649260.60378
+"c9ddf6fa4de5": 1797649260.60378,
+"7a8bf08d23fd": 1797650142.8494103
 },
-"pending": [
+"pending": [],
+"ready": [
 {
 "id": "731d7fd238c9",
 "url": "https://www.middleeasteye.net/live-blog/live-blog-update/least-200-ships-hit-hormuz-27-seafarers-killed-iran-war-started-report",
@@ -3525,16 +3519,24 @@
 "summary": "At least 200 ships hit in Hormuz, 27 seafarers killed since Iran war started At least 200 confirmed attacks have struck commercial vessels in and around the Strait of Hormuz since the start of the Middle East war, according to a tally of incidents compiled by AFP. The attacks have killed at least 27 seafarers, left five missing and injured more than 60, according to the International Maritime Organization (IMO). Two-thirds of the confirmed attacks have targeted oil tankers, according to incident reports from the IMO and the Joint Maritime Information Center (JMIC), which is run by a Western naval coalition. At least six vessels have been sunk during nearly 300 days of conflict, including two following US strikes, according to maritime data provider Kpler. Two other vessels were damaged beyond repair. Experts say the figures may underestimate the true scale of the attacks. Many shipowners avoid reporting incidents for fear of the impact on their \"insurance costs, reputation or relations with Iran\", Martin Kelly of UK-based maritime security firm Orbital Risk Intelligence told AFP. Other reports fail to meet the strict verification requirements of international authorities and are therefore excluded from the tally of confirmed attacks. According to Kpler data, oil flows through the strategic waterway averaged 9.9 million barrels per day between December 10 and 16, around 58 percent of the pre-war level. In peacetime, around a fifth of the world's seaborne oil and 20 percent of liquefied natural gas (LNG) passed through the strait. Report by AFP",
 "ts": 1797649124,
 "date_verified": true,
-"img": "",
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/gaza-israeli-attack.jpg",
 "source": "Middle East Eye",
 "country": "بریتانیا",
 "lang": "انگلیسی",
 "added": 1797649260.6037717,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "آمار تلفات و خسارات حملات دریایی در تنگه هرمز از آغاز جنگ در خاورمیانه",
+"paras": [
+"بر اساس گزارش‌های سازمان بین‌المللی دریانوردی و داده‌های جمع‌آوری شده، از زمان آغاز درگیری‌ها در خاورمیانه، دست‌کم ۲۰۰ حمله تایید شده علیه کشتی‌های تجاری در تنگه هرمز و مناطق اطراف آن به ثبت رسیده است. این حملات منجر به کشته شدن حداقل ۲۷ دریانورد، مفقود شدن ۵ نفر و مجروحیت بیش از ۶۰ تن دیگر شده است.",
+"گزارش‌ها نشان می‌دهد که دو سوم این حملات نفتکش‌ها را هدف قرار داده‌اند. طبق داده‌های شرکت کپلر، در طول نزدیک به ۳۰۰ روز درگیری، حداقل شش کشتی غرق شده و دو کشتی دیگر به حدی آسیب دیده‌اند که قابل تعمیر نیستند. همچنین جریان انتقال نفت از این آبراه استراتژیک به حدود ۵۸ درصد سطح پیش از جنگ کاهش یافته است.",
+"کارشناسان معتقدند آمار واقعی حملات ممکن است بیش از ارقام رسمی باشد. برخی مالکان کشتی‌ها به دلیل نگرانی از افزایش هزینه‌های بیمه یا تاثیر بر روابط با ایران، از گزارش حوادث خودداری می‌کنند. علاوه بر این، بسیاری از گزارش‌ها به دلیل عدم تطابق با استانداردهای سخت‌گیرانه نهادهای بین‌المللی، در آمار رسمی حملات تایید شده لحاظ نمی‌شوند."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
-"ready": [],
 "posted_titles": [
 "Ukraine Makes Another Run At Dropping Russia’s Kerch Bridge Rail Span",
 "UN Security Council approves expiration of UNIFIL mandate in Lebanon at end of month",
@@ -3600,7 +3602,7 @@
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 93,
+"gemini-3.1-flash-lite": 95,
 "gemini-3.6-flash": 7,
 "gemini-3.5-flash": 2
 },
