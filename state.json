@@ -1,9 +1,5 @@
 {
 "seen": {
-"6f037fb6ea1f": 1797408067.2873268,
-"e9a4a3c1a2fe": 1797408067.2873282,
-"8f3e78cb5718": 1797408067.2873285,
-"9804a94db46b": 1797408067.2873297,
 "a83786dda121": 1797408959.4720724,
 "d365db0e3c8a": 1797408959.4720733,
 "6a5c5fbd547d": 1797408959.4720738,
@@ -3475,12 +3471,17 @@
 "b22e8bd62620": 1797666343.7944098,
 "3294a796f868": 1797666343.7944102,
 "e8073d4aa578": 1797666343.7944105,
-"c980b4c356a4": 1797666343.7944107
+"c980b4c356a4": 1797666343.7944107,
+"7ef36bf526fa": 1797667315.4858139,
+"9beecb9c8c43": 1797667315.4858158,
+"4530d2652b09": 1797667315.485816,
+"d410dc53c1b5": 1797667315.4858167,
+"9bf7fdb4e584": 1797667315.4858174,
+"3d9fc4973bd9": 1797667315.485818
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"U.S. Navy Receives Virginia-Class Submarine Arkansas (SSN 800)",
 "U.S. Army Deploys Saronic Marauder USV for Maritime Logistics Test",
 "JIATF 401 Awards $500M IDIQ Contract to DZYNE Technologies",
 "Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council",
@@ -3539,23 +3540,17 @@
 "Saudi authorities issue all-clear for Jazan, Najran provinces after danger alerts",
 "Israeli strike on UNDOF was deliberate — Syrian politicians and analysts",
 "Al-Alimi: Yemen will not become a platform for cross-border terrorism",
-"Child, two women injured in Saudi-led coalition's attack on Sanaa"
+"Child, two women injured in Saudi-led coalition's attack on Sanaa",
+"Bahrain, Muslim World League condemn Houthi strike on Saudi power station"
 ],
 "usage": {
-"day": "2026-12-18",
+"day": "2026-12-19",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 121,
-"gemini-3.6-flash": 7,
-"gemini-3.5-flash": 2
+"gemini-3.8-flash": 1
 },
-"exhausted": {
-"gemini-3.5-flash": true,
-"gemini-3.6-flash": true,
-"gemini-3.7-flash": true,
-"gemini-3.8-flash": true
-},
+"exhausted": {},
 "models": {
-"day": "2026-12-18",
+"day": "2026-12-19",
 "flash": [
 "gemini-3.8-flash",
 "gemini-3.7-flash",
@@ -3570,21 +3565,10 @@
 },
 "last_alert": 1797612356.8185499,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.6-flash"
+"lite": "gemini-3.5-flash-lite",
+"flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "806191a092a7",
-"source": "Naval News",
-"fa_title": "تحویل بیست و هفتمین زیردریایی کلاس ویرجینیا به نیروی دریایی آمریکا",
-"paras": [
-"شرکت کشتی‌سازی نیوپورت نیوز (NNS) زیردریایی تهاجمی «آرکانزاس» (SSN 800) از کلاس ویرجینیا را پس از تکمیل موفقیت‌آمیز آزمایش‌های دریایی، به نیروی دریایی ایالات متحده تحویل داد. این بیست و هفتمین شناور از کلاس ویرجینیا و سیزدهمین فروند ساخته‌شده توسط این کارخانه است.",
-"این زیردریایی آخرین تحویل از بلوک چهارم این کلاس محسوب می‌شود؛ چرا که خط تولید این کارخانه اکنون به‌طور کامل بر ساخت بلوک‌های پنجم و ششم متمرکز شده است. تحویل آرکانزاس در حالی صورت می‌گیرد که این کارخانه در ۱۳ ماه گذشته، دو زیردریایی کلاس ویرجینیا را به ناوگان دریایی آمریکا ملحق کرده است.",
-"مقامات این شرکت تأکید کردند که با وجود چالش‌های زنجیره تأمین و نیروی کار، تعهد تحویل این شناور پیش از پایان سال میلادی محقق شده است. آرکانزاس که در دسامبر ۲۰۲۴ به آب انداخته شده بود، اکنون در حال آماده‌سازی برای پیوستن رسمی به ناوگان عملیاتی نیروی دریایی است."
-],
-"fingerprint": "e421ca8a877101941eece7f1b448b4757a517f9aff8e08edfc2ec4ac67c311fa"
-},
 {
 "id": "606c5d6ec9f7",
 "source": "USNI News",
@@ -4209,6 +4193,16 @@
 "یحیی سریع، سخنگوی نظامی انصارالله یمن، در بیانیه‌ای تصریح کرد که در این عملیات‌ها، پالایشگاه نفت، برج‌های تقطیر و ایستگاه نهم برق در ریاض هدف قرار گرفته‌اند."
 ],
 "fingerprint": "7dc748bad43b933cb3acbe0a733674692c57d545390283104922d194e2dcaecf"
+},
+{
+"id": "9bf7fdb4e584",
+"source": "Arab News",
+"fa_title": "محکومیت حمله انصارالله یمن به ایستگاه برق جیزان از سوی بحرین و اتحادیه جهان اسلام",
+"paras": [
+"بحرین و اتحادیه جهان اسلام، حمله انصارالله یمن به یک ایستگاه توزیع برق در منطقه المضایا واقع در جنوب غربی استان جیزان عربستان سعودی را محکوم کردند. وزارت امور خارجه بحرین با تروریستی و نقض آشکار حاکمیت عربستان، قوانین بین‌المللی و منشور ملل متحد خواندن این حمله، هشدار داد که این اقدام امنیت غیرنظامیان، منابع انرژی و ثبات منطقه را به خطر می‌اندازد.",
+"منامه همچنین ضمن اعلام همبستگی کامل با ریاض، بر حق دفاع مشروع عربستان سعودی بر اساس ماده ۵۱ منشور ملل متحد تأکید کرد."
+],
+"fingerprint": "b0c4f73e2df9261416357189f8200eaf2560a0a11e4558035e3365766cbce809"
 }
 ],
 "uncertain": [
@@ -4952,8 +4946,7 @@
 }
 ],
 "sent_times": [
-1797665455.841397,
-1797666345.909239
+1797667500.3042517
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
