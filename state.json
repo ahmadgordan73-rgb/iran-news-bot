@@ -1,18 +1,5 @@
 {
 "seen": {
-"3fb44c53d556": 1797382856.0391555,
-"31a7d73fffd5": 1797382856.0395076,
-"c5d89001c115": 1797382856.0404758,
-"10ceae85823f": 1797382858.73305,
-"9b9e06449362": 1797382858.7330513,
-"e44d491510cb": 1797382858.733052,
-"6f966946c5fe": 1797382858.7330523,
-"e27a1431a116": 1797382858.7330532,
-"f80ad9f97b58": 1797382858.7330534,
-"5fb91d4f1ce9": 1797382858.7330537,
-"c85e628c3585": 1797382858.7330542,
-"b9afa9cfcba1": 1797382858.7330544,
-"83eea3dbf015": 1797382858.7330546,
 "e31ac592497f": 1797383732.328843,
 "6680faac61a4": 1797383732.3288717,
 "b21347766461": 1797383736.11821,
@@ -3517,7 +3504,13 @@
 "f56de31d3285": 1797641147.937895,
 "7cf8e045a6bc": 1797641147.9378955,
 "3bdb2a355098": 1797641147.937896,
-"4d8d4994bfcd": 1797641147.9378963
+"4d8d4994bfcd": 1797641147.9378963,
+"b895975dc344": 1797642057.6887631,
+"c8eeff403bf9": 1797642057.6889014,
+"d951382c22bd": 1797642060.1283464,
+"8f922c9706e3": 1797642060.1283476,
+"c903101fbf71": 1797642060.1283479,
+"9dbb9afc3c90": 1797642060.1283488
 },
 "pending": [
 {
@@ -3613,30 +3606,6 @@
 ],
 "ready": [
 {
-"id": "87b332121c60",
-"url": "https://nypost.com/2026/12/18/us-news/nearly-two-thirds-of-maga-republicans-say-trump-is-too-accommodating-toward-russia-fox-news-poll/",
-"title": "Nearly two-thirds of MAGA Republicans say Trump is ‘too accommodating’ toward Russia: Fox News poll",
-"summary": "Some 64% of Republicans who identify with Trump’s MAGA movement said the president was being \"too accommodating\" in his dealings with Russia.",
-"ts": 1797636275,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152600879.jpg?quality%3D90%26strip%3Dall",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797636674.730523,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "نظرسنجی فاکس‌نیوز: انتقاد هواداران ترامپ از رویکرد او در قبال روسیه",
-"paras": [
-"بر اساس نظرسنجی جدید شبکه فاکس‌نیوز، نزدیک به دو‌سوم از هواداران جنبش «آمریکا را دوباره باشکوه کنیم» معتقدند دونالد ترامپ در تعاملات خود با روسیه بیش از حد نرمش نشان می‌دهد.",
-"این نظرسنجی نشان می‌دهد که ۶۴ درصد از جمهوری‌خواهان حامی ترامپ، رویکرد او در قبال مسکو را «بیش از حد سازشکارانه» توصیف کرده‌اند، در حالی که تنها ۳۴ درصد آن را بیش از حد تقابلی می‌دانند.",
-"این نتایج در حالی منتشر شده که ترامپ اخیراً با زیر سوال بردن تمایل ولودیمیر زلنسکی برای پایان جنگ، خود را میانجی بی‌طرف در مناقشه اوکراین معرفی کرده و خواستار توافق میان طرفین شده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
 "id": "58c32d1bb870",
 "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss",
 "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
@@ -3683,69 +3652,9 @@
 ],
 "format_version": 3,
 "short_format": false
-},
-{
-"id": "c063edf98118",
-"url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-"title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-"summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-"ts": 1797635869,
-"date_verified": true,
-"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66ea/live/651e0590-fb39-11f1-aee0-8b21f96a9291.jpg",
-"source": "BBC News",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797636674.7305272,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "محکومیت سرباز آمریکایی به دلیل شرط‌بندی بر سر سرنگونی مادورو",
-"paras": [
-"یک سرباز نیروهای ویژه ارتش آمریکا به جرم کلاهبرداری الکترونیکی در رابطه با شرط‌بندی ۴۰۰ هزار دلاری بر سر سرنگونی نیکولاس مادورو، رهبر سابق ونزوئلا، مجرم شناخته شد.",
-"دادستان‌های فدرال مدعی بودند که این سرباز ۳۸ ساله با استفاده از اطلاعات محرمانه نظامی که در جریان عملیات دستگیری مادورو به دست آورده بود، در پلتفرم شرط‌بندی «پلی‌مارکت» اقدام به سودجویی کرده است.",
-"با این حال، هیئت منصفه وی را از چهار اتهام دیگر از جمله استفاده غیرقانونی از اطلاعات محرمانه دولتی برای منافع شخصی تبرئه کرد. وکلای او مدعی‌اند که وی تنها بر اساس گزارش‌های عمومی شرط‌بندی کرده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "9100d03f1a9a",
-"url": "https://www.timesofisrael.com/eisenkot-said-planing-to-give-hamas-4-months-to-disarm-or-risk-renewed-israeli-campaign-in-gaza/",
-"title": "Eisenkot said planing to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
-"summary": "PM tells mayors from border area that 'we will make sure nothing moves without' handover of the terror group's weapons, which he doesn't expect Hamas will agree to do willingly",
-"ts": 1797638292.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797639344.0610754,
-"rank": 2,
-"priority": "normal",
-"update_of": "29591276b0b4",
-"previous_post": {
-"id": "29591276b0b4",
-"fa_title": "تاکید آیزنکوت بر ادامه اشغال غزه و خط قرمز نظامی اسرائیل",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر اسرائیل، با رد درخواست‌ها برای عقب‌نشینی نیروهای این رژیم از نوار غزه، اعلام کرد که ارتش در این منطقه باقی خواهد ماند. وی تاکید کرد که اسرائیل از «خط زرد» در غزه عقب‌نشینی نخواهد کرد و نیروهای نظامی به حضور خود ادامه می‌دهند.",
-"آیزنکوت در دیدار با شهرداران مناطق مرزی غزه، هدف‌گذاری خود را برای نابودی یا برچیدن کامل شاخه نظامی و حکومتی حماس ظرف ۱۸ ماه آینده اعلام کرد. وی تصریح کرد که این برنامه عملیاتی، اولویت اصلی ارتش در ماه‌های پیش رو خواهد بود.",
-"با وجود این موضع‌گیری، نخست‌وزیر اسرائیل مدعی شد که همچنان به تعهدات دولت پیشین به واشینگتن پایبند است. وی اعلام کرد که به دونالد ترامپ قول داده است تا توافق ۲۰ ماده‌ای را اجرا کند، هرچند این تعهدات مانع از تداوم اشغال نظامی غزه نشده است."
-]
-},
-"limited_access": true,
-"fa_title": "اولتیماتوم ۴ ماهه آیزنکوت به حماس برای خلع سلاح",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر اسرائیل در دیدار با شهرداران مناطق مرزی، اعلام کرد که به حماس ۴ ماه فرصت می‌دهد تا سلاح‌های خود را تحویل دهد، در غیر این صورت با دور جدیدی از عملیات نظامی اسرائیل مواجه خواهد شد.",
-"وی با ابراز تردید نسبت به پذیرش این شرط توسط حماس، تاکید کرد که اسرائیل اجازه نخواهد داد هیچ تحرک نظامی بدون خلع سلاح این گروه در غزه صورت گیرد."
-],
-"format_version": 3,
-"short_format": true
 }
 ],
 "posted_titles": [
-"Congress overrides Trump's veto of the Epstein bill - what happens now?",
-"Brazil to buy 16 more Gripens in $2.1B deal",
-"Japan Adopts Security and Defense Strategy Requiring Record Spending",
 "Houthis claim string of strikes on Saudi Arabia and Yemen",
 "Al-Zaidi declares there’s ‘no place for armed factions in Iraq’ during visit to Iran-backed militia stronghold",
 "Gunman kills 4 in attack at mosque in Iran: local authorities",
@@ -3802,12 +3711,15 @@
 "USNS Comfort leaves for mission to Latin America",
 "Yemen's Houthis say they targeted energy facilities across Saudi",
 "Hegseth Promotes 'Bibles, Babies, Borders and Bullets' in Turning Point Event Speech",
-"Drones hit three ships off Romania, leaving one captain missing"
+"Drones hit three ships off Romania, leaving one captain missing",
+"Nearly two-thirds of MAGA Republicans say Trump is ‘too accommodating’ toward Russia: Fox News poll",
+"US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+"Eisenkot said planing to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza"
 ],
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 84,
+"gemini-3.1-flash-lite": 85,
 "gemini-3.6-flash": 7,
 "gemini-3.5-flash": 2
 },
@@ -3837,36 +3749,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "e466a91056c1",
-"source": "France 24",
-"fa_title": "احتمال چالش حقوقی دولت ترامپ در برابر ابطال وتوی لایحه اپستین",
-"paras": [
-"در پی اقدام بی‌پیشینه کنگره آمریکا در ابطال وتوی دونالد ترامپ برای انتشار اسناد بیشتر پرونده جفری اپستین، دولت ترامپ اعلام کرد که در حال بررسی طرح چالش حقوقی علیه این قانون است.",
-"دونالد ترامپ این مصوبه کنگره را مغایر با قانون اساسی آمریکا دانسته است."
-],
-"fingerprint": "339fe6439f453274ccbf89bd3571c8117b83da4e64019e6eb77a121a00af0de3"
-},
-{
-"id": "26f478ec1f99",
-"source": "Breaking Defense",
-"fa_title": "خرید ۱۶ فروند جنگنده گریپن جدید توسط برزیل به ارزش ۲.۱ میلیارد دلار",
-"paras": [
-"برزیل در چارچوب قراردادی به ارزش ۲۲.۶ میلیارد کرون سوئد (حدود ۲.۱ میلیارد دلار) با شرکت ساب، ۱۶ فروند جنگنده گریپن E جدید خریداری می‌کند. این اصلاحیه قراردادی، مجموع سفارش‌های گریپن برزیل را به ۵۲ فروند افزایش داده و تحویل آن‌ها تا سال ۲۰۳۶ ادامه خواهد داشت.",
-"وزیر دفاع سوئد این توافق را گامی مهم در همکاری‌های دفاعی دو کشور خواند. این قرارداد پس از اعلام پیشین وزیر دفاع و فرمانده نیروی هوایی برزیل مبنی بر نیاز کشور به ۵۰ تا ۶۰ فروند جنگنده برای حفظ تمامیت ارضی صورت می‌گیرد. قرارداد اولیه دو کشور در سال ۲۰۱۴ شامل ۳۶ فروند جنگنده بود.",
-"مونتاژ نهایی جنگنده‌های گریپن برزیل در خط تولید شرکت امبرائر در سائوپائولو انجام می‌شود که تنها خط تولید خارج از سوئد است. نخستین جنگنده مونتاژ شده در برزیل در مارس ۲۰۲۶ رونمایی شد."
-],
-"fingerprint": "7045d553a1f888a33744ca35f8289db49ba6bf54d8f2c670f8e0139307bd2dc9"
-},
-{
-"id": "9b3dedcce0da",
-"source": "Military.com",
-"fa_title": "تصویب راهبرد جدید امنیت ملی و دفاعی ژاپن با بودجه رکوردشکن",
-"paras": [
-"سانائه تاکایچی، نخست‌وزیر ژاپن، راهبرد جدید امنیت و دفاع ملی این کشور را تصویب کرد. این اقدام یک هفته پس از اعلام برنامه تخصیص بودجه رکوردشکن ۶۶.۳ تریلیون ینی (۴۱۱ میلیارد دلاری) برای نیروهای مسلح ژاپن طی پنج سال آینده انجام می‌شود."
-],
-"fingerprint": "b155f9ea021c35df10d90632ed1bb182cf8a71b2648b84f00a08710e0b8d7ae6"
-},
 {
 "id": "aad0d48a3acf",
 "source": "Middle East Eye",
@@ -4466,6 +4348,38 @@
 "نیروهای امدادی و جنگنده‌های اف-۱۶ رومانی برای مدیریت وضعیت و نظارت بر منطقه اعزام شدند. هنوز جزئیاتی از منبع این حملات منتشر نشده اما این منطقه اخیراً شاهد افزایش تنش‌های دریایی بوده است."
 ],
 "fingerprint": "c50172c55b29e36adba6a61e4a8a05cbc9d6ba272a9237e306898daa4a53c691"
+},
+{
+"id": "87b332121c60",
+"source": "New York Post",
+"fa_title": "نظرسنجی فاکس‌نیوز: انتقاد هواداران ترامپ از رویکرد او در قبال روسیه",
+"paras": [
+"بر اساس نظرسنجی جدید شبکه فاکس‌نیوز، نزدیک به دو‌سوم از هواداران جنبش «آمریکا را دوباره باشکوه کنیم» معتقدند دونالد ترامپ در تعاملات خود با روسیه بیش از حد نرمش نشان می‌دهد.",
+"این نظرسنجی نشان می‌دهد که ۶۴ درصد از جمهوری‌خواهان حامی ترامپ، رویکرد او در قبال مسکو را «بیش از حد سازشکارانه» توصیف کرده‌اند، در حالی که تنها ۳۴ درصد آن را بیش از حد تقابلی می‌دانند.",
+"این نتایج در حالی منتشر شده که ترامپ اخیراً با زیر سوال بردن تمایل ولودیمیر زلنسکی برای پایان جنگ، خود را میانجی بی‌طرف در مناقشه اوکراین معرفی کرده و خواستار توافق میان طرفین شده است."
+],
+"fingerprint": "e855c7dc9e003d963ea5aef5decc70c167f947d8584cc06b009de2be0969e985"
+},
+{
+"id": "c063edf98118",
+"source": "BBC News",
+"fa_title": "محکومیت سرباز آمریکایی به دلیل شرط‌بندی بر سر سرنگونی مادورو",
+"paras": [
+"یک سرباز نیروهای ویژه ارتش آمریکا به جرم کلاهبرداری الکترونیکی در رابطه با شرط‌بندی ۴۰۰ هزار دلاری بر سر سرنگونی نیکولاس مادورو، رهبر سابق ونزوئلا، مجرم شناخته شد.",
+"دادستان‌های فدرال مدعی بودند که این سرباز ۳۸ ساله با استفاده از اطلاعات محرمانه نظامی که در جریان عملیات دستگیری مادورو به دست آورده بود، در پلتفرم شرط‌بندی «پلی‌مارکت» اقدام به سودجویی کرده است.",
+"با این حال، هیئت منصفه وی را از چهار اتهام دیگر از جمله استفاده غیرقانونی از اطلاعات محرمانه دولتی برای منافع شخصی تبرئه کرد. وکلای او مدعی‌اند که وی تنها بر اساس گزارش‌های عمومی شرط‌بندی کرده است."
+],
+"fingerprint": "93875f71648622cc9cdd5fae78bf9a7d62d2c8d2f3c9866b94f96c1bdb53307c"
+},
+{
+"id": "9100d03f1a9a",
+"source": "Times of Israel",
+"fa_title": "اولتیماتوم ۴ ماهه آیزنکوت به حماس برای خلع سلاح",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر اسرائیل در دیدار با شهرداران مناطق مرزی، اعلام کرد که به حماس ۴ ماه فرصت می‌دهد تا سلاح‌های خود را تحویل دهد، در غیر این صورت با دور جدیدی از عملیات نظامی اسرائیل مواجه خواهد شد.",
+"وی با ابراز تردید نسبت به پذیرش این شرط توسط حماس، تاکید کرد که اسرائیل اجازه نخواهد داد هیچ تحرک نظامی بدون خلع سلاح این گروه در غزه صورت گیرد."
+],
+"fingerprint": "95ba4347bae32fb34a2bfac2a7fcedfb204ccfbd09972081217e24bb030cd867"
 }
 ],
 "uncertain": [
@@ -5209,9 +5123,9 @@
 }
 ],
 "sent_times": [
-1797640269.1129851,
-1797640271.584971,
-1797640274.045729
+1797642060.6042178,
+1797642063.0464404,
+1797642065.4757905
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
