@@ -1,13 +1,5 @@
 {
 "seen": {
-"b895975dc344": 1797381939.6022007,
-"b1113138df61": 1797381943.254149,
-"821496671c12": 1797381943.25415,
-"dd871a7bf0cc": 1797381943.2541502,
-"162e690b6c4e": 1797381943.2541506,
-"d947f0118122": 1797381943.2541516,
-"1e86fa7cd634": 1797381943.2541523,
-"e2e3e873deec": 1797381943.254153,
 "3fb44c53d556": 1797382856.0391555,
 "31a7d73fffd5": 1797382856.0395076,
 "c5d89001c115": 1797382856.0404758,
@@ -3515,7 +3507,17 @@
 "74297e498793": 1797640268.641887,
 "21ee42b935e1": 1797640268.6418877,
 "9a4e84e0de5f": 1797640268.6418881,
-"51d12f8c9871": 1797640268.641889
+"51d12f8c9871": 1797640268.641889,
+"1278b58704f6": 1797641143.257968,
+"a18d4d1b84fb": 1797641143.2580378,
+"dabe63aac3fa": 1797641143.2581952,
+"90d319ba9630": 1797641147.9378936,
+"a82770878bbc": 1797641147.9378946,
+"bb8c4e8bbc16": 1797641147.9378948,
+"f56de31d3285": 1797641147.937895,
+"7cf8e045a6bc": 1797641147.9378955,
+"3bdb2a355098": 1797641147.937896,
+"4d8d4994bfcd": 1797641147.9378963
 },
 "pending": [
 {
@@ -3575,6 +3577,36 @@
 "country": "اسرائیل",
 "lang": "انگلیسی",
 "added": 1797640268.6418836,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "90d319ba9630",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/tehran-denies-links-two-iranians-sentenced-prison-uk-spying",
+"title": "Tehran denies links to two Iranians sentenced to prison in UK for spying",
+"summary": "Tehran denies links to two Iranians sentenced to prison in UK for spying Iran's embassy in London has said that \"no substantiated link\" existed between the Iranian government and the activities of two Iranian nationals who were found guilty of spying for Tehran by a British court last month. On Thursday, a court sentenced the two men to a combined 13 years in prison in the UK. \"The verdict came out without observing the prevailing legal and judicial cooperation among states and was issued based on assumptions stemming from Iranophobia,\" the statement said. The statement added that \"this is a pattern that has been repeated over the past two years and appears to remain part of the British agenda\". Press Release by the Embassy of the Islamic Republic of Iran in London 18 December 2026 The Embassy of the Islamic Republic of Iran in London wishes to emphasise, regarding the conviction of two Iranian nationals by a British court, that no substantiated link whatsoever exists between the activities of the convicted individuals and the Government of the Islamic Republic of Iran. The verdict came out without observing the prevailing legal and judicial cooperation among states and was issued based on assumptions stemming from Iranophobia. This is a pattern that has been repeated over the past two years and appears to remain part of the British agenda. It is deeply regrettable that the British Government’s failure to properly assess the nature of domestic threats has further undermined mutual trust between the two countries. Any considerations on the part of the British Government could have been addressed on the basis of credible evidence, through appropriate cooperation with the competent authorities of the Islamic Republic of Iran, suitable interaction and dialogue, and away from media sensationalism. The Islamic Republic of Iran has consistently upheld the principle of non-interference in the internal affairs of other countries and respected their national sovereignty. It is expected from the British Government to reciprocate by adhering to the principles of respect for national sovereignty and non-interference in the internal affairs of the Islamic Republic of Iran. The national interests of both countries can only be served through dialogue and cooperation in an atmosphere free from accusations. Embassy of the Islamic Republic of Iran – London 18 December 2026 — Iran (I.R.of) Embassy in UK (@Iran_in_UK) December 18, 2026",
+"ts": 1797640834,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797641147.9378881,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "f56de31d3285",
+"url": "https://www.timesofisrael.com/liveblog-december-19-2026/",
+"title": "Cops said worried young radical settlers being recruited to join anti-government protests",
+"summary": "Israeli TV says nearly a hundred suspects have been arrested over unrest at right-wing demonstrations this past week * Defying Iraqi PM, Iran-backed militia rejects demand to disarm",
+"ts": 1797639899.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797641147.9378922,
 "rank": 1,
 "priority": "normal"
 }
@@ -3775,7 +3807,7 @@
 "usage": {
 "day": "2026-12-18",
 "gemini-3.5-flash-lite": 1,
-"gemini-3.1-flash-lite": 83,
+"gemini-3.1-flash-lite": 84,
 "gemini-3.6-flash": 7,
 "gemini-3.5-flash": 2
 },
