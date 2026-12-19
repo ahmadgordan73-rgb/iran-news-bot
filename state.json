@@ -1,21 +1,5 @@
 {
 "seen": {
-"75006a35caad": 1797425152.0108244,
-"9addda6e3864": 1797425152.0108352,
-"73b2c06a5b50": 1797425152.0109484,
-"f1140ca345fa": 1797425158.8820622,
-"e2cb353499e1": 1797425158.8820636,
-"c25fabf46678": 1797425158.882064,
-"e75a1b7d803b": 1797425158.8820643,
-"3d6888a6e603": 1797425158.8820646,
-"9db47f7893ea": 1797425158.8820648,
-"fcc35ed4805f": 1797426054.0947127,
-"292422dd704b": 1797426054.0947146,
-"168c6c0a8bad": 1797426054.0947149,
-"6a074e1248ee": 1797426054.0947158,
-"1eaf6eb61a33": 1797426054.0947163,
-"4b009897a0c9": 1797426054.094717,
-"3ccfbf296921": 1797426054.0947173,
 "3294508ad26c": 1797426935.1875587,
 "026ae325638f": 1797426935.1888256,
 "e15d773c0eb4": 1797426944.196674,
@@ -3446,9 +3430,20 @@
 "b98c4dcfb965": 1797684344.6586914,
 "0a1d7c21adfe": 1797684344.658692,
 "2ded4a5dae42": 1797684344.6586921,
-"3f01d76e4e54": 1797684344.6586924
+"3f01d76e4e54": 1797684344.6586924,
+"7ced8d278235": 1797685256.2512708,
+"06ffd8703013": 1797685256.2512717,
+"fd29648906f9": 1797685256.251272,
+"7282e59805f5": 1797685256.2512722,
+"20102994aacf": 1797685256.251273,
+"b74a630f8561": 1797685256.2512736,
+"420428ac192b": 1797685256.2512746,
+"469c1d6e1f56": 1797685256.251275,
+"cb7081768ae4": 1797685256.251276,
+"95081a4b9d35": 1797685256.2512767
 },
-"pending": [
+"pending": [],
+"ready": [
 {
 "id": "4b2a87261479",
 "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss",
@@ -3474,65 +3469,38 @@
 ]
 },
 "limited_access": false,
-"format_retries": 1
+"format_retries": 1,
+"fa_title": "بازگشت آوارگان عراقی به جرف‌النصر پس از عقب‌نشینی کتائب حزب‌الله",
+"paras": [
+"دولت عراق اعلام کرد که در پی عقب‌نشینی نیروهای کتائب حزب‌الله از منطقه استراتژیک جرف‌النصر در مرکز این کشور، ساکنان آواره پس از بیش از یک دهه موفق به بازگشت به خانه‌های خود شده‌اند.",
+"این اقدام در راستای تلاش‌های دولت عراق برای اعمال حاکمیت کامل بر گروه‌های مسلح و ساماندهی وضعیت امنیتی مناطق مختلف صورت گرفته است. پیش‌تر دولت دستور انحلال برخی تیپ‌های وابسته به این گروه و تحویل تسلیحات آن‌ها را صادر کرده بود.",
+"خروج نیروهای کتائب حزب‌الله از این منطقه که از سال ۲۰۱۴ تحت کنترل آن‌ها بود، گام مهمی در جهت بازگرداندن ثبات به مناطق مرکزی عراق ارزیابی می‌شود. دولت عراق تأکید کرده است که تمامی فعالیت‌های نظامی باید تحت نظارت و چارچوب حشدالشعبی انجام شود."
+],
+"format_version": 3,
+"short_format": false
 },
 {
-"id": "4bdcfae623c7",
-"url": "https://www.arabnews.com/middle-east/israeli-strike-kills-two-in-southern-lebanon-state-media-3017068",
-"title": "Israeli strike kills two in southern Lebanon: state media",
-"summary": "An Israeli strike in southern Lebanon has reportedly killed two people, escalating tensions in the region. Hezbollah-linked sources reported retrieving the bodies from the site.",
-"ts": 1797683793,
-"date_verified": true,
-"img": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261218/0017c7a13f04-2026-12-18T155518Z_729477929_RC2WYOA3CQZO_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH.JPG",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797684344.6586792,
-"rank": 0,
-"priority": "normal"
-},
-{
-"id": "0a1d7c21adfe",
-"url": "https://www.aljazeera.com/news/2026/12/19/senior-iranian-scholar-says-iraqs-pm-has-no-legitimacy-is-obeying-us?traffic_source=rss",
-"title": "Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US",
-"summary": "Prime Minister al-Zaidi criticised for targeting Iran-backed groups as part of disarmament campaign amid US pressure.",
-"ts": 1797683733,
+"id": "420428ac192b",
+"url": "https://www.timesofisrael.com/gazas-new-gunmen-inside-the-palestinian-militias-working-for-israel-against-hamas/",
+"title": "Gaza’s new gunmen: Inside the Palestinian militias working for Israel against Hamas",
+"summary": "Reuters investigation details allegations that groups funded and armed by Israel are being used to hunt down Hamas operatives, expand Israel's control of areas, drive the population out",
+"ts": 1797683512.0,
 "date_verified": true,
 "img": "",
-"source": "Al Jazeera",
-"country": "قطر",
+"source": "Times of Israel",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797684344.658684,
-"rank": 1,
-"priority": "normal"
-},
-{
-"id": "2ded4a5dae42",
-"url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss",
-"title": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers",
-"summary": "Nepal's FM, on a trip to Damascus and Tel Aviv, says those responsible for the deaths of four Nepalis must face justice.",
-"ts": 1797683250,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797684344.658686,
+"added": 1797685256.251266,
 "rank": 2,
 "priority": "normal",
-"update_of": "eba9c2f45636",
-"previous_post": {
-"id": "eba9c2f45636",
-"fa_title": "درخواست نپال برای تحقیقات درباره کشته‌شدن نیروهای سازمان ملل در سوریه",
+"limited_access": true,
+"fa_title": "گزارش رویترز از تشکیل شبه‌نظامیان فلسطینی تحت حمایت اسرائیل علیه حماس",
 "paras": [
-"در پی حمله موشکی اسرائیل به پایگاه نیروهای حافظ صلح سازمان ملل (اندوف) در جنوب سوریه، چهار نظامی نپالی کشته و ۱۱ تن دیگر زخمی شدند. مقامات ارتش و دولت نپال ضمن ابراز تاسف شدید، خواستار انجام تحقیقات فوری، مستقل و بی‌طرفانه و پاسخگویی اسرائیل در قبال این حادثه شدند.",
-"ارتش اسرائیل این حمله را غیرعمدی خوانده است، اما مقامات سوری آن را اقدام ناآگاهانه ندانسته و تداوم حضور نظامی اسرائیل در خاک سوریه را عامل آن می‌دانند. هم‌زمان، معترضان در کاتماندو با تجمع در برابر سفارت اسرائیل، خشونت علیه نیروهای حافظ صلح را محکوم کردند.",
-"خانواده‌های قربانیان نپالی با تاکید بر اینکه فرزندانشان برای ماموریت حفظ صلح در منطقه حضور داشتند، خواستار اجرای عدالت شدند. طبق اعلام ارتش نپال، وضعیت عمومی سایر مجروحان این حادثه مستقر در بیمارستان‌های منطقه باثبات گزارش شده است."
-]
-}
-}
+"خبرگزاری رویترز در گزارشی از تشکیل و تأمین مالی گروه‌های شبه‌نظامی فلسطینی توسط اسرائیل خبر داد. بر اساس این گزارش، هدف از ایجاد این گروه‌ها، شناسایی و هدف قرار دادن نیروهای حماس، گسترش کنترل اسرائیل بر مناطق مختلف و اخراج جمعیت از برخی نواحی است."
 ],
-"ready": [
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "06be18c4abf0",
 "url": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine",
@@ -3579,9 +3547,6 @@
 }
 ],
 "posted_titles": [
-"US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-"Eisenkot said planing to give Hamas 4 months to disarm or risk renewed Israeli campaign in Gaza",
-"Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
 "Need Congress to pass defence bill to finish 'the job with Iran', Trump says",
 "Tehran denies links to two Iranians sentenced to prison in UK for spying",
 "Arab leaders in Israel split over protests against mounting racist violence",
@@ -3638,7 +3603,10 @@
 "One killed and seven injured after Russia hits central Ukraine with ballistic missiles and jet-powered drones",
 "Trump pushes through $7bn Israel arms package despite Democratic opposition",
 "Iran-backed Iraqi militia defies prime minister's order to disarm",
-"Iranian embassy denies link to pair jailed for spying in UK"
+"Iranian embassy denies link to pair jailed for spying in UK",
+"Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months",
+"Israeli strike kills two in southern Lebanon: state media",
+"Senior Iranian scholar says Iraq’s PM has ‘no legitimacy’, is ‘obeying’ US"
 ],
 "usage": {
 "day": "2026-12-19",
@@ -3646,11 +3614,12 @@
 "gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 5,
-"gemini-3.1-flash-lite": 15
+"gemini-3.1-flash-lite": 17
 },
 "exhausted": {
 "gemini-3.7-flash": true,
-"gemini-3.5-flash": true
+"gemini-3.5-flash": true,
+"gemini-3.8-flash": true
 },
 "models": {
 "day": "2026-12-19",
@@ -3672,36 +3641,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "c063edf98118",
-"source": "BBC News",
-"fa_title": "محکومیت سرباز آمریکایی به دلیل شرط‌بندی بر سر سرنگونی مادورو",
-"paras": [
-"یک سرباز نیروهای ویژه ارتش آمریکا به جرم کلاهبرداری الکترونیکی در رابطه با شرط‌بندی ۴۰۰ هزار دلاری بر سر سرنگونی نیکولاس مادورو، رهبر سابق ونزوئلا، مجرم شناخته شد.",
-"دادستان‌های فدرال مدعی بودند که این سرباز ۳۸ ساله با استفاده از اطلاعات محرمانه نظامی که در جریان عملیات دستگیری مادورو به دست آورده بود، در پلتفرم شرط‌بندی «پلی‌مارکت» اقدام به سودجویی کرده است.",
-"با این حال، هیئت منصفه وی را از چهار اتهام دیگر از جمله استفاده غیرقانونی از اطلاعات محرمانه دولتی برای منافع شخصی تبرئه کرد. وکلای او مدعی‌اند که وی تنها بر اساس گزارش‌های عمومی شرط‌بندی کرده است."
-],
-"fingerprint": "93875f71648622cc9cdd5fae78bf9a7d62d2c8d2f3c9866b94f96c1bdb53307c"
-},
-{
-"id": "9100d03f1a9a",
-"source": "Times of Israel",
-"fa_title": "اولتیماتوم ۴ ماهه آیزنکوت به حماس برای خلع سلاح",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر اسرائیل در دیدار با شهرداران مناطق مرزی، اعلام کرد که به حماس ۴ ماه فرصت می‌دهد تا سلاح‌های خود را تحویل دهد، در غیر این صورت با دور جدیدی از عملیات نظامی اسرائیل مواجه خواهد شد.",
-"وی با ابراز تردید نسبت به پذیرش این شرط توسط حماس، تاکید کرد که اسرائیل اجازه نخواهد داد هیچ تحرک نظامی بدون خلع سلاح این گروه در غزه صورت گیرد."
-],
-"fingerprint": "95ba4347bae32fb34a2bfac2a7fcedfb204ccfbd09972081217e24bb030cd867"
-},
-{
-"id": "225cc54c8f61",
-"source": "New York Times",
-"fa_title": "دور زدن کنگره توسط دولت ترامپ برای ارسال ۷ میلیارد دلار تسلیحات به اسرائیل",
-"paras": [
-"دولت دونالد ترامپ در اقدامی بحث‌برانگیز، بدون کسب مجوز از کنگره، روند ارسال نزدیک به ۷ میلیارد دلار تسلیحات نظامی به اسرائیل را پیش برده است. این تصمیم در حالی اتخاذ شده که مخالفت‌ها در میان قانون‌گذاران دموکرات و جمهوری‌خواه نسبت به تداوم کمک‌های نظامی آمریکا به اسرائیل، به‌ویژه در سایه جنگ غزه، افزایش یافته است."
-],
-"fingerprint": "07407ef844182553040cbdd9bdeaff799b03059c66dc418f564a69081f6f14c1"
-},
 {
 "id": "21ee42b935e1",
 "source": "Middle East Eye",
@@ -4305,6 +4244,37 @@
 "سفارت ایران اعلام کرد که هیچ ارتباط مستندی میان اقدامات این افراد و دولت ایران وجود ندارد و حکم دادگاه بر اساس فرضیات ناشی از ایران‌هراسی صادر شده است. فرداد منش به چهار سال و سپهوند به نه سال زندان محکوم شده‌اند."
 ],
 "fingerprint": "d25be700ed5d06d6c270e845fc5ee14dd3168b008e2267cb7d4428cc3c5f2f42"
+},
+{
+"id": "20102994aacf",
+"source": "Middle East Eye",
+"fa_title": "ضرب‌الاجل چهارماهه آیزنکوت برای خلع سلاح حماس در غزه",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر اسرائیل، با تعیین ضرب‌الاجلی چهارماهه برای حماس اعلام کرد که در صورت عدم خلع سلاح این گروه، اسرائیل عملیات نظامی تمام‌عیاری را در نوار غزه آغاز خواهد کرد. وی هشدار داد که این عملیات ممکن است شامل اشغال مجدد شهر غزه نیز باشد.",
+"آیزنکوت در جلسه‌ای با شهرداران مناطق مرزی غزه، ضمن ابراز تردید نسبت به خلع سلاح داوطلبانه حماس، تأکید کرد که ارتش اسرائیل آزادی عمل کامل برای مقابله با هرگونه تهدید امنیتی را دارد. وی همچنین از سیاست‌های دولت پیشین در قبال طرح صلح آمریکا انتقاد کرد و مدعی شد که وضعیت کنونی تنها به تقویت حماس منجر شده است.",
+"در همین حال، آویگدور لیبرمن، وزیر دفاع اسرائیل، به ارتش دستور داده است تا طرح‌های لازم برای این عملیات احتمالی را آماده کند. این تهدیدات در حالی مطرح می‌شود که نوار غزه همچنان با بحران انسانی شدید، محدودیت‌های ورود کمک‌ها و بمباران‌های روزانه مواجه است و از آغاز آتش‌بس اکتبر ۲۰۲۵، شمار قابل‌توجهی از فلسطینیان جان خود را از دست داده‌اند."
+],
+"fingerprint": "a0b99bf4a3f5d362a48271b50df1ec4ebdd9cbb597d466a91067d853fc5a90e9"
+},
+{
+"id": "4bdcfae623c7",
+"source": "Arab News",
+"fa_title": "کشته‌شدن دو نفر در حمله هوایی اسرائیل به جنوب لبنان",
+"paras": [
+"منابع رسانه‌ای از کشته‌شدن دو نفر در جریان حمله هوایی اسرائیل به جنوب لبنان خبر دادند. منابع نزدیک به حزب‌الله لبنان اعلام کردند که اجساد این دو فرد از محل حادثه بازیابی شده است. این حمله در حالی صورت می‌گیرد که تنش‌ها در مناطق مرزی افزایش یافته است."
+],
+"fingerprint": "5d6290754a9321647aba2f895130aea827d3f55dec60d66c595d5482c904cbf0"
+},
+{
+"id": "0a1d7c21adfe",
+"source": "Al Jazeera",
+"fa_title": "انتقاد شدید محسن اراکی از نخست‌وزیر عراق و سیاست‌های وی علیه گروه‌های مقاومت",
+"paras": [
+"محسن اراکی، از اعضای مجلس خبرگان رهبری، با انتقاد تند از علی‌الزیدی، نخست‌وزیر عراق، وی را فاقد مشروعیت دانست و او را به تبعیت از دستورات آمریکا متهم کرد. اراکی مدعی شد که دولت عراق با دستور مستقیم اشغالگران آمریکایی به مقر گروه‌های مقاومت اسلامی حمله کرده است.",
+"این اظهارات در حالی مطرح می‌شود که الزیدی با هدف ساماندهی گروه‌های مسلح و مقابله با قاچاق نفت، اقداماتی را علیه برخی گروه‌ها از جمله کتائب حزب‌الله آغاز کرده است. الزیدی اخیراً در سفر به جرف‌الصخر، پایگاه پیشین این گروه، اعلام کرد که هیچ جایی برای گروه‌های مسلح خارج از چارچوب حشدالشعبی وجود ندارد.",
+"اراکی با هشدار به سیاستمداران شیعه در چارچوب هماهنگی، الزیدی را به تلاش برای کسب اعتماد واشنگتن متهم کرد و نسبت به پیامدهای سرکوب گروه‌های مقاومت هشدار داد. دولت عراق در ماه‌های اخیر با فشار آمریکا برای کاهش نفوذ ایران و محدود کردن فعالیت گروه‌های مسلح، عملیات‌های امنیتی گسترده‌ای را در مناطق مختلف انجام داده است."
+],
+"fingerprint": "4cf5d87b9c6e637857bcf1897a8939c0ddf9a2e39d0178921ad4a00ed3a552b0"
 }
 ],
 "uncertain": [
@@ -5049,9 +5019,9 @@
 }
 ],
 "sent_times": [
-1797684345.018929,
-1797684347.354174,
-1797684349.6700783
+1797685472.0268238,
+1797685477.7025914,
+1797685480.0881886
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
