@@ -1,24 +1,5 @@
 {
 "seen": {
-"9116bc80a216": 1797442245.0252633,
-"260dfb672e5d": 1797442253.0281322,
-"7970729479cd": 1797442253.0281332,
-"0ec472aef778": 1797442253.0281336,
-"0581201ef2cd": 1797442253.0281339,
-"26808939564e": 1797442253.0281339,
-"b501a1bc0efc": 1797442253.0281346,
-"e84a94facce4": 1797442253.0281355,
-"af265645694f": 1797442253.0281363,
-"7500c7f6b322": 1797442253.0281367,
-"cee3963da85a": 1797442253.0281372,
-"5676e707bc4d": 1797442253.0281377,
-"47f3599e2759": 1797442253.0281384,
-"82b8412c288e": 1797442253.0281386,
-"40a60727e132": 1797442253.028139,
-"d011813379d1": 1797442253.0281394,
-"222b505207a0": 1797442253.0281396,
-"6794527af73e": 1797442253.0281403,
-"7d0ec2e8eb4e": 1797442253.0281405,
 "1fd8239715cd": 1797443150.9514062,
 "c8d26a7d3a3d": 1797443150.9515812,
 "96ccff5d05fe": 1797443186.739219,
@@ -3298,80 +3279,84 @@
 "864d2493d8c4": 1797700550.8013706,
 "f3868c39345e": 1797700550.801371,
 "76e58dd9300a": 1797700550.8013718,
-"89136e844a03": 1797700550.801372
+"89136e844a03": 1797700550.801372,
+"260ebab90d49": 1797701458.3153496,
+"42c58a0705b6": 1797701458.3156714,
+"c79b1b744c87": 1797701458.3156767,
+"daee90dc6167": 1797701464.745762,
+"e2f3073a303c": 1797701464.745763,
+"534794f949d3": 1797701464.7457635,
+"931f41409c81": 1797701464.745764,
+"be79cab43609": 1797701464.7457643,
+"d994e8043ea0": 1797701464.7457645,
+"a37bd512ee04": 1797701464.7457652,
+"82eec8b8e662": 1797701464.7457654,
+"5d66b670f9e6": 1797701464.7457657,
+"46b7d962a35f": 1797701464.745766
 },
-"pending": [],
-"ready": [
+"pending": [
 {
-"id": "349a5595ed45",
-"url": "https://www.arabnews.com/middle-east/un-to-asharq-al-awsat-houthis-are-preventing-aid-from-entering-taiz-3017090",
-"title": "UN to Asharq Al-Awsat: Houthis are preventing aid from entering Taiz",
-"summary": "RIYADH: The United Nations has warned of a humanitarian catastrophe threatening hundreds of thousands of residents of the Yemeni city of Taiz if the siege continues, and acknowledged that the Houthi group has not yet allowed UN food aid convoys to enter the city, without giving reasons. Samer Abdul Jaber, the UN Resident Coordinator and Humanitarian Coordinator in Yemen, revealed in an interview with Asharq Al-Awsat that the humanitarian situation in Taiz is rapidly deteriorating, with food se",
-"ts": 1797699166.0,
+"id": "82eec8b8e662",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
+"title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+"summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+"ts": 1797700775,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797701464.7457545,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "a37bd512ee04",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
+"title": "Gaza family mourns mother and daughter killed in Israeli strike",
+"summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+"ts": 1797700820,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797701464.7457585,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "d994e8043ea0",
+"url": "https://www.arabnews.com/world/7-russian-soldiers-die-in-fire-at-military-hospital-state-media-3017093",
+"title": "7 Russian soldiers die in fire at military hospital: state media",
+"summary": "MOSCOW: Seven Russian soldiers died on Saturday in a fire at a military hospital in the city of Volgograd, an army spokesperson told state media. A fire broke out overnight in a wooden isolation ward for tuberculosis patients due to an “electrical short circuit,” the southern military district said in a statement, reported by TASS. “Seven contract soldiers who were in the facility’s isolation ward died as a result,” the statement added. Images circulated on social media purporting to show",
+"ts": 1797700844.0,
 "date_verified": true,
 "img": "",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1797699656.1234038,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "هشدار سازمان ملل درباره فاجعه انسانی در تعز یمن",
-"paras": [
-"سازمان ملل متحد نسبت به وقوع یک فاجعه انسانی برای صدها هزار تن از ساکنان شهر تعز در یمن در صورت تداوم محاصره این شهر هشدار داد.",
-"سامر عبدالجابر، هماهنگ‌کننده امور بشردوستانه سازمان ملل در یمن، در گفتگو با الشرق‌الاوسط اعلام کرد که انصارالله یمن همچنان از ورود کاروان‌های کمک‌های غذایی سازمان ملل به این شهر جلوگیری می‌کنند و دلیلی برای این اقدام ارائه نداده‌اند."
-],
-"format_version": 3,
-"short_format": true
+"added": 1797701464.74576,
+"rank": 2,
+"priority": "normal"
 },
 {
-"id": "2e60650162eb",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-"title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-"summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
-"ts": 1797698815,
+"id": "e2f3073a303c",
+"url": "https://www.haaretz.com/israel-news/israel-crime/2026-12-19/ty-article/.premium/police-seek-to-keep-16-year-old-arrested-at-anti-eisenkot-rally-in-custody/000001a2-8f17-d1d7-a1ab-df9f415d0000",
+"title": "Police seek to keep 16-year-old arrested at anti-Eisenkot rally in custody",
+"summary": "The girl, suspected of throwing stones at passing cars, was one of at least 38 minors arrested at anti-government protests over the past week, accounting for about 40 percent of all arrests",
+"ts": 1797701070,
 "date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797698805.jpg?resize=1920%2C1080&quality=80",
-"source": "Al Jazeera",
-"country": "قطر",
+"img": "https://img.haarets.co.il/bs/000001a2-8f17-d1d7-a1ab-df9f457c0000/b0/4b/eb1920ec429cb6425deb9fa527f6/526024.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797700550.8013604,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تجمع اعتراضی در لندن علیه قانون مجازات اعدام اسرائیل",
-"paras": [
-"گروهی از معترضان با پوشش زندانیان فلسطینی در مقابل سفارت اسرائیل در لندن تجمع کردند تا به قانون جدید اسرائیل مبنی بر مجازات اعدام برای فلسطینیان محکوم به قتل اسرائیلی‌ها اعتراض کنند.",
-"این تجمع در حالی برگزار شد که نگرانی‌ها درباره احتمال اجرای حکم اعدام برای قدری سماره به عنوان نخستین فرد تحت این قانون افزایش یافته است.",
-"این قانون که توسط تل‌آویو با عنوان مقابله با حملات تروریستی تصویب شده، با واکنش‌های حقوق بشری مواجه شده است."
+"added": 1797701464.7457607,
+"rank": 3,
+"priority": "normal"
+}
 ],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "e88cd761d392",
-"url": "https://www.military.com/video/bibles-babies-borders-and-bullets-hegseth-s-campaign-style-speech-at-americafest",
-"title": "'Bibles, Babies, Borders and Bullets': Hegseth's Campaign-Style Speech at AmericaFest",
-"summary": "Pete Hegseth took the stage at AmericaFest with a fiery speech, focusing on his vision for the country rather than his role as defense secretary.",
-"ts": 1797698661,
-"date_verified": true,
-"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-19-114227.png",
-"source": "Military.com",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797699656.1234086,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "سخنرانی انتخاباتی پیت هگست در همایش آمریکا فست",
-"paras": [
-"پیت هگست، گزینه پیشنهادی برای وزارت دفاع آمریکا، در همایش «آمریکا فست» با ایراد سخنانی آتشین، به جای تمرکز بر نقش خود در پنتاگون، بر دیدگاه‌های کلان سیاسی خود برای آینده کشور تأکید کرد.",
-"او در این سخنرانی با محوریت شعارهای «کتاب مقدس، نوزادان، مرزها و گلوله‌ها»، رویکردی مشابه کارزارهای انتخاباتی را در پیش گرفت."
-],
-"format_version": 3,
-"short_format": true
-},
+"ready": [
 {
 "id": "485c0faf18ae",
 "url": "https://www.military.com/video/germany-hosts-european-and-regional-powers-to-discuss-maritime-security",
@@ -3398,9 +3383,6 @@
 }
 ],
 "posted_titles": [
-"Bahrain, Muslim World League condemn Houthi strike on Saudi power station",
-"White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-"Anduril founder accuses Europe of holding Ukraine back",
 "U.S. Navy’s first Flight II amphib passes acceptance trials",
 "U.S. Navy gets new attack submarine Arkansas",
 "Trump threatens to pull US troops from South Korea over trade deficit",
@@ -3457,7 +3439,10 @@
 "Yemeni army claims 402 Houthis killed in 1,323 operations across front lines",
 "Israeli strike kills two in southern Lebanon",
 "Trump Says He'll Meet Next Year With Kim Jong Un While Threatening to Pull Troops From South Korea",
-"Trump Threatens to Pull US Troops from South Korea Unless Trade Deal Is Reached"
+"Trump Threatens to Pull US Troops from South Korea Unless Trade Deal Is Reached",
+"‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+"UN to Asharq Al-Awsat: Houthis are preventing aid from entering Taiz",
+"'Bibles, Babies, Borders and Bullets': Hegseth's Campaign-Style Speech at AmericaFest"
 ],
 "usage": {
 "day": "2026-12-19",
@@ -3465,7 +3450,7 @@
 "gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 6,
-"gemini-3.1-flash-lite": 41
+"gemini-3.1-flash-lite": 42
 },
 "exhausted": {
 "gemini-3.7-flash": true,
@@ -3493,38 +3478,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "9bf7fdb4e584",
-"source": "Arab News",
-"fa_title": "محکومیت حمله انصارالله یمن به ایستگاه برق جیزان از سوی بحرین و اتحادیه جهان اسلام",
-"paras": [
-"بحرین و اتحادیه جهان اسلام، حمله انصارالله یمن به یک ایستگاه توزیع برق در منطقه المضایا واقع در جنوب غربی استان جیزان عربستان سعودی را محکوم کردند. وزارت امور خارجه بحرین با تروریستی و نقض آشکار حاکمیت عربستان، قوانین بین‌المللی و منشور ملل متحد خواندن این حمله، هشدار داد که این اقدام امنیت غیرنظامیان، منابع انرژی و ثبات منطقه را به خطر می‌اندازد.",
-"منامه همچنین ضمن اعلام همبستگی کامل با ریاض، بر حق دفاع مشروع عربستان سعودی بر اساس ماده ۵۱ منشور ملل متحد تأکید کرد."
-],
-"fingerprint": "b0c4f73e2df9261416357189f8200eaf2560a0a11e4558035e3365766cbce809"
-},
-{
-"id": "e20f122fef7c",
-"source": "Al Jazeera",
-"fa_title": "اعتراض دموکرات‌ها به دور زدن کنگره توسط ترامپ برای فروش تسلیحات به اسرائیل",
-"paras": [
-"قانون‌گذاران ارشد حزب دموکرات در آمریکا دولت دونالد ترامپ را متهم کردند که با دور زدن رویه‌های نظارتی کنگره، در آستانه تعطیلات پایان سال میلادی روند ارسال محموله تسلیحاتی ۶ میلیارد دلاری به اسرائیل را به تصویب رسانده است. سناتور جین شاهین و نماینده گریگوری میکس، ترامپ و مارکو روبیو وزیر امور خارجه را به نقض شفافیت متهم کردند.",
-"بر اساس گزارش‌های افشا شده، این بسته تسلیحاتی شامل ۴۰ هزار بمب ۲ هزار پوندی، کلاهک‌های نفوذکننده سنگرشکن، مهمات هدایت‌شونده و موشک‌های رهگیر است. وزارت امور خارجه آمریکا اعلام کرده که کنگره را از ۱۳ پرونده فروش سلاح به ارزش کلی ۷.۷ میلیارد دلار به چهار کشور مطلع کرده است.",
-"وزارت خارجه آمریکا با تأکید بر اینکه تعهد واشنگتن به امنیت اسرائیل خدشه‌ناپذیر است، اعلام کرد این تسلیحات برای بازسازی ذخایر مهمات مصرف‌شده تل‌آویو اختصاص می‌یابد. زمان‌بندی این اقدام درست پیش از دیدار ترامپ با گادی آیزنکوت نخست‌وزیر جدید اسرائیل در مار-ئه-لاگو انجام شده است."
-],
-"fingerprint": "cb79ddf7af45e97c8d758f83aeccf2dad8d74c61e7ea083f92fc1de0e4736826"
-},
-{
-"id": "915db751d7d9",
-"source": "Defence Blog",
-"fa_title": "انتقاد بنیان‌گذار شرکت نظامی آندوریل از سیاست‌های محدودکننده اروپا در جنگ اوکراین",
-"paras": [
-"پالمر لاکی بنیان‌گذار شرکت صنایع دفاعی آندوریل، کشورهای اروپایی و به‌ویژه آلمان را به مانع‌تراشی در مسیر پیروزی اوکراین متهم کرد. او در شبکه اجتماعی اکس تأکید کرد که برلین از ارسال تسلیحاتی که قابلیت هدف قرار دادن مسکو را دارند خودداری می‌کند و دولت‌های اروپایی صرفاً خواهان شکست نخوردن اوکراین هستند، نه پیروزی نهایی آن.",
-"این کارآفرین نظامی با اشاره به خودداری آلمان از ارسال موشک‌های کروز تائوروس گفت سیاست‌های غرب اوکراین را در موضع دفاعی نگه داشته است. با این حال، تسلیحات ساخت اروپا مانند موشک‌های انگلیسی‌فرانسوی استورم شدو و اسکالپ تاکنون اهدافی را در عمق روسیه هدف قرار داده‌اند و موشک‌های روتا نیز در حمله به پل کریمه به کار رفته‌اند.",
-"آلمان برای سال ۲۰۲۵ حدود ۵ میلیارد یورو کمک نظامی به اوکراین اختصاص داده که بخشی از آن تأمین مالی ساخت تسلیحات دوربرد بومی اوکراینی با برد تا ۱۵۰۰ کیلومتر است. فریدریش مرتس صدراعظم آلمان نیز اخیراً اعلام کرده بود سلاح‌های دوربرد خود اوکراین کارایی بسیار بیشتری نسبت به شمار محدود موشک‌های تائوروس دارند."
-],
-"fingerprint": "3bb7c5a619cdbca24ae5ffc190e3ebba92919cf2b98cda024a6771e25623a50c"
-},
 {
 "id": "a1a328a7c22f",
 "source": "Defence Blog",
@@ -4114,6 +4067,37 @@
 "دونالد ترامپ، رئیس‌جمهور آمریکا، در دیدار با همتای کره‌ای خود، لی جائه میونگ، تهدید کرد که اگر سئول به توافقی جدید در زمینه تجارت و هزینه‌های نظامی دست نیابد، نیروهای نظامی ایالات متحده را از شبه‌جزیره کره خارج خواهد کرد."
 ],
 "fingerprint": "e68d820b5f24b703f5d54dddc6c5cf1bd42a1a7c37e4c6af367248c14a3a4321"
+},
+{
+"id": "2e60650162eb",
+"source": "Al Jazeera",
+"fa_title": "تجمع اعتراضی در لندن علیه قانون مجازات اعدام اسرائیل",
+"paras": [
+"گروهی از معترضان با پوشش زندانیان فلسطینی در مقابل سفارت اسرائیل در لندن تجمع کردند تا به قانون جدید اسرائیل مبنی بر مجازات اعدام برای فلسطینیان محکوم به قتل اسرائیلی‌ها اعتراض کنند.",
+"این تجمع در حالی برگزار شد که نگرانی‌ها درباره احتمال اجرای حکم اعدام برای قدری سماره به عنوان نخستین فرد تحت این قانون افزایش یافته است.",
+"این قانون که توسط تل‌آویو با عنوان مقابله با حملات تروریستی تصویب شده، با واکنش‌های حقوق بشری مواجه شده است."
+],
+"fingerprint": "a758babed03973457a089f67ec82622768978c402fb0a510b29d6c5b35b7a8fb"
+},
+{
+"id": "349a5595ed45",
+"source": "Arab News",
+"fa_title": "هشدار سازمان ملل درباره فاجعه انسانی در تعز یمن",
+"paras": [
+"سازمان ملل متحد نسبت به وقوع یک فاجعه انسانی برای صدها هزار تن از ساکنان شهر تعز در یمن در صورت تداوم محاصره این شهر هشدار داد.",
+"سامر عبدالجابر، هماهنگ‌کننده امور بشردوستانه سازمان ملل در یمن، در گفتگو با الشرق‌الاوسط اعلام کرد که انصارالله یمن همچنان از ورود کاروان‌های کمک‌های غذایی سازمان ملل به این شهر جلوگیری می‌کنند و دلیلی برای این اقدام ارائه نداده‌اند."
+],
+"fingerprint": "5abbbd954bd44464ba9b4698ef5cbc9888fdf6cb4258f9c58a8dbf2750bfa12a"
+},
+{
+"id": "e88cd761d392",
+"source": "Military.com",
+"fa_title": "سخنرانی انتخاباتی پیت هگست در همایش آمریکا فست",
+"paras": [
+"پیت هگست، گزینه پیشنهادی برای وزارت دفاع آمریکا، در همایش «آمریکا فست» با ایراد سخنانی آتشین، به جای تمرکز بر نقش خود در پنتاگون، بر دیدگاه‌های کلان سیاسی خود برای آینده کشور تأکید کرد.",
+"او در این سخنرانی با محوریت شعارهای «کتاب مقدس، نوزادان، مرزها و گلوله‌ها»، رویکردی مشابه کارزارهای انتخاباتی را در پیش گرفت."
+],
+"fingerprint": "481a3d47817a1119957c4409521e36aa8a8e2c78a20a6249ceb84f2036e361dc"
 }
 ],
 "uncertain": [
@@ -4858,9 +4842,9 @@
 }
 ],
 "sent_times": [
-1797699656.5865953,
-1797699659.0315635,
-1797699661.4965916
+1797701465.397474,
+1797701468.0185506,
+1797701470.5705686
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
