@@ -1,14 +1,5 @@
 {
 "seen": {
-"766b6355b2a4": 1797465658.393737,
-"495f7ca02f68": 1797465658.3937747,
-"59eab283e636": 1797465658.3937867,
-"607d35342c8a": 1797465658.3938456,
-"66e3aa7d1fd8": 1797465658.3938794,
-"29cba2212428": 1797465659.0921445,
-"fa943cb54139": 1797465659.092146,
-"6032a1f51960": 1797465659.0921466,
-"7a2adbfa0551": 1797465659.0921469,
 "4a0530ced7fa": 1797466541.7803283,
 "e4e2ad484bd4": 1797466541.7803292,
 "634295db04a0": 1797466541.7803295,
@@ -3137,12 +3128,15 @@
 "84dbb3958a21": 1797723948.859673,
 "561745a1d41a": 1797723951.7265882,
 "465e3ef49e1e": 1797723951.72659,
-"f98b98a2c593": 1797723951.7265906
+"f98b98a2c593": 1797723951.7265906,
+"2ebf3a796b9e": 1797724867.975374,
+"f8c79b9a71f7": 1797724867.9753754,
+"3d43671a5ca0": 1797724867.975376,
+"fe0796ff07c3": 1797724867.9753764
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israel 'ready' to renew Gaza land invasion: report",
 "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
 "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
 "Romanian president blames Russia for drone strikes on ships in the Black Sea",
@@ -3201,7 +3195,8 @@
 "Newborn baby dies from cold in Gaza: health ministry",
 "Israeli far-right protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
 "Brett McGurk’s 'Brink' traces the long road to the January 2025 hostage deal - review",
-"Twenty-nine police wounded as protests against new Israeli govt turns violent"
+"Twenty-nine police wounded as protests against new Israeli govt turns violent",
+"Liberman and Shaked have taken over the Defense Ministry. Next stop: Conquering Likud"
 ],
 "usage": {
 "day": "2026-12-19",
@@ -3209,7 +3204,7 @@
 "gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 6,
-"gemini-3.1-flash-lite": 82
+"gemini-3.1-flash-lite": 84
 },
 "exhausted": {
 "gemini-3.7-flash": true,
@@ -3237,16 +3232,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "5e9e85d00feb",
-"source": "The New Arab",
-"fa_title": "آمادگی اسرائیل برای ازسرگیری حمله زمینی به غزه و نخستین دیدار با کمیته تکنوکرات",
-"paras": [
-"منابع آگاه در وزارت دفاع اسرائیل اعلام کردند این رژیم آماده است در صورت نیاز برای خلع سلاح حماس، حمله زمینی به نوار غزه را از سر بگیرد. گادی آیزنکوت، نخست‌وزیر اسرائیل، نیز در دیدار با رؤسای شورای منطقه‌ای غلاف غزه تأکید کرد حضور و استقرار ارتش در این منطقه برای مدت طولانی ادامه خواهد داشت، چرا که هدف اصلی جنگ یعنی نابودی کامل توانمندی‌های نظامی حماس و جهاد اسلامی هنوز محقق نشده است.",
-"در همین حال، شبکه کان از نخستین نشست مقامات ارشد نظامی اسرائیل با نمایندگان کمیته تکنوکرات فلسطینی به ریاست علی شعث برای اداره پس جنگ غزه خبر داد؛ اگرچه اسرائیل تاکنون از ورود این کمیته به غزه جلوگیری کرده است. از سوی دیگر، حملات هوایی ارادی اسرائیل به اردوگاه المغازی در روز شنبه دست‌کم سه کشته برجای گذاشت و آمار کل شهدای غزه از اکتبر ۲۰۲۳ را به بیش از ۷۴ هزار نفر رساند."
-],
-"fingerprint": "857b01043d6cd5dafa2812c2adefedfd690173faf06c664743ce1ea4e5f62c34"
-},
 {
 "id": "216b8a7700e7",
 "source": "Al Jazeera",
@@ -3857,6 +3842,16 @@
 "در واکنش به این خشونت‌ها، گادی آیزنکوت ضمن محکوم کردن حملات نژادپرستانه علیه شهروندان عرب، تأکید کرد که چنین اقداماتی غیرقابل‌قبول است و با آن برخورد خواهد شد. یائیر گولان، وزیر امنیت داخلی، نیز با هشدار نسبت به پدیده خطرناک «لینچ» یا ضرب‌وشتم شهروندان بی‌گناه، مرز میان اعتراض مدنی و خشونت را مشخص کرد. این ناآرامی‌ها در شرایطی رخ می‌دهد که دولت جدید تلاش دارد تصویر بین‌المللی اسرائیل را در سایه جنگ‌های غزه و لبنان ترمیم کند."
 ],
 "fingerprint": "b967e4569fc99f30e2cb567753cd8fd9c34adf92c665b122052cf4339a710786"
+},
+{
+"id": "fe0796ff07c3",
+"source": "Times of Israel",
+"fa_title": "ائتلاف لیبرمن و شاکد برای تصدی وزارت دفاع و رقابت در حزب لیکود",
+"paras": [
+"آیلت شاکد با پذیرش پیشنهاد وزارت دفاع، به نخستین زنی تبدیل شد که در تاریخ اسرائیل این مقام را بر عهده می‌گیرد. او قرار است در این مسیر با آویگدور لیبرمن همکاری کند.",
+"هدف اعلام‌شده این ائتلاف، علاوه بر مدیریت وزارت دفاع، زمینه‌سازی برای در دست گرفتن کنترل حزب لیکود پس از کناره‌گیری احتمالی بنیامین نتانیاهو از قدرت است."
+],
+"fingerprint": "2b77f3229e5f916ac0bca0d19eb004e35b2a9c16a741d62d96cbbe0838dc5bd2"
 }
 ],
 "uncertain": [
@@ -4601,7 +4596,7 @@
 }
 ],
 "sent_times": [
-1797723059.7756228
+1797724870.635743
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
