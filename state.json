@@ -1,18 +1,5 @@
 {
 "seen": {
-"ca0c25111ae4": 1797514252.0824003,
-"43c00de6ec1e": 1797514252.0824015,
-"9b5962be60cc": 1797514252.082402,
-"1cb4de751033": 1797514252.0824022,
-"d98d2ebe0f06": 1797514252.0824027,
-"41d589097077": 1797514252.0824037,
-"a2cc7f53cdae": 1797514252.082404,
-"51666645e63b": 1797514252.0824041,
-"8348bf3452a7": 1797514252.0824053,
-"ba24a4b59d31": 1797514252.0824058,
-"e5d66df66f17": 1797514252.082406,
-"ad6b2eb1f169": 1797514252.0824063,
-"e079934b7ca3": 1797514252.082407,
 "afa83b087a45": 1797515136.9971607,
 "8946871298b8": 1797515144.0529823,
 "e5a9ecb2c6b4": 1797515144.0529833,
@@ -2970,7 +2957,16 @@
 "42911cac4fd0": 1797772565.2301476,
 "2c509c3c376a": 1797772565.2301478,
 "176334225e81": 1797772565.230148,
-"7f364780c878": 1797772565.2301483
+"7f364780c878": 1797772565.2301483,
+"4674b9bede87": 1797773452.3637707,
+"7cfc47b7087b": 1797773453.5904255,
+"b9a13cb7a3de": 1797773453.5904267,
+"a1760c131208": 1797773453.5904272,
+"944de7813c83": 1797773453.5904276,
+"300b5b98c334": 1797773453.590428,
+"5e5dbfaa2bdf": 1797773453.5904286,
+"2e0f17417eb3": 1797773453.5904303,
+"3b3a948f4152": 1797773453.5904307
 },
 "pending": [
 {
@@ -3073,6 +3069,56 @@
 "added": 1797772565.2301424,
 "rank": 4,
 "priority": "normal"
+},
+{
+"id": "2e0f17417eb3",
+"url": "https://www.al-monitor.com/originals/2026/12/major-beirut-rally-hezbollah-chief-says-protest-movement-has-no-limits",
+"title": "At major Beirut rally, Hezbollah chief says protest movement has 'no limits'",
+"summary": "Hezbollah's protest against the Lebanese authorities has \"no limits\", the group's chief warned on Sunday, addressing a crowd of around 200,000 supporters gathered in central Beirut. Hezbollah supporters were gathering since the morning for an unprecedented show of force, part of nearly three weeks of protests against the Lebanese authorities, who have committed to disarming the group under intense pressure, particularly from the United States.",
+"ts": 1797762622,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797773453.5904157,
+"rank": 0,
+"priority": "normal",
+"update_of": "c57d8cf4608c",
+"previous_post": {
+"id": "c57d8cf4608c",
+"fa_title": "تجمع هواداران حزب‌الله در بیروت در پی تشدید تنش با دولت لبنان",
+"paras": [
+"هواداران حزب‌الله لبنان صبح یکشنبه برای برگزاری تجمعی در مرکز بیروت و در نزدیکی مقر نخست‌وزیری گرد هم آمدند. این اقدام در جریان اعتراضاتی صورت می‌گیرد که پس از تصمیم دولت لبنان برای خلع سلاح این گروه و ارجاع پرونده کشف نیم تن مواد منفجره به دادگاه عالی جنایی آغاز شده است.",
+"نعیم قاسم، دبیرکل حزب‌الله، قرار است در سخنرانی تلویزیونی خود خطاب به معترضان صحبت کند. حزب‌الله اعلام کرده مواد منفجره توقیف‌شده برای مبارزه با اسرائیل در نظر گرفته شده بود، در حالی که معترضان راه‌های اصلی بیروت را مسدود کرده و خواستار آزادی بازداشت‌شدگان پرونده منفجره و لغو مصوبات دولت هستند.",
+"با وجود زخمی شدن بیش از ۱۵۰ تن از نیروهای امنیتی در درگیری‌های اخیر، نواف سلام، نخست‌وزیر لبنان، اعلام کرده که با وجود آمادگی برای گفتگو، از تصمیمات خود برای بازسازی حاکمیت دولت عقب‌نشینی نخواهد کرد. گروه بین‌المللی بحران نیز هشدار داده فشار بیش از حد برای خلع سلاح حزب‌الله می‌تواند خطر فروپاشی ارتش بر اساس خطوط طایفه‌ای را به همراه داشته باشد."
+]
+}
+},
+{
+"id": "b9a13cb7a3de",
+"url": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+"title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
+"summary": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.",
+"ts": 1797772620,
+"date_verified": true,
+"img": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
+"source": "New York Times",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797773453.5904229,
+"rank": 1,
+"priority": "normal",
+"update_of": "30437a617190",
+"previous_post": {
+"id": "30437a617190",
+"fa_title": "واکنش آیزنکوت به اعتراضات تل‌آویو و زخمی شدن ۴۳ مامور پلیس",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در واکنش به خشونت‌های شدید در جریان تظاهرات راست‌گرایان در تل‌آویو اعلام کرد که کابینه او در برابر خشونت تسلیم نخواهد شد و از اپوزیسیون خواست مسئولانه رفتار کند. در جریان این ناآرامی‌ها و درگیری شدید با نیروهای امنیتی در بزرگراه آیالون، ۴۳ مامور پلیس مجروح و ۴۵ معترض بازداشت شدند.",
+"یائیر گولان، وزیر امنیت اسرائیل، بنیامین نتانیاهو را مسئول مستقیم این خشونت‌ها دانست و او را به تحریک نفرت علیه نیروهای پلیس متهم کرد. از سوی دیگر، نتانیاهو نیز با پخش پیامی ویدئویی دولت جدید را «دولت چپ‌گرا و حامی تروریسم» خواند و خواستار تداوم مبارزه علیه آن در کنست و خیابان‌ها شد.",
+"در جریان این تجمع، معترضان با پرتاب سنگ و میله‌های آهنی و به آتش کشیدن خودروهای پلیس باعث ایجاد اختلال در حرکت قطارها شدند. گزارش‌ها همچنین از سر دادن شعارهای نژادپرستانه، اهانت به نخست‌وزیر و نماینده عرب کنست و حمله به اطراف خانه منصور عباس، رهبر حزب فهرست موحد عربی خبر می‌دهند."
+]
+}
 }
 ],
 "ready": [
@@ -3263,7 +3309,7 @@
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 22,
+"gemini-3.1-flash-lite": 23,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3
