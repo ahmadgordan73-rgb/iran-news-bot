@@ -2776,7 +2776,21 @@
 "7e37d30ee22a": 1797793263.8731258,
 "37399e5f9fd4": 1797793263.873126,
 "ac00a8f0d8f1": 1797793263.8731265,
-"e557c029c0ba": 1797793263.8731272
+"e557c029c0ba": 1797793263.8731272,
+"c85431d8b20f": 1797794141.8253741,
+"59af207e6b43": 1797794141.8254316,
+"146fa5ff5a82": 1797794141.825439,
+"c250987849f1": 1797794141.8257284,
+"4e6eacf738e5": 1797794141.8257346,
+"e45070950dbd": 1797794145.917325,
+"7b19484b61ef": 1797794145.9173257,
+"617a91af2d08": 1797794145.917326,
+"649d3c48b207": 1797794145.9173267,
+"e04b454e65c3": 1797794145.9173272,
+"2b9500763f2c": 1797794145.9173274,
+"7b76111f1907": 1797794145.917328,
+"a26981cbca26": 1797794145.9173281,
+"935b813028f3": 1797794145.9173288
 },
 "pending": [
 {
@@ -2823,6 +2837,54 @@
 "added": 1797777946.7918785,
 "rank": 6,
 "priority": "normal"
+},
+{
+"id": "e45070950dbd",
+"url": "https://www.euronews.com/2026/12/20/two-killed-after-hezbollah-stages-huge-beirut-rally-over-disarmament-plans",
+"title": "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
+"summary": "At least two people died, and five were injured in a shooting after around 200,000 Hezbollah supporters gathered in Beirut to oppose government plans to disarm the group.",
+"ts": 1797793721,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797794145.917314,
+"rank": 0,
+"priority": "normal",
+"update_of": "e6555096f5ac",
+"previous_post": {
+"id": "e6555096f5ac",
+"fa_title": "تیراندازی در تجمع حزب‌الله در بیروت با یک کشته و سه زخمی",
+"paras": [
+"در پایان تجمع بزرگ هواداران حزب‌الله در مرکز بیروت، تیراندازی در نزدیکی یک محله سنی‌نشین رخ داد که منجر به کشته شدن یک نفر و زخمی شدن سه تن دیگر شد. این تجمع در اعتراض به تصمیمات دولت برای خلع سلاح حزب‌الله برگزار شده بود.",
+"نعیم قاسم، دبیرکل حزب‌الله، در سخنرانی خود در این مراسم خواستار اخراج مایکل ایسا، سفیر آمریکا از لبنان شد. وی همچنین اقدامات دولت علیه این گروه را تهدیدی وجودی برای جامعه شیعیان لبنان توصیف کرد.",
+"این تجمع که با حضور گسترده هواداران حزب‌الله برگزار شد، نگرانی‌ها از بازگشت درگیری‌های فرقه‌ای در لبنان را تشدید کرده است. مقامات امنیتی لبنان برای مدیریت ترافیک و جلوگیری از تنش‌های بیشتر در پایتخت مستقر شده بودند."
+]
+}
+},
+{
+"id": "7b76111f1907",
+"url": "https://www.timesofisrael.com/lapid-trades-accusations-with-french-fm-in-jerusalem-as-countries-look-to-mend-ties/",
+"title": "Lapid trades accusations with French FM in Jerusalem as countries look to mend ties",
+"summary": "Top diplomat calls Paris's recognition of Palestinian state 'a mistake'; Barrot condemns settlement growth but says Eisenkot's government won't be judged by predecessor's actions",
+"ts": 1797792729.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797794145.9173214,
+"rank": 1,
+"priority": "normal",
+"update_of": "9f9913388ee1",
+"previous_post": {
+"id": "9f9913388ee1",
+"fa_title": "لاپید شناسایی کشور فلسطین توسط فرانسه را اشتباه خواند",
+"paras": [
+"یائیر لاپید، وزیر امور خارجه اسرائیل، در جریان دیدار با همتای فرانسوی خود در اورشلیم، اقدام پاریس در به رسمیت شناختن کشور مستقل فلسطین را یک اشتباه یک‌جانبه توصیف کرد."
+]
+}
 }
 ],
 "ready": [
@@ -2914,30 +2976,6 @@
 ],
 "format_version": 3,
 "short_format": true
-},
-{
-"id": "0badc23fce4b",
-"url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
-"title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
-"summary": "The move could affect more than 4,400 Somalis who entered the country as refugees, according to the White House.",
-"ts": 1797772428,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2025/12/2025-12-11T124539Z_1493693040_RC2NCIAVCH4B_RTRMADP_3_USA-SOMALIA-DIPLOMACY-1767167777.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797772565.2301424,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "آغاز روند اخراج هزاران پناهجوی سومالیایی از آمریکا توسط دولت ترامپ",
-"paras": [
-"دولت دونالد ترامپ اعلام کرد که روند اخراج بیش از ۴۴۰۰ تبعه سومالیایی را که به عنوان پناهجو وارد آمریکا شده اما موفق به دریافت اقامت دائم نشده‌اند، آغاز می‌کند. مقامات آمریکایی دلیل این تصمیم را نگرانی‌های امنیتی و عدم امکان غربالگری دقیق هویت این افراد عنوان کرده‌اند.",
-"مارکو روبیو، وزیر امور خارجه آمریکا، با صدور دستوری مدعی شد که حضور این افراد پیامدهای نامطلوب سیاست خارجی به همراه دارد. در همین حال، دستیار وزیر امور خارجه آمریکا ادعا کرد که تهدیدات تروریستی از سوی قلمرو سومالی وجود دارد و بسیاری از این پناهجویان از مزایای رفاهی دولت سوءاستفاده کرده‌اند.",
-"این اقدام در حالی صورت می‌گیرد که سازمان‌های حقوق بشری آن را «ظالمانه» و «مجازات جمعی» خوانده‌اند. بسیاری از این پناهجویان سال‌ها در انتظار پردازش پرونده‌های اقامت خود توسط اداره خدمات شهروندی و مهاجرت آمریکا بوده‌اند و اکنون با خطر اخراج مواجه شده‌اند."
-],
-"format_version": 3,
-"short_format": false
 },
 {
 "id": "ef16c88f9c04",
@@ -3062,7 +3100,7 @@
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 40,
+"gemini-3.1-flash-lite": 41,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
