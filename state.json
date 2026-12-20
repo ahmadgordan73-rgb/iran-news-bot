@@ -1,17 +1,5 @@
 {
 "seen": {
-"46854c1f188d": 1797495345.2074306,
-"f63c65ee0d01": 1797495345.2074318,
-"cdadf9fa2b88": 1797495345.207432,
-"2371c5c165e2": 1797495345.207433,
-"658dabba31dc": 1797495345.2074332,
-"16e18f6d1954": 1797495345.2074335,
-"fff3419e8614": 1797495345.2074337,
-"ea461d2391e5": 1797495345.2074344,
-"fed7f3592819": 1797495345.207435,
-"dfec3a7bed0e": 1797495345.2074354,
-"6b523d90eb9f": 1797495345.2074358,
-"91866f9bf27b": 1797495345.207436,
 "4609c7948fdd": 1797496249.5189674,
 "5d479f2f872a": 1797496260.032443,
 "b03a52315cff": 1797496260.032444,
@@ -3100,12 +3088,19 @@
 "e4daa6bc8f96": 1797753677.3282108,
 "15cc1455d5b6": 1797753677.3282113,
 "d50c59ab6b12": 1797753677.328212,
-"42b37d30faca": 1797753677.3282125
+"42b37d30faca": 1797753677.3282125,
+"a9be0b9b97c5": 1797754542.4271207,
+"39504a7a4b39": 1797754542.4271226,
+"71c71d69458f": 1797754542.4271247,
+"937b5afbb59a": 1797754542.427126,
+"492336f45b1b": 1797754545.2961404,
+"8f2f13535e31": 1797754545.2961423,
+"1c76c342ec9e": 1797754545.2961428,
+"227f6dfb308a": 1797754545.2961435
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Police seek to keep 16-year-old arrested at anti-Eisenkot rally in custody",
 "Germany Hosts European and Regional Powers to Discuss Maritime Security",
 "Egypt proposes European-style Middle East security bloc",
 "France moves to normalise ties with Israel without demanding concessions on Palestine",
@@ -3164,12 +3159,14 @@
 "US intelligence believes Russia was behind deadly Serbia explosives factory blast: report",
 "‘I am your soldier’: Iranian protester on death row sends message to Reza Pahlavi",
 "Knesset speaker requires police escort after protesters block vehicle for over three hours",
-"Dozens of Palestinians detained by Israeli forces during West Bank raids"
+"Dozens of Palestinians detained by Israeli forces during West Bank raids",
+"Russian drones turn Ukrainian city into kill zone"
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 1,
-"gemini-3.6-flash": 1
+"gemini-3.1-flash-lite": 2,
+"gemini-3.6-flash": 1,
+"gemini-3.8-flash": 1
 },
 "exhausted": {},
 "models": {
@@ -3189,19 +3186,9 @@
 "last_alert": 1797674880.8797328,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.6-flash"
+"flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "e2f3073a303c",
-"source": "Haaretz",
-"fa_title": "بازداشت دختر ۱۶ ساله در تجمعات ضد دولتی اسرائیل",
-"paras": [
-"پلیس اسرائیل یک دختر ۱۶ ساله را به اتهام پرتاب سنگ به سمت خودروهای عبوری و ماشین آب‌پاش پلیس در جریان تظاهرات علیه دولت گادی آیزنکوت در بیت‌المقدس بازداشت کرده است.",
-"این فرد یکی از دست‌کم ۳۸ نوجوانی است که در جریان اعتراضات هفته گذشته بازداشت شده‌اند. آمارها نشان می‌دهد نوجوانان حدود ۴۰ درصد از کل بازداشت‌شدگان تجمعات اخیر علیه دولت را تشکیل می‌دهند."
-],
-"fingerprint": "b0cc7d6fda12286437337e33bdbd1974c1d0819fa30d994749f50c2f2ab6fde0"
-},
 {
 "id": "485c0faf18ae",
 "source": "Military.com",
@@ -3823,6 +3810,16 @@
 "در جریان یکی از این عملیات‌ها در استان رام‌الله، یک یگان ویژه و مخفی ارتش اسرائیل با ورود به روستای کفر مالک، یک جوان فلسطینی را در منزلش بازداشت کرد. همچنین یورش به شهرک تل در جنوب نابلس با تفتیش شدید منازل همراه بود."
 ],
 "fingerprint": "015f713dae18506be72bfb530cf120543e9ef5009ed13a808115e2a76dd0007b"
+},
+{
+"id": "492336f45b1b",
+"source": "France 24",
+"fa_title": "تبدیل شهر کراماتورسک اوکراین به منطقه مرگ با پهپادهای روسیه",
+"paras": [
+"گزارش‌ها از شرق اوکراین حاکی است که شهر کراماتورسک به تدریج در یک منطقه مرگ به وسعت ۳۰ کیلومتر در هر دو طرف گرفتار شده است؛ محدوده‌ای که در آن پهپادهای شناسایی و تهاجمی روسیه به هر هدف متحرکی شلیک می‌کنند.",
+"در حال حاضر ربات‌های نظامی در مسیرهای ورودی این شهر زیر سایبان‌های توری ضدپهپاد تردد می‌کنند، پنجره‌های بیشتر ساختمان‌های متروکه در مرکز شهر فرو ریخته و خیابان‌ها تقریباً خالی از سکنه شده‌اند."
+],
+"fingerprint": "99705e989bbe153ba56d9f392f20bee1dab9031f570c7fb62cc6eede31496de4"
 }
 ],
 "uncertain": [
@@ -4567,8 +4564,7 @@
 }
 ],
 "sent_times": [
-1797753693.7396822,
-1797753696.297725
+1797754678.7559855
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
