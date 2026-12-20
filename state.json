@@ -1,9 +1,5 @@
 {
 "seen": {
-"967da7216050": 1797509738.542092,
-"2c5e3a9ae43f": 1797509738.5422487,
-"cceb44dd9d0f": 1797509738.5422502,
-"d500f8f6e304": 1797509738.5422518,
 "42aaefc0bfc7": 1797509744.3443475,
 "fe890667d0d0": 1797509744.344349,
 "e61d84c47a2d": 1797509744.3443496,
@@ -2986,7 +2982,20 @@
 "9c7e01e2afb3": 1797768064.532004,
 "b9263877ec80": 1797768064.5320046,
 "19308016a169": 1797768064.532005,
-"19ff5db4dbab": 1797768064.5320058
+"19ff5db4dbab": 1797768064.5320058,
+"d9ec41300944": 1797768939.8582969,
+"d21caa68b3f4": 1797768939.8583658,
+"d64c0f5a2b27": 1797768939.8583674,
+"6367efe286d2": 1797768941.012989,
+"72752277b1d3": 1797768941.0129902,
+"7b6112781c22": 1797768941.012991,
+"0c6e0bf95c3b": 1797768941.0129914,
+"d096e5672a02": 1797768941.012992,
+"993080e4b2f7": 1797768941.0129921,
+"14ce6a1f88a1": 1797768941.0129929,
+"d59a84df2baa": 1797768941.0129938,
+"3f10748270a9": 1797768941.012994,
+"6e1a65d0234a": 1797768941.0129945
 },
 "pending": [
 {
@@ -3065,6 +3074,59 @@
 "added": 1797761748.8388853,
 "rank": 7,
 "priority": "normal"
+},
+{
+"id": "72752277b1d3",
+"url": "https://www.jpost.com/middle-east/article-918765",
+"title": "Iran's regional influence faces a reckoning as Lebanon, Iraq move to disarm its proxies - analysis",
+"summary": "Protests in Beirut and Baghdad highlight the growing pressure on Iranian-backed militias as Lebanon and Iraq seek to restore state control over weapons.",
+"ts": 1797768494,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797768941.0129776,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "7b6112781c22",
+"url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+"title": "How severe is Iran’s energy crisis as winter sets in?",
+"summary": "Iran's president calls to conserve energy as parts of country faced subzero temperature over the weekend.",
+"ts": 1797768486,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797768941.0129826,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "6e1a65d0234a",
+"url": "https://www.france24.com/en/paris-seeks-to-revive-bilateral-relations-with-tel-aviv",
+"title": "Paris seeks to revive bilateral relations with Tel Aviv",
+"summary": "Israel said that France's top diplomat will visit Jerusalem on Sunday as Prime Minister Gadi Eisenkot's new government seeks a thaw in relations that have grown especially tense in recent years. Noga Tarnopolsky is live from Jerusalem.",
+"ts": 1797764652,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/40472356-fc64-11f1-b329-b345180e84f4/w:1024/p:16x9/2026-12-20T081103Z-1279641340-RC2KBPAHMTEI-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797768941.012985,
+"rank": 2,
+"priority": "normal",
+"update_of": "0d6a26ffccc8",
+"previous_post": {
+"id": "0d6a26ffccc8",
+"fa_title": "سفر وزیر خارجه فرانسه به اورشلیم برای گفتگو با یائیر لاپید",
+"paras": [
+"ژان نوئل بارو، وزیر امور خارجه فرانسه، روز یکشنبه برای دیدار و گفتگو با یائیر لاپید، همتای جدید اسرائیلی خود، وارد اورشلیم می‌شود. این سفر با هدف بهبود و بازسازی روابط دوجانبه انجام می‌شود که در دوران نخست‌وزیری بنیامین نتانیاهو دچار تیرگی شده بود."
+]
+}
 }
 ],
 "ready": [
@@ -3202,7 +3264,7 @@
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 17,
+"gemini-3.1-flash-lite": 18,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 1
