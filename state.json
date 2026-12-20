@@ -1,9 +1,5 @@
 {
 "seen": {
-"ff7a3df56c85": 1797519660.981816,
-"8aee28e3783d": 1797519660.9818196,
-"4d17df94b6fe": 1797519660.9818227,
-"eb094a7bb381": 1797519660.9821908,
 "54b3a1ff469c": 1797519686.5260098,
 "03ceba7638c7": 1797519686.526011,
 "a07074deb79e": 1797519686.5260115,
@@ -2939,7 +2935,20 @@
 "0b72308fb9d9": 1797777946.7918823,
 "b823b80adeb4": 1797777946.7918828,
 "ac8ca74398f2": 1797777946.7918832,
-"16609c6aabe6": 1797777946.7918832
+"16609c6aabe6": 1797777946.7918832,
+"41ddc4bfb4e6": 1797778856.6313143,
+"7a4416af51f5": 1797778862.2206137,
+"c79d4610151a": 1797778862.220615,
+"0ec5defdc486": 1797778862.2206154,
+"0ec3d4d07789": 1797778862.2206154,
+"a813ca187be6": 1797778862.2206168,
+"5078296dc833": 1797778862.220617,
+"64f69eb3b84b": 1797778862.2206173,
+"2b6dfcffe569": 1797778862.2206175,
+"132eabcc7825": 1797778862.2206178,
+"cbca515ef99d": 1797778862.220618,
+"9f9913388ee1": 1797778862.220618,
+"dc454a1d0581": 1797778862.2206182
 },
 "pending": [
 {
@@ -3184,6 +3193,74 @@
 "added": 1797777946.7918785,
 "rank": 6,
 "priority": "normal"
+},
+{
+"id": "a813ca187be6",
+"url": "https://www.jpost.com/middle-east/iran-news/article-918789",
+"title": "Iran’s Assembly of Experts threatens Khamenei critics after former president calls for reform",
+"summary": "Although Khatami did not specify which powers he wanted to see reformed, Article 177 of Iran’s constitution gives the supreme leader a central role in the amendment process.",
+"ts": 1797778376,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797778862.220603,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "9f9913388ee1",
+"url": "https://www.arabnews.com/middle-east/israeli-fm-calls-french-recognition-of-palestinian-state-mistake-3017185",
+"title": "Israeli FM calls French recognition of Palestinian state ‘mistake’",
+"summary": "Israeli Foreign Minister Yair Lapid criticized France for recognizing Palestinian statehood, calling it a unilateral mistake. The remarks were made during a meeting with the French counterpart in Jerusalem.",
+"ts": 1797777461.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797778862.220608,
+"rank": 1,
+"priority": "normal",
+"update_of": "0d6a26ffccc8",
+"previous_post": {
+"id": "0d6a26ffccc8",
+"fa_title": "سفر وزیر خارجه فرانسه به اورشلیم برای گفتگو با یائیر لاپید",
+"paras": [
+"ژان نوئل بارو، وزیر امور خارجه فرانسه، روز یکشنبه برای دیدار و گفتگو با یائیر لاپید، همتای جدید اسرائیلی خود، وارد اورشلیم می‌شود. این سفر با هدف بهبود و بازسازی روابط دوجانبه انجام می‌شود که در دوران نخست‌وزیری بنیامین نتانیاهو دچار تیرگی شده بود."
+]
+}
+},
+{
+"id": "64f69eb3b84b",
+"url": "https://www.al-monitor.com/originals/2026/12/iraqi-kurdish-authorities-agree-coordinate-international-border-security",
+"title": "Iraqi, Kurdish authorities agree to coordinate international border security",
+"summary": "Dec 20 (Reuters) - Iraqi and Kurdish authorities have agreed to coordinate security operations along international borders, including those in the semi-autonomous Kurdistan region, the prime minister's office said on Sunday, as Baghdad extends its authority across the country. The agreement comes less than three weeks after Kurdish representatives rejected the central government's demand to deploy federal forces along the region's borders. Prime Minister Ali al-Zaidi is pushing to assert state control over armed groups, border crossings and oil fields.",
+"ts": 1797777987,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797778862.2206116,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "5078296dc833",
+"url": "https://www.military.com/video/us-military-says-four-killed-in-strike-on-alleged-drug-boat-in-caribbean",
+"title": "US Military Says Four Killed in Strike on Alleged Drug Boat in Caribbean",
+"summary": "The U.S. military says it killed four people in a lethal strike Saturday on a small boat in the Caribbean Sea, while a separate attack a day earlier on a vessel in the eastern Pacific Ocean left three survivors.",
+"ts": 1797778267,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-20-094750.png",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797778862.2206128,
+"rank": 3,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3373,7 +3450,7 @@
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 30,
+"gemini-3.1-flash-lite": 31,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3
