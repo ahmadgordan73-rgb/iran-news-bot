@@ -1,12 +1,5 @@
 {
 "seen": {
-"e547ad2f2545": 1797472899.689143,
-"8b00d0c0113d": 1797472918.203249,
-"ddb41abf33fa": 1797472918.2032497,
-"d3a462f12026": 1797472918.20325,
-"683b8993ca06": 1797473744.2949755,
-"6bdb2949f33e": 1797473744.294981,
-"e5ef9220b352": 1797473744.295077,
 "4ee927d1eb92": 1797473746.926184,
 "9a8d3b1aa4f3": 1797473746.9261851,
 "fafcac350167": 1797473746.9261854,
@@ -3133,9 +3126,15 @@
 "87808e0c8c7a": 1797731139.900665,
 "a3d901e6b0e4": 1797731139.9006658,
 "520d1ce9f34d": 1797732060.5526257,
-"617faddda458": 1797732060.5526264
+"617faddda458": 1797732060.5526264,
+"756c1800110f": 1797732939.4047925,
+"fedf1ebbd68c": 1797732942.6422782,
+"89785809ea2f": 1797732942.6422796,
+"af892101d369": 1797732942.6422808,
+"5ade198b30db": 1797732942.6422813
 },
-"pending": [
+"pending": [],
+"ready": [
 {
 "id": "520d1ce9f34d",
 "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
@@ -3143,13 +3142,22 @@
 "summary": "IRGC says four tankers on fire in Hormuz after explosions Iran's IRGC navy said four tankers had caught fire after explosions while carrying out oil transfers with other ships in the Strait of Hormuz on Saturday, Iranian state media reported. On Saturday, IRGC warned that vessels engaging in ship-to-ship transfers of crude oil would face \"intensified intelligence surveillance and decisive measures, without restriction\", according to the Islamic Republic News Agency. The IRGC seeks to achieve this with a \"new phase of smart monitoring” of vessels violating its maritime regulations.",
 "ts": 1797731884,
 "date_verified": true,
-"img": "",
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261219__E32F98T__v1__MidRes__YemenSaudiIranUsIsraelWar.jpg",
 "source": "Middle East Eye",
 "country": "بریتانیا",
 "lang": "انگلیسی",
 "added": 1797732060.5526178,
 "rank": 0,
-"priority": "urgent"
+"priority": "urgent",
+"limited_access": false,
+"fa_title": "وقوع انفجار و آتش‌سوزی در چهار نفتکش در تنگه هرمز",
+"paras": [
+"نیروی دریایی سپاه پاسداران انقلاب اسلامی از وقوع انفجار و آتش‌سوزی در چهار نفتکش در تنگه هرمز خبر داد. طبق گزارش رسانه‌های رسمی ایران، این حادثه در حین عملیات انتقال سوخت میان این کشتی‌ها با شناورهای دیگر رخ داده است.",
+"پیش از این حادثه، سپاه پاسداران با صدور هشداری اعلام کرده بود که شناورهایی که اقدام به انتقال نفت خام به صورت کشتی‌به‌کشتی کنند، با نظارت اطلاعاتی تشدیدشده و اقدامات قاطع و بدون محدودیت مواجه خواهند شد.",
+"سپاه پاسداران تأکید کرده است که این رویکرد در قالب فاز جدیدی از نظارت هوشمند بر شناورهای متخلف از قوانین دریایی ایران اجرا می‌شود تا امنیت و انضباط در این آبراه راهبردی حفظ گردد."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "617faddda458",
@@ -3164,10 +3172,16 @@
 "lang": "انگلیسی",
 "added": 1797732060.5526235,
 "rank": 1,
-"priority": "normal"
-}
+"priority": "normal",
+"limited_access": true,
+"fa_title": "تجمع هواداران حزب‌الله در مرکز بیروت",
+"paras": [
+"هواداران حزب‌الله لبنان برای برگزاری یک نمایش قدرت بی‌سابقه در مرکز بیروت آماده می‌شوند. این تجمع در حالی برگزار می‌شود که اعتراضات علیه مقامات دولتی که متعهد به خلع سلاح این گروه شده‌اند، وارد هفته سوم خود شده است.",
+"نعیم قاسم، از مقامات ارشد این جنبش، قرار است در جمع هواداران در نزدیکی دفتر نخست‌وزیری سخنرانی کند. این اقدام به دلیل انتقال محل سخنرانی از پایگاه سنتی حزب‌الله در حومه جنوبی بیروت به مرکز شهر، حرکتی تحریک‌آمیز تلقی می‌شود."
 ],
-"ready": [
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "094e7de999dd",
 "url": "https://nypost.com/2026/12/19/us-news/dhs-vows-to-prosecute-anti-ice-agitators-behind-graphic-hanging-projection-on-la-federal-building/",
@@ -3261,7 +3275,7 @@
 "gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 6,
-"gemini-3.1-flash-lite": 97
+"gemini-3.1-flash-lite": 99
 },
 "exhausted": {
 "gemini-3.7-flash": true,
