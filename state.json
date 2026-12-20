@@ -1,19 +1,5 @@
 {
 "seen": {
-"a0c8bef22b59": 1797486352.3900332,
-"9daf4162e253": 1797486352.3901808,
-"a768e15553b3": 1797486352.3901854,
-"d9676571bccd": 1797486352.3901865,
-"04c1f0fdb613": 1797486352.3901882,
-"f7359e8fecfb": 1797486352.3901892,
-"53e34e148634": 1797486352.3901904,
-"f0e6fe50e92c": 1797486352.3901913,
-"4618f5de42f4": 1797486352.3902977,
-"a1e92e5eaca4": 1797486352.3902984,
-"cb492cb44d28": 1797486352.390299,
-"3d9b726b7403": 1797486352.3902996,
-"41f9a606b887": 1797486352.390302,
-"b5e0e8ab8fa7": 1797486352.3903024,
 "09694ced3cd7": 1797487257.7605135,
 "cb1ce8fc09b1": 1797487257.7605147,
 "6580e2b8d40c": 1797487257.760515,
@@ -3117,12 +3103,15 @@
 "3df151b405d6": 1797744650.7708957,
 "584bd5927229": 1797744650.770896,
 "41b01f79cffc": 1797744650.7708962,
-"88eaac5f3c68": 1797744650.7708964
+"88eaac5f3c68": 1797744650.7708964,
+"38f7f99110aa": 1797745556.4370527,
+"3a8f097a7a29": 1797745561.7047071,
+"48724746c13b": 1797745561.704708,
+"fc20e0bfa243": 1797745561.7047083
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
 "UN to Asharq Al-Awsat: Houthis are preventing aid from entering Taiz",
 "'Bibles, Babies, Borders and Bullets': Hegseth's Campaign-Style Speech at AmericaFest",
 "Netanyahu expected to address thousands at right-wing rally against Eisenkot",
@@ -3181,7 +3170,8 @@
 "Rubio says Trump and Eisenkot to discuss regional issues",
 "US Military Kills 4 in Strike on Alleged Drug Boat in Caribbean While 3 Survive in Eastern Pacific",
 "Vance calls out hecklers as he's booed at conservative conference",
-"Iran's military chief warns of 'greater risk' to US troops if war resumes"
+"Iran's military chief warns of 'greater risk' to US troops if war resumes",
+"Foreign ministers of Iran and Pakistan discuss bilateral, regional issues"
 ],
 "usage": {
 "day": "2026-12-19",
@@ -3189,7 +3179,7 @@
 "gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 6,
-"gemini-3.1-flash-lite": 120
+"gemini-3.1-flash-lite": 122
 },
 "exhausted": {
 "gemini-3.7-flash": true,
@@ -3217,17 +3207,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2e60650162eb",
-"source": "Al Jazeera",
-"fa_title": "تجمع اعتراضی در لندن علیه قانون مجازات اعدام اسرائیل",
-"paras": [
-"گروهی از معترضان با پوشش زندانیان فلسطینی در مقابل سفارت اسرائیل در لندن تجمع کردند تا به قانون جدید اسرائیل مبنی بر مجازات اعدام برای فلسطینیان محکوم به قتل اسرائیلی‌ها اعتراض کنند.",
-"این تجمع در حالی برگزار شد که نگرانی‌ها درباره احتمال اجرای حکم اعدام برای قدری سماره به عنوان نخستین فرد تحت این قانون افزایش یافته است.",
-"این قانون که توسط تل‌آویو با عنوان مقابله با حملات تروریستی تصویب شده، با واکنش‌های حقوق بشری مواجه شده است."
-],
-"fingerprint": "a758babed03973457a089f67ec82622768978c402fb0a510b29d6c5b35b7a8fb"
-},
 {
 "id": "349a5595ed45",
 "source": "Arab News",
@@ -3844,6 +3823,17 @@
 "عبداللهی در ادامه افزود که این جنگ علاوه بر تضعیف امنیت متحدان و شرکای آمریکا در منطقه، فشارهای اقتصادی شدیدی را بر مردم آمریکا تحمیل کرده و منجر به افزایش بی‌سابقه هزینه‌های زندگی در این کشور شده است."
 ],
 "fingerprint": "57529964689993521727d63e2b0a55f209b5c343353a43d4584f00faac7f3cff"
+},
+{
+"id": "3a8f097a7a29",
+"source": "Middle East Eye",
+"fa_title": "رایزنی وزرای خارجه ایران و پاکستان درباره تحولات منطقه‌ای",
+"paras": [
+"سید عباس عراقچی، وزیر امور خارجه جمهوری اسلامی ایران و محمد اسحاق دار، همتای پاکستانی وی، در گفتگویی تلفنی پیرامون مسائل دوجانبه و آخرین تحولات منطقه تبادل نظر کردند.",
+"وزارت امور خارجه پاکستان با انتشار بیانیه‌ای اعلام کرد که طرفین در این گفتگو به بررسی نشست‌های اخیر وزرای خارجه در برلین پرداخته و بر اهمیت تداوم رایزنی‌ها در خصوص مسائل مورد علاقه طرفین تأکید کردند.",
+"در این تماس تلفنی، وضعیت فلسطین و تلاش‌های دیپلماتیک برای برقراری صلح و ثبات در منطقه از محورهای اصلی گفتگو بود. وزیر خارجه پاکستان با تأکید بر موضع اصولی کشورش، دیپلماسی و گفتگو را تنها راه دستیابی به صلح پایدار عنوان کرد."
+],
+"fingerprint": "7b2a35773f88a797db1df136d455e40fb10b7c2723cb6a1e4f10102b57930931"
 }
 ],
 "uncertain": [
@@ -4588,8 +4578,7 @@
 }
 ],
 "sent_times": [
-1797744654.3926756,
-1797744656.808102
+1797745564.9923422
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
