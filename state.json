@@ -1,19 +1,5 @@
 {
 "seen": {
-"009e5584141c": 1797497139.1632357,
-"f5c9b4b99510": 1797497139.163237,
-"79d77982a636": 1797497139.1632407,
-"0ee808af05dd": 1797497150.279826,
-"353ac1291229": 1797497150.2798269,
-"fcb91b87a538": 1797497150.2798276,
-"a13608dfee87": 1797497150.2798283,
-"a7d7026c5388": 1797497150.2798288,
-"cc3a8a88139d": 1797497150.279829,
-"8a800b1e7078": 1797497150.2798295,
-"3c61fb0464c9": 1797497150.2798297,
-"1861eb23d1ab": 1797497150.27983,
-"d1bf41ab6228": 1797497150.2798305,
-"637746024025": 1797497150.279831,
 "dc0dae71232b": 1797498057.445404,
 "e918667b35e5": 1797498057.445492,
 "4373aa94f89a": 1797498057.445493,
@@ -3087,12 +3073,50 @@
 "81f1743324cf": 1797755455.202338,
 "e39246146b08": 1797755455.2023392,
 "07dbecc66d65": 1797755455.2023396,
-"e9adda8279ab": 1797755455.2023401
+"e9adda8279ab": 1797755455.2023401,
+"4609c7948fdd": 1797756338.7991383,
+"d7970598d984": 1797756338.7993948,
+"050d7cdc13fd": 1797756341.994302,
+"dc0f800cb1fa": 1797756341.9943032,
+"ff534b2074b3": 1797756341.994304,
+"c28143f9f31f": 1797756341.9943047
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "c28143f9f31f",
+"url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
+"title": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
+"summary": "Hezbollah supporters are due to gather near the Lebanese prime minister's office in Beirut on Sunday after almost three weeks of protests and roadblocks. The Iran-backed group, led by Naim Qassem, wants the government to free suspects in an explosives case and lift a ban on its military activities.",
+"ts": 1797755452,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/8525a372-fc4f-11f1-b499-b345180e84f4/w:1024/p:16x9/AFP-20261219-AA-19122026-3091816-v1-HighRes-ProtestsEnter18thDayInBeirutOverGov.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797756341.9942975,
+"rank": 1,
+"priority": "normal",
+"update_of": "617faddda458",
+"previous_post": {
+"id": "617faddda458",
+"fa_title": "تجمع هواداران حزب‌الله در مرکز بیروت",
+"paras": [
+"هواداران حزب‌الله لبنان برای برگزاری یک نمایش قدرت بی‌سابقه در مرکز بیروت آماده می‌شوند. این تجمع در حالی برگزار می‌شود که اعتراضات علیه مقامات دولتی که متعهد به خلع سلاح این گروه شده‌اند، وارد هفته سوم خود شده است.",
+"نعیم قاسم، از مقامات ارشد این جنبش، قرار است در جمع هواداران در نزدیکی دفتر نخست‌وزیری سخنرانی کند. این اقدام به دلیل انتقال محل سخنرانی از پایگاه سنتی حزب‌الله در حومه جنوبی بیروت به مرکز شهر، حرکتی تحریک‌آمیز تلقی می‌شود."
+]
+},
+"limited_access": true,
+"fa_title": "تجمع هواداران حزب‌الله لبنان در نزدیکی دفتر نخست‌وزیری در بیروت",
+"paras": [
+"طرفداران حزب‌الله لبنان پس از حدود سه هفته اعتراض و مسدود کردن راه‌ها، قصد دارند روز یکشنبه در نزدیکی دفتر نخست‌وزیر این کشور در بیروت تجمع کنند.",
+"این جنبش تحت رهبری نعیم قاسم خواستار آزادی مظنونان یک پرونده مواد منفجره و لغو ممنوعیت فعالیت‌های نظامی خود از سوی دولت لبنان است."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"France moves to normalise ties with Israel without demanding concessions on Palestine",
 "Border czar Tom Homan issues profane defense of Trump for his immigration crackdown: ‘Bite me’",
 "Aid groups report no improvement in Gaza access under new govt",
 "The U.S. Army And The U.S. Air Force Are Each Adopting New Helmets",
@@ -3151,12 +3175,13 @@
 "Dozens of Palestinians detained by Israeli forces during West Bank raids",
 "Russian drones turn Ukrainian city into kill zone",
 "Iranian lawmakers approve new oil minister",
-"Israel PM calls on opposition to 'act responsibly' after violent protests"
+"Israel PM calls on opposition to 'act responsibly' after violent protests",
+"Saudi strikes kill 10 in Sanaa, Yemen's Houthis say"
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 3,
-"gemini-3.6-flash": 2,
+"gemini-3.1-flash-lite": 4,
+"gemini-3.6-flash": 3,
 "gemini-3.8-flash": 1
 },
 "exhausted": {},
@@ -3180,17 +3205,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ce0b1d9039ec",
-"source": "Middle East Eye",
-"fa_title": "عادی‌سازی روابط فرانسه با کابینه جدید اسرائیل بدون پیش‌شرط",
-"paras": [
-"دولت فرانسه در اقدامی تازه، روند عادی‌سازی روابط دیپلماتیک خود با کابینه جدید اسرائیل به نخست‌وزیری گادی آیزنکوت را آغاز کرده است. پاریس اعلام کرده که برای ازسرگیری گفتگوها هیچ پیش‌شرطی تعیین نکرده و ژان-نوئل بارو، وزیر خارجه فرانسه، برای دیدار با یائیر لاپید، همتای اسرائیلی خود، راهی قدس شده است.",
-"این چرخش دیپلماتیک در حالی صورت می‌گیرد که دولت اسرائیل همچنان به پیشبرد طرح‌های شهرک‌سازی در کرانه باختری ادامه می‌دهد. پاریس تنها به توصیف این اقدامات به عنوان «نشانه‌ای نگران‌کننده» بسنده کرده است. سفیر اسرائیل در فرانسه نیز اعلام کرده که این سفر، فصل جدیدی در روابط دو طرف خواهد گشود.",
-"این تغییر رویکرد در حالی است که فرانسه پیش‌تر در سپتامبر گذشته، در کنار چندین کشور دیگر، کشور فلسطین را به رسمیت شناخته بود و روابط دو طرف به دلیل انتقادات امانوئل مکرون از سیاست‌های بنیامین نتانیاهو، به شدت تیره شده بود. با این حال، پاریس اکنون بدون توجه به تداوم جنگ در غزه، در حال بازسازی روابط با دولت جدید اسرائیل است."
-],
-"fingerprint": "955dedbf7ad6d045b4aa571d5fff1617bd81dcb12fc3d4dd478f81601071deab"
-},
 {
 "id": "ee5dc52430f3",
 "source": "New York Post",
@@ -3810,6 +3824,17 @@
 "آیزنکوت همچنین از چهره‌ها و گروه‌های اپوزیسیون خواست تا در مواجهه با اعتراضات و تنش‌های سیاسی موجود، با مسئولیت‌پذیری رفتار کنند."
 ],
 "fingerprint": "9d27e09a700d6a9cc2c481adb63dd0c659a6a53042fdf6607bc6fcf3c2b770dc"
+},
+{
+"id": "dc0f800cb1fa",
+"source": "Euronews",
+"fa_title": "حملات ائتلاف سعودی به صنعا و بندر رأس عیسی در پاسخ به حملات انصارالله یمن",
+"paras": [
+"مقامات انصارالله یمن اعلام کردند حملات هوایی ائتلاف تحت رهبری عربستان به پمپ بنزینی در شمال صنعا، دست‌کم ۱۰ کشته و ۳۳ مجروح بر جای گذاشته است. انصارالله همچنین پیش‌تر از هدف قرار دادن سه نیروگاه در منطقه جازان در جنوب عربستان خبر داده بود.",
+"در همین حال، ترکی المالکی سخنگوی ائتلاف سعودی با تایید حملات به بندر رأس عیسی، اعلام کرد که دارایی‌های حیاتی انصارالله و سه شناور حامل محموله‌های قاچاق به این بندر هدف قرار گرفته‌اند. ائتلاف سعودی هنوز گزارشی درباره حملات روز شنبه به صنعا منتشر نکرده است.",
+"ائتلاف تحت رهبری عربستان همچنین حمله پهپادی انصارالله به یک تاسیسات ذخیره‌سازی گاز در بندر جده را تایید کرده و از بررسی وضعیت در محل حادثه و پاسخ قاطع به این حملات خبر داده است."
+],
+"fingerprint": "5d6b936f7d43e2325c42da3ac97a1a14da2b0137fcff76a0d81d2d7c03b746e1"
 }
 ],
 "uncertain": [
@@ -4555,7 +4580,8 @@
 ],
 "sent_times": [
 1797755605.603602,
-1797755607.9462821
+1797755607.9462821,
+1797756390.5098286
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
