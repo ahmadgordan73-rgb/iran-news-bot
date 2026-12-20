@@ -1,9 +1,5 @@
 {
 "seen": {
-"77f288bda22a": 1797482741.3985865,
-"e5c4f0aa5bf6": 1797482742.0292244,
-"1c5fcb81f851": 1797482742.029226,
-"436461548550": 1797482742.0292265,
 "f43cb06b0d59": 1797483650.9532764,
 "7dc69c689f3e": 1797483650.9538212,
 "1feef45ffd48": 1797483651.8670242,
@@ -3125,12 +3121,13 @@
 "366fe76bde38": 1797740144.2971632,
 "bf4e51de5e42": 1797740144.2971637,
 "e50a62df7837": 1797740144.297164,
-"55d9a9f2ef80": 1797741054.1152523
+"55d9a9f2ef80": 1797741054.1152523,
+"73b2334c6c26": 1797741942.472141,
+"d87ebc543046": 1797741942.472142
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Yemeni army claims 402 Houthis killed in 1,323 operations across front lines",
 "Israeli strike kills two in southern Lebanon",
 "Trump Says He'll Meet Next Year With Kim Jong Un While Threatening to Pull Troops From South Korea",
 "Trump Threatens to Pull US Troops from South Korea Unless Trade Deal Is Reached",
@@ -3189,7 +3186,8 @@
 "Can a US military aircraft sale to Libya unite its rival forces?",
 "Hamas accuses Eisenkot of violating Gaza Board of Peace commitments",
 "Serbia seeks international help to investigate factory explosion",
-"US Vice President JD Vance jeered at conservative convention"
+"US Vice President JD Vance jeered at conservative convention",
+"Rubio says Trump and Eisenkot to discuss regional issues"
 ],
 "usage": {
 "day": "2026-12-19",
@@ -3197,7 +3195,7 @@
 "gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 6,
-"gemini-3.1-flash-lite": 113
+"gemini-3.1-flash-lite": 115
 },
 "exhausted": {
 "gemini-3.7-flash": true,
@@ -3225,16 +3223,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "13dd2bec4d02",
-"source": "Arab News",
-"fa_title": "ادعای ارتش یمن درباره کشته شدن ۴۰۲ نیروی انصارالله در عملیات‌های اخیر",
-"paras": [
-"سخنگوی ارتش یمن اعلام کرد که نیروهای دولتی طی عملیات‌های اخیر در جبهه‌های تعز، مأرب، الجوف، حجه، لحج، شبوه و الضالع، ۴۰۲ تن از نیروها و فرماندهان انصارالله یمن را کشته‌اند.",
-"طبق این گزارش، ارتش یمن مدعی انجام ۱۳۲۳ عملیات شامل ۳۰ حمله هوایی، ۱۲۱۰ حمله توپخانه‌ای، ۲۱ حمله پهپادی و ۲۸ حمله موشکی شده است که منجر به انهدام ۴۹ تجهیزات نظامی این جنبش شده است."
-],
-"fingerprint": "5ceba2cad99f4bf03380dc22e3bcee40d913083b1c2443e50d1805ad115e95cb"
-},
 {
 "id": "7ed82f3809c8",
 "source": "The New Arab",
@@ -3848,6 +3836,17 @@
 "این تنش‌ها در حالی رخ داد که ونس در سخنرانی ۴۰ دقیقه‌ای خود، بر مواضع پوپولیستی و انتقاد از نفوذ شرکت‌های بزرگ در سیاست آمریکا تأکید کرد. این گردهمایی در شرایطی برگزار شد که حزب جمهوری‌خواه پس از شکست‌های اخیر در انتخابات میان‌دوره‌ای، با چالش‌های جدی در جذب نسل جوان و مدیریت اختلافات داخلی دست‌وپنج نرم می‌کند."
 ],
 "fingerprint": "28292c107fa2897bb68257076edd5d664eaf99b48811a27325e51cb800c42081"
+},
+{
+"id": "73b2334c6c26",
+"source": "Middle East Eye",
+"fa_title": "رایزنی‌های ترامپ و آیزنکوت درباره محورهای منطقه‌ای فراتر از ایران",
+"paras": [
+"مارکو روبیو، وزیر خارجه آمریکا، از گفتگوی تلفنی دونالد ترامپ با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، خبر داد. طبق اظهارات روبیو، محورهای اصلی گفتگوهای آتی این دو مقام، علاوه بر موضوع ایران، شامل وضعیت لبنان، سوریه و نوار غزه خواهد بود.",
+"روبیو در مصاحبه با فاکس‌نیوز تأکید کرد که دستور کار واشینگتن صرفاً محدود به ایران نیست. او با اشاره به تحولات لبنان، ابراز امیدواری کرد که تلاش‌های انجام شده در سال جاری، زمینه‌ساز دستیابی به یک صلح پایدار میان اسرائیل و لبنان شود.",
+"وزیر خارجه آمریکا همچنین از وجود پتانسیل برای توافق صلح با سوریه و لزوم بررسی وضعیت غزه در دیدارهای پیش رو خبر داد. این اظهارات نشان‌دهنده گسترش دامنه رایزنی‌های دولت ترامپ با تل‌آویو برای تعیین نقشه راه در پرونده‌های امنیتی منطقه است."
+],
+"fingerprint": "ea604e5272582c1d969a8371ee4118eca4b36530c64d4347d7254a768005256c"
 }
 ],
 "uncertain": [
@@ -4591,7 +4590,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797741945.71847
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
