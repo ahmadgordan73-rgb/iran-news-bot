@@ -1,13 +1,5 @@
 {
 "seen": {
-"0b8533b84af1": 1797479149.2686176,
-"d1ccd94bb458": 1797479149.2686195,
-"9fd9c982169f": 1797479149.2686198,
-"eab43dc95b7a": 1797480051.6906655,
-"37010966b8fc": 1797480052.8459692,
-"497bcff29f22": 1797480052.8459709,
-"0b67cd8fd441": 1797480052.845971,
-"49ed227058e1": 1797480052.8459723,
 "9a7596bfdbf2": 1797480934.7993248,
 "8015795e66e9": 1797480934.7993267,
 "aab60c6ea2ab": 1797480934.7993271,
@@ -3131,12 +3123,15 @@
 "650fa695147c": 1797738344.8373122,
 "7c15a53a025a": 1797738344.8373127,
 "7c25f949693b": 1797738344.8373141,
-"6cc5dfe8f6ff": 1797738344.8373144
+"6cc5dfe8f6ff": 1797738344.8373144,
+"a29040630849": 1797739253.4340525,
+"a414b7903fe7": 1797739257.9437525,
+"d4257cdfb1e1": 1797739257.9437535,
+"f46abcc0f217": 1797739257.943754
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"GCC military media officials visit Riyadh",
 "Iraqi Prime Minister Visits Stronghold of Iran-Backed Group as Ultimatum Ends",
 "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region",
 "Yemeni army claims 402 Houthis killed in 1,323 operations across front lines",
@@ -3195,7 +3190,8 @@
 "Hezbollah supporters set for show of force in major Beirut rally",
 "Homeland Security vows to ‘hunt down’ agitators behind vile anti-ICE imagery on LA building",
 "Ayalon Highway reopens to traffic after six hours, as police restore order following right-wing riot",
-"Can a US military aircraft sale to Libya unite its rival forces?"
+"Can a US military aircraft sale to Libya unite its rival forces?",
+"Hamas accuses Eisenkot of violating Gaza Board of Peace commitments"
 ],
 "usage": {
 "day": "2026-12-19",
@@ -3203,7 +3199,7 @@
 "gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 6,
-"gemini-3.1-flash-lite": 107
+"gemini-3.1-flash-lite": 109
 },
 "exhausted": {
 "gemini-3.7-flash": true,
@@ -3231,16 +3227,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ac16cc885815",
-"source": "Arab News",
-"fa_title": "میزبانی ریاض از مقامات رسانه‌های نظامی کشورهای شورای همکاری خلیج فارس",
-"paras": [
-"وزارت دفاع عربستان سعودی در چارچوب ابتکار همکاری‌های رسانه‌ای، میزبان هیئت‌هایی از بخش‌های هدایت معنوی و روابط عمومی نیروهای مسلح کشورهای عضو شورای همکاری خلیج فارس بود.",
-"این بازدیدها در قالب «هفته هم‌زیستی رسانه‌های نظامی خلیج فارس» صورت گرفت که به صورت سالانه و چرخشی میان کشورهای عضو برگزار می‌شود و با مشارکت بخش رسانه نظامی دبیرخانه شورای همکاری و فرماندهی نظامی یکپارچه همراه بود."
-],
-"fingerprint": "a6924201769498c83dd4e59d6a107b18b445b372417e86028e08554281040140"
-},
 {
 "id": "8c937cbc44c8",
 "source": "Military.com",
@@ -3852,6 +3838,17 @@
 "در حالی که واشینگتن از اهرم همکاری نظامی برای پیشبرد روند سیاسی استفاده می‌کند، خلیفه حفتر پیش‌تر روابط نظامی گسترده‌ای با قدرت‌های خارجی از جمله روسیه برقرار کرده است. همچنین گزارش‌هایی از قرارداد نظامی ۴ میلیارد دلاری حفتر با پاکستان برای خرید جنگنده‌های جی‌اف-۱۷ منتشر شده که می‌تواند قدرت چانه‌زنی آمریکا در این مذاکرات را تحت‌الشعاع قرار دهد."
 ],
 "fingerprint": "8e456ab245f95c674b086c31f21c5ad2e3d64889b9289f5984d18f8232896458"
+},
+{
+"id": "a414b7903fe7",
+"source": "Middle East Eye",
+"fa_title": "اتهام‌زنی حماس به آیزنکوت در پی نقض تعهدات آتش‌بس غزه",
+"paras": [
+"باسم نعیم، از اعضای دفتر سیاسی حماس، گادی آیزنکوت، مقام ارشد اسرائیلی را به بی‌توجهی آشکار نسبت به توافقات صورت‌گرفته با شورای صلح ترامپ متهم کرد. این واکنش پس از آن صورت گرفت که آیزنکوت اعلام کرد حضور نظامی اسرائیل در غزه برای مدت بسیار طولانی ادامه خواهد یافت.",
+"نعیم با انتقاد از این موضع‌گیری، هدف آیزنکوت از طرح چنین اظهاراتی را تلاش برای پیشی گرفتن از جناح راست اسرائیل و منحرف کردن توجهات از بحران‌های داخلی این رژیم به سمت یک دشمن خارجی دانست.",
+"این عضو دفتر سیاسی حماس ضمن تاکید بر پایبندی این جنبش به توافق آتش‌بسی که بیش از یک سال پیش با میانجی‌گری آمریکا حاصل شد، خواستار اجرای کامل مفاد آن، از جمله بازسازی نوار غزه شد."
+],
+"fingerprint": "5b726be78fc00d9a6e9902ed481dec610dc09e2595b2aacaa702166e0fa7f571"
 }
 ],
 "uncertain": [
@@ -4595,7 +4592,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797739260.8472135
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
