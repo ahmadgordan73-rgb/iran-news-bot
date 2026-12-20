@@ -1,14 +1,5 @@
 {
 "seen": {
-"ac55cf1a1870": 1797504342.6157467,
-"6913d4c497f1": 1797504342.615753,
-"d2c0ac08bb53": 1797504342.6157572,
-"8cdf8ef37787": 1797504342.615776,
-"11a219aefbfb": 1797504342.6157792,
-"04fbeeb97cd9": 1797504342.6158075,
-"bcfd6d9e2350": 1797504342.61582,
-"aa96a035f4c9": 1797504342.6158206,
-"095935d12d15": 1797504342.615822,
 "1cd5d5e4613b": 1797504351.1201582,
 "237dc2f77a15": 1797504351.120159,
 "af453e502d25": 1797504351.12016,
@@ -3021,7 +3012,17 @@
 "f7cf8a8404ae": 1797762653.6461399,
 "006ef8b641ad": 1797762653.6461408,
 "2cf9b7a7e9fd": 1797762653.6461418,
-"4b6417ba0c3f": 1797762653.6461425
+"4b6417ba0c3f": 1797762653.6461425,
+"6becf8bad82f": 1797763540.6962698,
+"eca0e615afaf": 1797763540.6964288,
+"65ffacd5cc42": 1797763540.69643,
+"dc09f5fddd7d": 1797763540.6966336,
+"92beae372f1b": 1797763545.5504463,
+"5fe95365b046": 1797763545.5504475,
+"ddcc0998f217": 1797763545.550448,
+"d690d7e01b7e": 1797763545.5504482,
+"f529723503c3": 1797763545.5504484,
+"04e4ddf8d3ae": 1797763545.5504491
 },
 "pending": [
 {
@@ -3067,6 +3068,45 @@
 "lang": "انگلیسی",
 "added": 1797761748.8388853,
 "rank": 7,
+"priority": "normal"
+},
+{
+"id": "92beae372f1b",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-government-approves-framework-establishing-ultra-orthodox-army",
+"title": "Israeli government approves framework for establishing ultra-Orthodox army exemption",
+"summary": "Israeli government approves framework for establishing ultra-Orthodox army exemption Prime Minister Gadi Eisenkot’s cabinet has unanimously approved a resolution for a framework to grant military draft exemptions to ultra-Orthodox yeshiva students. He announced the establishment of a committee to regulate the matter. “We need to approach this with an approach that seeks the right solution for generations, not a momentary solution, not a political solution that will allow the formation of a government, but a solution for the long term,” he said. “My desire is that this will lead to a significant growth of the regular army in a short period of time - today the [Israeli army] is lacking 12,000 to 15,000 soldiers, mostly combat soldiers. The costs of reserves in the past year were 27 to 30 billion shekels. We want more regular soldiers, because it is a right and moral thing.”",
+"ts": 1797763057,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797763545.5504353,
+"rank": 0,
+"priority": "normal",
+"update_of": "80a04742ef69",
+"previous_post": {
+"id": "80a04742ef69",
+"fa_title": "بررسی طرح معافیت سربازی حریدی‌ها در دستور کار کابینه اسرائیل",
+"paras": [
+"طبق دستور کار منتشرشده از سوی دفتر نخست‌وزیری اسرائیل، کابینه این رژیم تصمیم دارد روز یکشنبه پیشبرد قانون مربوط به معافیت مردان ارتدوکس افراطی (حریدی) از خدمت سربازی را به بحث بگذارد.",
+"این طرح در حالی بررسی می‌شود که دولت در تلاش است چارچوبی را برای معافیت برخی طلاب فراری از خدمت تصویب کند، اما این اقدام با هشدارهایی درباره تضعیف روند جذب نیرو در ارتش و مناقشات حقوقی و سیاسی همراه شده است."
+]
+}
+},
+{
+"id": "04e4ddf8d3ae",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-20/ty-article/.premium/israeli-lawmaker-storms-out-of-live-interview-rather-than-condemn-anti-arab-mobs/000001a2-92ec-de99-a1bb-96fd32f20000",
+"title": "Israeli lawmaker storms out of live interview rather than condemn anti-Arab mobs",
+"summary": "Limor Son Har-Melech of Ben-Gvir's far-right party refused to urge pro-Netanyahu rioters to stop assaulting Arab drivers. Saturday's violence capped a week of racist mob attacks across Israel, with another Arab bus driver assaulted in Herzliya",
+"ts": 1797762311,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-92f3-d329-a1a6-bbfb60e90001/74/71/01e36f50456f8e88afdd68eee9b6/lmsh.PNG?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797763545.5504434,
+"rank": 1,
 "priority": "normal"
 }
 ],
@@ -3205,7 +3245,7 @@
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 11,
+"gemini-3.1-flash-lite": 12,
 "gemini-3.6-flash": 7,
 "gemini-3.8-flash": 1
 },
