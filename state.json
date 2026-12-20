@@ -1,19 +1,5 @@
 {
 "seen": {
-"0f146f417c97": 1797550256.245574,
-"5de610d68731": 1797550256.245575,
-"da699e232bd3": 1797550256.2455757,
-"1b0b8170f40c": 1797550256.2455761,
-"4d737b1f5b38": 1797550256.2455766,
-"b9561b2b6038": 1797551141.5149813,
-"6ad0f1706052": 1797551142.5576205,
-"9985dff44008": 1797551142.557622,
-"d4d619f3c71c": 1797551142.5576231,
-"d26caaccd816": 1797551142.5576239,
-"ec57275d198c": 1797551142.5576243,
-"56f31b8cb5e2": 1797551142.5576246,
-"2ff195514452": 1797551142.557625,
-"6b1e2ac6a7f1": 1797551142.5576255,
 "6eade842df45": 1797552062.405812,
 "7fbbf9c595de": 1797552069.7002008,
 "cf7cd24e6ba7": 1797552069.7002027,
@@ -2731,12 +2717,14 @@
 "57d93d8acf28": 1797809450.7402608,
 "4e3deff57ab2": 1797809450.7402782,
 "4be65d60f262": 1797809454.2157125,
-"2d1336ab14d7": 1797809454.2157135
+"2d1336ab14d7": 1797809454.2157135,
+"5702f7218773": 1797810344.4015555,
+"742407e959d8": 1797810344.4015567,
+"284a1dde6f38": 1797810344.4015577
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Hezbollah stages largest anti-government rally yet in Beirut",
 "US Senate confirms more than 100 Trump's executive branch nominees",
 "Eisenkot’s cabinet approves framework for advancing ultra-Orthodox draft exemptions",
 "Israel's schools to dedicate week to combating violence amid attacks on Arabs",
@@ -2795,11 +2783,12 @@
 "US Senate passes bills to tighten chip exports after Nvidia scandal",
 "Settlers raid northern West Bank village, torch home; 5 Palestinian said injured",
 "Right-wing protesters torch tree outside police minister’s home, accost Arab bus driver",
-"Hussein al-Sheikh urges French FM to push Gaza phase two, release PA tax funds"
+"Hussein al-Sheikh urges French FM to push Gaza phase two, release PA tax funds",
+"Pier at Jazan port attacked by Houthis: Coalition"
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 61,
+"gemini-3.1-flash-lite": 63,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
@@ -2832,17 +2821,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "588b9ca2ed36",
-"source": "Al-Monitor",
-"fa_title": "برگزاری بزرگترین تجمع ضد دولتی حزب‌الله در بیروت",
-"paras": [
-"هواداران حزب‌الله لبنان در بزرگترین تظاهرات ضد دولتی خود در سه هفته اخیر، با حضور گسترده در مرکز بیروت، علیه تصمیمات کابینه برای خلع سلاح این گروه اعتراض کردند. منابع امنیتی شمار شرکت‌کنندگان را حدود ۲۰۰ هزار نفر برآورد کرده‌اند.",
-"نعیم قاسم، دبیرکل حزب‌الله، در سخنرانی خود ضمن تاکید بر ادامه اعتراضات تا دستیابی به اهداف، خواستار اخراج سفیر آمریکا از لبنان شد و دولت را متهم به تسلیم در برابر فشارهای خارجی کرد.",
-"معترضان در این تجمع با آتش زدن پرچم آمریکا و لگدمال کردن پرچم اسرائیل، مخالفت خود را با سیاست‌های دولت نشان دادند. این در حالی است که نگرانی‌ها از بروز تنش‌های فرقه‌ای در لبنان با توجه به بن‌بست سیاسی موجود افزایش یافته است."
-],
-"fingerprint": "96b79523bc3bc4a694e65e1c267f51f72ff3efeddcb13cdd86e447b66717d4ac"
-},
 {
 "id": "91de73637e1e",
 "source": "France 24",
@@ -3440,6 +3418,16 @@
 "معاون رئیس تشکیلات خودگردان همچنین از فرانسه و شرکای اروپایی خواست تا برای توقف شهرک‌سازی‌ها، اقدامات الحاقی و آنچه وی تروریسم شهرک‌نشینان خواند، مداخله کنند. او همچنین خواستار آزادسازی فوری درآمدهای مالیاتی بلوکه‌شده فلسطین توسط اسرائیل شد و هشدار داد که تداوم این وضعیت، ارائه خدمات دولتی را با بحران جدی مواجه کرده است."
 ],
 "fingerprint": "04c0264dc20767cce2493ca124711593e8ee9e39611b7656421c56f91c2e6159"
+},
+{
+"id": "284a1dde6f38",
+"source": "Arab News",
+"fa_title": "حمله انصارالله یمن به اسکله بندر جازان عربستان",
+"paras": [
+"ائتلاف به رهبری عربستان سعودی اعلام کرد که نیروهای انصارالله یمن به اسکله‌ای در بندر شهر جازان در جنوب عربستان حمله کرده‌اند. سخنگوی این ائتلاف، سرتیپ ترکی المالکی، این اقدام را تایید کرده است.",
+"پیش از این حمله، سازمان دفاع مدنی عربستان نسبت به وضعیت در جازان هشدار داده بود. جزئیات بیشتری از میزان خسارات یا تلفات احتمالی این حمله تاکنون منتشر نشده است."
+],
+"fingerprint": "f1f400530ab8d0fb0249f2d3690e3b02f1c7867e50a923ea235be9aef4c5d5fe"
 }
 ],
 "uncertain": [
@@ -4183,7 +4171,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797810346.2575579
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
