@@ -1,28 +1,5 @@
 {
 "seen": {
-"459b25977a9e": 1797516940.2103548,
-"6e650e980559": 1797516950.2404356,
-"ff775c1b921f": 1797516950.2404373,
-"e75668dffa66": 1797516950.2404375,
-"7e8592f32dc8": 1797516950.2404382,
-"025260ba46db": 1797516950.2404385,
-"aca17bca86a7": 1797516950.240439,
-"2c8c2e2b2f27": 1797516950.2404394,
-"b5281be7e03d": 1797516950.24044,
-"3d71975176b0": 1797516950.2404401,
-"5798ee505497": 1797516950.2404413,
-"27f3c60544db": 1797516950.2404423,
-"ad1142ddf92b": 1797516950.240443,
-"b76c7eadb935": 1797516950.2404432,
-"fd90ce2f5846": 1797516950.2404437,
-"ea78061183f3": 1797516950.2404444,
-"6cfd36c3bb95": 1797516950.2404447,
-"45037d631704": 1797516950.2404451,
-"062b6d745ebe": 1797516950.2404454,
-"a38ec4f64e4c": 1797516950.2404456,
-"376c4c742419": 1797516950.2404459,
-"8ee8cf21066f": 1797516950.240446,
-"73fa85962f81": 1797516950.2404468,
 "af15fdbc6a2f": 1797517851.7919302,
 "6e998c374e9e": 1797517854.5083075,
 "9a7d414ce9ea": 1797517854.5083086,
@@ -2955,7 +2932,21 @@
 "111c5ce08b29": 1797775279.4354138,
 "437a8e07bc39": 1797775279.4354146,
 "2ecf57a6fd1a": 1797775279.4354148,
-"d0326f16bcec": 1797775279.4354153
+"d0326f16bcec": 1797775279.4354153,
+"a0a29aae0339": 1797776141.7659547,
+"70e92445dc39": 1797776141.7664862,
+"0d7c4ca92606": 1797776190.6231606,
+"0cecb116fcb1": 1797776190.6231613,
+"e6555096f5ac": 1797776190.623162,
+"56a5d797dbd9": 1797776190.6231623,
+"cc241c93b610": 1797776190.623163,
+"a7d687ef0f19": 1797776190.6231632,
+"5a45188fb03b": 1797776190.6231635,
+"0a31ef3b0613": 1797776190.6231642,
+"8a97815d5c38": 1797776190.623165,
+"a59a70d0c0f7": 1797776190.6231654,
+"53f247503976": 1797776190.6231656,
+"cb56446606e1": 1797776190.6231658
 },
 "pending": [
 {
@@ -3107,6 +3098,94 @@
 "added": 1797774337.741719,
 "rank": 5,
 "priority": "normal"
+},
+{
+"id": "cc241c93b610",
+"url": "https://www.haaretz.com/middle-east-news/2026-12-20/ty-article/two-killed-in-vehicle-explosion-west-of-tehran-report-says/000001a2-93a3-d329-a1a6-bbabffbb0000",
+"title": "Two killed in vehicle explosion west of Tehran, report says",
+"summary": "The semi-official Fars news agency described one of the victims as a 'manager of a private knowledge-based company'",
+"ts": 1797775414,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-93ad-deb3-adbe-d7ed003a0001/0a/5e/3311fe67421fba380ef8d6f073fe/879852-2.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797776190.6231437,
+"rank": 0,
+"priority": "normal",
+"update_of": "b9263877ec80",
+"previous_post": {
+"id": "b9263877ec80",
+"fa_title": "انفجار دو خودرو در صفادشت استان تهران با چند کشته و زخمی",
+"paras": [
+"به گزارش خبرگزاری مهر، انفجار دو دستگاه خودرو در صفادشت، واقع در غرب تهران، منجر به کشته و زخمی شدن چند نفر شده است. هنوز علت دقیق این انفجارها مشخص نشده و تحقیقات درباره ابعاد این حادثه ادامه دارد."
+]
+}
+},
+{
+"id": "e6555096f5ac",
+"url": "https://www.jpost.com/middle-east/article-918775",
+"title": "Qassem calls for expulsion of US ambassador as Hezbollah holds largest anti-government rally yet",
+"summary": "The protest was the largest demonstration yet, after nearly three weeks of rallies aimed at forcing the government to reverse decisions outlawing Hezbollah's terrorist activities.",
+"ts": 1797775787,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797776190.6231525,
+"rank": 1,
+"priority": "normal",
+"update_of": "588b9ca2ed36",
+"previous_post": {
+"id": "588b9ca2ed36",
+"fa_title": "برگزاری بزرگترین تجمع ضد دولتی حزب‌الله در بیروت",
+"paras": [
+"هواداران حزب‌الله لبنان در بزرگترین تظاهرات ضد دولتی خود در سه هفته اخیر، با حضور گسترده در مرکز بیروت، علیه تصمیمات کابینه برای خلع سلاح این گروه اعتراض کردند. منابع امنیتی شمار شرکت‌کنندگان را حدود ۲۰۰ هزار نفر برآورد کرده‌اند.",
+"نعیم قاسم، دبیرکل حزب‌الله، در سخنرانی خود ضمن تاکید بر ادامه اعتراضات تا دستیابی به اهداف، خواستار اخراج سفیر آمریکا از لبنان شد و دولت را متهم به تسلیم در برابر فشارهای خارجی کرد.",
+"معترضان در این تجمع با آتش زدن پرچم آمریکا و لگدمال کردن پرچم اسرائیل، مخالفت خود را با سیاست‌های دولت نشان دادند. این در حالی است که نگرانی‌ها از بروز تنش‌های فرقه‌ای در لبنان با توجه به بن‌بست سیاسی موجود افزایش یافته است."
+]
+}
+},
+{
+"id": "a59a70d0c0f7",
+"url": "https://www.newarab.com/news/israel-arrests-57-palestinians-sweeping-west-bank-raids",
+"title": "Israel arrests 57 Palestinians in sweeping West Bank raids",
+"summary": "Israeli forces arrested at least 57 Palestinians across the occupied West Bank on Sunday morning, a day after Israel deployed military reinforcements and imposed widespread restrictions on Palestinian movement throughout the territory. The arrests came amid an intensification of Israeli military operations under the new government of Prime Minister Gadi Eisenkot , with more than 600 Palestinians detained over a ten-day period as of Thursday, according to the Palestinian Prisoners' Society (PPS). Palestinian news agency WAFA reported that Israeli forces arrested 28 Palestinians in Qalqilya governorate, including at least 12 former prisoners, during raids on homes in the city and the nearby towns of Azzun and Immatin. A further 18 Palestinians were detained across Ramallah and Al-Bireh governorate, including 12 in the village of Arura and five in Mazari al-Nubani. An undercover Israeli military unit also arrested a Palestinian man at his home in the village of Kafr Malik, east of Ramallah. In Nablus, Palestinian security sources said Israeli forces arrested 11 Palestinians after raiding and searching homes in several neighbourhoods and a refugee camp. The arrests followed a major Israeli military operation on Saturday that saw more than 50 checkpoints closed across the occupied West Bank, severely disrupting movement between Palestinian cities, towns and villages. Israeli forces blocked roads and sealed entrances to Palestinian communities across several governorates, forcing residents to seek alternative routes and causing widespread traffic congestion. The Israeli military claimed it had received intelligence indicating that a Palestinian attack was being planned, but did not disclose its precise nature. It subsequently claimed to have disrupted the alleged plot while vowing to continue military operations and arrests across the occupied territory. Israeli authorities also said on Friday that they had questioned more than 1,000 Palestinians and arrested around 230 over the preceding week, claiming they were affiliated with Hamas or Palestinian Islamic Jihad. The PPS said the broader arrest campaign had involved extensive raids on Palestinian homes, towns and refugee camps, accompanied by interrogations and tighter military surveillance of local communities. The organisation accused Israeli forces of subjecting detainees to severe beatings and threats, and holding Palestinians in military facilities without adequate protection from the winter cold. It added that most of those detained were subsequently released following hours or days of interrogation. The military operations have coincided with continued Israeli settler violence against Palestinian communities, despite pledges by Eisenkot's government to tackle such attacks. On Saturday, a Palestinian child suffered a fractured hand after Israeli settlers attacked homes in Qaryut, south of Nablus, while two Palestinians were injured in a separate settler attack near the village of Burqa. Israeli settlers also assaulted Palestinian residents and raided homes in Khirbet Masoud, southwest of Jenin, a community that has experienced repeated attacks on residents and agricultural land. Eisenkot's government, which took office on 10 December, has meanwhile continued Israel's settlement expansion, advancing plans for more than 3,000 settlement homes in the occupied West Bank on Wednesday. All Israeli settlements in the occupied West Bank, including East Jerusalem, are illegal under international law.",
+"ts": 1797774968.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797776190.6231563,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "0d7c4ca92606",
+"url": "https://www.jpost.com/middle-east/article-918781",
+"title": "Jordan moves quickly to execute justice for church attack - analysis",
+"summary": "The hangings were carried out in the early hours of Sunday, marking the country’s largest mass execution since March 2017.",
+"ts": 1797775983,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797776190.623158,
+"rank": 3,
+"priority": "normal",
+"update_of": "c6f2289b9040",
+"previous_post": {
+"id": "c6f2289b9040",
+"fa_title": "اعدام سه عامل حمله تیراندازی به کلیسا در اردن",
+"paras": [
+"مقامات اردن سه مرد را به اتهام تیراندازی و حمله به یک کلیسای ارتدوکس شرقی در استان کرک که منجر به کشته شدن ۱۰ نفر و مجروح شدن ده‌ها تن شده بود، به دار آویختند.",
+"این سه نفر که دو برادر و برادر شوهرشان بودند، پس از درگیری مسلحانه با نیروهای امنیتی بازداشت شده و به اتهام اقدامات تروریستی و حمل سلاح محکوم شده بودند.",
+"این اعدام‌ها بخشی از اجرای حکم اعدام ۹ نفر در قالب پنج پرونده تروریستی مجزا بود که بزرگترین اعدام دسته‌جمعی در اردن طی نزدیک به یک دهه اخیر محسوب می‌شود."
+]
+}
 }
 ],
 "ready": [
@@ -3275,7 +3354,7 @@
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 26,
+"gemini-3.1-flash-lite": 27,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 3
