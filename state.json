@@ -1,15 +1,5 @@
 {
 "seen": {
-"19f1765c2beb": 1797467445.9631724,
-"3ecabecbb264": 1797467445.9632258,
-"cb2ea303fa5e": 1797467445.9638076,
-"25c1253500c5": 1797467445.9639347,
-"b78702c384ed": 1797467447.2469714,
-"9576176bfb98": 1797467447.2469733,
-"db3cc151a03a": 1797467447.2469738,
-"a8d93888e462": 1797467447.2469745,
-"a8f121323fff": 1797467447.246975,
-"f7abb1d037a5": 1797467447.246976,
 "b4d2e71bddf7": 1797468335.9593515,
 "f06eace133b5": 1797468336.7364976,
 "6f1febe3a58f": 1797468336.7364986,
@@ -3137,37 +3127,14 @@
 "c93ace895523": 1797725754.3902087,
 "358158ca0366": 1797725754.3902092,
 "dabaa0eeccb8": 1797725754.3902094,
-"0a44da014c10": 1797725754.3902097
+"0a44da014c10": 1797725754.3902097,
+"613edacc8ae5": 1797726674.1731346,
+"dfe033ca689b": 1797726677.5886583,
+"9d03bfa17b23": 1797726677.5886595
 },
 "pending": [],
-"ready": [
-{
-"id": "6ab003b94be6",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-execute-three-men-sentenced-death-over-church-shooting",
-"title": "Jordan to execute three men sentenced to death over Church shooting",
-"summary": "Jordan to execute three men sentenced to death over Church shooting Jordan will soon execute three men sentenced to death for carrying out October’s deadly attack on a church, state media reported on Saturday night. The attack in Karak governorate killed nine people. Witnesses said gunmen opened fire for several minutes during a funeral at a Greek Orthodox place of worship in the village of Hamoud on 23 October. Authorities described it as a terrorist act carried out by extremists and warned such violence would not be tolerated. The men were convicted of offences including ​carrying out fatal terrorist acts, possessing ​weapons and ammunition for terrorist purposes and promoting ⁠the ideology of a terrorist group. Jordan's King Abdullah called for a tough response after the attack and said that terrorists would not be allowed to threaten his country's unity and security. Days after the shooting, Jordan said it carried out airstrikes on southern Syria that killed more than 20 Islamic State militants. Authorities said the strikes targeted what they described as militant hideouts after determining the church attack perpetrators had links to terrorist groups based there. Jordan later acknowledged that its airstrikes on Syria had killed civilians and the two countries agreed ​to form a joint security committee to review the incident and its ​consequences. Reporting by Reuters",
-"ts": 1797724967,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261212__E2C778L__v1__MidRes__PalestinianIsraelConflictWestBank.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797725754.3902032,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "اعدام عاملان حمله تروریستی به کلیسایی در اردن",
-"paras": [
-"رسانه‌های دولتی اردن گزارش دادند که سه عامل حمله مرگبار ماه اکتبر به یک کلیسا در استان کرک، به‌زودی اعدام خواهند شد. این حمله تروریستی که در حین برگزاری مراسم ترحیم در روستای حمود رخ داد، منجر به کشته شدن ۹ نفر شد.",
-"محکومان به اتهاماتی نظیر انجام اقدامات تروریستی، نگهداری غیرقانونی سلاح و ترویج ایدئولوژی گروه‌های افراطی به اعدام محکوم شده‌اند. ملک عبدالله، پادشاه اردن، پس از این حادثه بر لزوم برخورد قاطع با تروریست‌ها تأکید کرده بود.",
-"در پی این حادثه، اردن حملات هوایی علیه مواضع داعش در جنوب سوریه انجام داد که منجر به کشته شدن بیش از ۲۰ شبه‌نظامی شد. اردن بعداً تأیید کرد که این حملات تلفات غیرنظامی نیز داشته و دو کشور برای بررسی این موضوع کمیته امنیتی مشترک تشکیل دادند."
-],
-"format_version": 3,
-"short_format": false
-}
-],
+"ready": [],
 "posted_titles": [
-"Romanian president blames Russia for drone strikes on ships in the Black Sea",
 "IDF says it likely disrupted terror attack plans after overnight West Bank troop surge",
 "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
 "French students 'helped repair Israeli tanks' on school trips",
@@ -3226,7 +3193,8 @@
 "Twenty-nine police wounded as protests against new Israeli govt turns violent",
 "Liberman and Shaked have taken over the Defense Ministry. Next stop: Conquering Likud",
 "Iran claims the US is arming dissidents. Is it true?",
-"Dozens hurt, 20 arrested after Netanyahu’s mass anti-government rally descends into riot"
+"Dozens hurt, 20 arrested after Netanyahu’s mass anti-government rally descends into riot",
+"Jordan to execute three men sentenced to death over Church shooting"
 ],
 "usage": {
 "day": "2026-12-19",
@@ -3234,7 +3202,7 @@
 "gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2,
 "gemini-3.6-flash": 6,
-"gemini-3.1-flash-lite": 86
+"gemini-3.1-flash-lite": 87
 },
 "exhausted": {
 "gemini-3.7-flash": true,
@@ -3262,17 +3230,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "7e023414b057",
-"source": "Al-Monitor",
-"fa_title": "رئیس‌جمهور رومانی روسیه را مسئول حملات پهپادی به کشتی‌های تجاری در دریای سیاه دانست",
-"paras": [
-"نیکوشور دان، رئیس‌جمهور رومانی، اعلام کرد که حملات پهپادی روز جمعه به سه کشتی تجاری در نزدیکی آب‌های سرزمینی این کشور، بدون شک توسط روسیه انجام شده است. به گفته وی، این پهپادها از شبه‌جزیره کریمه پرتاب شده‌اند و مسیرهای پروازی آن‌ها مؤید این موضوع است.",
-"در این حملات، دو کشتی در آب‌های رومانی هدف قرار گرفتند که آتش‌سوزی آن‌ها مهار شده و خدمه آسیبی ندیده‌اند. کشتی سوم در یک مایلی خارج از آب‌های این کشور مورد اصابت قرار گرفت که منجر به زخمی شدن یک ملوان و مفقود شدن کاپیتان کشتی شده است. مقامات رومانیایی این حوادث را بخشی از جنگ ترکیبی مسکو در اروپا می‌دانند.",
-"از ماه اکتبر تاکنون، ۱۸ کشتی در سواحل رومانی و بلغارستان هدف قرار گرفته‌اند که نگرانی‌های امنیتی در جناح شرقی ناتو را افزایش داده است. روسیه بارها هدف قرار دادن کشورهای عضو ناتو را تکذیب کرده و در مقابل، اوکراین را به تشدید تنش‌ها در دریای سیاه متهم می‌کند."
-],
-"fingerprint": "bde8f99422b34a15e970a750f6bb53c554dd46314f52f15d46fbcb0e5583ea08"
-},
 {
 "id": "20c3c3c637ff",
 "source": "Times of Israel",
@@ -3881,6 +3838,17 @@
 "این در حالی است که نتانیاهو در پیامی از راه دور، بر ادامه مبارزه تا سقوط دولت فعلی تأکید کرده است. این ناآرامی‌ها با آتش زدن لاستیک و درگیری‌های فیزیکی همراه بود که منجر به توقف خدمات ریلی در منطقه شد."
 ],
 "fingerprint": "7434fe1ec633f7fd4dc168f60eb60a7d3f1e0da66647c4f721b8545d5231d984"
+},
+{
+"id": "6ab003b94be6",
+"source": "Middle East Eye",
+"fa_title": "اعدام عاملان حمله تروریستی به کلیسایی در اردن",
+"paras": [
+"رسانه‌های دولتی اردن گزارش دادند که سه عامل حمله مرگبار ماه اکتبر به یک کلیسا در استان کرک، به‌زودی اعدام خواهند شد. این حمله تروریستی که در حین برگزاری مراسم ترحیم در روستای حمود رخ داد، منجر به کشته شدن ۹ نفر شد.",
+"محکومان به اتهاماتی نظیر انجام اقدامات تروریستی، نگهداری غیرقانونی سلاح و ترویج ایدئولوژی گروه‌های افراطی به اعدام محکوم شده‌اند. ملک عبدالله، پادشاه اردن، پس از این حادثه بر لزوم برخورد قاطع با تروریست‌ها تأکید کرده بود.",
+"در پی این حادثه، اردن حملات هوایی علیه مواضع داعش در جنوب سوریه انجام داد که منجر به کشته شدن بیش از ۲۰ شبه‌نظامی شد. اردن بعداً تأیید کرد که این حملات تلفات غیرنظامی نیز داشته و دو کشور برای بررسی این موضوع کمیته امنیتی مشترک تشکیل دادند."
+],
+"fingerprint": "047330f2079682c4a5cc7f0b94ae59f124d25a282c11b3c54a139b397c8fcb9f"
 }
 ],
 "uncertain": [
@@ -4625,9 +4593,7 @@
 }
 ],
 "sent_times": [
-1797724870.635743,
-1797725764.3311367,
-1797725766.6758823
+1797726678.2814934
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
