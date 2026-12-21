@@ -1,8 +1,5 @@
 {
 "seen": {
-"a08866a15c12": 1797558353.7936802,
-"19e889c77454": 1797558357.924258,
-"18a695fb61bd": 1797558357.9242594,
 "c056c8e4ed52": 1797559280.7595897,
 "25c8d5f9416f": 1797559280.7595909,
 "d45b9e87258a": 1797559280.7595913,
@@ -2719,12 +2716,13 @@
 "fdef1ef6148e": 1797816651.7043388,
 "cad8cdecfa76": 1797816651.704339,
 "2c5e510daee8": 1797817535.9198923,
-"092952c909fb": 1797817540.617325
+"092952c909fb": 1797817540.617325,
+"a197da4bc7d8": 1797818460.3838766,
+"733aaea3c05f": 1797818460.3838775
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Qassem calls for expulsion of US ambassador as Hezbollah holds largest anti-government rally yet",
 "Two killed in vehicle explosion west of Tehran, report says",
 "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
 "US Senate confirms more than 100 Trump nominees before GOP loses majority",
@@ -2783,11 +2781,12 @@
 "Investigation reveals French students sent to help Israeli army",
 "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
 "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
-"Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - UKMTO"
+"Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - UKMTO",
+"Macron to visit French UN peacekeepers in Lebanon after Israel row: sources"
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 75,
+"gemini-3.1-flash-lite": 77,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
@@ -2820,17 +2819,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "e6555096f5ac",
-"source": "Jerusalem Post",
-"fa_title": "تیراندازی در تجمع حزب‌الله در بیروت با یک کشته و سه زخمی",
-"paras": [
-"در پایان تجمع بزرگ هواداران حزب‌الله در مرکز بیروت، تیراندازی در نزدیکی یک محله سنی‌نشین رخ داد که منجر به کشته شدن یک نفر و زخمی شدن سه تن دیگر شد. این تجمع در اعتراض به تصمیمات دولت برای خلع سلاح حزب‌الله برگزار شده بود.",
-"نعیم قاسم، دبیرکل حزب‌الله، در سخنرانی خود در این مراسم خواستار اخراج مایکل ایسا، سفیر آمریکا از لبنان شد. وی همچنین اقدامات دولت علیه این گروه را تهدیدی وجودی برای جامعه شیعیان لبنان توصیف کرد.",
-"این تجمع که با حضور گسترده هواداران حزب‌الله برگزار شد، نگرانی‌ها از بازگشت درگیری‌های فرقه‌ای در لبنان را تشدید کرده است. مقامات امنیتی لبنان برای مدیریت ترافیک و جلوگیری از تنش‌های بیشتر در پایتخت مستقر شده بودند."
-],
-"fingerprint": "8a2e25d58f1750aa99542bc547969cfd390cbcf9d831e69f84dca1368e3e689c"
-},
 {
 "id": "cc241c93b610",
 "source": "Haaretz",
@@ -3431,6 +3419,16 @@
 "این حوادث در حالی رخ می‌دهد که تردد دریایی در تنگه هرمز، به عنوان یکی از مسیرهای اصلی انتقال انرژی جهان، از زمان مسدود شدن این آبراه توسط ایران در پی حملات آمریکا و اسرائیل در ۲۸ فوریه، با اختلال مواجه شده است."
 ],
 "fingerprint": "b711748d8ec427f43dc77f4b5664bb0a49881370ea88cdfa827d4666325d8813"
+},
+{
+"id": "733aaea3c05f",
+"source": "Arab News",
+"fa_title": "سفر مکرون به لبنان برای دیدار با نیروهای حافظ صلح فرانسوی",
+"paras": [
+"منابع آگاه به خبرگزاری فرانسه اعلام کردند که امانوئل مکرون، رئیس‌جمهور فرانسه، روز دوشنبه برای دیدار با نیروهای حافظ صلح فرانسوی مستقر در لبنان به این کشور سفر خواهد کرد. این سفر در حالی انجام می‌شود که تنش‌ها میان پاریس و تل‌آویو بر سر عملیات نظامی در لبنان افزایش یافته است.",
+"این اقدام یک روز پس از آن صورت می‌گیرد که ژان نوئل بارو، وزیر امور خارجه فرانسه، در سفر خود به سرزمین‌های اشغالی، خواستار خروج نیروهای اسرائیلی از لبنان شد. وی همچنین بر لزوم تقویت نهادها و ارتش لبنان تأکید کرده بود. با وجود گزارش‌ها، دفتر ریاست‌جمهوری فرانسه هنوز این سفر را به‌طور رسمی اعلام نکرده است."
+],
+"fingerprint": "5078d98ab3f93e0e54f8cdc291e8905251c35eb399da7ac8e27d6612300b7cd6"
 }
 ],
 "uncertain": [
@@ -4175,7 +4173,7 @@
 }
 ],
 "sent_times": [
-1797816655.268602
+1797818462.424585
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
