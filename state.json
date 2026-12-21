@@ -1,16 +1,5 @@
 {
 "seen": {
-"5d0ce8e83ad2": 1797588942.6156027,
-"816d7e492037": 1797588948.294024,
-"906a72118f13": 1797588948.2940245,
-"ee6e976061d4": 1797588948.294025,
-"ed2a4ca111c6": 1797588948.2940261,
-"7924ad79636b": 1797588948.294027,
-"c969bcdcab31": 1797588948.2940276,
-"8185cf18c5d7": 1797588948.2940278,
-"e3b8ae3128c5": 1797588948.2940285,
-"1ce89ae9fbcb": 1797588948.2940288,
-"8d91629617b6": 1797588948.2940297,
 "a51d79beabe9": 1797589848.8810227,
 "71116bfae31b": 1797589853.7468476,
 "b9defeae1b35": 1797589853.746849,
@@ -2659,58 +2648,96 @@
 "ada90bdaa8bc": 1797847267.4648447,
 "d0d3869e3c41": 1797847267.4648454,
 "b634b7fc6823": 1797847267.4648454,
-"9ca05e6281cc": 1797847267.4648461
+"9ca05e6281cc": 1797847267.4648461,
+"e362a705a1c5": 1797848151.4414914,
+"f5430df02f12": 1797848151.4414926,
+"c9512424b11b": 1797848151.4414935,
+"c90e347ad424": 1797848151.4414942,
+"40fa34a88e90": 1797848151.4414947,
+"a7af291536d3": 1797848151.441495,
+"971a8531e135": 1797848151.441496,
+"4227772084db": 1797848151.4414964,
+"81d42b8d72c0": 1797848151.4414976,
+"a57985985259": 1797848151.441498
 },
-"pending": [],
-"ready": [
+"pending": [
 {
-"id": "2f01208b5409",
-"url": "https://defence-blog.com/four-kc-46-tankers-lead-f-16-fighter-jets-toward-the-middle-east/",
-"title": "Four KC-46 tankers lead F-16 fighter jets toward the Middle East",
-"summary": "Up to 12 F-16C fighter jets from the District of Columbia Air National Guard appear to be on their way to the Middle East, flying in two groups behind four U.S. Air Force KC-46A tankers that open-source flight trackers followed across the Atlantic and into the Mediterranean on Monday. The movement was first flagged by […]",
-"ts": 1797846831,
+"id": "e362a705a1c5",
+"url": "https://www.jpost.com/middle-east/article-918855",
+"title": "Sisi congratulates Eisenkot on forming gov't, PM calls for Hamas disarmament, Gaza demilitarization",
+"summary": "Eisenkot emphasized Israel and Egypt's shared interest in demilitarizing Gaza, dismantling Hamas's capabilities, and countering extremist groups across the region.",
+"ts": 1797847946,
 "date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4126.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1797847267.4648204,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "اعزام جنگنده‌های اف-۱۶ آمریکا به منطقه با پشتیبانی تانکرهای سوخت‌رسان",
-"paras": [
-"ردیاب‌های پروازی گزارش دادند که دست‌کم ۱۲ فروند جنگنده اف-۱۶ سی متعلق به گارد ملی هوایی واشنگتن، پایگاه خود را به مقصد خاورمیانه ترک کرده‌اند. این جنگنده‌ها در دو گروه پروازی، توسط چهار فروند تانکر سوخت‌رسان کی‌سی-۴۶ ای نیروی هوایی آمریکا همراهی می‌شوند.",
-"مسیر پروازی این اسکادران از جزایر آزور آغاز شده و بر فراز دریای مدیترانه ردیابی شده است. اگرچه نیروی هوایی آمریکا و فرماندهی مرکزی (سنتکام) هنوز به طور رسمی این استقرار را اعلام نکرده‌اند، اما شواهد نشان می‌دهد این جنگنده‌ها در حال حرکت به سمت حوزه عملیاتی سنتکام هستند.",
-"این واحد گارد ملی پیش‌تر نیز در ژانویه ۲۰۲۴ به منطقه اعزام شده بود. تحلیلگران نظامی معتقدند استفاده از تانکرهای سوخت‌رسان در این مسیر، نشانه‌ای از یک عملیات انتقال بلندمدت برای تقویت توان هوایی آمریکا در منطقه است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "e2b7ea8306c7",
-"url": "https://www.jpost.com/middle-east/iran-news/article-918840",
-"title": "Tehran announces third government shutdown this month as Iran struggles to conserve fuel",
-"summary": "Iran’s oil production has suffered due to infrastructure damage inflicted throughout its war with the US and Israel, with exports similarly crippled by US sanctions and a naval blockade.",
-"ts": 1797846632,
-"date_verified": true,
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751655",
+"img": "",
 "source": "Jerusalem Post",
 "country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797847267.4648263,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "سومین تعطیلی سراسری در ایران برای مدیریت بحران انرژی",
-"paras": [
-"دولت ایران اعلام کرد که در راستای تلاش برای صرفه‌جویی در مصرف سوخت و انرژی، روز سه‌شنبه برای سومین بار در ماه جاری تعطیل خواهد بود. سخنگوی دولت، این تصمیمات را برای جلوگیری از اختلال در شبکه توزیع انرژی، به‌ویژه در مناطق شمالی کشور، ضروری دانسته است.",
-"همزمان با این بحران، مجلس شورای اسلامی حمید بوارد را به عنوان وزیر جدید نفت تأیید کرد. وی که پیش‌تر سرپرستی این وزارتخانه را بر عهده داشت، وعده داده است که بیش از ۸۰ درصد از ظرفیت تولید نفت که در جریان جنگ آسیب دیده، ظرف ۴۸ ساعت پس از آغاز به کار رسمی بازسازی شود.",
-"تولید و صادرات نفت ایران به دلیل آسیب‌های زیرساختی ناشی از جنگ و همچنین تحریم‌ها و محاصره دریایی بنادر در تنگه هرمز با چالش‌های جدی روبرو شده است. مقامات دولتی پیش‌تر تعطیلی‌های مشابهی را به دلیل شیوع بیماری و کمبود سوخت برای گرمایش اعمال کرده بودند."
-],
-"format_version": 3,
-"short_format": false
+"added": 1797848151.4414804,
+"rank": 0,
+"priority": "normal"
 },
+{
+"id": "f5430df02f12",
+"url": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+"title": "What We Know About Iran’s Military Budget",
+"summary": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+"ts": 1797847869,
+"date_verified": true,
+"img": "https://static01.nyt.com/images/2026/12/17/multimedia/00int-iran-budget-takeaways-kvfp/00int-iran-budget-takeaways-kvfp-mediumSquareAt3X.jpg",
+"source": "New York Times",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797848151.4414854,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "a7af291536d3",
+"url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+"title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+"summary": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
+"ts": 1797847278,
+"date_verified": true,
+"img": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-russia-weapons-01-pqzt/15int-russia-weapons-01-pqzt-mediumSquareAt3X.jpg",
+"source": "New York Times",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797848151.4414873,
+"rank": 2,
+"priority": "normal"
+},
+{
+"id": "4227772084db",
+"url": "https://www.military.com/air-force-sentinel-nuclear-missile-cost-could-hit-185-billion-more-than-double-estimate",
+"title": "Air Force Sentinel Nuclear Missile Cost Could Hit $185 Billion, More Than Double Estimate",
+"summary": "The U.S. Air Force's new Sentinel nuclear missile program will cost between $155 billion and $185 billion — more than double its original $77.7 billion estimate — according to CNN, citing Air Force Secretary Troy Meink.",
+"ts": 1797847215,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/9987563.jpg",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797848151.4414887,
+"rank": 3,
+"priority": "normal"
+},
+{
+"id": "81d42b8d72c0",
+"url": "https://breakingdefense.com/2026/12/a-year-of-strategic-alliances-conflicts-and-drones-2026-in-review/",
+"title": "In Middle East, a year of strategic alliances, conflicts and drones: 2026 in review",
+"summary": "Despite the fighting, the Middle East also saw two strategic alliances formed: the Mecca Pact and the Badr memorandum.",
+"ts": 1797847200,
+"date_verified": true,
+"img": "",
+"source": "Breaking Defense",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797848151.4414897,
+"rank": 4,
+"priority": "normal"
+}
+],
+"ready": [
 {
 "id": "a217237287ef",
 "url": "https://www.france24.com/en/tv-shows/business/20261221-us-senate-passes-ai-chip-export-control-bill-in-wake-of-nvidia-scandal",
@@ -2835,8 +2862,6 @@
 }
 ],
 "posted_titles": [
-"How the US-Iran war is reshaping regional security",
-"Drone strike halts oil pumping in Basra as IRGC reports tanker blasts in the Strait of Hormuz",
 "Eisenkot's message to Trump: I won't BS you",
 "Bipartisan compromise clears US spy powers renewal, heads to Trump’s desk",
 "150 Israelis have been arrested in anti-Eisenkot protests, including 63 minors",
@@ -2894,12 +2919,14 @@
 "Cargo ships deliver naval helicopter and munitions to Israel",
 "One dead, two injured in Houthi attack on Jazan port",
 "OSINT experts found Russian secret Kholm radar before reveal",
-"Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast"
+"Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
+"Four KC-46 tankers lead F-16 fighter jets toward the Middle East",
+"Tehran announces third government shutdown this month as Iran struggles to conserve fuel"
 ],
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 11,
-"gemini-3.1-flash-lite": 6,
+"gemini-3.1-flash-lite": 7,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -2926,26 +2953,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "3f118e8355fe",
-"source": "Euronews",
-"fa_title": "توقف پمپاژ نفت در بصره در پی حمله پهپادی و گزارش انفجار در نفتکش‌های تنگه هرمز",
-"paras": [
-"در پی حمله پهپادی به یک نفتکش در آب‌های عراق، عملیات پمپاژ نفت خام در بصره به طور موقت متوقف شد. گزارش‌ها حاکی از آن است که ترکش‌های ناشی از این حمله به شناور دوم نیز اصابت کرده است.",
-"همزمان، سپاه پاسداران انقلاب اسلامی از وقوع انفجار و آتش‌سوزی در دو نفتکش دیگر در تنگه هرمز خبر داده است. این حوادث جدید در حالی رخ می‌دهد که پیش‌تر گزارش‌هایی از هدف قرار گرفتن دو نفتکش در بنادر بصره منتشر شده بود."
-],
-"fingerprint": "04cd9ae07398a356f7774a0f4f03d50ebb90c1baaad5c33a48734667e28d3137"
-},
-{
-"id": "2c85ede45004",
-"source": "Axios",
-"fa_title": "پیام گادی آیزنکوت به ترامپ: به دنبال صداقت و بازسازی اعتماد هستم",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در آستانه دیدار با دونالد ترامپ اعلام کرد که اولویت او بازسازی اعتماد و برقراری ارتباط مستقیم و شفاف با دولت آمریکا است. او قصد دارد با پایان دادن به سیاست‌های مبهم دوران نتانیاهو، استراتژی مشترکی برای مقابله با برنامه هسته‌ای ایران تدوین کند.",
-"آیزنکوت بر این باور است که مهار توانمندی هسته‌ای ایران از طریق تخریب زیرساخت‌ها، حذف مواد هسته‌ای یا نظارت‌های سخت‌گیرانه امکان‌پذیر است. وی همچنین قصد دارد ضمن پیگیری طرح صلح ترامپ در غزه، اقداماتی برای کاهش تنش‌ها در کرانه باختری و جلوگیری از فروپاشی تشکیلات خودگردان انجام دهد."
-],
-"fingerprint": "48a4c60ad00bc46ec268cbfe302b9bcb548b1c8f0ab7c844f44a2ea13d7d11ae"
-},
 {
 "id": "edc75d46da8f",
 "source": "Al Jazeera",
@@ -3547,6 +3554,28 @@
 "این انفجار که در اوت ۲۰۲۰ رخ داد، منجر به کشته شدن بیش از ۲۲۰ نفر، مجروح شدن هزاران تن و تخریب بخش‌های وسیعی از پایتخت لبنان شد. با گذشت سال‌ها، این نخستین اقدام جدی برای بازخواست مقامات ارشد در این پرونده محسوب می‌شود."
 ],
 "fingerprint": "733348d344f6948dd769f5865c670cef5dff8e36dde28006ff271127e7d36cf0"
+},
+{
+"id": "2f01208b5409",
+"source": "Defence Blog",
+"fa_title": "اعزام جنگنده‌های اف-۱۶ آمریکا به منطقه با پشتیبانی تانکرهای سوخت‌رسان",
+"paras": [
+"ردیاب‌های پروازی گزارش دادند که دست‌کم ۱۲ فروند جنگنده اف-۱۶ سی متعلق به گارد ملی هوایی واشنگتن، پایگاه خود را به مقصد خاورمیانه ترک کرده‌اند. این جنگنده‌ها در دو گروه پروازی، توسط چهار فروند تانکر سوخت‌رسان کی‌سی-۴۶ ای نیروی هوایی آمریکا همراهی می‌شوند.",
+"مسیر پروازی این اسکادران از جزایر آزور آغاز شده و بر فراز دریای مدیترانه ردیابی شده است. اگرچه نیروی هوایی آمریکا و فرماندهی مرکزی (سنتکام) هنوز به طور رسمی این استقرار را اعلام نکرده‌اند، اما شواهد نشان می‌دهد این جنگنده‌ها در حال حرکت به سمت حوزه عملیاتی سنتکام هستند.",
+"این واحد گارد ملی پیش‌تر نیز در ژانویه ۲۰۲۴ به منطقه اعزام شده بود. تحلیلگران نظامی معتقدند استفاده از تانکرهای سوخت‌رسان در این مسیر، نشانه‌ای از یک عملیات انتقال بلندمدت برای تقویت توان هوایی آمریکا در منطقه است."
+],
+"fingerprint": "a8bba718fcf7d11c247414c79d65e71deec528ce71af1f43f741641ee70c6d56"
+},
+{
+"id": "e2b7ea8306c7",
+"source": "Jerusalem Post",
+"fa_title": "سومین تعطیلی سراسری در ایران برای مدیریت بحران انرژی",
+"paras": [
+"دولت ایران اعلام کرد که در راستای تلاش برای صرفه‌جویی در مصرف سوخت و انرژی، روز سه‌شنبه برای سومین بار در ماه جاری تعطیل خواهد بود. سخنگوی دولت، این تصمیمات را برای جلوگیری از اختلال در شبکه توزیع انرژی، به‌ویژه در مناطق شمالی کشور، ضروری دانسته است.",
+"همزمان با این بحران، مجلس شورای اسلامی حمید بوارد را به عنوان وزیر جدید نفت تأیید کرد. وی که پیش‌تر سرپرستی این وزارتخانه را بر عهده داشت، وعده داده است که بیش از ۸۰ درصد از ظرفیت تولید نفت که در جریان جنگ آسیب دیده، ظرف ۴۸ ساعت پس از آغاز به کار رسمی بازسازی شود.",
+"تولید و صادرات نفت ایران به دلیل آسیب‌های زیرساختی ناشی از جنگ و همچنین تحریم‌ها و محاصره دریایی بنادر در تنگه هرمز با چالش‌های جدی روبرو شده است. مقامات دولتی پیش‌تر تعطیلی‌های مشابهی را به دلیل شیوع بیماری و کمبود سوخت برای گرمایش اعمال کرده بودند."
+],
+"fingerprint": "d33e82a0711d2118ffeb4c572f257fe1fd0ee7466bd0318c12f673d3533e9a1b"
 }
 ],
 "uncertain": [
@@ -4291,9 +4320,9 @@
 }
 ],
 "sent_times": [
-1797846517.2676256,
-1797846519.644313,
-1797847337.7154777
+1797847337.7154777,
+1797848151.940531,
+1797848154.5435474
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
