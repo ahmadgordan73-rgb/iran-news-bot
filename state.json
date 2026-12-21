@@ -2721,7 +2721,13 @@
 "5c8e64b890cf": 1797894970.5190778,
 "8429f0c655a8": 1797894970.5190785,
 "a0f52f7a0631": 1797894970.5190792,
-"f105f20b578c": 1797894970.5190797
+"f105f20b578c": 1797894970.5190797,
+"be23f229908f": 1797895852.125385,
+"4facbe4cb863": 1797895854.830586,
+"b87f2afce229": 1797895854.8305879,
+"1537449fa1fd": 1797895854.8305886,
+"2020b5b3c73f": 1797895854.8305893,
+"6981e91d5200": 1797895854.8305898
 },
 "pending": [
 {
@@ -2897,6 +2903,30 @@
 "added": 1797894970.5190732,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "2020b5b3c73f",
+"url": "https://www.timesofisrael.com/4-arrested-for-throwing-molotov-cocktail-rocks-at-police-in-riot-blocking-jerusalem-entrance/",
+"title": "4 arrested for throwing Molotov cocktail, rocks at police in riot blocking Jerusalem entrance",
+"summary": "Police say rioters threw glass bottles amid 'unrestrained violence' against cops; 2 minors detained for allegedly blocking roads near Yair Golan's home; woman accused of punching cop released to house arrest",
+"ts": 1797894898.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797895854.8305805,
+"rank": 0,
+"priority": "normal",
+"update_of": "27a6e03c9622",
+"previous_post": {
+"id": "27a6e03c9622",
+"fa_title": "بازداشت معترضان در پی پرتاب کوکتل مولوتف به پلیس اسرائیل",
+"paras": [
+"پلیس اسرائیل از بازداشت هفت نفر در جریان اعتراضات ضد دولتی خبر داد. چهار نفر از این افراد در بیت‌المقدس، جایی که معترضان ورودی شهر را مسدود کرده بودند، و سه نفر دیگر در نزدیکی خانه یائیر گولان، وزیر امنیت عمومی، بازداشت شدند.",
+"در این ناآرامی‌ها یک کوکتل مولوتف به سمت نیروهای پلیس پرتاب شد."
+]
+}
 }
 ],
 "ready": [
@@ -3045,7 +3075,7 @@
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 52,
+"gemini-3.1-flash-lite": 53,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
