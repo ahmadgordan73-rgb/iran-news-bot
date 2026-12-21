@@ -1,9 +1,5 @@
 {
 "seen": {
-"175d014a25ba": 1797564648.5599449,
-"0d822f5d0706": 1797564652.1385472,
-"70b91d7aa5f1": 1797564652.1385489,
-"69f3703cc913": 1797564652.138549,
 "f49a79010212": 1797565547.3289113,
 "77ef9b334938": 1797565547.3289132,
 "ac868407de2b": 1797566459.6372168,
@@ -2642,38 +2638,17 @@
 "fc543559660a": 1797822943.0407147,
 "562017ce1d48": 1797822947.7053318,
 "1a5adfdf868e": 1797822947.705333,
-"90fbeee20f03": 1797822947.7053342
+"90fbeee20f03": 1797822947.7053342,
+"b33391a7cfd0": 1797823846.4821508,
+"7918c93d47fc": 1797823846.4821775,
+"d8890c5c9c1a": 1797823849.1375391,
+"d7b6e02a5ff8": 1797823849.1375399,
+"854d27f8460d": 1797823849.1375406,
+"1127c75188d9": 1797823849.1375413
 },
 "pending": [],
-"ready": [
-{
-"id": "f13ee9cc9684",
-"url": "https://www.asianmilitaryreview.com/2026/12/japans-ruling-parties-back-new-defense-export-promotion-body-but-major-hurdles-remain-nsbt/",
-"title": "Japan’s Ruling Parties Back New Defense Export Promotion Body, but Major Hurdles Remain",
-"summary": "On November 17, Japan’s ruling Liberal Democratic Party (LDP) and its junior coalition partner, the Japan Innovation Party (JIP), reached an agreement to proceed with government proposals to establish a state-backed body tasked with promoting Japanese defense exports.[1] The proposed body is expected to implement a Japanese version of the U.S. Foreign Military Sales (FMS) […] The post Japan’s Ruling Parties Back New Defense Export Promotion Body, but Major Hurdles Remain appeared first on Asian Military Review .",
-"ts": 1797818824,
-"date_verified": true,
-"img": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/nsbt-261221-1.jpg",
-"source": "Asian Military Review",
-"country": "هنگ‌کنگ",
-"lang": "انگلیسی",
-"added": 1797822031.0178895,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "توافق احزاب حاکم ژاپن برای ایجاد نهاد ترویج صادرات دفاعی",
-"paras": [
-"احزاب حاکم ژاپن برای تأسیس یک نهاد دولتی جهت ترویج صادرات تجهیزات دفاعی به توافق رسیدند. این سازمان با الگوبرداری از برنامه فروش نظامی خارجی آمریکا، وظیفه مدیریت صادرات تجهیزات دفاعی ژاپن به کشورهای دیگر را بر عهده خواهد داشت.",
-"با این حال، چالش‌های متعددی از جمله اختلاف بر سر بودجه دفاعی میان وزارت دارایی و وزارت دفاع ژاپن وجود دارد. وزارت دارایی پیشنهاد بودجه‌ای کمتر از انتظارات مقامات دفاعی را مطرح کرده که می‌تواند بر توانایی عملیاتی این نهاد جدید تأثیر بگذارد.",
-"علاوه بر مسائل مالی، ابهامات در مورد تقسیم وظایف میان این نهاد جدید و کارگروه انتقال تجهیزات دفاعی باقی است. دولت ژاپن باید تا پایان سال جاری میلادی، ساختار نهایی و بودجه این سازمان را در چارچوب بازنگری راهبردی خود مشخص کند."
-],
-"format_version": 3,
-"short_format": false
-}
-],
+"ready": [],
 "posted_titles": [
-"Iran’s Assembly of Experts threatens Khamenei critics after former president calls for reform",
-"Israeli FM calls French recognition of Palestinian state ‘mistake’",
 "Iraqi, Kurdish authorities agree to coordinate international border security",
 "Israel arrests 57 Palestinians in sweeping West Bank raids",
 "Yemeni forces say they seized key positions near Houthi-besieged Taiz",
@@ -2731,11 +2706,13 @@
 "Saudi-led coalition releases video of Houthi missile interceptions",
 "Singapore rolls out its first F-35B fighter",
 "Japan’s Ruling Parties Back New Defense Export Promotion Body, but Major Hurdles Remain",
-"Iraq is showing Israel the lesson it needs to Apply in Lebanon"
+"Iraq is showing Israel the lesson it needs to Apply in Lebanon",
+"Iran imported gold at start of conflict in preparation for weathering economic blockade - report",
+"Japan’s Ruling Parties Back New Defense Export Promotion Body, but Major Hurdles Remain"
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 85,
+"gemini-3.1-flash-lite": 87,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
@@ -2768,26 +2745,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "9f9913388ee1",
-"source": "Arab News",
-"fa_title": "لاپید شناسایی کشور فلسطین توسط فرانسه را اشتباه خواند",
-"paras": [
-"یائیر لاپید، وزیر امور خارجه اسرائیل، در جریان دیدار با همتای فرانسوی خود در اورشلیم، اقدام پاریس در به رسمیت شناختن کشور مستقل فلسطین را یک اشتباه یک‌جانبه توصیف کرد."
-],
-"fingerprint": "96b81b040db8d45459e12f29599e884839ad7d91742f9c2244e4c7fccbb1574f"
-},
-{
-"id": "64f69eb3b84b",
-"source": "Al-Monitor",
-"fa_title": "توافق بغداد و اقلیم کردستان برای هماهنگی امنیتی در مرزهای بین‌المللی",
-"paras": [
-"دفتر نخست‌وزیری عراق اعلام کرد بغداد و مقامات اقلیم کردستان برای هماهنگی عملیات‌های امنیتی در امتداد مرزهای بین‌المللی، از جمله بخش‌های واقع در اقلیم، به توافق رسیده‌اند. این اقدام در راستای تلاش‌های دولت مرکزی برای گسترش حاکمیت خود بر سراسر کشور صورت می‌گیرد.",
-"بر اساس این طرح، یک مرکز فرماندهی و هماهنگی مشترک با مشارکت وزارتخانه‌های کشور فدرال و اقلیم، و همچنین نیروهای پیشمرگه تشکیل می‌شود که عملیات میدانی آن تحت هدایت ارتش و زیر نظر فرمانده کل نیروهای مسلح عراق خواهد بود؛ یک کمیته فنی نیز نحوه همکاری‌ها را تعیین می‌کند.",
-"این توافق در شرایطی حاصل می‌شود که دادگاه عالی عراق پیش‌تر بر صلاحیت بغداد در استقرار نیرو در تمام مرزها تاکید کرده بود. همچنین دولت عراق با هدف تثبیت اقتدار ملی، کنترل گذرگاه‌ها و میادین نفتی را دنبال می‌کند و اخیراً اقداماتی را برای عقب‌نشینی برخی گردان‌های کتائب حزب‌الله به اجرا گذاشته است."
-],
-"fingerprint": "6d14ea5cc09acb5e19188fbf51aae2c83dacf9b48b9bd2acc792eb4a9236138e"
-},
 {
 "id": "a59a70d0c0f7",
 "source": "The New Arab",
@@ -3381,6 +3338,28 @@
 "گزارش‌های رسانه‌ای با اشاره به وضعیت جرف الصخر، این منطقه را نمونه‌ای از چگونگی تثبیت حضور گروه‌های مقاومت در مناطق استراتژیک می‌دانند که دولت‌های متوالی عراق نیز نتوانسته‌اند نفوذ خود را در آن اعمال کنند."
 ],
 "fingerprint": "e8875cb018da434a63e9428ad17d158023354bdb65905fde8dcaae8a3ea44306"
+},
+{
+"id": "d7b6e02a5ff8",
+"source": "Jerusalem Post",
+"fa_title": "تلاش ایران برای دور زدن تحریم‌ها با واردات گسترده طلا",
+"paras": [
+"گزارش‌های گمرکی نشان می‌دهد که ایران در ماه‌های ابتدایی درگیری با آمریکا و اسرائیل، ده‌ها میلیون دلار طلا وارد کرده است. بر اساس گزارش نیویورک‌تایمز، دولت ایران، شرکت‌های نفتی و نهادهای وابسته به رهبری، بیش از یک میلیارد دلار طلا برای بانک مرکزی و مجموعه‌های اقتصادی تحت کنترل خود خریداری کرده‌اند.",
+"رضا غیبی، مقام سابق دولتی، تأکید کرده است که جمهوری اسلامی با هدف مقابله با تحریم‌های اقتصادی آمریکا، سیاست دریافت طلا در ازای فروش کالا و استفاده از آن برای واردات را در پیش گرفته است. چین و ترکیه به عنوان منابع اصلی تأمین این طلاها معرفی شده‌اند؛ به‌طوری که در اوایل سال ۲۰۲۵، حدود ۳۷۰ میلیون دلار طلا از چین به ایران ارسال شده و بخش عمده‌ای از واردات طلا نیز از مبدأ ترکیه بوده است.",
+"در همین حال، مقامات امنیتی آمریکا بررسی گزینه بمباران ذخایر طلای ایران را مد نظر قرار داده بودند که این گفتگوها متوقف شد. همچنین گزارش‌ها حاکی از آن است که اسرائیل یک دلال سوری طلا را به اتهام مبادله ارز دیجیتال با حساب‌های مرتبط با نیروهای نیابتی ایران و توزیع معاملات غیرقانونی طلا، در فهرست نظارت ضدتروریستی خود قرار داده است."
+],
+"fingerprint": "460c964f2169c76d2afb024bf939233ad7e2d822a0096ccbf7a5a72eab597bf2"
+},
+{
+"id": "f13ee9cc9684",
+"source": "Asian Military Review",
+"fa_title": "توافق احزاب حاکم ژاپن برای ایجاد نهاد ترویج صادرات دفاعی",
+"paras": [
+"احزاب حاکم ژاپن برای تأسیس یک نهاد دولتی جهت ترویج صادرات تجهیزات دفاعی به توافق رسیدند. این سازمان با الگوبرداری از برنامه فروش نظامی خارجی آمریکا، وظیفه مدیریت صادرات تجهیزات دفاعی ژاپن به کشورهای دیگر را بر عهده خواهد داشت.",
+"با این حال، چالش‌های متعددی از جمله اختلاف بر سر بودجه دفاعی میان وزارت دارایی و وزارت دفاع ژاپن وجود دارد. وزارت دارایی پیشنهاد بودجه‌ای کمتر از انتظارات مقامات دفاعی را مطرح کرده که می‌تواند بر توانایی عملیاتی این نهاد جدید تأثیر بگذارد.",
+"علاوه بر مسائل مالی، ابهامات در مورد تقسیم وظایف میان این نهاد جدید و کارگروه انتقال تجهیزات دفاعی باقی است. دولت ژاپن باید تا پایان سال جاری میلادی، ساختار نهایی و بودجه این سازمان را در چارچوب بازنگری راهبردی خود مشخص کند."
+],
+"fingerprint": "8509c449d687fdc6f83624c7e9137e00505fb670c0c9f92439c31e8ad0383589"
 }
 ],
 "uncertain": [
@@ -4125,9 +4104,8 @@
 }
 ],
 "sent_times": [
-1797822081.462307,
-1797822083.8948064,
-1797822950.567282
+1797823852.0220351,
+1797823854.4190152
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
