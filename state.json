@@ -1,12 +1,5 @@
 {
 "seen": {
-"f985ca4667d2": 1797583546.0811925,
-"e77d8970fa03": 1797583546.0811934,
-"d3b1e2511043": 1797583546.0811937,
-"64fe25e301f6": 1797583546.0811946,
-"5356b41b2ec1": 1797583546.081195,
-"01cd84fd7f07": 1797583546.0811958,
-"9f5114233f0f": 1797583546.0811968,
 "ee0e17c23547": 1797584455.912913,
 "b263fc68f7f0": 1797584455.9134576,
 "517477104040": 1797584458.8642392,
@@ -2633,37 +2626,28 @@
 "bd0107b9e9d8": 1797841854.201564,
 "c572de19979a": 1797841854.2015643,
 "254805639631": 1797841854.2015648,
-"cb61b20e8aa3": 1797841854.2015653
+"cb61b20e8aa3": 1797841854.2015653,
+"5727cdfbdc0b": 1797842742.1260185,
+"edacf910dcac": 1797842746.0041695,
+"634723c21d4f": 1797842746.0041707,
+"891c65175740": 1797842746.0041714,
+"22ed323aeb51": 1797842746.0041726,
+"e9dcdc3aff8c": 1797842746.004173,
+"cd648f57e6c1": 1797842746.0041733,
+"f21515c8c328": 1797842746.004174,
+"f5993cb2890c": 1797842746.004175,
+"12b18e407758": 1797842746.0041754,
+"a5b1f4580309": 1797842746.0041757,
+"52bba7611d91": 1797842746.0041761,
+"dd5969e2b027": 1797842746.0041764,
+"5274dd858998": 1797842746.0041769,
+"d8d183613099": 1797842746.0041773,
+"02b9bf31ba8e": 1797842746.0041778,
+"143a2ec0a704": 1797842746.0041783
 },
 "pending": [],
-"ready": [
-{
-"id": "bd0107b9e9d8",
-"url": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
-"title": "How Israel turned Jordan’s water scarcity into political dependency",
-"summary": "Decades of water appropriation and unequal agreements have compounded Jordan’s natural water scarcity.",
-"ts": 1797839894,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2023/09/AP17352428176480-1695750365.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797841854.201558,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "بررسی ابعاد وابستگی آبی اردن به اسرائیل پس از پیمان وادی عربه",
-"paras": [
-"کنترل منابع آبی از ابزارهای اصلی توسعه منطقه‌ای اسرائیل بوده است. پس از جنگ ۱۹۶۷، اسرائیل تسلط کامل بر بخش‌های شمالی حوضه رود اردن و دریاچه طبریا پیدا کرد که منجر به کاهش شدید جریان سالانه رود اردن شد.",
-"پیمان صلح وادی عربه در سال ۱۹۹۴ ساختار عدم توازن در بهره‌برداری از منابع آبی را جنبه قانونی بخشید. بر اساس ماده ۶ و ضمیمه دوم این پیمان، تقسیم‌بندی نابرابری در سهم‌خواهی از منابع آبی رودخانه‌های اردن و یرموک بر اردن تحمیل شد.",
-"کاهش جریان رودخانه یرموک از ۲۲۹ میلیون متر مکعب در دهه ۱۹۸۰ به ۱۴.۴۷ میلیون متر مکعب در سال ۲۰۲۴، بحران وابستگی شدید آبی اردن به طرف اسرائیلی را عمیق‌تر کرده است."
-],
-"format_version": 3,
-"short_format": false
-}
-],
+"ready": [],
 "posted_titles": [
-"Dahlan spokesperson dismisses Hamas-linked report on faction involvement in Gaza police training",
 "Yemeni forces claim key positions seized near Houthi-besieged Taiz",
 "Nepalese FM visits UN base after deadly Israeli strike",
 "What Oil Markets Got Wrong Twice About Hormuz In 2026",
@@ -2722,11 +2706,12 @@
 "Mount Sabir: The battle with the Houthis over the fate of Taiz",
 "What will Israel's Eisenkot seek in his first meeting with Trump",
 "Iran’s security establishment is taking over rationing and losing cover",
-"Iraq prepares for return of displaced families to Jurf Al-Sakhr amid militia tensions"
+"Iraq prepares for return of displaced families to Jurf Al-Sakhr amid militia tensions",
+"How Israel turned Jordan’s water scarcity into political dependency"
 ],
 "usage": {
 "day": "2026-12-21",
-"gemini-3.5-flash-lite": 4,
+"gemini-3.5-flash-lite": 6,
 "gemini-3.1-flash-lite": 2,
 "gemini-3.6-flash": 1
 },
@@ -2747,19 +2732,10 @@
 },
 "last_alert": 1797674880.8797328,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "e8a6c3ba5c33",
-"source": "Arab News",
-"fa_title": "تصرف مواضع راهبردی در اطراف تعز توسط نیروهای دولتی یمن",
-"paras": [
-"نیروهای مسلح یمن اعلام کردند که در مواضع اطراف شهر تعز پیشروی کرده و چندین ارتفاع راهبردی را به کنترل خود درآورده‌اند. سخنگوی نظامی یمن تاکید کرد که نیروهای دولتی از حالت دفاعی به تهاجمی تغییر موضع داده و تلا‌ش‌های انصارالله یمن برای نفوذ در جبهه غربی را ناکام گذاشته‌اند."
-],
-"fingerprint": "c8f0569af0861b69f25cbde65da1ba38288b9748b32d87712a23672314afe98a"
-},
 {
 "id": "335fe69aa257",
 "source": "The New Arab",
@@ -3365,6 +3341,17 @@
 "سپهبد عبدالأمیر الشمری، رئیس دفتر فرمانده کل نیروهای مسلح عراق اعلام کرد غربالگری امنیتی خانواده‌های متقاضی بازگشت از روز دوشنبه آغاز می‌شود و ارزیابی منطقه جهت پاک‌سازی ادامه دارد."
 ],
 "fingerprint": "0fc73fe21fb2381df74ccdfd8588800380971b7df45510f8f9caaf615806f0b0"
+},
+{
+"id": "bd0107b9e9d8",
+"source": "Al Jazeera",
+"fa_title": "بررسی ابعاد وابستگی آبی اردن به اسرائیل پس از پیمان وادی عربه",
+"paras": [
+"کنترل منابع آبی از ابزارهای اصلی توسعه منطقه‌ای اسرائیل بوده است. پس از جنگ ۱۹۶۷، اسرائیل تسلط کامل بر بخش‌های شمالی حوضه رود اردن و دریاچه طبریا پیدا کرد که منجر به کاهش شدید جریان سالانه رود اردن شد.",
+"پیمان صلح وادی عربه در سال ۱۹۹۴ ساختار عدم توازن در بهره‌برداری از منابع آبی را جنبه قانونی بخشید. بر اساس ماده ۶ و ضمیمه دوم این پیمان، تقسیم‌بندی نابرابری در سهم‌خواهی از منابع آبی رودخانه‌های اردن و یرموک بر اردن تحمیل شد.",
+"کاهش جریان رودخانه یرموک از ۲۲۹ میلیون متر مکعب در دهه ۱۹۸۰ به ۱۴.۴۷ میلیون متر مکعب در سال ۲۰۲۴، بحران وابستگی شدید آبی اردن به طرف اسرائیلی را عمیق‌تر کرده است."
+],
+"fingerprint": "d6847fa335704295b6d5488a3f6536dfd7a07dc1f85a53ca74b9ac225a1db765"
 }
 ],
 "uncertain": [
@@ -4109,9 +4096,9 @@
 }
 ],
 "sent_times": [
-1797841218.792432,
 1797842020.711128,
-1797842023.1333253
+1797842023.1333253,
+1797842756.9226575
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
