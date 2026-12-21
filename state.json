@@ -1,13 +1,5 @@
 {
 "seen": {
-"6b132e68ad69": 1797556545.2878458,
-"27165ee774a9": 1797556545.2878468,
-"cc316dfdf089": 1797556545.2878473,
-"2c5e510daee8": 1797556545.2878478,
-"32ba06920a51": 1797556545.2878478,
-"17534cad3896": 1797556545.287848,
-"e2cd750e16d4": 1797556545.2878482,
-"efef23f7a294": 1797557455.709317,
 "a08866a15c12": 1797558353.7936802,
 "19e889c77454": 1797558357.924258,
 "18a695fb61bd": 1797558357.9242594,
@@ -2717,12 +2709,19 @@
 "94dd4fd32351": 1797814880.7445364,
 "0ca54fc11027": 1797815739.5400178,
 "c6f72aef8637": 1797815741.4785957,
-"68adb24e8359": 1797815741.4785974
+"68adb24e8359": 1797815741.4785974,
+"85fce92ddad9": 1797816646.9055047,
+"b4c391187d37": 1797816646.905541,
+"d5c1c824c8a2": 1797816651.7043355,
+"827610ded4d8": 1797816651.7043364,
+"1f0fd054b32c": 1797816651.7043371,
+"e64ab3bf7db7": 1797816651.704338,
+"fdef1ef6148e": 1797816651.7043388,
+"cad8cdecfa76": 1797816651.704339
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Gunfire wounds several near Hezbollah rally in Beirut, security officials say",
 "Qassem calls for expulsion of US ambassador as Hezbollah holds largest anti-government rally yet",
 "Two killed in vehicle explosion west of Tehran, report says",
 "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
@@ -2781,11 +2780,12 @@
 "Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says",
 "Investigation reveals French students sent to help Israeli army",
 "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
-"Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says"
+"Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
+"Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - UKMTO"
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 72,
+"gemini-3.1-flash-lite": 74,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
@@ -2818,16 +2818,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "3db7443e55b4",
-"source": "Arab News",
-"fa_title": "وقوع تیراندازی در حاشیه تجمع حزب‌الله در بیروت",
-"paras": [
-"منابع امنیتی لبنان گزارش دادند که در جریان تجمع هواداران حزب‌الله در بیروت، تیراندازی رخ داده است. این حادثه در نزدیکی یکی از محله‌های سنی‌نشین پایتخت به وقوع پیوسته و منجر به مجروح شدن تعدادی از افراد شده است.",
-"این رخداد در حالی صورت می‌گیرد که نگرانی‌ها از افزایش تنش‌های فرقه‌ای در لبنان به دلیل بن‌بست سیاسی و تجمعات اخیر در این کشور افزایش یافته است."
-],
-"fingerprint": "b6f924b9e82e13c2fbad6815ecab5d84b049d620a2d3b2d2cf51b0eb0a4c7f2f"
-},
 {
 "id": "e6555096f5ac",
 "source": "Jerusalem Post",
@@ -3428,6 +3418,17 @@
 "بر اساس ادعای کی‌یف، این حملات منجر به قطع تمامی مسیرهای ارتباطی میان روسیه و شبه‌جزیره کریمه شده است."
 ],
 "fingerprint": "5ecdcf123b5fb6f0461de8b7334084317e116fc9d3889c1d408cc3972d8dd77c"
+},
+{
+"id": "d5c1c824c8a2",
+"source": "Jerusalem Post",
+"fa_title": "حمله با پرتابه‌های ناشناس به دو کشتی در تنگه هرمز",
+"paras": [
+"سازمان عملیات تجارت دریایی بریتانیا (UKMTO) روز دوشنبه گزارش داد که دو کشتی شامل یک کشتی فله‌بر و یک نفتکش در حوادثی جداگانه در تنگه هرمز هدف پرتابه‌های ناشناس قرار گرفته‌اند.",
+"بر اساس این گزارش، اصابت پرتابه به بخش راست کشتی فله‌بر منجر به وقوع آتش‌سوزی در آن شده است. در حادثه‌ای دیگر، نفتکش مذکور نیز از ناحیه دماغه هدف قرار گرفت که این برخورد نیز باعث آتش‌سوزی شد، اما حریق مهار شده و تلفات جانی یا آسیب زیست‌محیطی گزارش نشده است.",
+"این حوادث در حالی رخ می‌دهد که تردد دریایی در تنگه هرمز، به عنوان یکی از مسیرهای اصلی انتقال انرژی جهان، از زمان مسدود شدن این آبراه توسط ایران در پی حملات آمریکا و اسرائیل در ۲۸ فوریه، با اختلال مواجه شده است."
+],
+"fingerprint": "b711748d8ec427f43dc77f4b5664bb0a49881370ea88cdfa827d4666325d8813"
 }
 ],
 "uncertain": [
@@ -4172,8 +4173,7 @@
 }
 ],
 "sent_times": [
-1797814883.643597,
-1797814886.4413435
+1797816655.268602
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
