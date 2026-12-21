@@ -1,20 +1,5 @@
 {
 "seen": {
-"13e7e90c400c": 1797554766.8564494,
-"c698d870cbc4": 1797554766.8564513,
-"0aa0330bd9b5": 1797554766.8564517,
-"0ca54fc11027": 1797554766.856452,
-"96bff36a4352": 1797554766.856453,
-"dc581d741684": 1797555652.1554618,
-"e588fdfa25e3": 1797555657.0020442,
-"827fda0e4630": 1797555657.002045,
-"4b428acf1bcb": 1797555657.0020459,
-"c7ad26015a5e": 1797555657.002046,
-"708834ad3c72": 1797555657.0020463,
-"e80d4bd0dd38": 1797555657.0020468,
-"b5b4a1442e6f": 1797555657.0020473,
-"03c63dd3fbdc": 1797555657.0020475,
-"808f45b522c0": 1797555657.0020483,
 "85fce92ddad9": 1797556539.4417608,
 "b4c391187d37": 1797556539.4418023,
 "6b132e68ad69": 1797556545.2878458,
@@ -2724,13 +2709,18 @@
 "e04ec88e9adc": 1797813070.4146101,
 "ee05d4cd4a97": 1797813070.4146123,
 "3ebbc269a099": 1797813070.4146132,
-"8123446599a4": 1797813963.5280259
+"8123446599a4": 1797813963.5280259,
+"7658b6c5bac4": 1797814875.8921044,
+"87e7ac1568e9": 1797814880.7444966,
+"03ff89c4aab0": 1797814880.7444983,
+"3844d48d3a34": 1797814880.7444987,
+"8f415ec2132e": 1797814880.7444994,
+"d045f14689c6": 1797814880.7445006,
+"94dd4fd32351": 1797814880.7445364
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israel's schools to dedicate week to combating violence amid attacks on Arabs",
-"Drones target 2 tankers at Iraq's Basra ports; UKMTO reports vessel struck south of Al-Faw",
 "Gunfire wounds several near Hezbollah rally in Beirut, security officials say",
 "Qassem calls for expulsion of US ambassador as Hezbollah holds largest anti-government rally yet",
 "Two killed in vehicle explosion west of Tehran, report says",
@@ -2788,11 +2778,13 @@
 "Hussein al-Sheikh urges French FM to push Gaza phase two, release PA tax funds",
 "Pier at Jazan port attacked by Houthis: Coalition",
 "Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says",
-"Investigation reveals French students sent to help Israeli army"
+"Investigation reveals French students sent to help Israeli army",
+"Hezbollah chief Naim Qassem says 10,000 killed by Israel",
+"Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says"
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 69,
+"gemini-3.1-flash-lite": 71,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
@@ -2825,24 +2817,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "29e52c5140c6",
-"source": "Haaretz",
-"fa_title": "اختصاص یک هفته آموزشی به مبارزه با خشونت در مدارس اسرائیل",
-"paras": [
-"در پی افزایش خشونت‌های گروه‌های راست‌گرا علیه اعراب، عدی آلتشولر، وزیر آموزش اسرائیل، به کادر آموزشی مدارس عمومی دستور داد که هفته جدید درسی را با آموزش‌های ضد خشونت آغاز کرده و فعالیت‌های آموزشی این هفته را به این موضوع اختصاص دهند."
-],
-"fingerprint": "07cad4a1f5ffe05e282b6271f601012824f222bbc8ea7d0fa9dcd6a18eae2a14"
-},
-{
-"id": "16609c6aabe6",
-"source": "Arab News",
-"fa_title": "هدف قرار گرفتن دو نفتکش در بنادر بصره عراق با پهپاد",
-"paras": [
-"منابع امنیتی و بندری از هدف قرار گرفتن دو نفتکش در بنادر بصره عراق توسط پهپادها خبر دادند. گزارش‌های اولیه حاکی از آن است که یکی از این شناورها در جنوب منطقه الفاو مورد اصابت قرار گرفته است."
-],
-"fingerprint": "eaa741b64ebdff4ea8104c63269d203dd640825ad5ae528455c76e782cc08e7e"
-},
 {
 "id": "3db7443e55b4",
 "source": "Arab News",
@@ -3432,6 +3406,27 @@
 "این دانش‌آموزان در طول ساعات مدرسه به تعمیر تانک و آماده‌سازی تدارکات برای سربازان اعزامی به غزه پرداخته‌اند. در پی این افشاگری، وزیر آموزش فرانسه دستور آغاز تحقیقات اداری را صادر کرده است."
 ],
 "fingerprint": "ac2560c85679272a2a7a98eb2fbf61e14158c5692fc292887bee876577c09430"
+},
+{
+"id": "03ff89c4aab0",
+"source": "Al Jazeera",
+"fa_title": "نعیم قاسم: حملات اسرائیل به لبنان ۱۰ هزار کشته بر جای گذاشته است",
+"paras": [
+"نعیم قاسم، دبیرکل حزب‌الله لبنان اعلام کرد که در پی حملات اسرائیل به لبنان در کمتر از دو سال گذشته، ۱۰ هزار نفر جان خود را از دست داده و دست‌کم ۳۰ هزار تن دیگر مجروح شده‌اند.",
+"دبیرکل حزب‌الله در سخنان خود ضمن دفاع از حق این جنبش برای در اختیار داشتن تسلیحات نظامی، دولت لبنان را به ناتوانی در حفاظت از تمامیت ارضی کشور در برابر تجاوزات اسرائیل متهم کرد.",
+"این اظهارات در حالی مطرح می‌شود که تنش‌های نظامی میان حزب‌الله و اسرائیل در مناطق مرزی لبنان همچنان ادامه دارد و تلفات انسانی ناشی از این درگیری‌ها رو به افزایش است."
+],
+"fingerprint": "90afb364863688f9ed367a22fbf768e3ee7650747093769dd1f61fc4f90d1a77"
+},
+{
+"id": "94dd4fd32351",
+"source": "Sky News",
+"fa_title": "اوکراین از حمله جدید به پل کرچ خبر داد",
+"paras": [
+"مقامات اوکراینی اعلام کردند که در یک حمله جدید، پل کرچ که شبه‌جزیره کریمه را به خاک روسیه متصل می‌کند، هدف قرار گرفته است.",
+"بر اساس ادعای کی‌یف، این حملات منجر به قطع تمامی مسیرهای ارتباطی میان روسیه و شبه‌جزیره کریمه شده است."
+],
+"fingerprint": "5ecdcf123b5fb6f0461de8b7334084317e116fc9d3889c1d408cc3972d8dd77c"
 }
 ],
 "uncertain": [
@@ -4175,7 +4170,10 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797814883.643597,
+1797814886.4413435
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
