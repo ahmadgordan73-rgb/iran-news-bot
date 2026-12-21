@@ -1,16 +1,5 @@
 {
 "seen": {
-"d55813330a68": 1797570058.774262,
-"2a8f6c518cd7": 1797570058.7742639,
-"f0af7f971838": 1797570058.7742643,
-"2dd35b0c53f1": 1797570058.7742646,
-"b90a47de1bed": 1797570058.7742653,
-"bb199bb5c59f": 1797570058.7742655,
-"bdae6645dfc8": 1797570941.8498642,
-"c244d842b191": 1797570941.849865,
-"77ff1b60b1d6": 1797570941.8498652,
-"a8f316fec9c3": 1797570941.8498654,
-"b147ca94e5bb": 1797570941.849866,
 "b815520ba3c9": 1797571845.5438626,
 "2676cdca929f": 1797572766.1134508,
 "7e54f47f4792": 1797573648.4927197,
@@ -2652,12 +2641,15 @@
 "c700d54b7cf5": 1797829254.7651248,
 "12b996d102eb": 1797829254.7652392,
 "952b71563cf3": 1797829255.3654137,
-"dc62b3888f3d": 1797829255.3654156
+"dc62b3888f3d": 1797829255.3654156,
+"f1f5d0dd1d41": 1797830140.163593,
+"de196359353b": 1797830141.1755004,
+"44fdce950b14": 1797830141.1755013,
+"ae8127bc765a": 1797830141.175502
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"What’s the cost of US troops in S Korea? Why Trump wants Seoul to pay more",
 "Peace with Israel will finally destroy Hezbollah, prominent Lebanese Shia political critic says",
 "Two oil tankers targeted by drones at Iraq’s Basra ports, say sources",
 "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
@@ -2716,7 +2708,8 @@
 "Japan’s Ruling Parties Back New Defense Export Promotion Body, but Major Hurdles Remain",
 "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
 "Iraq, Kurdish authorities reach border deal amid tensions",
-"Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent"
+"Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
+"Israel suspected in Iranian scientist assassination"
 ],
 "usage": {
 "day": "2026-12-20",
@@ -2724,7 +2717,7 @@
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
-"gemini-3.5-flash-lite": 15,
+"gemini-3.5-flash-lite": 17,
 "gemini-3.7-flash": 1
 },
 "exhausted": {
@@ -2753,17 +2746,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "f7454a23d2e8",
-"source": "Jerusalem Post",
-"fa_title": "تحلیلگر لبنانی: صلح با اسرائیل موجب نابودی حزب‌الله خواهد شد",
-"paras": [
-"علی خلیفه، استاد دانشگاه و منتقد شیعه حزب‌الله، مدعی است که هم‌زمانی تضعیف ایران، سقوط حکومت اسد در سوریه و نارضایتی‌های داخلی در لبنان، موقعیت حزب‌الله را به شدت تضعیف کرده و عادی‌سازی روابط با اسرائیل می‌تواند ضربه نهایی را به این گروه وارد کند.",
-"خلیفه که در انتخابات ۲۰۲۲ لبنان نامزد شده و با برخوردهای تند هواداران حزب‌الله روبرو شده بود، می‌گوید نفوذ این گروه بر شبکه مدارس و خدمات اجتماعی استوار است، اما با کاهش منابع مالی دریافتی، پایگاه اجتماعی آن ضعیف‌تر از هر زمان دیگری شده است.",
-"این منتقد لبنانی تاکید دارد دستیابی به توافق صلح میان بیروت و تل‌آویو، هرگونه توجیه برای سلاح و ایدئولوژی مسلحانه حزب‌الله را از بین خواهد برد و امنیت و منافع متقابلی برای دو طرف مرز به همراه خواهد داشت."
-],
-"fingerprint": "ebb37575ef17cddb19427e813862ad4442cf181e776e758ac407b60fffdc217b"
-},
 {
 "id": "b6f63695e92a",
 "source": "Arab News",
@@ -3370,6 +3352,16 @@
 "آیزنکوت در نشست کابینه ضمن تأکید بر حق اعتراض، هشدار داد که دولت اجازه نخواهد داد کسانی برای پیشبرد اهداف سیاسی خود به خشونت در خیابان‌ها دامن بزنند. یائیر گولان، وزیر امنیت عمومی نیز نتانیاهو را به تشویق خشونت متهم کرد که با واکنش حزب لیکود مواجه شد."
 ],
 "fingerprint": "6313c534a0d42643ea3fd140534172055b8fbedd4c935f9cc255b19bc72862b8"
+},
+{
+"id": "ae8127bc765a",
+"source": "Al Jazeera",
+"fa_title": "ترور دو چهره مرتبط با صنعت فناوری در نزدیکی تهران",
+"paras": [
+"مقام‌های ایرانی در حال بررسی ترور هدفمند دو نفر در خارج از تهران هستند. این افراد که با صنعت فناوری ارتباط داشتند، بر اثر انفجار یک کامیون در کنار خودروی‌شان جان خود را از دست دادند.",
+"منابع مختلف رژیم صهیونیستی را در ارتباط با این ترور مشکوک می‌دانند، اما جزئیات بیشتری درباره هویت دقیق قربانیان و چگونگی این رویداد هنوز منتشر نشده است."
+],
+"fingerprint": "870ca1470a289817b410e853b1b35bcaf61a04805825e1737827445e15cc178f"
 }
 ],
 "uncertain": [
@@ -4113,7 +4105,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797830143.1670053
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
