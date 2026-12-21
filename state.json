@@ -1,12 +1,5 @@
 {
 "seen": {
-"45deff094aa5": 1797585343.5840144,
-"0cbc8e4704aa": 1797585343.5840156,
-"0e976b65fc64": 1797585343.584016,
-"ed8a65270e2d": 1797585343.5840163,
-"30c64bd9c43b": 1797585343.584017,
-"623af876d626": 1797585343.5840175,
-"3b194efec88a": 1797585343.5840182,
 "5301c71fa6d4": 1797586246.7724495,
 "83ed09f880c3": 1797586249.4651732,
 "a5d413e969c2": 1797586249.4651747,
@@ -2642,12 +2635,22 @@
 "4884fac9a8ab": 1797843663.4960637,
 "06d2bbd7a1f3": 1797843663.496064,
 "76d44b20427c": 1797843663.4960642,
-"4a3aba6ab6e0": 1797843663.4960654
+"4a3aba6ab6e0": 1797843663.4960654,
+"ee0e17c23547": 1797844559.1421685,
+"715962ec4148": 1797844559.1422193,
+"b263fc68f7f0": 1797844559.142229,
+"b20b11131790": 1797844559.9056406,
+"c81beb7f9973": 1797844559.905642,
+"fd3ded047705": 1797844559.9056423,
+"24d26b8ab848": 1797844559.9056432,
+"5cb03ba09076": 1797844559.9056437,
+"2b3ccc0671e0": 1797844559.9056442,
+"4ae960990270": 1797844559.905645,
+"761e57f3a67f": 1797844559.9056456
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Nepalese FM visits UN base after deadly Israeli strike",
 "What Oil Markets Got Wrong Twice About Hormuz In 2026",
 "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
 "Israeli army arrests 63 Palestinians in West Bank raids",
@@ -2706,13 +2709,15 @@
 "Iran’s security establishment is taking over rationing and losing cover",
 "Iraq prepares for return of displaced families to Jurf Al-Sakhr amid militia tensions",
 "How Israel turned Jordan’s water scarcity into political dependency",
-"Two more ships attacked in Hormuz as Iran remains defiant"
+"Two more ships attacked in Hormuz as Iran remains defiant",
+"Arab party leaders call for Shin Bet chief's firing over surveillance order"
 ],
 "usage": {
 "day": "2026-12-21",
-"gemini-3.5-flash-lite": 8,
+"gemini-3.5-flash-lite": 9,
 "gemini-3.1-flash-lite": 2,
-"gemini-3.6-flash": 1
+"gemini-3.6-flash": 1,
+"gemini-3.5-flash": 1
 },
 "exhausted": {},
 "models": {
@@ -2732,18 +2737,9 @@
 "last_alert": 1797674880.8797328,
 "preferred_models": {
 "lite": "gemini-3.5-flash-lite",
-"flash": "gemini-3.6-flash"
+"flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "f685d969a5ea",
-"source": "Forbes",
-"fa_title": "تغییر استراتژی پالایشگاه‌های آسیایی در قراردادهای نفتی خلیج فارس",
-"paras": [
-"بازارهای جهانی نفت در سال ۲۰۲۶ دو بار در پیش‌بینی اختلالات احتمالی در تنگه هرمز دچار اشتباه محاسباتی شدند. این ناپایداری‌ها باعث شده است تا پالایشگاه‌های آسیایی برای سال ۲۰۲۷ به دنبال شرایط منعطف‌تری در قراردادهای خرید نفت از کشورهای حوزه خلیج فارس باشند."
-],
-"fingerprint": "51a39002821a8f2336915ec4b21663d74d5d8ac1d9fdc1cf1c2ac08e62dfe6ff"
-},
 {
 "id": "04c3d567025f",
 "source": "BBC News",
@@ -3352,6 +3348,16 @@
 "در همین حال، سنتکام اعلام کرد که نیروهای ارتش آمریکا به اجرای محاصره دریایی ادامه می‌دهند. از سوی دیگر، عباس عراقچی، وزیر امور خارجه ایران تأکید کرد که هیچ‌کس در ایران در برابر فشارهای دشمن زانو نخواهد زد و مقامات ارشد نظامی نیز بر آمادگی کامل دفاعی و توان بالای تولید تسلیحات کشور تأکید کردند."
 ],
 "fingerprint": "6e789c896d04cdf25daf0e42b5fa8b546b0efb8b47d5f43aa706a5a952579ae0"
+},
+{
+"id": "2b3ccc0671e0",
+"source": "Haaretz",
+"fa_title": "درخواست رهبران احزاب عربی برای برکناری رئیس شین‌بت",
+"paras": [
+"در پی انتشار گزارشی مبنی بر صدور دستور مراقبت و نظارت بر چند حزب عربی پیش از انتخابات ماه اکتبر، رهبران فهرست مشترک عربی خواستار برکناری دیوید زینی، رئیس سازمان اطلاعات و امنیت داخلی اسرائیل (شین‌بت) شدند.",
+"بر اساس گزارش‌های منتشرشده، رئیس شین‌بت مدعی شده بود این احزاب در حال دامن زدن به ملی‌گرایی هستند؛ اقدامی که به ادعای او می‌تواند به شورش خشونت‌آمیز اعراب علیه یهودیان منجر شود."
+],
+"fingerprint": "31e384e7bf807b1805a820dac58ad89f82e63edaa9d92508dc043aef79c1de0b"
 }
 ],
 "uncertain": [
@@ -4096,7 +4102,7 @@
 }
 ],
 "sent_times": [
-1797843727.8302429
+1797844690.6859524
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
