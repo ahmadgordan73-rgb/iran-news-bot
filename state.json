@@ -1,6 +1,5 @@
 {
 "seen": {
-"b815520ba3c9": 1797571845.5438626,
 "2676cdca929f": 1797572766.1134508,
 "7e54f47f4792": 1797573648.4927197,
 "42b1be9abe42": 1797573648.4927957,
@@ -2645,12 +2644,18 @@
 "f1f5d0dd1d41": 1797830140.163593,
 "de196359353b": 1797830141.1755004,
 "44fdce950b14": 1797830141.1755013,
-"ae8127bc765a": 1797830141.175502
+"ae8127bc765a": 1797830141.175502,
+"b147ca94e5bb": 1797831050.7191,
+"a8f316fec9c3": 1797831050.719377,
+"bf0a7296ccd7": 1797831054.9746614,
+"d2846d34bff7": 1797831054.9746625,
+"ad88848b6250": 1797831054.974664,
+"4a533f704452": 1797831054.9746647,
+"71c063e0152a": 1797831054.9746652
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Peace with Israel will finally destroy Hezbollah, prominent Lebanese Shia political critic says",
 "Two oil tankers targeted by drones at Iraq’s Basra ports, say sources",
 "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
 "French FM urges withdrawal of Israeli forces from Lebanon",
@@ -2709,7 +2714,8 @@
 "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
 "Iraq, Kurdish authorities reach border deal amid tensions",
 "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
-"Israel suspected in Iranian scientist assassination"
+"Israel suspected in Iranian scientist assassination",
+"New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump"
 ],
 "usage": {
 "day": "2026-12-20",
@@ -2717,7 +2723,7 @@
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
-"gemini-3.5-flash-lite": 17,
+"gemini-3.5-flash-lite": 19,
 "gemini-3.7-flash": 1
 },
 "exhausted": {
@@ -2746,15 +2752,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b6f63695e92a",
-"source": "Arab News",
-"fa_title": "هدف قرار گرفتن دو نفتکش در بنادر بصره توسط پهپادها",
-"paras": [
-"منابع امنیتی و بندری اعلام کردند که دو نفتکش در بنادر بصره عراق هدف حمله پهپادی قرار گرفته‌اند. جزئیات بیشتری از خسارات احتمالی یا عاملان این حمله منتشر نشده است."
-],
-"fingerprint": "2a9e18c186bbaa17825e99d9ef60bd3ecfd73dda163f4fb3dd63708afbc53fbf"
-},
 {
 "id": "176334225e81",
 "source": "Al Jazeera",
@@ -3362,6 +3359,16 @@
 "منابع مختلف رژیم صهیونیستی را در ارتباط با این ترور مشکوک می‌دانند، اما جزئیات بیشتری درباره هویت دقیق قربانیان و چگونگی این رویداد هنوز منتشر نشده است."
 ],
 "fingerprint": "870ca1470a289817b410e853b1b35bcaf61a04805825e1737827445e15cc178f"
+},
+{
+"id": "71c063e0152a",
+"source": "Arab News",
+"fa_title": "نخست‌وزیر جدید اسرائیل برای دیدار با ترامپ به فلوریدا می‌رود",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در نخستین سفر بین‌المللی مهم خود پس از احراز مقام، عازم فلوریدا شد تا با دونالد ترامپ، رئیس‌جمهور آمریکا، دیدار کند.",
+"این دیدار سرنوشت‌ساز با هدف ترمیم حمایت دوحزبی در ایالات متحده و بررسی مسائل منطقه‌ای از جمله پرونده ایران و غزه انجام می‌شود."
+],
+"fingerprint": "17c0395ed6fd0fbda8cf9a65d7f3544a7c43eb1888060d75938d31c1eff466a4"
 }
 ],
 "uncertain": [
@@ -4106,7 +4113,7 @@
 }
 ],
 "sent_times": [
-1797830143.1670053
+1797831056.9424665
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
