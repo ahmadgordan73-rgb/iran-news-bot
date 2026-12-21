@@ -1,19 +1,5 @@
 {
 "seen": {
-"082698d0c9c0": 1797630343.2756987,
-"621d6a18454f": 1797630343.2767732,
-"47698c5633fa": 1797630348.383258,
-"a06986746810": 1797630348.383259,
-"55d982db323c": 1797630348.3832595,
-"79d34ee0ad34": 1797630348.38326,
-"4ddca2a106b7": 1797630348.3832607,
-"f59f8e94c131": 1797630348.383261,
-"78d6c28b424e": 1797630348.3832614,
-"e285d2a6dbc4": 1797630348.383262,
-"762eb05737d4": 1797630348.3832622,
-"c5e90363fb80": 1797630348.3832636,
-"b6016d68e5de": 1797630348.383264,
-"4aa03bf0935b": 1797630348.3832643,
 "a55db8696a63": 1797631257.9157534,
 "733aac5b028d": 1797631257.915756,
 "6b3700814714": 1797631257.9158413,
@@ -2692,9 +2678,44 @@
 "32a45516ffd4": 1797888684.0070932,
 "0488d2491913": 1797888684.0070934,
 "be030126e80a": 1797888684.0070937,
-"26001b38a803": 1797888684.0070946
+"26001b38a803": 1797888684.0070946,
+"b5a4e4f80fb8": 1797889537.4695373,
+"8cf400134866": 1797889537.4698277,
+"d3673cd2aae2": 1797889542.1101794,
+"19192cf32ed0": 1797889542.1101801,
+"2189383f4979": 1797889542.1101806,
+"2c08e167f7a6": 1797889542.1101813,
+"fb9c9a2b9a7d": 1797889542.1101818,
+"28eb4f6f5d50": 1797889542.1101823,
+"8d33ee7e0a48": 1797889542.1101832,
+"fc2998624173": 1797889542.1101835,
+"e9703c2cd952": 1797889542.1101842
 },
-"pending": [
+"pending": [],
+"ready": [
+{
+"id": "28eb4f6f5d50",
+"url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia",
+"title": "House sends China chip sales crackdown to Trump's desk",
+"summary": "The House passed legislation Monday aimed at cracking down on China's access to advanced AI chips in the wake of the Nvidia scandal . Why it matters: Congress is exerting greater control over AI chip export policy amid bipartisan concerns about the Trump administration's handling of the sensitive technology. The House voted 331-0 to pass the legislation Monday. The Senate unanimously passed it early Sunday morning. The package now heads to President Trump's desk for his signature. The big picture: The legislation follows weeks of bipartisan scrutiny of Nvidia over allegations that its advanced AI chips ended up in China despite U.S. export restrictions. The episode has exposed tensions between President Trump, who has been a vocal supporter of Nvidia CEO Jensen Huang, and Republicans concerned about national security implications. The package's passage also comes less than a week after Commerce Secretary Howard Lutnick faced criticism from senators over his department's enforcement of export controls during testimony before the Senate Banking Committee. Zoom in: The legislative package, titled the Export Controls Modernization Act, would tighten restrictions on sales of advanced AI chips and increase congressional oversight of the Commerce Department's licensing decisions. It contains several measures contained in the stalled National Defense Authorization Act , including AI OVERWATCH, the MATCH Act and the Chip Security Act.",
+"ts": 1797888899,
+"date_verified": true,
+"img": "https://images.axios.com/pkiPJajpmk81a8nCXUtqoirqmZc=/0x0:1920x1080/1366x768/2026/08/10/1786383453940.jpeg",
+"source": "Axios",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797889542.1101716,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "مجلس نمایندگان آمریکا طرح محدودیت صادرات تراشه به چین را تصویب کرد",
+"paras": [
+"مجلس نمایندگان آمریکا با تصویب لایحه‌ای، محدودیت‌های جدیدی را بر صادرات تراشه‌های پیشرفته هوش مصنوعی به چین اعمال کرد. این اقدام که با رای قاطع ۳۳۱ به صفر به تصویب رسید، اکنون برای امضای نهایی به میز دونالد ترامپ ارسال شده است.",
+"این لایحه با عنوان «قانون مدرن‌سازی کنترل‌های صادراتی»، در پی نگرانی‌های امنیتی درباره دسترسی چین به فناوری‌های حساس و پس از جنجال‌های اخیر پیرامون شرکت انویدیا تدوین شده است. این بسته قانونی شامل اقداماتی برای افزایش نظارت کنگره بر تصمیمات وزارت بازرگانی در صدور مجوزهای صادراتی است."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "26001b38a803",
 "url": "https://www.al-monitor.com/originals/2026/12/kataeb-hezbollah-commander-3-iranians-killed-iraq-drone-strike",
@@ -2702,7 +2723,7 @@
 "summary": "A strike in southern Iraq on Monday killed a commander from the powerful pro-Iran faction Kataeb Hezbollah and three Iranians, sources close to the group, an Iraqi official and an Iranian diplomat said. Local media reported that the attack was likely carried out by the United States, which has repeatedly struck Kataeb Hezbollah in the past, killing some of its most senior commanders.",
 "ts": 1797885037,
 "date_verified": true,
-"img": "",
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/000_d84k7un.jpg?h=199d8c1f&itok=lHv_wM5M",
 "source": "Al-Monitor",
 "country": "آمریکا",
 "lang": "انگلیسی",
@@ -2718,7 +2739,16 @@
 "احمد سلیم، سخنگوی دولت استانی ذی‌قار، استفاده از پهپاد در این عملیات را تأیید کرده است. همچنین مصطفی الطریفی، سرکنسول ایران در بصره، کشته شدن سه ایرانی در این حادثه را تأیید کرد. منابع محلی احتمال داده‌اند که این حمله توسط ایالات متحده انجام شده باشد که پیش‌تر نیز سابقه هدف قرار دادن فرماندهان این گروه را داشته است.",
 "این رویداد در حالی رخ می‌دهد که دولت عراق اخیراً فشارهای خود را بر گروه‌های همسو با ایران افزایش داده است. نخست‌وزیر عراق هفته گذشته دستور انحلال سه تیپ کتائب حزب‌الله و ادغام نیروهای آن در حشدالشعبی را صادر کرده بود؛ اقدامی که با واکنش تند مقامات این گروه مواجه شد و آن‌ها اعلام کردند در برابر تصمیمات دولت مقاومت خواهند کرد."
 ]
-}
+},
+"limited_access": false,
+"fa_title": "واکنش‌ها به حمله پهپادی در عراق؛ دستور تحقیق دولت و تهدید کتائب حزب‌الله",
+"paras": [
+"در پی کشته شدن یکی از فرماندهان کتائب حزب‌الله و سه تبعه ایرانی در حمله پهپادی در استان ذی‌قار، دفتر نخست‌وزیر عراق دستور تحقیقات فوری درباره این حادثه را صادر کرد. دولت عراق این حمله را نقض حاکمیت ملی و قوانین بین‌المللی خوانده و محکوم کرده است.",
+"این حادثه در حالی رخ داده که دولت عراق فشارهای خود را بر گروه‌های مقاومت افزایش داده است. نخست‌وزیر عراق هفته گذشته دستور انحلال سه تیپ کتائب حزب‌الله، ادغام نیروهای آن در حشدالشعبی و تخلیه پایگاه «جرف الصخر» را صادر کرده بود.",
+"در واکنش به این فشارها، ابومجاهد العساف، مسئول امنیتی کتائب حزب‌الله، اعلام کرد که این گروه در برابر تصمیمات دولت ایستادگی خواهد کرد. همچنین ابوحسین الحمیداوی، دبیرکل این گروه، در یک حضور نادر عمومی در بغداد، بر حمایت از مواضع این جریان تأکید کرد."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "9aa6bf6d4f2d",
@@ -2733,32 +2763,60 @@
 "lang": "انگلیسی",
 "added": 1797888684.0070825,
 "rank": 1,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "محاکمه در سوئد؛ پرده‌برداری از شبکه نیابتی ایران در اروپا",
+"paras": [
+"دادگاهی در استکهلم محاکمه یک تبعه ۳۶ ساله عراقی را آغاز کرده که به اتهامات تروریستی بازداشت شده است. این پرونده ابعاد گسترده‌تری از فعالیت‌های شبکه‌ای را نشان می‌دهد که ادعا می‌شود تحت حمایت ایران برای هدف قرار دادن منافع یهودی، اسرائیلی و آمریکایی در اروپا طراحی شده است.",
+"کارشناسان معتقدند گروه «حرکت اصحاب الیمین الاسلامیه» که در مرکز این پرونده قرار دارد، بخشی از استراتژی جنگ ترکیبی تهران برای گسترش نفوذ و انجام عملیات با حفظ انکارپذیری است."
+],
+"format_version": 3,
+"short_format": true
 },
 {
-"id": "be030126e80a",
-"url": "https://www.timesofisrael.com/us-senate-fails-to-advance-defense-bill-leaving-israel-provisions-to-next-congress/",
-"title": "US Senate fails to advance defense bill, leaving Israel provisions to next Congress",
-"summary": "GOP majority in Senate unable to pass 2027 defense budget, leaving the estimated $1 trillion spending bill up in the air as Democrats set to take over in January",
-"ts": 1797886860.0,
+"id": "e9703c2cd952",
+"url": "https://www.newarab.com/news/new-israel-fm-backs-cyprus-greece-pact-amid-turkey-tension",
+"title": "New Israel FM backs Cyprus, Greece pact amid Turkey tension",
+"summary": "Israel's new foreign minister called on Monday for strengthening three-way relations with Cyprus and Greece as he alluded to concerns about Turkey. Foreign Minister Yair Lapid's remarks come despite his efforts during an earlier stint as premier to mend ties with Ankara, whose relations with Israel hit rock bottom under prime minister Benjamin Netanyahu, who was ousted on 10 December. But in a clear allusion to Turkey, Lapid said as he welcomed his Cypriot counterpart: \"We both know what it means to live next to those who do not respect borders, on land or at sea.\" \"Small countries surrounded by great threats learned long ago that the best weapon is alliances. We are strongest when we are together,\" he added. Cyprus has been split in two since Turkey invaded in 1974 in response to an Athens-engineered coup aimed at uniting the island with Greece. Today the island comprises the internationally recognised Republic of Cyprus, an EU member, and the self-declared Turkish Republic of Northern Cyprus, recognised only by Ankara. Israel for the past decade has pursued a three-way partnership with Greece and Cyprus that has included joint military drills, defence ties and plans to connect energy infrastructure, as Turkey attempts to push maritime claims in the Mediterranean . Turkey was the first Muslim-majority country to recognise Israel but President Recep Tayyip Erdogan, who has roots in political Islam, has been a vociferous critic. Erdogan has accused Israel of genocide in its massive offensive in Gaza since 7 October 2023, an assertion denied by Israel. Netanyahu cast Turkey as an enemy and in August ordered an Israeli airstrike on a Syrian airbase where he said Ankara was hoping to make inroads.",
+"ts": 1797888138.0,
 "date_verified": true,
 "img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
+"source": "The New Arab",
+"country": "بریتانیا",
 "lang": "انگلیسی",
-"added": 1797888684.0070846,
+"added": 1797889542.1101763,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "وزیر خارجه اسرائیل بر تقویت ائتلاف با قبرس و یونان تأکید کرد",
+"paras": [
+"وزیر خارجه جدید اسرائیل در دیدار با همتای قبرسی خود، بر لزوم تقویت روابط سه‌جانبه با قبرس و یونان تأکید کرد. وی با اشاره‌ای تلویحی به ترکیه گفت که کشورهای کوچک محصور در تهدیدات بزرگ، بهترین سلاح خود را در ائتلاف‌ها می‌یابند.",
+"این اظهارات در حالی مطرح می‌شود که اسرائیل طی یک دهه گذشته همکاری‌های نظامی و انرژی با یونان و قبرس را گسترش داده است. تنش‌های دریایی ترکیه در مدیترانه و انتقادات شدید رجب طیب اردوغان از اسرائیل، از محورهای اصلی این رقابت منطقه‌ای به شمار می‌رود."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "fc2998624173",
+"url": "https://www.arabnews.com/world/us-plans-to-send-more-military-personnel-to-guantanamo-bay-as-questions-swirl-about-cuba-3017333",
+"title": "US plans to send more military personnel to Guantanamo Bay as questions swirl about Cuba",
+"summary": "WASHINGTON: The Trump administration is planning to send additional personnel and resources to the US naval base at Guantanamo Bay for military exercises, according to American officials, as questions swirl about potential US action against Cuba. It is not necessarily related to any military operation against Havana, according to a US official familiar with the matter. Asked about more troops heading to the base, a Pentagon official said moving US forces for training is a “routine part of main",
+"ts": 1797888736.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797889542.1101782,
 "rank": 2,
 "priority": "normal",
-"update_of": "ab67fdd265ac",
-"previous_post": {
-"id": "ab67fdd265ac",
-"fa_title": "بن‌بست در سنای آمریکا بر سر لایحه بودجه دفاعی",
+"limited_access": true,
+"fa_title": "اعزام نیروهای نظامی آمریکا به گوانتانامو برای تمرینات",
 "paras": [
-"سنای ایالات متحده با رد تصویب لایحه سیاست دفاعی سالانه، این پرونده را به کنگره آینده با اکثریت دموکرات واگذار کرد. این لایحه برای پیشبرد به ۶۰ رای نیاز داشت اما تنها ۵۶ رای کسب کرد.",
-"نمایندگی دموکرات‌ تلاش می‌کنند با گنجاندن اصلاحیه‌ای، بودجه و مجوز عملیات‌های تهاجمی علیه ایران را محدود کنند؛ موضوعی که به یکی از نقاط اختلاف اصلی در کنگره تبدیل شده است.",
-"دولت دونالد ترامپ خواستار افزایش چشمگیر بودجه پنتاگون شده بود، اما مخالفان جنگ پرهزینه با ایران به شدت با کلیات این لایحه ۳۰۰۰ صفحه‌ای مخالفت کرده‌اند."
-]
-}
+"دولت دونالد ترامپ قصد دارد نیروها و تجهیزات بیشتری را برای برگزاری تمرینات نظامی به پایگاه دریایی گوانتانامو اعزام کند. مقامات آمریکایی تأکید کرده‌اند که این جابه‌جایی‌ها بخشی از روال عادی آموزش نیروهاست و لزوماً به معنای عملیات نظامی علیه کوبا نیست."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "0488d2491913",
@@ -2773,10 +2831,15 @@
 "lang": "انگلیسی",
 "added": 1797888684.007086,
 "rank": 3,
-"priority": "normal"
-}
+"priority": "normal",
+"limited_access": true,
+"fa_title": "کمک ۱۴۵ میلیون دلاری عربستان به سودان",
+"paras": [
+"عربستان سعودی از اختصاص یک بسته کمکی ۱۴۵ میلیون دلاری به سودان خبر داد. نماینده ریاض در سازمان ملل با تأکید بر لزوم حفاظت از نهادهای دولتی سودان، تصریح کرد که نمی‌توان میان دولت قانونی و شبه‌نظامیان «نیروهای پشتیبانی سریع» که به نقض حقوق غیرنظامیان متهم هستند، برابری قائل شد."
 ],
-"ready": [
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "4ac7baef1d0e",
 "url": "https://www.navalnews.com/naval-news/2026/12/fairbanks-morse-defenses-truflo-marine-signs-mou-with-babcock-to-enhance-support-for-fleet-availability/",
@@ -2867,7 +2930,7 @@
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 43,
+"gemini-3.1-flash-lite": 45,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
