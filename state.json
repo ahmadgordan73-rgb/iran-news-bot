@@ -1,24 +1,5 @@
 {
 "seen": {
-"6c504c626c89": 1797578158.0298545,
-"be1c1d243ed7": 1797578159.6872842,
-"7b9a5223d955": 1797578159.6872847,
-"b4e69152021f": 1797578159.687285,
-"f3620431a832": 1797578159.687286,
-"dccaccbb192f": 1797578159.6872869,
-"add6f837064e": 1797578159.687287,
-"459ebf7b7dbf": 1797578159.6872873,
-"bdf4f48a5c3b": 1797579052.6461349,
-"e70b3b144013": 1797579052.6461422,
-"1fb31c63bb5f": 1797579053.418367,
-"bec0b1566313": 1797579053.418369,
-"b34e660b8bed": 1797579053.4183695,
-"36140b8fa8ad": 1797579053.41837,
-"95bc60477d98": 1797579053.4183702,
-"9ae56c323779": 1797579053.418371,
-"60f2044f7157": 1797579053.4183722,
-"89d7209eb0dd": 1797579053.4183726,
-"f1f8259a0cd3": 1797579053.4183736,
 "079c6d239f6b": 1797579944.1679437,
 "9bfe38ccec6b": 1797579944.9891875,
 "834888860263": 1797579944.989189,
@@ -2651,12 +2632,14 @@
 "e9d0eb6de0a1": 1797836461.0899963,
 "8d48a80bc4a6": 1797836461.089998,
 "737215eb7ecb": 1797837341.9145622,
-"cd132444fc1c": 1797837341.914564
+"cd132444fc1c": 1797837341.914564,
+"f946b40c8537": 1797838254.068653,
+"f085083ecf00": 1797838254.0686543,
+"d46620314421": 1797838254.0686557
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Two oil tankers targeted by drones at Iraq’s Basra ports, say sources",
 "Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
 "French FM urges withdrawal of Israeli forces from Lebanon",
 "Two oil tankers struck by drone at Iraq's Basra ports",
@@ -2715,7 +2698,8 @@
 "Iraq, Kurdish authorities reach border deal amid tensions",
 "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
 "Israel suspected in Iranian scientist assassination",
-"New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump"
+"New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
+"Australia speeds up long-range missile production"
 ],
 "usage": {
 "day": "2026-12-20",
@@ -2723,7 +2707,7 @@
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
-"gemini-3.5-flash-lite": 26,
+"gemini-3.5-flash-lite": 28,
 "gemini-3.7-flash": 1
 },
 "exhausted": {
@@ -2752,17 +2736,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "176334225e81",
-"source": "Al Jazeera",
-"fa_title": "هشدار آیزنکوت درباره تداوم حضور نظامی اسرائیل در غزه و ضرب‌الاجل به حماس",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در بازدید از مناطق مرزی غزه اعلام کرد نیروهای اسرائیلی برای مدت بسیار طولانی در غزه خواهند ماند و اسرائیل از «خط زرد» عقب‌نشینی نخواهد کرد. وی پیش از دیدار با ترامپ تاکید کرد که خلع سلاح غزه پیگیری می‌شود، اما فرصتی نیز به طرح ۲۰ مادهای رئیس‌جمهور آمریکا داده خواهد شد.",
-"گزارش‌ها حاکی است آیزنکوت در جلسات خصوصی ضرب‌الاجلی چهارماهه برای خلع سلاح حماس تعیین کرده و هشدار داده در صورت عدم تحقق آن، عملیات گسترده برای تصرف مجدد شهر غزه آغاز می‌شود. در مقابل، حماس این مواضع را نقض آشکار توافقات آتش‌بس دانسته و از ادامه حملات روزانه اسرائیل خبر داده است.",
-"تحلیلگران معتقدند آیزنکوت با اتخاذ این استراتژی دوگانه تلاش می‌کند ضمن حفظ ائتلاف شکننده خود در برابر فشارهای سیاسی نتانیاهو، زمینه سیاسی را برای دستیابی به اهداف نظامی یا ازسرگیری جنگ فراگیر در غزه آماده کند."
-],
-"fingerprint": "643f02210a64e56b6abdff46fdf592d7e48c570e2f5553b2613b8335efe3db4f"
-},
 {
 "id": "b823b80adeb4",
 "source": "Arab News",
@@ -3369,6 +3342,16 @@
 "این دیدار سرنوشت‌ساز با هدف ترمیم حمایت دوحزبی در ایالات متحده و بررسی مسائل منطقه‌ای از جمله پرونده ایران و غزه انجام می‌شود."
 ],
 "fingerprint": "17c0395ed6fd0fbda8cf9a65d7f3544a7c43eb1888060d75938d31c1eff466a4"
+},
+{
+"id": "f946b40c8537",
+"source": "Arab News",
+"fa_title": "توسعه تولید موشک‌های دوربرد در استرالیا",
+"paras": [
+"استرالیا روند تولید موشک‌های دوربرد خود را با هدف پاسخگویی به نیازهای داخلی و حمایت از متحدان بین‌المللی از جمله ایالات متحده و احتمالاً ژاپن تسریع کرده است.",
+"این اقدام در پی بروز چالش‌هایی در زنجیره تأمین تسلیحات که ناشی از مناقشات اوکراین و ایران است، در دستور کار دولت استرالیا قرار گرفته است."
+],
+"fingerprint": "d371693d68c3f9472b09eb5cc994500ed591a4e4c35f490170f59b3d9f3e50e2"
 }
 ],
 "uncertain": [
@@ -4112,7 +4095,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797838255.4454134
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
