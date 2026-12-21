@@ -1,15 +1,5 @@
 {
 "seen": {
-"c056c8e4ed52": 1797559280.7595897,
-"25c8d5f9416f": 1797559280.7595909,
-"d45b9e87258a": 1797559280.7595913,
-"d4dbc65184fc": 1797559280.7595918,
-"00f74acd3436": 1797559280.7595925,
-"6a1d052c0680": 1797560145.2320037,
-"f860cf4db07c": 1797560145.2320051,
-"194e03d01866": 1797560145.2320056,
-"e6e7321b7402": 1797560145.232006,
-"3f736ff2a1f2": 1797561053.943317,
 "9e4cb99f6417": 1797561943.5729506,
 "16cd50e2eaef": 1797561943.5729551,
 "c3d0ab4bf621": 1797561943.5729578,
@@ -2718,12 +2708,21 @@
 "2c5e510daee8": 1797817535.9198923,
 "092952c909fb": 1797817540.617325,
 "a197da4bc7d8": 1797818460.3838766,
-"733aaea3c05f": 1797818460.3838775
+"733aaea3c05f": 1797818460.3838775,
+"a08866a15c12": 1797820247.7148247,
+"19e889c77454": 1797820247.7148416,
+"1279e7e12f2b": 1797820252.8617194,
+"2d350ad057dc": 1797820252.8617208,
+"95bef85981ad": 1797820252.8617213,
+"a38c916adc82": 1797820252.8617215,
+"10ef37f3a262": 1797820252.8617222,
+"2e9637722ee1": 1797820252.8617232,
+"292959c36a10": 1797820252.8617232,
+"af28424ac4a6": 1797820252.8617237
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Two killed in vehicle explosion west of Tehran, report says",
 "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
 "US Senate confirms more than 100 Trump nominees before GOP loses majority",
 "Iranian ‘technological specialist’ killed in allegedly targeted car blast near Tehran",
@@ -2782,11 +2781,12 @@
 "Hezbollah chief Naim Qassem says 10,000 killed by Israel",
 "Fresh strikes on Crimea bridge have 'cut off all connections' to Russia, Ukraine says",
 "Two ships struck by unknown projectiles in Strait of Hormuz, fires reported - UKMTO",
-"Macron to visit French UN peacekeepers in Lebanon after Israel row: sources"
+"Macron to visit French UN peacekeepers in Lebanon after Israel row: sources",
+"Liberman to Board of Peace: If Hamas not disarmed in 3 months, Israel will do so ‘by all means’"
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 77,
+"gemini-3.1-flash-lite": 79,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
@@ -2819,16 +2819,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "cc241c93b610",
-"source": "Haaretz",
-"fa_title": "کشته شدن دو نفر در انفجار خودرو در حومه تهران",
-"paras": [
-"مقامات ایرانی از کشته شدن دو نفر در پی انفجار یک دستگاه خودرو در حومه تهران خبر دادند. خبرگزاری فارس یکی از قربانیان این حادثه را مدیر یک شرکت خصوصی دانش‌بنیان معرفی کرده است.",
-"برخی گزارش‌های رسانه‌ای از جمله العربیه، یکی از جان‌باختگان را کارشناس ارشد یک شرکت فعال در حوزه فناوری‌های هسته‌ای عنوان کرده‌اند."
-],
-"fingerprint": "b5d542b20af95de9fa60c4e7410ca660400d38152530e71c1c1ce27c3a608ead"
-},
 {
 "id": "daffa6237b6b",
 "source": "BBC News",
@@ -3429,6 +3419,16 @@
 "این اقدام یک روز پس از آن صورت می‌گیرد که ژان نوئل بارو، وزیر امور خارجه فرانسه، در سفر خود به سرزمین‌های اشغالی، خواستار خروج نیروهای اسرائیلی از لبنان شد. وی همچنین بر لزوم تقویت نهادها و ارتش لبنان تأکید کرده بود. با وجود گزارش‌ها، دفتر ریاست‌جمهوری فرانسه هنوز این سفر را به‌طور رسمی اعلام نکرده است."
 ],
 "fingerprint": "5078d98ab3f93e0e54f8cdc291e8905251c35eb399da7ac8e27d6612300b7cd6"
+},
+{
+"id": "2e9637722ee1",
+"source": "Times of Israel",
+"fa_title": "اولتیماتوم لیبرمن به حماس برای خلع سلاح در غزه",
+"paras": [
+"آویگدور لیبرمن، وزیر دفاع اسرائیل، در اظهاراتی خطاب به هیئت صلح اعلام کرد که اگر حماس ظرف سه ماه آینده خلع سلاح نشود، اسرائیل با استفاده از تمامی ابزارهای ممکن برای این کار اقدام خواهد کرد.",
+"در همین حال، رئیس این هیئت با تأکید بر هدف مشترک برای دستیابی به یک غزه آرام و باثبات، از تلاش‌های دولت آیزنکوت برای پیشبرد طرح ترامپ استقبال کرد و جرد کوشنر نیز نسبت به این روند ابراز امیدواری کرد."
+],
+"fingerprint": "96df21e8d7b8eb857d424abf27a4be0a1b57c0aaf7639b183d52371a0765a4c6"
 }
 ],
 "uncertain": [
@@ -4173,7 +4173,7 @@
 }
 ],
 "sent_times": [
-1797818462.424585
+1797820254.7161026
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
