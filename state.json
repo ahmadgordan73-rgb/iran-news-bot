@@ -1,17 +1,5 @@
 {
 "seen": {
-"a37ac09ce960": 1797593464.4126654,
-"937387b80b49": 1797593464.4126666,
-"00c35bcdf7c0": 1797593464.412667,
-"0d94df53616b": 1797593464.4126673,
-"8d754bb12c9d": 1797593464.4126685,
-"7b197c986906": 1797593464.4126697,
-"dbe23461dc83": 1797593464.41267,
-"5d6964e81265": 1797593464.4126701,
-"979f5ca8007f": 1797593464.4126704,
-"b1dc3069e2ee": 1797593464.412671,
-"4f9db00d26bf": 1797593464.4126713,
-"0a6bac5e93d9": 1797593464.4126718,
 "6fcbb27f7cf9": 1797594340.494915,
 "bc3ae20c0b5d": 1797594340.494917,
 "24ab382e2c45": 1797594340.4949183,
@@ -2667,7 +2655,23 @@
 "31029bf2ba17": 1797851748.8478749,
 "85b3f2062fdb": 1797851748.847875,
 "277a6c003933": 1797851748.8478754,
-"49b302d60236": 1797851748.847876
+"49b302d60236": 1797851748.847876,
+"6a8be28eede9": 1797852653.1631303,
+"c29136a77c64": 1797852653.1638238,
+"d9a35a542fae": 1797852659.7309637,
+"0d84cd631e4e": 1797852659.7309651,
+"476d2db1c28b": 1797852659.730966,
+"48a3ed64ba55": 1797852659.7309666,
+"44cf6faa08a6": 1797852659.7309675,
+"c5ac691161b3": 1797852659.7309685,
+"28a1b3b04d77": 1797852659.7309692,
+"9cd797f7300d": 1797852659.7309697,
+"1f2b85a5e412": 1797852659.7309701,
+"d3c5ae6ab78c": 1797852659.7309706,
+"27c8472bb0e9": 1797852659.7309713,
+"e867a8dc8dbc": 1797852659.7309718,
+"af6e77fbc431": 1797852659.7309728,
+"1d5a3701ea47": 1797852659.7309732
 },
 "pending": [
 {
@@ -2799,78 +2803,81 @@
 "added": 1797851748.8478684,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "27c8472bb0e9",
+"url": "https://www.jpost.com/middle-east/article-918868",
+"title": "Lebanon arrests ex-army chief, intelligence head over connection to 2020 Beirut port blast",
+"summary": "Hezbollah has been protesting in Beirut after its members were caught smuggling explosives. It doesn’t want to see the Lebanese state assert itself.",
+"ts": 1797851797,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797852659.7309477,
+"rank": 0,
+"priority": "normal",
+"update_of": "dfed6c786a17",
+"previous_post": {
+"id": "dfed6c786a17",
+"fa_title": "بازداشت فرمانده پیشین ارتش لبنان در پرونده انفجار بندر بیروت",
+"paras": [
+"مقامات قضایی لبنان، ژنرال ژان قهوه‌چی، فرمانده پیشین ارتش این کشور، و سه مقام ارشد دیگر را در ارتباط با پرونده انفجار مهیب بندر بیروت در سال ۲۰۲۰ بازداشت کردند.",
+"این انفجار که در اوت ۲۰۲۰ رخ داد، منجر به کشته شدن بیش از ۲۲۰ نفر، مجروح شدن هزاران تن و تخریب بخش‌های وسیعی از پایتخت لبنان شد. با گذشت سال‌ها، این نخستین اقدام جدی برای بازخواست مقامات ارشد در این پرونده محسوب می‌شود."
+]
+}
+},
+{
+"id": "0d84cd631e4e",
+"url": "https://www.jpost.com/middle-east/article-918870",
+"title": "After years of war and Iran-backed militia abuses, Iraq seeks to return displaced families",
+"summary": "Iraqi Prime Minister Ali al Zaidi has pledged to end internal displacement by 2027 and instructed the governors of Nineveh, Anbar, and Saladin to expedite the return of displaced families.",
+"ts": 1797852578,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797852659.730956,
+"rank": 1,
+"priority": "normal",
+"update_of": "0288f321131b",
+"previous_post": {
+"id": "0288f321131b",
+"fa_title": "تمهیدات عراق برای بازگشت آوارگان به جرف الصخر",
+"paras": [
+"مقامات عراقی از آغاز برنامه‌ریزی برای بازگشت خانواده‌های آواره به منطقه جرف الصخر در شمال استان بابل خبر دادند. این اقدام در میان تداوم تنش‌ها میان دولت و گردان‌های حزب‌الله عراق انجام می‌شود.",
+"سپهبد عبدالأمیر الشمری، رئیس دفتر فرمانده کل نیروهای مسلح عراق اعلام کرد غربالگری امنیتی خانواده‌های متقاضی بازگشت از روز دوشنبه آغاز می‌شود و ارزیابی منطقه جهت پاک‌سازی ادامه دارد."
+]
+}
+},
+{
+"id": "28a1b3b04d77",
+"url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+"title": "China threatens 'measures' against US laws to restrict AI chip exports",
+"summary": "The bills must still pass the House and be signed by US President Donald Trump before becoming law.",
+"ts": 1797852065,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797852659.7309604,
+"rank": 2,
+"priority": "normal",
+"update_of": "a217237287ef",
+"previous_post": {
+"id": "a217237287ef",
+"fa_title": "افشای رسوایی انویدیا؛ عامل اصلی تشدید محدودیت‌های صادرات تراشه آمریکا",
+"paras": [
+"گزارش‌های جدید نشان می‌دهد تصویب لوایح اخیر سنای آمریکا برای کنترل صادرات تراشه‌های هوش مصنوعی، مستقیماً تحت تأثیر رسوایی شرکت انویدیا بوده است. مشخص شده که تراشه‌های این شرکت به چین راه یافته و مدیرعامل آن نیز با فردی مرتبط با سرویس‌های اطلاعاتی چین رابطه داشته است.",
+"این افشاگری‌ها باعث ایجاد اجماع میان دموکرات‌ها و جمهوری‌خواهان برای تصویب فوری قوانین سخت‌گیرانه‌تر جهت جلوگیری از دسترسی شرکت‌های چینی به فناوری‌های پیشرفته آمریکایی شده است."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "4adec29160bc",
-"url": "https://www.arabnews.com/middle-east/egyptian-presidency-el-sisi-and-eisenkot-discussed-gaza-and-the-region-by-phone-3017255",
-"title": "Egyptian Presidency: El-Sisi and Eisenkot discussed Gaza and the region by phone",
-"summary": "President Abdel Fattah El-Sisi and Israeli Prime Minister Gadi Eizenkot discussed Gaza and regional stability in a phone call. El-Sisi highlighted the importance of implementing Trump’s plan for Gaza and avoiding military escalation.",
-"ts": 1797847807.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797849062.0880115,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "رایزنی السیسی و آیزنکوت پیرامون وضعیت غزه",
-"paras": [
-"عبدالفتاح السیسی، رئیس‌جمهور مصر و گادی آیزنکوت، نخست‌وزیر اسرائیل در تماسی تلفنی درباره تحولات نوار غزه و ثبات منطقه‌ای گفتگو کردند.",
-"در این گفتگو، السیسی بر اهمیت اجرای طرح صلح ترامپ برای غزه و ضرورت پرهیز از هرگونه تشدید تنش‌های نظامی تأکید کرد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "3833043caa5d",
-"url": "https://www.haaretz.com/israel-news/israel-security/2026-12-21/ty-article/.premium/eisenkot-and-egypts-sissi-discuss-gaza-and-regional-stability-in-phone-call/000001a2-980d-d9ec-afe7-d9fd4eaf0000",
-"title": "Eisenkot and Egypt's Sissi discuss Gaza and regional stability in phone call",
-"summary": "After Netanyahu brought relations with Cairo to a decades-long low, Sissi congratulated Eisenkot for his government. Sissi said he spoke in support of Trump's plan for Gaza, including the provision of aid to the Strip",
-"ts": 1797848565,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-9819-dfa3-a1e3-bc1ddcb30000/bf/13/b55274c04edea1d92e5c1ce0df76/547732.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797849946.1912587,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "گفتگوی تلفنی آیزنکوت و السیسی درباره ثبات منطقه‌ای",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر اسرائیل در تماسی تلفنی با عبدالفتاح السیسی، رئیس‌جمهور مصر گفتگو کرد. السیسی در این تماس تشکیل دولت جدید اسرائیل را به آیزنکوت تبریک گفت.",
-"رئیس‌جمهور مصر در این گفتگو حمایت خود را از طرح ترامپ برای غزه، از جمله ارائه کمک‌های بشردوستانه به این باریکه اعلام کرد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "51e81c37ee1e",
-"url": "https://www.timesofisrael.com/yair-golan-to-receive-highest-level-security-due-to-concrete-threats-of-assassination/",
-"title": "Yair Golan to receive highest-level security due to ‘concrete threats of assassination’",
-"summary": "Golan said seeking emergency meeting across government branches to deal with anti-government protests, attacks on Arabs and incitement against elected officials",
-"ts": 1797847776.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1797849062.0880187,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "افزایش سطح تدابیر امنیتی برای یائیر گولان به دلیل تهدید به ترور",
-"paras": [
-"یائیر گولان، سیاستمدار اسرائیلی، به دلیل دریافت تهدیدات جدی و مشخص مبنی بر ترور، تحت بالاترین سطح تدابیر امنیتی قرار گرفت.",
-"گولان خواستار برگزاری نشست اضطراری میان نهادهای دولتی برای مقابله با اعتراضات ضد دولتی، حملات علیه اعراب و تحریکات علیه مقامات منتخب شده است."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "a7af291536d3",
 "url": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
@@ -2928,9 +2935,6 @@
 }
 ],
 "posted_titles": [
-"Lebanon PM calls for unity after shots fired at Hezbollah supporters",
-"Jerusalem Daily: Israeli protests against Eisenkot government intensify",
-"Eisenkot appoints campaign manager Ronen Manelis as his chief of staff",
 "In Israel, Lebanese Christian delegation calls for Hezbollah disarmament, expedited peace",
 "Foiled attack targeted political figures and media outlets, French interior minister Nuñez says",
 "Two killed after Hezbollah stages huge Beirut rally over disarmament plans",
@@ -2987,12 +2991,15 @@
 "Türkiye tests F1 ballistic missile with a hybrid rocket motor",
 "Israeli strikes in Gaza kill 8 Palestinians: civil defense, hospital",
 "France's Barrot says enters Gaza briefly, first foreign minister since war",
-"Sisi congratulates Eisenkot on forming gov't, PM calls for Hamas disarmament, Gaza demilitarization"
+"Sisi congratulates Eisenkot on forming gov't, PM calls for Hamas disarmament, Gaza demilitarization",
+"Eisenkot and Egypt's Sissi discuss Gaza and regional stability in phone call",
+"Egyptian Presidency: El-Sisi and Eisenkot discussed Gaza and the region by phone",
+"Yair Golan to receive highest-level security due to ‘concrete threats of assassination’"
 ],
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 11,
-"gemini-3.1-flash-lite": 12,
+"gemini-3.1-flash-lite": 13,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -3019,36 +3026,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "848450ad5b6c",
-"source": "Al Jazeera",
-"fa_title": "تشدید اعتراضات علیه دولت آیزنکوت و تداوم حملات اسرائیل به غزه",
-"paras": [
-"اعتراضات علیه دولت جدید گادی آیزنکوت در اسرائیل با حضور بیش از ۷ هزار معترض در تل‌آویو شدت گرفت. شرکت‌کنندگان در این تجمع با مسدود کردن بزرگراه ایالون، مخالفت خود را با سیاست‌های کابینه جدید ابراز کردند.",
-"همزمان با ناآرامی‌های داخلی، حملات شبانه ارتش اسرائیل به نوار غزه ادامه یافت که بر اساس گزارش‌ها، دست‌کم ۱۲ فلسطینی در این حملات جان خود را از دست دادند.",
-"این تحولات در حالی رخ می‌دهد که دولت آیزنکوت با چالش‌های امنیتی و سیاسی متعددی در داخل و خارج از مرزهای خود روبروست و فشار افکار عمومی بر کابینه افزایش یافته است."
-],
-"fingerprint": "069454985881bc368f14b1a3a80416909ac3deafa72a64d3ea99278d090bc500"
-},
-{
-"id": "a49393038441",
-"source": "Haaretz",
-"fa_title": "انتصاب رونن مانلیس به عنوان رئیس دفتر نخست‌وزیر اسرائیل",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر اسرائیل، رونن مانلیس، مدیر سابق کارزار انتخاباتی خود را به عنوان رئیس دفتر نخست‌وزیری منصوب کرد. مانلیس پیش‌تر سخنگوی ارتش اسرائیل و دستیار نظامی آیزنکوت بوده است."
-],
-"fingerprint": "7a91f66f05a207de1131d834722878afd5ec4236c042c7b432d1d8a94af6b88f"
-},
-{
-"id": "12c5b7e5eb88",
-"source": "Times of Israel",
-"fa_title": "درخواست هیئت مسیحیان لبنانی در اسرائیل برای خلع سلاح حزب‌الله",
-"paras": [
-"یک هیئت از رهبران مسیحیان لبنانی که عمدتاً ساکن آمریکا هستند، در سفر خود به اسرائیل خواستار خلع سلاح حزب‌الله و تسریع در روند صلح شدند.",
-"این هیئت که با میزبانی وزارت خارجه اسرائیل به دیدار با جوامع دروزی و لبنانی رفته است، بر لزوم افزایش ارتباطات میان شهروندان دو کشور تاکید کرد."
-],
-"fingerprint": "4c0a8c18a16943be0f1e663cb5ed781a7ccfc9607dd3f3631193fa054c9a331d"
-},
 {
 "id": "72fb5afd0f5a",
 "source": "France 24",
@@ -3645,6 +3622,36 @@
 "از سوی دیگر، ریاست‌جمهوری مصر بر اهمیت دستیابی به راهکاری عادلانه برای مسئله فلسطین تأکید کرد. همچنین گزارش‌ها حاکی از آن است که اسرائیل در حال بررسی توافقاتی با مصر برای ورود کارگران مصری به غزه جهت پیشبرد پروژه‌های بازسازی در رفح است، هرچند این طرح هنوز به تأیید نهایی مقامات سیاسی اسرائیل نرسیده است."
 ],
 "fingerprint": "3d8c93d8aade5e7c2139ed2af13ffeb8242c9cdb0439796ac3249804b07ded40"
+},
+{
+"id": "3833043caa5d",
+"source": "Haaretz",
+"fa_title": "گفتگوی تلفنی آیزنکوت و السیسی درباره ثبات منطقه‌ای",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر اسرائیل در تماسی تلفنی با عبدالفتاح السیسی، رئیس‌جمهور مصر گفتگو کرد. السیسی در این تماس تشکیل دولت جدید اسرائیل را به آیزنکوت تبریک گفت.",
+"رئیس‌جمهور مصر در این گفتگو حمایت خود را از طرح ترامپ برای غزه، از جمله ارائه کمک‌های بشردوستانه به این باریکه اعلام کرد."
+],
+"fingerprint": "9d3abf69097ba9131af58e01b8fec74a558d8110d9c07444e248962485a53240"
+},
+{
+"id": "4adec29160bc",
+"source": "Arab News",
+"fa_title": "رایزنی السیسی و آیزنکوت پیرامون وضعیت غزه",
+"paras": [
+"عبدالفتاح السیسی، رئیس‌جمهور مصر و گادی آیزنکوت، نخست‌وزیر اسرائیل در تماسی تلفنی درباره تحولات نوار غزه و ثبات منطقه‌ای گفتگو کردند.",
+"در این گفتگو، السیسی بر اهمیت اجرای طرح صلح ترامپ برای غزه و ضرورت پرهیز از هرگونه تشدید تنش‌های نظامی تأکید کرد."
+],
+"fingerprint": "3ba13f7271e931abc87f4406057c084706769fe95811369a598f1d48abadd1f8"
+},
+{
+"id": "51e81c37ee1e",
+"source": "Times of Israel",
+"fa_title": "افزایش سطح تدابیر امنیتی برای یائیر گولان به دلیل تهدید به ترور",
+"paras": [
+"یائیر گولان، سیاستمدار اسرائیلی، به دلیل دریافت تهدیدات جدی و مشخص مبنی بر ترور، تحت بالاترین سطح تدابیر امنیتی قرار گرفت.",
+"گولان خواستار برگزاری نشست اضطراری میان نهادهای دولتی برای مقابله با اعتراضات ضد دولتی، حملات علیه اعراب و تحریکات علیه مقامات منتخب شده است."
+],
+"fingerprint": "468c86df50505e6ce7a704bcbe5690cd4bf330f93fe1ed1236fbaf6c4f8c0a35"
 }
 ],
 "uncertain": [
@@ -4389,9 +4396,9 @@
 }
 ],
 "sent_times": [
-1797850877.3537178,
-1797850879.704074,
-1797850882.0339327
+1797852660.293438,
+1797852662.7646878,
+1797852665.2635689
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
