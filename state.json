@@ -1,10 +1,5 @@
 {
 "seen": {
-"079c6d239f6b": 1797579944.1679437,
-"9bfe38ccec6b": 1797579944.9891875,
-"834888860263": 1797579944.989189,
-"ebe84aae754a": 1797579944.9891896,
-"8f083db9e789": 1797579944.98919,
 "3b41a03e3373": 1797580856.0403533,
 "2c9af5e9df6d": 1797580857.0212655,
 "29b8e4f778fb": 1797580857.0212665,
@@ -2635,12 +2630,22 @@
 "cd132444fc1c": 1797837341.914564,
 "f946b40c8537": 1797838254.068653,
 "f085083ecf00": 1797838254.0686543,
-"d46620314421": 1797838254.0686557
+"d46620314421": 1797838254.0686557,
+"dccaccbb192f": 1797839147.7143202,
+"6c504c626c89": 1797839147.7143354,
+"be1c1d243ed7": 1797839147.7147381,
+"8b8ecb735bb5": 1797839148.9236684,
+"ee380ef666f2": 1797839148.9236698,
+"3c147c73c249": 1797839148.9236703,
+"9347abb25acb": 1797839148.923671,
+"20f231ec795c": 1797839148.9236715,
+"8d982f37ea42": 1797839148.923672,
+"e3717d4d025b": 1797839148.9236727,
+"5d29313e27f2": 1797839148.9236736
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Eisenkot’s Gaza strategy mixes Trump diplomacy with renewed war threats",
 "French FM urges withdrawal of Israeli forces from Lebanon",
 "Two oil tankers struck by drone at Iraq's Basra ports",
 "Japan's $410bn defence overhaul wins US and European support as China and Russia object",
@@ -2699,7 +2704,8 @@
 "Israel's newly-appointed Prime Minister Eisenkot condemns anti-government demonstrations that turned violent",
 "Israel suspected in Iranian scientist assassination",
 "New Israeli leader heads to Florida to rebuild US support at high-stakes meeting with Trump",
-"Australia speeds up long-range missile production"
+"Australia speeds up long-range missile production",
+"Eisenkot’s first American litmus test"
 ],
 "usage": {
 "day": "2026-12-20",
@@ -2707,7 +2713,7 @@
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
-"gemini-3.5-flash-lite": 28,
+"gemini-3.5-flash-lite": 30,
 "gemini-3.7-flash": 1
 },
 "exhausted": {
@@ -2736,16 +2742,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b823b80adeb4",
-"source": "Arab News",
-"fa_title": "درخواست وزیر خارجه فرانسه برای خروج نیروهای اسرائیلی از جنوب لبنان",
-"paras": [
-"ژان نوئل بارو، وزیر امور خارجه فرانسه، در کنفرانس مطبوعاتی مشترک با یائیر لاپید همتای اسرائیلی خود در اورشلیم، خواستار خروج نیروهای نظامی اسرائیل از جنوب لبنان شد. وی همچنین بر لزوم تقویت ارتش و نهادهای قانونی لبنان تاکید کرد.",
-"وزیر خارجه فرانسه هدف از این اقدامات را پایان دادن به بمباران‌ها، بازگرداندن انحصار سلاح به دولت لبنان و کاهش نفوذ ایران در این کشور عنوان کرد."
-],
-"fingerprint": "a7dfbb6433c09e6deb7b016efcd940d3d42ea36e412a2915aa3ecb93a5acfaa1"
-},
 {
 "id": "821c443e2198",
 "source": "The New Arab",
@@ -3352,6 +3348,16 @@
 "این اقدام در پی بروز چالش‌هایی در زنجیره تأمین تسلیحات که ناشی از مناقشات اوکراین و ایران است، در دستور کار دولت استرالیا قرار گرفته است."
 ],
 "fingerprint": "d371693d68c3f9472b09eb5cc994500ed591a4e4c35f490170f59b3d9f3e50e2"
+},
+{
+"id": "8d982f37ea42",
+"source": "Times of Israel",
+"fa_title": "نخستین آزمون آمریکایی آیزنکوت در دیدار با ترامپ",
+"paras": [
+"نخستین نخست‌وزیر جدید اسرائیل در سفر به واشنگتن با دونالد ترامپ دیدار می‌کند؛ این در حالی است که پایتخت آمریکا در تعطیلات کریسمس به سر می‌برد و رسانه‌های این کشور نیمه‌تعطیل هستند.",
+"با وجود سایه سنگین بنیامین نتانیاهو بر تحولات، آیزنکوت تلاش خواهد کرد تا رئیس‌جمهور آمریکا را با خود همراه کرده و یک قرارداد تسلیحاتی کلان را نهایی کند."
+],
+"fingerprint": "3b00effdf2dae85bebc99c1cdb34d1019ec82bdd6477eb3a5abd18b1a6069f11"
 }
 ],
 "uncertain": [
@@ -4096,7 +4102,8 @@
 }
 ],
 "sent_times": [
-1797838255.4454134
+1797838255.4454134,
+1797839150.938597
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
