@@ -1,19 +1,5 @@
 {
 "seen": {
-"c29136a77c64": 1797592537.7077012,
-"0c0fa94c3a86": 1797592544.855105,
-"e100cb077db6": 1797592544.855106,
-"fe5df4fddd89": 1797592544.8551064,
-"6a8be28eede9": 1797592544.8551068,
-"ffa8cac3040c": 1797592544.855107,
-"24a62ae5d3f2": 1797592544.8551075,
-"d7120e4ed412": 1797592544.855108,
-"4c2bdd81d6cd": 1797592544.855109,
-"ecad14a98dbd": 1797592544.8551097,
-"93d0715ce62c": 1797592544.8551102,
-"64d09ce70701": 1797592544.8551102,
-"9e46d3b2f3db": 1797592544.855111,
-"ccbc62787e0d": 1797592544.8551111,
 "a37ac09ce960": 1797593464.4126654,
 "937387b80b49": 1797593464.4126666,
 "00c35bcdf7c0": 1797593464.412667,
@@ -2669,7 +2655,19 @@
 "b6062f436a31": 1797850877.0087564,
 "fff176af3e6e": 1797850877.0087566,
 "c016896d0324": 1797850877.0087576,
-"46ea4ef3159a": 1797850877.0087583
+"46ea4ef3159a": 1797850877.0087583,
+"7b9833ba1f28": 1797851743.9984362,
+"f30c79f607d4": 1797851743.9985154,
+"1d3f159c5476": 1797851748.8478708,
+"082f6054af9a": 1797851748.847872,
+"947202e77160": 1797851748.8478725,
+"adbb37f4b064": 1797851748.8478732,
+"c5534542e80b": 1797851748.8478737,
+"e6e0d6baf295": 1797851748.8478744,
+"31029bf2ba17": 1797851748.8478749,
+"85b3f2062fdb": 1797851748.847875,
+"277a6c003933": 1797851748.8478754,
+"49b302d60236": 1797851748.847876
 },
 "pending": [
 {
@@ -2770,6 +2768,36 @@
 "lang": "انگلیسی",
 "added": 1797850877.008748,
 "rank": 2,
+"priority": "normal"
+},
+{
+"id": "49b302d60236",
+"url": "https://www.theguardian.com/world/2026/dec/21/power-cuts-and-skyrocketing-prices-iranians-reel-from-energy-and-inflation-crises",
+"title": "Power cuts and skyrocketing prices: Iranians reel from energy and inflation crises",
+"summary": "Households face soaring food and medicine prices as damage from war with US and Israel worsens fuel shortages From inadequate heating as winter temperatures fall, to soaring food and medicine prices and disruptions to education, Iranians have been struggling to cope with the impacts of the country’s desperate energy crisis and persistently high inflation. “Throughout the week, the power goes out for at least two hours a day,” one Tehran resident said. “In some cities, power outages can last as long as four hours a day. It’s getting colder by the day, and I fear how many will survive this winter.” Continue reading...",
+"ts": 1797849151.0,
+"date_verified": true,
+"img": "",
+"source": "The Guardian",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797851748.847863,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "1d3f159c5476",
+"url": "https://www.euronews.com/2026/12/21/four-polish-nationals-arrested-for-alleged-sabotage-on-behalf-of-russia-officials-say",
+"title": "Four Polish nationals arrested for alleged sabotage on behalf of Russia, officials say",
+"summary": "The suspects' operations were thought to be directed by Russian military intelligence (GRU) through an Italian intermediary, who relayed instructions via an online messaging application to the group's Polish leader.",
+"ts": 1797851499,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797851748.8478684,
+"rank": 1,
 "priority": "normal"
 }
 ],
@@ -2964,7 +2992,7 @@
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 11,
-"gemini-3.1-flash-lite": 11,
+"gemini-3.1-flash-lite": 12,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
