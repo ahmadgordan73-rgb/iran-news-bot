@@ -1,8 +1,5 @@
 {
 "seen": {
-"6eade842df45": 1797552062.405812,
-"7fbbf9c595de": 1797552069.7002008,
-"cf7cd24e6ba7": 1797552069.7002027,
 "a96d83860a0a": 1797552942.0300329,
 "fec2ea46ed6a": 1797552946.2050245,
 "465d33dab316": 1797552946.2050257,
@@ -2720,13 +2717,21 @@
 "2d1336ab14d7": 1797809454.2157135,
 "5702f7218773": 1797810344.4015555,
 "742407e959d8": 1797810344.4015567,
-"284a1dde6f38": 1797810344.4015577
+"284a1dde6f38": 1797810344.4015577,
+"9985dff44008": 1797811259.959232,
+"ec57275d198c": 1797811259.9592338,
+"c35785ad3b7a": 1797811266.375793,
+"fb1d7aad9a8e": 1797811266.3757946,
+"9d3a1fd4e69c": 1797811266.3757951,
+"f128de80717b": 1797811266.375796,
+"e0cde62c8ec0": 1797811266.3757966,
+"4b95d0a00246": 1797811266.3757968,
+"38451ef4c134": 1797811266.3757973,
+"a1e3a88965c9": 1797811266.3757973
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"US Senate confirms more than 100 Trump's executive branch nominees",
-"Eisenkot’s cabinet approves framework for advancing ultra-Orthodox draft exemptions",
 "Israel's schools to dedicate week to combating violence amid attacks on Arabs",
 "Drones target 2 tankers at Iraq's Basra ports; UKMTO reports vessel struck south of Al-Faw",
 "Gunfire wounds several near Hezbollah rally in Beirut, security officials say",
@@ -2784,11 +2789,13 @@
 "Settlers raid northern West Bank village, torch home; 5 Palestinian said injured",
 "Right-wing protesters torch tree outside police minister’s home, accost Arab bus driver",
 "Hussein al-Sheikh urges French FM to push Gaza phase two, release PA tax funds",
-"Pier at Jazan port attacked by Houthis: Coalition"
+"Pier at Jazan port attacked by Houthis: Coalition",
+"Bulk carrier struck by projectile in Strait of Hormuz, UKMTO says",
+"Investigation reveals French students sent to help Israeli army"
 ],
 "usage": {
 "day": "2026-12-20",
-"gemini-3.1-flash-lite": 63,
+"gemini-3.1-flash-lite": 65,
 "gemini-3.6-flash": 8,
 "gemini-3.8-flash": 1,
 "gemini-3.5-flash": 5,
@@ -2821,26 +2828,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "91de73637e1e",
-"source": "France 24",
-"fa_title": "تایید صلاحیت بیش از ۱۰۰ تن از منصوبان ترامپ در سنای آمریکا",
-"paras": [
-"سنای آمریکا روز یکشنبه صلاحیت برایان جانسون، مدیر اجرایی کپیتال وان، را برای ریاست دفتر حمایت مالی از مصرف‌کنندگان تایید کرد.",
-"این انتصاب می‌تواند به دولت ترامپ اجازه دهد تا پرونده‌های حقوقی برای اخراج صدها کارمند و کوچک‌سازی این نهاد را با جدیت بیشتری دنبال کند."
-],
-"fingerprint": "61b55b5ac81629a0dfdda39c1e7579a3a2bc5cce52ee1d16e2e54e675d666902"
-},
-{
-"id": "e3fde501147d",
-"source": "Times of Israel",
-"fa_title": "جزئیات جدید از طرح معافیت سربازی حریدی‌ها در کابینه آیزنکوت",
-"paras": [
-"کابینه گادی آیزنکوت در حالی طرح معافیت طلاب ارتدوکس از خدمت سربازی را پیش می‌برد که کمیته مربوطه موظف شده ظرف دو ماه توصیه‌های نهایی را ارائه دهد.",
-"این تصمیم با انتقاد شدید نفتالی بنت مواجه شده و آویگدور لیبرمن نیز اعلام کرده است که برای افزایش مدت خدمت سربازی به ۳۶ ماه تلاش خواهد کرد."
-],
-"fingerprint": "c2381e4d8bcf98b84944ef1617b1ace389f0f537bfc6102a6a8f2f81ad071813"
-},
 {
 "id": "29e52c5140c6",
 "source": "Haaretz",
@@ -3428,6 +3415,26 @@
 "پیش از این حمله، سازمان دفاع مدنی عربستان نسبت به وضعیت در جازان هشدار داده بود. جزئیات بیشتری از میزان خسارات یا تلفات احتمالی این حمله تاکنون منتشر نشده است."
 ],
 "fingerprint": "f1f400530ab8d0fb0249f2d3690e3b02f1c7867e50a923ea235be9aef4c5d5fe"
+},
+{
+"id": "f128de80717b",
+"source": "Arab News",
+"fa_title": "اصابت پرتابه ناشناس به یک کشتی فله‌بر در تنگه هرمز",
+"paras": [
+"سازمان عملیات تجارت دریایی بریتانیا (UKMTO) اعلام کرد که ناخدای یک کشتی فله‌بر در تنگه هرمز گزارش داده است که این شناور روز دوشنبه مورد اصابت یک پرتابه ناشناس قرار گرفته است.",
+"طبق گزارش این نهاد، پرتابه به سمت راست کشتی اصابت کرده و منجر به وقوع آتش‌سوزی در آن شده است. این حادثه جدیدترین مورد از ناامنی‌های دریایی در منطقه است."
+],
+"fingerprint": "9486cbfffd6b5483ca3324acf1e92b4f87470c68a4756a3ba47c54dc43c34b1d"
+},
+{
+"id": "a1e3a88965c9",
+"source": "France 24",
+"fa_title": "تحقیق درباره اعزام دانش‌آموزان فرانسوی برای کمک به ارتش اسرائیل",
+"paras": [
+"رسانه فرانسوی «دیسکلوز» فاش کرد که بیش از ۱۵۰ دانش‌آموز مدارس خصوصی یهودی در فرانسه، پس از حملات هفتم اکتبر، در پایگاه‌های نظامی اسرائیل به عنوان داوطلب فعالیت کرده‌اند.",
+"این دانش‌آموزان در طول ساعات مدرسه به تعمیر تانک و آماده‌سازی تدارکات برای سربازان اعزامی به غزه پرداخته‌اند. در پی این افشاگری، وزیر آموزش فرانسه دستور آغاز تحقیقات اداری را صادر کرده است."
+],
+"fingerprint": "ac2560c85679272a2a7a98eb2fbf61e14158c5692fc292887bee876577c09430"
 }
 ],
 "uncertain": [
@@ -4172,7 +4179,8 @@
 }
 ],
 "sent_times": [
-1797810346.2575579
+1797811268.3720822,
+1797811270.7722566
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
