@@ -2722,7 +2722,14 @@
 "3bdb2a355098": 1797901285.3759136,
 "35314842495e": 1797901287.634418,
 "6277d0c73654": 1797901287.6344197,
-"1ab1f019c46f": 1797901287.6344204
+"1ab1f019c46f": 1797901287.6344204,
+"b895975dc344": 1797902139.5804677,
+"71d35358a6e5": 1797902143.8227372,
+"4a854d5a24f8": 1797902143.8227382,
+"1b8f04111889": 1797902143.8227384,
+"655c7766bfbe": 1797902143.822739,
+"e32077e185bd": 1797902143.8227396,
+"950eddd73eff": 1797902143.82274
 },
 "pending": [
 {
@@ -2798,6 +2805,36 @@
 "lang": "انگلیسی",
 "added": 1797890462.7214262,
 "rank": 4,
+"priority": "normal"
+},
+{
+"id": "71d35358a6e5",
+"url": "https://nypost.com/2026/12/21/us-news/thousands-of-troops-evacuated-from-unsafe-barracks-in-pentagon-overhaul-of-emergency-policy/",
+"title": "Thousands of troops evacuated from unsafe barracks in Pentagon overhaul of emergency policy",
+"summary": "More than 5,000 service members have been removed from emergency living conditions in roughly two months",
+"ts": 1797901543,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcongressional-medal-honor-recipient-sgt-152860237.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797902143.8227313,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "655c7766bfbe",
+"url": "https://www.timesofisrael.com/use-of-desalinated-water-to-replenish-nature-essential-for-national-security-official/",
+"title": "Use of desalinated water to replenish nature ‘essential for national security’ — official",
+"summary": "After most desalination stations shut down earlier this year, senior Israel Nature and Parks Authority official says Israel must protect natural water sources as strategic reserve",
+"ts": 1797900922.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797902143.8227353,
+"rank": 1,
 "priority": "normal"
 }
 ],
@@ -2938,7 +2975,7 @@
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 61,
+"gemini-3.1-flash-lite": 62,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
