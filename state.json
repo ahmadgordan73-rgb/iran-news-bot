@@ -1,27 +1,5 @@
 {
 "seen": {
-"47281a32a178": 1797674473.4086137,
-"f29af584034d": 1797674473.4086792,
-"bda3caa0cc17": 1797674473.4086807,
-"86ea9684bec0": 1797674473.4086826,
-"a83786dda121": 1797674473.4087768,
-"c648fabbc364": 1797674473.4087775,
-"30cef5fad5a4": 1797674473.4088216,
-"3c29a2433bcc": 1797674479.9885614,
-"a9b7b692ac39": 1797674479.9885623,
-"af22f3d8ab4e": 1797674479.9885633,
-"dcc8e62f50f5": 1797674479.9885638,
-"9a6295455974": 1797675340.9822884,
-"91680ce970b4": 1797675340.9823358,
-"5ba9d36202c1": 1797675340.982337,
-"60a6b662d835": 1797675340.9827058,
-"eb77ca3bd15d": 1797675346.0474162,
-"6f4c9a5c065e": 1797675346.0474172,
-"1c06b3cc0bc4": 1797675346.0474179,
-"487826846e14": 1797675346.0474184,
-"bbf1f49300e0": 1797675346.0474195,
-"2a8ed7eb9cc2": 1797675346.0474203,
-"09f836bfcd3a": 1797675346.047421,
 "32e9798d36a9": 1797676262.7020295,
 "684af6a7351d": 1797676262.702387,
 "81bb6e04b1cb": 1797676262.702389,
@@ -2805,57 +2783,67 @@
 "37324b4be171": 1797933663.3999445,
 "624cf7ba384a": 1797933663.3999453,
 "74e1f056d083": 1797933663.3999455,
-"adb2d0dd5b70": 1797933663.3999462
+"adb2d0dd5b70": 1797933663.3999462,
+"ef7ff182736a": 1797934557.5995188,
+"8331fa9a2924": 1797934557.59952,
+"889241cedef8": 1797934562.2196512,
+"63ebbbc070a7": 1797934562.2196524,
+"180d2decbbc4": 1797934562.219653,
+"9c5ef12a61e5": 1797934562.2196534,
+"8a82d65c93ab": 1797934562.2196536
 },
-"pending": [],
-"ready": [
+"pending": [
 {
-"id": "adb2d0dd5b70",
-"url": "https://www.france24.com/en/emmanuel-macron-visits-french-troops-in-lebanon",
-"title": "Emmanuel Macron visits French troops in Lebanon",
-"summary": "French President Emmanuel Macron has proposed a new multinational mission for Lebanon during his visit to the country, where he met French peacekeepers serving with UNIFIL. France is among the countries contributing to the UN force, which is due to withdraw by the end of next year, raising fears of a security vacuum. Macron is also expected to meet and dine with Lebanon's president today, amid ongoing demonstrations by Hezbollah supporters. Ophelie Jacobson reports.",
-"ts": 1797931538,
+"id": "9c5ef12a61e5",
+"url": "https://www.timesofisrael.com/en-route-to-us-eisenkot-says-netanyahu-didnt-tell-him-during-handover-of-iran-attack-plan/",
+"title": "En route to US, Eisenkot says Netanyahu didn’t tell him during handover of Iran attack plan",
+"summary": "PM calls for predecessor and security officials to be questioned by Knesset defense panel over 'very strange' matter, which he says does not belong in headlines",
+"ts": 1797933303.0,
 "date_verified": true,
-"img": "https://s.france24.com/media/display/6fceec74-fde7-11f1-b352-216aed18483f/w:1024/p:16x9/EN-20261222-090208-090357-CS.jpg",
-"source": "France 24",
-"country": "فرانسه",
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797933663.3999352,
+"added": 1797934562.2196414,
+"rank": 0,
+"priority": "normal",
+"update_of": "98983553c568",
+"previous_post": {
+"id": "98983553c568",
+"fa_title": "آیزنکوت ادعای نتانیاهو درباره دستور حمله به ایران را رد کرد",
+"paras": [
+"گادی آیزنکوت، رئیس پیشین ستاد کل ارتش اسرائیل، روز سه‌شنبه اعلام کرد که هیچ اطلاعی از صدور دستور کتبی توسط بنیامین نتانیاهو، نخست‌وزیر پیشین، برای آماده‌سازی جهت حمله به ایران نداشته است.",
+"این اظهارات آیزنکوت در تضاد مستقیم با ادعای روز دوشنبه نتانیاهو است که مدعی شده بود آیزنکوت و آویگدور لیبرمن، وزیر جنگ وقت، آماده‌سازی‌های مربوط به این دستور را لغو کرده بودند."
+]
+}
+},
+{
+"id": "8a82d65c93ab",
+"url": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+"title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
+"summary": "New Israeli Prime Minister Gadi Eisenkot is on his way to the US for an important first face-to-face meeting with President Donald Trump, later today.",
+"ts": 1797927180,
+"date_verified": true,
+"img": "https://e3.365dm.com/26/12/1920x1080/skynews-eisenkot-israel_7439460.jpg?20261221170319",
+"source": "Sky News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797934562.219648,
 "rank": 1,
 "priority": "normal",
-"limited_access": true,
-"fa_title": "پیشنهاد ماکرون برای مأموریت چندملیتی جدید در لبنان هم‌زمان با بازدید از نیروهای فرامرز",
+"update_of": "11cdb6d44157",
+"previous_post": {
+"id": "11cdb6d44157",
+"fa_title": "دیدار نخست‌وزیر جدید اسرائیل با ترامپ؛ بررسی پرونده‌های ایران، غزه و سوریه",
 "paras": [
-"امانوئل ماکرون، رئیس‌جمهور فرانسه، در جریان سفر به لبنان و دیدار با نیروهای حافظ صلح فرانسوی مستقر در یونیفل، پیشنهاد ایجاد یک مأموریت چندملیتی جدید در این کشور را مطرح کرد.",
-"نیروهای یونیفل قرار است تا پایان سال آینده از لبنان خارج شوند که این موضوع نگرانی‌ها از خلاء امنیتی را افزایش داده است. ماکرون هم‌زمان با تظاهرات حامیان حزب‌الله، برنامه‌هایی برای دیدار با رئیس‌جمهور لبنان دارد."
+"دونالد ترامپ، رئیس‌جمهور آمریکا، روز سه‌شنبه در عمارت مار-آ-لاگو میزبان گادی آیزنکوت، نخست‌وزیر جدید اسرائیل خواهد بود. این نخستین دیدار رودرروی این دو مقام است که پس از روی کار آمدن آیزنکوت و کنار رفتن بنیامین نتانیاهو انجام می‌شود. محور اصلی این گفتگوها، هماهنگی در خصوص چالش‌های امنیتی منطقه‌ای از جمله ایران، غزه، سوریه و لبنان اعلام شده است.",
+"آیزنکوت در آستانه این دیدار تأکید کرده که موضوع ایران در صدر دستور کار قرار دارد. بر اساس گزارش‌های منتشر شده، وی در تماس‌های پیشین با ترامپ، ضمن تأکید بر تهدید هسته‌ای تهران، رویکردی محتاطانه‌تر نسبت به نتانیاهو اتخاذ کرده و مخالفت خود را با اقدام یک‌جانبه اسرائیل علیه ایران و همچنین غیرواقع‌بینانه بودن هدف تغییر رژیم در ایران ابراز داشته است.",
+"علاوه بر پرونده ایران، موضوع کمک‌های نظامی سالانه ۳.۸ میلیارد دلاری آمریکا به اسرائیل و همچنین طرح صلح غزه از دیگر محورهای مورد بحث خواهد بود. آیزنکوت متعهد به اجرای طرح صلح ترامپ برای غزه شده که خلع سلاح حماس و بازسازی این منطقه را شامل می‌شود، هرچند وی تأکید کرده است که در صورت عدم همکاری حماس، اسرائیل برای خلع سلاح این گروه اقدام خواهد کرد."
+]
+}
+}
 ],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "71507978dd8b",
-"url": "https://www.euronews.com/2026/12/22/uk-and-azerbaijan-sign-the-largest-defence-cooperation-plan-for-2027",
-"title": "UK and Azerbaijan sign the 'largest' defence cooperation plan for 2027",
-"summary": "In a significant geopolitical move, Azerbaijan and the UK sign a joint 2027 defence plan covering military training, cybersecurity and capability development.",
-"ts": 1797933088,
-"date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/04/45/27/1200x675_cmsv2_72afd3b5-aa96-5ba0-8a16-f2fa7ebf7ede-10044527.jpg",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797933663.399937,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "امضای بزرگ‌ترین برنامه همکاری دفاعی میان بریتانیا و جمهوری آذربایجان برای سال ۲۰۲۷",
-"paras": [
-"جمهوری آذربایجان و بریتانیا جامع‌ترین برنامه همکاری‌های دفاعی دوطرفه خود را برای سال ۲۰۲۷ به امضا رساندند. این طرح که پس از هشتمین دور گفت‌وگوهای ستادهای دفاعی دو کشور در باکو نهایی شد، چارچوبی گسترده برای تعاملات نظامی در حوزه‌های زمینی، دریایی، هوایی و سایبری تعریف می‌کند.",
-"این برنامه مفصل شامل آموزش و تحصیلات نظامی، توسعه قابلیت‌ها و گفت‌وگوهای راهبردی است که برنامه‌های مشترک آن در هر دو کشور اجرا خواهد شد. سفارت بریتانیا در باکو این توافق را بزرگ‌ترین برنامه دفاعی مشترک تاریخ دو کشور خوانده که در امتداد مشارکت راهبردی امضا شده بین الهام علی‌اف و اندی برنام، نخست‌وزیر بریتانیا قرار دارد.",
-"کارشناسان نظامی تاکید دارند که این طرح به معنای عضویت آذربایجان در ناتو یا ایجاد پایگاه‌های نظامی بریتانیا در این کشور نیست، بلکه هدف اصلی آن تبادل تجربیات، آموزش نیروهای ویژه و دسترسی باکو به بازار تسلیحاتی و فناوری‌های بریتانیا در کنار بهره‌مندی لندن از تجربیات نظامی و سایبری آذربایجان است."
-],
-"format_version": 3,
-"short_format": false
-},
+"ready": [
 {
 "id": "4571b06ec876",
 "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
@@ -2882,8 +2870,6 @@
 }
 ],
 "posted_titles": [
-"Two tankers explode in Hormuz, Iran says",
-"Eisenkot to tell Trump Iranian regime can’t be toppled from the air — PM’s office",
 "Iraq PM says drone hit vehicle after report of US strike targeting Iranians",
 "Iranian dissident targeted in shooting in Sweden: opposition group",
 "NATO allies deploy anti-drone assets to Romania as Black Sea attacks mount",
@@ -2941,12 +2927,14 @@
 "Vietnam Unveils ASW Corvette and Naval Weapons at VIDEX 2026",
 "Report: Iranian scientist killed in Tehran led chemical weapons program",
 "Kuwait condemns renewed Iranian attacks on its territory",
-"Prominent arrests over 2020 Beirut blast"
+"Prominent arrests over 2020 Beirut blast",
+"UK and Azerbaijan sign the 'largest' defence cooperation plan for 2027",
+"Emmanuel Macron visits French troops in Lebanon"
 ],
 "usage": {
 "day": "2026-12-22",
 "gemini-3.1-flash-lite": 9,
-"gemini-3.5-flash-lite": 3,
+"gemini-3.5-flash-lite": 4,
 "gemini-3.6-flash": 3
 },
 "exhausted": {},
@@ -2966,29 +2954,10 @@
 },
 "last_alert": 1797924775.5991242,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "6bb10426f039",
-"source": "Middle East Eye",
-"fa_title": "انفجار دو نفتکش در تنگه هرمز به ادعای سپاه پاسداران",
-"paras": [
-"سپاه پاسداران انقلاب اسلامی در ساعات اولیه سه‌شنبه اعلام کرد که دو نفتکش پس از برخورد با مین‌های دریایی در بخش‌های غربی و شرقی تنگه هرمز منفجر شده‌اند."
-],
-"fingerprint": "26573326e8c3e193f8f73ef56f126f27e3536b26deaf484ea5c52f8dde2c4896"
-},
-{
-"id": "0827b73bec14",
-"source": "Times of Israel",
-"fa_title": "آیزنکوت به ترامپ: رژیم ایران با حملات هوایی ساقط نمی‌شود",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر اسرائیل، در دیدار با دونالد ترامپ تأکید کرد که رژیم ایران با حملات هوایی قابل سرنگونی نیست.",
-"محور اصلی گفت‌وگوهای این سفر، برنامه هسته‌ای ایران و گزینه‌های اقدام در برابر آن و همچنین وضعیت غزه اعلام شده است."
-],
-"fingerprint": "8328732d910f4944912ae6da7adddfe9ace8c384e42acca2c38eb6f99c711ea8"
-},
 {
 "id": "1b72db38b4d5",
 "source": "Al-Monitor",
@@ -3591,6 +3560,27 @@
 "این انفجار یکی از بزرگ‌ترین انفجارهای غیرهسته‌ای جهان بود که خسارات و تلفات سنگینی بر جای گذاشت. با وجود هشدارهای قبلی به مقامات ارشد درباره خطرات نگهداری حجم بالای کود شیمیایی در این بندر، تاکنون هیچ فردی رسماً پاسخگو نشده بود."
 ],
 "fingerprint": "d2036f8a2698e312ab8ca7af0df3acf66a575a38e6f7a6a29935204e10788375"
+},
+{
+"id": "71507978dd8b",
+"source": "Euronews",
+"fa_title": "امضای بزرگ‌ترین برنامه همکاری دفاعی میان بریتانیا و جمهوری آذربایجان برای سال ۲۰۲۷",
+"paras": [
+"جمهوری آذربایجان و بریتانیا جامع‌ترین برنامه همکاری‌های دفاعی دوطرفه خود را برای سال ۲۰۲۷ به امضا رساندند. این طرح که پس از هشتمین دور گفت‌وگوهای ستادهای دفاعی دو کشور در باکو نهایی شد، چارچوبی گسترده برای تعاملات نظامی در حوزه‌های زمینی، دریایی، هوایی و سایبری تعریف می‌کند.",
+"این برنامه مفصل شامل آموزش و تحصیلات نظامی، توسعه قابلیت‌ها و گفت‌وگوهای راهبردی است که برنامه‌های مشترک آن در هر دو کشور اجرا خواهد شد. سفارت بریتانیا در باکو این توافق را بزرگ‌ترین برنامه دفاعی مشترک تاریخ دو کشور خوانده که در امتداد مشارکت راهبردی امضا شده بین الهام علی‌اف و اندی برنام، نخست‌وزیر بریتانیا قرار دارد.",
+"کارشناسان نظامی تاکید دارند که این طرح به معنای عضویت آذربایجان در ناتو یا ایجاد پایگاه‌های نظامی بریتانیا در این کشور نیست، بلکه هدف اصلی آن تبادل تجربیات، آموزش نیروهای ویژه و دسترسی باکو به بازار تسلیحاتی و فناوری‌های بریتانیا در کنار بهره‌مندی لندن از تجربیات نظامی و سایبری آذربایجان است."
+],
+"fingerprint": "bf4cc28443066678ea69c294631c27a6d02621321d0118ca047fb2de4efde01d"
+},
+{
+"id": "adb2d0dd5b70",
+"source": "France 24",
+"fa_title": "پیشنهاد ماکرون برای مأموریت چندملیتی جدید در لبنان هم‌زمان با بازدید از نیروهای فرامرز",
+"paras": [
+"امانوئل ماکرون، رئیس‌جمهور فرانسه، در جریان سفر به لبنان و دیدار با نیروهای حافظ صلح فرانسوی مستقر در یونیفل، پیشنهاد ایجاد یک مأموریت چندملیتی جدید در این کشور را مطرح کرد.",
+"نیروهای یونیفل قرار است تا پایان سال آینده از لبنان خارج شوند که این موضوع نگرانی‌ها از خلاء امنیتی را افزایش داده است. ماکرون هم‌زمان با تظاهرات حامیان حزب‌الله، برنامه‌هایی برای دیدار با رئیس‌جمهور لبنان دارد."
+],
+"fingerprint": "11f60b8fd814fce4358e7f38d2accda18554b3d946b73eb79a1d1d8ae9090d4a"
 }
 ],
 "uncertain": [
@@ -4335,9 +4325,9 @@
 }
 ],
 "sent_times": [
-1797932918.0211875,
-1797932920.6427372,
-1797933670.7495577
+1797933670.7495577,
+1797934563.0022397,
+1797934565.563794
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
