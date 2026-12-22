@@ -1,13 +1,5 @@
 {
 "seen": {
-"11a617042fa1": 1797639344.0610812,
-"7be2839d2731": 1797639344.0610824,
-"2138cb58a30d": 1797639344.0610833,
-"58c32d1bb870": 1797639344.0610838,
-"9100d03f1a9a": 1797639344.0610843,
-"aee4fdf4dce9": 1797639344.061085,
-"7f66b8e515fb": 1797639344.0610855,
-"2f2317b573bd": 1797639344.061086,
 "5235b0ec7e22": 1797640268.6418855,
 "74297e498793": 1797640268.641887,
 "21ee42b935e1": 1797640268.6418877,
@@ -2729,7 +2721,15 @@
 "39ae5c873cc5": 1797897676.740534,
 "73d81eb83151": 1797897676.7405345,
 "7fc669a7ff8e": 1797897676.7405348,
-"116613ba97a2": 1797897676.740535
+"116613ba97a2": 1797897676.740535,
+"9238e81a4dca": 1797898542.8227897,
+"1ad5e0d2e3d7": 1797898542.8228152,
+"ee7b14dff891": 1797898542.822821,
+"245b02c758d7": 1797898542.8228517,
+"91a80e25f17b": 1797898546.8556247,
+"48201482d241": 1797898546.8556254,
+"bd9e0ccb5ddb": 1797898546.8556263,
+"a4391c7f3901": 1797898546.8556268
 },
 "pending": [
 {
@@ -2885,6 +2885,46 @@
 "added": 1797890462.7214262,
 "rank": 4,
 "priority": "normal"
+},
+{
+"id": "bd9e0ccb5ddb",
+"url": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss",
+"title": "Iran war live: IRGC claims Kuwait attack; three Iranians killed in Iraq",
+"summary": "IRGC says it targeted Patriot missiles at Kuwait air base as Iraq condemns deadly drone strike in its south.",
+"ts": 1797897600,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797898546.855616,
+"rank": 0,
+"priority": "urgent",
+"update_of": "c214650db678",
+"previous_post": {
+"id": "c214650db678",
+"fa_title": "ارتش کویت از مقابله با تهدیدات پهپادی و موشکی خبر داد",
+"paras": [
+"ارتش کویت روز دوشنبه اعلام کرد که در حال پاسخگویی به تهدیدات خصمانه پهپادی و موشکی است. در پی این وضعیت، آژانس خبری دولتی کویت گزارش داد که آژیرهای خطر در سراسر این کشور به صدا درآمده‌اند.",
+"این تحولات در حالی رخ می‌دهد که تنش‌های منطقه‌ای پس از حملات آمریکا و اسرائیل به ایران در ۲۸ فوریه تشدید شده است. پیش‌تر در ماه جاری میلادی، سپاه پاسداران ایران یک مرکز ارتباطی در پایگاه هوایی علی السالم کویت را که برای هدایت پهپادهای آمریکایی استفاده می‌شد، هدف قرار داده بود.",
+"کویت و ایتالیا پیش‌تر حمله پهپادی اواخر نوامبر که منجر به کشته شدن دو تبعه ایتالیایی در کویت شد را به ایران نسبت داده بودند، اتهامی که تهران آن را رد کرد. درگیری‌های اخیر با حملات ایران به کشورهای عربی حوزه خلیج فارس که میزبان پایگاه‌های نظامی آمریکا هستند، گسترش یافته است."
+]
+}
+},
+{
+"id": "91a80e25f17b",
+"url": "https://www.arabnews.com/middle-east/coalition-hits-houthis-in-taiz-knocks-down-missile-drones-targeting-saudi-arabia-3017349",
+"title": "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia",
+"summary": "RIYADH: The Coalition to Restore Legitimacy in Yemen said its forces struck gatherings of Houthi militia fighters as the alliance stopped a missile and drones targeting Saudi Arabia early Tuesday. Maj. Gen. Turki Al-Maliki, the coalition’s spokesperson, said the alliance hit Houthi supply sites in addition to striking the Iran-backed groups fighters. Al-Maliki shared on social media a nearly four minute long video of the air strikes. A Yemeni armed forces spokesman said early on Tuesday that",
+"ts": 1797898120.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797898546.8556223,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3022,7 +3062,7 @@
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 56,
+"gemini-3.1-flash-lite": 57,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
