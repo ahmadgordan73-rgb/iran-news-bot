@@ -1,7 +1,5 @@
 {
 "seen": {
-"4c8014648e0d": 1797706871.9078894,
-"381c05f95679": 1797706871.9082394,
 "dcf6cd376236": 1797706877.9987493,
 "1ba8ba18f3a1": 1797706877.9987502,
 "90db313a17aa": 1797706877.9987504,
@@ -2945,7 +2943,24 @@
 "019cec54e3c0": 1797965146.8613744,
 "b7ca395e05fe": 1797965146.8613746,
 "717b2b5d338e": 1797965146.8613756,
-"943d155fd121": 1797965146.8613758
+"943d155fd121": 1797965146.8613758,
+"716ae40dc54e": 1797966069.1370232,
+"b870c684cf28": 1797966069.1370244,
+"286e2fc69cc5": 1797966069.137025,
+"0627c816928f": 1797966069.1370254,
+"c46b1b533978": 1797966069.1370256,
+"ec9d23ddf619": 1797966069.1370258,
+"8eb6c321e2b9": 1797966069.1370265,
+"fe1ba281c0b7": 1797966069.1370268,
+"8a5f4f9a24f4": 1797966069.1370273,
+"699f9785a9ba": 1797966069.1370275,
+"91eba5df3fc9": 1797966069.137028,
+"3a3b4e3e793c": 1797966069.1370285,
+"8a3b37f619ba": 1797966069.1370287,
+"c75bdd3249eb": 1797966069.137029,
+"fe4f06c70512": 1797966069.1370292,
+"3e3cd7077e45": 1797966069.13703,
+"08029fd81aaa": 1797966069.13703
 },
 "pending": [
 {
@@ -3528,21 +3543,6 @@
 "priority": "normal"
 },
 {
-"id": "27cd38fd1743",
-"url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
-"title": "Serbia blast death toll rises to 20 as Russia denies involvement",
-"summary": "Serbian authorities have not ruled out sabotage, and Russia has vehemently denied a US report that it had any involvement.",
-"ts": 1797944255,
-"date_verified": true,
-"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7df8/live/6e7272e0-fe02-11f1-8035-77e944f4cbcf.jpg",
-"source": "BBC News",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1797945350.0867271,
-"rank": 4,
-"priority": "normal"
-},
-{
 "id": "a6f63ab4f9b7",
 "url": "https://www.war.gov/News/News-Stories/Article/Article/4684407/navy-researchers-discover-bacterial-resistance-work-to-improve-ship-coatings/",
 "title": "Navy Researchers Discover Bacterial Resistance, Work to Improve Ship Coatings",
@@ -3841,89 +3841,64 @@
 "added": 1797954347.1659403,
 "rank": 10,
 "priority": "normal"
+},
+{
+"id": "0627c816928f",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemen-condemns-iranian-attacks-us-air-bases-kuwait",
+"title": "Yemen condemns Iranian attacks on US air bases in Kuwait",
+"summary": "Yemen condemns Iranian attacks on US air bases in Kuwait Yemen expressed full solidarity with Kuwait and condemned Iranian attacks on the country, including a missile and drone assault on the country’s US air bases early on Tuesday. In a statement published on X, Yemen’s Ministry of Foreign Affairs said the attacks breached international law and warned that continued attacks risked further destabilising the region.",
+"ts": 1797965533,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1797966069.1370122,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "3a3b4e3e793c",
+"url": "https://www.timesofisrael.com/hours-before-trump-eisenkot-meeting-netanyahu-goes-on-fox-news-to-assail-new-prime-minister/",
+"title": "Hours before Trump-Eisenkot meeting, Netanyahu goes on Fox News to assail new prime minister",
+"summary": "Opposition leader repeats claim that Eisenkot torpedoed Iran strike; rails against 'woeful misrepresentation' of violent right-wing protests",
+"ts": 1797964661.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797966069.1370173,
+"rank": 1,
+"priority": "normal",
+"update_of": "8ee538e007bf",
+"previous_post": {
+"id": "8ee538e007bf",
+"fa_title": "هشدار نتانیاهو درباره خطرات ایران هم‌زمان با دیدار آیزنکوت و ترامپ",
+"paras": [
+"بنیامین نتانیاهو، نخست‌وزیر سابق اسرائیل، مدعی شد که این رژیم در برابر برنامه‌های ایران در «خطر حیاتی» قرار دارد. وی از جانشین خود، گادی آیزنکوت، خواست تا در دیدار با دونالد ترامپ در فلوریدا، او را برای اقدام نظامی مجدد علیه ایران متقاعد کند.",
+"نتانیاهو اظهار داشت که اقدام علیه ایران همراه با آمریکا در اولویت است، اما در صورت لزوم اسرائیل به‌تنهایی دست به اقدام خواهد زد. وی تأیید کرد که پیش از سقوط دولتش دستور آماده‌سازی برای حمله یک‌جانبه به ایران را صادر کرده بود؛ ادعایی که آیزنکوت آن را رد کرده و خواستار تحقیق پارلمانی شده است.",
+"سخنان نتانیاهو در حالی مطرح می‌شود که وی پس از برکناری از قدرت، معترضان را به برگزاری تظاهرات علیه دولت ائتلافی و اقلیت آیزنکوت تشویق کرده است."
+]
+}
+},
+{
+"id": "08029fd81aaa",
+"url": "https://www.aljazeera.com/news/2026/12/22/frances-macron-proposes-new-multinational-force-in-lebanon?traffic_source=rss",
+"title": "France’s Macron proposes new multinational force in Lebanon",
+"summary": "Macron calls for Israeli withdrawal from southern Lebanon, pledges support for Beirut as end of UN peacekeeping mission lo",
+"ts": 1797964188,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1797966069.137022,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
-{
-"id": "6659e91405f9",
-"url": "https://www.twz.com/land/home-grown-ukrainian-fp-7-ballistic-missile-gets-new-vote-of-confidence",
-"title": "Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
-"summary": "For the first time, Ukrainian authorities have released strike footage they say shows a Fire Point FP-7 short-range ballistic missile hitting Russian forces. Ukraine’s President Volodymyr Zelensky has said this was the “first 100% effective strike” involving an FP-7, raising questions about challenges the missile may continue to face. Ukraine’s FP-7 – our ballistic missile – was used against a Russian military target today. Successfully. The first 100% effective strike with our own ballistic missile. Thank you to the developers. Thank you to the manufacturers. Thank you to the warriors for their accuracy.… pic.twitter.com/uthx4xp4qn — Volodymyr Zelenskyy / Володимир Зеленський (@ZelenskyyUa) December 22, 2026 Officials in Ukraine had said the FP-7 was first employed in combat back in October , but offered few details at the time. The missile reflects broader Ukrainian efforts to fill one of the biggest holes in the domestic arsenal. Russian ballistic missiles have been and continue to be a serious problem for Ukraine , underscoring their value in the ongoing conflict. “Ukraine’s FP-7 – our ballistic missile – was used against a Russian military target today. Successfully,” President Zelensky also wrote in a post on X accompanying the strike video. “Thank you to the developers.” “Russia will increasingly feel the impact of the war it started. Today, Ukraine’s FP-7 ballistic missile successfully hit a Russian military target,” reads a separate post from the Ukrainian Ministry of Defense’s official account on X. “Designed in Ukraine. Built in Ukraine. Right on target.” A picture of a pair of FP-7 ballistic missiles. Some areas have been blurred out and/or otherwise manipulated for operational security reasons. Fire Point Fire Point has said that the strike targeted a “Russian UAV [uncrewed air vehicle] unit’s command post and deployment site in [the] temporarily occupied Kherson region” in the southern end of the country. A graphic the company released, seen below, indicates the launch point was somewhere within Ukraine to the north of Odesa on the Black Sea and to the west of Mykolaiv further inland. This would fit with the FP-7’s stated range of approximately 155 miles (250 kilometers). Based on those data points, TWZ ’s rough measurements indicate that the missile did not travel to its maximum distance, but exactly how far it flew has not been confirmed. Fire Point Independent open-source assessments based on publicly available satellite imagery have pointed to a Russian-occupied area that was previously the site of a pair of recreation centers in the Kherson region as the likely target for the FP-7. Based on the same satellite imagery, the possibility has been raised that the site was previously targeted with these missiles. This location is also said to be only around 31 miles (50 kilometers) from the front lines . TWZ cannot immediately verify these details. An FP-7 ballistic missile struck a russian occupation forces position at the Poseidon and Tavriia recreation centers between the settlements of Lazurne and Prymorske. ~50 km from the line of contact 46.0877421,32.4436324 pic.twitter.com/9ZR3MuxXwN — Cyber Boroshno (@cyber_boroshno) December 22, 2026 Ballistic strikes with FP-7 missiles on a Russian Armed Forces deployment site on the territory of the former \"Poseidon\" and \"Tavria\" recreation centers near the village of Prymorske We have carefully analyzed the video and satellite imagery. Our conclusion: the strike on… pic.twitter.com/RYfq1tUAIT — Dnipro Osint (@GarbuzYe) December 22, 2026 As mentioned, the Ukrainian government announced the FP-7 had been employed in combat for the first time in October , but did not say what the target was or where it was situated. How many more FP-7s have been fired at real targets since then is also unclear. Zelensky’s comment today would seem to point to prior issues with the effectiveness of these missiles in the past three months. This would not necessarily be surprising for a weapon system that was only unveiled last year, and that has been developed on an aggressive schedule driven by wartime circumstances . Major defense development programs often run into teething troubles in peacetime. All that being said, we do not know exactly what hurdles the FP-7 may still have to clear. What does it take to build ballistic missiles? Five years ago, it was hard to believe Ukraine would ever have its own. Today, our missiles are doing exactly what they were built to do. What can't be shown yet (for security reasons) can still be heard pic.twitter.com/oEjxt3PFlk — Fire Point (@FirePointUA) November 25, 2026 In general, an expanding arsenal of FP-7s would be a boon for Ukraine. Short-range ballistic missiles have already proven their worth on both sides of the ongoing conflict. These weapons reach relatively high speeds in the terminal phase of flight. This, in turn, presents significant complications for defenders attempting to shoot them down, especially compared to subs",
-"ts": 1797963697,
-"date_verified": true,
-"img": "https://www.twz.com/wp-content/uploads/2026/12/ukraine-fp-7-ballistic-missile-first-strike-footage.jpg?quality=85",
-"source": "The War Zone",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797964267.0228457,
-"rank": 0,
-"priority": "urgent",
-"update_of": "2d2d6ae41c80",
-"previous_post": {
-"id": "2d2d6ae41c80",
-"fa_title": "اوکراین از نخستین حمله موفق با موشک بالستیک داخلی اف‌پی-۷ خبر داد",
-"paras": [
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین اعلام کرد که این کشور برای نخستین بار از موشک بالستیک تولید داخل با نام «اف‌پی-۷» برای هدف قرار دادن یک موضع نظامی روسیه استفاده کرده است. وی تصاویری از لحظه برخورد این موشک منتشر کرد.",
-"زلنسکی جزئیاتی از مکان دقیق یا نوع هدف مورد حمله ارائه نکرد. اوکراین پیش‌تر در ماه اکتبر از به‌کارگیری عملیاتی این موشک خبر داده بود، اما جزئیات آن همچنان محرمانه باقی مانده است."
-]
-},
-"limited_access": false,
-"fa_title": "اوکراین جزئیات جدیدی از نخستین حمله موفق موشک بالستیک اف‌پی-۷ منتشر کرد",
-"paras": [
-"مقامات اوکراینی برای نخستین بار تصاویری از حمله موشک بالستیک بومی «اف‌پی-۷» به یک هدف نظامی روسیه را منتشر کردند. ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، این عملیات را نخستین حمله صددرصد موفق با این موشک توصیف کرد و از تیم توسعه‌دهنده آن تقدیر کرد.",
-"بر اساس گزارش‌ها، این موشک یک مرکز فرماندهی و محل استقرار پهپادهای روسیه را در منطقه خرسون هدف قرار داده است. تحلیل‌های اولیه نشان می‌دهد که پرتاب این موشک از منطقه‌ای در شمال اودسا صورت گرفته که با برد عملیاتی ۲۵۰ کیلومتری این سامانه همخوانی دارد.",
-"توسعه موشک‌های بالستیک کوتاه‌برد بومی برای اوکراین اهمیت راهبردی دارد، چرا که این کشور را از وابستگی به محدودیت‌های تسلیحاتی متحدان غربی بی‌نیاز می‌کند. با وجود چالش‌های اولیه در مسیر توسعه، به‌کارگیری این موشک‌ها می‌تواند توان بازدارندگی و تهاجمی کی‌یف را در برابر حملات روسیه افزایش دهد."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "8bcecb27bfa5",
-"url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director",
-"title": "Exclusive: Trump names Jarrod Agen as White House communications director",
-"summary": "Jarrod Agen, the executive director of President Trump's energy council, was elevated to White House communications director, Axios has learned. Why it matters: Communications director is one of the most important jobs in a White House occupied by a former reality TV star and figure of New York tabloid fascination. Zoom in: Agen, 49, rose to prominence in the administration as the executive director of the National Energy Dominance Council, a core interest of the president. The NEDC helped maintain the U.S. as a top producer and exporter of energy, helped roll back energy regulations, successfully pushed permitting reform and helped spur oil deals in Venezuela. \"NEDC was very successful, Jarrod is going to bring that success to the communications shop,\" said one administration official. Zoom out : Agen replaces outgoing Communications Director Steven Cheung , a longtime Trump adviser. \"Jarrod is a high-powered communications professional I have known for close to 20 years,\" Cheung said. \"He has served the President with distinction during the first and second terms, and he will do a phenomenal job as communications director during this pivotal time.\" Prior to joining the Trump White House, Agen was a top communications official at Lockheed Martin and previously served in similar roles at a number of federal agencies. What's next: Agen joins new press secretary Mike Waltz, who starts next year, as well newly hired Assistant to the President Caroline Wren and new senior adviser to the president, Alex Bruesewitz .",
-"ts": 1797964363,
-"date_verified": true,
-"img": "https://images.axios.com/JrIWUCJVJI2eukSm9pOyXpxyRG0=/0x0:7956x4475/1366x768/2026/12/22/1797963599478.jpeg",
-"source": "Axios",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797965146.8613627,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "انتصاب جارد ایگن به عنوان مدیر ارتباطات کاخ سفید در دولت ترامپ",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، جارد ایگن را به عنوان مدیر جدید ارتباطات کاخ سفید منصوب کرد. ایگن پیش از این به عنوان مدیر اجرایی شورای سلطه انرژی ملی فعالیت می‌کرد و نقش مهمی در پیشبرد سیاست‌های انرژی دولت ترامپ داشت.",
-"وی جایگزین استیون چونگ، مشاور قدیمی ترامپ می‌شود. ایگن سابقه فعالیت در شرکت لاکهید مارتین و چندین نهاد فدرال را در کارنامه دارد و قرار است در این جایگاه حساس، مدیریت تیم ارتباطاتی کاخ سفید را بر عهده بگیرد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "019cec54e3c0",
-"url": "https://www.euronews.com/2026/12/22/us-holds-military-drills-near-cuba-as-trump-continues-to-heap-pressure-on-havana",
-"title": "US holds military drills near Cuba as Trump continues to heap pressure on Havana",
-"summary": "Trump recently said he believed \"something very dramatic and positive will happen with Cuba\" in the next two years.",
-"ts": 1797964358,
-"date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/04/55/72/1200x675_cmsv2_62feb7ee-0471-5bad-9502-3eb83583ce2f-10045572.jpg",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1797965146.8613675,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "برگزاری رزمایش دریایی آمریکا در نزدیکی کوبا همزمان با افزایش فشارهای واشنگتن",
-"paras": [
-"فرماندهی جنوبی ارتش آمریکا اعلام کرد که مجموعه‌ای از رزمایش‌های دریایی و آبی-خاکی را در منطقه کارائیب و در نزدیکی پایگاه دریایی گوانتانامو در کوبا آغاز کرده است. این تمرینات شامل عملیات‌های رهگیری دریایی، بازیابی نیرو و تخلیه مجروحان است.",
-"این اقدام نظامی همزمان با افزایش فشارهای دولت دونالد ترامپ بر هاوانا صورت می‌گیرد. رئیس‌جمهور آمریکا از زمان بازگشت به کاخ سفید در ژانویه ۲۰۲۵، ضمن تشدید تحریم‌ها علیه بخش‌های مالی و انرژی کوبا، احتمال اقدام نظامی را مطرح کرده است.",
-"مارکو روبیو، وزیر امور خارجه آمریکا، کوبا را «کشوری شکست‌خورده» خوانده و بر لزوم تغییر در این کشور تأکید کرده است. در مقابل، میگل دیاز-کانل، رئیس‌جمهور کوبا، ضمن هشدار نسبت به هرگونه تهاجم خارجی، متعهد شده است که در برابر فشارهای واشنگتن مقاومت کند."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "35aad3891c13",
 "url": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
@@ -4076,9 +4051,6 @@
 }
 ],
 "posted_titles": [
-"Is Japan’s $410bn defence overhaul aimed at countering China?",
-"Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-"How Turkey's new hybrid missile could give it an edge in the space race",
 "Who is the Saddam Haftar, the new leader of Libya's National Army? - explainer",
 "Netanyahu move to strike Iran in last days in office failed, Army Radio reports",
 "'Netanyahu's Intifada': Lieberman says ex-PM wants civil war in Israel and 'blood in the streets'",
@@ -4135,11 +4107,14 @@
 "Ukraine claims first successful FP-7 ballistic missile strike",
 "Pentagon chief Hegseth summoned to testify before US Senate on Iran war",
 "Zelenskyy Claims First Successful Strike on a Russian Target Using a Ukrainian Ballistic Missile",
-"Machine guns in Tehran’s streets, snipers on rooftops: Israel’s defense establishment sizes up Iran"
+"Machine guns in Tehran’s streets, snipers on rooftops: Israel’s defense establishment sizes up Iran",
+"Home-Grown Ukrainian FP-7 Ballistic Missile Gets New Vote Of Confidence",
+"Exclusive: Trump names Jarrod Agen as White House communications director",
+"US holds military drills near Cuba as Trump continues to heap pressure on Havana"
 ],
 "usage": {
 "day": "2026-12-22",
-"gemini-3.1-flash-lite": 52,
+"gemini-3.1-flash-lite": 53,
 "gemini-3.5-flash-lite": 5,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3,
@@ -4171,39 +4146,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "7ac0765c0607",
-"source": "Al Jazeera",
-"fa_title": "گسترش بی‌سابقه توان نظامی ژاپن در سایه تنش‌های منطقه‌ای",
-"paras": [
-"دولت ژاپن در راستای راهبرد جدید امنیت ملی خود، بزرگ‌ترین طرح توسعه نظامی پس از جنگ جهانی دوم را آغاز کرده است. توکیو بودجه‌ای ۶۶.۳ تریلیون ینی (معادل ۴۱۰ میلیارد دلار) را برای یک برنامه پنج‌ساله دفاعی اختصاص داده که نشان‌دهنده افزایش ۵۴ درصدی نسبت به برنامه‌های پیشین است.",
-"این راهبرد جدید که با هدف مقابله با تهدیدات فزاینده در منطقه آسیا-اقیانوسیه تدوین شده، چین را به عنوان «بزرگ‌ترین چالش راهبردی» برای امنیت ژاپن معرفی می‌کند. همچنین توسعه توانمندی‌های موشکی و تقویت همکاری‌های امنیتی با متحدان، از محورهای اصلی این تغییر رویکرد است.",
-"این تحولات در حالی رخ می‌دهد که دونالد ترامپ، رئیس‌جمهور منتخب آمریکا، همواره متحدان واشنگتن را به افزایش هزینه‌های دفاعی و خودکفایی نظامی تشویق کرده است. ژاپن با این تغییرات، عملاً از سیاست صلح‌طلبی پس از جنگ فاصله گرفته و به سمت نقش‌های امنیتی فعال‌تر در خارج از مرزها حرکت می‌کند."
-],
-"fingerprint": "132c8078a98ae1e03e77f879367ee725427dee66a084f61b6586bd61c4dca90f"
-},
-{
-"id": "6d43bbd0907e",
-"source": "Al Jazeera",
-"fa_title": "واکنش رسمی ایران به حمله پهپادی آمریکا در عراق",
-"paras": [
-"وزارت امور خارجه ایران با محکوم کردن حمله پهپادی به خودرویی در جنوب عراق که منجر به کشته شدن سه تبعه ایرانی و یکی از فرماندهان کتائب حزب‌الله شد، این اقدام را «حمله تروریستی» و نقض آشکار حاکمیت عراق خواند. تهران اعلام کرد از تمامی ابزارهای خود برای دفاع از حقوق و منافعش علیه آمریکا و عوامل آن استفاده خواهد کرد.",
-"در حالی که مقامات آمریکایی به شرط ناشناس ماندن به رسانه‌ها تایید کرده‌اند که نیروهای این کشور عامل این حمله بوده‌اند، گزارش‌ها حاکی از آن است که خودروی مذکور در مسیر کربلا به بصره در منطقه البطحاء هدف قرار گرفته و راننده آن از این حادثه جان سالم به در برده است.",
-"کتائب حزب‌الله نیز در بیانیه‌ای هویت جان‌باختگان را ابوالمجتبی، مجتبی عظیمی، یوسف بورسه و مصطفی سراج اعلام کرد. این گروه حمله مذکور را «خائنانه» خوانده و آن را به آمریکا و اسرائیل نسبت داده است."
-],
-"fingerprint": "82aa597bffd76ff3e87771c61c377067df923f9b47839afeae09872ac8034af3"
-},
-{
-"id": "f9fc197287c9",
-"source": "Middle East Eye",
-"fa_title": "رونمایی ترکیه از نخستین سامانه موشکی با پیشرانه هیبریدی",
-"paras": [
-"ترکیه از توسعه نخستین سامانه موشکی با پیشرانه هیبریدی در جهان خبر داد. این فناوری که توسط شرکت دلتا‌وی توسعه یافته، در کلاس موشک‌های بالستیک تاکتیکی قرار دارد و می‌تواند در برنامه‌های فضایی و نظامی مورد استفاده قرار گیرد.",
-"کارشناسان معتقدند استفاده از سوخت هیبریدی که ترکیبی از سوخت جامد و اکسیدکننده مایع است، کنترل رانش موشک را ممکن می‌سازد. این فناوری با قابلیت حمل و نقل آسان و هزینه پایین، وابستگی ترکیه به منابع خارجی برای دسترسی به فضا را کاهش می‌دهد.",
-"مقامات ترکیه اعلام کردند که این پیشرانه می‌تواند برای پرتاب ماهواره‌های نظامی به مدار زمین مورد استفاده قرار گیرد و گامی مهم در جهت خودکفایی در صنعت فضایی و دفاعی این کشور محسوب می‌شود."
-],
-"fingerprint": "7e928f213bada3d16f4bd4ea68a2a56c3c48076b51cb5c27358c90de2bb073d5"
-},
 {
 "id": "a85d4f6eb5ae",
 "source": "Jerusalem Post",
@@ -4811,6 +4753,38 @@
 "در همین حال، گزارش‌ها حاکی از آن است که رضا شهرابی فراهانی، کارشناس ارشد ایرانی که در انفجاری در غرب تهران کشته شد، ریاست پروژه سلاح‌های شیمیایی ایران را بر عهده داشته است. در حالی که هیچ گروهی مسئولیت این ترور را نپذیرفته، مقامات ایرانی اسرائیل را مظنون اصلی دانسته و محسن رضایی، دبیر شورای عالی امنیت ملی، وعده انتقامی دردناک داده است."
 ],
 "fingerprint": "47a67334c4fc02fb37b8f370d4fd0595eada5dc29ab9b77e519f0c0e8966cecb"
+},
+{
+"id": "6659e91405f9",
+"source": "The War Zone",
+"fa_title": "اوکراین جزئیات جدیدی از نخستین حمله موفق موشک بالستیک اف‌پی-۷ منتشر کرد",
+"paras": [
+"مقامات اوکراینی برای نخستین بار تصاویری از حمله موشک بالستیک بومی «اف‌پی-۷» به یک هدف نظامی روسیه را منتشر کردند. ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، این عملیات را نخستین حمله صددرصد موفق با این موشک توصیف کرد و از تیم توسعه‌دهنده آن تقدیر کرد.",
+"بر اساس گزارش‌ها، این موشک یک مرکز فرماندهی و محل استقرار پهپادهای روسیه را در منطقه خرسون هدف قرار داده است. تحلیل‌های اولیه نشان می‌دهد که پرتاب این موشک از منطقه‌ای در شمال اودسا صورت گرفته که با برد عملیاتی ۲۵۰ کیلومتری این سامانه همخوانی دارد.",
+"توسعه موشک‌های بالستیک کوتاه‌برد بومی برای اوکراین اهمیت راهبردی دارد، چرا که این کشور را از وابستگی به محدودیت‌های تسلیحاتی متحدان غربی بی‌نیاز می‌کند. با وجود چالش‌های اولیه در مسیر توسعه، به‌کارگیری این موشک‌ها می‌تواند توان بازدارندگی و تهاجمی کی‌یف را در برابر حملات روسیه افزایش دهد."
+],
+"fingerprint": "f867bb1655f0d101c9f95b41734e7b017011a35e5a3c8c6dde5fcbedf97b17d5"
+},
+{
+"id": "8bcecb27bfa5",
+"source": "Axios",
+"fa_title": "انتصاب جارد ایگن به عنوان مدیر ارتباطات کاخ سفید در دولت ترامپ",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، جارد ایگن را به عنوان مدیر جدید ارتباطات کاخ سفید منصوب کرد. ایگن پیش از این به عنوان مدیر اجرایی شورای سلطه انرژی ملی فعالیت می‌کرد و نقش مهمی در پیشبرد سیاست‌های انرژی دولت ترامپ داشت.",
+"وی جایگزین استیون چونگ، مشاور قدیمی ترامپ می‌شود. ایگن سابقه فعالیت در شرکت لاکهید مارتین و چندین نهاد فدرال را در کارنامه دارد و قرار است در این جایگاه حساس، مدیریت تیم ارتباطاتی کاخ سفید را بر عهده بگیرد."
+],
+"fingerprint": "176b20913d6c8ce97f4d6820ebea2c7105cf4c22c2ffd9d2968dd7d992d685f4"
+},
+{
+"id": "019cec54e3c0",
+"source": "Euronews",
+"fa_title": "برگزاری رزمایش دریایی آمریکا در نزدیکی کوبا همزمان با افزایش فشارهای واشنگتن",
+"paras": [
+"فرماندهی جنوبی ارتش آمریکا اعلام کرد که مجموعه‌ای از رزمایش‌های دریایی و آبی-خاکی را در منطقه کارائیب و در نزدیکی پایگاه دریایی گوانتانامو در کوبا آغاز کرده است. این تمرینات شامل عملیات‌های رهگیری دریایی، بازیابی نیرو و تخلیه مجروحان است.",
+"این اقدام نظامی همزمان با افزایش فشارهای دولت دونالد ترامپ بر هاوانا صورت می‌گیرد. رئیس‌جمهور آمریکا از زمان بازگشت به کاخ سفید در ژانویه ۲۰۲۵، ضمن تشدید تحریم‌ها علیه بخش‌های مالی و انرژی کوبا، احتمال اقدام نظامی را مطرح کرده است.",
+"مارکو روبیو، وزیر امور خارجه آمریکا، کوبا را «کشوری شکست‌خورده» خوانده و بر لزوم تغییر در این کشور تأکید کرده است. در مقابل، میگل دیاز-کانل، رئیس‌جمهور کوبا، ضمن هشدار نسبت به هرگونه تهاجم خارجی، متعهد شده است که در برابر فشارهای واشنگتن مقاومت کند."
+],
+"fingerprint": "33a21279fbc2eb661fd8f60a5588dfe4663d21fcad2fdc5757cc717a03c10cc4"
 }
 ],
 "uncertain": [
@@ -5555,9 +5529,9 @@
 }
 ],
 "sent_times": [
-1797964267.4783206,
-1797964269.976616,
-1797964272.4760106
+1797966069.5605226,
+1797966072.020898,
+1797966074.372423
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
