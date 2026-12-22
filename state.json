@@ -1,7 +1,5 @@
 {
 "seen": {
-"d7a2c9366572": 1797647457.082135,
-"73650307dd3b": 1797647457.0821366,
 "e03a9e047dd2": 1797648355.3718605,
 "caa5351dcd8f": 1797648355.3718636,
 "a7da2e15eca1": 1797648355.371899,
@@ -2757,7 +2755,15 @@
 "c294bf106a32": 1797904882.3865066,
 "345820ca18f7": 1797905768.5236316,
 "08a6e82da26a": 1797905768.5236914,
-"d9fa8832db40": 1797905771.1553903
+"d9fa8832db40": 1797905771.1553903,
+"1153ddd50bb9": 1797906671.069633,
+"d472a7c01335": 1797906687.282082,
+"c5ac10780afa": 1797906687.2820833,
+"9d911fb38fc3": 1797906687.282084,
+"fed13951fe0b": 1797906687.2820845,
+"4b22e57b360d": 1797906687.282085,
+"dbcfd365a802": 1797906687.2820854,
+"e895e2628370": 1797906687.2820857
 },
 "pending": [
 {
@@ -2776,88 +2782,24 @@
 "priority": "urgent",
 "limited_access": true,
 "format_retries": 1
-}
-],
-"ready": [
+},
 {
-"id": "eaf2f85dcb16",
-"url": "https://www.timesofisrael.com/after-netanyahu-claims-his-iran-attack-plan-was-nixed-liberman-says-ex-pm-gave-idf-illegal-order/",
-"title": "After Netanyahu claims his Iran attack plan was nixed, Liberman says ex-PM gave IDF ‘illegal order’",
-"summary": "Defense minister's statement comes after multiple sources deny Netanyahu's claim that new government called off strikes on Iran; Liberman: plan would have killed 'thousands of civilians and IDF soldiers'",
-"ts": 1797903667.0,
+"id": "e895e2628370",
+"url": "https://www.timesofisrael.com/deeply-alarmed-us-jewish-groups-condemn-anti-government-protest-violence-in-israel/",
+"title": "‘Deeply alarmed’: US Jewish groups condemn anti-government protest violence in Israel",
+"summary": "Leading organizations including ADL, AJC, Reform movement speak out against anti-Arab racism; local group compares today's 'dangerous climate' to era preceding Rabin assassination",
+"ts": 1797904855.0,
 "date_verified": true,
 "img": "",
 "source": "Times of Israel",
 "country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797904882.3864977,
+"added": 1797906687.282078,
 "rank": 0,
-"priority": "normal",
-"update_of": "a9e3b2de3c39",
-"previous_post": {
-"id": "a9e3b2de3c39",
-"fa_title": "لیبرمن: نتانیاهو دستور غیرقانونی خطرناکی صادر کرده بود",
-"paras": [
-"آویگدور لیبرمن، وزیر جنگ اسرائیل، مدعی شد که بنیامین نتانیاهو، رهبر اپوزیسیون، دستوری «به‌طور آشکار غیرقانونی» صادر کرده بود که در صورت اجرا، می‌توانست منجر به مرگ هزاران غیرنظامی و سرباز اسرائیلی شود.",
-"لیبرمن اعلام کرد که این اقدام نتانیاهو توسط مقامات ذی‌صلاح بررسی خواهد شد."
-]
-},
-"limited_access": true,
-"fa_title": "لیبرمن: دستور نتانیاهو برای حمله به ایران غیرقانونی بود",
-"paras": [
-"آویگدور لیبرمن، وزیر جنگ اسرائیل، با رد ادعای بنیامین نتانیاهو مبنی بر لغو دستور حمله به ایران توسط دولت جدید، اعلام کرد که نخست‌وزیر سابق دستوری «آشکارا غیرقانونی» صادر کرده بود. به گفته لیبرمن، اجرای این دستور می‌توانست منجر به کشته شدن هزاران غیرنظامی و سرباز اسرائیلی شود.",
-"این اظهارات در حالی مطرح می‌شود که منابع متعدد، ادعای نتانیاهو مبنی بر اینکه دولت فعلی مانع از اجرای طرح حمله به ایران شده است را تکذیب کرده‌اند. لیبرمن تأکید کرده است که این اقدام نتانیاهو توسط مقامات ذی‌صلاح بررسی خواهد شد."
+"priority": "normal"
+}
 ],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "119e34e80957",
-"url": "https://www.defensedaily.com/rheinmetall-plans-new-frigate-shipyard-in-tampa/international/",
-"title": "Rheinmetall Plans New Frigate Shipyard In Tampa",
-"summary": "The American subsidiary of Germany’s Rheinmetall on Friday announced the signing of a memorandum of understanding (MoU) with Port Tampa Bay, Fla., to develop a new shipbuilding facility focused on […]",
-"ts": 1797891797,
-"date_verified": true,
-"img": "https://www.defensedaily.com/wp-content/uploads/2025/07/dd-yoast-fallback-2025.png",
-"source": "Defense Daily",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797892254.1144168,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"format_retries": 1,
-"fa_title": "راین‌متال در پی احداث کارخانه کشتی‌سازی در فلوریدا",
-"paras": [
-"شرکت راین‌متال آلمان از امضای تفاهم‌نامه‌ای با بندر تمپا در ایالت فلوریدا برای احداث یک کارخانه کشتی‌سازی جدید در ایالات متحده خبر داد. این مرکز قرار است بر تولید ناوهای جنگی کلاس GMF 140 تمرکز داشته باشد.",
-"طبق اعلام این شرکت، تأسیسات جدید برای مراحل نهایی مونتاژ، یکپارچه‌سازی سامانه‌ها، تست، راه‌اندازی و تحویل کشتی‌های جنگی مورد استفاده قرار خواهد گرفت. این نخستین کارخانه کشتی‌سازی راین‌متال در خاک آمریکا محسوب می‌شود.",
-"این پروژه در حالی کلید می‌خورد که کنگره آمریکا در حال نهایی‌سازی قوانین دفاعی جدید است. در همین راستا، سنا اخیراً انتصاب مقامات ارشد نیروی دریایی در بخش‌های تحقیق، توسعه و تدارکات را تأیید کرده که نشان‌دهنده تداوم برنامه‌های نوسازی ناوگان دریایی ایالات متحده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "498e768610c7",
-"url": "https://www.forbes.com/sites/mikebrown/2026/12/21/ignoring-decades-of-history--buying-commercial-isnt-the-problem/",
-"title": "Ignoring Decades Of History: Buying Commercial Isn’t The Problem",
-"summary": "Pentagon needs to buy more commercial solutions than ever. Statute and policy support this but often culture and bureaucracy do not.",
-"ts": 1797891032,
-"date_verified": true,
-"img": "https://imageio.forbes.com/specials-images/imageserve/65fa20d4ec05755f6dd43406/0x0.jpg",
-"source": "Forbes",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797891349.5261197,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "ضرورت افزایش خرید محصولات تجاری توسط پنتاگون",
-"paras": [
-"گزارش‌ها حاکی از آن است که پنتاگون برای رفع نیازهای خود باید بیش از گذشته به خرید راهکارهای تجاری روی آورد. با وجود حمایت‌های قانونی و سیاستی، موانع فرهنگی و بوروکراتیک همچنان مانع از تحقق کامل این هدف می‌شوند."
-],
-"format_version": 3,
-"short_format": true
-},
+"ready": [
 {
 "id": "92f41ab976dc",
 "url": "https://nypost.com/2026/12/21/us-news/house-votes-331-0-to-block-top-ai-chip-sales-to-china-after-explosive-nvidia-scandal/",
@@ -2932,9 +2874,6 @@
 }
 ],
 "posted_titles": [
-"US Senate will probe how Trump took US to war in Iran, senior lawmaker says",
-"US imposes visa restrictions on four Palestine Action members",
-"Israel kills two, including child, in Gaza",
 "New Israeli PM seeks to show Trump he's the right kind of ally",
 "US kills Iranian officials in Iraq, Axios reports",
 "Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
@@ -2991,12 +2930,15 @@
 "Coalition hits Houthis in Taiz, knocks down missile, drones targeting Saudi Arabia",
 "Eisenkot contradicts Netanyahu on Iran: I wasn't told of order to ready strike",
 "Thousands of troops evacuated from unsafe barracks in Pentagon overhaul of emergency policy",
-"Poland detains four suspected of Russia-linked arson plots"
+"Poland detains four suspected of Russia-linked arson plots",
+"After Netanyahu claims his Iran attack plan was nixed, Liberman says ex-PM gave IDF ‘illegal order’",
+"Rheinmetall Plans New Frigate Shipyard In Tampa",
+"Ignoring Decades Of History: Buying Commercial Isn’t The Problem"
 ],
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 68,
+"gemini-3.1-flash-lite": 69,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -3026,37 +2968,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "8f75be7b5881",
-"source": "Defense News",
-"fa_title": "برنامه سنای آمریکا برای تحقیق درباره چگونگی ورود ترامپ به جنگ با ایران",
-"paras": [
-"کریس کونز، سناتور دموکرات و رئیس جدید کمیته روابط خارجی سنای آمریکا، اعلام کرد که یکی از نخستین اقدامات او، تحقیق درباره نحوه تصمیم‌گیری دونالد ترامپ برای ورود به جنگ با ایران است. کونز این جنگ را عامل برهم خوردن توازن استراتژیک در خلیج فارس دانست و از عدم مشورت دولت ترامپ با متحدان ناتو و شرکای منطقه‌ای پیش از آغاز حملات هوایی مشترک با اسرائیل در ۲۸ فوریه انتقاد کرد.",
-"کونز با اشاره به پیروزی دموکرات‌ها در انتخابات میان‌دوره‌ای، تأکید کرد که کنگره قصد دارد از قدرت بودجه‌ریزی خود برای نظارت دقیق‌تر بر سیاست‌های دولت در قبال ایران و اوکراین استفاده کند. وی هشدار داد که اگر دولت در این زمینه‌ها تغییر رویه ندهد، پنتاگون با محدودیت‌های مالی مواجه خواهد شد.",
-"این سناتور دموکرات همچنین از لزوم بازنگری در روابط آمریکا و اسرائیل خبر داد و تأکید کرد که با توجه به تلفات بالای غیرنظامیان در غزه، روابط دو کشور دیگر بدون پرسش و چالش نخواهد بود. او افزود که دولت جدید اسرائیل به رهبری آیزنکوت باید با اقدامات عملی، ارزش‌های مشترک را در روابط دوجانبه بازتاب دهد."
-],
-"fingerprint": "565c50dedf2905a85fd3693e76ae626ff009df78911599f5d78f44ec0f32f297"
-},
-{
-"id": "17e4b5c676c0",
-"source": "The New Arab",
-"fa_title": "اعمال محدودیت‌های ویزایی آمریکا علیه چهار عضو گروه فلسطین اکشن",
-"paras": [
-"وزارت امور خارجه آمریکا از اعمال محدودیت‌های ویزایی برای چهار عضو گروه «فلسطین اکشن» مستقر در بریتانیا خبر داد. این اقدام در راستای تشدید فشار دولت دونالد ترامپ بر گروه‌های چپ‌گرا صورت گرفته است که پیش‌تر از سوی واشنگتن به عنوان سازمان‌های تروریستی معرفی شده بودند.",
-"این محدودیت‌ها به دلیل نقش این افراد در آسیب رساندن به کارخانه شرکت تسلیحاتی اسرائیلی «البیت سیستمز» در بریتانیا در سال ۲۰۲۴ اعمال شده است. دولت آمریکا این گروه را به تلاش برای پیشبرد اهداف سیاسی از طریق ارعاب و کارزارهای هماهنگ متهم کرده است."
-],
-"fingerprint": "8ac23f7487d1caf570fefc5a7ee016f251ec666af2e08b079841c36b79674081"
-},
-{
-"id": "a09ce67704e6",
-"source": "Middle East Eye",
-"fa_title": "افزایش شمار شهدای غزه در حملات جدید اسرائیل",
-"paras": [
-"مقامات بهداشتی در غزه اعلام کردند که در پی حملات روز دوشنبه ارتش اسرائیل به دیرالبلح در مرکز نوار غزه، دو فلسطینی از جمله یک کودک به شهادت رسیدند.",
-"با احتساب این حملات، شمار فلسطینیانی که از صبح دوشنبه در حملات اسرائیل جان خود را از دست داده‌اند به ۱۱ نفر، شامل دو کودک، رسیده است."
-],
-"fingerprint": "99a7be2319f15535ad1f3f3f4e8fbc6783d9b043586edd950412a0d76b87d727"
-},
 {
 "id": "1a913b45713e",
 "source": "Al-Monitor",
@@ -3648,6 +3559,36 @@
 "تحقیقات نشان می‌دهد که این گروه از طریق یک واسطه ایتالیایی، دستورالعمل‌هایی را از سازمان اطلاعات نظامی روسیه (GRU) دریافت کرده و وعده دریافت پاداش به صورت ارز دیجیتال را داشته‌اند. لهستان در سال‌های اخیر شاهد افزایش موارد مشکوک خرابکاری مرتبط با روسیه بوده است."
 ],
 "fingerprint": "c799daf2aa8d113792d4b9a0d16031ff7334f5054d743eff5aecbe65f2c2f519"
+},
+{
+"id": "eaf2f85dcb16",
+"source": "Times of Israel",
+"fa_title": "لیبرمن: دستور نتانیاهو برای حمله به ایران غیرقانونی بود",
+"paras": [
+"آویگدور لیبرمن، وزیر جنگ اسرائیل، با رد ادعای بنیامین نتانیاهو مبنی بر لغو دستور حمله به ایران توسط دولت جدید، اعلام کرد که نخست‌وزیر سابق دستوری «آشکارا غیرقانونی» صادر کرده بود. به گفته لیبرمن، اجرای این دستور می‌توانست منجر به کشته شدن هزاران غیرنظامی و سرباز اسرائیلی شود.",
+"این اظهارات در حالی مطرح می‌شود که منابع متعدد، ادعای نتانیاهو مبنی بر اینکه دولت فعلی مانع از اجرای طرح حمله به ایران شده است را تکذیب کرده‌اند. لیبرمن تأکید کرده است که این اقدام نتانیاهو توسط مقامات ذی‌صلاح بررسی خواهد شد."
+],
+"fingerprint": "934829a2cc4a730a208760bba625de6002e93cc00151249a5506180f6b9e9cff"
+},
+{
+"id": "119e34e80957",
+"source": "Defense Daily",
+"fa_title": "راین‌متال در پی احداث کارخانه کشتی‌سازی در فلوریدا",
+"paras": [
+"شرکت راین‌متال آلمان از امضای تفاهم‌نامه‌ای با بندر تمپا در ایالت فلوریدا برای احداث یک کارخانه کشتی‌سازی جدید در ایالات متحده خبر داد. این مرکز قرار است بر تولید ناوهای جنگی کلاس GMF 140 تمرکز داشته باشد.",
+"طبق اعلام این شرکت، تأسیسات جدید برای مراحل نهایی مونتاژ، یکپارچه‌سازی سامانه‌ها، تست، راه‌اندازی و تحویل کشتی‌های جنگی مورد استفاده قرار خواهد گرفت. این نخستین کارخانه کشتی‌سازی راین‌متال در خاک آمریکا محسوب می‌شود.",
+"این پروژه در حالی کلید می‌خورد که کنگره آمریکا در حال نهایی‌سازی قوانین دفاعی جدید است. در همین راستا، سنا اخیراً انتصاب مقامات ارشد نیروی دریایی در بخش‌های تحقیق، توسعه و تدارکات را تأیید کرده که نشان‌دهنده تداوم برنامه‌های نوسازی ناوگان دریایی ایالات متحده است."
+],
+"fingerprint": "6d6603bf71006c730622ac6a0558a682ec3f8f37ad7a4ca0a205167f89ca4935"
+},
+{
+"id": "498e768610c7",
+"source": "Forbes",
+"fa_title": "ضرورت افزایش خرید محصولات تجاری توسط پنتاگون",
+"paras": [
+"گزارش‌ها حاکی از آن است که پنتاگون برای رفع نیازهای خود باید بیش از گذشته به خرید راهکارهای تجاری روی آورد. با وجود حمایت‌های قانونی و سیاستی، موانع فرهنگی و بوروکراتیک همچنان مانع از تحقق کامل این هدف می‌شوند."
+],
+"fingerprint": "d9b2d98d569c247053ee1ececa1e3dfc8c26a81f2ee7ee39e6564fba9b295798"
 }
 ],
 "uncertain": [
@@ -4392,9 +4333,9 @@
 }
 ],
 "sent_times": [
-1797904882.8481617,
-1797904885.275856,
-1797904887.7163532
+1797906687.723865,
+1797906690.0864139,
+1797906692.4136379
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
