@@ -2894,7 +2894,18 @@
 "fe8918b8694a": 1797955265.8376284,
 "84888da2bd2f": 1797955265.8376288,
 "3b1836da2b56": 1797955265.837629,
-"096b4d0f6530": 1797955265.8376298
+"096b4d0f6530": 1797955265.8376298,
+"ab544c397766": 1797956148.1652546,
+"ae3cf32ef906": 1797956148.1652563,
+"1464974e5561": 1797956148.1652565,
+"70be156d77ec": 1797956148.1652577,
+"820fb8178e4b": 1797956148.165258,
+"d291e00273cd": 1797956148.1652584,
+"ab36cbab6baa": 1797956148.1652586,
+"dd3603d65850": 1797956148.1652596,
+"8d42b71410f1": 1797956148.1652598,
+"0b2ac099603c": 1797956148.1652603,
+"24e776c8c835": 1797956148.1652608
 },
 "pending": [
 {
@@ -3573,6 +3584,61 @@
 "added": 1797955265.8376205,
 "rank": 6,
 "priority": "normal"
+},
+{
+"id": "ab544c397766",
+"url": "https://www.arabnews.com/middle-east/macron-urges-israeli-withdrawal-from-lebanon-warns-of-security-vacuum-after-unifil-exit-3017418",
+"title": "Macron urges Israeli withdrawal from Lebanon, warns of security vacuum after UNIFIL exit",
+"summary": "BEIRUT: French President Emmanuel Macron on Tuesday warned that failure to bring all weapons under the exclusive control of the Lebanese army risked plunging Lebanon into civil war, internal divisions and further population displacement. Speaking from southern Lebanon, Macron stressed the need to strengthen the Lebanese army, saying that the UN Interim Force in Lebanon, under UN Security Council Resolution 2844, would continue to support the Lebanese Armed Forces and monitor violations. Macron,",
+"ts": 1797955886.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797956148.1652446,
+"rank": 0,
+"priority": "normal",
+"update_of": "18e082e66c3c",
+"previous_post": {
+"id": "18e082e66c3c",
+"fa_title": "وضعیت بحرانی در جنوب لبنان در آستانه خروج نیروهای حافظ صلح سازمان ملل",
+"paras": [
+"با نزدیک شدن به پایان مأموریت نیروهای حافظ صلح سازمان ملل (یونیفل) در ۳۱ دسامبر، ساکنان روستاهای جنوب لبنان از جمله دیبین و خیام در شرایطی دشوار و در میان ویرانه‌های جنگ به سر می‌برند.",
+"بسیاری از روستاهای شیعه‌نشین در این منطقه که از سوی اسرائیل به عنوان پایگاه حزب‌الله شناخته می‌شدند، به شدت تخریب شده‌اند. در مقابل، برخی روستاهای مسیحی‌نشین آسیب کمتری دیده‌اند و ساکنان آن‌ها امیدوارند با خروج یونیفل، وضعیت امنیتی تغییر نکند.",
+"فرماندهان یونیفل تأکید کرده‌اند که حضور آن‌ها تا پایان مأموریت ادامه دارد، اما ساکنان محلی درباره آینده امنیتی منطقه پس از خروج این نیروها ابراز نگرانی می‌کنند."
+]
+}
+},
+{
+"id": "1464974e5561",
+"url": "https://www.euronews.com/2026/12/22/two-latvian-men-arrested-in-germany-on-suspicion-of-plotting-arson-attack",
+"title": "Two Latvian men arrested in Germany on suspicion of plotting arson attack",
+"summary": "European defence manufacturers are on high alert for potential attacks following a string of incidents across the continent believed to be linked to Russia's invasion of Ukraine.",
+"ts": 1797955750,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797956148.1652513,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "8d42b71410f1",
+"url": "https://www.military.com/flock-safety-will-delete-records-of-who-searched-its-cameras-before-2025-including-federal-agencies",
+"title": "Flock Safety Will Delete Records of Who Searched Its Cameras Before 2025, Including Federal Agencies",
+"summary": "Records showing who searched one of the country's largest license plate camera networks before 2025 are set to be deleted from the company's platform Jan. 1.",
+"ts": 1797955275,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/09/ap26225489679172.jpg",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797956148.1652534,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3759,7 +3825,7 @@
 ],
 "usage": {
 "day": "2026-12-22",
-"gemini-3.1-flash-lite": 38,
+"gemini-3.1-flash-lite": 39,
 "gemini-3.5-flash-lite": 5,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3,
