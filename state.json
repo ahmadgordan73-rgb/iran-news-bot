@@ -3018,7 +3018,9 @@
 "81ce32c50a61": 1797982268.038976,
 "f13728ee8e8f": 1797982268.0389762,
 "e4c1552b21ae": 1797982268.0389764,
-"53bb99e2783d": 1797982268.0389767
+"53bb99e2783d": 1797982268.0389767,
+"c1e2daabba67": 1797983146.7779217,
+"7236e9a17de8": 1797983146.7779233
 },
 "pending": [
 {
@@ -3303,6 +3305,31 @@
 "added": 1797982268.0389712,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "c1e2daabba67",
+"url": "https://nypost.com/2026/12/22/us-news/trump-greets-new-israeli-pm-eisenkot-with-36-second-handshake-but-wont-budge-on-military-aid/",
+"title": "Trump greets new Israeli PM Eisenkot with 36-second handshake — but won’t budge on military aid",
+"summary": "President Trump welcomed new Israeli PM Gadi Eisenkot to Mar-a-Lago to discuss Iran, Gaza peace, and ending $4 billion in annual US military aid.",
+"ts": 1797982956,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fus-president-donald-trump-israeli-152920599.jpg?w%3D883",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797983146.777916,
+"rank": 0,
+"priority": "normal",
+"update_of": "49531113276e",
+"previous_post": {
+"id": "49531113276e",
+"fa_title": "هدیه نمادین نخست‌وزیر اسرائیل به ترامپ در نخستین دیدار رسمی",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر اسرائیل، در نخستین دیدار رسمی خود با دونالد ترامپ در مار-آ-لاگو، تندیسی ساخته‌شده از بقایای راکت‌های حماس را به رئیس‌جمهور آمریکا اهدا کرد. این تندیس که بر روی سنگی از محل کشته شدن پسر آیزنکوت در غزه بنا شده، نمادی از عملیات نظامی و بازگرداندن گروگان‌ها عنوان شده است.",
+"در این دیدار که با حضور سفیر اسرائیل در آمریکا برگزار شد، محور اصلی گفتگوها مسائل امنیتی و راهبردی مرتبط با ایران اعلام شده است. آیزنکوت قصد دارد در این نشست، رویکرد جدیدی را برای مقابله با ایران و همچنین طرح‌هایی برای گسترش توافق‌های ابراهیم با ترامپ مطرح کند.",
+"علاوه بر تندیس، آیزنکوت یک بطری روغن زیتون از منطقه جلیل نیز به ترامپ هدیه داد. این دیدار که نخستین ملاقات آیزنکوت با ترامپ پس از تصدی مقام نخست‌وزیری است، به عنوان گامی برای بازسازی روابط و جلب اعتماد رئیس‌جمهور آمریکا در دو سال آینده ارزیابی می‌شود."
+]
+}
 }
 ],
 "ready": [
@@ -3548,7 +3575,7 @@
 ],
 "usage": {
 "day": "2026-12-22",
-"gemini-3.1-flash-lite": 76,
+"gemini-3.1-flash-lite": 77,
 "gemini-3.5-flash-lite": 5,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3,
