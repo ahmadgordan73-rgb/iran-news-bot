@@ -1,6 +1,5 @@
 {
 "seen": {
-"73373e5bdc4d": 1797651941.7827563,
 "359229aec34b": 1797652867.5274918,
 "7664cb162c5b": 1797652867.5274932,
 "1f4e18f40334": 1797653741.3498764,
@@ -2770,10 +2769,49 @@
 "a6eea8749e0e": 1797910281.3404481,
 "afedd2a87b8a": 1797910281.3404486,
 "8dbdd88cf2e6": 1797910281.340449,
-"8338246394fb": 1797910281.3404493
+"8338246394fb": 1797910281.3404493,
+"9cd758fee4d8": 1797911157.9617004,
+"fa43a7b3baeb": 1797911163.7291932,
+"63026883ed2c": 1797911163.7291944,
+"54b52290d2d2": 1797911163.7291946,
+"34fb42ac679e": 1797911163.7291954
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "fa43a7b3baeb",
+"url": "https://www.euronews.com/2026/12/22/eu-regrets-us-adoption-of-chip-export-restrictions-as-von-der-leyen-urges-rethink",
+"title": "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
+"summary": "Ursula von der Leyen criticised the MATCH Act for imposing extraterritorial curbs on allies, urging Washington to seek common ground. The bill, which risks Chinese retaliation, now awaits President Donald Trump's signature despite his expressed reservations.",
+"ts": 1797910598,
+"date_verified": true,
+"img": "https://images.euronews.com/articles/stories/10/04/43/58/1200x675_cmsv2_0b327018-4c07-50b8-9d8a-9640da4af219-10044358.jpg",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797911163.7291903,
+"rank": 1,
+"priority": "normal",
+"update_of": "28eb4f6f5d50",
+"previous_post": {
+"id": "28eb4f6f5d50",
+"fa_title": "مجلس نمایندگان آمریکا طرح محدودیت صادرات تراشه به چین را تصویب کرد",
+"paras": [
+"مجلس نمایندگان آمریکا با تصویب لایحه‌ای، محدودیت‌های جدیدی را بر صادرات تراشه‌های پیشرفته هوش مصنوعی به چین اعمال کرد. این اقدام که با رای قاطع ۳۳۱ به صفر به تصویب رسید، اکنون برای امضای نهایی به میز دونالد ترامپ ارسال شده است.",
+"این لایحه با عنوان «قانون مدرن‌سازی کنترل‌های صادراتی»، در پی نگرانی‌های امنیتی درباره دسترسی چین به فناوری‌های حساس و پس از جنجال‌های اخیر پیرامون شرکت انویدیا تدوین شده است. این بسته قانونی شامل اقداماتی برای افزایش نظارت کنگره بر تصمیمات وزارت بازرگانی در صدور مجوزهای صادراتی است."
+]
+},
+"limited_access": false,
+"fa_title": "واکنش منفی اتحادیه اروپا به قانون محدودیت صادرات تراشه آمریکا",
+"paras": [
+"اورسولا فون در لاین، رئیس کمیسیون اروپا، با انتقاد از تصویب لایحه «مچ» (MATCH Act) در کنگره آمریکا، آن را اقدامی مداخله‌جویانه دانست که حتی متحدان واشینگتن را هدف قرار می‌دهد. وی از آمریکا خواست پیش از اجرایی شدن این قانون، فرصت باقی‌مانده را برای دستیابی به توافق با اروپا غنیمت شمارد.",
+"این لایحه که محدودیت‌های صادراتی سخت‌گیرانه‌ای را برای تراشه‌های هوش مصنوعی اعمال می‌کند، اکنون برای امضای نهایی به میز دونالد ترامپ ارسال شده است. رئیس‌جمهور آمریکا پیش‌تر نسبت به این رویکرد کنگره در محدودسازی صادرات فناوری ابراز تردید کرده بود.",
+"تصویب این قانون که با هدف رقابت با چین در حوزه هوش مصنوعی تدوین شده، نگرانی‌هایی را درباره اقدامات تلافی‌جویانه پکن ایجاد کرده است. با این حال، بازارهای سهام آمریکا و اروپا پس از انتشار این خبر، روند صعودی خود را حفظ کردند."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
 "Lebanese Prime Minister Condemns Shooting in Beirut Neighborhood Following Mass Protest",
 "Iran to purse UAE in UN Security Council over role in US war",
@@ -2839,7 +2877,7 @@
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 74,
+"gemini-3.1-flash-lite": 76,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
