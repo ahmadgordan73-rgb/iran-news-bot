@@ -1,22 +1,5 @@
 {
 "seen": {
-"41eba5aac9e9": 1797696948.9970431,
-"313fe8e74d46": 1797696948.9970453,
-"5af1be30aa2a": 1797696948.9972048,
-"f20eb367776d": 1797696950.2734356,
-"e4633e19c39b": 1797696950.2734363,
-"a0044f295065": 1797696950.273437,
-"13dd2bec4d02": 1797696950.2734377,
-"dbe8216949b1": 1797696950.273438,
-"e0df61b5482f": 1797696950.2734382,
-"8f785622f26b": 1797697848.0604773,
-"f16e5fc2cc21": 1797697853.1959355,
-"9c42722a578c": 1797697853.1959362,
-"695c3a66a656": 1797697853.1959364,
-"47879a2e43f9": 1797697853.1959376,
-"dc8688f8a663": 1797697853.1959379,
-"099878422194": 1797697853.1959383,
-"7ed82f3809c8": 1797697853.1959386,
 "885b56b23686": 1797698739.528603,
 "549b368c49a6": 1797698746.9835749,
 "8176576d9f58": 1797698746.9835756,
@@ -2905,7 +2888,20 @@
 "dd3603d65850": 1797956148.1652596,
 "8d42b71410f1": 1797956148.1652598,
 "0b2ac099603c": 1797956148.1652603,
-"24e776c8c835": 1797956148.1652608
+"24e776c8c835": 1797956148.1652608,
+"da1293183ebf": 1797957058.8027048,
+"0c6f78b7c1ab": 1797957058.802706,
+"29e3c3a9731f": 1797957058.8027065,
+"2d2d6ae41c80": 1797957058.8027067,
+"27a3cc6522d0": 1797957058.802707,
+"1fda425d3dbc": 1797957058.8027072,
+"f267ca2a4a62": 1797957058.802708,
+"9f852e249c95": 1797957058.8027081,
+"2c93d1cc833f": 1797957058.802709,
+"6990ac16dd6d": 1797957058.802709,
+"4e883e5ef72a": 1797957058.8027093,
+"69efd3d28b2c": 1797957058.8027096,
+"7023e763f701": 1797957058.8027096
 },
 "pending": [
 {
@@ -3639,79 +3635,103 @@
 "added": 1797956148.1652534,
 "rank": 2,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "caa1f0287126",
-"url": "https://www.arabnews.com/middle-east/jordans-king-abdullah-kuwaiti-emir-discuss-regional-stability-3017415",
-"title": "Jordan’s King Abdullah, Kuwaiti emir discuss regional stability",
-"summary": "King Abdullah of Jordan and Kuwaiti Emir Sheikh Meshal Al-Ahmad Al-Jaber Al-Sabah met in Kuwait to discuss regional stability and the need for Arab solidarity amid increasing tensions due to Iranian threats in the Middle East. They emphasized the importance of peace and security for Gulf states, underscored the pursuit of Palestinian rights and acknowledged efforts to support East Jerusalem through the Hashemite Endowment initiative.",
-"ts": 1797953790.0,
+"id": "6990ac16dd6d",
+"url": "https://www.timesofisrael.com/eisenkot-tells-knesset-panel-to-probe-netanyahus-claim-of-ordering-iran-attack/",
+"title": "Eisenkot tells Knesset panel to probe Netanyahu’s claim of ordering Iran attack",
+"summary": "Prime minister urges halt to public debate on affair as it 'serves our enemies'; Netanyahu claims it was he who first called for Knesset panel to probe matter",
+"ts": 1797956062.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797957058.8026922,
+"rank": 0,
+"priority": "normal",
+"update_of": "f01ec5546ce5",
+"previous_post": {
+"id": "f01ec5546ce5",
+"fa_title": "درخواست آیزنکوت برای تشکیل جلسه فوری کنست درباره دستور حمله به ایران",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر اسرائیل، خواستار تشکیل جلسه‌ای فوری در کنست برای بررسی حقایق پیرامون دستور بنیامین نتانیاهو در آخرین روز کاری‌اش برای آماده‌سازی حمله به ایران شد.",
+"آیزنکوت همچنین خواستار توقف بحث‌های عمومی درباره این موضوع شد و تأکید کرد که این جنجال‌ها تنها به نفع دشمنان اسرائیل است."
+]
+}
+},
+{
+"id": "da1293183ebf",
+"url": "https://www.al-monitor.com/originals/2026/12/new-israel-pm-us-befriend-trump-and-reverse-dwindling-support",
+"title": "New Israel PM in US to befriend Trump and reverse dwindling support",
+"summary": "Israel's new prime minister, Gadi Eisenkot, on Tuesday opened a quick visit to the United States in hopes of reversing dwindling support and earning the friendship of President Donald Trump, a close partner of his divisive predecessor. Eisenkot, who ousted the long-serving Benjamin Netanyahu on December 10, arrived in Florida on his first foreign trip during which he will see Trump at his Mar-a-Lago estate before returning to Israel later in the day.",
+"ts": 1797957026,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797957058.8026986,
+"rank": 1,
+"priority": "normal",
+"update_of": "68c5d6628073",
+"previous_post": {
+"id": "68c5d6628073",
+"fa_title": "سفر نخست‌وزیر اسرائیل به آمریکا برای رایزنی درباره ایران و غزه",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر اسرائیل، در اولین سفر رسمی خود به ایالات متحده با دونالد ترامپ دیدار می‌کند. محور اصلی این گفتگوها، تهدیدات ایران، وضعیت غزه و تداوم کمک‌های نظامی سالانه ۳.۸ میلیارد دلاری آمریکا به اسرائیل تا سال ۲۰۲۸ خواهد بود.",
+"آیزنکوت در مسیر سفر خود ادعاهای بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، مبنی بر اینکه او دستور حمله به ایران را صادر کرده و آیزنکوت آن را لغو کرده است، رد کرد. وی این اظهارات را «بسیار عجیب» و فاقد اهمیت نظامی دانست و تأکید کرد که آمادگی برای حمله به ایران از مدت‌ها پیش وجود داشته است.",
+"علاوه بر موضوعات امنیتی، دو طرف قرار است درباره عادی‌سازی روابط با عربستان سعودی و طرح‌های پیشنهادی برای آینده غزه تبادل نظر کنند. آیزنکوت تأکید کرده است که برچیدن قدرت نظامی حماس همچنان یک مأموریت فوری برای اسرائیل باقی مانده است."
+]
+}
+},
+{
+"id": "2d2d6ae41c80",
+"url": "https://www.arabnews.com/world/ukraine-claims-first-successful-fp-7-ballistic-missile-strike-3017424",
+"title": "Ukraine claims first successful FP-7 ballistic missile strike",
+"summary": "KYIV: Ukraine has carried out its first successful strike on a Russian military target with the country’s new domestically produced FP-7 ballistic missile, President Volodymyr Zelensky said. Zelensky published black-and-white footage on X on Tuesday of what appeared to be the missile striking a target. He did not say what had been struck, or where the target was located. In October, Zelensky had previously announced the FP-7’s first use in combat, but ⁠did not specify ⁠then where it was or wh",
+"ts": 1797956544.0,
 "date_verified": true,
 "img": "",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1797954347.165933,
+"added": 1797957058.8027017,
 "rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "رایزنی پادشاه اردن و امیر کویت درباره ثبات منطقه و تهدیدات ایران",
-"paras": [
-"پادشاه اردن و امیر کویت در دیداری در کویت، بر ضرورت همبستگی عربی و حفظ ثبات منطقه‌ای در سایه تنش‌های فزاینده ناشی از تهدیدات ایران در خاورمیانه تأکید کردند.",
-"دو طرف همچنین بر اهمیت صلح و امنیت برای کشورهای حوزه خلیج فارس، پیگیری حقوق فلسطینیان و حمایت از قدس شرقی از طریق ابتکار موقوفات هاشمی تأکید کردند."
-],
-"format_version": 3,
-"short_format": true
+"priority": "normal"
 },
 {
-"id": "50fbfd799b12",
-"url": "https://www.al-monitor.com/originals/2026/12/un-raises-gaza-appeal-citing-immense-needs-and-costly-restrictions",
-"title": "UN raises Gaza appeal, citing immense needs and costly restrictions",
-"summary": "By Emma Farge GENEVA, Dec 22 (Reuters) - The UN on Tuesday raised its appeal for the occupied Palestinian territories, including Gaza, by over 10% to $4.6 billion next year and said Gazans were \"struggling to survive amid catastrophic conditions\". The appeal compares with $4.06 billion for 2026, UN documents showed. Over a year since a ceasefire to end the Israel-Hamas conflict that was also supposed to dramatically improve aid flows, the UN said that Israeli restrictions continue to drive up the cost of the humanitarian response.",
-"ts": 1797950790,
+"id": "27a3cc6522d0",
+"url": "https://defence-blog.com/ukraine-may-get-12-retiring-eurofighters-from-italy-report/",
+"title": "Ukraine may get 12 retiring Eurofighters from Italy: report",
+"summary": "Italy has agreed to give Ukraine 12 Eurofighter jets as part of a military aid package worth up to €2 billion ($2.14 billion), Bloomberg reported on Tuesday, citing people familiar with the matter who spoke on condition of anonymity. The fighters were added at Kyiv’s request and will be delivered at a later stage, because […]",
+"ts": 1797956375,
 "date_verified": true,
-"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-22T141023Z_1_LYNXMPEMBL14D_RTROPTP_3_ISRAEL-PALESTINIANS-GAZA.JPG?h=c9f93661&itok=heSHS-DL",
-"source": "Al-Monitor",
-"country": "آمریکا",
+"img": "",
+"source": "Defence Blog",
+"country": "اوکراین",
 "lang": "انگلیسی",
-"added": 1797951690.9366415,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "افزایش ۱۰ درصدی درخواست کمک سازمان ملل برای غزه به ۴.۶ میلیارد دلار",
-"paras": [
-"سازمان ملل متحد روز سه‌شنبه درخواست بودجه خود برای سرزمین‌های اشغالی فلسطین، از جمله غزه، را با بیش از ۱۰ درصد افزایش به ۴.۶ میلیارد دلار برای سال آینده رساند. این نهاد اعلام کرد که ساکنان غزه همچنان در شرایط فاجعه‌باری برای بقا دست و پنجه نرم می‌کنند.",
-"سازمان ملل با انتقاد از موانع دسترسی ایجاد شده توسط اسرائیل، اعلام کرد که این محدودیت‌ها هزینه‌های امدادرسانی بشردوستانه را به شدت افزایش داده است. به گفته مقامات این سازمان، درخواست‌ها از دولت جدید اسرائیل برای تسهیل دسترسی‌ها تاکنون منجر به تغییر سیاست نشده است.",
-"طبق گزارش سازمان ملل، بیش از ۱.۴ میلیون نفر در غزه همچنان در چادرها زندگی می‌کنند و در معرض بیماری و حملات قرار دارند. همچنین، عملیات‌های نظامی اسرائیل باعث شده فلسطینیان در حدود یک‌سوم مساحت پیش از جنگ محصور شوند که منجر به تراکم شدید جمعیت شده است."
-],
-"format_version": 3,
-"short_format": false
+"added": 1797957058.802703,
+"rank": 3,
+"priority": "normal"
 },
 {
-"id": "17d347c84585",
-"url": "https://www.military.com/video/supporters-of-kataib-hezbollah-militia-gather-in-baghdad-to-condemn-us-and-israel",
-"title": "Supporters of Kataib Hezbollah Militia Gather in Baghdad to Condemn US and Israel",
-"summary": "Dozens of Kataib Hezbollah supporters gathered in Baghdad on Monday to show support for the militia and to condemn an airstrike that targeted one of their top officials.",
-"ts": 1797947116,
+"id": "1fda425d3dbc",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-housing-rights-experts-urge-world-leaders-force-israel-let-mobile",
+"title": "UN housing rights experts urge world leaders to force Israel to let mobile homes into Gaza",
+"summary": "UN housing rights experts urge world leaders to force Israel to let mobile homes into Gaza Four former UN human rights experts have urged world leaders to pressure Israel to allow thousands of mobile homes into Gaza, accusing governments of failing to prevent Palestinian children from dying of the cold. In an open letter shared with Middle East Eye on Tuesday, the former UN special rapporteurs on the right to adequate housing described conditions in Gaza as among the gravest violations of that right they had witnessed in their careers. The appeal comes after the number of Palestinian children who have died from the cold in Gaza this winter rose to five on Monday, following the death of a 12-day-old infant amid Israel’s siege. The letter highlighted the death of 33-day-old Rajaa Abu Hatab , the third child to die from the cold this winter. Read more: UN housing rights experts urge world leaders to force Israel to let mobile homes into Gaza A Palestinian woman uses a brush to clear floodwater at a displacement camp after heavy rains in Khan Younis, southern Gaza Strip, on 17 December 2026 (Reuters/Ramadan Abed)",
+"ts": 1797956323,
 "date_verified": true,
-"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-22-083945.png",
-"source": "Military.com",
-"country": "آمریکا",
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
 "lang": "انگلیسی",
-"added": 1797948078.9899266,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "تجمع حامیان کتائب حزب‌الله در بغداد در محکومیت آمریکا و اسرائیل",
-"paras": [
-"ده‌ها تن از حامیان گروه کتائب حزب‌الله روز دوشنبه در بغداد تجمع کردند تا پشتیبانی خود را از این گروه اعلام و حمله هوایی به یکی از فرماندهان ارشد آن را محکوم کنند.",
-"تجمع‌کنندگان در این اقدام، ایالات متحده و اسرائیل را عامل حمله به نیروهای خود دانسته و سیاست‌های آن‌ها در منطقه را محکوم کردند."
+"added": 1797957058.8027034,
+"rank": 4,
+"priority": "normal"
+}
 ],
-"format_version": 3,
-"short_format": true
-},
+"ready": [
 {
 "id": "a1bda26d453d",
 "url": "https://www.military.com/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
@@ -3762,9 +3782,6 @@
 }
 ],
 "posted_titles": [
-"'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-"'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
-"Yemen urges UN relief chief to act urgently to end Houthi siege of Taiz",
 "Egypt orders four NASAMS fire units in $692 million Raytheon deal",
 "U.S. clears sale of 16 Black Hawk helicopters to Canada",
 "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
@@ -3821,11 +3838,14 @@
 "Iran says attack that killed Iranians in Iraq will not go unanswered",
 "China warns US of ‘countermeasures’ after Congress passes new AI export restrictions",
 "Eisenkot has the Arab world's attention. Can he win its trust?",
-"US approves $12bn ballistic warning system sale to Saudi Arabia"
+"US approves $12bn ballistic warning system sale to Saudi Arabia",
+"Jordan’s King Abdullah, Kuwaiti emir discuss regional stability",
+"Supporters of Kataib Hezbollah Militia Gather in Baghdad to Condemn US and Israel",
+"UN raises Gaza appeal, citing immense needs and costly restrictions"
 ],
 "usage": {
 "day": "2026-12-22",
-"gemini-3.1-flash-lite": 39,
+"gemini-3.1-flash-lite": 40,
 "gemini-3.5-flash-lite": 5,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3,
@@ -3857,37 +3877,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "e798ff816214",
-"source": "BBC News",
-"fa_title": "گزارش‌های تکان‌دهنده از شکنجه و سرکوب معترضان در ایران",
-"paras": [
-"گزارش‌های جدید منتشر شده از سوی رسانه‌های بین‌المللی و سازمان‌های حقوق بشری، ابعاد تازه‌ای از شکنجه و بدرفتاری با بازداشت‌شدگان وقایع دی‌ماه را فاش کرده است. بر اساس این روایت‌ها، بازداشت‌شدگان در بازداشتگاه‌ها با استفاده از روش‌های خشن از جمله ضرب و شتم شدید، شوک الکتریکی و تهدید خانواده‌ها، تحت فشار برای اعترافات اجباری قرار گرفته‌اند.",
-"سازمان‌های حقوق بشری تأکید دارند که شکنجه در بازداشتگاه‌های ایران به امری سیستماتیک تبدیل شده است. بنا بر گزارش‌ها، از زمان آغاز اعتراضات، استفاده از مجازات اعدام با اتهامات امنیتی به شکلی بی‌سابقه افزایش یافته و دست‌کم ۷۴ نفر در ۹ ماه گذشته با این اتهامات اعدام شده‌اند که هدف آن ایجاد رعب و وحشت در میان معترضان عنوان شده است.",
-"فعالان حقوق بشر معتقدند که مقامات ایران با بهره‌برداری از شرایط منطقه‌ای و جنگ اسرائیل، سرکوب داخلی را تشدید کرده‌اند. طبق آمارهای نهادهای حقوق بشری، بیش از ۷ هزار نفر در جریان اعتراضات دی‌ماه جان باخته‌اند و روند صدور احکام اعدام برای زندانیان سیاسی به سطحی نرسیده از دهه ۶۰ خورشیدی رسیده است."
-],
-"fingerprint": "343d56e3bcb83a86a7bcd045bb23f6e096b078a11dd05c85803b80c9f8acb956"
-},
-{
-"id": "eccb9ec6ddc8",
-"source": "France 24",
-"fa_title": "اعتراض مهاجران لاتین‌تبار به سیاست‌های اخراج دولت ترامپ",
-"paras": [
-"گزارش‌ها حاکی از آن است که تعدادی از مهاجران لاتین‌تبار که برای پناهندگی به ایالات متحده گریخته بودند، با تصمیم دولت دونالد ترامپ به جمهوری آفریقای مرکزی اخراج شده‌اند. این اقدام که با خشم و اعتراض شدید مهاجران مواجه شده، به عنوان بخشی از سیاست‌های سخت‌گیرانه مهاجرتی دولت جدید آمریکا توصیف شده است.",
-"پناهجویان اخراج شده، وضعیت خود را به فیلمی بد تشبیه کرده و از نحوه برخورد دولت ترامپ با پرونده‌های پناهندگی انتقاد کرده‌اند. این اخراج‌ها در حالی صورت می‌گیرد که بحث‌های حقوقی و انسانی پیرامون سیاست‌های مهاجرتی دولت ترامپ در محافل بین‌المللی بالا گرفته است."
-],
-"fingerprint": "b0db247d7c2535c5e56caf5011dacec2bf6140ef6306c89c67b9df06380de4c9"
-},
-{
-"id": "eb27dde14a20",
-"source": "Arab News",
-"fa_title": "درخواست دولت یمن از سازمان ملل برای پایان محاصره تعز توسط انصارالله",
-"paras": [
-"وزیر امور خارجه یمن با ارسال درخواستی فوری به سازمان ملل، خواستار اقدام برای پایان دادن به محاصره شهر تعز توسط نیروهای انصارالله یمن شد.",
-"طبق گزارش‌ها، بیش از ۱.۶ میلیون غیرنظامی در تعز به دلیل مسدود شدن مسیرهای ارسال اقلام ضروری و خدمات ارتباطی از دسامبر گذشته، با بحران انسانی شدیدی مواجه هستند."
-],
-"fingerprint": "f9c2bc1c911c12185afff4bc9ad3f6d8eb21331d3a8f70ca55ceac98c8dde670"
-},
 {
 "id": "2d10774bced4",
 "source": "Defence Blog",
@@ -4496,6 +4485,37 @@
 "ریاض در کنار پیگیری این معامله و قراردادهای قبلی خرید جنگنده‌های F-35 و موشک‌های پاتریوت، همکاری‌های دفاعی با کشورهایی نظیر اوکراین، پاکستان و ترکیه را نیز توسعه داده است. با این حال، کاخ سفید پیشبرد توافق هسته‌ای غیرنظامی پیشین با عربستان را به عادی‌سازی روابط این کشور با اسرائیل تحت پیمان ابراهیم مشروط کرده است؛ موضعی که ریاض تاکنون با آن مخالفت کرده است."
 ],
 "fingerprint": "7ffe6d9d7b868b43c5fa7ccaf050feb5ac0bf36f2033d24a3731207dc03630b2"
+},
+{
+"id": "caa1f0287126",
+"source": "Arab News",
+"fa_title": "رایزنی پادشاه اردن و امیر کویت درباره ثبات منطقه و تهدیدات ایران",
+"paras": [
+"پادشاه اردن و امیر کویت در دیداری در کویت، بر ضرورت همبستگی عربی و حفظ ثبات منطقه‌ای در سایه تنش‌های فزاینده ناشی از تهدیدات ایران در خاورمیانه تأکید کردند.",
+"دو طرف همچنین بر اهمیت صلح و امنیت برای کشورهای حوزه خلیج فارس، پیگیری حقوق فلسطینیان و حمایت از قدس شرقی از طریق ابتکار موقوفات هاشمی تأکید کردند."
+],
+"fingerprint": "e048563cf641a8ca4db4d9ba65578ff2b309ca033a14c40d329ef516645e1aa9"
+},
+{
+"id": "17d347c84585",
+"source": "Military.com",
+"fa_title": "تجمع حامیان کتائب حزب‌الله در بغداد در محکومیت آمریکا و اسرائیل",
+"paras": [
+"ده‌ها تن از حامیان گروه کتائب حزب‌الله روز دوشنبه در بغداد تجمع کردند تا پشتیبانی خود را از این گروه اعلام و حمله هوایی به یکی از فرماندهان ارشد آن را محکوم کنند.",
+"تجمع‌کنندگان در این اقدام، ایالات متحده و اسرائیل را عامل حمله به نیروهای خود دانسته و سیاست‌های آن‌ها در منطقه را محکوم کردند."
+],
+"fingerprint": "91f27aa0751e714eac835a91bf15dc2df983294dc81415bac7fca1ae826fff8a"
+},
+{
+"id": "50fbfd799b12",
+"source": "Al-Monitor",
+"fa_title": "افزایش ۱۰ درصدی درخواست کمک سازمان ملل برای غزه به ۴.۶ میلیارد دلار",
+"paras": [
+"سازمان ملل متحد روز سه‌شنبه درخواست بودجه خود برای سرزمین‌های اشغالی فلسطین، از جمله غزه، را با بیش از ۱۰ درصد افزایش به ۴.۶ میلیارد دلار برای سال آینده رساند. این نهاد اعلام کرد که ساکنان غزه همچنان در شرایط فاجعه‌باری برای بقا دست و پنجه نرم می‌کنند.",
+"سازمان ملل با انتقاد از موانع دسترسی ایجاد شده توسط اسرائیل، اعلام کرد که این محدودیت‌ها هزینه‌های امدادرسانی بشردوستانه را به شدت افزایش داده است. به گفته مقامات این سازمان، درخواست‌ها از دولت جدید اسرائیل برای تسهیل دسترسی‌ها تاکنون منجر به تغییر سیاست نشده است.",
+"طبق گزارش سازمان ملل، بیش از ۱.۴ میلیون نفر در غزه همچنان در چادرها زندگی می‌کنند و در معرض بیماری و حملات قرار دارند. همچنین، عملیات‌های نظامی اسرائیل باعث شده فلسطینیان در حدود یک‌سوم مساحت پیش از جنگ محصور شوند که منجر به تراکم شدید جمعیت شده است."
+],
+"fingerprint": "666f2a2f6daaa0a59f9fc9c129515dbcd8eeab3ce654088b5dd92a7e70035991"
 }
 ],
 "uncertain": [
@@ -5240,9 +5260,9 @@
 }
 ],
 "sent_times": [
-1797955266.3882616,
-1797955268.9196303,
-1797955271.4117563
+1797957059.2588148,
+1797957061.6863484,
+1797957064.2250462
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
