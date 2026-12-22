@@ -1,12 +1,5 @@
 {
 "seen": {
-"85c2d8045b30": 1797663675.5348017,
-"d3d00c11da67": 1797663675.5348504,
-"fe6571f55dc2": 1797663678.805565,
-"db63d76daf8c": 1797663678.8055665,
-"d4e114fe8b2d": 1797663678.8055668,
-"cbd84143b6d4": 1797663678.8055673,
-"53245e90ccc3": 1797663678.8055677,
 "5f31036886c8": 1797664538.5864098,
 "0e25d5eb0189": 1797664541.2495852,
 "a5e41a92749e": 1797664541.2495859,
@@ -2785,12 +2778,16 @@
 "1b0f02dfb1d5": 1797921977.076521,
 "3823e6665e7a": 1797921977.0765212,
 "a12910596941": 1797921977.0765214,
-"6b3cc0fd8481": 1797921977.0765219
+"6b3cc0fd8481": 1797921977.0765219,
+"5de35a67fb64": 1797922879.0669599,
+"3d0071291f39": 1797922879.066961,
+"7d96dec1c69f": 1797922879.0669615,
+"11cdb6d44157": 1797922879.0669618,
+"a979f78436f0": 1797922879.0669622
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Lieberman: Netanyahu issued unlawful order that could have killed thousands",
 "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
 "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
 "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
@@ -2849,12 +2846,13 @@
 "Palestine Weekly: New Israeli government talks change, but attacks continue",
 "Jordan’s foreign minister, Nepali counterpart discuss Israeli strike on UN position in southern Syria",
 "Tanker hit off Iraq’s Faw on Monday, no casualties, UKMTO says",
-"Man sentenced to 14 years, deported from Denmark for arson attack on Jewish woman’s home"
+"Man sentenced to 14 years, deported from Denmark for arson attack on Jewish woman’s home",
+"Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda"
 ],
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 38,
-"gemini-3.1-flash-lite": 95,
+"gemini-3.1-flash-lite": 97,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -2884,16 +2882,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "a9e3b2de3c39",
-"source": "Haaretz",
-"fa_title": "لیبرمن: نتانیاهو دستور غیرقانونی خطرناکی صادر کرده بود",
-"paras": [
-"آویگدور لیبرمن، وزیر جنگ اسرائیل، مدعی شد که بنیامین نتانیاهو، رهبر اپوزیسیون، دستوری «به‌طور آشکار غیرقانونی» صادر کرده بود که در صورت اجرا، می‌توانست منجر به مرگ هزاران غیرنظامی و سرباز اسرائیلی شود.",
-"لیبرمن اعلام کرد که این اقدام نتانیاهو توسط مقامات ذی‌صلاح بررسی خواهد شد."
-],
-"fingerprint": "e2416ed7675f8c2e166e7f810727e0643ec7f6e6493daeb1f20f3cb10c79c35d"
-},
 {
 "id": "cf9816523655",
 "source": "USNI News",
@@ -3506,6 +3494,17 @@
 "بر اساس حکم دادگاه، تابعیت دانمارکی این فرد لغو شده است. همچنین بررسی‌های قضایی نشان می‌دهد که وی با گروه‌های تبهکار و ارتباطاتی در لبنان در تماس بوده است."
 ],
 "fingerprint": "97ebf7774d49868295edce857219d68a8ae18dd6dd0a517f87c4952eec8356b5"
+},
+{
+"id": "11cdb6d44157",
+"source": "Al-Monitor",
+"fa_title": "دیدار نخست‌وزیر جدید اسرائیل با ترامپ؛ بررسی پرونده‌های ایران، غزه و سوریه",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، روز سه‌شنبه در عمارت مار-آ-لاگو میزبان گادی آیزنکوت، نخست‌وزیر جدید اسرائیل خواهد بود. این نخستین دیدار رودرروی این دو مقام است که پس از روی کار آمدن آیزنکوت و کنار رفتن بنیامین نتانیاهو انجام می‌شود. محور اصلی این گفتگوها، هماهنگی در خصوص چالش‌های امنیتی منطقه‌ای از جمله ایران، غزه، سوریه و لبنان اعلام شده است.",
+"آیزنکوت در آستانه این دیدار تأکید کرده که موضوع ایران در صدر دستور کار قرار دارد. بر اساس گزارش‌های منتشر شده، وی در تماس‌های پیشین با ترامپ، ضمن تأکید بر تهدید هسته‌ای تهران، رویکردی محتاطانه‌تر نسبت به نتانیاهو اتخاذ کرده و مخالفت خود را با اقدام یک‌جانبه اسرائیل علیه ایران و همچنین غیرواقع‌بینانه بودن هدف تغییر رژیم در ایران ابراز داشته است.",
+"علاوه بر پرونده ایران، موضوع کمک‌های نظامی سالانه ۳.۸ میلیارد دلاری آمریکا به اسرائیل و همچنین طرح صلح غزه از دیگر محورهای مورد بحث خواهد بود. آیزنکوت متعهد به اجرای طرح صلح ترامپ برای غزه شده که خلع سلاح حماس و بازسازی این منطقه را شامل می‌شود، هرچند وی تأکید کرده است که در صورت عدم همکاری حماس، اسرائیل برای خلع سلاح این گروه اقدام خواهد کرد."
+],
+"fingerprint": "2a56b8807ce30fe0b82eaec492833dc6d33cc4159de5e1c76f9f3b68051a809a"
 }
 ],
 "uncertain": [
@@ -4250,8 +4249,7 @@
 }
 ],
 "sent_times": [
-1797921979.229812,
-1797921981.5410256
+1797922881.7537813
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
