@@ -1,11 +1,5 @@
 {
 "seen": {
-"1a34161f0b55": 1797644745.6060133,
-"b7577162dbe8": 1797644745.606014,
-"98aaa4efce2b": 1797644745.6060145,
-"6a390f97b26c": 1797644745.606015,
-"5b4893509d72": 1797644745.6060154,
-"2fed64932d46": 1797644745.6060157,
 "345820ca18f7": 1797645653.969351,
 "b68517c60942": 1797645653.9695714,
 "e4cfdd451e9c": 1797645653.9695723,
@@ -2756,7 +2750,20 @@
 "944f162fbba8": 1797903095.618435,
 "f8b93553b049": 1797903095.6184351,
 "d3210ea0d02c": 1797903095.6184354,
-"10ed336b172b": 1797903095.6184356
+"10ed336b172b": 1797903095.6184356,
+"3fb44c53d556": 1797903977.4797707,
+"225cc54c8f61": 1797903977.4798942,
+"e31ac592497f": 1797903977.4799492,
+"382b9cf13c47": 1797903977.4799573,
+"6680faac61a4": 1797903977.4799721,
+"83eea3dbf015": 1797903977.4799755,
+"762fb4f6fde2": 1797903977.480042,
+"9fc8e2ae4443": 1797903977.4800453,
+"98983553c568": 1797903982.20539,
+"82ba1e64ba77": 1797903982.2053912,
+"0f3c0cd7b34b": 1797903982.2053916,
+"e38430cac41f": 1797903982.2053921,
+"b9078564cc6b": 1797903982.2053928
 },
 "pending": [
 {
@@ -2766,43 +2773,15 @@
 "summary": "The American subsidiary of Germany’s Rheinmetall on Friday announced the signing of a memorandum of understanding (MoU) with Port Tampa Bay, Fla., to develop a new shipbuilding facility focused on […]",
 "ts": 1797891797,
 "date_verified": true,
-"img": "",
+"img": "https://www.defensedaily.com/wp-content/uploads/2025/07/dd-yoast-fallback-2025.png",
 "source": "Defense Daily",
 "country": "آمریکا",
 "lang": "انگلیسی",
 "added": 1797892254.1144168,
 "rank": 3,
-"priority": "normal"
-},
-{
-"id": "498e768610c7",
-"url": "https://www.forbes.com/sites/mikebrown/2026/12/21/ignoring-decades-of-history--buying-commercial-isnt-the-problem/",
-"title": "Ignoring Decades Of History: Buying Commercial Isn’t The Problem",
-"summary": "Pentagon needs to buy more commercial solutions than ever. Statute and policy support this but often culture and bureaucracy do not.",
-"ts": 1797891032,
-"date_verified": true,
-"img": "https://imageio.forbes.com/specials-images/imageserve/65fa20d4ec05755f6dd43406/0x0.jpg",
-"source": "Forbes",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797891349.5261197,
-"rank": 3,
-"priority": "normal"
-},
-{
-"id": "92f41ab976dc",
-"url": "https://nypost.com/2026/12/21/us-news/house-votes-331-0-to-block-top-ai-chip-sales-to-china-after-explosive-nvidia-scandal/",
-"title": "House votes 331-0 to block top AI chip sales to China after explosive Nvidia scandal, sending bill to Trump",
-"summary": "\"It took an Nvidia scandal to wake up the American people, and that's why these export controls are important to ensure it never happens again,\" Rep. Michael McCaul (R-Texas) said.",
-"ts": 1797890203,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-washington-dc-lawmakers-continue-152346845.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797890462.7214248,
-"rank": 3,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
 },
 {
 "id": "658102188edb",
@@ -2833,6 +2812,40 @@
 "added": 1797890462.7214262,
 "rank": 4,
 "priority": "normal"
+}
+],
+"ready": [
+{
+"id": "98983553c568",
+"url": "https://www.haaretz.com/israel-news/israel-security/2026-12-22/ty-article/.premium/eisenkot-contradicts-netanyahu-on-iran-i-wasnt-told-of-order-to-ready-strike/000001a2-9b56-d738-adb7-ff7ecc440000",
+"title": "Eisenkot contradicts Netanyahu on Iran: I wasn't told of order to ready strike",
+"summary": "Speaking to reporters en route to his meeting with Trump, the prime minister says a letter that emerged only in retrospect 'had no significance,' and calls for a Knesset panel to summon Netanyahu, the IDF chief and the head of the Mossad",
+"ts": 1797903494,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-9b59-d9ee-afe3-9b5dc6580000/58/52/ad040bd541e18f18bceba9709220/whatsapp-image-2026-12-22-at-02-41-38.jpeg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797903982.2053783,
+"rank": 0,
+"priority": "normal",
+"update_of": "a9e3b2de3c39",
+"previous_post": {
+"id": "a9e3b2de3c39",
+"fa_title": "لیبرمن: نتانیاهو دستور غیرقانونی خطرناکی صادر کرده بود",
+"paras": [
+"آویگدور لیبرمن، وزیر جنگ اسرائیل، مدعی شد که بنیامین نتانیاهو، رهبر اپوزیسیون، دستوری «به‌طور آشکار غیرقانونی» صادر کرده بود که در صورت اجرا، می‌توانست منجر به مرگ هزاران غیرنظامی و سرباز اسرائیلی شود.",
+"لیبرمن اعلام کرد که این اقدام نتانیاهو توسط مقامات ذی‌صلاح بررسی خواهد شد."
+]
+},
+"limited_access": true,
+"fa_title": "آیزنکوت ادعای نتانیاهو درباره دستور حمله به ایران را رد کرد",
+"paras": [
+"گادی آیزنکوت، رئیس پیشین ستاد کل ارتش اسرائیل، روز سه‌شنبه اعلام کرد که هیچ اطلاعی از صدور دستور کتبی توسط بنیامین نتانیاهو، نخست‌وزیر پیشین، برای آماده‌سازی جهت حمله به ایران نداشته است.",
+"این اظهارات آیزنکوت در تضاد مستقیم با ادعای روز دوشنبه نتانیاهو است که مدعی شده بود آیزنکوت و آویگدور لیبرمن، وزیر جنگ وقت، آماده‌سازی‌های مربوط به این دستور را لغو کرده بودند."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "71d35358a6e5",
@@ -2847,25 +2860,88 @@
 "lang": "انگلیسی",
 "added": 1797902143.8227313,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "پنتاگون سیاست‌های اسکان نظامیان را پس از شناسایی شرایط غیرایمن تغییر داد",
+"paras": [
+"پنتاگون با بازنگری در سیاست‌های اسکان، شرط حداقل ۱۰ فوت مربع کپک برای انجام تعمیرات اضطراری در پادگان‌ها را حذف کرد. این تصمیم پس از آن اتخاذ شد که داکوتا مایر، مشاور ارشد کارگروه پادگان‌ها، شرایط خطرناک زندگی در بسیاری از مراکز نظامی را شناسایی کرد.",
+"در پی این بررسی‌ها، بیش از ۵ هزار نیروی نظامی طی دو ماه از محل‌های سکونت خود جابه‌جا شدند. طبق دستورالعمل جدید، هرگونه رشد کپک در مناطق غیرمرطوب، وضعیت اضطراری محسوب شده و تعمیرات باید ظرف ۲۴ ساعت انجام شود، در غیر این صورت نیروها به مکان‌های جایگزین از جمله هتل منتقل خواهند شد.",
+"این اقدامات بخشی از تلاش گسترده وزارت دفاع آمریکا برای بهبود استانداردهای زیستی نیروهای وظیفه و رفع مشکلات زیرساختی است که به گفته مقامات، مستقیماً با آمادگی رزمی نیروهای مسلح مرتبط است."
+],
+"format_version": 3,
+"short_format": false
 },
 {
-"id": "655c7766bfbe",
-"url": "https://www.timesofisrael.com/use-of-desalinated-water-to-replenish-nature-essential-for-national-security-official/",
-"title": "Use of desalinated water to replenish nature ‘essential for national security’ — official",
-"summary": "After most desalination stations shut down earlier this year, senior Israel Nature and Parks Authority official says Israel must protect natural water sources as strategic reserve",
-"ts": 1797900922.0,
+"id": "b9078564cc6b",
+"url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+"title": "Poland detains four suspected of Russia-linked arson plots",
+"summary": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+"ts": 1797901943,
 "date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
+"source": "Al Jazeera",
+"country": "قطر",
 "lang": "انگلیسی",
-"added": 1797902143.8227353,
-"rank": 1,
-"priority": "normal"
+"added": 1797903982.205389,
+"rank": 2,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "بازداشت چهار تبعه لهستانی به اتهام طراحی عملیات خرابکارانه برای روسیه",
+"paras": [
+"سازمان امنیت داخلی لهستان از بازداشت چهار تبعه این کشور به اتهام جاسوسی و برنامه‌ریزی برای حملات خرابکارانه و آتش‌سوزی به نفع روسیه خبر داد. این افراد که بین ۳۰ تا ۴۲ سال سن دارند، هم‌اکنون در بازداشت موقت به سر می‌برند.",
+"دو تن از متهمان به دست داشتن در آتش‌سوزی یک مرکز پناهندگان اوکراینی در ریگا، پایتخت لتونی، متهم هستند. دو نفر دیگر نیز در حال تدارک برای آتش زدن انباری در بندر گدانسک بودند که لاستیک‌های ارسالی برای ارتش اوکراین را ذخیره می‌کرد.",
+"تحقیقات نشان می‌دهد که این گروه از طریق یک واسطه ایتالیایی، دستورالعمل‌هایی را از سازمان اطلاعات نظامی روسیه (GRU) دریافت کرده و وعده دریافت پاداش به صورت ارز دیجیتال را داشته‌اند. لهستان در سال‌های اخیر شاهد افزایش موارد مشکوک خرابکاری مرتبط با روسیه بوده است."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "498e768610c7",
+"url": "https://www.forbes.com/sites/mikebrown/2026/12/21/ignoring-decades-of-history--buying-commercial-isnt-the-problem/",
+"title": "Ignoring Decades Of History: Buying Commercial Isn’t The Problem",
+"summary": "Pentagon needs to buy more commercial solutions than ever. Statute and policy support this but often culture and bureaucracy do not.",
+"ts": 1797891032,
+"date_verified": true,
+"img": "https://imageio.forbes.com/specials-images/imageserve/65fa20d4ec05755f6dd43406/0x0.jpg",
+"source": "Forbes",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797891349.5261197,
+"rank": 3,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "ضرورت افزایش خرید محصولات تجاری توسط پنتاگون",
+"paras": [
+"گزارش‌ها حاکی از آن است که پنتاگون برای رفع نیازهای خود باید بیش از گذشته به خرید راهکارهای تجاری روی آورد. با وجود حمایت‌های قانونی و سیاستی، موانع فرهنگی و بوروکراتیک همچنان مانع از تحقق کامل این هدف می‌شوند."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "92f41ab976dc",
+"url": "https://nypost.com/2026/12/21/us-news/house-votes-331-0-to-block-top-ai-chip-sales-to-china-after-explosive-nvidia-scandal/",
+"title": "House votes 331-0 to block top AI chip sales to China after explosive Nvidia scandal, sending bill to Trump",
+"summary": "\"It took an Nvidia scandal to wake up the American people, and that's why these export controls are important to ensure it never happens again,\" Rep. Michael McCaul (R-Texas) said.",
+"ts": 1797890203,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-washington-dc-lawmakers-continue-152346845.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797890462.7214248,
+"rank": 3,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "مجلس نمایندگان آمریکا فروش تراشه‌های پیشرفته هوش مصنوعی به چین را ممنوع کرد",
+"paras": [
+"مجلس نمایندگان آمریکا با رای قاطع ۳۳۱ به صفر، لایحه‌ای را تصویب کرد که فروش تراشه‌های پیشرفته هوش مصنوعی به شرکت‌های چینی را ممنوع می‌کند. این اقدام پس از افشای ورود غیرقانونی تراشه‌های انویدیا به پکن صورت گرفت و اکنون برای تایید نهایی به دفتر دونالد ترامپ ارسال شده است.",
+"این قانون، وزارت بازرگانی آمریکا را ملزم می‌کند تا از صدور مجوز برای تراشه‌های سطح بالا مانند سری بلک‌ول انویدیا به مقصد چین خودداری کند. همچنین جریمه‌های مدنی برای نقض این صادرات به ۱.۲ میلیون دلار یا چهار برابر ارزش معامله افزایش یافته است.",
+"این لایحه در حالی تصویب شد که جنسن هوانگ، مدیرعامل انویدیا، پیش‌تر تایید کرده بود که تراشه‌های این شرکت به چین راه یافته‌اند. هنوز مشخص نیست که ترامپ این لایحه را امضا خواهد کرد یا خیر، اما در صورت وتو، کنگره تا ۳ ژانویه فرصت دارد تا آن را لغو کند."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
-"ready": [],
 "posted_titles": [
 "Macron in Lebanon to celebrate Christmas with French peacekeepers",
 "From Tehran to Gaza: The high stakes of Eisenkot's first meeting with Trump",
@@ -2931,7 +3007,7 @@
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 63,
+"gemini-3.1-flash-lite": 65,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
