@@ -1,6 +1,5 @@
 {
 "seen": {
-"3431b65bf4ef": 1797689745.091388,
 "a3a4fea03c03": 1797689749.6958375,
 "7d079e8f6e65": 1797689749.6958385,
 "bc1d4dea756f": 1797689749.695839,
@@ -2848,7 +2847,18 @@
 "69d2b77777ea": 1797948078.9899347,
 "65ba0c5fe156": 1797948078.989935,
 "661359093f7e": 1797948078.9899356,
-"b85d14f15914": 1797948078.989936
+"b85d14f15914": 1797948078.989936,
+"a5246add822e": 1797948946.6871033,
+"74830ba90a77": 1797948946.687104,
+"eb1e2efbd6e7": 1797948946.6871042,
+"e50c628661d0": 1797948946.6871052,
+"98913a213d15": 1797948946.6871054,
+"060a9dc5af98": 1797948946.687106,
+"95f3eee72d8f": 1797948946.6871061,
+"c98617b458c2": 1797948946.6871066,
+"51d0d76c45df": 1797948946.687107,
+"00bdf9428346": 1797948946.6871073,
+"e0a1eac7bd19": 1797948946.6871078
 },
 "pending": [
 {
@@ -3171,6 +3181,60 @@
 "added": 1797942664.2921867,
 "rank": 5,
 "priority": "normal"
+},
+{
+"id": "060a9dc5af98",
+"url": "https://www.military.com/video/north-korea-s-kim-says-he-ll-strengthen-nuclear-forces-in-speech-at-big-party-meeting",
+"title": "North Korea's Kim Says He'll Strengthen Nuclear Forces in Speech at Big Party Meeting",
+"summary": "North Korean leader Kim Jong Un stressed his intention to strengthen his nuclear forces, in a speech at a big meeting of his ruling party.",
+"ts": 1797948198,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-22-090139.png",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1797948946.6870928,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "e0a1eac7bd19",
+"url": "https://www.jpost.com/middle-east/article-919012",
+"title": "UNIFIL ends decades-long mandate, leaving southern Lebanon residents fearful of Israel",
+"summary": "Critics on both sides of the border say UNIFIL failed to prevent repeated battles between Israel and Hezbollah, culminating in major wars in 2024 and 2026 that have killed thousands.",
+"ts": 1797947933,
+"date_verified": true,
+"img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1797948946.6870973,
+"rank": 1,
+"priority": "normal",
+"update_of": "adb2d0dd5b70",
+"previous_post": {
+"id": "adb2d0dd5b70",
+"fa_title": "پیشنهاد ماکرون برای مأموریت چندملیتی جدید در لبنان هم‌زمان با بازدید از نیروهای فرامرز",
+"paras": [
+"امانوئل ماکرون، رئیس‌جمهور فرانسه، در جریان سفر به لبنان و دیدار با نیروهای حافظ صلح فرانسوی مستقر در یونیفل، پیشنهاد ایجاد یک مأموریت چندملیتی جدید در این کشور را مطرح کرد.",
+"نیروهای یونیفل قرار است تا پایان سال آینده از لبنان خارج شوند که این موضوع نگرانی‌ها از خلاء امنیتی را افزایش داده است. ماکرون هم‌زمان با تظاهرات حامیان حزب‌الله، برنامه‌هایی برای دیدار با رئیس‌جمهور لبنان دارد."
+]
+}
+},
+{
+"id": "51d0d76c45df",
+"url": "https://www.euronews.com/2026/12/22/uzbekistan-makes-g20-debut-as-mirziyoyev-unveils-33bn-package-of-us-initiatives",
+"title": "Uzbekistan makes G20 debut as Mirziyoyev unveils $33bn package of US initiatives",
+"summary": "Personally invited by Donald Trump, Uzbekistan's president used his first G20 appearance to propose new regional partnerships, promote transport connectivity and advance economic ties with the United States.",
+"ts": 1797948019,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1797948946.6871016,
+"rank": 2,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3367,7 +3431,7 @@
 ],
 "usage": {
 "day": "2026-12-22",
-"gemini-3.1-flash-lite": 28,
+"gemini-3.1-flash-lite": 29,
 "gemini-3.5-flash-lite": 5,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3
