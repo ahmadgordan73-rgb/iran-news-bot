@@ -1,11 +1,5 @@
 {
 "seen": {
-"2aee1f6040f9": 1797669050.2720296,
-"497ca865141d": 1797669050.2720308,
-"a1a328a7c22f": 1797669050.2720313,
-"d14375036150": 1797669050.2720318,
-"fe8e7746efa1": 1797669050.2720323,
-"309b41b52f86": 1797669050.2720325,
 "98e1fff37d99": 1797669942.3824768,
 "4fe993610efe": 1797669942.3824778,
 "8b5cc6f71ee9": 1797669942.382479,
@@ -2789,36 +2783,21 @@
 "9beecb9c8c43": 1797927359.9741478,
 "c6f867a01400": 1797927359.9744437,
 "4f316a910637": 1797927374.6370745,
-"3cebc0396d3c": 1797927374.6370757
+"3cebc0396d3c": 1797927374.6370757,
+"b7a700612f15": 1797928251.2875783,
+"0cce8d022504": 1797928251.2875826,
+"c230486ccc1e": 1797928251.2878458,
+"f34e6540f49a": 1797928253.2754726,
+"feb781cc8661": 1797928253.275474,
+"6f2d2b9ec0b9": 1797928253.2754745,
+"47649d5d7776": 1797928253.2754748,
+"3c37cee35ff2": 1797928253.275475,
+"b2eb1d70b610": 1797928253.2754753,
+"0f97ead2ade7": 1797928253.275476
 },
 "pending": [],
-"ready": [
-{
-"id": "eb27dde14a20",
-"url": "https://www.arabnews.com/middle-east/yemen-urges-un-relief-chief-to-act-urgently-to-end-houthi-siege-of-taiz-3017363",
-"title": "Yemen urges UN relief chief to act urgently to end Houthi siege of Taiz",
-"summary": "Yemen's Foreign Affairs Minister Dr. Afrah Al-Zouba urged the UN to take urgent action to alleviate the humanitarian crisis in Taiz, where over 1.6 million civilians are facing severe shortages due to a Houthi siege since December. She highlighted the complete blockade of essential supplies and communication services as violations of international law, and called for an immediate assessment of humanitarian needs and mobilization of resources to address the critical situation.",
-"ts": 1797924101.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1797924694.3196273,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "درخواست دولت یمن از سازمان ملل برای پایان محاصره تعز توسط انصارالله",
-"paras": [
-"وزیر امور خارجه یمن با ارسال درخواستی فوری به سازمان ملل، خواستار اقدام برای پایان دادن به محاصره شهر تعز توسط نیروهای انصارالله یمن شد.",
-"طبق گزارش‌ها، بیش از ۱.۶ میلیون غیرنظامی در تعز به دلیل مسدود شدن مسیرهای ارسال اقلام ضروری و خدمات ارتباطی از دسامبر گذشته، با بحران انسانی شدیدی مواجه هستند."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Air Force Pilot Trainee Alejandro Muniz Explains Why He Left as Iran War Conscientious Objector",
 "At least three Iranians killed in Iraq drone strike Baghdad calls 'flagrant violation'",
 "House sends China chip sales crackdown to Trump's desk",
 "'Ghost proxy': Swedish terror trial exposes Iran's wide reach against Jewish, Israeli and U.S. targets",
@@ -2877,12 +2856,13 @@
 "Iran security chief vows revenge for ‘assassinations’",
 "China Threatens Retaliation After Congress Passes Sweeping AI Chip Export Curbs",
 "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
-"'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight"
+"'Like a bad film': Latin Americans deported by Trump to the CAR rage at plight",
+"Yemen urges UN relief chief to act urgently to end Houthi siege of Taiz"
 ],
 "usage": {
 "day": "2026-12-22",
 "gemini-3.1-flash-lite": 2,
-"gemini-3.5-flash-lite": 1
+"gemini-3.5-flash-lite": 2
 },
 "exhausted": {},
 "models": {
@@ -2905,17 +2885,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b424d012d403",
-"source": "Military.com",
-"fa_title": "استعفای خلبان نیروی هوایی آمریکا به دلیل مخالفت با جنگ علیه ایران",
-"paras": [
-"الخاندرو مونیز، ستوان دوم سابق نیروی هوایی آمریکا، به دلیل مخالفت وجدانی با جنگ علیه ایران از خدمت نظامی جدا شد. وی که در پایگاه ونس در اوکلاهاما آموزش خلبانی می‌دید، اعلام کرد که لفاظی‌های جنگ‌طلبانه و به‌ویژه گزارش‌های مربوط به بمباران یک مدرسه دخترانه در ایران، انگیزه اصلی او برای این تصمیم بوده است.",
-"مونیز در مصاحبه‌ای با میلیتاری تایمز، جنگ‌های کنونی آمریکا را نه در راستای امنیت ملی، بلکه در خدمت منافع شرکتی و سرمایه دانست. او مدعی شد که پس از سخنرانی ژنرال کن ویلزبک، رئیس ستاد نیروی هوایی در آوریل گذشته، احساس کرد دیدگاه‌هایش نسبت به ماهیت این درگیری‌ها با سیاست‌های نظامی در تضاد است.",
-"طبق گزارش‌ها، از زمان آغاز جنگ با ایران، درخواست‌های وضعیت «مخالف وجدانی» در ارتش آمریکا افزایش چشمگیری داشته است. گروه‌های حامی حقوق سربازان اعلام کرده‌اند که حدود ۲۵۰ درخواست در این زمینه ثبت شده که نسبت به سال‌های گذشته ۳۰۰ درصد رشد داشته است. نیروی هوایی آمریکا نیز تأیید کرد که در سال ۲۰۲۶، هفت مورد از این درخواست‌ها را پذیرفته است."
-],
-"fingerprint": "39098c117dd9f4df5ab5b9d19f5392f99360aead5f0b869844213f70fb8da8c4"
-},
 {
 "id": "b363804a5275",
 "source": "Middle East Eye",
@@ -3525,6 +3494,16 @@
 "پناهجویان اخراج شده، وضعیت خود را به فیلمی بد تشبیه کرده و از نحوه برخورد دولت ترامپ با پرونده‌های پناهندگی انتقاد کرده‌اند. این اخراج‌ها در حالی صورت می‌گیرد که بحث‌های حقوقی و انسانی پیرامون سیاست‌های مهاجرتی دولت ترامپ در محافل بین‌المللی بالا گرفته است."
 ],
 "fingerprint": "b0db247d7c2535c5e56caf5011dacec2bf6140ef6306c89c67b9df06380de4c9"
+},
+{
+"id": "eb27dde14a20",
+"source": "Arab News",
+"fa_title": "درخواست دولت یمن از سازمان ملل برای پایان محاصره تعز توسط انصارالله",
+"paras": [
+"وزیر امور خارجه یمن با ارسال درخواستی فوری به سازمان ملل، خواستار اقدام برای پایان دادن به محاصره شهر تعز توسط نیروهای انصارالله یمن شد.",
+"طبق گزارش‌ها، بیش از ۱.۶ میلیون غیرنظامی در تعز به دلیل مسدود شدن مسیرهای ارسال اقلام ضروری و خدمات ارتباطی از دسامبر گذشته، با بحران انسانی شدیدی مواجه هستند."
+],
+"fingerprint": "f9c2bc1c911c12185afff4bc9ad3f6d8eb21331d3a8f70ca55ceac98c8dde670"
 }
 ],
 "uncertain": [
@@ -4269,9 +4248,7 @@
 }
 ],
 "sent_times": [
-1797926521.6300979,
-1797926524.0997148,
-1797926526.53367
+1797928253.8176033
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
