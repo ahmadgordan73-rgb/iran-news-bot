@@ -1,7 +1,5 @@
 {
 "seen": {
-"c37139b02532": 1797665455.3193636,
-"2a6509323435": 1797665455.3193657,
 "19008dfb0da3": 1797666336.2719893,
 "77eaa66e073d": 1797666343.7944064,
 "3033e2ad8d4f": 1797666343.794408,
@@ -2782,9 +2780,56 @@
 "85c2d8045b30": 1797923777.8010623,
 "d3d00c11da67": 1797923777.801117,
 "f33d735acb9b": 1797923783.2421954,
-"7bc8e4e81a7d": 1797923783.2421966
+"7bc8e4e81a7d": 1797923783.2421966,
+"5f31036886c8": 1797924689.9833603,
+"eb27dde14a20": 1797924694.3196294,
+"95e986064ca1": 1797924694.3196309,
+"e19b24518779": 1797924694.3196316,
+"83917aea9e49": 1797924694.3196325
 },
-"pending": [],
+"pending": [
+{
+"id": "e19b24518779",
+"url": "https://www.arabnews.com/middle-east/iran-security-chief-vows-revenge-for-assassinations-3017361",
+"title": "Iran security chief vows revenge for ‘assassinations’",
+"summary": "Iran’s security chief Mohsen Rezaei has vowed revenge following the killing of three Iranians in Iraq. The attack also resulted in the death of a Kataeb Hezbollah commander.",
+"ts": 1797923766.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797924694.3196201,
+"rank": 0,
+"priority": "normal",
+"update_of": "f47eb46cd257",
+"previous_post": {
+"id": "f47eb46cd257",
+"fa_title": "اتهام‌زنی کتائب حزب‌الله به آمریکا و اسرائیل در پی حمله به اعضای این گروه",
+"paras": [
+"گروه کتائب حزب‌الله با انتشار بیانیه‌ای، آمریکا و اسرائیل را مسئول حمله پهپادی روز دوشنبه در استان ذی‌قار عراق دانست.",
+"در این حمله که منجر به کشته شدن چهار عضو این گروه شد، خودروی حامل آن‌ها هدف قرار گرفت."
+]
+},
+"limited_access": true
+},
+{
+"id": "eb27dde14a20",
+"url": "https://www.arabnews.com/middle-east/yemen-urges-un-relief-chief-to-act-urgently-to-end-houthi-siege-of-taiz-3017363",
+"title": "Yemen urges UN relief chief to act urgently to end Houthi siege of Taiz",
+"summary": "Yemen's Foreign Affairs Minister Dr. Afrah Al-Zouba urged the UN to take urgent action to alleviate the humanitarian crisis in Taiz, where over 1.6 million civilians are facing severe shortages due to a Houthi siege since December. She highlighted the complete blockade of essential supplies and communication services as violations of international law, and called for an immediate assessment of humanitarian needs and mobilization of resources to address the critical situation.",
+"ts": 1797924101.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1797924694.3196273,
+"rank": 1,
+"priority": "normal",
+"limited_access": true
+}
+],
 "ready": [],
 "posted_titles": [
 "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
@@ -2850,8 +2895,8 @@
 ],
 "usage": {
 "day": "2026-12-21",
-"gemini-3.5-flash-lite": 38,
-"gemini-3.1-flash-lite": 99,
+"gemini-3.5-flash-lite": 39,
+"gemini-3.1-flash-lite": 100,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -2875,7 +2920,7 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1797875178.5982652,
+"last_alert": 1797924775.5991242,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
 "flash": "gemini-3.5-flash"
@@ -4248,9 +4293,7 @@
 "short_format": false
 }
 ],
-"sent_times": [
-1797923786.9873636
-],
+"sent_times": [],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
