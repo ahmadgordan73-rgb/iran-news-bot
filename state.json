@@ -1,11 +1,5 @@
 {
 "seen": {
-"731d7fd238c9": 1797649260.603776,
-"845a780b53b4": 1797649260.6037776,
-"d1fb889593d5": 1797649260.6037784,
-"746e28455779": 1797649260.6037786,
-"f871817fe13c": 1797649260.6037798,
-"c9ddf6fa4de5": 1797649260.60378,
 "7a8bf08d23fd": 1797650142.8494103,
 "c1067416eada": 1797651047.492948,
 "9b3e000360e2": 1797651047.492949,
@@ -2763,7 +2757,14 @@
 "e895e2628370": 1797906687.2820857,
 "443e30fcb125": 1797907564.7094266,
 "409af5da1010": 1797907564.7094285,
-"dffef203d477": 1797907564.709429
+"dffef203d477": 1797907564.709429,
+"e03a9e047dd2": 1797908479.5438476,
+"caa5351dcd8f": 1797908479.5438538,
+"a38fcb8acc38": 1797908484.8331318,
+"99508e5bc29a": 1797908484.8331332,
+"500bd1c5096d": 1797908484.833134,
+"f043e9ccaa40": 1797908484.8331347,
+"7ec679e72204": 1797908484.8331354
 },
 "pending": [
 {
@@ -2797,86 +2798,25 @@
 "added": 1797906687.282078,
 "rank": 0,
 "priority": "normal"
-}
-],
-"ready": [
-{
-"id": "92f41ab976dc",
-"url": "https://nypost.com/2026/12/21/us-news/house-votes-331-0-to-block-top-ai-chip-sales-to-china-after-explosive-nvidia-scandal/",
-"title": "House votes 331-0 to block top AI chip sales to China after explosive Nvidia scandal, sending bill to Trump",
-"summary": "\"It took an Nvidia scandal to wake up the American people, and that's why these export controls are important to ensure it never happens again,\" Rep. Michael McCaul (R-Texas) said.",
-"ts": 1797890203,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F2026-washington-dc-lawmakers-continue-152346845.jpg?w%3D1024",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1797890462.7214248,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "مجلس نمایندگان آمریکا فروش تراشه‌های پیشرفته هوش مصنوعی به چین را ممنوع کرد",
-"paras": [
-"مجلس نمایندگان آمریکا با رای قاطع ۳۳۱ به صفر، لایحه‌ای را تصویب کرد که فروش تراشه‌های پیشرفته هوش مصنوعی به شرکت‌های چینی را ممنوع می‌کند. این اقدام پس از افشای ورود غیرقانونی تراشه‌های انویدیا به پکن صورت گرفت و اکنون برای تایید نهایی به دفتر دونالد ترامپ ارسال شده است.",
-"این قانون، وزارت بازرگانی آمریکا را ملزم می‌کند تا از صدور مجوز برای تراشه‌های سطح بالا مانند سری بلک‌ول انویدیا به مقصد چین خودداری کند. همچنین جریمه‌های مدنی برای نقض این صادرات به ۱.۲ میلیون دلار یا چهار برابر ارزش معامله افزایش یافته است.",
-"این لایحه در حالی تصویب شد که جنسن هوانگ، مدیرعامل انویدیا، پیش‌تر تایید کرده بود که تراشه‌های این شرکت به چین راه یافته‌اند. هنوز مشخص نیست که ترامپ این لایحه را امضا خواهد کرد یا خیر، اما در صورت وتو، کنگره تا ۳ ژانویه فرصت دارد تا آن را لغو کند."
-],
-"format_version": 3,
-"short_format": false
 },
 {
-"id": "658102188edb",
-"url": "https://www.defensedaily.com/senate-confirms-navy-officials-top-two-civilians-punted-to-new-congress/navy-usmc/",
-"title": "Senate Confirms Navy Officials, Top Two Civilians Punted To New Congress",
-"summary": "The Senate on Sunday voted to confirm Richard Breckenridge as the next assistant secretary of the Navy for research, development and acquisition (ASN RDA) and Arthur Miller for assistant secretary […]",
-"ts": 1797891575,
+"id": "f043e9ccaa40",
+"url": "https://www.asianmilitaryreview.com/2026/12/how-ai-is-changing-military-wargaming/",
+"title": "How AI is changing military wargaming",
+"summary": "Military wargaming is expanding in scale and scope. A single exercise can now span several domains and involve many participants. This makes managing an exercise and analyzing its results more demanding. AI-enabled virtual players can assume selected roles in the simulation, while AI tools fuse data from multiple sources for analysis. The growing complexity of […] The post How AI is changing military wargaming appeared first on Asian Military Review .",
+"ts": 1797906531,
 "date_verified": true,
-"img": "https://www.defensedaily.com/wp-content/uploads/2025/07/dd-yoast-fallback-2025.png",
-"source": "Defense Daily",
-"country": "آمریکا",
+"img": "",
+"source": "Asian Military Review",
+"country": "هنگ‌کنگ",
 "lang": "انگلیسی",
-"added": 1797892254.114418,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "سنای آمریکا انتصاب مقامات ارشد نیروی دریایی را تأیید کرد",
-"paras": [
-"مجلس سنای آمریکا روز یکشنبه با رأی‌گیری گروهی، ریچارد برکنریج را به عنوان دستیار وزیر نیروی دریایی در امور تحقیق، توسعه و تدارکات و آرتور میلر را به عنوان دستیار وزیر در امور مدیریت مالی و کنترل‌گری تأیید کرد.",
-"این انتصابات با ۵۰ رأی موافق در برابر ۴۷ رأی مخالف به تصویب رسید. با این حال، در این گروه از نامزدها، پست‌های کلیدی دو مقام غیرنظامی ارشد نیروی دریایی همچنان بلاتکلیف باقی مانده و تعیین تکلیف آن‌ها به کنگره جدید موکول شده است.",
-"این تصمیمات در حالی اتخاذ می‌شود که کنگره در حال بررسی نهایی لایحه سیاست دفاعی سال ۲۰۲۷ است. این لایحه شامل مجوزهایی برای قراردادهای چندساله تدارکات نظامی، کاهش خرید بالگردهای آپاچی و اعمال کنترل‌های هزینه‌ای بر پروژه‌های فضایی است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "23cb07098683",
-"url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
-"title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
-"summary": "Residents of Anata have until January 7 to tear down homes and businesses they say were built with Palestinian permits.",
-"ts": 1797888082,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26208580409621-1797872386.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797890462.7214262,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "صدور حکم تخریب خانه‌های فلسطینیان در عناتا توسط اسرائیل",
-"paras": [
-"مقامات اسرائیلی به ساکنان شهرک عناتا در کرانه باختری دستور داده‌اند تا ۱۱ ملک، شامل هفت واحد مسکونی که سال‌ها محل سکونت خانواده‌های فلسطینی بوده، را تا ۷ ژانویه ۲۰۲۷ تخریب کنند. این دستور شامل یک مرکز صنعتی نیز می‌شود که معیشت ده‌ها کارگر به آن وابسته است.",
-"ساکنان منطقه اعلام کرده‌اند که این ساختمان‌ها دارای مجوز ساخت بوده و در منطقه B قرار دارند که طبق توافق اسلو، امور غیرنظامی آن در اختیار تشکیلات خودگردان است. با این حال، اسرائیل با استناد به دلایل امنیتی، تمامی اعتراضات حقوقی ساکنان را رد کرده است.",
-"این اقدام در حالی صورت می‌گیرد که در هفته‌های اخیر، روند تخریب خانه‌های فلسطینیان در کرانه باختری و قدس شرقی شدت یافته است. سازمان‌های حقوق بشری گزارش داده‌اند که تنها در یک هفته، ۳۰ سازه تخریب شده که منجر به آوارگی ده‌ها نفر از جمله کودکان شده است."
-],
-"format_version": 3,
-"short_format": false
+"added": 1797908484.8331277,
+"rank": 0,
+"priority": "normal"
 }
 ],
+"ready": [],
 "posted_titles": [
-"New Israeli PM seeks to show Trump he's the right kind of ally",
-"US kills Iranian officials in Iraq, Axios reports",
-"Netanyahu claims he ordered Iran strike on eve of Eisenkot's swearing-in",
 "Eisenkot Says Iran Will Be Main Topic in Meeting with Trump",
 "Liberman, Golan call wave of unrest ‘Netanyahu intifada,’ say ex-PM wants bloodshed",
 "Iraq reshuffles senior defence ministry posts",
@@ -2933,12 +2873,15 @@
 "Poland detains four suspected of Russia-linked arson plots",
 "After Netanyahu claims his Iran attack plan was nixed, Liberman says ex-PM gave IDF ‘illegal order’",
 "Rheinmetall Plans New Frigate Shipyard In Tampa",
-"Ignoring Decades Of History: Buying Commercial Isn’t The Problem"
+"Ignoring Decades Of History: Buying Commercial Isn’t The Problem",
+"House votes 331-0 to block top AI chip sales to China after explosive Nvidia scandal, sending bill to Trump",
+"Senate Confirms Navy Officials, Top Two Civilians Punted To New Congress",
+"Israel orders Palestinians near Jerusalem to demolish their own homes"
 ],
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 70,
+"gemini-3.1-flash-lite": 71,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -2968,38 +2911,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "1a913b45713e",
-"source": "Al-Monitor",
-"fa_title": "آیزنکوت در پی بازسازی روابط با ترامپ و عبور از دوران نتانیاهو",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در نخستین سفر خود به مار-آ-لاگو برای دیدار با دونالد ترامپ، تلاش می‌کند خود را به عنوان متحدی قابل‌اعتماد و متفاوت از بنیامین نتانیاهو معرفی کند. آیزنکوت که پیش‌تر رئیس ستاد ارتش بوده، اعلام کرده است که موضوع اصلی این دیدار، مسئله ایران و مقابله با دستیابی تهران به سلاح هسته‌ای خواهد بود.",
-"این دیدار در حالی انجام می‌شود که روابط اسرائیل و آمریکا در دوران نتانیاهو به دلیل سیاست‌های تفرقه‌انگیز او و انتقادات جهانی از جنگ غزه دچار تنش شده بود. آیزنکوت با وعده تغییر رویکرد، قصد دارد علاوه بر گزینه‌های نظامی، راهکارهای دیپلماتیک را نیز برای مدیریت بحران‌های منطقه‌ای روی میز بگذارد.",
-"در حوزه غزه، آیزنکوت ضمن تأکید بر ادامه عملیات نظامی برای نابودی حماس، آمادگی خود را برای پیشبرد طرح صلح ترامپ اعلام کرده است. او همچنین وعده داده است که با اقدامات خشونت‌آمیز شهرک‌نشینان در کرانه باختری برخورد کند، هرچند کابینه او همچنان از توسعه شهرک‌سازی‌ها حمایت می‌کند."
-],
-"fingerprint": "6df66880db960386c0c5b1ecec0db1239e17a81f324154985f321d7b3e98728d"
-},
-{
-"id": "80937f14d4a8",
-"source": "Middle East Eye",
-"fa_title": "کشته شدن دو مقام ایرانی در حمله هوایی آمریکا در عراق",
-"paras": [
-"منابع رسانه‌ای گزارش دادند که در پی انفجار خودرویی در جاده بغداد به بصره، دست‌کم چهار نفر جان باختند. بر اساس گزارش‌ها، دو تن از کشته‌شدگان از مقامات ایرانی و دو نفر دیگر از اعضای گروه‌های شبه‌نظامی عراقی همسو با ایران بوده‌اند.",
-"وب‌سایت اکسیوس به نقل از یک مقام آمریکایی که نخواست نامش فاش شود، اعلام کرد که این انفجار ناشی از یک حمله هوایی ایالات متحده بوده است.",
-"جزئیات بیشتری درباره هویت دقیق این مقامات ایرانی و شرایط این حمله تاکنون منتشر نشده است."
-],
-"fingerprint": "5a1b014168344d5caf84b835fb6eb928c6c175fff94bf9ac7e662d2d4ac6fa31"
-},
-{
-"id": "96d04376c2c1",
-"source": "Axios",
-"fa_title": "ادعای نتانیاهو درباره دستور حمله به ایران و تکذیب آیزنکوت",
-"paras": [
-"بنیامین نتانیاهو مدعی شد که پیش از روی کار آمدن دولت جدید، به ارتش دستور داده بود برای یک حمله یک‌جانبه علیه ایران آماده شود. وی ادعا کرد که دولت جدید بلافاصله پس از آغاز به کار، این دستور را لغو کرده است.",
-"در مقابل، سخنگوی گادی آیزنکوت این ادعاها را دروغ خواند و تأکید کرد که هیچ‌گونه آمادگی برای حمله از سوی دولت وی لغو نشده و چنین دستوری اساساً وجود نداشته است."
-],
-"fingerprint": "b204db203653f304e2efac6d04dc9d0297c47a30cc17c0f9db101fc8dd3ce735"
-},
 {
 "id": "c7160ee166e7",
 "source": "Military.com",
@@ -3589,6 +3500,39 @@
 "گزارش‌ها حاکی از آن است که پنتاگون برای رفع نیازهای خود باید بیش از گذشته به خرید راهکارهای تجاری روی آورد. با وجود حمایت‌های قانونی و سیاستی، موانع فرهنگی و بوروکراتیک همچنان مانع از تحقق کامل این هدف می‌شوند."
 ],
 "fingerprint": "d9b2d98d569c247053ee1ececa1e3dfc8c26a81f2ee7ee39e6564fba9b295798"
+},
+{
+"id": "92f41ab976dc",
+"source": "New York Post",
+"fa_title": "مجلس نمایندگان آمریکا فروش تراشه‌های پیشرفته هوش مصنوعی به چین را ممنوع کرد",
+"paras": [
+"مجلس نمایندگان آمریکا با رای قاطع ۳۳۱ به صفر، لایحه‌ای را تصویب کرد که فروش تراشه‌های پیشرفته هوش مصنوعی به شرکت‌های چینی را ممنوع می‌کند. این اقدام پس از افشای ورود غیرقانونی تراشه‌های انویدیا به پکن صورت گرفت و اکنون برای تایید نهایی به دفتر دونالد ترامپ ارسال شده است.",
+"این قانون، وزارت بازرگانی آمریکا را ملزم می‌کند تا از صدور مجوز برای تراشه‌های سطح بالا مانند سری بلک‌ول انویدیا به مقصد چین خودداری کند. همچنین جریمه‌های مدنی برای نقض این صادرات به ۱.۲ میلیون دلار یا چهار برابر ارزش معامله افزایش یافته است.",
+"این لایحه در حالی تصویب شد که جنسن هوانگ، مدیرعامل انویدیا، پیش‌تر تایید کرده بود که تراشه‌های این شرکت به چین راه یافته‌اند. هنوز مشخص نیست که ترامپ این لایحه را امضا خواهد کرد یا خیر، اما در صورت وتو، کنگره تا ۳ ژانویه فرصت دارد تا آن را لغو کند."
+],
+"fingerprint": "fc487921e76100779b5e7e0b563b680f0b25febac559907a5a5bd00045104c48"
+},
+{
+"id": "658102188edb",
+"source": "Defense Daily",
+"fa_title": "سنای آمریکا انتصاب مقامات ارشد نیروی دریایی را تأیید کرد",
+"paras": [
+"مجلس سنای آمریکا روز یکشنبه با رأی‌گیری گروهی، ریچارد برکنریج را به عنوان دستیار وزیر نیروی دریایی در امور تحقیق، توسعه و تدارکات و آرتور میلر را به عنوان دستیار وزیر در امور مدیریت مالی و کنترل‌گری تأیید کرد.",
+"این انتصابات با ۵۰ رأی موافق در برابر ۴۷ رأی مخالف به تصویب رسید. با این حال، در این گروه از نامزدها، پست‌های کلیدی دو مقام غیرنظامی ارشد نیروی دریایی همچنان بلاتکلیف باقی مانده و تعیین تکلیف آن‌ها به کنگره جدید موکول شده است.",
+"این تصمیمات در حالی اتخاذ می‌شود که کنگره در حال بررسی نهایی لایحه سیاست دفاعی سال ۲۰۲۷ است. این لایحه شامل مجوزهایی برای قراردادهای چندساله تدارکات نظامی، کاهش خرید بالگردهای آپاچی و اعمال کنترل‌های هزینه‌ای بر پروژه‌های فضایی است."
+],
+"fingerprint": "dd2ceaf6f9336bd0aeca246b64ae15f4ff69851626853709b185159f18e87eb5"
+},
+{
+"id": "23cb07098683",
+"source": "Al Jazeera",
+"fa_title": "صدور حکم تخریب خانه‌های فلسطینیان در عناتا توسط اسرائیل",
+"paras": [
+"مقامات اسرائیلی به ساکنان شهرک عناتا در کرانه باختری دستور داده‌اند تا ۱۱ ملک، شامل هفت واحد مسکونی که سال‌ها محل سکونت خانواده‌های فلسطینی بوده، را تا ۷ ژانویه ۲۰۲۷ تخریب کنند. این دستور شامل یک مرکز صنعتی نیز می‌شود که معیشت ده‌ها کارگر به آن وابسته است.",
+"ساکنان منطقه اعلام کرده‌اند که این ساختمان‌ها دارای مجوز ساخت بوده و در منطقه B قرار دارند که طبق توافق اسلو، امور غیرنظامی آن در اختیار تشکیلات خودگردان است. با این حال، اسرائیل با استناد به دلایل امنیتی، تمامی اعتراضات حقوقی ساکنان را رد کرده است.",
+"این اقدام در حالی صورت می‌گیرد که در هفته‌های اخیر، روند تخریب خانه‌های فلسطینیان در کرانه باختری و قدس شرقی شدت یافته است. سازمان‌های حقوق بشری گزارش داده‌اند که تنها در یک هفته، ۳۰ سازه تخریب شده که منجر به آوارگی ده‌ها نفر از جمله کودکان شده است."
+],
+"fingerprint": "794127516b19c597b2d9b146da22226bce4bbcb00396b8e8c9d530f84c6965d0"
 }
 ],
 "uncertain": [
@@ -4333,9 +4277,9 @@
 }
 ],
 "sent_times": [
-1797906687.723865,
-1797906690.0864139,
-1797906692.4136379
+1797908485.352,
+1797908487.8412542,
+1797908490.3273425
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
