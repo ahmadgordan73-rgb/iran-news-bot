@@ -1,12 +1,5 @@
 {
 "seen": {
-"44851643993c": 1797709539.7096403,
-"fc53d7d232e3": 1797709539.7096555,
-"3a0d09363f14": 1797709542.3581436,
-"b652551d4a33": 1797709542.358144,
-"dc8f449ec742": 1797709542.3581448,
-"27b77d257219": 1797709542.3581457,
-"a0c8dd7e74b0": 1797709542.3581462,
 "71994c351e3a": 1797710459.7801242,
 "aba812fa4a1f": 1797710459.7801256,
 "7900baebe8fc": 1797710459.7801266,
@@ -2956,7 +2949,21 @@
 "50d1b322908e": 1797967860.7389762,
 "42ff2c5920c3": 1797967860.7389767,
 "29047d33bdc8": 1797967860.7389774,
-"aa05800724c9": 1797967860.738978
+"aa05800724c9": 1797967860.738978,
+"a711df8689e5": 1797968746.6622171,
+"629b9bc111db": 1797968752.2674694,
+"4f3ac5d7b6f5": 1797968752.2674713,
+"c2398106c744": 1797968752.2674718,
+"2cdd3a77181f": 1797968752.267472,
+"6256d14e3d2a": 1797968752.2674723,
+"6c685b1f7654": 1797968752.267473,
+"b01460976885": 1797968752.2674737,
+"8c7ff84dfff2": 1797968752.267474,
+"09449d0fed7a": 1797968752.2674742,
+"3c68a4f4afbd": 1797968752.267475,
+"fde5e3f2432a": 1797968752.2674754,
+"75442e2d3231": 1797968752.267476,
+"22e608d0d062": 1797968752.2674768
 },
 "pending": [
 {
@@ -3272,31 +3279,6 @@
 "priority": "normal"
 },
 {
-"id": "7b6fdb0306be",
-"url": "https://www.aljazeera.com/news/2026/12/22/media-stunt-french-fms-gaza-visit-under-scrutiny-amid-israeli-curbs?traffic_source=rss",
-"title": "‘Media stunt’: French FM’s Gaza ‘visit’ under scrutiny amid Israeli curbs",
-"summary": "Critics say the visit's aim is 'whitewashing' the image of Israel's new government as Gaza faces continued attacks.",
-"ts": 1797946305,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797947146.8140616,
-"rank": 3,
-"priority": "normal",
-"update_of": "2fc50dee710f",
-"previous_post": {
-"id": "2fc50dee710f",
-"fa_title": "تکذیب ادعای وزیر خارجه فرانسه درباره پایان محاصره غزه توسط اسرائیل",
-"paras": [
-"مقامات وزارت خارجه اسرائیل اظهارات ژان-نوئل بارو، وزیر خارجه فرانسه، مبنی بر ورود به نوار غزه و پایان محاصره این منطقه را رد کردند. تل‌آویو تأکید کرده است که وزیر فرانسوی تنها از گذرگاه کرم ابوسالم بازدید کرده و هیچ‌گونه محاصره‌ای شکسته نشده است.",
-"وزارت خارجه اسرائیل با بیان اینکه کمک‌های بشردوستانه به‌طور مستمر از طریق گذرگاه‌های تعیین‌شده وارد غزه می‌شوند، ادعای وزیر خارجه فرانسه را بی‌اساس خواند. این در حالی است که سازمان ملل بارها نسبت به وضعیت محاصره غزه هشدار داده است.",
-"در تحولی دیگر، وزیر خارجه فرانسه اعلام کرد که کشورش دیگر تحریم‌هایی علیه شهرک‌های اسرائیلی اعمال نخواهد کرد. این تصمیم در حالی اتخاذ شده که از زمان روی کار آمدن دولت جدید اسرائیل، دست‌کم ۵۷ فلسطینی در غزه کشته شده‌اند و گروه‌های امدادی همچنان از کمبود شدید غذا و دارو خبر می‌دهند."
-]
-}
-},
-{
 "id": "00f003716eb6",
 "url": "https://www.politico.eu/article/cybersecurite-les-autorites-alertent-sur-un-noel-a-risque/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
 "title": "Cybersécurité : les autorités alertent sur un Noël à risque",
@@ -3473,21 +3455,6 @@
 "country": "بریتانیا",
 "lang": "انگلیسی",
 "added": 1797948078.989929,
-"rank": 4,
-"priority": "normal"
-},
-{
-"id": "71d2580d943d",
-"url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-students-shave-heads-in-solidarity-with-detained-palestinian?traffic_source=rss",
-"title": "Israeli students shave heads in solidarity with detained Palestinian",
-"summary": "Israeli students at the Hebrew University of Jerusalem shaved their heads in solidarity with Palestinian student Mahdi",
-"ts": 1797946577,
-"date_verified": true,
-"img": "",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1797947146.8140638,
 "rank": 4,
 "priority": "normal"
 },
@@ -4137,7 +4104,7 @@
 ],
 "usage": {
 "day": "2026-12-22",
-"gemini-3.1-flash-lite": 55,
+"gemini-3.1-flash-lite": 56,
 "gemini-3.5-flash-lite": 5,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3,
