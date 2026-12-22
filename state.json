@@ -1,6 +1,5 @@
 {
 "seen": {
-"9b9db43dfad9": 1797655552.6927512,
 "157834bff1c5": 1797656470.7368908,
 "19b62c8c0410": 1797656470.7370265,
 "1b7365d92e22": 1797656472.9700997,
@@ -2771,12 +2770,15 @@
 "cfd4435eead9": 1797912974.668309,
 "5682bb2a4975": 1797913883.0315642,
 "2b4bbfb87e5e": 1797913883.0315661,
-"90ca6902b08f": 1797913883.0315664
+"90ca6902b08f": 1797913883.0315664,
+"546a53db663a": 1797914757.1145787,
+"b8a6c918c6f5": 1797914757.114899,
+"b1bf2bdbe997": 1797914762.3880394,
+"ba2c2bd9410d": 1797914762.3880405
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Reports: Four killed in car explosion in Iraq, including two Iranians",
 "US strike in southern Iraq reportedly kills Iran-backed militia figures",
 "New Israeli Leader Heads to Florida to Rebuild US Support at High-Stakes Meeting With Trump",
 "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
@@ -2835,12 +2837,13 @@
 "How AI is changing military wargaming",
 "Shin Bet fears attacks on state institutions but won't step in at protests",
 "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
-"K-DEX 2026: Hyundai Rotem showcases K808 armoured ambulance"
+"K-DEX 2026: Hyundai Rotem showcases K808 armoured ambulance",
+"Finance Minister says she found multi-billion-shekel misuse in defense budget"
 ],
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 81,
+"gemini-3.1-flash-lite": 83,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -2870,16 +2873,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "c8a19825b624",
-"source": "Haaretz",
-"fa_title": "کشته شدن چهار نفر از جمله دو ایرانی در انفجار خودرو در عراق",
-"paras": [
-"منابع رسانه‌ای عربی گزارش دادند که در پی انفجار خودرویی در جاده بغداد به بصره، چهار نفر از جمله دو تبعه ایرانی و یک فرمانده ارشد شبه‌نظامیان همسو با ایران جان خود را از دست دادند.",
-"منابع امنیتی عراقی اعلام کردند که هنوز مشخص نیست آیا این خودرو از هوا هدف قرار گرفته است یا خیر، اما گزارش‌های میدانی از تایید جزئیات این حادثه خبر می‌دهند."
-],
-"fingerprint": "d72b31891ee5e18527e5d5045620fb06a4ba8bc0d22c01ff39e97eeaa4661dfe"
-},
 {
 "id": "bd89c1608ce3",
 "source": "Al-Monitor",
@@ -3496,6 +3489,16 @@
 "تولید انبوه این آمبولانس زرهی آغاز شده است. پلتفرم پایه این خودرو از موتور دیزل ۴۲۰ اسب بخاری با حداکثر سرعت ۱۰۰ کیلومتر بر ساعت در جاده و قابلیت حرکت در آب برخوردار است. هدف از ساخت این سامانه، افزایش شانس بقای مجروحان با کاهش زمان انتقال به مراکز درمانی در «ساعت طلایی» پس از آسیب‌دیدگی اعلام شده است."
 ],
 "fingerprint": "56252be2af50942687dfad43b6b411ae9702b23d21b262b4d18ef5b4b392e84e"
+},
+{
+"id": "ba2c2bd9410d",
+"source": "Times of Israel",
+"fa_title": "ادعای وزیر دارایی اسرائیل درباره سوءمدیریت میلیاردی در بودجه نظامی",
+"paras": [
+"آویسار بن هورین، وزیر دارایی اسرائیل، از کشف موارد متعدد هزینه‌کردهای غیرمجاز در بودجه نظامی این رژیم خبر داد. او با انتقاد شدید از این وضعیت، حجم سوءمدیریت مالی در بودجه دفاعی را به میلیاردها شکل برآورد کرد.",
+"بن هورین در اظهارات خود وضعیت فعلی مدیریت بودجه نظامی را به عملکرد کشورهای جهان سوم تشبیه کرد. همزمان، وزارت دارایی اسرائیل در حال برنامه‌ریزی برای تدوین بودجه دوسالانه ۲۰۲۷-۲۰۲۸ است."
+],
+"fingerprint": "1014bb3fcea2fc84a09ec2b163304f51fe09f08100c32223091848b676e06081"
 }
 ],
 "uncertain": [
@@ -4239,7 +4242,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797914764.1975539
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
