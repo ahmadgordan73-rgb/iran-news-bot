@@ -1,11 +1,5 @@
 {
 "seen": {
-"f328c3effd63": 1797662741.8103962,
-"8ff979efcfd7": 1797662741.8103979,
-"d9192de319d3": 1797662741.8103986,
-"bf925ee31e41": 1797662741.8103995,
-"8e77a7995db3": 1797662741.8103998,
-"b804dece83da": 1797662741.8104007,
 "85c2d8045b30": 1797663675.5348017,
 "d3d00c11da67": 1797663675.5348504,
 "fe6571f55dc2": 1797663678.805565,
@@ -2783,13 +2777,19 @@
 "b9cd67f4404e": 1797921075.2458763,
 "38c1d40b6a2e": 1797921075.2458777,
 "f81641f7f80f": 1797921075.2458782,
-"a592162754bc": 1797921075.2458785
+"a592162754bc": 1797921075.2458785,
+"a7da2e15eca1": 1797921972.7282128,
+"9a63b8bed479": 1797921977.0765188,
+"9fa3e97812db": 1797921977.07652,
+"1aa20bb381c1": 1797921977.0765202,
+"1b0f02dfb1d5": 1797921977.076521,
+"3823e6665e7a": 1797921977.0765212,
+"a12910596941": 1797921977.0765214,
+"6b3cc0fd8481": 1797921977.0765219
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Qatar, Kuwait, Bahrain stand with Saudi Arabia after Houthi attacks",
-"Macron, in Lebanon, calls for new international force for southern Lebanon",
 "Lieberman: Netanyahu issued unlawful order that could have killed thousands",
 "Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
 "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
@@ -2847,12 +2847,14 @@
 "NASA chief urges Space Force protection amid ‘threatening assets’",
 "Greenland's PM says he feared Maduro-style US military capture",
 "Palestine Weekly: New Israeli government talks change, but attacks continue",
-"Jordan’s foreign minister, Nepali counterpart discuss Israeli strike on UN position in southern Syria"
+"Jordan’s foreign minister, Nepali counterpart discuss Israeli strike on UN position in southern Syria",
+"Tanker hit off Iraq’s Faw on Monday, no casualties, UKMTO says",
+"Man sentenced to 14 years, deported from Denmark for arson attack on Jewish woman’s home"
 ],
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 38,
-"gemini-3.1-flash-lite": 93,
+"gemini-3.1-flash-lite": 95,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -2882,27 +2884,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "9ff5e4720c71",
-"source": "Arab News",
-"fa_title": "محکومیت حملات انصارالله یمن به عربستان توسط کشورهای حوزه خلیج فارس",
-"paras": [
-"شورای همکاری خلیج فارس به همراه بحرین، کویت و قطر، حملات اخیر انصارالله یمن به بندر جازان عربستان را که منجر به کشته و زخمی شدن تعدادی شد، محکوم کردند.",
-"این کشورها با تاکید بر اینکه این اقدامات نقض حاکمیت عربستان و قوانین بین‌المللی است، حمایت خود را از تدابیر ریاض برای حفظ امنیت و ثبات منطقه اعلام کردند."
-],
-"fingerprint": "2e01f399a78e3639e24af4b4c6e7352389302f2474f810b246fdf183a2faf272"
-},
-{
-"id": "e7b04b5db969",
-"source": "Al-Monitor",
-"fa_title": "درخواست مکرون برای تشکیل نیروی چندملیتی جدید در جنوب لبنان",
-"paras": [
-"امانوئل مکرون، رئیس‌جمهور فرانسه، در سفر به لبنان خواستار استقرار یک نیروی چندملیتی جدید برای حمایت از ارتش لبنان و جلوگیری از ایجاد خلأ امنیتی در جنوب این کشور شد.",
-"با پایان یافتن مأموریت نیروهای حافظ صلح سازمان ملل (یونیفل) در پایان سال جاری میلادی، مکرون تاکید کرد که خروج اسرائیل از مناطق اشغالی جنوب لبنان برای برقراری امنیت پایدار در مرزهای دو طرف ضروری است.",
-"این درخواست در حالی مطرح می‌شود که تنش‌ها میان حزب‌الله و اسرائیل افزایش یافته و بحث‌ها درباره خلع سلاح این گروه تحت فشار آمریکا و در چارچوب توافق‌های اخیر میان لبنان و اسرائیل در جریان است."
-],
-"fingerprint": "4753a5f0cc074cbfc7d14ea7680b87f116a1c59c853249836b62398ad8a1fa6c"
-},
 {
 "id": "a9e3b2de3c39",
 "source": "Haaretz",
@@ -3505,6 +3486,26 @@
 "دو طرف ضمن محکوم کردن این حمله، خواستار انجام تحقیقات مستقل شدند و بر ضرورت حفاظت از صلح‌بانان سازمان ملل تأکید کردند. در این دیدار همچنین درباره ثبات منطقه‌ای و همکاری‌های دوجانبه گفتگو شد."
 ],
 "fingerprint": "1e1964f95f76461cd17bb62d3d3c9559013d946601ffc53a99d047f55c5bfad7"
+},
+{
+"id": "1aa20bb381c1",
+"source": "Arab News",
+"fa_title": "هدف قرار گرفتن یک نفتکش در نزدیکی سواحل فاو عراق",
+"paras": [
+"سازمان عملیات تجارت دریایی بریتانیا (UKMTO) اعلام کرد که یک نفتکش روز دوشنبه در ۳۲ مایل دریایی جنوب شرقی بندر فاو عراق هدف اصابت دو پرتابه ناشناس قرار گرفته است.",
+"طبق گزارش این نهاد، این پرتابه‌ها به سمت راست بدنه کشتی برخورد کرده‌اند. با این حال، خوشبختانه این حادثه تلفات جانی در پی نداشته و گزارشی از آسیب‌های زیست‌محیطی نیز مخابره نشده است."
+],
+"fingerprint": "096427817e650f5890aa689ce1a7538e49a46628c50b000a29586904286affc5"
+},
+{
+"id": "6b3cc0fd8481",
+"source": "Times of Israel",
+"fa_title": "محکومیت تبعه ایرانی در دانمارک به اتهام حمله آتش‌سوزی",
+"paras": [
+"دادگاهی در دانمارک یک تبعه ۲۳ ساله ایرانی را به اتهام حمله آتش‌سوزی به خانه یک زن یهودی در سال ۲۰۲۴، به ۱۴ سال حبس محکوم کرد. این فرد علاوه بر حبس، به پرداخت ۱۸۶ هزار دلار خسارت محکوم و از دانمارک اخراج خواهد شد.",
+"بر اساس حکم دادگاه، تابعیت دانمارکی این فرد لغو شده است. همچنین بررسی‌های قضایی نشان می‌دهد که وی با گروه‌های تبهکار و ارتباطاتی در لبنان در تماس بوده است."
+],
+"fingerprint": "97ebf7774d49868295edce857219d68a8ae18dd6dd0a517f87c4952eec8356b5"
 }
 ],
 "uncertain": [
@@ -4249,7 +4250,8 @@
 }
 ],
 "sent_times": [
-1797920196.6044464
+1797921979.229812,
+1797921981.5410256
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
