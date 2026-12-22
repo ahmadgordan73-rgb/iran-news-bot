@@ -1,6 +1,5 @@
 {
 "seen": {
-"7a8bf08d23fd": 1797650142.8494103,
 "c1067416eada": 1797651047.492948,
 "9b3e000360e2": 1797651047.492949,
 "e8563c870f16": 1797651047.4929497,
@@ -2764,9 +2763,15 @@
 "99508e5bc29a": 1797908484.8331332,
 "500bd1c5096d": 1797908484.833134,
 "f043e9ccaa40": 1797908484.8331347,
-"7ec679e72204": 1797908484.8331354
+"7ec679e72204": 1797908484.8331354,
+"17a41dd0865b": 1797909362.9921758,
+"9923b96b9989": 1797909362.9921794,
+"c1ccd70cafbd": 1797909367.1557655,
+"f511570010cb": 1797909367.1557665,
+"d721e45ecb29": 1797909367.155767
 },
-"pending": [
+"pending": [],
+"ready": [
 {
 "id": "d9fa8832db40",
 "url": "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons",
@@ -2782,22 +2787,38 @@
 "rank": 0,
 "priority": "urgent",
 "limited_access": true,
-"format_retries": 1
+"format_retries": 1,
+"fa_title": "ترور رضا شهرابی فراهانی؛ ادعای رسانه‌های غربی درباره فعالیت‌های شیمیایی",
+"paras": [
+"رضا شهرابی فراهانی، پژوهشگر شیمی و مدیرعامل شرکت صنایع شیمیایی پیمان پژوه سینا، روز یکشنبه در حومه تهران ترور شد. برخی منابع مدعی شده‌اند وی هدایت پروژه سلاح‌های شیمیایی ایران را بر عهده داشته است.",
+"در این حادثه که در صفادشت رخ داد، خودروی وی هدف انفجار بمب قرار گرفت که منجر به کشته شدن او و راننده‌اش شد. فرماندار ملارد ترور بودن این حادثه را تایید کرده است."
+],
+"format_version": 3,
+"short_format": true
 },
 {
-"id": "e895e2628370",
-"url": "https://www.timesofisrael.com/deeply-alarmed-us-jewish-groups-condemn-anti-government-protest-violence-in-israel/",
-"title": "‘Deeply alarmed’: US Jewish groups condemn anti-government protest violence in Israel",
-"summary": "Leading organizations including ADL, AJC, Reform movement speak out against anti-Arab racism; local group compares today's 'dangerous climate' to era preceding Rabin assassination",
-"ts": 1797904855.0,
+"id": "c1ccd70cafbd",
+"url": "https://www.jpost.com/middle-east/article-918945",
+"title": "US approves possible sale to Saudi of ballistic missile warning, satellite communications system",
+"summary": "The proposed $12 billion deal comes as intensified fighting between Saudi Arabia and Yemen's Iran-backed Houthis threatens regional stability and Saudi energy infrastructure.",
+"ts": 1797908899,
 "date_verified": true,
-"img": "",
-"source": "Times of Israel",
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751768",
+"source": "Jerusalem Post",
 "country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1797906687.282078,
+"added": 1797909367.155762,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "موافقت آمریکا با فروش ۱۲ میلیارد دلاری سامانه هشدار موشکی به عربستان",
+"paras": [
+"وزارت خارجه آمریکا از موافقت اولیه با فروش احتمالی سامانه‌های هشدار موشکی بالستیک و تجهیزات ارتباطات ماهواره‌ای به ارزش ۱۲ میلیارد دلار به عربستان سعودی خبر داد. این تصمیم در شرایطی اتخاذ شده که درگیری‌ها میان ریاض و نیروهای انصارالله یمن شدت یافته است.",
+"طبق بیانیه وزارت خارجه آمریکا، این بسته شامل ماهواره‌های هشدار موشکی، ایستگاه‌های کنترل زمینی و تجهیزات امنیتی ارتباطی است. واشنگتن در ۱۸ دسامبر کنگره را از این توافق احتمالی مطلع کرده است.",
+"این فروش در حالی مطرح می‌شود که حملات پهپادی و موشکی انصارالله یمن به زیرساخت‌های انرژی و سایت‌های تجاری عربستان افزایش یافته است. این تنش‌ها بخشی از پیامدهای منطقه‌ای درگیری‌های گسترده‌تر محسوب می‌شود."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "f043e9ccaa40",
@@ -2806,16 +2827,24 @@
 "summary": "Military wargaming is expanding in scale and scope. A single exercise can now span several domains and involve many participants. This makes managing an exercise and analyzing its results more demanding. AI-enabled virtual players can assume selected roles in the simulation, while AI tools fuse data from multiple sources for analysis. The growing complexity of […] The post How AI is changing military wargaming appeared first on Asian Military Review .",
 "ts": 1797906531,
 "date_verified": true,
-"img": "",
+"img": "https://www.asianmilitaryreview.com/wp-content/uploads/2026/12/havelsan-2.jpeg",
 "source": "Asian Military Review",
 "country": "هنگ‌کنگ",
 "lang": "انگلیسی",
 "added": 1797908484.8331277,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": false,
+"fa_title": "نقش هوش مصنوعی در تحول بازی‌های جنگی نظامی",
+"paras": [
+"بازی‌های جنگی نظامی با افزایش پیچیدگی و مقیاس، اکنون نیازمند ابزارهای پیشرفته‌تری برای مدیریت و تحلیل نتایج هستند. هوش مصنوعی با ایفای نقش در شبیه‌سازی‌ها و تلفیق داده‌های چندمنبعی، به فرماندهان در تصمیم‌گیری‌های راهبردی، عملیاتی و تاکتیکی کمک می‌کند.",
+"کاربردهای هوش مصنوعی در این حوزه شامل ادغام داده‌های منابع باز برای ترسیم تصویر عملیاتی واحد، استفاده از بازیکنان مجازی برای کاهش نیاز به نیروی انسانی در سناریوهای بزرگ و تحلیل مفاهیم جدید نظامی است. این ابزارها امکان شبیه‌سازی اثرات جنگ الکترونیک و تهدیدات شیمیایی را فراهم می‌کنند.",
+"شرکت‌هایی مانند هاولسان با ترکیب سیستم‌های رایانه‌ای و استانداردهای ناتو، راهکارهایی برای مدیریت کامل چرخه تمرینات نظامی ارائه می‌دهند. این سیستم‌ها علاوه بر آموزش، در توسعه دکترین دفاعی و تحلیل شکاف‌های عملیاتی نیز کاربرد دارند و می‌توانند شبیه‌سازی‌ها را با سرعتی تا ۳۰۰ برابر زمان واقعی اجرا کنند."
+],
+"format_version": 3,
+"short_format": false
 }
 ],
-"ready": [],
 "posted_titles": [
 "Eisenkot Says Iran Will Be Main Topic in Meeting with Trump",
 "Liberman, Golan call wave of unrest ‘Netanyahu intifada,’ say ex-PM wants bloodshed",
@@ -2881,7 +2910,7 @@
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 71,
+"gemini-3.1-flash-lite": 73,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
