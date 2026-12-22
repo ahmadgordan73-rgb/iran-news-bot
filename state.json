@@ -1,10 +1,5 @@
 {
 "seen": {
-"5f31036886c8": 1797664538.5864098,
-"0e25d5eb0189": 1797664541.2495852,
-"a5e41a92749e": 1797664541.2495859,
-"fce4e3815f8d": 1797664541.2495863,
-"b21e364da5e1": 1797664541.2495873,
 "c37139b02532": 1797665455.3193636,
 "2a6509323435": 1797665455.3193657,
 "19008dfb0da3": 1797666336.2719893,
@@ -2783,12 +2778,15 @@
 "3d0071291f39": 1797922879.066961,
 "7d96dec1c69f": 1797922879.0669615,
 "11cdb6d44157": 1797922879.0669618,
-"a979f78436f0": 1797922879.0669622
+"a979f78436f0": 1797922879.0669622,
+"85c2d8045b30": 1797923777.8010623,
+"d3d00c11da67": 1797923777.801117,
+"f33d735acb9b": 1797923783.2421954,
+"7bc8e4e81a7d": 1797923783.2421966
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Chinese Carrier Liaoning Wraps Record-Breaking Patrol",
 "Kataeb Hezbollah commander, 3 Iranians killed in Iraq drone strike: sources",
 "Houthi weapons network runs through Djibouti, Red Sea country with US naval base: Report",
 "US tells Europe: Make a security deal with Putin or we won’t protect Ukraine",
@@ -2847,12 +2845,13 @@
 "Jordan’s foreign minister, Nepali counterpart discuss Israeli strike on UN position in southern Syria",
 "Tanker hit off Iraq’s Faw on Monday, no casualties, UKMTO says",
 "Man sentenced to 14 years, deported from Denmark for arson attack on Jewish woman’s home",
-"Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda"
+"Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
+"Iran's Rezaei accuses country's enemies of resorting to 'hasty assassinations,' vows revenge"
 ],
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 38,
-"gemini-3.1-flash-lite": 97,
+"gemini-3.1-flash-lite": 99,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -2882,16 +2881,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "cf9816523655",
-"source": "USNI News",
-"fa_title": "پایان ماموریت رکوردشکن ناو هواپیمابر لیائونینگ چین",
-"paras": [
-"گروه ضربت ناو هواپیمابر لیائونینگ نیروی دریایی ارتش چین پس از یک ماموریت رزمی دو ماهه، به پایگاه خود در چین بازگشت. این طولانی‌ترین استقرار رزمی این ناو بدون توقف در بندر بوده است.",
-"این ناوگروه در دریای چین جنوبی، دریای سولو و غرب اقیانوس آرام تمریناتی شامل عملیات تهاجمی و دفاعی انجام داد. ژاپن نیز گزارش داد که این ناوگروه از تنگه میاکو عبور کرده است."
-],
-"fingerprint": "9398a99199655fd6de14c4c2b147f11931fb44f28a04225e9a2d0bf82afe1e18"
-},
 {
 "id": "3b0891f0c3e4",
 "source": "Al-Monitor",
@@ -3505,6 +3494,17 @@
 "علاوه بر پرونده ایران، موضوع کمک‌های نظامی سالانه ۳.۸ میلیارد دلاری آمریکا به اسرائیل و همچنین طرح صلح غزه از دیگر محورهای مورد بحث خواهد بود. آیزنکوت متعهد به اجرای طرح صلح ترامپ برای غزه شده که خلع سلاح حماس و بازسازی این منطقه را شامل می‌شود، هرچند وی تأکید کرده است که در صورت عدم همکاری حماس، اسرائیل برای خلع سلاح این گروه اقدام خواهد کرد."
 ],
 "fingerprint": "2a56b8807ce30fe0b82eaec492833dc6d33cc4159de5e1c76f9f3b68051a809a"
+},
+{
+"id": "7bc8e4e81a7d",
+"source": "Jerusalem Post",
+"fa_title": "محسن رضایی: دشمنان به ترورهای شتاب‌زده روی آورده‌اند و انتقام سختی در پیش است",
+"paras": [
+"محسن رضایی، دبیر شورای عالی امنیت ملی، در واکنش به انفجار اخیر یک دستگاه وانت در صفادشت، دشمنان ایران را به توسل به ترورهای شتاب‌زده متهم کرد. او تأکید کرد که این اقدامات نشان‌دهنده شکست دشمنان در میدان‌های نبرد و ناامیدی آن‌ها از تأثیرگذاری فشارهای اقتصادی علیه ملت ایران است.",
+"روز یکشنبه، انفجار و آتش‌سوزی یک دستگاه وانت در صفادشت در غرب تهران منجر به جان باختن دو نفر شد. این حادثه که باعث سرایت آتش به یک خودروی پارک‌شده در نزدیکی محل انفجار نیز شده، هم‌اکنون توسط مقامات قضایی تحت بررسی قرار دارد و دستورات لازم برای کشف علت دقیق آن صادر شده است.",
+"جمهوری اسلامی ایران پیش‌تر نیز در موارد متعددی، اسرائیل را به انجام عملیات ترور علیه دانشمندان و متخصصان خود، به‌ویژه افراد مرتبط با برنامه هسته‌ای در بازه زمانی ۲۰۱۰ تا ۲۰۲۰ متهم کرده بود. محسن رضایی در اظهارات اخیر خود وعده داد که ایران انتقام دردناکی از عاملان این اقدامات خواهد گرفت."
+],
+"fingerprint": "cfc56e58ac48e41d63bb1bd5eb96560a56917b9f780173b216a62af1a9703d88"
 }
 ],
 "uncertain": [
@@ -4249,7 +4249,7 @@
 }
 ],
 "sent_times": [
-1797922881.7537813
+1797923786.9873636
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
