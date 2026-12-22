@@ -1,10 +1,5 @@
 {
 "seen": {
-"3ccc9010f521": 1797660940.733744,
-"f78ea9fd7931": 1797660940.7337458,
-"15f6f382addf": 1797660940.7337472,
-"7c5d022292a8": 1797660940.7337484,
-"3249056f23c0": 1797660940.733749,
 "f4598d29dd25": 1797661852.9804182,
 "7b08ebffa50d": 1797661852.9804206,
 "f328c3effd63": 1797662741.8103962,
@@ -2778,12 +2773,19 @@
 "0527c66a3a5b": 1797919283.311593,
 "3d1b7a4ec315": 1797919283.3115938,
 "d068d8755639": 1797919283.3115942,
-"d60071600568": 1797919283.3115945
+"d60071600568": 1797919283.3115945,
+"15e1ead767a4": 1797920188.5905738,
+"beb0e2890388": 1797920188.5905752,
+"883be9001c38": 1797920188.5905757,
+"c18d1c416101": 1797920188.590576,
+"319071aea49c": 1797920188.5905766,
+"c8d67ab75d4d": 1797920188.590577,
+"64863da22501": 1797920188.5905771,
+"b4b38ea58a69": 1797920188.5905778
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"U.S. Aviation Brigade Integrates Air Assault Into South Korean Exercise",
 "Qatar, Kuwait, Bahrain stand with Saudi Arabia after Houthi attacks",
 "Macron, in Lebanon, calls for new international force for southern Lebanon",
 "Lieberman: Netanyahu issued unlawful order that could have killed thousands",
@@ -2842,11 +2844,12 @@
 "Liberman reveals Netanyahu signed secret MoU on training of new Gaza police force",
 "NASA chief urges Space Force protection amid ‘threatening assets’",
 "Greenland's PM says he feared Maduro-style US military capture",
-"Palestine Weekly: New Israeli government talks change, but attacks continue"
+"Palestine Weekly: New Israeli government talks change, but attacks continue",
+"Jordan’s foreign minister, Nepali counterpart discuss Israeli strike on UN position in southern Syria"
 ],
 "usage": {
 "day": "2026-12-21",
-"gemini-3.5-flash-lite": 36,
+"gemini-3.5-flash-lite": 38,
 "gemini-3.1-flash-lite": 91,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
@@ -2877,16 +2880,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "d1ae351f9632",
-"source": "Department of War",
-"fa_title": "ادغام قابلیت‌های تهاجم هوایی آمریکا در رزمایش کره جنوبی",
-"paras": [
-"سربازان لشکر دوم پیاده‌نظام ارتش آمریکا در رزمایش اخیر کره جنوبی شرکت کردند. این تمرینات بر ادغام قابلیت‌های تهاجم هوایی نیروهای آمریکایی با واحدهای زمینی ارتش کره جنوبی متمرکز بود.",
-"این همکاری نظامی در راستای تقویت توان عملیاتی مشترک میان نیروهای ایالات متحده و کره جنوبی در منطقه انجام شده است."
-],
-"fingerprint": "028ff0fa3a54e1209c99bf98caf807f98f65bcc3c0f5d2f7e35139180547cd02"
-},
 {
 "id": "9ff5e4720c71",
 "source": "Arab News",
@@ -3500,6 +3493,16 @@
 "در جریان یورش‌های اخیر ارتش اسرائیل به کرانه باختری، گزارش‌هایی از ضرب‌وشتم شدید بازداشت‌شدگان و تخریب منازل و زیرساخت‌های فلسطینی منتشر شده است. علاوه بر اقدامات ارتش، شهرک‌نشینان نیز با حمایت از سیاست‌های تهاجمی، حملات گسترده‌ای را علیه فلسطینیان در مناطق مختلف از جمله نابلس ترتیب داده‌اند که منجر به زخمی شدن چندین نفر و خسارات مالی سنگین شده است."
 ],
 "fingerprint": "66d0e4694a5d0927de52bd60ad7436fd16fa3855a24db5df2824643c3ebb8e36"
+},
+{
+"id": "beb0e2890388",
+"source": "Arab News",
+"fa_title": "گفت‌وگوی وزرای خارجه اردن و نپال درباره حمله اسرائیل به مواضع سازمان ملل در سوریه",
+"paras": [
+"ایمن صفدی، وزیر خارجه اردن، و سیسیر خانال، همکار نپالی وی، در دیداری پیامدهای حمله اسرائیل به مواضع سازمان ملل در جنوب سوریه را بررسی کردند. در این حمله چهار صلح‌بان نپالی کشته و ۱۱ تن دیگر زخمی شدند.",
+"دو طرف ضمن محکوم کردن این حمله، خواستار انجام تحقیقات مستقل شدند و بر ضرورت حفاظت از صلح‌بانان سازمان ملل تأکید کردند. در این دیدار همچنین درباره ثبات منطقه‌ای و همکاری‌های دوجانبه گفتگو شد."
+],
+"fingerprint": "1e1964f95f76461cd17bb62d3d3c9559013d946601ffc53a99d047f55c5bfad7"
 }
 ],
 "uncertain": [
@@ -4243,7 +4246,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1797920196.6044464
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
