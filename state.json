@@ -1,9 +1,5 @@
 {
 "seen": {
-"157834bff1c5": 1797656470.7368908,
-"19b62c8c0410": 1797656470.7370265,
-"1b7365d92e22": 1797656472.9700997,
-"2a58502ed33d": 1797656472.9701006,
 "e7c98a171ce9": 1797657340.635514,
 "30543d055475": 1797657340.6356072,
 "e9e03748299e": 1797657340.635609,
@@ -2774,12 +2770,13 @@
 "546a53db663a": 1797914757.1145787,
 "b8a6c918c6f5": 1797914757.114899,
 "b1bf2bdbe997": 1797914762.3880394,
-"ba2c2bd9410d": 1797914762.3880405
+"ba2c2bd9410d": 1797914762.3880405,
+"5693f434db68": 1797915681.0871263,
+"91e69e72b500": 1797915681.087128
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"US strike in southern Iraq reportedly kills Iran-backed militia figures",
 "New Israeli Leader Heads to Florida to Rebuild US Support at High-Stakes Meeting With Trump",
 "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
 "Iranian consul: Three Iranians dead in car explosion in Iraq",
@@ -2838,12 +2835,13 @@
 "Shin Bet fears attacks on state institutions but won't step in at protests",
 "EU 'regrets' US adoption of chip export restrictions as von der Leyen urges rethink",
 "K-DEX 2026: Hyundai Rotem showcases K808 armoured ambulance",
-"Finance Minister says she found multi-billion-shekel misuse in defense budget"
+"Finance Minister says she found multi-billion-shekel misuse in defense budget",
+"Liberman reveals Netanyahu signed secret MoU on training of new Gaza police force"
 ],
 "usage": {
 "day": "2026-12-21",
 "gemini-3.5-flash-lite": 35,
-"gemini-3.1-flash-lite": 83,
+"gemini-3.1-flash-lite": 85,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 1
 },
@@ -2873,17 +2871,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "bd89c1608ce3",
-"source": "Al-Monitor",
-"fa_title": "جزئیات جدید از حمله پهپادی آمریکا در جنوب عراق",
-"paras": [
-"یک مقام آمریکایی تایید کرد که ارتش ایالات متحده یک حمله پهپادی در نزدیکی شهر ناصریه در جنوب عراق انجام داده است که به گفته رسانه‌های ایرانی، دو مستشار نظامی ایران و یک فرمانده کتائب حزب‌الله را به کام مرگ کشاده است.",
-"این حمله در حالی انجام می‌شود که نخست‌وزیر عراق تلاش‌های فشرده‌ای را برای خلع سلاح گروه‌های مسلح و وادار کردن آن‌ها به تبعیت از حاکمیت مرکزی آغاز کرده است، اقدامی که با مقاومت این گروه‌ها روبه‌رو شده است.",
-"دولت عراق پیش‌تر مهلت‌هایی را برای عقب‌نشینی کتائب حزب‌الله از مواضع خود تعیین کرده بود، اما این گروه‌ها ضمن رد این فشارها، دولت را به نقض توافقات متهم کرده‌اند."
-],
-"fingerprint": "afbadae0116c99aeca825a961839308a128af5a6b0aeb21a9dcdd9dea2e51387"
-},
 {
 "id": "7477a1218892",
 "source": "Military.com",
@@ -3499,6 +3486,16 @@
 "بن هورین در اظهارات خود وضعیت فعلی مدیریت بودجه نظامی را به عملکرد کشورهای جهان سوم تشبیه کرد. همزمان، وزارت دارایی اسرائیل در حال برنامه‌ریزی برای تدوین بودجه دوسالانه ۲۰۲۷-۲۰۲۸ است."
 ],
 "fingerprint": "1014bb3fcea2fc84a09ec2b163304f51fe09f08100c32223091848b676e06081"
+},
+{
+"id": "91e69e72b500",
+"source": "Times of Israel",
+"fa_title": "افشای تفاهم‌نامه محرمانه نتانیاهو برای آموزش نیروهای پلیس غزه در مصر",
+"paras": [
+"آویگدور لیبرمن فاش کرد که بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، پیش‌تر یک تفاهم‌نامه محرمانه برای آموزش نیروهای پلیس جدید غزه در مصر امضا کرده بود. این در حالی است که نتانیاهو همواره به‌طور علنی خروج نیروها برای آموزش در مصر را تکذیب می‌کرد.",
+"یک مقام عرب به تایمز اسرائیل گفت که شورای صلح برای جلوگیری از شرمساری نتانیاهو، از انتشار عمومی این توافق خودداری کرده بود. این خبر در حالی منتشر می‌شود که پیش‌تر توافقی برای جایگزینی حماس با ۳ هزار نیروی پلیس غیرنظامی جدید با نظارت مصر مطرح شده بود."
+],
+"fingerprint": "1755a453c4064baaaf90c65dfa4100edf667e969cc5624e1301702cd821a0525"
 }
 ],
 "uncertain": [
@@ -4243,7 +4240,7 @@
 }
 ],
 "sent_times": [
-1797914764.1975539
+1797915682.7484524
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
