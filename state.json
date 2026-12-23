@@ -1,21 +1,5 @@
 {
 "seen": {
-"cfe213240de5": 1797799541.522558,
-"a5d145c127d1": 1797799541.5225825,
-"360ec4b60678": 1797799541.522615,
-"ba83a6f94d9a": 1797799541.522624,
-"8ac5302dbca1": 1797799541.5226738,
-"5235bd64537c": 1797799541.5227208,
-"7407077d3e19": 1797799541.522996,
-"30a35898788a": 1797799541.5230021,
-"47ae6704e9ec": 1797799541.523004,
-"7a29ed9abf25": 1797799541.5230374,
-"8b369e6fcec5": 1797799541.5230384,
-"f6f5aa8715a6": 1797799541.5230722,
-"03459f406954": 1797799541.5230746,
-"15ffc517cb1d": 1797799545.6695154,
-"085e80705b7d": 1797799545.6695168,
-"e287623d3c34": 1797799545.6695173,
 "3b6a6b988fa7": 1797800476.1613736,
 "99cb4d92c72e": 1797800476.161375,
 "6c3d5581d45f": 1797800476.161376,
@@ -3145,14 +3129,41 @@
 "aed9a2ba4f77": 1798057855.4159071,
 "3c0fd56f8d6d": 1798057855.4159756,
 "01de10a1c30d": 1798057855.4160018,
-"b511ba1fb142": 1798057855.4160035
+"b511ba1fb142": 1798057855.4160035,
+"cac39d53199e": 1798058743.9513235,
+"d6d78dfc9791": 1798058743.9517334,
+"7a7640b551ad": 1798058748.1217103,
+"8ae6454f6e90": 1798058748.1217113,
+"5189899f7971": 1798058748.1217117,
+"e492dd59e17f": 1798058748.1217124,
+"f9c40ba1fae6": 1798058748.1217127,
+"775cfe68f914": 1798058748.1217132,
+"6846a929487e": 1798058748.1217136,
+"1025e51b2366": 1798058748.1217139,
+"718bccb2ad25": 1798058748.1217146,
+"07b9b1c9402e": 1798058748.1217148
 },
-"pending": [],
+"pending": [
+{
+"id": "f9c40ba1fae6",
+"url": "https://www.arabnews.com/middle-east/2026-year-in-review-how-khameneis-assassination-ushered-in-a-new-era-of-uncertainty-for-iran-3017513",
+"title": "2026 Year in Review: How Khamenei’s assassination ushered in a new era of uncertainty for Iran",
+"summary": "On Feb. 28, 2026, Israeli strikes on Tehran killed Iran’s supreme leader, Ayatollah Ali Khamenei, signaling the start of a conflict that 10 months later remains unresolved. Over the years, Israel has carried out numerous assassinations, including those of senior Iranian military figures and scientists linked to Iran’s nuclear program. In June 2025, for example, Israel killed dozens of Iranian nuclear scientists and high-ranking military officials during what became known as the 12-day war. But t",
+"ts": 1798058495.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1798058748.1217008,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"format_retries": 1
+}
+],
 "ready": [],
 "posted_titles": [
-"Israeli attacks kill at least four people in Gaza",
-"Iran will try to hold Hormuz 'for a very long time,' former US diplomat tells Euronews",
-"EU moves to restore ties with Israel, anticipating new policies under Eisenkot",
 "Israeli bus drivers threaten strike after Arab colleague attacked",
 "Congress mandated that the services install Wi-Fi in the barracks. Here’s where things stand.",
 "EU agrees on roadmap to reset relations with Israel under new Eisenkot government",
@@ -3209,11 +3220,14 @@
 "Yemeni forces launch 913 operations against Houthis, neutralizing 649 targets",
 "Polish fighter jets intercept Russian Su-24MR spy plane",
 "SpaceX explains why it slowed Starlink in Ukraine",
-"Italy retires radar-hunting Tornado ECR after nearly 29 years"
+"Italy retires radar-hunting Tornado ECR after nearly 29 years",
+"Nvidia chips found in Iranian drones used to attack US troops in Middle East – NYT",
+"Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home",
+"Four drones intercepted and destroyed over Riyadh, Saudi-led coalition says"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 46,
+"gemini-3.1-flash-lite": 48,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3245,37 +3259,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "8063f6c120fc",
-"source": "Al Jazeera",
-"fa_title": "حملات هوایی اسرائیل به غزه با وجود توافق آتش‌بس",
-"paras": [
-"حملات ارتش اسرائیل به مناطق مختلف نوار غزه از جمله دیرالبلح، خان‌یونس و اردوگاه النصیرات دستکم پنج کشته و چندین زخمی برجا گذاشت. این حملات در حالی انجام می‌شود که مقامات غزه از کشته شدن یک مهندس وزارت بهداشت و چند تن دیگر خبر دادند.",
-"این درگیری‌ها پس از آن رخ داد که هیئت صلح به رهبری ایالات متحده خواستار خلع سلاح حماس شد؛ اقدامی که از سوی حماس نقض آشکار توافق آتش‌بس توصیف شد. حماس بر پایبندی خود به نقشه راه آتش‌بس تأکید کرد.",
-"توافق آتش‌بس با میانجیگری آمریکا از اکتبر ۲۰۲۵ به اجرا درآمد، اما از آن زمان تاکنون بیش از ۱۸۰۰ فلسطینی در حملات اسرائیل جان باخته و کنترل این باریکه گسترش یافته است."
-],
-"fingerprint": "8262ae83b449d10bdd5866850c6320d08f2f24b410f43cc1d819eec5c7433a61"
-},
-{
-"id": "c02ce298a517",
-"source": "Euronews",
-"fa_title": "هشدار دیپلمات پیشین آمریکا درباره حضور نظامی در تنگه هرمز",
-"paras": [
-"آموس هوکشتاین، دیپلمات پیشین انرژی ایالات متحده، اعلام کرد که ایران تلاش خواهد کرد برای مدت زمان بسیار طولانی کنترل تنگه هرمز را حفظ کند و از این آبراه مهم دست نکشد.",
-"به گفته این مقام سابق آمریکایی، تنگه هرمز در حال حاضر تنها به دلیل حضور گسترده نظامی ایالات متحده در منطقه باز نگه داشته شده است."
-],
-"fingerprint": "40d5aa43789d2596d18ff7039ad35cec671563457e12a207e12c565b1cdcfc3f"
-},
-{
-"id": "adf78f4af63c",
-"source": "Haaretz",
-"fa_title": "تلاش اتحادیه اروپا برای بازسازی روابط با اسرائیل در دولت آیزنکوت",
-"paras": [
-"کمیسیون اروپا اعلام کرد نمایندگان اسرائیل و اتحادیه اروپا روی چند گام اجرایی برای بازسازی و بهبود روابط دوجانبه به توافق رسیده‌اند.",
-"اتحادیه اروپا اقدامات گادی آیزنکوت، نخست‌وزیر اسرائیل، از جمله ازسرگیری بازداشت بدون محاکمه شهرک‌نشینان خشونت‌طلب کرانه باختری و تعقیب قضایی آن‌ها را گام‌هایی مثبت و ملموس توصیف کرده است."
-],
-"fingerprint": "261c3e0ec1fb6a792678a925a2b50c7319b1aa8a24991e3518707c08b3712de9"
-},
 {
 "id": "b9acbec2ea0b",
 "source": "Arab News",
@@ -3871,6 +3854,37 @@
 "ایتالیا همچنان از نسخه بمب‌افکن تورنادو (IDS) استفاده می‌کند که از سال ۱۹۸۲ وارد خدمت شده است. انتظار می‌رود این نسخه از جنگنده‌های تورنادو نیز تا سال ۲۰۲۷ به طور کامل از خدمت خارج شوند."
 ],
 "fingerprint": "a18239c835884e0e22b97ec094b088dcdf48a00274598b2616154cc92814e047"
+},
+{
+"id": "07b9b1c9402e",
+"source": "Times of Israel",
+"fa_title": "استفاده از تراشه‌های انویدیا در پهپادهای ایرانی علیه نیروهای آمریکایی",
+"paras": [
+"گزارش‌های رسانه‌ای حاکی از آن است که در پهپادهای ایرانی که برای حمله به نیروهای آمریکایی در خاورمیانه استفاده شده‌اند، پردازنده‌های هوش مصنوعی شرکت آمریکایی انویدیا کشف شده است.",
+"گفته می‌شود این پردازنده‌ها به پهپادها امکان شناسایی اهداف و حمله بدون نیاز به تایید اپراتور را می‌دهند. شرکت انویدیا ضمن تایید وجود این نقص، اعلام کرده است که از تلاش‌ها برای مقابله با سوءاستفاده از محصولات خود استقبال می‌کند."
+],
+"fingerprint": "744b7cdb34345c9b366b9535a547d23c618931b67f1586c80abcb9a02a9b0733"
+},
+{
+"id": "775cfe68f914",
+"source": "Middle East Eye",
+"fa_title": "تکذیب ادعای فشار وزیر جنگ آمریکا برای حمله به ایران",
+"paras": [
+"پیت هگست، وزیر جنگ ایالات متحده، ادعای تاکر کارلسون، تحلیلگر محافظه‌کار مبنی بر تلاش او برای آغاز حملات جدید علیه ایران به دلیل منافع مالی همسرش را رد کرد.",
+"کارلسون مدعی شده بود هگست در جلسه‌ای با دونالد ترامپ و دیگر مقامات ارشد، خواستار تشدید حملات به زیرساخت‌های انرژی غیرنظامی ایران پیش از تغییر ترکیب کنگره در ماه ژانویه شده است. وی انگیزه هگست را همکاری همسرش با میریام ادلسون، میلیاردر اسرائیلی-آمریکایی عنوان کرده بود.",
+"هگست ساعاتی پس از انتشار این ادعا آن را تکذیب کرد، هرچند در بیانیه خود مستقیماً به این موضوع اشاره نکرد که آیا اساساً برای ازسرگیری حملات به ایران فشاری وارد کرده است یا خیر."
+],
+"fingerprint": "8371a76ec8861a850bb12a2887f9e3b1b6c1b40280aa6407b96718b620bf3b77"
+},
+{
+"id": "6846a929487e",
+"source": "Middle East Eye",
+"fa_title": "انهدام چهار پهپاد بر فراز ریاض توسط ائتلاف سعودی",
+"paras": [
+"ائتلاف به رهبری عربستان سعودی اعلام کرد که چهار پهپاد متعلق به انصارالله یمن را که به سمت منطقه ریاض پرتاب شده بودند، رهگیری و منهدم کرده است.",
+"این ائتلاف جزئیات دقیقی از زمان دقیق وقوع این حملات ارائه نکرده است."
+],
+"fingerprint": "3894487696c66e3ed1a2bcab48f2dd2c419bc318814ea8305ac203a5d0a32554"
 }
 ],
 "uncertain": [
@@ -4623,7 +4637,11 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798058752.2203095,
+1798058754.9200976,
+1798058757.4380429
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
