@@ -1,10 +1,5 @@
 {
 "seen": {
-"05b2ee4114bf": 1797808542.0944815,
-"aea4f8121acc": 1797808542.094529,
-"65f81397ddb9": 1797808542.0947573,
-"0ef06b4390f4": 1797808542.0948825,
-"8a277a77d1e8": 1797808545.9512544,
 "5412038542bf": 1797809450.7402108,
 "2252e0b939a6": 1797809450.740246,
 "d4dfcf631718": 1797809450.7402477,
@@ -3117,7 +3112,17 @@
 "e14500382297": 1798066866.6924164,
 "f8aab7ee6fa8": 1798066866.692417,
 "a94a1865b7ba": 1798066866.6924174,
-"84f5a8151f88": 1798066866.6924179
+"84f5a8151f88": 1798066866.6924179,
+"7c3f72a2fced": 1798067742.202963,
+"ee3bac2870b2": 1798067742.2030282,
+"5c1b84cb220d": 1798067742.2030308,
+"d703a882c72a": 1798067742.203096,
+"0eebb2329d90": 1798067742.2031922,
+"7e597994c8bc": 1798067745.0247214,
+"6a30f94fa2b8": 1798067745.0247226,
+"ee87f1351764": 1798067745.0247233,
+"1cd44f4be2bc": 1798067745.024724,
+"31c1c3ae05ea": 1798067745.0247242
 },
 "pending": [
 {
@@ -3194,31 +3199,33 @@
 "added": 1798066866.6924126,
 "rank": 3,
 "priority": "normal"
+},
+{
+"id": "31c1c3ae05ea",
+"url": "https://www.timesofisrael.com/eisenkot-tells-uks-burnham-hamas-must-disarm-pledges-to-end-settler-violence/",
+"title": "Eisenkot tells UK’s Burnham Hamas must disarm; pledges to end settler violence",
+"summary": "In first call, Eisenkot says he intends to boost strategic ties with UK after years of souring relations; Netanyahu's ex-chief of staff withdraws his appointment as UK envoy",
+"ts": 1798066023.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798067745.0247152,
+"rank": 0,
+"priority": "normal",
+"update_of": "a1e579a83ff5",
+"previous_post": {
+"id": "a1e579a83ff5",
+"fa_title": "تأکید نخست‌وزیر بریتانیا بر لزوم توقف خشونت شهرک‌نشینان در کرانه باختری",
+"paras": [
+"اندی برنهام، نخست‌وزیر بریتانیا در دیدار با گادی آیزنکوت، نخست‌وزیر اسرائیل، خواستار پایان دادن به خشونت‌های شهرک‌نشینان در کرانه باختری شد.",
+"دو طرف همچنین بر تعهد خود برای تقویت روابط دوجانبه و همکاری‌های راهبردی میان لندن و تل‌آویو تأکید کردند."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "dfed270f459c",
-"url": "https://www.arabnews.com/world/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months-3017591",
-"title": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
-"summary": "The US and China have agreed to extend their trade truce for six months following a recent meeting between President Trump and Chinese leader Xi Jinping. The truce is aimed at maintaining low tariffs and easing export restrictions.",
-"ts": 1798064563.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1798065055.3228734,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "توافق آمریکا و چین برای تمدید شش‌ماهه آتش‌بس تجاری",
-"paras": [
-"دولت ترامپ اعلام کرد که آمریکا و چین بر سر تمدید شش‌ماهه آتش‌بس تجاری به توافق رسیده‌اند. این تصمیم پس از دیدار اخیر دونالد ترامپ و شی جین‌پینگ اتخاذ شده و هدف آن حفظ تعرفه‌های پایین و کاهش محدودیت‌های صادراتی است."
-],
-"format_version": 3,
-"short_format": true
-},
 {
 "id": "89ae3e13279b",
 "url": "https://www.arabnews.com/world/us-confirms-death-of-missing-afghan-american-businessman-after-taliban-provides-dna-samples-3017590",
@@ -3241,58 +3248,9 @@
 ],
 "format_version": 3,
 "short_format": true
-},
-{
-"id": "552a6cdc2527",
-"url": "https://www.haaretz.com/israel-news/business/2026-12-24/ty-article/.premium/palo-alto-networks-to-buy-israeli-cyber-startup-in-450-million-plus-deal/000001a2-a383-de81-a5e2-a38b17000000",
-"title": "Palo Alto Networks to acquire Israeli AI cybersecurity startup Terra for an estimated $450 million",
-"summary": "Terra Security uses artificial intelligence to automate security tests that companies traditionally conduct manually, helping them identify weaknesses before hackers can exploit them",
-"ts": 1798064727,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-a39a-df37-aff6-bbba267d0000/41/71/55df9e2d4528b665c259041491e1/349799.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798065055.3228757,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "خرید استارتاپ اسرائیلی «ترا» توسط شرکت امنیت سایبری پالو آلتو",
-"paras": [
-"شرکت آمریکایی «پالو آلتو نتورکز» که توسط نیر زوک، کارآفرین اسرائیلی تأسیس شده، اعلام کرد قصد دارد استارتاپ اسرائیلی «ترا سکیوریتی» را به مبلغ تقریبی ۴۵۰ میلیون دلار خریداری کند.",
-"شرکت ترا پلتفرمی مبتنی بر هوش مصنوعی توسعه داده که با استفاده از عوامل هوشمند، دفاع سازمان‌ها در برابر حملات سایبری را آزمایش و ارزیابی می‌کند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "040a5c9cc687",
-"url": "https://www.timesofisrael.com/golan-hamas-style-masked-protesters-to-be-banned-anti-arab-violence-a-disgrace/",
-"title": "Golan: ‘Hamas-style’ masked protesters to be banned, anti-Arab violence a ‘disgrace’",
-"summary": "Police minister says settler violence has seeped into Israel, vows to meet riots with 'firmer hand'; police said gearing up to deploy 2,000 cops at Tel Aviv protest this Saturday",
-"ts": 1798064265.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798065954.9037507,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "وزیر امنیت داخلی اسرائیل: با معترضان نقاب‌دار برخورد قاطع می‌شود",
-"paras": [
-"وزیر امنیت داخلی اسرائیل با انتقاد از خشونت‌های اخیر، اعلام کرد که استفاده از نقاب به سبک حماس در تجمعات اعتراضی ممنوع خواهد شد. وی با اشاره به نفوذ خشونت‌های شهرک‌نشینان به داخل اسرائیل، وعده داد که پلیس با شورش‌ها برخورد قاطع‌تری خواهد داشت.",
-"در همین راستا، پلیس اسرائیل اعلام کرد که برای تظاهرات روز شنبه در تل‌آویو، ۲ هزار نیروی پلیس را جهت برقراری امنیت و جلوگیری از ناآرامی‌ها مستقر خواهد کرد."
-],
-"format_version": 3,
-"short_format": true
 }
 ],
 "posted_titles": [
-"Israel: Racist attacks leave Palestinians traumatised and fearful",
-"What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two?",
-"House Democrats Call for Diplomatic Engagement with Cuba amid Concerns about Potential US Action",
 "Saudi Arabia offers to host talks for two-state solution",
 "EU announces ‘roadmap’ to reset Israel ties",
 "Fincantieri Lays Keel of Second Italian Navy FREMM EVO Frigate",
@@ -3349,11 +3307,14 @@
 "Borrowing to eat: How Yemeni families are surviving on credit",
 "Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
 "Trump says trade truce with China extended for 6 months — despite US’ gripes with country’s export restrictions",
-"Afghanistan strikes facility in Pakistan's North Waziristan in retaliation for Pakistani airstrikes"
+"Afghanistan strikes facility in Pakistan's North Waziristan in retaliation for Pakistani airstrikes",
+"Palo Alto Networks to acquire Israeli AI cybersecurity startup Terra for an estimated $450 million",
+"Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+"Golan: ‘Hamas-style’ masked protesters to be banned, anti-Arab violence a ‘disgrace’"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 63,
+"gemini-3.1-flash-lite": 64,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3385,38 +3346,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "81754fc977bc",
-"source": "Middle East Eye",
-"fa_title": "افزایش حملات نژادپرستانه علیه شهروندان فلسطینی در اسرائیل",
-"paras": [
-"گزارش‌ها حاکی از افزایش خشونت و حملات نژادپرستانه علیه شهروندان فلسطینی در اسرائیل در جریان تظاهرات‌های اخیر علیه دولت جدید است. بسیاری از فلسطینیان از جمله رانندگان اتوبوس و کادر درمان، هدف ضرب‌وشتم و توهین گروه‌های معترض قرار گرفته‌اند.",
-"در یکی از موارد، یک زن ۲۷ ساله فلسطینی در شهر کرکور توسط گروهی از معترضان محاصره و مورد توهین‌های نژادپرستانه قرار گرفت که منجر به آسیب‌های روحی شدید برای وی شد. فعالان حقوق بشر می‌گویند این خشونت‌ها نتیجه سال‌ها تحریک علیه جامعه فلسطینی است.",
-"با وجود انتشار ویدئوهای متعدد از این حملات، گزارش‌ها از عدم برخورد قانونی جدی با عاملان این خشونت‌ها حکایت دارد. بسیاری از قربانیان به دلیل ترس از امنیت جانی، از بازگشت به محل کار خود خودداری می‌کنند و نهادهای مدنی نسبت به تبدیل شدن این درگیری‌ها به خشونت‌های مرگبار هشدار داده‌اند."
-],
-"fingerprint": "4797300cbf830d989fe591dc053c5b4acb6b40ccf5f450931c99f3fe2c249b95"
-},
-{
-"id": "e5a237d6cc3a",
-"source": "Euronews",
-"fa_title": "تلاش روسیه برای قطع ارتباط زاپوریژیا با هدف‌گیری زیرساخت‌های حیاتی",
-"paras": [
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین اعلام کرد که روسیه با هدف دوقطبی کردن شهر زاپوریژیا، به طور سیستماتیک پل‌ها و زیرساخت‌های حیاتی این شهر را هدف حملات خود قرار داده است. مقامات محلی می‌گویند این حملات ارتباط میان دو بخش شرقی و غربی شهر را مختل کرده است.",
-"بر اساس گزارش‌های رسمی، تنها در بازه زمانی ۱۴ تا ۲۰ دسامبر، بیش از ۵ هزار حمله به این منطقه انجام شده که منجر به کشته و زخمی شدن صدها غیرنظامی و آسیب به نیمی از بلوک‌های آپارتمانی شهر شده است. مقامات در حال سازماندهی مجدد شبکه حمل‌ونقل شهری هستند.",
-"در حالی که ولادیمیر پوتین بر قصد روسیه برای تصرف کامل منطقه زاپوریژیا تأکید کرده است، ارزیابی‌های میدانی نشان می‌دهد نیروهای روسی همچنان با شهر فاصله دارند. با این حال، تشدید بمباران‌ها و استفاده از بمب‌های هدایت‌شونده، وضعیت انسانی در این منطقه صنعتی را بحرانی کرده است."
-],
-"fingerprint": "e341894251eb7df996283a22b708b85e550ea687aaf8089a200623abe29fb0a8"
-},
-{
-"id": "64c8c785305e",
-"source": "Military.com",
-"fa_title": "درخواست دموکرات‌های مجلس آمریکا از ترامپ برای پرهیز از اقدام نظامی علیه کوبا",
-"paras": [
-"نمایندگان دموکرات مجلس آمریکا از دونالد ترامپ خواستند تا از هرگونه اقدام نظامی علیه کوبا خودداری کند. آن‌ها با تأکید بر لزوم پیگیری مسیرهای دیپلماتیک، هشدار دادند که حمله به این کشور می‌تواند منجر به درگیری‌های گسترده بین‌المللی شود.",
-"دموکرات‌ها همچنین یادآور شدند که هرگونه اقدام نظامی علیه کوبا نیازمند دریافت مجوز رسمی از کنگره است."
-],
-"fingerprint": "4a65651604e90f146696af2323b1587bef587a57109431a3b9b333101f9fb240"
-},
 {
 "id": "60fd5fe18a63",
 "source": "Middle East Eye",
@@ -4012,6 +3941,35 @@
 "سازمان ملل متحد گزارش داد که در حملات هوایی پاکستان به خاک افغانستان، دست‌کم ۸ غیرنظامی از جمله چندین کودک کشته و ۱۹ نفر زخمی شده‌اند. این در حالی است که اسلام‌آباد مدعی است حملاتش تنها مخفیگاه‌های شبه‌نظامیان را هدف قرار داده و ۱۹ نفر از آن‌ها را از پای درآورده است."
 ],
 "fingerprint": "2214f54bd5edcf14722f4180454f37b84bb5db846326f7500739de638178792f"
+},
+{
+"id": "552a6cdc2527",
+"source": "Haaretz",
+"fa_title": "خرید استارتاپ اسرائیلی «ترا» توسط شرکت امنیت سایبری پالو آلتو",
+"paras": [
+"شرکت آمریکایی «پالو آلتو نتورکز» که توسط نیر زوک، کارآفرین اسرائیلی تأسیس شده، اعلام کرد قصد دارد استارتاپ اسرائیلی «ترا سکیوریتی» را به مبلغ تقریبی ۴۵۰ میلیون دلار خریداری کند.",
+"شرکت ترا پلتفرمی مبتنی بر هوش مصنوعی توسعه داده که با استفاده از عوامل هوشمند، دفاع سازمان‌ها در برابر حملات سایبری را آزمایش و ارزیابی می‌کند."
+],
+"fingerprint": "d00b8982e3849a52ef893d728982c041a6fff830a1f2d5f4304a621c80dead36"
+},
+{
+"id": "dfed270f459c",
+"source": "Arab News",
+"fa_title": "توافق آمریکا و چین برای تمدید شش‌ماهه آتش‌بس تجاری",
+"paras": [
+"دولت ترامپ اعلام کرد که آمریکا و چین بر سر تمدید شش‌ماهه آتش‌بس تجاری به توافق رسیده‌اند. این تصمیم پس از دیدار اخیر دونالد ترامپ و شی جین‌پینگ اتخاذ شده و هدف آن حفظ تعرفه‌های پایین و کاهش محدودیت‌های صادراتی است."
+],
+"fingerprint": "18becc7b015af4ac840260b81a668ccee754f3af8df4409694135382abcb275b"
+},
+{
+"id": "040a5c9cc687",
+"source": "Times of Israel",
+"fa_title": "وزیر امنیت داخلی اسرائیل: با معترضان نقاب‌دار برخورد قاطع می‌شود",
+"paras": [
+"وزیر امنیت داخلی اسرائیل با انتقاد از خشونت‌های اخیر، اعلام کرد که استفاده از نقاب به سبک حماس در تجمعات اعتراضی ممنوع خواهد شد. وی با اشاره به نفوذ خشونت‌های شهرک‌نشینان به داخل اسرائیل، وعده داد که پلیس با شورش‌ها برخورد قاطع‌تری خواهد داشت.",
+"در همین راستا، پلیس اسرائیل اعلام کرد که برای تظاهرات روز شنبه در تل‌آویو، ۲ هزار نیروی پلیس را جهت برقراری امنیت و جلوگیری از ناآرامی‌ها مستقر خواهد کرد."
+],
+"fingerprint": "51695b99675ad71f5cb40b927887eb3f4a3a56de13e7d44a65cba69d520b820a"
 }
 ],
 "uncertain": [
@@ -4765,9 +4723,9 @@
 }
 ],
 "sent_times": [
-1798065970.4448705,
-1798065973.1457083,
-1798065975.6665876
+1798067745.4123867,
+1798067747.7960193,
+1798067750.1411943
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
