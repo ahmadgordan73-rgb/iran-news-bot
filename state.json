@@ -1,6 +1,5 @@
 {
 "seen": {
-"c396bc0c283a": 1797743734.9117408,
 "e5b2e593d9b2": 1797743747.8866212,
 "aa4576b9b719": 1797744650.770894,
 "b9f7a46a711a": 1797744650.7708948,
@@ -3014,12 +3013,15 @@
 "9afa1bd91fef": 1798002071.84155,
 "f13a80765147": 1798002071.8415518,
 "c6a6aee1304e": 1798002071.841553,
-"f1ea774dc797": 1798002071.8415532
+"f1ea774dc797": 1798002071.8415532,
+"77f288bda22a": 1798002940.5213943,
+"7cbeff3c0edf": 1798002943.0168085,
+"9bef94db1ad0": 1798002943.0168097,
+"5b6ea2a7faf2": 1798002943.0168104
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"What to Know About the Anti-Government Protests in Israel",
 "Gaza rejects France's claim that Israeli blockade lifted",
 "Israel says Palestinian Christians to be given permits to enter Israel during Christmas",
 "Houthis and Yemen government trade blame after strike kills 17",
@@ -3078,11 +3080,12 @@
 "Tanker hit near Iraq’s Basrah Oil Terminal, UKMTO says",
 "Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp",
 "X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
-"In first meeting, Trump lauds Eisenkot’s ‘tremendous victory,’ says no immediate plan to attack Iran"
+"In first meeting, Trump lauds Eisenkot’s ‘tremendous victory,’ says no immediate plan to attack Iran",
+"Eisenkot contradicts Trump, says they didn't discuss U.S. military aid to Israel"
 ],
 "usage": {
 "day": "2026-12-22",
-"gemini-3.1-flash-lite": 103,
+"gemini-3.1-flash-lite": 105,
 "gemini-3.5-flash-lite": 5,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3,
@@ -3114,15 +3117,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "35aad3891c13",
-"source": "New York Times",
-"fa_title": "تداوم اعتراضات خشونت‌آمیز راست‌گرایان در اسرائیل علیه دولت آیزنکوت",
-"paras": [
-"هزاران تن از راست‌گرایان اسرائیلی در تجمعاتی علیه دولت گادی آیزنکوت، نخست‌وزیر جدید این رژیم، به خیابان‌ها آمدند. این اعتراضات که در مواردی به خشونت کشیده شده، به طور مکرر اقلیت عرب را هدف قرار داده است."
-],
-"fingerprint": "385bad152c977f9e356794172d98419f0b0acbf1c00415679b1e283d467f04ea"
-},
 {
 "id": "03fd621774a9",
 "source": "Middle East Eye",
@@ -3737,6 +3731,16 @@
 "رئیس‌جمهور آمریکا در این دیدار همچنین پیش‌بینی کرد که اسرائیل سرزمین‌های سوریه را بازپس خواهد داد و مدعی شد که عربستان سعودی به عادی‌سازی روابط با اسرائیل بسیار نزدیک شده است. او همچنین هشدار داد که در صورت عدم خلع سلاح حماس، از عملیات نظامی علیه این گروه حمایت خواهد کرد."
 ],
 "fingerprint": "abd3d59db7172379c0df4c9bf82bb0479c91ff53909b4ee500e5a291cf3d86dd"
+},
+{
+"id": "9bef94db1ad0",
+"source": "Haaretz",
+"fa_title": "تکذیب ادعای ترامپ توسط آیزنکوت درباره کمک‌های نظامی آمریکا به اسرائیل",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر اسرائیل، اظهارات دونالد ترامپ مبنی بر گفت‌وگو درباره کمک‌های نظامی ۴ میلیارد دلاری آمریکا به اسرائیل را رد کرد. آیزنکوت تأکید کرد که در دیدار اخیرش با رئیس‌جمهور آمریکا، موضوع کمک‌های نظامی اصلاً مطرح نشده است.",
+"علاوه بر این، آیزنکوت اعلام کرد که در این دیدار توافق شده است تا یک تیم مشترک برای هماهنگی راهبردی در خصوص ایران تشکیل شود؛ موضوعی که نشان‌دهنده تداوم همکاری‌های امنیتی میان دو طرف برخلاف ادعاهای مطرح شده درباره کاهش تعهدات است."
+],
+"fingerprint": "7e9a2604779c175279d192a8ebdd9c1df6b355a7a5ac66ab2214793ba73ee625"
 }
 ],
 "uncertain": [
@@ -4480,7 +4484,9 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798002945.0112476
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
