@@ -3141,32 +3141,31 @@
 "6846a929487e": 1798058748.1217136,
 "1025e51b2366": 1798058748.1217139,
 "718bccb2ad25": 1798058748.1217146,
-"07b9b1c9402e": 1798058748.1217148
+"07b9b1c9402e": 1798058748.1217148,
+"cfe213240de5": 1798059656.7580261,
+"576f71cde30d": 1798059656.758088,
+"360ec4b60678": 1798059656.7581244,
+"ba83a6f94d9a": 1798059656.7581313,
+"8ac5302dbca1": 1798059656.7581797,
+"5235bd64537c": 1798059656.7582202,
+"13e1fd402bc6": 1798059656.758603,
+"cbb151f40f1c": 1798059662.2537777,
+"a0a4e823b74d": 1798059662.2537787,
+"270ab351bd64": 1798059662.2537794,
+"3064a39aed65": 1798059662.2537796,
+"fd1ec24c737e": 1798059662.2537801,
+"6cea5bf56da6": 1798059662.2537804,
+"8060cb4d88e4": 1798059662.2537808,
+"58498611c5d3": 1798059662.253781,
+"aad66bc58a73": 1798059662.2537813,
+"bf2f14cb1c81": 1798059662.2537816,
+"16f3736a7d45": 1798059662.2537823,
+"424a27454c12": 1798059662.2537823,
+"ffbc49c26146": 1798059662.2537825
 },
-"pending": [
-{
-"id": "f9c40ba1fae6",
-"url": "https://www.arabnews.com/middle-east/2026-year-in-review-how-khameneis-assassination-ushered-in-a-new-era-of-uncertainty-for-iran-3017513",
-"title": "2026 Year in Review: How Khamenei’s assassination ushered in a new era of uncertainty for Iran",
-"summary": "On Feb. 28, 2026, Israeli strikes on Tehran killed Iran’s supreme leader, Ayatollah Ali Khamenei, signaling the start of a conflict that 10 months later remains unresolved. Over the years, Israel has carried out numerous assassinations, including those of senior Iranian military figures and scientists linked to Iran’s nuclear program. In June 2025, for example, Israel killed dozens of Iranian nuclear scientists and high-ranking military officials during what became known as the 12-day war. But t",
-"ts": 1798058495.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1798058748.1217008,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"format_retries": 1
-}
-],
+"pending": [],
 "ready": [],
 "posted_titles": [
-"Israeli bus drivers threaten strike after Arab colleague attacked",
-"Congress mandated that the services install Wi-Fi in the barracks. Here’s where things stand.",
-"EU agrees on roadmap to reset relations with Israel under new Eisenkot government",
 "Video Posted by Ukrainian President Purported to Show First Combat Use of Ukrainian-Made Ballistic Missile",
 "Trump balks at signing AI chip export restrictions bill, warns of ‘large-scale trade war’",
 "Israel establishes first 'security settlement' near Egypt, part of broader Negev initiative",
@@ -3223,11 +3222,14 @@
 "Italy retires radar-hunting Tornado ECR after nearly 29 years",
 "Nvidia chips found in Iranian drones used to attack US troops in Middle East – NYT",
 "Hegseth denies pushing for new Iran strikes to pay mortgage on Tennessee home",
-"Four drones intercepted and destroyed over Riyadh, Saudi-led coalition says"
+"Four drones intercepted and destroyed over Riyadh, Saudi-led coalition says",
+"Afghanistan says it carried out airstrikes in northern Pakistan",
+"2026 Year in Review: How Khamenei’s assassination ushered in a new era of uncertainty for Iran",
+"Iraq's oil exports continue despite tanker attacks, oil ministry says"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 48,
+"gemini-3.1-flash-lite": 50,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3259,36 +3261,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b9acbec2ea0b",
-"source": "Arab News",
-"fa_title": "تهدید به اعتصاب رانندگان اتوبوس اسرائیل پس از حمله به همکار عرب",
-"paras": [
-"در پی حمله به یک راننده اتوبوس عرب از اقلیت دروزی توسط نوجوانان در حیفا، رانندگان اتوبوس در اسرائیل تهدید به اعتصاب کردند. این رویداد در میان افزایش خشونت‌های ضد عرب گزارش شده است."
-],
-"fingerprint": "b9b09860dcbd117e61c902e95d7faf9b6a5f527c2400e1330a9495a9fd119824"
-},
-{
-"id": "6554ed7196b6",
-"source": "Task & Purpose",
-"fa_title": "تجهیز پادگان‌های ارتش آمریکا به اینترنت رایگان با مصوبه کنگره",
-"paras": [
-"ارتش آمریکا در راستای اجرای مصوبه کنگره برای ارائه اینترنت رایگان در اماکن اقامتی نظامیان، گام‌های اجرایی جدیدی برداشته است. در همین راستا، پایگاه «فورت وین‌رایت» در آلاسکا به عنوان نخستین مرکز نظامی، سیستم وای‌فای رایگان را برای سربازان مستقر در پادگان‌ها به طور کامل راه‌اندازی کرده است.",
-"طبق قانون مصوب سال ۲۰۲۵، ارتش موظف شده است در تمامی اماکن اقامتی سربازان مجرد، دسترسی به اینترنت پهن‌باند رایگان فراهم کند. پیش از این، دسترسی به اینترنت در پایگاه‌های مختلف متغیر بود و بسیاری از نظامیان مجبور به پرداخت هزینه شخصی یا استفاده از سرویس‌های محدود بودند، اما طرح جدید، دسترسی مدیریت‌شده و پرسرعت را برای سربازان فراهم می‌کند.",
-"علاوه بر ارتش، سایر نیروهای مسلح آمریکا نیز در حال توسعه این زیرساخت‌ها هستند. نیروی دریایی اعلام کرده که ۹۰ درصد پادگان‌های خود در داخل و خارج از کشور را به وای‌فای مجهز کرده و نیروی هوایی نیز برنامه‌ای برای تجهیز تمامی خوابگاه‌های خود تا پایان سال ۲۰۲۸ تدوین کرده است. تفنگداران دریایی نیز از ارائه سرویس وای‌فای فیلترشده برای ۸۰ هزار نیروی فعال خود خبر داده‌اند."
-],
-"fingerprint": "1baf7e39f1a87aae34e8fb78d1a9ebc9eefad74c17ea47f43843daae9f9ec558"
-},
-{
-"id": "fcf6606b176b",
-"source": "Times of Israel",
-"fa_title": "اتحادیه اروپا و اسرائیل در مسیر بازسازی روابط دوجانبه",
-"paras": [
-"اتحادیه اروپا از توافق بر سر نقشه راهی برای بازسازی روابط با اسرائیل در دولت گادی آیزنکوت خبر داد. این طرح شامل بازنگری در همکاری‌های تحقیقاتی، احیای پروژه‌های مشترک و دعوت از یائیر لاپید برای دیدار با همتایان اروپایی است.",
-"این تصمیم در پی تعهدات اسرائیل در خصوص طرح صلح غزه، مدیریت مالی تشکیلات خودگردان فلسطین و اقدامات دولت جدید برای مهار خشونت شهرک‌نشینان اتخاذ شده است که اتحادیه اروپا آن را گامی مثبت برای بهبود مناسبات می‌داند."
-],
-"fingerprint": "598a03af567816072587308aa773e698f27547beef9eace15f5931f92e3adcde"
-},
 {
 "id": "4843272be695",
 "source": "Military.com",
@@ -3885,6 +3857,38 @@
 "این ائتلاف جزئیات دقیقی از زمان دقیق وقوع این حملات ارائه نکرده است."
 ],
 "fingerprint": "3894487696c66e3ed1a2bcab48f2dd2c419bc318814ea8305ac203a5d0a32554"
+},
+{
+"id": "aad66bc58a73",
+"source": "Al-Monitor",
+"fa_title": "حمله هوایی افغانستان به تاسیساتی در خاک پاکستان",
+"paras": [
+"وزارت دفاع افغانستان اعلام کرد که نیروهای این کشور در واکنش به حملات هوایی اخیر پاکستان به ولایت پکتیکا، یک مرکز نظامی در منطقه دتوی واقع در ناحیه داتا خیل در وزیرستان شمالی پاکستان را هدف حملات هوایی قرار داده‌اند.",
+"طبق بیانیه وزارت دفاع افغانستان، این مرکز محل حضور حدود ۶۰ نفر از نیروهای اطلاعاتی پاکستان، اعضای گروه داعش و سایر گروه‌های شبه‌نظامی بوده است. مقامات افغان مدعی هستند که اکثر این افراد در جریان این حملات کشته یا زخمی شده‌اند.",
+"این اقدام نظامی در حالی صورت می‌گیرد که تنش‌های مرزی میان کابل و اسلام‌آباد در پی حملات متقابل هوایی به خاک یکدیگر افزایش یافته است. دولت افغانستان مدعی است که این مرکز هدف قرار گرفته، توسط نیروهای اطلاعاتی پاکستان برای پشتیبانی از شبه‌نظامیان استفاده می‌شده است."
+],
+"fingerprint": "ae9dbe820eb72d33adce2491c6b726be362ee9f43112e5de48c340d6629503e7"
+},
+{
+"id": "f9c40ba1fae6",
+"source": "Arab News",
+"fa_title": "یک سال پس از ترور آیت‌الله خامنه‌ای؛ تداوم فضای بی‌ثباتی در ایران",
+"paras": [
+"ده ماه پس از ترور آیت‌الله علی خامنه‌ای، رهبر جمهوری اسلامی ایران در جریان حملات هوایی اسرائیل به تهران در ۲۸ فوریه ۲۰۲۶، منطقه همچنان با پیامدهای این واقعه و فضای بی‌ثبات امنیتی دست‌به‌گریبان است.",
+"این ترور که در ادامه سلسله عملیات‌های اسرائیل علیه مقامات نظامی و دانشمندان هسته‌ای ایران رخ داد، آغازگر دوره‌ای از تنش‌های گسترده بود. در ژوئن ۲۰۲۵ نیز، اسرائیل در جریان جنگی ۱۲ روزه، ده‌ها تن از دانشمندان هسته‌ای و فرماندهان ارشد نظامی ایران را هدف قرار داده بود."
+],
+"fingerprint": "173ceca1c9bac48029a439c80a5c4a81b30a31a507dfb275e2fb512b51ee1017"
+},
+{
+"id": "58498611c5d3",
+"source": "Middle East Eye",
+"fa_title": "وزارت نفت عراق: صادرات نفت با وجود حملات به نفتکش‌ها ادامه دارد",
+"paras": [
+"سخنگوی وزارت نفت عراق در واکنش به گزارش‌های اخیر مبنی بر حمله به سه نفتکش در نزدیکی سواحل بصره، اعلام کرد که صادرات نفت خام و فرآورده‌های نفتی این کشور به‌طور کامل ادامه دارد و هیچ توقفی در جریان نیست.",
+"سالم الرکابی، سخنگوی این وزارتخانه تأکید کرد که با وجود تداوم این حملات، عملیات صادرات متوقف نشده است. با این حال، وی هشدار داد که هدف قرار دادن مستمر نفتکش‌ها می‌تواند پیامدهای منفی و نگران‌کننده‌ای برای آینده تجارت دریایی در منطقه داشته باشد.",
+"این اظهارات در حالی مطرح می‌شود که پیش‌تر مرکز عملیات تجارت دریایی بریتانیا از حمله به سومین نفتکش در آب‌های جنوبی بصره خبر داده بود. این حوادث در شرایطی رخ می‌دهد که تنش‌های دریایی در منطقه به دلیل درگیری‌های اخیر میان ایران، آمریکا و اسرائیل تشدید شده است."
+],
+"fingerprint": "8158a0172310008a15d0b9d33e065d559473ddedecb1c7c1314154ba7bd15a9c"
 }
 ],
 "uncertain": [
@@ -4638,9 +4642,9 @@
 }
 ],
 "sent_times": [
-1798058752.2203095,
-1798058754.9200976,
-1798058757.4380429
+1798059667.1340294,
+1798059669.5198267,
+1798059671.8803024
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
