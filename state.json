@@ -1,13 +1,5 @@
 {
 "seen": {
-"a57cd44037e2": 1797795939.6319027,
-"acc16d012c11": 1797795939.6320913,
-"c749e829f978": 1797795939.6320949,
-"3d8b10e2eb28": 1797795939.6321008,
-"5c0fb88d4040": 1797795939.632158,
-"cd282df3c105": 1797795939.63229,
-"10a8998bd316": 1797795943.6283824,
-"5928c96e0bf6": 1797795943.628384,
 "30cfcfb19f09": 1797796856.8259819,
 "43a45e548c4b": 1797796856.8262236,
 "516461f8ba0e": 1797796856.8263557,
@@ -3125,7 +3117,17 @@
 "8190ffbf1905": 1798054253.427849,
 "71d2569987c9": 1798054253.4278493,
 "a2ea64b69f58": 1798054253.42785,
-"d6ab6dd17b9e": 1798054253.4278507
+"d6ab6dd17b9e": 1798054253.4278507,
+"f4a4d2ae0a02": 1798055145.9399066,
+"15b5cbe5f908": 1798055147.7483346,
+"97999ff4e04b": 1798055147.748336,
+"01d0534124b7": 1798055147.7483366,
+"82c236be9346": 1798055147.7483377,
+"9b6b2e6f3de7": 1798055147.7483382,
+"05f2448011f5": 1798055147.748339,
+"25728209400d": 1798055147.7483397,
+"b88d974f80d7": 1798055147.7483401,
+"db4eb6048370": 1798055147.7483408
 },
 "pending": [
 {
@@ -3672,6 +3674,21 @@
 "همچنین انتظار می‌رود ارتش اسرائیل در جنوب لبنان از روستاهای بیشتری در چارچوب برنامه مناطق آزمایشی عقب‌نشینی کند. با این حال، هنوز جدول زمانی مشخصی برای مذاکرات اسرائیل و سوریه تعیین نشده است."
 ]
 }
+},
+{
+"id": "82c236be9346",
+"url": "https://www.arabnews.com/middle-east/taiz-hospitals-days-from-running-out-of-fuel-medicine-officials-warn-as-houthi-siege-tightens-3017575",
+"title": "Taiz hospitals days from running out of fuel, medicine, officials warn, as Houthi siege tightens",
+"summary": "NEW YORK: Hospitals in the besieged Yemeni city of Taiz could run out of fuel and essential medicines within days, local officials have warned, as the Houthis block supplies and civilian casualties mount. “It could be a matter of days or a week,” Dr. Ilan Abdulhaq, the deputy governor of Taiz for health affairs, told reporters at a press conference attended by Arab News. Insulin, albumin and the anesthetics needed for surgery had been “completely depleted,” she said. About 8,000 diabetes pati",
+"ts": 1798054496.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1798055147.7483306,
+"rank": 0,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3815,7 +3832,7 @@
 "gemini-3.1-flash-lite": 45,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
-"gemini-3.5-flash-lite": 15,
+"gemini-3.5-flash-lite": 16,
 "gemini-3.5-flash": 1
 },
 "exhausted": {
@@ -3840,7 +3857,7 @@
 },
 "last_alert": 1798039023.4607053,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
