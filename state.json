@@ -1,12 +1,5 @@
 {
 "seen": {
-"e2994e40670e": 1797747341.9523804,
-"09f1f0516805": 1797747341.9523816,
-"dddc1f2a752e": 1797747341.9523823,
-"9f729fbc75cb": 1797747341.9523826,
-"e58eae07b1be": 1797747341.952383,
-"509a82d48f44": 1797747341.9523835,
-"b6b467b2b380": 1797747341.9523838,
 "204f835fffef": 1797748249.134609,
 "6476bccf89fe": 1797748249.1346729,
 "5279d0cd1307": 1797748249.1348348,
@@ -3021,12 +3014,21 @@
 "e4fe1ed0c640": 1798005667.3349621,
 "1ab9baed419a": 1798005667.3349628,
 "f0312de14956": 1798005667.334963,
-"aaa1f769c542": 1798005667.334964
+"aaa1f769c542": 1798005667.334964,
+"6adcc8164909": 1798006542.9948294,
+"fd6402571ea1": 1798006547.2586055,
+"066c20e420ac": 1798006547.258607,
+"d9d579992297": 1798006547.2586076,
+"2d44acb33c83": 1798006547.2586079,
+"e9c200b84e16": 1798006547.2586083,
+"09beb3779a92": 1798006547.258609,
+"cde616bd4b16": 1798006547.2586093,
+"7e35ce0a20ea": 1798006547.25861,
+"59d8966a9a50": 1798006547.2586105
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"'I look Arab. I'm afraid to go out': The terror facing Palestinian citizens of Israel",
 "Italy rejects report that Ukraine will get 12 Eurofighters",
 "Israeli PM gifts Trump poignant tribute to fallen son crafted from Hamas rocket fragments in first meeting",
 "Israeli military kills child by during raid on Tubas",
@@ -3085,11 +3087,12 @@
 "Eisenkot contradicts Trump, says they didn't discuss U.S. military aid to Israel",
 "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
 "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-"Trump says no ‘immediate situation’ requires military action in Cuba"
+"Trump says no ‘immediate situation’ requires military action in Cuba",
+"Israel open to Syria dialogue, Israeli PM says after meeting Trump"
 ],
 "usage": {
 "day": "2026-12-22",
-"gemini-3.1-flash-lite": 110,
+"gemini-3.1-flash-lite": 112,
 "gemini-3.5-flash-lite": 5,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3,
@@ -3121,15 +3124,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "091be1b86b62",
-"source": "Haaretz",
-"fa_title": "افزایش فضای رعب و وحشت برای شهروندان فلسطینی در اسرائیل",
-"paras": [
-"شهروندان فلسطینی ساکن اسرائیل از افزایش فضای ناامنی و ترس برای تردد در اماکن عمومی خبر می‌دهند. بسیاری از آنان به دلیل ظاهر خود، از خروج از خانه و حضور در جامعه ابراز نگرانی می‌کنند."
-],
-"fingerprint": ""
-},
 {
 "id": "1c7989b0c11e",
 "source": "Defence Blog",
@@ -3745,6 +3739,16 @@
 "در سوی مقابل، میگل دیاز-کانل، رئیس‌جمهور کوبا، با رد ادعاهای مطرح شده، بر ایستادگی در برابر فشارهای خارجی تأکید کرد. همزمان، سناتور جک رید هشدار داده است که هرگونه اقدام نظامی احتمالی علیه کوبا نیازمند دریافت مجوز رسمی از کنگره آمریکا خواهد بود."
 ],
 "fingerprint": "f8d46914535a476a609da43f5c116d2153881c4b28b6e867d0f718bf867589ee"
+},
+{
+"id": "066c20e420ac",
+"source": "Arab News",
+"fa_title": "آمادگی اسرائیل برای گفتگو درباره سوریه پس از دیدار با ترامپ",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر اسرائیل پس از دیدار با دونالد ترامپ در فلوریدا، از تمایل تل‌آویو برای آغاز گفتگوها در خصوص سوریه خبر داد.",
+"آیزنکوت در حالی این موضوع را مطرح کرده که جزئیات ساختار و چارچوب این گفتگوها هنوز مشخص نشده و تصمیم‌گیری درباره آن در آینده صورت خواهد گرفت."
+],
+"fingerprint": "83497fb66bd08c2843adc6b58a519a61e3ed7afce2462ac7ee55b089ed9237ad"
 }
 ],
 "uncertain": [
@@ -4489,7 +4493,8 @@
 }
 ],
 "sent_times": [
-1798005670.2413383
+1798005670.2413383,
+1798006551.4602466
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
