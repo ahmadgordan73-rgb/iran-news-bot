@@ -1,16 +1,5 @@
 {
 "seen": {
-"2c71f782c6e7": 1797759946.8132143,
-"38c5fd89f5ba": 1797759946.8132155,
-"4c839b131579": 1797759946.8132162,
-"46059f3ab7a5": 1797759946.8132167,
-"fc8d69851d34": 1797759946.8132179,
-"d65eac92e889": 1797759946.8132184,
-"b6ac62046952": 1797759946.813219,
-"783e62e5d18b": 1797759946.8132198,
-"912cec6009b8": 1797759946.81322,
-"5deca3aceee4": 1797759946.8132203,
-"99d8ff15d972": 1797759946.8132212,
 "8bf241f1ba30": 1797760868.1502004,
 "009e5584141c": 1797760868.1502075,
 "f5c9b4b99510": 1797760868.1502085,
@@ -3035,7 +3024,15 @@
 "9a416b0649c5": 1798018274.1044247,
 "0df600a2ba66": 1798018274.104425,
 "fa327665d3aa": 1798018274.1044252,
-"b9c60a2441db": 1798018274.1044254
+"b9c60a2441db": 1798018274.1044254,
+"fc074728ba21": 1798019142.2056384,
+"bf14c2bba3e1": 1798019142.205641,
+"fd7c40b67a1b": 1798019148.3058584,
+"16392f2dfaa5": 1798019148.3058593,
+"d001719f794d": 1798019148.30586,
+"a8bbcfcfd313": 1798019148.3058608,
+"556c5eff1286": 1798019148.3058615,
+"79ab18a87412": 1798019148.3058622
 },
 "pending": [
 {
@@ -3132,86 +3129,80 @@
 "added": 1798018274.1044183,
 "rank": 4,
 "priority": "normal"
+},
+{
+"id": "a8bbcfcfd313",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+"title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+"summary": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+"ts": 1798017743,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1798019148.305847,
+"rank": 0,
+"priority": "urgent"
+},
+{
+"id": "79ab18a87412",
+"url": "https://www.timesofisrael.com/eisenkot-says-he-denounced-anti-arab-riots-to-trump-political-incitement-must-be-stopped/",
+"title": "Eisenkot says he denounced anti-Arab riots to Trump: ‘Political incitement must be stopped’",
+"summary": "PM says settler violence undermining West Bank security; abrupt end to US aid would be 'serious problem'; won't reflexively fire Zini, Gofman; will work to improve Israel's global standing",
+"ts": 1798017531.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798019148.305852,
+"rank": 1,
+"priority": "normal",
+"update_of": "cd32eda75427",
+"previous_post": {
+"id": "cd32eda75427",
+"fa_title": "ترامپ: فعلاً برنامه‌ای برای اقدام نظامی علیه ایران ندارم",
+"paras": [
+"دونالد ترامپ، رئیس‌جمهور آمریکا، پس از دیدار با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، در اقامتگاه مار-آ-لاگو اعلام کرد که در حال حاضر هیچ برنامه فوری برای اقدام نظامی علیه ایران ندارد.",
+"ترامپ در این دیدار که نخستین ملاقات رسمی دو طرف پس از روی کار آمدن آیزنکوت در ۱۰ دسامبر بود، وضعیت اقتصادی ایران را وخیم توصیف کرد و مدعی شد که نرخ تورم در این کشور به ۳۰۱ درصد رسیده و توان نظامی آن به شدت تحلیل رفته است.",
+"رئیس‌جمهور آمریکا همچنین با اشاره به مسائل منطقه‌ای، بر لزوم خلع سلاح حماس تأکید کرد و از حمایت واشنگتن از اقدامات اسرائیل در این زمینه سخن گفت. وی همچنین نسبت به بهبود روابط اسرائیل و سوریه ابراز خوش‌بینی کرد."
+]
 }
-],
-"ready": [
+},
 {
-"id": "ab23344f5daa",
-"url": "https://defence-blog.com/bosnia-to-get-six-new-u-s-built-helicopters-for-74-9-million/",
-"title": "Bosnia to get six new U.S.-built helicopters for $74.9 million",
-"summary": "Bosnia and Herzegovina is getting six new helicopters built in Philadelphia under a U.S. contract worth up to $74.9 million, in what the country’s defense minister has called the biggest investment ever made in its armed forces. The U.S. Army awarded the contract to Leonardo Helicopter U.S. Corp. for six AW119 helicopters, along with initial […]",
-"ts": 1798016533,
+"id": "fd7c40b67a1b",
+"url": "https://defence-blog.com/iraq-tests-new-anti-drone-weapon-system/",
+"title": "Iraq tests new anti-drone weapon system",
+"summary": "Iraq says it has successfully tested a system that can find drones, track them and shoot them down, as the country tries to protect its skies and its oil exports from a growing number of attacks. The Military Industrialization Authority, the government body that oversees Iraq’s defense production, announced the test on Tuesday and said […]",
+"ts": 1798018963,
 "date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4147.jpg",
+"img": "",
 "source": "Defence Blog",
 "country": "اوکراین",
 "lang": "انگلیسی",
-"added": 1798017354.2380574,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "خرید شش بالگرد نظامی آمریکایی توسط بوسنی و هرزگوین",
-"paras": [
-"بوسنی و هرزگوین در قراردادی به ارزش ۷۴.۹ میلیون دلار، شش فروند بالگرد جدید AW119 از شرکت لئوناردو خریداری می‌کند. این معامله که از طریق برنامه فروش نظامی خارجی آمریکا انجام شده، بزرگ‌ترین سرمایه‌گذاری تاریخ نیروهای مسلح بوسنی در حوزه بالگردی محسوب می‌شود و شامل قطعات یدکی، تجهیزات پشتیبانی زمینی و آموزش خلبانان است.",
-"طبق اعلام مقامات دفاعی بوسنی، تحویل این بالگردها که نخستین بالگردهای کاملاً نو در تاریخ این کشور هستند، احتمالاً در اواخر سال ۲۰۲۷ یا اوایل ۲۰۲۸ آغاز خواهد شد. این بالگردها جایگزین ناوگان فرسوده و قدیمی بوسنی، شامل مدل‌های بازمانده از دوران شوروی و بالگردهای سبک قدیمی خواهند شد.",
-"بالگردهای AW119Kx انتخابی بوسنی، تک‌موتوره بوده و قابلیت حمل ۶ مسافر را دارند. این قرارداد همچنین شامل آموزش ۱۲ خلبان بوسنیایی در ایالات متحده و تأمین شبیه‌سازهای پرواز است تا این کشور بتواند توانمندی‌های عملیاتی و امدادی نیروهای هوایی خود را ارتقا دهد."
-],
-"format_version": 3,
-"short_format": false
+"added": 1798019148.305856,
+"rank": 2,
+"priority": "normal"
 },
 {
-"id": "2634b3d6febf",
-"url": "https://defence-blog.com/u-s-buys-81m-of-canadian-developed-lotion-against-nerve-gas/",
-"title": "U.S. buys $81M of Canadian-developed lotion against nerve gas",
-"summary": "The U.S. military is buying another year’s supply of a skin lotion designed to remove or neutralize chemical weapons such as VX, sarin and mustard gas, under an order estimated at $81.2 million. The Defense Logistics Agency announced on Tuesday that it had extended a contract with Canadian Commercial Corp. for Reactive Skin Decontamination Lotion, […]",
-"ts": 1798016921,
+"id": "16392f2dfaa5",
+"url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
+"title": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
+"summary": "Türkiye’s DESAN Shipyard has signed a memorandum of understanding with US ship repair firm East Coast Repair & Fabrication (ECR) to jointly pursue a US Navy frigate contract, proposing to build the first two ships in Türkiye before transitioning production to the United States. In a December 21, 2026 press release, the companies stressed that the agreement outlines a proposed production arrangement rather than a shipbuilding order or Navy selection. Any investment and construction plans remain contingent on a contract award, procurement requirements and US government approvals. Under the proposal, DESAN would construct the first two frigates simultaneously at its existing Turkish facilities, with the option (not yet confirmed) to install critical systems in the United States. While those vessels are built, DESAN and ECR would prepare a US shipyard to produce the third and fourth frigates along with any additional hulls ordered under the program. All vessels, beginning with the first, would incorporate American-made equipment and systems, according to the announcement. The partners did not identify the proposed frigate design or disclose displacement, weapons, combat systems, delivery schedule, contract value or the size of DESAN’s planned US investment. Industrial footprint Should the partnership win a contract, DESAN says it would invest in a US shipyard, transferring its production methods and engineering expertise, training American workers and building out a domestic supplier network. The partners also plan outreach to federal, state and local officials, Congress and industry groups to back the proposal. Headquartered in Tuzla, Istanbul, DESAN is part of the Kaptanoğlu Group, building naval and commercial vessels while providing maintenance, repair and overhaul services. ECR focuses on naval ship repair and modernization from yards in Newport News, Virginia, and Jacksonville, Florida, with additional operations in San Diego, California. River Port LLC, ECR’s sister company under S23 Holdings, is separately carrying out a $180 million expansion at the ECR-operated Newport News facility to boost naval and commercial repair and modernization capacity. Scheduled for completion in late 2028, the work includes a 26,000-ton Bardex OmniLift ship lift system. The announcement does not identify that project as DESAN’s proposed investment. Overseas construction framework The companies say their plan tracks the August 13, 2026 US presidential memorandum, “Rebuilding the United States Navy and America’s Shipbuilding Industrial Base,” which outlines a framework for foreign yards to build an initial two ships overseas before shifting all subsequent construction to US facilities. Under that framework, foreign builders must either construct a new US shipyard or acquire ownership or a majority stake in an existing one, hire and train American workers, license shipbuilding techniques and technologies and establish a US supply chain. The announcement did not specify which ownership model DESAN would pursue. The memorandum also outlines a national security waiver process for overseas hull construction, requiring congressional notification and a 30-day waiting period prior to contract award—though invoking the process does not constitute approval of the DESAN-ECR proposal. The post Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract appeared first on Naval News .",
+"ts": 1798018647,
 "date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4149.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1798017354.2380583,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "قرارداد ۸۱ میلیون دلاری ارتش آمریکا برای خرید لوسیون ضد عوامل شیمیایی",
-"paras": [
-"ارتش آمریکا در قراردادی به ارزش ۸۱.۲ میلیون دلار، سفارش خرید لوسیون‌های ضدعفونی‌کننده پوست برای مقابله با عوامل شیمیایی مانند سارین و وی‌اکس (VX) را تمدید کرد. این محصول که با نام RSDL شناخته می‌شود، در بسته‌های کوچک حاوی اسفنج آغشته به محلول عرضه شده و برای نیروهای زمینی، دریایی، هوایی، تفنگداران دریایی و نیروی فضایی آمریکا تأمین می‌شود.",
-"این لوسیون که توسط محققان دفاعی کانادا توسعه یافته، قادر است عوامل شیمیایی را از روی پوست پاک کرده و یا خنثی کند. طبق آزمایش‌های آزمایشگاهی، این محلول ظرف دو دقیقه پس از استفاده عمل می‌کند که برای مقابله با عوامل عصبی که می‌توانند از طریق پوست جذب شوند و در عرض چند دقیقه کشنده باشند، حیاتی است.",
-"این قرارداد که تا دسامبر ۲۰۲۷ معتبر است، بخشی از تلاش‌های گسترده‌تر پنتاگون برای حفاظت از نیروها در برابر تهدیدات شیمیایی محسوب می‌شود. با توجه به گزارش‌های ادعایی درباره استفاده از تسلیحات شیمیایی در جنگ اوکراین، توجه به تجهیزات دفاعی و پاکسازی آلودگی‌های شیمیایی و بیولوژیکی در ارتش آمریکا افزایش یافته است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "1f623d5f3c14",
-"url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
-"title": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
-"summary": "Intermarine and Leonardo signed a contract addendum on 23 December 2026 to supply a sixth Next-Generation Coastal Minehunter to the Italian Navy. Signed with Italy’s Directorate of Naval Armaments (NAVARM) by the Temporary Consortium of Companies (RTI) formed by Intermarine (IMMSI Group) and Leonardo, the agreement activates one of the three optional units included under the July 2024 base contract . That deal covered five firm CNG-C (also designated NGM/C) vessels and integrated logistical support for €1.6 billion, alongside approximately €1 billion in options for three additional ships. Two options now remain under the program framework. The companies did not disclose the financial value of the sixth-vessel addendum, which covers the supply of the ship, related logistics support, and the completion of essential equipment required to ensure full operational capability. Under the 2024 contract breakdown, Intermarine leads the RTI and serves as platform design authority with an approximate 73 percent share, while Leonardo serves as combat system design authority and supplier with roughly 27 percent. Built at Intermarine’s Sarzana shipyard near La Spezia, the CNG-C measures roughly 63 meters in length and displaces about 1,300 tonnes. Constructed with an ultra-thick, non-magnetic fibreglass composite hull featuring high shock resistance and a low magneto-acoustic signature, the class is designed to operate both from standoff distances and directly inside minefields, reflecting Intermarine’s stated philosophy, reported by Naval News following the February 2021 risk-reduction contract , of “Unmanned where you can, Manned where you must.” This marks a significant doctrinal difference compared to the Belgian-Dutch rMCM program and the US LCS program, where motherships have steel or aluminum hulls and do not enter the minefield. CNG-C render. Intermarine image. Leonardo provides the integrated combat suite, centered on the cyber-resilient SADOC 4 command and control system, a new broadband mine-detection and classification sonar, radar and electro-optical sensors, and multi-bandwidth communications and data links. As Naval News highlighted in our DIMDEX 2024 video coverage , the design features a crew complement of around 50 sailors, cycloidal propulsion, two bow thrusters, four Leonardo 12.7 mm remote weapon stations, a large aft mission bay for launching and recovering unmanned surface and underwater vehicles, and dedicated deck space for containerized ISO mission modules. Alongside traditional mine countermeasures, these capabilities support seabed warfare and the protection of critical underwater infrastructure such as pipelines and data networks. The sixth ship advances Italy’s effort to replace its legacy four Lerici -class and eight Gaeta -class minehunters. Intermarine started fibreglass hull lamination on the first vessel on 25 September 2025, followed by the start of hull lamination for the second unit on 30 July 2026. The post Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter appeared first on Naval News .",
-"ts": 1798015806,
-"date_verified": true,
-"img": "https://www.navalnews.com/wp-content/uploads/2026/12/CNG-C.jpg",
+"img": "",
 "source": "Naval News",
 "country": "فرانسه",
 "lang": "انگلیسی",
-"added": 1798016461.201312,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "ایتالیا ششمین مین‌روب ساحلی نسل جدید خود را سفارش داد",
-"paras": [
-"کنسرسیوم موقت متشکل از شرکت‌های اینترمایرین و لئوناردو، الحاقیه‌ای را برای تأمین ششمین شناور مین‌روب ساحلی نسل جدید (CNG-C) برای نیروی دریایی ایتالیا امضا کردند. این قرارداد در ادامه توافق پایه ژوئیه ۲۰۲۴ منعقد شده که شامل خرید پنج شناور قطعی و گزینه‌هایی برای سه فروند دیگر بود. اکنون با فعال شدن این گزینه، دو شناور دیگر از این کلاس باقی مانده است.",
-"این شناورها که در کارخانه کشتی‌سازی اینترمایرین در لا اسپتزیا ساخته می‌شوند، دارای بدنه کامپوزیتی فایبرگلاس با ضخامت بالا و ویژگی‌های غیرمغناطیسی هستند که برای عملیات در میدان‌های مین طراحی شده‌اند. طول این شناورها حدود ۶۳ متر و جابجایی آن‌ها ۱۳۰۰ تن است. لئوناردو مسئولیت تأمین سامانه رزمی یکپارچه شامل سونارهای پیشرفته، سامانه‌های فرماندهی و کنترل و تسلیحات دفاعی را بر عهده دارد.",
-"این مین‌روب‌ها علاوه بر عملیات خنثی‌سازی مین، برای حفاظت از زیرساخت‌های حیاتی زیردریایی مانند خطوط لوله و شبکه‌های داده نیز به کار گرفته خواهند شد. این پروژه بخشی از برنامه نوسازی ناوگان نیروی دریایی ایتالیا برای جایگزینی مین‌روب‌های قدیمی کلاس لریچی و گائتا است و بر فلسفه عملیاتی «استفاده از پهپاد در صورت امکان و حضور خدمه در صورت ضرورت» تأکید دارد."
-],
-"format_version": 3,
-"short_format": false
+"added": 1798019148.3058572,
+"rank": 3,
+"priority": "normal"
 }
 ],
+"ready": [],
 "posted_titles": [
-"Netanyahu’s Violent Gamble",
-"Russian forces attack Kyiv with ballistic missiles, hit infrastructure and homes",
-"Israel Police chief vows crackdown on attacks against Arabs, journalists, police",
 "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
 "Chinese unmanned aerial systems are showcased at Zhuhai air show",
 "Russia launches strikes on Kyiv and Zaporizhzhia ahead of holiday truces",
@@ -3268,11 +3259,14 @@
 "U.S. soldiers to test 15 electronic warfare systems in Europe",
 "Lebanon launches inaugural flight from country’s second airport",
 "Bodies of 4 UN peacekeepers killed by Israel arrive in Nepal",
-"U.S. and allies spend $192.8M to retrofit F-35 fighter jets"
+"U.S. and allies spend $192.8M to retrofit F-35 fighter jets",
+"Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+"Bosnia to get six new U.S.-built helicopters for $74.9 million",
+"U.S. buys $81M of Canadian-developed lotion against nerve gas"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 11
+"gemini-3.1-flash-lite": 12
 },
 "exhausted": {},
 "models": {
@@ -3295,36 +3289,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "f31cb6b8e5d7",
-"source": "The Atlantic",
-"fa_title": "تنش‌های داخلی در اسرائیل همزمان با آغاز به کار دولت جدید",
-"paras": [
-"در حالی که گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، برای گفتگو درباره برنامه هسته‌ای ایران و آینده غزه به دیدار دونالد ترامپ رفته، ناآرامی‌های داخلی ناشی از اعتراضات هواداران بنیامین نتانیاهو، آغاز به کار دولت او را تحت‌الشعاع قرار داده است.",
-"در جریان تظاهرات اخیر در تل‌آویو، حامیان نتانیاهو با مسدود کردن بزرگراه «آیالون»، اقدام به حمله به خودروهای شهروندان عرب کردند. این خشونت‌ها منجر به زخمی شدن ۵ نیروی پلیس و حمله به چندین راننده عرب شد که با محکومیت‌های گسترده روبرو شده است."
-],
-"fingerprint": "945757704f8106637e17ce776fd0b7e28ae448cc0111a6adcbb4475a5306bbc1"
-},
-{
-"id": "8be3613b6136",
-"source": "Arab News",
-"fa_title": "حملات موشکی روسیه به کی‌یف و زاپوریژیا",
-"paras": [
-"نیروهای روسیه در حمله‌ای موشکی به پایتخت اوکراین، زیرساخت‌ها و مناطق مسکونی کی‌یف را هدف قرار دادند که منجر به کشته شدن دست‌کم یک نفر و زخمی شدن شش تن دیگر شد.",
-"همزمان در شهر زاپوریژیا، حملات سه ساعته روسیه به کشته شدن شش نفر انجامید. این شهر که در نزدیکی خط مقدم جبهه قرار دارد، در هفته‌های اخیر شاهد تشدید درگیری‌ها بوده است."
-],
-"fingerprint": "892a069e3f215c040017c2b2962e1c8d2979188d8a1adc9303713a8ebbc1f4ba"
-},
-{
-"id": "77ba9d0b1441",
-"source": "Haaretz",
-"fa_title": "وعده رئیس پلیس اسرائیل برای برخورد با عاملان خشونت علیه اعراب",
-"paras": [
-"دنی لوی، رئیس پلیس اسرائیل، در نخستین اظهارات عمومی خود پس از اعتراضات اخیر علیه دولت گادی آیزنکوت، وعده داد که با عاملان خشونت علیه شهروندان عرب، خبرنگاران و نیروهای پلیس برخورد قاطع خواهد کرد.",
-"وی در دیدار با ۱۷ تن از رهبران شهرداری‌های عرب، بر همکاری نزدیک‌تر برای حفاظت از شهروندان عرب و مقابله با تظاهرکنندگان خشن تأکید کرد."
-],
-"fingerprint": "a958c2b52d8485e03e8b3425416fb648934bfc51c64742065409da8018dbe4ea"
-},
 {
 "id": "1007da4798cc",
 "source": "Al Jazeera",
@@ -3924,6 +3888,39 @@
 "علاوه بر تقویت بدنه، این قرارداد شامل ارتقای قابلیت‌های «بلاک ۴» برای بهبود حسگرها، تسلیحات جدید و سیستم‌های جنگ الکترونیک است. با توجه به تحویل بیش از ۱۴۲۰ فروند اف-۳۵ به ۲۰ کشور، ارتقای ناوگان موجود به یکی از حوزه‌های اصلی فعالیت‌های دفاعی تبدیل شده است."
 ],
 "fingerprint": "4a18d888bbb58dba9007c07c93dd5e73d7943ed61461fb6aaa75125bb5841058"
+},
+{
+"id": "1f623d5f3c14",
+"source": "Naval News",
+"fa_title": "ایتالیا ششمین مین‌روب ساحلی نسل جدید خود را سفارش داد",
+"paras": [
+"کنسرسیوم موقت متشکل از شرکت‌های اینترمایرین و لئوناردو، الحاقیه‌ای را برای تأمین ششمین شناور مین‌روب ساحلی نسل جدید (CNG-C) برای نیروی دریایی ایتالیا امضا کردند. این قرارداد در ادامه توافق پایه ژوئیه ۲۰۲۴ منعقد شده که شامل خرید پنج شناور قطعی و گزینه‌هایی برای سه فروند دیگر بود. اکنون با فعال شدن این گزینه، دو شناور دیگر از این کلاس باقی مانده است.",
+"این شناورها که در کارخانه کشتی‌سازی اینترمایرین در لا اسپتزیا ساخته می‌شوند، دارای بدنه کامپوزیتی فایبرگلاس با ضخامت بالا و ویژگی‌های غیرمغناطیسی هستند که برای عملیات در میدان‌های مین طراحی شده‌اند. طول این شناورها حدود ۶۳ متر و جابجایی آن‌ها ۱۳۰۰ تن است. لئوناردو مسئولیت تأمین سامانه رزمی یکپارچه شامل سونارهای پیشرفته، سامانه‌های فرماندهی و کنترل و تسلیحات دفاعی را بر عهده دارد.",
+"این مین‌روب‌ها علاوه بر عملیات خنثی‌سازی مین، برای حفاظت از زیرساخت‌های حیاتی زیردریایی مانند خطوط لوله و شبکه‌های داده نیز به کار گرفته خواهند شد. این پروژه بخشی از برنامه نوسازی ناوگان نیروی دریایی ایتالیا برای جایگزینی مین‌روب‌های قدیمی کلاس لریچی و گائتا است و بر فلسفه عملیاتی «استفاده از پهپاد در صورت امکان و حضور خدمه در صورت ضرورت» تأکید دارد."
+],
+"fingerprint": "69c097edd4f5a0bcadb24a5b1ead021a77e82a17e20174a55afb6bcecb3c3675"
+},
+{
+"id": "ab23344f5daa",
+"source": "Defence Blog",
+"fa_title": "خرید شش بالگرد نظامی آمریکایی توسط بوسنی و هرزگوین",
+"paras": [
+"بوسنی و هرزگوین در قراردادی به ارزش ۷۴.۹ میلیون دلار، شش فروند بالگرد جدید AW119 از شرکت لئوناردو خریداری می‌کند. این معامله که از طریق برنامه فروش نظامی خارجی آمریکا انجام شده، بزرگ‌ترین سرمایه‌گذاری تاریخ نیروهای مسلح بوسنی در حوزه بالگردی محسوب می‌شود و شامل قطعات یدکی، تجهیزات پشتیبانی زمینی و آموزش خلبانان است.",
+"طبق اعلام مقامات دفاعی بوسنی، تحویل این بالگردها که نخستین بالگردهای کاملاً نو در تاریخ این کشور هستند، احتمالاً در اواخر سال ۲۰۲۷ یا اوایل ۲۰۲۸ آغاز خواهد شد. این بالگردها جایگزین ناوگان فرسوده و قدیمی بوسنی، شامل مدل‌های بازمانده از دوران شوروی و بالگردهای سبک قدیمی خواهند شد.",
+"بالگردهای AW119Kx انتخابی بوسنی، تک‌موتوره بوده و قابلیت حمل ۶ مسافر را دارند. این قرارداد همچنین شامل آموزش ۱۲ خلبان بوسنیایی در ایالات متحده و تأمین شبیه‌سازهای پرواز است تا این کشور بتواند توانمندی‌های عملیاتی و امدادی نیروهای هوایی خود را ارتقا دهد."
+],
+"fingerprint": "6431e6ec6f3020ad82c8c58b8cc24870c0d9e9424c5c296757d568a077326699"
+},
+{
+"id": "2634b3d6febf",
+"source": "Defence Blog",
+"fa_title": "قرارداد ۸۱ میلیون دلاری ارتش آمریکا برای خرید لوسیون ضد عوامل شیمیایی",
+"paras": [
+"ارتش آمریکا در قراردادی به ارزش ۸۱.۲ میلیون دلار، سفارش خرید لوسیون‌های ضدعفونی‌کننده پوست برای مقابله با عوامل شیمیایی مانند سارین و وی‌اکس (VX) را تمدید کرد. این محصول که با نام RSDL شناخته می‌شود، در بسته‌های کوچک حاوی اسفنج آغشته به محلول عرضه شده و برای نیروهای زمینی، دریایی، هوایی، تفنگداران دریایی و نیروی فضایی آمریکا تأمین می‌شود.",
+"این لوسیون که توسط محققان دفاعی کانادا توسعه یافته، قادر است عوامل شیمیایی را از روی پوست پاک کرده و یا خنثی کند. طبق آزمایش‌های آزمایشگاهی، این محلول ظرف دو دقیقه پس از استفاده عمل می‌کند که برای مقابله با عوامل عصبی که می‌توانند از طریق پوست جذب شوند و در عرض چند دقیقه کشنده باشند، حیاتی است.",
+"این قرارداد که تا دسامبر ۲۰۲۷ معتبر است، بخشی از تلاش‌های گسترده‌تر پنتاگون برای حفاظت از نیروها در برابر تهدیدات شیمیایی محسوب می‌شود. با توجه به گزارش‌های ادعایی درباره استفاده از تسلیحات شیمیایی در جنگ اوکراین، توجه به تجهیزات دفاعی و پاکسازی آلودگی‌های شیمیایی و بیولوژیکی در ارتش آمریکا افزایش یافته است."
+],
+"fingerprint": "fbb79a3d59c374ee9f0246d24ab600eba5f23d4f62bc8895ad5022eb7e08fd51"
 }
 ],
 "uncertain": [
@@ -4668,9 +4665,9 @@
 }
 ],
 "sent_times": [
-1798017393.7033927,
-1798017396.0634243,
-1798017398.4237535
+1798019148.9061332,
+1798019151.565985,
+1798019154.1024187
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
