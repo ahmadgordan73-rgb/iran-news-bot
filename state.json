@@ -1,10 +1,5 @@
 {
 "seen": {
-"fe890667d0d0": 1797770740.6887782,
-"0990c11b460b": 1797770740.6887968,
-"1271dbc2cd67": 1797770745.548704,
-"35523bce63e0": 1797770745.548705,
-"bac62bcb2302": 1797770745.5487056,
 "c68da77b66a7": 1797771654.0799325,
 "5e55de3dafc4": 1797771654.0800464,
 "b92f9c318102": 1797771654.0805683,
@@ -3063,7 +3058,15 @@
 "dbe1a7a154d7": 1798029055.7180145,
 "a505ebab152e": 1798029055.718015,
 "1c3fe719aed6": 1798029055.718016,
-"bb2b2c2a1bcc": 1798029055.7180166
+"bb2b2c2a1bcc": 1798029055.7180166,
+"862ebb624f2f": 1798029949.1187615,
+"6bfd95f0bd15": 1798029949.1187625,
+"10aaaa01c7a0": 1798029949.118763,
+"d16c87a7631f": 1798029949.1187634,
+"64e7cb88d20f": 1798029949.1187637,
+"7e0eb3992ef6": 1798029949.1187644,
+"6bd5a29c1860": 1798029949.1187649,
+"04b7e9c6911f": 1798029949.118765
 },
 "pending": [
 {
@@ -3124,6 +3127,36 @@
 "lang": "انگلیسی",
 "added": 1798026349.2941,
 "rank": 7,
+"priority": "normal"
+},
+{
+"id": "04b7e9c6911f",
+"url": "https://www.timesofisrael.com/bus-drivers-healthcare-workers-strike-in-protest-of-spiraling-anti-arab-violence/",
+"title": "Bus drivers, healthcare workers strike in protest of spiraling anti-Arab violence",
+"summary": "Driver Bahagat Bibar remains hospitalized after he was pelted with rocks by teens in Haifa; medical workers pause work for an hour to protest attacks in hospitals, clinics, wider society",
+"ts": 1798028553.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798029949.1187558,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "10aaaa01c7a0",
+"url": "https://www.military.com/video/russian-strike-kills-nine-people-in-ukraine-s-zaporizhzhia",
+"title": "Russian Strike Kills Nine People in Ukraine's Zaporizhzhia",
+"summary": "Nine people were killed and nine others injured in Russian strikes on Zaporizhzhia late Tuesday, Ukraine’s State Emergency Service said.",
+"ts": 1798029370,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-073436.png",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1798029949.1187599,
+"rank": 1,
 "priority": "normal"
 }
 ],
@@ -3297,7 +3330,7 @@
 "gemini-3.1-flash-lite": 21,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
-"gemini-3.5-flash-lite": 4
+"gemini-3.5-flash-lite": 5
 },
 "exhausted": {
 "gemini-3.8-flash": true
