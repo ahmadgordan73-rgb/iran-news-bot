@@ -1,7 +1,5 @@
 {
 "seen": {
-"a0a29aae0339": 1797776141.7659547,
-"70e92445dc39": 1797776141.7664862,
 "0d7c4ca92606": 1797776190.6231606,
 "0cecb116fcb1": 1797776190.6231613,
 "e6555096f5ac": 1797776190.623162,
@@ -3084,7 +3082,26 @@
 "25eac799c9ab": 1798034466.0015821,
 "f6a940ae629d": 1798034466.0015824,
 "07cebb25b9fc": 1798034466.0015826,
-"ffda376cab73": 1798034466.001583
+"ffda376cab73": 1798034466.001583,
+"3fcf0c584459": 1798035364.2758985,
+"257bb4a2736a": 1798035364.2758992,
+"ff32e16bce2d": 1798035364.2758996,
+"032cbb5c3d6b": 1798035364.2759006,
+"4ace9ec9c178": 1798035364.2759008,
+"6f149c58ab7c": 1798035364.275901,
+"5749f6e047a6": 1798035364.275902,
+"73bad211d283": 1798035364.2759027,
+"d66b2519507b": 1798035364.2759032,
+"fc9960e11710": 1798035364.2759035,
+"271086904f5b": 1798035364.2759037,
+"d1cb34b8ae37": 1798035364.275904,
+"47e992cc65dd": 1798035364.275904,
+"f7d02f7c0aac": 1798035364.2759042,
+"de67969dbae1": 1798035364.2759044,
+"7ea44fc7714c": 1798035364.2759051,
+"80b7a3199ff6": 1798035364.2759051,
+"97b2cd0746db": 1798035364.2759056,
+"a92122444f93": 1798035364.275906
 },
 "pending": [
 {
@@ -3266,6 +3283,36 @@
 "added": 1798032685.6203232,
 "rank": 13,
 "priority": "normal"
+},
+{
+"id": "5749f6e047a6",
+"url": "https://nypost.com/2026/12/23/us-news/pete-hegseth-blasts-tucker-carlson-after-far-right-figure-suggests-pentagon-chiefs-wife-took-bribe/",
+"title": "Hegseth blasts Tucker Carlson after far-right figure suggests Pentagon chief’s wife took bribe from pro-Israel billionaire: ‘Shameless smear’",
+"summary": "War Secretary Pete Hegseth hit out at former Fox News host Tucker Carlson early Wednesday after the far-right commentator claimed his onetime colleague favored a “radical escalation” of military action against Iran and questioned the relationship between Hegseth’s wife and Israeli-American billionaire Miriam Adelson.",
+"ts": 1798034642,
+"date_verified": true,
+"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fconservative-political-commentator-tucker-111941067.jpg?w%3D1024",
+"source": "New York Post",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1798035364.275893,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "3fcf0c584459",
+"url": "https://www.arabnews.com/middle-east/israeli-strikes-kill-5-people-in-gaza-3017541",
+"title": "Israeli strikes kill 5 people in Gaza",
+"summary": "Israeli military strikes in Gaza have resulted in the deaths of five individuals, as reported by Gaza’s Health Ministry. The action is part of ongoing operations targeting militants.",
+"ts": 1798035061.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1798035364.2758968,
+"rank": 1,
+"priority": "normal"
 }
 ],
 "ready": [
@@ -3418,7 +3465,7 @@
 "gemini-3.1-flash-lite": 24,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
-"gemini-3.5-flash-lite": 7,
+"gemini-3.5-flash-lite": 8,
 "gemini-3.5-flash": 1
 },
 "exhausted": {
