@@ -1,20 +1,5 @@
 {
 "seen": {
-"e5d66df66f17": 1797774336.4160576,
-"1245993d29d3": 1797774337.7417197,
-"4b8d75a9df4d": 1797774337.741721,
-"f7454a23d2e8": 1797774337.7417219,
-"24d343da2090": 1797774337.7417223,
-"e3caa5e9623e": 1797774337.7417226,
-"2deefea0c08d": 1797774337.7417233,
-"72fb5afd0f5a": 1797774337.741724,
-"003e9599f609": 1797774337.7417245,
-"91c3616330b6": 1797774337.741725,
-"807d3675d21d": 1797774337.7417252,
-"91de73637e1e": 1797774337.7417254,
-"e3fde501147d": 1797774337.7417257,
-"f82da123884d": 1797774337.7417262,
-"b45c05ac887f": 1797774337.7417264,
 "e1d5cf2d1bac": 1797775279.4354117,
 "648953dd03d2": 1797775279.4354126,
 "7934c1d5e9d7": 1797775279.435413,
@@ -3079,7 +3064,16 @@
 "1eae24b131d8": 1798032685.62033,
 "8924d96f70ee": 1798032685.6203303,
 "f91c2b93a785": 1798032685.6203306,
-"e6c3d53bbdb3": 1798032685.620331
+"e6c3d53bbdb3": 1798032685.620331,
+"4674b9bede87": 1798033544.699416,
+"b9a13cb7a3de": 1798033544.6994464,
+"3128d3cdfc4c": 1798033545.8864152,
+"780bab21665e": 1798033545.886417,
+"311a47df3e7b": 1798033545.8864174,
+"6295dc93b1b5": 1798033545.8864179,
+"c72a41f16b0f": 1798033545.886418,
+"e06316a9ff88": 1798033545.886418,
+"7d090aea029e": 1798033545.8864186
 },
 "pending": [
 {
@@ -3414,79 +3408,33 @@
 "added": 1798032685.6203232,
 "rank": 13,
 "priority": "normal"
+},
+{
+"id": "6295dc93b1b5",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/hezbollah-supporters-cripple-traffic-in-beirut-with-roadblock-protests?traffic_source=rss",
+"title": "Hezbollah supporters cripple traffic in Beirut with roadblock protests",
+"summary": "Beirut is gripped by mounting unrest, with roadblocks, burning tires and escalating political tensions",
+"ts": 1798032468,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1798033545.88641,
+"rank": 0,
+"priority": "normal",
+"update_of": "1191df1ac9ee",
+"previous_post": {
+"id": "1191df1ac9ee",
+"fa_title": "گسترش اعتراضات خیابانی حزب‌الله در سراسر لبنان",
+"paras": [
+"حامیان حزب‌الله با گسترش دامنه تظاهرات ضد دولتی، جاده‌های متعددی را در سراسر لبنان مسدود کردند. این گروه خواستار لغو ممنوعیت فعالیت‌های نظامی خود و محاکمه متهمان به قاچاق مواد منفجره است.",
+"تنش‌ها در لبنان پس از کشته شدن یکی از هواداران حزب‌الله در جریان تظاهرات روز یکشنبه به‌شدت افزایش یافته است."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "3023acd96d8e",
-"url": "https://www.haaretz.com/israel-news/israel-security/2026-12-23/ty-article/.premium/two-couples-move-into-egypt-border-outpost-as-part-of-negev-settlement-push/000001a2-a1eb-de81-a5e2-a1eb7e390000",
-"title": "Israel establishes first 'security settlement' near Egypt, part of broader Negev initiative",
-"summary": "The two couples have been drafted into the Border Police reserves and are living in temporary structures at the outpost, which the IDF describes as a 'security point.' The original plan envisioned about 11 such points along the Egyptian border",
-"ts": 1798030536,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-a1eb-de81-a5e2-a1eb7fa50000/ce/49/7f6e41234dd787db0cb3dbb533c2/433978.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798031743.8301866,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "ایجاد نخستین «شهرک امنیتی» اسرائیل در نزدیکی مرز مصر",
-"paras": [
-"اسرائیل در چارچوب طرح توسعه نقب، نخستین «شهرک امنیتی» خود را در منطقه نیتزانا در نزدیکی مرز مصر و در ۴۵ کیلومتری جنوب رفح احداث کرد.",
-"دو زوج اسرائیلی در این نقطه مستقر شده‌اند که ارتش اسرائیل آن را یک «نقطه امنیتی» توصیف می‌کند. طبق برنامه‌ریزی اولیه، قرار است ۱۱ نقطه مشابه در امتداد مرز مصر ایجاد شود و ساکنان آن به عنوان نیروهای ذخیره پلیس مرزی فعالیت کنند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "10aaaa01c7a0",
-"url": "https://www.military.com/video/russian-strike-kills-nine-people-in-ukraine-s-zaporizhzhia",
-"title": "Russian Strike Kills Nine People in Ukraine's Zaporizhzhia",
-"summary": "Nine people were killed and nine others injured in Russian strikes on Zaporizhzhia late Tuesday, Ukraine’s State Emergency Service said.",
-"ts": 1798029370,
-"date_verified": true,
-"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-073436.png",
-"source": "Military.com",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1798029949.1187599,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "حمله روسیه به زاپروژیا با ۹ کشته و مجروح",
-"paras": [
-"سازمان خدمات اضطراری اوکراین اعلام کرد که در پی حملات روسیه به منطقه زاپروژیا در اواخر سه‌شنبه، ۹ نفر کشته و ۹ نفر دیگر زخمی شدند.",
-"این حمله بخشی از درگیری‌های مداوم در مناطق تحت کنترل اوکراین است که منجر به تلفات غیرنظامی شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "407598da51a7",
-"url": "https://nypost.com/2026/12/23/us-news/trump-balks-at-signing-ai-chip-export-restrictions-bill-warns-of-large-scale-trade-war/",
-"title": "Trump balks at signing AI chip export restrictions bill, warns of ‘large-scale trade war’",
-"summary": "President Trump has warned that legislation overwhelmingly passed by Congress that cracks down on the transfer of artificial intelligence chips and chipmaking equipment overseas will “likely cause a large-scale trade war, and worse.” Trump made his first public comment on the Export Controls Modernization Act, which both the House and Senate approved without opposition, in...",
-"ts": 1798030443,
-"date_verified": true,
-"img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Ftrump-ai-chips-export-bill-comp-2.jpg?quality%3D90%26strip%3Dall",
-"source": "New York Post",
-"country": "آمریکا",
-"lang": "انگلیسی",
-"added": 1798030873.4507627,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "مخالفت ترامپ با لایحه محدودیت صادرات تراشه‌های هوش مصنوعی به چین",
-"paras": [
-"دونالد ترامپ در مصاحبه‌ای با وال‌استریت ژورنال، نسبت به تصویب «قانون مدرن‌سازی کنترل‌های صادراتی» ابراز نگرانی کرد و هشدار داد که این اقدام می‌تواند منجر به یک جنگ تجاری گسترده شود. این لایحه که صادرات تراشه‌های هوش مصنوعی به چین را محدود می‌کند، بدون مخالفت در مجلس نمایندگان و سنا تصویب شده است.",
-"ترامپ با بیان اینکه بازار تراشه در حال سقوط است، نگران است که چین در واکنش به این قانون، از خرید محصولات کشاورزی آمریکا خودداری کند. وی پیشنهاد کرد که محدودیت‌ها تنها باید بر تراشه‌های پیشرفته و استراتژیک مانند «بلک‌ول» انویدیا متمرکز باشد و سایر محصولات همچنان به چین صادر شوند.",
-"این لایحه در واکنش به گزارش‌هایی مبنی بر دور زدن تحریم‌ها و انتقال تراشه‌های انویدیا به چین از طریق شرکت‌های واسطه مطرح شده است. با این حال، ترامپ هنوز به طور رسمی اعلام نکرده که آیا قصد وتوی این مصوبه را دارد یا خیر، هرچند کنگره می‌تواند پیش از پایان دوره فعلی در ۳ ژانویه، برای لغو وتوی احتمالی اقدام کند."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "6d3cbbc0065a",
 "url": "https://www.euronews.com/2026/12/23/finlands-air-force-says-it-shot-down-suspected-drone-over-central-region",
@@ -3537,9 +3485,6 @@
 }
 ],
 "posted_titles": [
-"Tanker hit near Iraq’s Basrah Oil Terminal, UKMTO says",
-"Yemen’s Houthis say Saudi strike kills at least 19 at civilian camp",
-"X-BAT VTOL Stealth Drone’s Engine Test Shows Crucial Design Feature",
 "In first meeting, Trump lauds Eisenkot’s ‘tremendous victory,’ says no immediate plan to attack Iran",
 "Eisenkot contradicts Trump, says they didn't discuss U.S. military aid to Israel",
 "Eisenkot says he and Trump agreed to thwart Iran's chemical weapons program",
@@ -3596,11 +3541,14 @@
 "Israeli bus drivers threaten strike after Arab colleague attacked",
 "Congress mandated that the services install Wi-Fi in the barracks. Here’s where things stand.",
 "EU agrees on roadmap to reset relations with Israel under new Eisenkot government",
-"Video Posted by Ukrainian President Purported to Show First Combat Use of Ukrainian-Made Ballistic Missile"
+"Video Posted by Ukrainian President Purported to Show First Combat Use of Ukrainian-Made Ballistic Missile",
+"Trump balks at signing AI chip export restrictions bill, warns of ‘large-scale trade war’",
+"Israel establishes first 'security settlement' near Egypt, part of broader Negev initiative",
+"Russian Strike Kills Nine People in Ukraine's Zaporizhzhia"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 23,
+"gemini-3.1-flash-lite": 24,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 6
@@ -3628,37 +3576,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "b3d6aa588fef",
-"source": "Arab News",
-"fa_title": "حمله به یک نفتکش در نزدیکی پایانه نفتی بصره",
-"paras": [
-"سازمان عملیات تجارت دریایی بریتانیا اعلام کرد که یک نفتکش در نزدیکی پایانه نفتی بصره در عراق هدف اصابت یک پرتابه ناشناس قرار گرفته است.",
-"طبق گزارش‌های اولیه، این حادثه تلفات جانی یا خسارت زیست‌محیطی به همراه نداشته است."
-],
-"fingerprint": "190fdb8bf5459041e18a7e3187bea12eac3f703f3af70659e2bb8f937976cecf"
-},
-{
-"id": "35acd708caca",
-"source": "The Guardian",
-"fa_title": "انصارالله یمن از حمله هوایی عربستان به یک اردوگاه غیرنظامی خبر داد",
-"paras": [
-"جنبش انصارالله یمن اعلام کرد که در پی حمله هوایی عربستان سعودی به اردوگاه یک گروه اقلیت در حومه صنعا، دست‌کم ۱۹ غیرنظامی جان خود را از دست داده‌اند. سخنگوی این جنبش تأکید کرد که در میان قربانیان این حادثه، ۱۲ کودک، سه زن و یک زن سالخورده دیده می‌شوند و ۳۵ نفر دیگر نیز مجروح شده‌اند.",
-"در واکنش به این حمله، انصارالله یمن از انجام سه عملیات تلافی‌جویانه علیه تأسیسات انرژی عربستان خبر داده است. به دنبال انتشار این اخبار، قیمت جهانی نفت با افزایش مواجه شد."
-],
-"fingerprint": "1d98798cef4d1aeceb0ba05574b5bf11621546afdb8a9d7865f914339bbb3dcb"
-},
-{
-"id": "7e5f0ef31dcc",
-"source": "The War Zone",
-"fa_title": "کشف ویژگی طراحی در پهپاد عمودپرواز X-BAT در جریان تست موتور",
-"paras": [
-"نخستین نمونه اولیه پهپاد رزمی عمودپرواز X-BAT ساخت شرکت Shield AI، دور نخست تست‌های موتور خود را در وضعیت عمودی روی تریلر پرتاب و بازیابی پشت سر گذاشت. تصاویر منتشر شده از این آزمایش، وجود یک ورودی هوای کمکی (auxiliary intake) در بخش بالایی بدنه این پهپاد بدون دم را آشکار کرد.",
-"طبق اعلام شرکت سازنده، این ورودی هوای کمکی برای تأمین جریان هوای کافی به موتور در سرعت‌های پایین و زوایای حمله خاص طراحی شده است. این پهپاد برای برخاست و فرود عمودی از وضعیت دم‌نشین (tail-sitting) طراحی شده و فاقد ارابه فرود است که باعث کاهش وزن و فضای اشغالی می‌شود.",
-"این پهپاد از موتور توربوفن F110 با نازل خروجی بردار رانش بهره می‌برد که از فناوری‌های توسعه‌یافته در دهه ۹۰ میلادی الهام گرفته است. شرکت Shield AI اکنون در حال آماده‌سازی برای مرحله بعدی آزمایش‌هاست که شامل تست پرواز آزاد پهپاد در حالی است که با یک جرثقیل بزرگ معلق نگه داشته شده است."
-],
-"fingerprint": "883bc012a75c5412fe744721ddccb7edadcccd100cee1dc50944d54d91d85d2f"
-},
 {
 "id": "2661839d194c",
 "source": "Times of Israel",
@@ -4256,6 +4173,37 @@
 "جزئیات بیشتری درباره نوع موشک یا محل دقیق عملیات در متن منتشر شده ارائه نشده است."
 ],
 "fingerprint": "a2914f9bab1e3f103615d5d299bed0a07666835a82dc8b8f0bef3cc01afa487c"
+},
+{
+"id": "407598da51a7",
+"source": "New York Post",
+"fa_title": "مخالفت ترامپ با لایحه محدودیت صادرات تراشه‌های هوش مصنوعی به چین",
+"paras": [
+"دونالد ترامپ در مصاحبه‌ای با وال‌استریت ژورنال، نسبت به تصویب «قانون مدرن‌سازی کنترل‌های صادراتی» ابراز نگرانی کرد و هشدار داد که این اقدام می‌تواند منجر به یک جنگ تجاری گسترده شود. این لایحه که صادرات تراشه‌های هوش مصنوعی به چین را محدود می‌کند، بدون مخالفت در مجلس نمایندگان و سنا تصویب شده است.",
+"ترامپ با بیان اینکه بازار تراشه در حال سقوط است، نگران است که چین در واکنش به این قانون، از خرید محصولات کشاورزی آمریکا خودداری کند. وی پیشنهاد کرد که محدودیت‌ها تنها باید بر تراشه‌های پیشرفته و استراتژیک مانند «بلک‌ول» انویدیا متمرکز باشد و سایر محصولات همچنان به چین صادر شوند.",
+"این لایحه در واکنش به گزارش‌هایی مبنی بر دور زدن تحریم‌ها و انتقال تراشه‌های انویدیا به چین از طریق شرکت‌های واسطه مطرح شده است. با این حال، ترامپ هنوز به طور رسمی اعلام نکرده که آیا قصد وتوی این مصوبه را دارد یا خیر، هرچند کنگره می‌تواند پیش از پایان دوره فعلی در ۳ ژانویه، برای لغو وتوی احتمالی اقدام کند."
+],
+"fingerprint": "bc659d9536ad7f930a1f41506962aab90fc4c3576f31268e9e3931ccddc6ae33"
+},
+{
+"id": "3023acd96d8e",
+"source": "Haaretz",
+"fa_title": "ایجاد نخستین «شهرک امنیتی» اسرائیل در نزدیکی مرز مصر",
+"paras": [
+"اسرائیل در چارچوب طرح توسعه نقب، نخستین «شهرک امنیتی» خود را در منطقه نیتزانا در نزدیکی مرز مصر و در ۴۵ کیلومتری جنوب رفح احداث کرد.",
+"دو زوج اسرائیلی در این نقطه مستقر شده‌اند که ارتش اسرائیل آن را یک «نقطه امنیتی» توصیف می‌کند. طبق برنامه‌ریزی اولیه، قرار است ۱۱ نقطه مشابه در امتداد مرز مصر ایجاد شود و ساکنان آن به عنوان نیروهای ذخیره پلیس مرزی فعالیت کنند."
+],
+"fingerprint": "22a761e60675dc561f269207b9c02983d3298e4350a24751a60b1562b15ec58e"
+},
+{
+"id": "10aaaa01c7a0",
+"source": "Military.com",
+"fa_title": "حمله روسیه به زاپروژیا با ۹ کشته و مجروح",
+"paras": [
+"سازمان خدمات اضطراری اوکراین اعلام کرد که در پی حملات روسیه به منطقه زاپروژیا در اواخر سه‌شنبه، ۹ نفر کشته و ۹ نفر دیگر زخمی شدند.",
+"این حمله بخشی از درگیری‌های مداوم در مناطق تحت کنترل اوکراین است که منجر به تلفات غیرنظامی شده است."
+],
+"fingerprint": "f9eeb7be68cc824610a54b9e9e5c58cbd7929d6cd2be346f9922dbdc616cfe17"
 }
 ],
 "uncertain": [
@@ -5000,9 +4948,9 @@
 }
 ],
 "sent_times": [
-1798031823.382804,
-1798031825.7279465,
-1798031828.0804448
+1798033546.3935196,
+1798033548.8076844,
+1798033551.162483
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
