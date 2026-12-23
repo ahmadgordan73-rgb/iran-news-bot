@@ -3020,12 +3020,14 @@
 "81cf86a668b6": 1798009284.5530365,
 "c91887d1fa08": 1798009284.5530367,
 "be64ebbf4466": 1798009284.5530372,
-"594d5262613f": 1798009284.5530374
+"594d5262613f": 1798009284.5530374,
+"3e97da6f6394": 1798010142.1153574,
+"f04a52300bf9": 1798010142.115359,
+"0e5c82cca33d": 1798010142.1153595
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
 "Navy's MQ-25A Stingray Aircraft Makes Historic Flight",
 "UN refugee agency issues urgent Yemen appeal",
 "Hegseth summoned to answer for Iran war when Democrats take Senate control",
@@ -3084,11 +3086,12 @@
 "Drones launched on Russia's orders caused Serbia explosives factory blast, report says",
 "UAE condemns Israeli politicians’ racist remarks amid surge in anti-Arab violence",
 "Hezbollah supporters block many roads in Lebanon’s Beirut",
-"Syria wants Assad regime to face justice, but returns from Russia unlikely"
+"Syria wants Assad regime to face justice, but returns from Russia unlikely",
+"US military kills two people in strike on alleged drug boat in Caribbean"
 ],
 "usage": {
 "day": "2026-12-22",
-"gemini-3.1-flash-lite": 118,
+"gemini-3.1-flash-lite": 120,
 "gemini-3.5-flash-lite": 5,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 3,
@@ -3120,15 +3123,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "1c71235084ec",
-"source": "New York Times",
-"fa_title": "تلاش نتانیاهو برای تضعیف دولت جدید اسرائیل در آستانه دیدار با ترامپ",
-"paras": [
-"بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل، در آستانه دیدار گادی آیزنکات، جانشین خود، با دونالد ترامپ، رئیس‌جمهور آمریکا، کارزار گسترده‌ای را در رسانه‌های آمریکایی و خیابان‌های اسرائیل برای تضعیف و سرنگونی دولت جدید آغاز کرده است."
-],
-"fingerprint": "babc63a6ca1dba9833ab9026ff529bbd8a6e9db88c46db24c09bec0408c9a643"
-},
 {
 "id": "b6ef053e8454",
 "source": "Department of War",
@@ -3744,6 +3738,17 @@
 "بشار اسد که از زمان فرار با ولادیمیر پوتین دیدار نداشته، تحت محدودیت‌های شدید کرملین قرار دارد و از فعالیت‌های سیاسی یا حضور در انظار عمومی منع شده است. با این حال، دولت دمشق همچنان پیگیری استرداد مقامات سابق را به عنوان بخشی از سیاست خارجی خود برای پاسخگویی به مطالبات عمومی حفظ کرده است، هرچند شانس موفقیت آن در قبال روسیه اندک ارزیابی می‌شود."
 ],
 "fingerprint": "ad2166010acc90c4fcfeb6e33269c602fa3022a952b744bc2e0b7f2d3f869b6d"
+},
+{
+"id": "0e5c82cca33d",
+"source": "Al Jazeera",
+"fa_title": "کشته شدن دو نفر در حمله هوایی ارتش آمریکا به قایق مشکوک در دریای کارائیب",
+"paras": [
+"فرماندهی جنوبی ارتش ایالات متحده اعلام کرد که در جریان یک عملیات نظامی در دریای کارائیب، دو نفر که به ادعای واشنگتن «نارکو-تروریست» بودند، کشته شدند. طبق بیانیه این نهاد، این قایق تندرو در مسیری تردد می‌کرد که توسط قاچاقچیان مواد مخدر استفاده می‌شود و اطلاعات جاسوسی ارتباط آن را با تجارت مواد مخدر تأیید کرده بود.",
+"این حمله چهارمین عملیات از این دست در کمتر از یک هفته گذشته است. بر اساس گزارش‌ها، در مجموع هفت نفر طی هفته اخیر در حملات مشابه ارتش آمریکا در منطقه کارائیب جان باخته‌اند. از زمان آغاز این کارزار در سپتامبر ۲۰۲۵، دست‌کم ۲۵۸ نفر در حملات ارتش آمریکا کشته شده‌اند که دولت دونالد ترامپ آن را بخشی از درگیری مسلحانه با کارتل‌های مواد مخدر توجیه می‌کند.",
+"این حملات با انتقادات گسترده حقوق‌دانان و نهادهای حقوق بشری مواجه شده است. منتقدان و برخی قانون‌گذاران آمریکایی تأکید دارند که قاچاق مواد مخدر یک جرم کیفری است و نه یک اقدام جنگی. پیش‌تر نیز بن سال، کارشناس سازمان ملل، این عملیات‌ها را غیرقانونی و مغایر با حقوق بین‌الملل دریاها و حقوق بشر دانسته و آن‌ها را جنایت علیه بشریت توصیف کرده بود."
+],
+"fingerprint": "8292978bf768f038bf1116c1126567eefc58b96f271ff044180ffb9fbd4cf049"
 }
 ],
 "uncertain": [
@@ -4488,7 +4493,8 @@
 }
 ],
 "sent_times": [
-1798009286.9362445
+1798009286.9362445,
+1798010146.6395426
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
