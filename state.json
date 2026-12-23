@@ -1,16 +1,5 @@
 {
 "seen": {
-"1f8ee09cb0db": 1797768059.4997933,
-"1014e2784e6b": 1797768059.499903,
-"7faac504a97f": 1797768059.499905,
-"65266df5745d": 1797768059.499906,
-"d693c16cc865": 1797768059.4999075,
-"9cac66fb9f9d": 1797768059.49993,
-"19010bda9447": 1797768064.532003,
-"9c7e01e2afb3": 1797768064.532004,
-"b9263877ec80": 1797768064.5320046,
-"19308016a169": 1797768064.532005,
-"19ff5db4dbab": 1797768064.5320058,
 "d9ec41300944": 1797768939.8582969,
 "d21caa68b3f4": 1797768939.8583658,
 "d64c0f5a2b27": 1797768939.8583674,
@@ -3056,7 +3045,15 @@
 "351a395b38da": 1798026349.2941058,
 "fdb8f9b5c033": 1798026349.294106,
 "b4dfede704a8": 1798026349.2941067,
-"60f82169afa9": 1798026349.2941072
+"60f82169afa9": 1798026349.2941072,
+"688a84bc54c8": 1798027257.0513797,
+"04d751342bc0": 1798027264.7982829,
+"52e636001b2f": 1798027264.798284,
+"c7cb1691918e": 1798027264.7982845,
+"78630911af54": 1798027264.798285,
+"deb82b900921": 1798027264.798286,
+"18ec42fa5d23": 1798027264.7982864,
+"fa1e5e617148": 1798027264.7982867
 },
 "pending": [
 {
@@ -3366,85 +3363,6 @@
 ],
 "ready": [
 {
-"id": "7b65d02a312a",
-"url": "https://www.newarab.com/news/nvidia-chips-found-iranian-drones-attacking-us-forces-report",
-"title": "Nvidia chips found in Iranian drones attacking US forces: report",
-"summary": "American-made Nvidia chips have been discovered inside Iranian drones used to attack US military positions in the Middle East, a New York Times investigation has revealed, raising questions over Washington's ability to enforce its technology export restrictions. US intelligence agencies identified the components after examining Iranian drones recovered during the ongoing war on Iran, despite American restrictions on chip sales to Tehran dating back to 1995. The findings have exposed shortcomings in US export controls, with American defence officials and their allies reporting that restricted technology has continued to reach Iran, Russia and China through international commercial networks. The components were designed for commercial applications, including robotics and autonomous machines, rather than specifically for military use. The revelations come amid mounting political pressure on Nvidia and its chief executive, Jensen Huang, over the continued flow of American semiconductor technology to countries subject to US export restrictions. Republican Senator Tom Cotton, chairman of the Senate Intelligence Committee, criticised the reported failure of export controls, describing the discovery as a \"disgusting example\" of the urgent need to strengthen legislation governing semiconductor exports. The US House of Representatives on Monday unanimously approved legislation tightening semiconductor export controls, with 331 lawmakers voting in favour and none against, following unanimous approval in the Senate. However, US President Donald Trump has yet to commit to signing the legislation into law. \"We'll see. We're studying it now. I just got it,\" Trump told reporters at his Mar-a-Lago residence in Florida on Tuesday. According to the investigation, Iranian drones containing American-made chips were used in attacks against US military positions over the past six months. US intelligence agencies identified the Nvidia components in August after examining recovered Iranian drones. Nvidia has rejected the military use of its products by US adversaries, saying it supports efforts to prevent the diversion and misuse of its technology. US semiconductor manufacturer AMD, whose products have also reportedly reached Russia and China despite export restrictions, condemned the unauthorised use of its technology and reaffirmed its commitment to US national security. Huang has acknowledged that chip smuggling takes place and proposed changes to Nvidia's overseas sales model to give the company greater oversight of how its products are used. The findings extend beyond Iran , with US defence officials reporting that Nvidia chips were also discovered inside Russian drones recovered by Ukrainian forces. China's military has also sought access to restricted American chips for hundreds of projects since 2023, according to the investigation. The revelations underscore the difficulties Washington faces in controlling the international movement of American technology as semiconductors become increasingly important to global military capabilities. Speaking at the G20 summit earlier this month, Trump himself described semiconductor chips as a \"modern-day weapon\".",
-"ts": 1798023337.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1798024552.547696,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "کشف تراشه‌های انویدیا در پهپادهای ایرانی مورد استفاده علیه مواضع آمریکا",
-"paras": [
-"تحقیقات نیویورک تایمز نشان می‌دهد تراشه‌های آمریکایی ساخت شرکت انویدیا در پهپادهای ایرانی که علیه مواضع نظامی ایالات متحده در خاورمیانه استفاده شده‌اند، یافت شده است. نهادهای اطلاعاتی آمریکا این قطعات را پس از بررسی پهپادهای بازیابی‌شده شناسایی کردند.",
-"این یافته‌ها چالش‌های واشنگتن در اجرای محدودیت‌های صادرات فناوری به ایران را که از سال ۱۹۹۵ برقرار بوده آشکار کرده است؛ زیرا این تراشه‌ها تجاری بوده و برای استفاده نظامی طراحی نشده بودند. در پی این گزارش‌ها، کنگره آمریکا لایحه‌ای را برای تشدید کنترل‌های صادراتی به تصویب رساند."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "c5f99890b4e2",
-"url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu",
-"title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
-"summary": "The proposed sale comes as renewed fighting between Saudi Arabia and Yemen’s Houthis threatens energy infrastructure and shipping routes linking Asia and Europe.",
-"ts": 1798023036,
-"date_verified": true,
-"img": "https://images.euronews.com/articles/stories/10/04/61/24/1200x675_cmsv2_40038099-9e9a-5b9e-a09d-93ca7941f085-10046124.jpg",
-"source": "Euronews",
-"country": "فرانسه",
-"lang": "انگلیسی",
-"added": 1798023662.4081511,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "موافقت آمریکا با فروش ۱۲ میلیارد دلار سامانه هشدار موشکی به عربستان",
-"paras": [
-"وزارت امور خارجه آمریکا با فروش احتمالی یک سامانه ماهواره‌ای هشدار موشک‌های بالستیک و تجهیزات ارتباطی به ارزش ۱۲ میلیارد دلار به عربستان سعودی موافقت کرد. این تصمیم در پی ازسرگیری حملات موشکی و پهپادی انصارالله یمن اتخاذ شده است.",
-"این سامانه ماهواره‌ای جدید امکان هشدار زودهنگام در برابر تهدیدات بالستیک را برای ریاض فراهم می‌کند. واشنگتن پیشتر نیز با فروش ۹ میلیارد دلار موشک‌های رهگیر پاتریوت PAC-3 MSE به عربستان موافقت کرده بود.",
-"ازسرگیری درگیری‌ها و حملات به تأسیسات بندر جازان و جده عربستان، آتش‌بس ناپایدار یمن را خدشه‌دار کرده و نگرانی‌های بین‌المللی درباره امنیت خطوط کشتیرانی در دریای سرخ را افزایش داده است."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "b351641f4457",
-"url": "https://www.newarab.com/news/qatars-nakilat-assesses-damage-after-lng-tanker-hit-gulf",
-"title": "Qatar's Nakilat assesses damage after an LNG tanker hit in Gulf",
-"summary": "An unidentified object hit and damaged a liquefied natural gas carrier in Gulf waters, the vessel's co-owner Qatari shipping company Nakilat said. Qatar Gas Transport Company, known as Nakilat, said late on Tuesday its LNG carrier Al Shamal had been hit earlier in the day. It said none of its crew members was injured and that it was assessing the extent of the damage and any potential pollution or environmental impact. Al Shamal is 40%-owned by shipping firm Seapeak, according to Seapeak's website. Al Shamal is managed by Seapeak Maritime Glasgow Ltd, according to LSEG data. Nakilat said it was in direct contact with Al Shamal's ship manager to ensure the safety of the crew and was closely monitoring the situation. The number of attacks on commercial vessels has increased as the US has sought to increase pressure on Iran to reach a deal to end the war that began with US-Israeli attacks at the end of February. Also on Tuesday, an unidentified projectile struck the LNG carrier GasLog Greece near Fujairah Anchorage in the United Arab Emirates, its manager said A fire broke out on board the vessel but was quickly extinguished, GasLog said, adding that there were no reported injuries or pollution.",
-"ts": 1798023636.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1798024552.5476985,
-"rank": 2,
-"priority": "normal",
-"update_of": "b3d6aa588fef",
-"previous_post": {
-"id": "b3d6aa588fef",
-"fa_title": "حمله به یک نفتکش در نزدیکی پایانه نفتی بصره",
-"paras": [
-"سازمان عملیات تجارت دریایی بریتانیا اعلام کرد که یک نفتکش در نزدیکی پایانه نفتی بصره در عراق هدف اصابت یک پرتابه ناشناس قرار گرفته است.",
-"طبق گزارش‌های اولیه، این حادثه تلفات جانی یا خسارت زیست‌محیطی به همراه نداشته است."
-]
-},
-"limited_access": true,
-"fa_title": "اصابت پرتابه به یک نفتکش گاز طبیعی قطر در خلیج فارس",
-"paras": [
-"شرکت ناویلات قطر اعلام کرد نفتکش حمل گاز طبیعی «الشمال» در آب‌های خلیج فارس هدف اصابت یک شیء ناشناس قرار گرفته و آسیب دیده است. طبق اعلام این شرکت، هیچ‌یک از خدمه آسیب ندیده‌اند و ارزیابی میزان خسارت و آلودگی احتمالی آغاز شده است.",
-"هم‌زمان، گزارش دیگری از اصابت یک پرتابه ناشناس به نفتکش گازسوز GasLog Greece در نزدیکی بندر فجیره امارات خبر می‌دهد که منجر به آتش‌سوزی کوتاه‌مدت بدون تلفات جانی شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
 "id": "5462d989d9e0",
 "url": "https://www.newarab.com/news/gaza-fears-return-full-scale-war-after-trump-eisenkot-talks",
 "title": "Gaza fears return to full-scale war after Trump-Eisenkot talks",
@@ -3511,9 +3429,6 @@
 }
 ],
 "posted_titles": [
-"Trump says Syria wants Israel to ‘get off their land’",
-"Trump says \"no immediate plan\" for Iran strikes after meeting Eisenkot",
-"Trump backs Israel against Hamas, expects Israeli pullback from Syria",
 "Trump answers questions on Iran, Syria, US aid, and Netanyahu-led protests; Eisenkot silent after brief statement",
 "US warns hostilities with Iran may “escalate rapidly” as Iranian attacks and Hormuz clashes intensify",
 "Reed Announces SASC Hearings to Focus Accountability on Conflict in Iran",
@@ -3570,13 +3485,17 @@
 "Iraq tests new anti-drone weapon system",
 "Israel launches strikes on Lebanon amid Hezbollah protests",
 "Eisenkot says Trump meet focused on Iran nukes, warns use of chemical arms will exact ‘unbearable price’",
-"Trump says Israel will no longer need US military aid after 2028"
+"Trump says Israel will no longer need US military aid after 2028",
+"Nvidia chips found in Iranian drones attacking US forces: report",
+"US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
+"Qatar's Nakilat assesses damage after an LNG tanker hit in Gulf"
 ],
 "usage": {
 "day": "2026-12-23",
 "gemini-3.1-flash-lite": 21,
 "gemini-3.7-flash": 1,
-"gemini-3.6-flash": 1
+"gemini-3.6-flash": 1,
+"gemini-3.5-flash-lite": 1
 },
 "exhausted": {},
 "models": {
@@ -3595,40 +3514,10 @@
 },
 "last_alert": 1797958048.8824255,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "002d42f212bd",
-"source": "Arab News",
-"fa_title": "ترامپ: سوریه خواستار خروج نیروهای اسرائیلی از خاک خود است",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، در اظهاراتی گفت که دولت سوریه خواستار خروج نیروهای نظامی اسرائیل از مناطق تحت کنترل خود است. وی افزود که با لغو تحریم‌های آمریکا، سوریه در وضعیت بهتری قرار گرفته است.",
-"ترامپ همچنین ابراز امیدواری کرد که گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، بتواند روابط مناسبی با دمشق برقرار کند."
-],
-"fingerprint": "3893171afdeead21c1a114ed5f532744b100aa0f6d503190b032d055b567c1aa"
-},
-{
-"id": "4b285f7087b2",
-"source": "Axios",
-"fa_title": "ترامپ: نتانیاهو بدون چراغ سبز آمریکا به ایران حمله نمی‌کرد",
-"paras": [
-"دونالد ترامپ پس از دیدار با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، اعلام کرد که واشنگتن در حال حاضر هیچ برنامه فوری برای اقدام نظامی علیه ایران ندارد. ترامپ همچنین با رد ادعای بنیامین نتانیاهو مبنی بر دستور آماده‌باش برای حمله به ایران، گفت بعید است نتانیاهو بدون چراغ سبز آمریکا چنین اقدامی انجام می‌داد.",
-"آیزنکوت در این دیدار ادعای نتانیاهو مبنی بر اینکه دولت جدید اسرائیل حمله برنامه‌ریزی‌شده به ایران را لغو کرده، تکذیب کرد. ترامپ تأکید کرد که ایران در وضعیت دشواری قرار دارد و واشنگتن در موقعیت قدرتمندی است."
-],
-"fingerprint": "f790cc36eb6bdabe5ab938f4d498e51246a53be2d66d232c3c39e030b9c21d89"
-},
-{
-"id": "0ef9b45779c5",
-"source": "Arab News",
-"fa_title": "حمایت ترامپ از اقدام نظامی اسرائیل علیه حماس در غزه",
-"paras": [
-"دونالد ترامپ پس از دیدار با گادی آیزنکوت، نخست‌وزیر اسرائیل، اعلام کرد در صورتی که حماس از خلع سلاح خودداری کند، از اقدام نظامی اسرائیل علیه این گروه در غزه حمایت خواهد کرد.",
-"رئیس‌جمهور آمریکا همچنین ابراز امیدواری کرد که اسرائیل بخشی از اراضی تحت کنترل خود در سوریه را بازگرداند. این دیدار در اقامتگاه مار-آ-لاگو برگزار شد."
-],
-"fingerprint": "0f40b56e64cf04cbaa175f0fc4e50406747e28828feacaeec9f01689ce266791"
-},
 {
 "id": "ff8495f6a929",
 "source": "Times of Israel",
@@ -4230,6 +4119,37 @@
 "رئیس‌جمهور آمریکا با موفق خواندن وضعیت اقتصادی اسرائیل، تاکید کرد این کشور دیگر نیازی به حمایت‌های مالی واشنگتن ندارد."
 ],
 "fingerprint": "19c81d57629a7eb59242136787e2e4900b458faa731b9e5b486885dbd90cfe2d"
+},
+{
+"id": "7b65d02a312a",
+"source": "The New Arab",
+"fa_title": "کشف تراشه‌های انویدیا در پهپادهای ایرانی مورد استفاده علیه مواضع آمریکا",
+"paras": [
+"تحقیقات نیویورک تایمز نشان می‌دهد تراشه‌های آمریکایی ساخت شرکت انویدیا در پهپادهای ایرانی که علیه مواضع نظامی ایالات متحده در خاورمیانه استفاده شده‌اند، یافت شده است. نهادهای اطلاعاتی آمریکا این قطعات را پس از بررسی پهپادهای بازیابی‌شده شناسایی کردند.",
+"این یافته‌ها چالش‌های واشنگتن در اجرای محدودیت‌های صادرات فناوری به ایران را که از سال ۱۹۹۵ برقرار بوده آشکار کرده است؛ زیرا این تراشه‌ها تجاری بوده و برای استفاده نظامی طراحی نشده بودند. در پی این گزارش‌ها، کنگره آمریکا لایحه‌ای را برای تشدید کنترل‌های صادراتی به تصویب رساند."
+],
+"fingerprint": "e4e041f69458ed72428db62b8005f528973959999f99700b655f55a0a57bd0bc"
+},
+{
+"id": "c5f99890b4e2",
+"source": "Euronews",
+"fa_title": "موافقت آمریکا با فروش ۱۲ میلیارد دلار سامانه هشدار موشکی به عربستان",
+"paras": [
+"وزارت امور خارجه آمریکا با فروش احتمالی یک سامانه ماهواره‌ای هشدار موشک‌های بالستیک و تجهیزات ارتباطی به ارزش ۱۲ میلیارد دلار به عربستان سعودی موافقت کرد. این تصمیم در پی ازسرگیری حملات موشکی و پهپادی انصارالله یمن اتخاذ شده است.",
+"این سامانه ماهواره‌ای جدید امکان هشدار زودهنگام در برابر تهدیدات بالستیک را برای ریاض فراهم می‌کند. واشنگتن پیشتر نیز با فروش ۹ میلیارد دلار موشک‌های رهگیر پاتریوت PAC-3 MSE به عربستان موافقت کرده بود.",
+"ازسرگیری درگیری‌ها و حملات به تأسیسات بندر جازان و جده عربستان، آتش‌بس ناپایدار یمن را خدشه‌دار کرده و نگرانی‌های بین‌المللی درباره امنیت خطوط کشتیرانی در دریای سرخ را افزایش داده است."
+],
+"fingerprint": "0ec86651f895ace50f1a78ecd7e50963caba73b7f7540acd61bf7413fdf5c9bc"
+},
+{
+"id": "b351641f4457",
+"source": "The New Arab",
+"fa_title": "اصابت پرتابه به یک نفتکش گاز طبیعی قطر در خلیج فارس",
+"paras": [
+"شرکت ناویلات قطر اعلام کرد نفتکش حمل گاز طبیعی «الشمال» در آب‌های خلیج فارس هدف اصابت یک شیء ناشناس قرار گرفته و آسیب دیده است. طبق اعلام این شرکت، هیچ‌یک از خدمه آسیب ندیده‌اند و ارزیابی میزان خسارت و آلودگی احتمالی آغاز شده است.",
+"هم‌زمان، گزارش دیگری از اصابت یک پرتابه ناشناس به نفتکش گازسوز GasLog Greece در نزدیکی بندر فجیره امارات خبر می‌دهد که منجر به آتش‌سوزی کوتاه‌مدت بدون تلفات جانی شده است."
+],
+"fingerprint": "b54fed3014281feb128f1106d09ce52ded54523971d8fa5554188e1601de8467"
 }
 ],
 "uncertain": [
@@ -4974,9 +4894,9 @@
 }
 ],
 "sent_times": [
-1798025483.4019117,
-1798025485.9199667,
-1798025488.4385517
+1798027267.5395927,
+1798027269.9233506,
+1798027272.268353
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
