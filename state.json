@@ -1,16 +1,5 @@
 {
 "seen": {
-"ac55cf1a1870": 1797764456.6910956,
-"8cdf8ef37787": 1797764456.691119,
-"11a219aefbfb": 1797764456.691123,
-"04fbeeb97cd9": 1797764456.6911592,
-"bcfd6d9e2350": 1797764456.6911788,
-"aa96a035f4c9": 1797764456.6911798,
-"095935d12d15": 1797764456.6911814,
-"15e62bea4e18": 1797764461.479039,
-"2538a2353170": 1797764461.47904,
-"932b02cfee60": 1797764461.4790409,
-"9dd2c0794afa": 1797764461.479041,
 "7f6c6d12f546": 1797765341.943988,
 "d553e3c456ae": 1797765341.9439888,
 "feaf05747a6d": 1797765341.9439893,
@@ -3056,7 +3045,15 @@
 "ef419bce51b8": 1798022751.9335294,
 "a492525d7e10": 1798022751.9335296,
 "5462d989d9e0": 1798022751.9335299,
-"4f003516ef8c": 1798022751.93353
+"4f003516ef8c": 1798022751.93353,
+"0d76e6c9efa9": 1798023662.4081542,
+"c5f99890b4e2": 1798023662.4081552,
+"1d3bb15e78b2": 1798023662.4081554,
+"52291dc8c65e": 1798023662.4081562,
+"74144b6ffedd": 1798023662.4081564,
+"066e9d2bd42f": 1798023662.4081566,
+"524f57ac58f6": 1798023662.408157,
+"c4cf0e515a30": 1798023662.4081573
 },
 "pending": [
 {
@@ -3186,6 +3183,60 @@
 "lang": "انگلیسی",
 "added": 1798020071.1610556,
 "rank": 5,
+"priority": "normal"
+},
+{
+"id": "066e9d2bd42f",
+"url": "https://www.timesofisrael.com/eisenkot-says-trump-meet-focused-on-iran-nukes-warns-use-of-chemical-arms-will-exact-unbearable-price/",
+"title": "Eisenkot says Trump meet focused on Iran nukes, warns use of chemical arms will exact ‘unbearable price’",
+"summary": "PM says Iranian regime cannot be brought down by airstrikes; warns Hamas 'will not simply disarm, will try to deceive'; calls for Turkey reset, will consult on stance toward Qatar",
+"ts": 1798022574.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798023662.408145,
+"rank": 0,
+"priority": "normal",
+"update_of": "2661839d194c",
+"previous_post": {
+"id": "2661839d194c",
+"fa_title": "ترامپ: برنامه‌ای برای حمله فوری به ایران ندارم",
+"paras": [
+"دونالد ترامپ در نخستین دیدار خود با گادی آیزنکوت، نخست‌وزیر اسرائیل در مار-آ-لاگو، ضمن تمجید از پیروزی او، تأکید کرد که فعلاً برنامه‌ای برای حمله به ایران ندارد. وی همچنین مدعی شد که باور ندارد بنیامین نتانیاهو بدون هماهنگی با آمریکا به ایران حمله می‌کرد.",
+"رئیس‌جمهور آمریکا در این دیدار همچنین پیش‌بینی کرد که اسرائیل سرزمین‌های سوریه را بازپس خواهد داد و مدعی شد که عربستان سعودی به عادی‌سازی روابط با اسرائیل بسیار نزدیک شده است. او همچنین هشدار داد که در صورت عدم خلع سلاح حماس، از عملیات نظامی علیه این گروه حمایت خواهد کرد."
+]
+}
+},
+{
+"id": "c5f99890b4e2",
+"url": "https://www.euronews.com/2026/12/23/us-approves-12-billion-missile-warning-system-deal-for-saudi-arabia-as-houthi-attacks-resu",
+"title": "US approves $12-billion missile warning system deal for Saudi Arabia as Houthi attacks resume",
+"summary": "The proposed sale comes as renewed fighting between Saudi Arabia and Yemen’s Houthis threatens energy infrastructure and shipping routes linking Asia and Europe.",
+"ts": 1798023036,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1798023662.4081511,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "74144b6ffedd",
+"url": "https://www.forbes.com/sites/siladityaray/2026/12/23/china-reportedly-weighs-rare-earth-export-ban-as-trump-expresses-doubts-about-ai-chip-bill/",
+"title": "China Reportedly Weighs Rare Earth Export Ban As Trump Expresses Doubts About AI Chip Bill",
+"summary": "Trump warned the legislation, which Congress unanimously approved earlier this week, could drive chip stocks down “very substantially.”",
+"ts": 1798022757,
+"date_verified": true,
+"img": "https://imageio.forbes.com/specials-images/imageserve/6b2ba5fd48d785cd314945b9/0x0.jpg?width=960&precrop=1736%2C977%2Cx0%2Cy179",
+"source": "Forbes",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1798023662.4081533,
+"rank": 2,
 "priority": "normal"
 }
 ],
@@ -3400,7 +3451,7 @@
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 17,
+"gemini-3.1-flash-lite": 18,
 "gemini-3.7-flash": 1
 },
 "exhausted": {},
