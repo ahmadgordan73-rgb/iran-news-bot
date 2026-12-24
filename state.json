@@ -3132,12 +3132,27 @@
 "1b50075482ed": 1798076819.331269,
 "2c5e510daee8": 1798077661.0055034,
 "2519ed8fea3f": 1798077665.1160932,
-"2994295291a6": 1798077665.116094
+"2994295291a6": 1798077665.116094,
+"2953e00288d0": 1798078554.9607406,
+"d4312363e4a8": 1798078554.960753,
+"60cce6912d65": 1798078554.9607544,
+"81ade09e89e9": 1798078554.9607553,
+"14aa23fdae32": 1798078554.960758,
+"4e69ce0f9a7f": 1798078554.9607594,
+"63c9ddef0935": 1798078554.9609284,
+"1894966e6943": 1798078554.9609294,
+"cc14281c325e": 1798078554.9609299,
+"a67005873777": 1798078554.960935,
+"b01f750e4f46": 1798078554.9609358,
+"fe4d86424352": 1798078554.9609365,
+"ff775c1b921f": 1798078554.9609373,
+"98183f2528e4": 1798078554.9609382,
+"7a7e4d05265b": 1798078558.31089,
+"a45923147418": 1798078558.3108904
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"UN chief decries Gaza babies freezing to death, 1 million trapped in Yemen’s Taiz",
 "Analysis-2027: The year of unfinished wars?",
 "Iran’s navy says another vessel hits mine, catches fire near Hormuz",
 "Spain boycotts 2027 Eurovision contest over Israel’s presence",
@@ -3196,11 +3211,12 @@
 "Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz",
 "Five said killed in strikes across Gaza on Wednesday",
 "Zelensky warned Trump of massive Russian attack before Christmas cease-fire as strikes kill at least 19",
-"Bharat Forge-led consortium is selected for AMCA prototype development"
+"Bharat Forge-led consortium is selected for AMCA prototype development",
+"Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 82,
+"gemini-3.1-flash-lite": 84,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3232,16 +3248,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "f27b444cc9aa",
-"source": "Arab News",
-"fa_title": "هشدار دبیرکل سازمان ملل درباره فاجعه انسانی در غزه و یمن",
-"paras": [
-"آنتونیو گوترش، دبیرکل سازمان ملل، با ابراز نگرانی شدید از وضعیت بحرانی در مناطق درگیری، اعلام کرد که نوزادان در غزه به دلیل سرما جان می‌بازند و یک میلیون نفر نیز در شهر تعز یمن محاصره شده‌اند.",
-"گوترش در آستانه پایان دوره مسئولیت خود، از طرفین درگیر خواست تا با انتخاب صلح، به رنج‌های انسانی پایان دهند. وی تأکید کرد که سرزمین‌های اشغالی فلسطین همچنان شاهد رنج‌های عظیم است و نزدیک به ۱.۴ میلیون نفر در غزه با شرایط دشوار آب و هوایی و سیل دست‌وپنج نرم می‌کنند."
-],
-"fingerprint": "7db291293c23e2c0242368e7a6739a251fc99743a25d2e21561482fd5cbccc50"
-},
 {
 "id": "08d57e7195c9",
 "source": "Al-Monitor",
@@ -3856,6 +3862,15 @@
 "جنگنده امکا یک هواپیمای دو موتوره با وزن متوسط و ویژگی‌های پنهان‌کار است که به محفظه‌های سلاح داخلی و مواد جذب‌کننده رادار مجهز خواهد بود. این جنگنده در کلاس ۲۰ تنی طراحی شده و به حداکثر سرعت ۱.۸ ماخ دست می‌یابد. نیروی هوایی هند قصد دارد حداقل هفت اسکادران از این جنگنده‌ها را به خدمت بگیرد."
 ],
 "fingerprint": "5e58364b666d99e780e6e4ca8677017b0b2f928b11033a645ce7ec941998fd5d"
+},
+{
+"id": "a45923147418",
+"source": "Sky News",
+"fa_title": "آغاز آتش‌بس دو روزه در اوکراین با هشدار متقابل طرفین",
+"paras": [
+"آتش‌بس دو روزه میان روسیه و اوکراین آغاز شده است. با این حال، هر دو طرف نسبت به نقض احتمالی این توافق هشدار داده و تأکید کرده‌اند که در صورت هرگونه تخلف، به آن پاسخ خواهند داد."
+],
+"fingerprint": "016f1a3b81cbf9b3e1975a87dd488640cbe1c1ca6df9c70d70d7dedf15de44cf"
 }
 ],
 "uncertain": [
@@ -4609,7 +4624,8 @@
 }
 ],
 "sent_times": [
-1798077668.1685627
+1798077668.1685627,
+1798078560.900779
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
