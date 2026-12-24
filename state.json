@@ -1,13 +1,5 @@
 {
 "seen": {
-"1dbd4cb3c239": 1797873347.155748,
-"37adc5774305": 1797873347.15575,
-"158ddd48dc6a": 1797873347.1557508,
-"f8ddb9d14096": 1797873347.1557512,
-"f51073870390": 1797873347.1557515,
-"029114c9a84f": 1797873347.155752,
-"3a5347ad3eb8": 1797873347.1557524,
-"8bd977bceff7": 1797873347.1557524,
 "bab559bed11d": 1797874253.350977,
 "c17f16245ced": 1797874253.3509867,
 "e494fa8b1e1f": 1797874253.3509884,
@@ -3042,13 +3034,46 @@
 "7af149f78a2a": 1798131664.6078408,
 "b840be310f5d": 1798131664.607841,
 "e75a1f23f3e4": 1798131664.6078415,
-"a9751cee3740": 1798131664.6078417
+"a9751cee3740": 1798131664.6078417,
+"043880971625": 1798132544.725592,
+"e7d5ba483a6d": 1798132544.7256615,
+"be9d4a3b0a0c": 1798132544.7267623,
+"d74312a57f9b": 1798132544.726764,
+"f9f1d2396496": 1798132551.409895,
+"1d07534d7b53": 1798132551.4098957,
+"bfe514e91da2": 1798132551.4098964,
+"af8aafa067fc": 1798132551.4098973,
+"13abaee8d6c3": 1798132551.4098978,
+"697d772754f5": 1798132551.409898,
+"21adb7dd7570": 1798132551.4098985,
+"09f9db993007": 1798132551.4098988
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "13abaee8d6c3",
+"url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
+"title": "Ukraine: Is there any chance of an extension to the ceasefire?",
+"summary": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks. We discuss this with France 24's Philip Turle and our correspondent in Kyiv, Emmanuelle Chaze.",
+"ts": 1798131671,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/b7b66290-ffba-11f1-902f-dda51d11c6f2/w:1024/p:16x9/EN-20261224-170058-170831-CS.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1798132551.4098933,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "درخواست قدرت‌های اروپایی برای تمدید آتش‌بس در اوکراین",
+"paras": [
+"پنج قدرت اروپایی به همراه اتحادیه اروپا با اشاره به فرصت ایجاد شده توسط آتش‌بس کریسمس در اوکراین، خواستار تمدید دو هفته‌ای این توافق برای پایان دادن به جنگ پنج‌ساله با روسیه شدند. این درخواست در حالی مطرح می‌شود که تحلیلگران در حال بررسی چشم‌اندازهای تداوم این آتش‌بس هستند."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"Iran greenlit Hezbollah protests in Lebanon, pledged support against Israeli intervention - report",
-"France probes Jewish schools over trips to Israeli army bases",
 "Hezbollah pauses protests for Christmas as Lebanon's top church leader backs disarmaming terrorists",
 "Liberman orders sanctions on crypto wallets linked to Iranian terror funding",
 "Projectile hits tanker off Oman, causing several casualties",
@@ -3106,7 +3131,9 @@
 "Two Indian crew missing after tankers struck off Oman coast",
 "Yemen's Houthis seize key peak overlooking besieged city",
 "Iran shows off drone workshops as war threat lingers",
-"Yemen’s foreign ministry condemns attack on gas tanker in Qatar"
+"Yemen’s foreign ministry condemns attack on gas tanker in Qatar",
+"USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
+"First flight for Turkiye’s latest fighter jet"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -3114,7 +3141,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 14
+"gemini-3.1-flash-lite": 16
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3141,27 +3168,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "877c4c4c2223",
-"source": "Jerusalem Post",
-"fa_title": "چراغ سبز ایران به اعتراضات حزب‌الله و هشدار اسرائیل به دولت لبنان",
-"paras": [
-"شبکه یورونیوز به نقل از منابع نزدیک به حزب‌الله مدعی شد ایران به این گروه برای آغاز موج اعتراضات علیه دولت لبنان چراغ سبز نشان داده و تضمین کرده است که در صورت مداخله نظامی اسرائیل، بی‌تفاوت نخواهد ماند. حزب‌الله معتقد است فشارهای خارجی، به‌ویژه از سوی سفیران آمریکا و عربستان، عامل اتخاذ تصمیمات دولت علیه این گروه است و این اعتراضات برای فشار بر کشورهای حامی دولت طراحی شده است.",
-"در پی آشوب‌ها و مسدود شدن ۶ ساعته راه‌های اصلی بیروت، نواف سلام، نخست‌وزیر لبنان، جلسه اضطراری کابینه را تشکیل داد و خواستار اتخاذ تدابیر شدیدتر علیه آشوبگران شد. سمیر جعجع، رهبر حزب نیروهای لبنانی نیز خواستار بازداشت عاملان برهم‌زدن زندگی مردم شد، در حالی که امین شری، نماینده وابسته به حزب‌الله، تداوم اعتراضات در ایام تعطیلات را رد نکرد.",
-"هم‌زمان، روزنامه الشرق‌الوسط گزارش داد که اسرائیل از طریق واسطه‌های آمریکایی و اروپایی به جوزف عون، رئیس‌جمهور لبنان هشدار داده است که اگر حزب‌الله تلاش کند کنترل نهادهای دولتی را در دست بگیرد، عملیات نظامی خود و حملات به ضاحیه بیروت را از سر خواهد گرفت."
-],
-"fingerprint": "e1c95b64faae00c4314a2c3a87f63c81920127d5b93c31e9dd6aad1b9c82755a"
-},
-{
-"id": "25b7f4a67dc7",
-"source": "The New Arab",
-"fa_title": "تحقیق فرانسه درباره حضور دانش‌آموزان مدارس یهودی در پایگاه‌های نظامی اسرائیل",
-"paras": [
-"دولت فرانسه تحقیقاتی اداری را درباره مدارس یهودی دریافت‌کننده بودجه دولتی آغاز کرده است؛ این اقدام پس از افشای گزارش‌هایی صورت گرفت که نشان می‌دهد بیش از ۱۵۰ دانش‌آموز این مدارس از زمان آغاز جنگ در غزه، در پایگاه‌های نظامی ارتش اسرائیل داوطلب شده و در فعالیت‌هایی مانند بسته‌بندی اقلام، تعمیر قطعات تانک و آشنایی با سلاح‌های نظامی شرکت کرده‌اند.",
-"ادوارد جفری، وزیر آموزش فرانسه اعلام کرد بازرسان بررسی خواهند کرد که آیا این برنامه‌ها با همراهی معلمان و در ساعات درسی انجام شده است یا خیر و در صورت اثبات تخلف، مجازات‌هایی اعمال خواهد شد. این سفرها در قالب برنامه‌ای سازمان‌دهی شده توسط آژانس یهود اجرا شده و انتقاد نمایندگان پارلمان فرانسه را به همراه داشته است."
-],
-"fingerprint": "6424aac46edf97a09046d3583b33daee92fa221d4b47c78dcdd7e0ca44dde804"
-},
 {
 "id": "cff86b0dfca7",
 "source": "Jerusalem Post",
@@ -3768,6 +3774,26 @@
 "مقامات یمنی در این بیانیه خواستار توجه جامعه جهانی به امنیت دریانوردی و جلوگیری از اقدامات مشابه در منطقه شدند."
 ],
 "fingerprint": "3b053725923a71a7c3adf02aeb0d99bda6a69c8a83505d20f72dc8f60c6d5223"
+},
+{
+"id": "bfe514e91da2",
+"source": "The War Zone",
+"fa_title": "ارتقای راداری ناوشکن آمریکایی یو‌اس‌اس پینکنی",
+"paras": [
+"عملیات نصب رادار جدید AN/SPY-6(V)4 بر روی ناوشکن کلاس «آرلی برک» با نام «یو‌اس‌اس پینکنی» (USS Pinckney) در کالیفرنیا آغاز شد. این ناوشکن نخستین شناور از این کلاس است که به این سامانه راداری پیشرفته مجهز می‌شود؛ سامانه‌ای که جایگزین رادار قدیمی AN/SPY-1D خواهد شد.",
+"این ارتقا بخشی از برنامه مدرن‌سازی نیروی دریایی آمریکا موسوم به «DDG MOD 2.0» است. علاوه بر رادار جدید، این ناوشکن پیش‌تر به سامانه جنگ الکترونیک AN/SLQ-32(V)7 مجهز شده بود و اکنون سیستم‌های تهویه مطبوع آن نیز برای پشتیبانی از تجهیزات جدید ارتقا می‌یابد.",
+"رادار SPY-6(V)4 که نسخه‌ای کوچک‌تر از رادار دفاع هوایی و موشکی (AMDR) است، از ماژول‌های راداری مستقل (RMA) بهره می‌برد. این فناوری امکان انعطاف‌پذیری عملیاتی بیشتر، قابلیت رهگیری دقیق‌تر در بردهای بلند و افزایش قابلیت اطمینان سیستم را در مقایسه با رادارهای قدیمی فراهم می‌کند."
+],
+"fingerprint": "1cf50c879a960798b36e157ae3c6f54bcf0a99e6bc98aec6644e38bcbb63a8c3"
+},
+{
+"id": "af8aafa067fc",
+"source": "Arab News",
+"fa_title": "نخستین پرواز جنگنده نسل پنجم ترکیه",
+"paras": [
+"جنگنده رادارگریز «کان» (Kaan) که توسط صنایع هوافضای ترکیه توسعه یافته، نخستین پرواز خود را در آنکارا با موفقیت به پایان رساند. این جنگنده دوموتوره، به عنوان جدیدترین دستاورد نظامی ترکیه در حوزه هواپیماهای نسل پنجم شناخته می‌شود."
+],
+"fingerprint": "b2e238ce4a0ff33aa576530fceb988423c842e20358117785af3c1ea5214d5fd"
 }
 ],
 "uncertain": [
@@ -4520,7 +4546,9 @@
 }
 ],
 "sent_times": [
-1798131724.56457
+1798131724.56457,
+1798132594.8261404,
+1798132597.3810682
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
