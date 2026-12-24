@@ -1,8 +1,5 @@
 {
 "seen": {
-"e04ec88e9adc": 1797813070.4146101,
-"ee05d4cd4a97": 1797813070.4146123,
-"3ebbc269a099": 1797813070.4146132,
 "8123446599a4": 1797813963.5280259,
 "7658b6c5bac4": 1797814875.8921044,
 "87e7ac1568e9": 1797814880.7444966,
@@ -3138,10 +3135,38 @@
 "6eade842df45": 1798072255.5269885,
 "7ee24dce6b9c": 1798072257.3603287,
 "17f8b37a1b2d": 1798072257.3603303,
-"ed8030c7538f": 1798072257.3603313
+"ed8030c7538f": 1798072257.3603313,
+"a96d83860a0a": 1798073145.338996,
+"e284b5bcd955": 1798073146.4069731,
+"e5b459dd8e4c": 1798073146.4069748,
+"7af1f7b2dbe5": 1798073146.4069755
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "e5b459dd8e4c",
+"url": "https://www.timesofisrael.com/five-said-killed-in-strikes-across-gaza-on-wednesday/",
+"title": "Five said killed in strikes across Gaza on Wednesday",
+"summary": "Hamas-run health ministry says two of its employees dead; IDF doesn't comment; top Islamic Jihad commander killed in Gaza City Tuesday, military says",
+"ts": 1798071345.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798073146.4069684,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "کشته شدن ۵ نفر در حملات جدید به نوار غزه",
+"paras": [
+"وزارت بهداشت غزه اعلام کرد که در حملات روز چهارشنبه به مناطق مختلف این باریکه، دست‌کم ۵ نفر جان خود را از دست داده‌اند. بر اساس این گزارش، دو تن از قربانیان از کارکنان این وزارتخانه بوده‌اند.",
+"ارتش اسرائیل تاکنون درباره این حملات اظهارنظری نکرده است. این در حالی است که ارتش اسرائیل روز سه‌شنبه از کشته شدن یکی از فرماندهان ارشد جهاد اسلامی در شهر غزه خبر داده بود."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
 "Israel’s Eisenkot to 'study' labelling Qatar an 'enemy state'",
 "Kuwait arrests two suspects over Islamic State, al-Qaeda terrorist plots",
@@ -3206,7 +3231,7 @@
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 72,
+"gemini-3.1-flash-lite": 74,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
