@@ -1,23 +1,5 @@
 {
 "seen": {
-"fc89ddd90156": 1797847256.9419436,
-"2d2fb531c694": 1797847267.464838,
-"2b7205d44080": 1797847267.4648395,
-"2f01208b5409": 1797847267.4648402,
-"e23869ca7e9b": 1797847267.4648407,
-"dfed6c786a17": 1797847267.4648414,
-"e2b7ea8306c7": 1797847267.4648414,
-"a217237287ef": 1797847267.4648418,
-"8c41755982a7": 1797847267.4648426,
-"c06118047b4f": 1797847267.464843,
-"ca0dd439aaea": 1797847267.4648433,
-"f1f461af08f0": 1797847267.4648433,
-"a52569a5e1ff": 1797847267.4648435,
-"b254ca769d39": 1797847267.4648442,
-"ada90bdaa8bc": 1797847267.4648447,
-"d0d3869e3c41": 1797847267.4648454,
-"b634b7fc6823": 1797847267.4648454,
-"9ca05e6281cc": 1797847267.4648461,
 "e362a705a1c5": 1797848151.4414914,
 "f5430df02f12": 1797848151.4414926,
 "c9512424b11b": 1797848151.4414935,
@@ -3108,36 +3090,15 @@
 "0402b7076ee2": 1798105553.894457,
 "e63954cb3fca": 1798105553.8944578,
 "ad0090d62df8": 1798105553.8944585,
-"3c606573fdc1": 1798105553.8944588
+"3c606573fdc1": 1798105553.8944588,
+"5301c71fa6d4": 1798106458.7775154,
+"d0ff18c8abd1": 1798106459.577853,
+"3a0ab1a531ac": 1798106459.5778544,
+"a52778a620e0": 1798106459.5778546
 },
 "pending": [],
-"ready": [
-{
-"id": "3c606573fdc1",
-"url": "https://www.timesofisrael.com/trump-gives-eisenkot-the-reins-on-hamas-checks-him-on-syria-and-leaves-iran-in-a-holding-pattern/",
-"title": "Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern",
-"summary": "New PM seemed overwhelmed by the public elements of his 1st meeting with US president. But a rocky debut doesn't mean the visit wasn't effective, and he has an opportunity to knock Hamas out -- something Netanyahu failed to do",
-"ts": 1798104157.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798105553.8944528,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "تحلیل دیدار ترامپ و آیزنکوت درباره پرونده‌های حماس، سوریه و ایران",
-"paras": [
-"بر اساس گزارش تایمز آو اسرائیل، دونالد ترامپ در نخستین دیدار خود با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، اختیارات مربوط به پرونده حماس را به او واگذار کرده، رویکرد وی در قبال سوریه را کنترل نموده و پرونده ایران را در حالت انتظار باقی گذاشته است.",
-"این گزارش می‌افزاید با وجود اینکه نخست‌وزیر جدید اسرائیل در بخش‌های عمومی نخستین نشست خود با رئیس‌جمهور آمریکا سردرگم به نظر می‌رسید، اما این دیدار می‌تواند فرصتی برای تضعیف حماس فراهم کند."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Polish fighter jets intercept Russian Su-24MR spy plane",
 "SpaceX explains why it slowed Starlink in Ukraine",
 "Italy retires radar-hunting Tornado ECR after nearly 29 years",
 "Nvidia chips found in Iranian drones used to attack US troops in Middle East – NYT",
@@ -3196,13 +3157,14 @@
 "Hezbollah pauses protests for Christmas as Lebanon's top church leader backs disarmaming terrorists",
 "Liberman orders sanctions on crypto wallets linked to Iranian terror funding",
 "Projectile hits tanker off Oman, causing several casualties",
-"Top Syrian official sees possible 'understanding' with Israel under Eisenkot"
+"Top Syrian official sees possible 'understanding' with Israel under Eisenkot",
+"Trump gives Eisenkot the reins on Hamas, checks him on Syria and leaves Iran in a holding pattern"
 ],
 "usage": {
 "day": "2026-12-24",
-"gemini-3.5-flash-lite": 8,
+"gemini-3.5-flash-lite": 9,
 "gemini-3.5-flash": 1,
-"gemini-3.6-flash": 3
+"gemini-3.6-flash": 4
 },
 "exhausted": {},
 "models": {
@@ -3225,17 +3187,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ac11c3d4cde1",
-"source": "Defence Blog",
-"fa_title": "رهگیری هواپیمای جاسوسی روسیه توسط جنگنده‌های لهستان بر فراز دریای بالتیک",
-"paras": [
-"وزیر دفاع لهستان اعلام کرد که جنگنده‌های این کشور یک فروند هواپیمای شناسایی سوخو-۲۴ ام‌آر روسیه را بر فراز دریای بالتیک رهگیری کرده‌اند. این هواپیما در حدود ۷۰ کیلومتری شمال شهر ساحلی کوشالین شناسایی شد.",
-"به گفته مقامات لهستانی، هواپیمای روسی بدون روشن کردن فرستنده (ترانسپوندر) پرواز می‌کرد که این اقدام امنیت ترافیک هوایی غیرنظامی را به خطر انداخته بود. با این حال، تأکید شده است که هواپیمای مذکور وارد حریم هوایی لهستان نشده و در آب‌های بین‌المللی باقی مانده است.",
-"وزیر دفاع لهستان هدف از این پروازهای روسیه را جمع‌آوری اطلاعات درباره فعالیت‌های دفاعی ناتو در جناح شرقی عنوان کرد. این پنجمین مورد از رهگیری هواپیماهای روسی توسط لهستان در ماه دسامبر گزارش شده است که نشان‌دهنده تداوم تنش‌های هوایی در این منطقه است."
-],
-"fingerprint": "d15f3b35c37e88e08c5250536ed4ddf92f1648fad593e69637d691f49873fff5"
-},
 {
 "id": "40088ef4c679",
 "source": "Defence Blog",
@@ -3849,6 +3800,16 @@
 "ترامپ پس از دیدار با آیزنکوت اعلام کرد بر این باور است که اسرائیل زمین‌هایی را به سوریه بازمی‌گرداند و هم‌زمان از رئیس‌جمهور سوریه، الشرع، به عنوان یکی از موفقیت‌های بزرگ در خاورمیانه تمجید کرد."
 ],
 "fingerprint": "3db0575dd0f4cc62861d85001ed7e742c8502271b647ba329763ffdb5207fe7c"
+},
+{
+"id": "3c606573fdc1",
+"source": "Times of Israel",
+"fa_title": "تحلیل دیدار ترامپ و آیزنکوت درباره پرونده‌های حماس، سوریه و ایران",
+"paras": [
+"بر اساس گزارش تایمز آو اسرائیل، دونالد ترامپ در نخستین دیدار خود با گادی آیزنکوت، نخست‌وزیر جدید اسرائیل، اختیارات مربوط به پرونده حماس را به او واگذار کرده، رویکرد وی در قبال سوریه را کنترل نموده و پرونده ایران را در حالت انتظار باقی گذاشته است.",
+"این گزارش می‌افزاید با وجود اینکه نخست‌وزیر جدید اسرائیل در بخش‌های عمومی نخستین نشست خود با رئیس‌جمهور آمریکا سردرگم به نظر می‌رسید، اما این دیدار می‌تواند فرصتی برای تضعیف حماس فراهم کند."
+],
+"fingerprint": "7fed6f2577018be5232926401f6ab2a5319d0ec996fd9cbe9a43ddb3c72bf154"
 }
 ],
 "uncertain": [
@@ -4602,9 +4563,7 @@
 }
 ],
 "sent_times": [
-1798104689.2035441,
-1798105569.8791091,
-1798105572.4410813
+1798106491.0829036
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
