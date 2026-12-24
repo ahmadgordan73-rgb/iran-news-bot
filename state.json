@@ -1,18 +1,5 @@
 {
 "seen": {
-"5a097e76ebb0": 1797894966.627677,
-"fa26c9e68554": 1797894966.6276813,
-"be9f6418eb2d": 1797894966.6276836,
-"7c0c1dbff250": 1797894966.6279945,
-"1b9077dbe150": 1797894966.628123,
-"a0024e6759fa": 1797894970.5190754,
-"5b1f8e9aa8d0": 1797894970.5190763,
-"09bf2b588042": 1797894970.5190768,
-"c214650db678": 1797894970.5190773,
-"5c8e64b890cf": 1797894970.5190778,
-"8429f0c655a8": 1797894970.5190785,
-"a0f52f7a0631": 1797894970.5190792,
-"f105f20b578c": 1797894970.5190797,
 "be23f229908f": 1797895852.125385,
 "4facbe4cb863": 1797895854.830586,
 "b87f2afce229": 1797895854.8305879,
@@ -2981,12 +2968,20 @@
 "243d03b1aca7": 1798152361.102469,
 "eb4ad3281b9b": 1798153266.7367518,
 "b62463dda3d9": 1798153266.736753,
-"ccb6f8acac20": 1798153266.7367535
+"ccb6f8acac20": 1798153266.7367535,
+"cecd6c3ce42c": 1798154163.1955352,
+"be82d99479fa": 1798154163.1955872,
+"ca95e967b79f": 1798154163.195623,
+"5cf4131f85f6": 1798154163.1956239,
+"b629fe67ece3": 1798154166.2521799,
+"477ef8fff164": 1798154166.252181,
+"16ceaffd7793": 1798154166.2521822,
+"003393186bb3": 1798154166.252183,
+"8aefde0bc1fd": 1798154166.2521832
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Somaliland declares annual holiday marking Israel recognition",
 "Argentine court advances landmark crimes against humanity case against Iranian officials",
 "Trees, bells and emergency committees: Christmas in Israel this year",
 "Three Indian crew members injured, two missing in tanker attack off Oman",
@@ -3045,7 +3040,8 @@
 "Iraqi security source denies reported strike on Kataeb Hezbollah stronghold",
 "Trump says weighing whether Cuba military action necessary",
 "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
-"Israeli gunfire injures two Fatah officials in West Bank"
+"Israeli gunfire injures two Fatah officials in West Bank",
+"Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -3053,7 +3049,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 51
+"gemini-3.1-flash-lite": 53
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3081,16 +3077,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "2f1d69bd8524",
-"source": "The New Arab",
-"fa_title": "تعیین روز رسمی شناسایی اسرائیل در صومالی‌لند",
-"paras": [
-"پارلمان منطقه صومالی‌لند به رسمیت شناختن سالگرد برقراری روابط با رژیم صهیونیستی در ۲۶ دسامبر را به عنوان تعطیل رسمی سالانه تصویب کرد که با واکنش منفی دولت سومالی مواجه شده است.",
-"اسرائیل تنها عضو سازمان ملل است که استقلال صومالی‌لند را به رسمیت شناخته و دو طرف اخیراً در گفتگوهای دیپلماتیک بر تقویت همکاری‌های امنیتی و اقتصادی تاکید کرده‌اند."
-],
-"fingerprint": "72972a289df730867229f4aa57ffc10263d3670551b25d3cc219872bc23b7278"
-},
 {
 "id": "981953dcd574",
 "source": "Jerusalem Post",
@@ -3704,6 +3690,17 @@
 "این حادثه در حالی رخ می‌دهد که تنش‌ها در کرانه باختری در پی عملیات‌های نظامی مکرر ارتش اسرائیل در مناطق مختلف این منطقه افزایش یافته است."
 ],
 "fingerprint": "598c6c51f59246f9d340b2748438a445f89736598ec12dad30f1f4f0947a1032"
+},
+{
+"id": "16ceaffd7793",
+"source": "Middle East Eye",
+"fa_title": "نقض توافق ترامپ توسط اسرائیل در محدودسازی کمک‌های ارسالی به غزه",
+"paras": [
+"داده‌های نظامی داخلی اسرائیل نشان می‌دهد که این رژیم برخلاف توافق‌نامه اکتبر ۲۰۲۵ که با میانجی‌گری آمریکا تنظیم شده بود، میزان کمک‌های ارسالی به نوار غزه را به‌شدت کاهش داده است. طبق این توافق، اسرائیل متعهد شده بود روزانه حداقل ۶۰۰ کامیون حامل کمک‌های بشردوستانه و کالاهای تجاری را وارد این منطقه کند.",
+"بر اساس گزارش گاردین که به اسناد نظامی اسرائیل دست یافته است، حجم کمک‌های ورودی به غزه در بازه زمانی ماه مه تا پایان نوامبر، کمتر از دو‌سوم سقف تعیین‌شده در توافق‌نامه بوده است. این توافق که در دوران ریاست‌جمهوری دونالد ترامپ منعقد شده، ورود میانگین ۴۲۰۰ کامیون در هفته را الزامی می‌داند.",
+"این افشاگری نشان‌دهنده شکاف میان تعهدات رسمی اسرائیل در چارچوب طرح‌های دیپلماتیک و عملکرد میدانی ارتش این رژیم در محاصره غزه است. داده‌های مذکور که برای شرکای بین‌المللی تهیه شده، به‌وضوح حاکی از عدم پایبندی تل‌آویو به حداقل‌های توافق‌شده برای ورود اقلام ضروری به این منطقه است."
+],
+"fingerprint": "b0d416f95600e14a737cb88507a2d5648cd813b566e317b43ab67817f52785db"
 }
 ],
 "uncertain": [
@@ -4455,7 +4452,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798154169.1412604
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
