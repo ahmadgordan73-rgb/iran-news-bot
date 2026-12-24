@@ -1,16 +1,5 @@
 {
 "seen": {
-"a976160e89a4": 1797858080.3298683,
-"b08461a24bd1": 1797858080.3298693,
-"3d0e4fed3b6b": 1797858080.3298707,
-"8458cab13fea": 1797858080.3298717,
-"5e07c222f0fb": 1797858080.329872,
-"fad45fea1151": 1797858080.3298726,
-"6b9a607cb388": 1797858080.3298733,
-"c1450955a7c6": 1797858080.329874,
-"6333a6bccfc8": 1797858080.3298745,
-"8877cbca6775": 1797858080.3298748,
-"fb05475b21b5": 1797858080.3298755,
 "3637c29e4522": 1797858944.9580452,
 "39af12373316": 1797858944.9580472,
 "84092c5a8774": 1797858944.9587147,
@@ -3075,7 +3064,17 @@
 "f8c97b06c673": 1798116348.654673,
 "19cb73205b5e": 1798116348.6546743,
 "9745b8a6010b": 1798116348.6546748,
-"8728f22a519b": 1798116348.654675
+"8728f22a519b": 1798116348.654675,
+"477a944a61a1": 1798117261.044841,
+"19ee200e7393": 1798117284.9788368,
+"822d1e4e3b42": 1798117284.9788382,
+"57473c8068c9": 1798117284.9788392,
+"10f7577b7155": 1798117284.9788399,
+"798936bd08ed": 1798117284.97884,
+"8fe7c642002f": 1798117284.9788406,
+"c749764369f6": 1798117284.978841,
+"5ab1cd5a473b": 1798117284.9788413,
+"eb3abb489f44": 1798117284.978842
 },
 "pending": [
 {
@@ -3141,29 +3140,6 @@
 ],
 "ready": [
 {
-"id": "c0d85a862d03",
-"url": "https://www.newarab.com/news/new-basra-tanker-strike-iraq-finds-attacks-came-abroad",
-"title": "New Basra tanker strike as Iraq finds attacks came from abroad",
-"summary": "A new strike hit an oil tanker off Iraq's Gulf coast near Basra on Thursday morning, Iraqi media reported, just as an official investigation concluded that the attacks on oil shipping did not originate from within Iraqi territory . The incident marks a fresh wave of attacks on vessels in Iraqi territorial waters after Iraq's Security Media Cell said at least three tankers were targeted on Wednesday in separate attacks south of Basra port. The UK Maritime Trade Operations (UKMTO) said the strikes had so far caused no casualties and no environmental damage. Security sources, however, said Iraq's oil exports stopped on Wednesday because of the escalating attacks - a serious blow for a country that depends on its southern terminals for the bulk of its revenue. The Basra Provincial Council said a committee set up by Prime Minister Ali al-Zaidi had confirmed that the attacks did not come from inside Iraq, suggesting the source lies beyond the country's borders, though officials have not said where. The inquiry has also become entangled in Iraq's factional politics after Al-Zaidi ordered two committees on Tuesday to investigate the attacks. According to a statement from his office, the first, led by Hadi al-Ameri, was to travel to Iran to establish the causes and motives behind them. But the Iran-backed Badr Organisation, which Ameri leads, denied any contact between him and Iranian officials over the targeting of the tankers. Ameri's media office said on Wednesday that he had not known beforehand that he would be appointed to head a committee to visit Tehran and raise the issue. The surge in shipping attacks over the past two days followed Monday's killing in Iraq of members of Iran's Islamic Revolutionary Guard Corps, which blamed the United States for the deaths. Iraqi authorities confirmed a drone struck a vehicle in the southern governorate of Dhi Qar on Monday. Al-Zaidi, who is backed by Washington, condemned the attack as a \"flagrant violation\" of international law. Iran's consul general in Basra said all four people killed were Iranian nationals and that they were targeted because of their nationality. The Iran-affiliated al-Nujaba Movement also called for the United States to be held accountable for the Dhi Qar strike . The escalation comes as al-Zaidi tries to assert greater centralised state control and curb the influence of powerful Iran-backed armed groups, a push that places him in a delicate position between Washington and Tehran, both of which wield considerable influence in Baghdad. Tensions are also running high elsewhere in the Gulf. Iran's Revolutionary Guards navy said on Thursday that it had destroyed a US GARC autonomous unmanned surface vessel in the Strait of Hormuz. It described this as the fourth US unmanned vessel it had destroyed or seized, accusing the US Navy of using such vessels to guide ships through the southern route of the waterway.",
-"ts": 1798114542.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1798116348.6546597,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "حمله جدید به نفتکش‌ها در سواحل بصره و اعلام عدم منشأ داخلی حملات توسط عراق",
-"paras": [
-"رسانه‌های عراقی از وقوع حمله جدید به یک نفتکش در سواحل بصره خبر دادند؛ این در حالی است که کمیته بررسی عراق اعلام کرد حملات اخیر به کشتی‌های نفتکش از داخل خاک این کشور منشأ نگرفته است.",
-"این حملات در سواحل بصره موجب توقف صادرات نفت عراق شده است. هم‌زمان نیروی دریایی سپاه پاسداران ایران اعلام کرد یک شناور هدایت‌پذیر از فارغ بدون سرنشین آمریکایی را در تنگه هرمز منهدم کرده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
 "id": "e44b1935817e",
 "url": "https://www.arabnews.com/middle-east/houthi-attacks-kill-21-civilians-in-taiz-in-under-a-week-rights-group-says-3017648",
 "title": "Houthi attacks kill 21 civilians in Taiz in under a week, rights group says",
@@ -3185,30 +3161,6 @@
 ],
 "format_version": 3,
 "short_format": true
-},
-{
-"id": "fad76f979515",
-"url": "https://www.jpost.com/middle-east/article-919270",
-"title": "Syria sentences former military police chief to death for complicity in Sednaya Prison torture",
-"summary": "Syrian state television reported that al-Abdullah signed and stamped falsified reports attributing detainees’ deaths to natural causes despite visible signs of torture on their bodies.",
-"ts": 1798115641,
-"date_verified": true,
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752200",
-"source": "Jerusalem Post",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798116348.6546643,
-"rank": 3,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "صدور حکم اعدام برای رئیس سابق پلیس نظامی سوریه به اتهام شکنجه در زندان صیدنایا",
-"paras": [
-"دادگاهی در دمشق سرلشکر اکرم سلوم عبدالله، رئیس سابق پلیس نظامی سوریه را به اتهام دست داشتن در شکنجه‌های منجر به مرگ زندانیان در زندان نظامی صیدنایا در دوران حکومت بشار اسد به اعدام محکوم کرد.",
-"تلویزیون دولتی سوریه گزارش داد که عبدالله گزارش‌های جعلی متعددی را امضا کرده که علت فوت زندانیان را با وجود آثار آشکار شکنجه، مرگ طبیعی جلوه می‌داده است. وی در اکتبر ۲۰۲۵ توسط نیروهای امنیتی بازداشت شده بود.",
-"زندان صیدنایا به عنوان نماد سرکوب رژیم سابق سوریه شناخته می‌شود و بر اساس گزارش‌های بین‌المللی، هزاران نفر از مخالفان در این مرکز تحت شکنجه یا اعدام مخفیانه قرار گرفته‌اند."
-],
-"format_version": 3,
-"short_format": false
 },
 {
 "id": "91c4bbb95c01",
@@ -3259,8 +3211,6 @@
 }
 ],
 "posted_titles": [
-"Ukraine: Firefighters battle blaze at ICRC offices in Kyiv after Russian attack",
-"Trump says trade truce with China extended for 6 months — despite US’ gripes with country’s export restrictions",
 "Afghanistan strikes facility in Pakistan's North Waziristan in retaliation for Pakistani airstrikes",
 "Palo Alto Networks to acquire Israeli AI cybersecurity startup Terra for an estimated $450 million",
 "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
@@ -3318,11 +3268,13 @@
 "SpaceX claims Ukraine can’t use its systems for drone warfare in first ‘throttling’ explanation",
 "Gaza newborns at 'imminent risk' after generators fail at sole pediatric hospital",
 "US pressure will not force Iran to surrender, Foreign Minister Araghchi tells Euronews",
-"BBC files UN appeal against Iran over 'military target' designation"
+"BBC files UN appeal against Iran over 'military target' designation",
+"New Basra tanker strike as Iraq finds attacks came from abroad",
+"Syria sentences former military police chief to death for complicity in Sednaya Prison torture"
 ],
 "usage": {
 "day": "2026-12-24",
-"gemini-3.5-flash-lite": 16,
+"gemini-3.5-flash-lite": 17,
 "gemini-3.5-flash": 4,
 "gemini-3.6-flash": 7,
 "gemini-3.7-flash": 2,
@@ -3345,32 +3297,10 @@
 },
 "last_alert": 1798039023.4607053,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "f8fad41f2668",
-"source": "Euronews",
-"fa_title": "حمله روسیه به دفتر صلیب سرخ در کی‌یف و قطع برق گسترده",
-"paras": [
-"در ادامه حملات روسیه به زیرساخت‌های اوکراین، دفتر کمیته بین‌المللی صلیب سرخ در کی‌یف هدف حمله پهپادی قرار گرفت که منجر به آتش‌سوزی گسترده و مجروحیت یکی از کارکنان شد. رئیس صلیب سرخ با محکوم کردن این اقدام، تأکید کرد که مختصات این مکان پیش‌تر به طرفین درگیری اعلام شده بود.",
-"همزمان، حملات موشکی روسیه به شبکه انرژی اوکراین باعث قطع برق بیش از ۳۳۰ هزار نفر در دمای نزدیک به انجماد شده است. در شهر زاپوریژیا نیز بر اثر اصابت موشک به مناطق مسکونی، یک زن ۳۴ ساله به همراه دو دختر ۱۱ و ۱۳ ساله‌اش جان باختند.",
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، مسکو را به هدف‌گیری عمدی زیرساخت‌های انرژی در فصل زمستان متهم کرد. این حملات در حالی صورت می‌گیرد که طرفین در آستانه برقراری آتش‌بس‌های ۴۸ ساعته به مناسبت کریسمس و سال نو هستند و کرملین نسبت به هرگونه نقض این توافق هشدار داده است."
-],
-"fingerprint": "2efefb3de828f6afda70b778d63fd7e2703abf8ea9c45a0cbea5793588dc2bb9"
-},
-{
-"id": "ec30b2d8b7cd",
-"source": "New York Post",
-"fa_title": "تمدید شش‌ماهه توافق تجاری ترامپ با چین",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، از تمدید شش‌ماهه توافق تجاری موسوم به «بوسان» با چین خبر داد. این توافق که قرار بود در ۱۰ ژانویه منقضی شود، اکنون تا ۱۰ ژوئیه ۲۰۲۶ معتبر خواهد بود و طرفین بر سر عدم تشدید جنگ تعرفه‌ای توافق کرده‌اند.",
-"این تصمیم در حالی اتخاذ شده که واشنگتن همچنان نسبت به محدودیت‌های صادراتی چین بر عناصر کمیاب خاکی معترض است. ترامپ همچنین اعلام کرد در حال بررسی وتوی لایحه جدید کنگره برای محدودیت صادرات تراشه‌های هوش مصنوعی به چین است تا از آسیب به کسب‌وکارهای آمریکایی جلوگیری کند.",
-"تنش‌های تجاری میان دو اقتصاد بزرگ جهان پس از آن شدت گرفت که ترامپ تعرفه‌های سنگین ۱۰۰ درصدی بر کالاهای چینی وضع کرد. این اقدام در واکنش به عدم توازن تجاری و همچنین صادرات مواد مخدر فنتانیل از چین صورت گرفت که به گفته ترامپ، جان صدها هزار آمریکایی را گرفته است."
-],
-"fingerprint": "2b556e410e644009511c9c31cc5adf0beb0f0f633adbf86c8559925e94d10460"
-},
 {
 "id": "4129215c7fc5",
 "source": "Jerusalem Post",
@@ -3977,6 +3907,27 @@
 "این شبکه اعلام کرد که طبق قوانین جدید مربوط به جاسوسی در ایران، به عنوان «شبکه رسانه‌ای متخاصم» طبقه بندی شده است."
 ],
 "fingerprint": "eb661df1de31cd78cd4669f89cc116f8a6251c1927cf774885072e9633034605"
+},
+{
+"id": "c0d85a862d03",
+"source": "The New Arab",
+"fa_title": "حمله جدید به نفتکش‌ها در سواحل بصره و اعلام عدم منشأ داخلی حملات توسط عراق",
+"paras": [
+"رسانه‌های عراقی از وقوع حمله جدید به یک نفتکش در سواحل بصره خبر دادند؛ این در حالی است که کمیته بررسی عراق اعلام کرد حملات اخیر به کشتی‌های نفتکش از داخل خاک این کشور منشأ نگرفته است.",
+"این حملات در سواحل بصره موجب توقف صادرات نفت عراق شده است. هم‌زمان نیروی دریایی سپاه پاسداران ایران اعلام کرد یک شناور هدایت‌پذیر از فارغ بدون سرنشین آمریکایی را در تنگه هرمز منهدم کرده است."
+],
+"fingerprint": "82b382f029ba445a3ad925986e3c1e513c38c446abbc827feba63b97bcd2516e"
+},
+{
+"id": "fad76f979515",
+"source": "Jerusalem Post",
+"fa_title": "صدور حکم اعدام برای رئیس سابق پلیس نظامی سوریه به اتهام شکنجه در زندان صیدنایا",
+"paras": [
+"دادگاهی در دمشق سرلشکر اکرم سلوم عبدالله، رئیس سابق پلیس نظامی سوریه را به اتهام دست داشتن در شکنجه‌های منجر به مرگ زندانیان در زندان نظامی صیدنایا در دوران حکومت بشار اسد به اعدام محکوم کرد.",
+"تلویزیون دولتی سوریه گزارش داد که عبدالله گزارش‌های جعلی متعددی را امضا کرده که علت فوت زندانیان را با وجود آثار آشکار شکنجه، مرگ طبیعی جلوه می‌داده است. وی در اکتبر ۲۰۲۵ توسط نیروهای امنیتی بازداشت شده بود.",
+"زندان صیدنایا به عنوان نماد سرکوب رژیم سابق سوریه شناخته می‌شود و بر اساس گزارش‌های بین‌المللی، هزاران نفر از مخالفان در این مرکز تحت شکنجه یا اعدام مخفیانه قرار گرفته‌اند."
+],
+"fingerprint": "11a36b1305b3a8ba1f54e29910c57d81454e7101f28eb91f93844127b10a8add"
 }
 ],
 "uncertain": [
@@ -4730,9 +4681,8 @@
 }
 ],
 "sent_times": [
-1798116382.1322439,
-1798116384.5268202,
-1798116386.9537268
+1798117285.6261177,
+1798117288.219141
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
