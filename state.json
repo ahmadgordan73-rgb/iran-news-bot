@@ -1,10 +1,5 @@
 {
 "seen": {
-"26463b652cb2": 1797835542.7895365,
-"1d1e0f44faaf": 1797835543.4911182,
-"9f88a35b77bd": 1797835543.4911194,
-"49f63d33eda9": 1797835543.4911199,
-"e355b19c085b": 1797835543.49112,
 "17ee7d3ab6aa": 1797836460.2774575,
 "afea22f92600": 1797836460.2774904,
 "e9d0eb6de0a1": 1797836461.0899963,
@@ -3113,12 +3108,17 @@
 "42b1be9abe42": 1798093859.5756683,
 "550408bc1f14": 1798093859.5756772,
 "0601f953ceb0": 1798093859.5758345,
-"71de4d8021d9": 1798093862.7283075
+"71de4d8021d9": 1798093862.7283075,
+"381010c65015": 1798094744.48155,
+"a547c0f027a0": 1798094747.0257475,
+"3bed15711898": 1798094747.0257485,
+"e1aad7d4aa3f": 1798094747.025749,
+"832bba7fd5bd": 1798094747.0257497,
+"fea25986a631": 1798094747.0257509
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"The rise of a powerful commander’s son complicates plans to reunify Libya",
 "Finland says unmanned object shot down after crossing eastern border with Russia",
 "IDF chief warns of troop shortage as government pushes Haredi draft exemption bill",
 "Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again",
@@ -3177,11 +3177,12 @@
 "Saudi forces down missile, drones as Houthis claim hits on energy sites",
 "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
 "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
-"Can Europe shield its defence industry from Russian sabotage?"
+"Can Europe shield its defence industry from Russian sabotage?",
+"Nepal counts human cost of UN peacekeeping after fatalities in errant Israeli strike"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 107,
+"gemini-3.1-flash-lite": 109,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3213,16 +3214,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "4b316836446e",
-"source": "Arab News",
-"fa_title": "انتصاب پسر خلیفه حفتر به فرماندهی ارتش شرق لیبی",
-"paras": [
-"صدام حفتر، فرزند فرمانده ارتش شرق لیبی، به عنوان جانشین پدرش منصوب شد. این انتصاب در حالی صورت می‌گیرد که تلاش‌های دولت ترامپ برای اتحاد مجدد این کشور نفت‌خیز پس از سال‌ها جنگ داخلی در جریان است.",
-"صدام حفتر که پیش‌تر دیدارهایی با مقامات روسیه داشته، اکنون با چالش‌های پیچیده‌ای برای یکپارچه‌سازی نهادهای نظامی لیبی روبروست. تحلیلگران معتقدند این تغییر قدرت می‌تواند بر معادلات سیاسی و امنیتی آینده لیبی تأثیرگذار باشد."
-],
-"fingerprint": "66054b4a07b3b7c7ca1442bc5361e3dff4e11666029cfbf6a3dc32c6d3a19c03"
-},
 {
 "id": "ac10cc2686df",
 "source": "BBC News",
@@ -3837,6 +3828,16 @@
 "کارشناسان نظامی پیشنهاد می‌کنند برای حفاظت از صنایع دفاعی، رویکردی سه‌جانبه شامل تقویت امنیت فیزیکی کارخانه‌ها، ارتقای امنیت سایبری و بررسی دقیق‌تر سوابق کارکنان و پیمانکاران اتخاذ شود. با این حال، اتحادیه اروپا تأکید دارد که مسئولیت اصلی حفاظت از زیرساخت‌های نظامی همچنان بر عهده کشورهای عضو است."
 ],
 "fingerprint": "d8e8f7d70453d984d8b3e1bc701a95bc570bfcb258b212fe453fe9d1853281cb"
+},
+{
+"id": "fea25986a631",
+"source": "Times of Israel",
+"fa_title": "تلفات نیروهای حافظ صلح نپالی در حمله اسرائیل",
+"paras": [
+"نپال در پی کشته شدن تعدادی از نیروهای حافظ صلح این کشور در یک حمله اشتباهی توسط ارتش اسرائیل، در حال بررسی ابعاد انسانی و پیامدهای این حادثه است.",
+"نیروهای حافظ صلح نپالی به عنوان سفیران غیررسمی این کشور در مناطق درگیری شناخته می‌شوند که علاوه بر کسب اعتبار جهانی، منبع ثبات مالی برای سربازان و خانواده‌هایشان محسوب می‌شدند."
+],
+"fingerprint": "7ca0c7cd5f455ba3835de45be8440c1b9f7fe8826252c752b5158996c1bb637a"
 }
 ],
 "uncertain": [
@@ -4589,7 +4590,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798094748.6959467
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
