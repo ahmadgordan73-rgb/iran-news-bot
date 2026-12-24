@@ -1,6 +1,5 @@
 {
 "seen": {
-"86084e36f129": 1797825662.4671695,
 "ac868407de2b": 1797826560.0378833,
 "81ed3574a183": 1797826560.037893,
 "689fd4ad7756": 1797826572.3578494,
@@ -3133,12 +3132,14 @@
 "8071bd88e6c2": 1798083990.0728326,
 "fc78e5816415": 1798083990.0728333,
 "6620261c843f": 1798084862.1227467,
-"c970ea89c969": 1798084862.1227484
+"c970ea89c969": 1798084862.1227484,
+"7b7cdc5d98ea": 1798085742.5953712,
+"53919108320c": 1798085742.5953724,
+"614220660d9e": 1798085742.5953732
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Spain boycotts 2027 Eurovision contest over Israel’s presence",
 "Federal case against pro-Palestinian protesters again sparks divides at U Michigan",
 "Trump-Eisenkot trade-off: Israel to give ground in Syria, win opening for new Gaza op",
 "Three oil tankers attacked near Iraq's Basra port as shipping strikes escalate",
@@ -3197,11 +3198,12 @@
 "Bharat Forge-led consortium is selected for AMCA prototype development",
 "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
 "Saudi defense minister arrives in China",
-"Eisenkot reportedly rules out Ra’am entry into coalition for now due to civil unrest"
+"Eisenkot reportedly rules out Ra’am entry into coalition for now due to civil unrest",
+"Finland shoots down flying object, probes suspected airspace violation"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 93,
+"gemini-3.1-flash-lite": 95,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3233,16 +3235,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "bf22302a010b",
-"source": "Arab News",
-"fa_title": "تحریم مسابقات یوروویژن ۲۰۲۷ توسط اسپانیا به دلیل حضور اسرائیل",
-"paras": [
-"شبکه دولتی آر‌تی‌وی‌ای اسپانیا اعلام کرد که این کشور در اعتراض به حضور اسرائیل، در مسابقات یوروویژن سال ۲۰۲۷ شرکت نخواهد کرد. اسپانیا پیش‌تر نیز در سال ۲۰۲۶ این رویداد را تحریم کرده بود.",
-"دولت ائتلافی اسپانیا اقدامات نظامی اسرائیل در غزه را به شدت مورد انتقاد قرار داده است. این در حالی است که اسپانیا از سال ۱۹۶۱ در ۶۵ دوره متوالی این مسابقات حضور داشت."
-],
-"fingerprint": "d484999327ffedcd07d8b5d2b42edb2994f13a05792a85434d1ffac77873cac2"
-},
 {
 "id": "69b79f952d60",
 "source": "Times of Israel",
@@ -3853,6 +3845,17 @@
 "ائتلاف به رهبری عربستان سعودی اعلام کرد که یک فروند موشک شلیک شده از سوی نیروهای انصارالله یمن به سمت مناطق شرقی عربستان را رهگیری و منهدم کرده است."
 ],
 "fingerprint": "9c11481a3708cc509f24b8a74d8f73988274424ba0f3baf5a71f86ff95f82761"
+},
+{
+"id": "53919108320c",
+"source": "Al Jazeera",
+"fa_title": "سرنگونی یک شیء ناشناس توسط جنگنده‌های فنلاند در نزدیکی مرز روسیه",
+"paras": [
+"نیروی هوایی فنلاند اعلام کرد که جنگنده‌های این کشور یک پهپاد یا موشک ناشناس را که از مرز شرقی وارد حریم هوایی فنلاند شده بود، هدف قرار داده و سرنگون کرده‌اند. این شیء پرنده پس از بیش از ۳۰ دقیقه رهگیری، در منطقه کم‌جمعیت هاووکاماکی هدف قرار گرفت و ساقط شد.",
+"فرمانده نیروی هوایی فنلاند این اقدام را نخستین مورد شلیک به یک هدف متخاصم در داخل خاک این کشور از زمان جنگ جهانی دوم دانست. مقامات فنلاندی هنوز نوع دقیق این شیء را تایید نکرده‌اند و تحقیقات درباره احتمال نقض حاکمیت سرزمینی توسط وزارت دفاع و گارد مرزی این کشور آغاز شده است.",
+"رئیس‌جمهور فنلاند با ستایش از واکنش سریع نیروی هوایی، این رویداد را نشان‌دهنده آمادگی کامل کشورش دانست. این حادثه در حالی رخ می‌دهد که فنلاند پس از پیوستن به ناتو در سال ۲۰۲۳، نسبت به تهدیدات احتمالی در مرزهای خود با روسیه و پیامدهای جنگ اوکراین در حالت آماده‌باش قرار دارد."
+],
+"fingerprint": "1346a8731e6d7d31f0bbc997ccb66cf9a4e7535fe8aa5470078c045e5dd0d3da"
 }
 ],
 "uncertain": [
@@ -4606,7 +4609,7 @@
 }
 ],
 "sent_times": [
-1798083991.7271209
+1798085746.193367
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
