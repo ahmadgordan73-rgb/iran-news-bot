@@ -1,21 +1,5 @@
 {
 "seen": {
-"5be1d23b3f94": 1797876943.865213,
-"2c78d8963a18": 1797876943.8652153,
-"6b50bdbb2163": 1797876943.8652637,
-"7ff74f888ea2": 1797876943.8652966,
-"4ea73ad84b1a": 1797876945.1668243,
-"76a5a9588655": 1797876945.166826,
-"4482cf305c49": 1797876945.1668267,
-"cffef0f359f1": 1797876945.1668274,
-"9c31e1ac22a4": 1797876945.166828,
-"5cf4e9814990": 1797876945.1668298,
-"c7e0962ada86": 1797876945.1668303,
-"5c9b1dc7b202": 1797876945.166831,
-"0ecbb27f1dbe": 1797876945.166831,
-"5d9781418c78": 1797876945.1668313,
-"bd89c1608ce3": 1797876945.1668322,
-"307ee60216e1": 1797876945.1668327,
 "26aa0718c239": 1797877867.3244538,
 "3c414023bc6b": 1797877867.3245,
 "0231cf20f03a": 1797877868.1385372,
@@ -3023,9 +3007,74 @@
 "f51a3d0d027c": 1798135266.3809297,
 "d8b7d96a6fa0": 1798135266.3809302,
 "b9d334616278": 1798135266.3809307,
-"ea53dfd360dd": 1798135266.3809314
+"ea53dfd360dd": 1798135266.3809314,
+"44ac9cc4189f": 1798136142.6005492,
+"95f3f02a57ce": 1798136142.6005533,
+"19262db65e62": 1798136142.6006157,
+"92e9aa7b1f47": 1798136142.6006186,
+"ec218d827dbc": 1798136142.6006584,
+"7feacf3f4b8a": 1798136142.6007001,
+"96d04376c2c1": 1798136142.6007721,
+"688c4275839f": 1798136142.6012723,
+"327c04956cd7": 1798136148.9601433,
+"5c7b5af5b427": 1798136148.9601443,
+"42c8d59a5685": 1798136148.9601452,
+"645862c8b349": 1798136148.9601457,
+"f90964cc78e8": 1798136148.960146,
+"e367cad22164": 1798136148.9601462,
+"0823543ebfc4": 1798136148.9601471,
+"f0a171f47e7a": 1798136148.9601479,
+"90eaefaededc": 1798136148.9601483,
+"29cc3d9ba373": 1798136148.9601486,
+"b47f75f00632": 1798136148.960149,
+"5e6bf60b9b88": 1798136148.960149,
+"1ee6acecf270": 1798136148.9601493,
+"f812fd4cd64e": 1798136148.96015,
+"4b93bb41bb43": 1798136148.9601505,
+"7460c72941c7": 1798136148.9601507
 },
 "pending": [
+{
+"id": "f812fd4cd64e",
+"url": "https://www.timesofisrael.com/kiryat-ata-man-charged-over-threats-to-kill-eisenkot/",
+"title": "Kiryat Ata man charged over threats to kill Eisenkot",
+"summary": "Indictment says defendant said he would kill the Yashar leader if he ran into him at a protest, and planned to go to Herzliya, where Eisenkot's home is, to murder him",
+"ts": 1798134323.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798136148.960141,
+"rank": 2,
+"priority": "normal",
+"limited_access": true
+}
+],
+"ready": [
+{
+"id": "42c8d59a5685",
+"url": "https://www.arabnews.com/world/nepal-counts-human-cost-of-un-peacekeeping-after-israel-strike-3017693",
+"title": "Nepal counts human cost of UN peacekeeping after Israel strike",
+"summary": "Katmandu: For decades, Nepal has sent soldiers on UN peacekeeping missions to some of the world’s most dangerous conflict zones, earning global prestige and offering families a crucial financial lifeline. But the deaths of four Nepali peacekeepers in an Israeli strike in Syria last week have exposed the human cost of that commitment and raised questions about the safety of troops deployed in increasingly volatile regions. The tragedy has also highlighted a difficult balancing act for the Hima",
+"ts": 1798135607.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1798136148.9601347,
+"rank": 0,
+"priority": "urgent",
+"limited_access": true,
+"fa_title": "کشته شدن نیروهای حافظ صلح نپالی در حمله اسرائیل به سوریه",
+"paras": [
+"کشته شدن چهار نیروی حافظ صلح نپالی در حمله اخیر اسرائیل به سوریه، هزینه‌های انسانی حضور در مناطق پرخطر را برجسته کرده است. این نیروها که دهه‌ها در ماموریت‌های سازمان ملل در مناطق درگیر حضور داشته‌اند، اکنون با پرسش‌های جدی درباره امنیت خود مواجه شده‌اند.",
+"این حادثه در حالی رخ داده که نپال همواره از این ماموریت‌ها به عنوان منبع درآمد و اعتبار جهانی استفاده می‌کرد. اکنون این رویداد، چالش‌های امنیتی نیروهای مستقر در مناطق بی‌ثبات را بیش از پیش نمایان کرده است."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "ea53dfd360dd",
 "url": "https://www.jpost.com/middle-east/iran-news/article-919320",
@@ -3033,13 +3082,46 @@
 "summary": "Iranian scientist Reza Shahrabi Farahani was killed in an explosion targeting his car on Sunday, with Iranian authorities and media blaming Israel for the incident.",
 "ts": 1798134484,
 "date_verified": true,
-"img": "",
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/719741",
 "source": "Jerusalem Post",
 "country": "اسرائیل",
 "lang": "انگلیسی",
 "added": 1798135266.3809175,
 "rank": 0,
-"priority": "urgent"
+"priority": "urgent",
+"limited_access": false,
+"fa_title": "آسیب به برنامه شیمیایی ایران در پی ترور رضا شهرابی فراهانی",
+"paras": [
+"منابع اطلاعاتی غربی به جروزالم پست اعلام کردند که کشته شدن رضا شهرابی فراهانی در انفجار خودروی شخصی‌اش در روز یکشنبه، آسیب قابل‌توجهی به برنامه شیمیایی ایران وارد کرده است. مقامات ایرانی اگرچه رسماً اسرائیل را مسئول ندانسته‌اند، اما چهره‌های نزدیک به حکومت، موساد را عامل این ترور می‌دانند.",
+"محسن رضایی، دبیر شورای عالی امنیت ملی ایران، ضمن توصیف این حادثه به عنوان یک اقدام تروریستی، وعده انتقام سخت داد. وی تأکید کرد که دشمنان پس از شکست در میدان نبرد و ناامیدی از محاصره اقتصادی، به ترورهای کور روی آورده‌اند.",
+"گزارش‌های منتشر شده حاکی از آن است که فراهانی در تولید مواد شیمیایی مورد نیاز برای برنامه موشکی سپاه پاسداران نقش داشته است. بررسی اسناد مرتبط با شرکت وی نشان می‌دهد که این مجموعه در تولید مواد پیش‌ساز سلاح‌های شیمیایی فعالیت داشته و با تأسیسات آب سنگین اراک مرتبط بوده است."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "90eaefaededc",
+"url": "https://www.military.com/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+"title": "Russia and Ukraine Accuse Each Other of Violating Christmas Ceasefire",
+"summary": "KYIV, Ukraine (AP) — Russia and Ukraine accused each other Thursday of violating a two-day Christmas ceasefire, though Ukrainian President Volodymyr Zelenskyy said Moscow had held off on long-range strikes after a deadly barrage hours before the truce began.",
+"ts": 1798135199,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/ap26357481254003.jpg",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1798136148.9601388,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "تبادل اتهام روسیه و اوکراین درباره نقض آتش‌بس کریسمس",
+"paras": [
+"روسیه و اوکراین یکدیگر را به نقض آتش‌بس دو روزه کریسمس متهم کردند. این آتش‌بس که با میانجی‌گری آمریکا و به درخواست دونالد ترامپ برقرار شده، قرار است تا پایان روز کریسمس ادامه یابد، اما گزارش‌ها از وقوع درگیری‌های پراکنده در مناطق خط مقدم حکایت دارد.",
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، روسیه را به استفاده از پهپادها و توپخانه متهم کرد، در حالی که مسکو مدعی است آتش‌بس در عمق خاک دو کشور رعایت شده و تنها درگیری‌های جزئی در خطوط تماس رخ داده است. مقامات نظامی دو طرف پیش‌تر نسبت به واکنش متقابل در صورت نقض آتش‌بس هشدار داده بودند.",
+"دونالد ترامپ، رئیس‌جمهور منتخب آمریکا که درخواست این آتش‌بس را مطرح کرده بود، آن را گامی مهم به سوی صلح خواند. با این حال، با توجه به بی‌اعتمادی طرفین و سابقه درگیری‌ها، ناظران بین‌المللی نسبت به پایداری این توقف کوتاه در جنگ تردید دارند."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "ed302db6858b",
@@ -3048,7 +3130,7 @@
 "summary": "Iran president 'strongly rejects' French cyberattack accusations Iranian President Masoud Pezeshkian denied his country's involvement in any cyberattacks targeting France during a conversation with his French counterpart Emmanuel Macron, his office said on Thursday. \"Iran strongly rejects allegations of cyberattacks attributed to Iran against targets in France, deeming them baseless and unfounded,\" Pezeshkian told Macron, according to the Iranian presidency. \"The Islamic Republic of Iran has never sought to carry out such actions and will not do so in the future.\"",
 "ts": 1798135178,
 "date_verified": true,
-"img": "",
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3AM7ZQ__v4__MidRes__TopshotLebanonPoliticsProtestHezbollah.jpg",
 "source": "Middle East Eye",
 "country": "بریتانیا",
 "lang": "انگلیسی",
@@ -3063,7 +3145,16 @@
 "امانوئل ماکرون، رئیس‌جمهور فرانسه در گفتگو با مسعود پزشکیان، رئیس‌جمهور ایران، آنچه را اقدامات خصمانه علیه کشورش خواند محکوم کرد.",
 "این گفتگو پس از آن صورت می‌گیرد که اتحادیه اروپا اخیراً چند فرد ایرانی را به اتهام ادعایی حملات سایبری به فروشگاه‌های زنجیره‌ای فرانسه تحت تحریم قرار داد."
 ]
-}
+},
+"limited_access": false,
+"fa_title": "رد اتهامات فرانسه درباره حملات سایبری توسط رئیس‌جمهور ایران",
+"paras": [
+"مسعود پزشکیان، رئیس‌جمهور ایران در گفتگوی تلفنی با امانوئل ماکرون، همتای فرانسوی خود، هرگونه دخالت ایران در حملات سایبری علیه اهداف فرانسوی را قویاً رد کرد.",
+"دفتر ریاست‌جمهوری ایران اعلام کرد که پزشکیان این اتهامات را بی‌اساس و غیرواقعی خوانده و تأکید کرده است که جمهوری اسلامی هرگز به دنبال انجام چنین اقداماتی نبوده و نخواهد بود.",
+"این گفتگو در حالی انجام شد که پیش‌تر اتحادیه اروپا به بهانه ادعای حملات سایبری به فروشگاه‌های زنجیره‌ای فرانسه، چند تبعه ایرانی را تحریم کرده بود."
+],
+"format_version": 3,
+"short_format": false
 },
 {
 "id": "8b4f1b75f587",
@@ -3078,10 +3169,40 @@
 "lang": "انگلیسی",
 "added": 1798135266.380926,
 "rank": 2,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "کاهش قیمت نفت به دلیل افزایش ذخایر آمریکا و کاهش تنش‌های خاورمیانه",
+"paras": [
+"قیمت نفت در معاملات روز پنجشنبه تحت تأثیر افزایش ذخایر سوخت آمریکا و کاهش نسبی ریسک‌های ژئوپلیتیک در خاورمیانه با افت مواجه شد.",
+"علاوه بر این، حجم پایین معاملات در آستانه تعطیلات سال نو میلادی نیز در روند نزولی قیمت‌ها نقش داشته است."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "1ee6acecf270",
+"url": "https://www.newarab.com/news/israel-officers-grin-selfie-after-beating-palestinian-woman",
+"title": "Israel officers grin in selfie after 'beating' Palestinian woman",
+"summary": "A photograph showing two Israeli Border Police officers grinning as they take a selfie in front of an elderly Palestinian woman slumped on a sofa in her home in occupied East Jerusalem has sparked widespread outrage, with her family revealing that she was beaten by the officers during a raid. Palestinian member of the Israeli Knesset Ahmed Tibi revealed details of the incident on Thursday after speaking to the woman's son. In a post on X, Tibi identified the woman as Siham Tantash, a Palestinian woman in her 70s who suffers from heart disease and lives in Beit Hanina, in occupied East Jerusalem . Tibi said her son, Ammar, had contacted him and recounted how Israeli Border Police officers had raided and searched the family home several weeks earlier, finding nothing. According to Ammar's account, the officers beat his ill mother before posing for a selfie with her and proudly sharing the photograph on social media, as though they had subdued an enemy. \"What a heroic victory over an elderly Palestinian woman with heart disease… when the humiliation of a woman becomes a victory photograph, violence turns into a culture,\" Tibi commented sarcastically. The photograph circulated widely on Wednesday after it was shared on X. One of the two Israeli officers pictured had posted it on his Instagram account earlier this month. Israeli police have not publicly commented on the incident. ⚠️UPDATE from MK Ahmad Tibi about the photo I posted yesterday: \"Ammar, the son of Siham Tantash from the Nusseiba blocks in Beit Hanina (Jerusalem), a heart patient in her 70s, called me and said: A few weeks ago, Border Police officers searched their home. They found nothing. According to him, they beat his sick mother, took a selfie with her, and even proudly posted the photo, as if they had subdued an enemy. What a heroic victory over an elderly Palestinian woman with heart disease. When humiliating a woman becomes a picture of victory, violence becomes a culture. A blue and white Clockwork Orange.\" — B.M. (@ireallyhateyou) December 24, 2026 The photograph is the latest to raise concerns over the practice of Israeli forces photographing Palestinians in humiliating circumstances and sharing the images on social media. In July 2024, Human Rights Watch documented dozens of social media posts showing Palestinians subjected to degrading treatment by Israeli forces in the Gaza Strip and the occupied West Bank.",
+"ts": 1798134466.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1798136148.9601424,
+"rank": 3,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "خشم عمومی از انتشار سلفی نظامیان اسرائیلی با زن سالمند فلسطینی",
+"paras": [
+"انتشار تصویری از دو نیروی پلیس مرزی اسرائیل که در حال گرفتن سلفی با یک زن سالمند فلسطینی در خانه‌اش در قدس اشغالی هستند، موجی از خشم را برانگیخته است. خانواده این زن اعلام کرده‌اند که وی پیش از گرفتن این عکس، توسط نیروهای اسرائیلی مورد ضرب و شتم قرار گرفته است.",
+"احمد طیبی، نماینده فلسطینی پارلمان اسرائیل، ضمن تأیید این حادثه اعلام کرد که این زن ۷۰ ساله از بیماری قلبی رنج می‌برد. این اقدام که با هدف تحقیر انجام شده، بار دیگر نگرانی‌ها درباره رفتارهای غیرانسانی نیروهای نظامی اسرائیل با فلسطینیان را افزایش داده است."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"ready": [],
 "posted_titles": [
 "Gaza’s last specialist children’s hospital faces closure within 24 hours",
 "A Christmas of grief for Gaza's Christians",
@@ -3150,7 +3271,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 21
+"gemini-3.1-flash-lite": 23
 },
 "exhausted": {
 "gemini-3.5-flash": true,
