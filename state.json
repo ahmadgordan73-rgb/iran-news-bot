@@ -1,9 +1,5 @@
 {
 "seen": {
-"17ee7d3ab6aa": 1797836460.2774575,
-"afea22f92600": 1797836460.2774904,
-"e9d0eb6de0a1": 1797836461.0899963,
-"8d48a80bc4a6": 1797836461.089998,
 "737215eb7ecb": 1797837341.9145622,
 "cd132444fc1c": 1797837341.914564,
 "f946b40c8537": 1797838254.068653,
@@ -3114,12 +3110,16 @@
 "3bed15711898": 1798094747.0257485,
 "e1aad7d4aa3f": 1798094747.025749,
 "832bba7fd5bd": 1798094747.0257497,
-"fea25986a631": 1798094747.0257509
+"fea25986a631": 1798094747.0257509,
+"e355b19c085b": 1798095657.8020976,
+"d825fd859440": 1798095662.006786,
+"ab1165927ca0": 1798095662.0067873,
+"21f35bcfe714": 1798095662.0067883,
+"c0a2d4aeab5b": 1798095662.0067894
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Finland says unmanned object shot down after crossing eastern border with Russia",
 "IDF chief warns of troop shortage as government pushes Haredi draft exemption bill",
 "Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again",
 "Pakistan Carries Out Airstrikes in Eastern Afghanistan, Causing Multiple Casualties",
@@ -3178,11 +3178,12 @@
 "Two-day Christmas ceasefire between Ukraine and Russia appears to hold",
 "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
 "Can Europe shield its defence industry from Russian sabotage?",
-"Nepal counts human cost of UN peacekeeping after fatalities in errant Israeli strike"
+"Nepal counts human cost of UN peacekeeping after fatalities in errant Israeli strike",
+"Oil falls on Trump comments ruling out immediate Iran action"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 109,
+"gemini-3.1-flash-lite": 111,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3214,17 +3215,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "ac10cc2686df",
-"source": "BBC News",
-"fa_title": "سرنگونی شیء ناشناس در حریم هوایی فنلاند",
-"paras": [
-"نیروی هوایی فنلاند اعلام کرد یک شیء پرنده ناشناس را که از مرز روسیه وارد حریم هوایی این کشور شده بود، سرنگون کرده است. این شیء که احتمالا یک پهپاد یا موشک بوده، پس از ردیابی توسط جنگنده‌های اف-۱۸ در منطقه‌ای کم‌جمعیت در مرکز فنلاند منهدم شد.",
-"مقامات دفاعی فنلاند تأکید کردند که این حادثه هیچ تلفات جانی یا تهدید نظامی برای این کشور نداشته است. این نخستین بار از زمان جنگ جهانی دوم است که یک شیء ناشناس بر فراز حریم هوایی فنلاند هدف قرار می‌گیرد.",
-"رئیس‌جمهور فنلاند با ستایش از اقدام سریع نیروی هوایی، اعلام کرد که این کشور با توجه به جنگ در نزدیکی مرزهایش، همواره در وضعیت آماده‌باش قرار دارد. تحقیقات درباره منشأ این شیء و جزئیات بیشتر در حال انجام است."
-],
-"fingerprint": "f9125f597bb52f0aea705ab2e4381f8b649a4bf147fab623938ef934c385d2a5"
-},
 {
 "id": "a8c6435b74ed",
 "source": "Haaretz",
@@ -3838,6 +3828,16 @@
 "نیروهای حافظ صلح نپالی به عنوان سفیران غیررسمی این کشور در مناطق درگیری شناخته می‌شوند که علاوه بر کسب اعتبار جهانی، منبع ثبات مالی برای سربازان و خانواده‌هایشان محسوب می‌شدند."
 ],
 "fingerprint": "7ca0c7cd5f455ba3835de45be8440c1b9f7fe8826252c752b5158996c1bb637a"
+},
+{
+"id": "d825fd859440",
+"source": "Arab News",
+"fa_title": "کاهش قیمت نفت در پی اظهارات ترامپ درباره عدم اقدام نظامی فوری علیه ایران",
+"paras": [
+"قیمت جهانی نفت در معاملات روز پنجشنبه به دنبال اظهارات دونالد ترامپ، رئیس‌جمهور آمریکا مبنی بر منتفی بودن اقدام نظامی فوری علیه ایران، با کاهش مواجه شد. این موضع‌گیری نگرانی‌های بازار از اختلال در عرضه نفت خاورمیانه را تا حدودی کاهش داد.",
+"در پی این اظهارات، بهای معاملات آتی نفت برنت با ۴۲ سنت کاهش به ۹۰.۲۳ دلار در هر بشکه رسید و نفت وست تگزاس اینترمدیت نیز با افتی ۱۶ سنتی، ۸۱.۱۳ دلار معامله شد. این در حالی است که هر دو شاخص نفتی روز چهارشنبه نیز شاهد افت بیش از ۳ درصدی بودند."
+],
+"fingerprint": "719a3dba86c9bf2397aaa913c12963900ce78a3f5cc14e71477a099c736d7eaf"
 }
 ],
 "uncertain": [
@@ -4591,7 +4591,7 @@
 }
 ],
 "sent_times": [
-1798094748.6959467
+1798095663.8793259
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
