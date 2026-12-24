@@ -1,24 +1,5 @@
 {
 "seen": {
-"066dda31a091": 1797887790.628737,
-"8a92ec84773b": 1797887790.6287386,
-"36fc31c008ca": 1797887790.6287394,
-"6649d2c65cfc": 1797887790.6287405,
-"d13d574e5b0b": 1797887790.6287413,
-"d2902cb2ff05": 1797887790.6287422,
-"4ac7baef1d0e": 1797887790.6287425,
-"b424d012d403": 1797887790.6287427,
-"6ffe85efedc0": 1797887790.628743,
-"b363804a5275": 1797887790.6287436,
-"a4ca13f76843": 1797887790.6287444,
-"3241e47d06e2": 1797887790.6287453,
-"5de453b87fbd": 1797887790.628746,
-"f576e6eb7a5e": 1797888672.0491886,
-"f77e48e8e107": 1797888672.0492013,
-"d9eed31f2d78": 1797888672.0492024,
-"af340f890071": 1797888672.049252,
-"7a1c3d72d77a": 1797888672.0494072,
-"7b5c583ddbad": 1797888672.0494325,
 "6fe0655f2720": 1797888684.007087,
 "c460b3731a50": 1797888684.007088,
 "dfb48514f902": 1797888684.0070894,
@@ -3008,12 +2989,32 @@
 "d2efc0029b3b": 1798146947.42622,
 "9b04db47ab9f": 1798146947.4262207,
 "133a3571c29f": 1798146947.426221,
-"98d2a6badb93": 1798146947.4262211
+"98d2a6badb93": 1798146947.4262211,
+"e2b9ce6aedd8": 1798147863.7694602,
+"2b743f026fc3": 1798147863.7694657,
+"806191a092a7": 1798147863.7694976,
+"913e4ad0064e": 1798147863.7696748,
+"70df8f022b43": 1798147863.769704,
+"aa3e05149279": 1798147863.7697053,
+"26aa0718c239": 1798147863.7697108,
+"c06f933cbccd": 1798147863.7698526,
+"7869dacb495a": 1798147869.4181414,
+"5fa15b9fdc1a": 1798147869.4181428,
+"a486c4c45416": 1798147869.4181433,
+"a3249de0c8e2": 1798147869.4181435,
+"13da6a2bc1f0": 1798147869.4181437,
+"467e7a1fba38": 1798147869.4181442,
+"5afb027d1dab": 1798147869.4181445,
+"2475a4e3ae90": 1798147869.4181452,
+"a73389358654": 1798147869.418146,
+"55f8b8d0e0fb": 1798147869.4181466,
+"97b95f1b4671": 1798147869.418147,
+"d0d72beecea4": 1798147869.4181473,
+"5977f841976e": 1798147869.4181478
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"BBC files UN appeal against Iran over 'military target' designation",
 "New Basra tanker strike as Iraq finds attacks came from abroad",
 "Syria sentences former military police chief to death for complicity in Sednaya Prison torture",
 "Israeli authorities seek swift indictments of minors over right-wing riots",
@@ -3072,7 +3073,8 @@
 "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
 "Attack on Iraqi Kataib Hezbollah kills five, two sailors go missing in Strait of Hormuz near Oman",
 "Israel attacks industrial facility and residential building in Gaza City",
-"Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say"
+"Turkey to begin transfer of Russian S-400s to Indonesia in coming hours, sources say",
+"Eisenkot, Lapid speak to Jeffries and Schumer, aiming to repair ties with Democrats"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -3080,7 +3082,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 38
+"gemini-3.1-flash-lite": 40
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3108,16 +3110,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "8e8936dcef39",
-"source": "Arab News",
-"fa_title": "شکایت بی‌بی‌سی به سازمان ملل در پی تعیین این شبکه به عنوان هدف نظامی توسط ایران",
-"paras": [
-"شبکه خبری بی‌بی‌سی پس از آنکه توسط یک مقام نظامی ایران به عنوان «هدف نظامی» توصیف شد، شکایتی را به گزارشگران ویژه سازمان ملل متحد ارائه کرد.",
-"این شبکه اعلام کرد که طبق قوانین جدید مربوط به جاسوسی در ایران، به عنوان «شبکه رسانه‌ای متخاصم» طبقه بندی شده است."
-],
-"fingerprint": "eb661df1de31cd78cd4669f89cc116f8a6251c1927cf774885072e9633034605"
-},
 {
 "id": "c0d85a862d03",
 "source": "The New Arab",
@@ -3729,6 +3721,16 @@
 "خرید اس-۴۰۰ در سال ۲۰۱۹ موجب تحریم‌های آمریکا علیه ترکیه و اخراج این کشور از برنامه اف-۳۵ شد. اکنون برای ازسرگیری فروش این جنگنده‌ها، مارکو روبیو، وزیر خارجه آمریکا، باید رسماً به کنگره تأیید کند که ترکیه دیگر مالکیت سامانه‌های روسی را در اختیار ندارد."
 ],
 "fingerprint": "89bd8925f77f364c8e19570895ac1b72bc6e0f7d27d848af434b88e03262ef6b"
+},
+{
+"id": "5977f841976e",
+"source": "Times of Israel",
+"fa_title": "تلاش لاپید و آیزنکوت برای ترمیم روابط با دموکرات‌های آمریکا",
+"paras": [
+"گادی آیزنکوت و یائیر لاپید در گفتگو با رهبران حزب دموکرات در کنگره آمریکا، از جمله حکیم جفریس و چاک شومر، تلاش کردند روابط آسیب‌دیده با این حزب را ترمیم کنند. محور اصلی این گفتگوها، بررسی طرح ترامپ برای غزه و ضرورت توقف خشونت شهرک‌نشینان بوده است.",
+"لاپید همچنین به چاک شومر، رهبر آتی اکثریت سنا، اعلام کرد که قصد دارد در ماه آینده به ایالات متحده سفر کند. این رایزنی‌ها در حالی صورت می‌گیرد که مقامات اسرائیلی نگران تغییر رویکردهای سیاسی در واشنگتن هستند."
+],
+"fingerprint": "3de01f44aaa6557dd419aca8f83a7ef8b827192406d2d0715285fdd974726b3a"
 }
 ],
 "uncertain": [
@@ -4481,8 +4483,7 @@
 }
 ],
 "sent_times": [
-1798146064.480274,
-1798146066.8765113
+1798147871.2886715
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
