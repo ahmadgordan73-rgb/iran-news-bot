@@ -3045,10 +3045,49 @@
 "e171eb93e41d": 1798133454.0403755,
 "646343febfd5": 1798133454.0403757,
 "66e99d799b95": 1798133454.0403764,
-"77f964ea27a5": 1798133454.040377
+"77f964ea27a5": 1798133454.040377,
+"bab559bed11d": 1798134343.6695368,
+"c17f16245ced": 1798134343.6695437,
+"e494fa8b1e1f": 1798134343.6695452,
+"98c10a8339ef": 1798134343.6696353,
+"e936e3e96e29": 1798134347.6500459,
+"eb70e2badf35": 1798134347.650047,
+"4cee1bdb1dc0": 1798134347.6500478,
+"a715e431af5c": 1798134347.650048,
+"c30ee9c7f252": 1798134347.6500485,
+"a002c2afad63": 1798134347.6500487,
+"c32f53949205": 1798134347.6500492,
+"5c3fd3d699a1": 1798134347.6500502,
+"d2da98797a11": 1798134347.6500506,
+"057eb12ce41a": 1798134347.6500509,
+"6fa17aedc097": 1798134347.650051
 },
 "pending": [],
 "ready": [
+{
+"id": "c30ee9c7f252",
+"url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
+"title": "Yemen’s children take on the burden of feeding families as war rages",
+"summary": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
+"ts": 1798133884,
+"date_verified": true,
+"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d3d2b07e6-1798126891.jpg?resize=1920%2C1440",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1798134347.6500444,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "بحران معیشتی در یمن و افزایش کار کودکان در سایه جنگ",
+"paras": [
+"با تشدید درگیری‌ها در یمن میان نیروهای دولت مستقر و انصارالله یمن، وخامت وضعیت اقتصادی خانواده‌ها را به شدت تحت فشار قرار داده است. گزارش‌های میدانی حاکی از آن است که بسیاری از والدین در صنعا، پایتخت یمن، به دلیل بیکاری و تورم، ناچار شده‌اند برای تأمین نیازهای اولیه، فرزندان خود را به بازار کار بفرستند.",
+"طبق گزارش بانک جهانی، اقتصاد یمن تحت فشار شدید قرار دارد و درگیری‌های اخیر بر معیشت و خدمات اساسی تأثیر منفی گذاشته است. سازمان ملل نیز اعلام کرده است که از جمعیت ۴۰ میلیونی یمن، ۲۲.۳ میلیون نفر نیازمند کمک‌های بشردوستانه هستند و ۱۸.۳ میلیون نفر با ناامنی غذایی دست‌وپنج نرم می‌کنند.",
+"کارشناسان اقتصادی این پدیده را یک «مکانیسم مقابله منفی» در برابر شوک‌های اقتصادی می‌دانند. با فروپاشی درآمد خانوارها، عدم پرداخت حقوق و کاهش قدرت خرید، کودکان یمنی به عنوان آخرین راهکار برای بقای خانواده‌ها، به مشاغل سخت و گاه پرخطر روی آورده‌اند تا هزینه‌های اولیه مانند اجاره‌بها و غذا را تأمین کنند."
+],
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "9e835203ee1a",
 "url": "https://www.arabnews.com/middle-east/yemeni-forces-kill-injure-546-houthis-in-targeted-offensive-3017685",
@@ -3165,12 +3204,13 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 18
+"gemini-3.1-flash-lite": 20
 },
 "exhausted": {
 "gemini-3.5-flash": true,
 "gemini-3.6-flash": true,
-"gemini-3.7-flash": true
+"gemini-3.7-flash": true,
+"gemini-3.8-flash": true
 },
 "models": {
 "day": "2026-12-24",
