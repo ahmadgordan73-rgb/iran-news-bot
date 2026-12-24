@@ -1,17 +1,5 @@
 {
 "seen": {
-"1275fdb72441": 1797824741.777635,
-"6a008ec8cf60": 1797824741.7777092,
-"4a76022e19c3": 1797824741.7777112,
-"1ea4d1ef2612": 1797824744.5563047,
-"894968ab1e86": 1797824744.5563061,
-"02133ddefbb7": 1797824744.5563066,
-"ddca3d90a04e": 1797824744.5563068,
-"133f4f7fe269": 1797824744.5563073,
-"36ad2babf583": 1797824744.5563076,
-"2a5c5010c143": 1797824744.556308,
-"6b9b56d5bfa3": 1797824744.5563083,
-"c9413b14385b": 1797824744.5563087,
 "86084e36f129": 1797825662.4671695,
 "ac868407de2b": 1797826560.0378833,
 "81ed3574a183": 1797826560.037893,
@@ -3134,12 +3122,20 @@
 "f6bcf9f09685": 1798083056.4703596,
 "3cbc1f671cd0": 1798083056.47036,
 "841e8cda5864": 1798083056.4703605,
-"42e7e69d1755": 1798083056.4703608
+"42e7e69d1755": 1798083056.4703608,
+"b33391a7cfd0": 1798083958.6602943,
+"7918c93d47fc": 1798083958.660315,
+"1a5adfdf868e": 1798083958.6604147,
+"a8aae0cb413c": 1798083990.0728292,
+"3c86d76b572c": 1798083990.0728304,
+"f203b8491676": 1798083990.072831,
+"0d06b2217a71": 1798083990.0728316,
+"8071bd88e6c2": 1798083990.0728326,
+"fc78e5816415": 1798083990.0728333
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran’s navy says another vessel hits mine, catches fire near Hormuz",
 "Spain boycotts 2027 Eurovision contest over Israel’s presence",
 "Federal case against pro-Palestinian protesters again sparks divides at U Michigan",
 "Trump-Eisenkot trade-off: Israel to give ground in Syria, win opening for new Gaza op",
@@ -3198,11 +3194,12 @@
 "Zelensky warned Trump of massive Russian attack before Christmas cease-fire as strikes kill at least 19",
 "Bharat Forge-led consortium is selected for AMCA prototype development",
 "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
-"Saudi defense minister arrives in China"
+"Saudi defense minister arrives in China",
+"Eisenkot reportedly rules out Ra’am entry into coalition for now due to civil unrest"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 90,
+"gemini-3.1-flash-lite": 92,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3234,17 +3231,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "c0888e9e2975",
-"source": "Middle East Eye",
-"fa_title": "تداوم حوادث برای نفتکش‌ها در تنگه هرمز",
-"paras": [
-"نیروی دریایی سپاه پاسداران انقلاب اسلامی اعلام کرد یک کشتی حامل گاز طبیعی در نزدیکی انتهای شرقی تنگه هرمز با مین دریایی برخورد کرده و دچار حریق شده است.",
-"این نهاد نظامی، کشتی مذکور را به دلیل نقض دستورالعمل‌های عبور از تنگه هرمز متهم کرده است. این حادثه در حالی رخ می‌دهد که طبق گزارش‌های نظامی ایران، از شب گذشته تاکنون مجموعاً شش نفتکش در تلاش برای عبور از تنگه هرمز با مین‌های دریایی برخورد کرده و دچار آتش‌سوزی شده‌اند.",
-"این گزارش‌ها در ادامه تنش‌های دریایی اخیر در منطقه منتشر می‌شود که پیش‌تر شامل انفجار سه نفتکش دیگر و سرنگونی یک پهپاد آمریکایی توسط نیروهای مسلح ایران بوده است."
-],
-"fingerprint": "18cd2ec0bbf64cd5396dc71575f23db3ee3a479ddf1a52f0467e6bbf8438e88c"
-},
 {
 "id": "bf22302a010b",
 "source": "Arab News",
@@ -3856,6 +3842,15 @@
 "این سفر در چارچوب دیدارهای سالانه مقامات دو کشور انجام می‌شود و هدف از آن بررسی روابط دوجانبه و گسترش زمینه‌های همکاری میان ریاض و پکن عنوان شده است."
 ],
 "fingerprint": "a45dca224e0ae34d9c773b9cb6f869b97c91551fe8fe80eb0b44569fec62f7e2"
+},
+{
+"id": "8071bd88e6c2",
+"source": "Times of Israel",
+"fa_title": "رهگیری موشک انصارالله یمن توسط ائتلاف سعودی",
+"paras": [
+"ائتلاف به رهبری عربستان سعودی اعلام کرد که یک فروند موشک شلیک شده از سوی نیروهای انصارالله یمن به سمت مناطق شرقی عربستان را رهگیری و منهدم کرده است."
+],
+"fingerprint": "9c11481a3708cc509f24b8a74d8f73988274424ba0f3baf5a71f86ff95f82761"
 }
 ],
 "uncertain": [
@@ -4608,7 +4603,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798083991.7271209
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
