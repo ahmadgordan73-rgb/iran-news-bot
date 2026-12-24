@@ -1,8 +1,5 @@
 {
 "seen": {
-"f946b40c8537": 1797838254.068653,
-"f085083ecf00": 1797838254.0686543,
-"d46620314421": 1797838254.0686557,
 "dccaccbb192f": 1797839147.7143202,
 "6c504c626c89": 1797839147.7143354,
 "be1c1d243ed7": 1797839147.7147381,
@@ -3120,12 +3117,17 @@
 "582b6980499e": 1798096566.6716785,
 "37933290294a": 1798096566.6716793,
 "c2d1bac3842d": 1798096566.6716797,
-"e1c3c650b21e": 1798096566.6716807
+"e1c3c650b21e": 1798096566.6716807,
+"6ed621f082c9": 1798097452.432464,
+"f7e4beee4509": 1798097458.7146668,
+"aa4cbde699f6": 1798097458.7146683,
+"c9e2445d0074": 1798097458.7146688,
+"7dca5b5cf195": 1798097458.714669,
+"956d969853a1": 1798097458.7146702
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"IDF chief warns of troop shortage as government pushes Haredi draft exemption bill",
 "Eisenkot reveals plan to stop Iran chemical weapons program — while Trump suggests Israel may have to hit Hamas again",
 "Pakistan Carries Out Airstrikes in Eastern Afghanistan, Causing Multiple Casualties",
 "Eisenkot: Israel does not want to turn Turkey into an enemy, needs to Syria becoming client state",
@@ -3184,11 +3186,12 @@
 "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
 "Can Europe shield its defence industry from Russian sabotage?",
 "Nepal counts human cost of UN peacekeeping after fatalities in errant Israeli strike",
-"Oil falls on Trump comments ruling out immediate Iran action"
+"Oil falls on Trump comments ruling out immediate Iran action",
+"Iran says it destroyed US unmanned vessel in Strait of Hormuz"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 113,
+"gemini-3.1-flash-lite": 115,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3220,16 +3223,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "a8c6435b74ed",
-"source": "Haaretz",
-"fa_title": "هشدار رئیس ستاد ارتش اسرائیل درباره کمبود نیرو",
-"paras": [
-"ایال زامیر، رئیس ستاد ارتش اسرائیل، در مراسم فارغ‌التحصیلی نیروی هوایی نسبت به کمبود نیرو در ارتش هشدار داد. او تأکید کرد که ارتش برای انجام مأموریت‌های خود به سربازانی از تمامی اقشار جامعه نیاز دارد.",
-"این اظهارات در حالی مطرح می‌شود که دولت آیزنکوت در حال بررسی لایحه معافیت حریدی‌ها (یهودیان ارتدوکس) از خدمت سربازی است؛ موضوعی که به چالش جدی میان نهادهای نظامی و سیاسی اسرائیل تبدیل شده است."
-],
-"fingerprint": "fec7105809a488b2efd22b3bf7dba6dcd2ddee811d81fea2369aff0f1f61c0b1"
-},
 {
 "id": "c14054724690",
 "source": "New York Post",
@@ -3843,6 +3836,16 @@
 "در پی این اظهارات، بهای معاملات آتی نفت برنت با ۴۲ سنت کاهش به ۹۰.۲۳ دلار در هر بشکه رسید و نفت وست تگزاس اینترمدیت نیز با افتی ۱۶ سنتی، ۸۱.۱۳ دلار معامله شد. این در حالی است که هر دو شاخص نفتی روز چهارشنبه نیز شاهد افت بیش از ۳ درصدی بودند."
 ],
 "fingerprint": "719a3dba86c9bf2397aaa913c12963900ce78a3f5cc14e71477a099c736d7eaf"
+},
+{
+"id": "c9e2445d0074",
+"source": "Arab News",
+"fa_title": "ادعای سپاه پاسداران درباره انهدام شناور بدون سرنشین آمریکایی در تنگه هرمز",
+"paras": [
+"سپاه پاسداران انقلاب اسلامی از انهدام یک شناور بدون سرنشین متعلق به نیروی دریایی آمریکا در تنگه هرمز خبر داد. این نهاد نظامی مدعی است که این چهارمین حادثه از این نوع در منطقه محسوب می‌شود.",
+"طبق گزارش‌ها، نیروی دریایی آمریکا از این شناورهای بدون سرنشین برای اهداف ناوبری و گشت‌زنی در آب‌های منطقه استفاده می‌کند. هنوز جزئیات بیشتری از نحوه و زمان دقیق این عملیات از سوی منابع رسمی منتشر نشده است."
+],
+"fingerprint": "898c9e361205879555bb188499dfb910ee6ac5eae0404e5f2a1b7fc127b4a96d"
 }
 ],
 "uncertain": [
@@ -4595,7 +4598,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798097461.0985854
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
