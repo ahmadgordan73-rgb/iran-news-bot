@@ -1,14 +1,5 @@
 {
 "seen": {
-"ac868407de2b": 1797826560.0378833,
-"81ed3574a183": 1797826560.037893,
-"689fd4ad7756": 1797826572.3578494,
-"3cc56719c211": 1797826572.3578508,
-"8b413c80a3cc": 1797827448.0637863,
-"abe0b6263ddc": 1797827449.9190915,
-"48de7698bbdd": 1797827449.9190931,
-"9e78401e8e18": 1797827449.9190938,
-"265fc1b16dbd": 1797827449.9190946,
 "1a0b8f1e1018": 1797828347.4603143,
 "163e1e7eecf9": 1797828347.460316,
 "c700d54b7cf5": 1797829254.7651248,
@@ -3135,12 +3126,14 @@
 "c970ea89c969": 1798084862.1227484,
 "7b7cdc5d98ea": 1798085742.5953712,
 "53919108320c": 1798085742.5953724,
-"614220660d9e": 1798085742.5953732
+"614220660d9e": 1798085742.5953732,
+"401a8533ef3c": 1798086653.9888074,
+"31c24dfdf234": 1798086653.9888082,
+"f313105260d6": 1798086653.9888089
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Federal case against pro-Palestinian protesters again sparks divides at U Michigan",
 "Trump-Eisenkot trade-off: Israel to give ground in Syria, win opening for new Gaza op",
 "Three oil tankers attacked near Iraq's Basra port as shipping strikes escalate",
 "Japan Revises Security Strategies, Introduces Industrial Base Strategy",
@@ -3199,11 +3192,12 @@
 "Two-day Ukraine-Russia ceasefire begins - as both sides warn they will 'respond' to violations",
 "Saudi defense minister arrives in China",
 "Eisenkot reportedly rules out Ra’am entry into coalition for now due to civil unrest",
-"Finland shoots down flying object, probes suspected airspace violation"
+"Finland shoots down flying object, probes suspected airspace violation",
+"Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 95,
+"gemini-3.1-flash-lite": 97,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3235,15 +3229,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "69b79f952d60",
-"source": "Times of Israel",
-"fa_title": "بازگشایی پرونده قضایی علیه معترضان حامی فلسطین در دانشگاه میشیگان",
-"paras": [
-"پیگرد قضایی گروه موسوم به «میشیگان ۱۲» که به تهدید و خرابکاری، از جمله علیه اماکن یهودی متهم هستند، بار دیگر بحث‌های داغ دانشگاهی درباره اسرائیل را در دانشگاه میشیگان شعله‌ور کرده است. این پرونده فدرال موجب بروز نگرانی‌های عمیق در جامعه یهودی این منطقه شده است."
-],
-"fingerprint": "73f0fbf596a424330ff0eb46e5b7df72201d9d05171bd4a805adee89f2514591"
-},
 {
 "id": "0c8a1139c7e6",
 "source": "Al-Monitor",
@@ -3856,6 +3841,16 @@
 "رئیس‌جمهور فنلاند با ستایش از واکنش سریع نیروی هوایی، این رویداد را نشان‌دهنده آمادگی کامل کشورش دانست. این حادثه در حالی رخ می‌دهد که فنلاند پس از پیوستن به ناتو در سال ۲۰۲۳، نسبت به تهدیدات احتمالی در مرزهای خود با روسیه و پیامدهای جنگ اوکراین در حالت آماده‌باش قرار دارد."
 ],
 "fingerprint": "1346a8731e6d7d31f0bbc997ccb66cf9a4e7535fe8aa5470078c045e5dd0d3da"
+},
+{
+"id": "f313105260d6",
+"source": "France 24",
+"fa_title": "کشته شدن غیرنظامیان در حملات هوایی پاکستان به شرق افغانستان",
+"paras": [
+"سازمان ملل متحد اعلام کرد که حملات هوایی پاکستان به شرق افغانستان در روز چهارشنبه، دست‌کم هشت غیرنظامی را به کام مرگ کشانده است. این رویداد در حالی رخ می‌دهد که تنش‌های مرزی میان دو کشور در ماه‌های اخیر به شدت افزایش یافته و درگیری‌های فرامرزی تداوم دارد.",
+"در واکنش به این حملات، نیروهای افغان مدعی انجام عملیات تلافی‌جویانه علیه یک مرکز اطلاعاتی پاکستان شده‌اند. این تحولات نشان‌دهنده تشدید بحرانی است که از ماه اکتبر تاکنون صدها قربانی غیرنظامی در مناطق مرزی بر جای گذاشته است."
+],
+"fingerprint": "9e2aa9e4b16a48bed9de46df282b53bb696f3f0908ede3ceab1d3fdcfd613d8b"
 }
 ],
 "uncertain": [
@@ -4609,7 +4604,7 @@
 }
 ],
 "sent_times": [
-1798085746.193367
+1798086657.0434632
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
