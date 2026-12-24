@@ -1,23 +1,5 @@
 {
 "seen": {
-"44cbf4af6e16": 1797870653.3659155,
-"449fba07113e": 1797870653.3659482,
-"5d55f88cb164": 1797870654.1314988,
-"bcbb0b4b77dd": 1797870654.1315,
-"a09ce67704e6": 1797870654.1315007,
-"3e377539e8f5": 1797870654.1315012,
-"51f523857ba3": 1797870654.131502,
-"9514a3dfc552": 1797870654.1315026,
-"2b48917da1e4": 1797870654.131503,
-"16abd69e2789": 1797870654.1315033,
-"a3fac15bcf49": 1797870654.1315038,
-"2b685e42d3c8": 1797870654.1315045,
-"a17d15c0b5b1": 1797870654.1315055,
-"15fa4e7ee4b9": 1797870654.1315062,
-"a6c522152318": 1797870654.1315067,
-"668a290e7559": 1797870654.131507,
-"5fff65a5ee3e": 1797870654.1315072,
-"52309c13b4d5": 1797870654.1315074,
 "41d1fdcc34a5": 1797871564.7965846,
 "be6d53a41c72": 1797871564.7972395,
 "9a9343378756": 1797871565.791239,
@@ -3056,12 +3038,49 @@
 "6fab6482ca0a": 1798128957.0198915,
 "901575fabf98": 1798128957.0198917,
 "ef0b9e2153b9": 1798128957.0198925,
-"9fc3b479d162": 1798128957.019893
+"9fc3b479d162": 1798128957.019893,
+"f14313ec8a6a": 1798129869.905586,
+"b4cdbd88ad58": 1798129869.905588,
+"193d77220659": 1798129869.9055922,
+"0902bc8ef789": 1798129869.905724,
+"0809846403a5": 1798129874.024927,
+"e66599c94d18": 1798129874.024928,
+"89beb322f571": 1798129874.0249283,
+"8924f6a2ae9e": 1798129874.0249286,
+"c2ae10798fbe": 1798129874.0249288,
+"8adc874e792f": 1798129874.0249293,
+"6d9ff1e839c1": 1798129874.02493,
+"09d1a319cee0": 1798129874.0249305,
+"4209e07a8071": 1798129874.024931
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "e66599c94d18",
+"url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-seize-key-peak-overlooking-besieged-city",
+"title": "Yemen's Houthis seize key peak overlooking besieged city",
+"summary": "Yemen's Iran-backed Houthis have captured a strategic peak overlooking Taiz, seizing a key advantage in their long-running siege of the city and raising fresh humanitarian concerns for its residents. Since October, the Iran-backed group has redoubled its efforts to topple the holdout city -- one of Yemen's largest and perched in rugged highlands -- as hostilities intensified following the collapse of a years-long truce over the summer.",
+"ts": 1798129824,
+"date_verified": true,
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/000_d8rr4tc.jpg?h=69f2b9d0&itok=BsX1hrWe",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1798129874.0249238,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "تسلط انصارالله یمن بر ارتفاعات راهبردی مشرف به شهر تعز",
+"paras": [
+"نیروهای انصارالله یمن موفق شدند کنترل قله راهبردی «کوه العروس» در استان تعز را به دست بگیرند. این ارتفاعات که بلندترین نقطه در این استان محسوب می‌شود، تسلط نظامی و آتشباری انصارالله بر مرکز شهر تعز را افزایش داده و مسیر پیشروی به سمت قلب این شهر را هموارتر کرده است.",
+"در پی این تحولات، درگیری‌های شدیدی میان نیروهای انصارالله و نیروهای دولت مستعفی یمن در حومه تعز گزارش شده است. منابع نظامی اعلام کردند که در جریان این درگیری‌ها و حملات هوایی ائتلاف سعودی، بیش از ۱۰۰ نفر از نیروهای طرفین کشته شده‌اند که سهم نیروهای دولتی ۲۵ نفر و سهم انصارالله ۹۲ نفر گزارش شده است.",
+"سازمان ملل متحد نسبت به وضعیت یک میلیون غیرنظامی در تعز که عملاً در محاصره درگیری‌ها قرار گرفته و دسترسی آن‌ها به مایحتاج ضروری قطع شده، هشدار داده است. انصارالله یمن پیش‌تر کنترل سواحل مشرف به تنگه باب‌المندب را نیز در اختیار گرفته بود که این پیشروی‌ها فشار بر دولت مستعفی را به شدت افزایش داده است."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"Iran says it destroyed US unmanned vessel in Strait of Hormuz",
 "SpaceX faces questions over critical national security role",
 "U.S. company Neros sends drone-hunting Bandit to Ukraine",
 "U.S. Navy reaches 201 successful Trident II missile launches",
@@ -3120,7 +3139,8 @@
 "Israeli drone attack wounds six Palestinians in Gaza City",
 "Syria says three killed in Damascus car blast",
 "Iran seeks to fuel violence by exploiting pro-Netanyahu protests, Shin Bet warns",
-"Three killed after vehicle explodes in Syrian capital Damascus"
+"Three killed after vehicle explodes in Syrian capital Damascus",
+"Two Indian crew missing after tankers struck off Oman coast"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -3128,10 +3148,11 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 8
+"gemini-3.1-flash-lite": 10
 },
 "exhausted": {
-"gemini-3.5-flash": true
+"gemini-3.5-flash": true,
+"gemini-3.6-flash": true
 },
 "models": {
 "day": "2026-12-24",
@@ -3153,16 +3174,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "c9e2445d0074",
-"source": "Arab News",
-"fa_title": "ادعای سپاه پاسداران درباره انهدام شناور بدون سرنشین آمریکایی در تنگه هرمز",
-"paras": [
-"سپاه پاسداران انقلاب اسلامی از انهدام یک شناور بدون سرنشین متعلق به نیروی دریایی آمریکا در تنگه هرمز خبر داد. این نهاد نظامی مدعی است که این چهارمین حادثه از این نوع در منطقه محسوب می‌شود.",
-"طبق گزارش‌ها، نیروی دریایی آمریکا از این شناورهای بدون سرنشین برای اهداف ناوبری و گشت‌زنی در آب‌های منطقه استفاده می‌کند. هنوز جزئیات بیشتری از نحوه و زمان دقیق این عملیات از سوی منابع رسمی منتشر نشده است."
-],
-"fingerprint": "898c9e361205879555bb188499dfb910ee6ac5eae0404e5f2a1b7fc127b4a96d"
-},
 {
 "id": "38b3f430a4c7",
 "source": "Defence Blog",
@@ -3780,6 +3791,17 @@
 "پس از تحولات سیاسی اخیر سوریه و روی کار آمدن دولت جدید به ریاست احمد الشرع، تامین امنیت به یکی از چالش‌های اصلی کشور تبدیل شده و مناطقی از سوریه شاهد حملات پراکنده گروه‌های مسلح بوده است."
 ],
 "fingerprint": "9c5a6fc9a1779fb2f7abbd95487cd575e6554eedbc3b4d916e3b10bd44d4e316"
+},
+{
+"id": "6d9ff1e839c1",
+"source": "Al Jazeera",
+"fa_title": "جزئیات جدید از حمله به نفتکش ام‌تی الطارف در نزدیکی سواحل عمان",
+"paras": [
+"وزارت امور خارجه هند با تأیید حمله به نفتکش «ام‌تی الطارف» با پرچم نیکاراگوئه در نزدیکی سواحل عمان، اعلام کرد که این شناور با ۱۳ خدمه هندی هدف حمله قرار گرفته است. طبق گزارش‌های جدید، هشت نفر از خدمه نجات یافته‌اند، سه نفر مجروح شده و در بیمارستان‌های عمان بستری هستند و دو نفر دیگر همچنان مفقودند.",
+"در همین حال، گزارش‌های تکمیلی حاکی از آن است که مرکز عملیات تجارت دریایی بریتانیا از وقوع دو حادثه جداگانه برای نفتکش‌ها در این منطقه خبر داده که یکی از آن‌ها در ۲۲ مایل دریایی شمال صحار، بر اثر اصابت یک پرتابه ناشناس دچار تلفات شده است.",
+"منابع خبری در تهران به نقل از مقامات نظامی ایران گزارش داده‌اند که سه نفتکش در مسیرهای غیرمجاز در تنگه هرمز بر اثر برخورد با مین دریایی دچار انفجار و آتش‌سوزی شده‌اند. مقامات ایرانی این حوادث را نشان‌دهنده نادرست بودن ادعاهای آمریکا مبنی بر امنیت آبراه‌ها و پاکسازی مین‌ها می‌دانند."
+],
+"fingerprint": "15318aed14a67ee87b0501c80a01c8d5adf49272453e32748ef9c7b9791c59a5"
 }
 ],
 "uncertain": [
@@ -4533,7 +4555,8 @@
 ],
 "sent_times": [
 1798129107.919716,
-1798129110.487742
+1798129110.487742,
+1798129884.14838
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
