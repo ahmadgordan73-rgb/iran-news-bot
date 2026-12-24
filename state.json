@@ -1,20 +1,5 @@
 {
 "seen": {
-"27bac5917664": 1797883256.2048583,
-"0fcda76f48de": 1797883256.2048705,
-"5cbcf31514b3": 1797883256.2049465,
-"806191a092a7": 1797883256.2049747,
-"e2247d2fdf03": 1797883256.2051227,
-"053e6e682737": 1797883260.4818,
-"a1da7f1d9511": 1797883260.4818017,
-"bc0963af3665": 1797883260.4818027,
-"b367184502c2": 1797883260.4818034,
-"ed9921d321e9": 1797883260.4818041,
-"248b32c03c46": 1797883260.4818048,
-"2c6ddbffc66a": 1797883260.4818048,
-"91eaaf2858ac": 1797883260.4818056,
-"64839c25e04d": 1797883260.481806,
-"0fefae114c74": 1797883260.4818065,
 "b0c7414f5300": 1797884142.1929648,
 "485cf937289f": 1797884142.1931977,
 "0f023e55b455": 1797884143.9900827,
@@ -3026,7 +3011,23 @@
 "3f465e841c6f": 1798141551.6186974,
 "006836265152": 1798141551.6186986,
 "c564239fff8d": 1798141551.6186988,
-"ba0dc440d51d": 1798141551.6186996
+"ba0dc440d51d": 1798141551.6186996,
+"ff2bfd5c1dfa": 1798142463.3257277,
+"28bac2dc51ca": 1798142463.3259099,
+"36f0fd869bc7": 1798142463.3259375,
+"a9e3b2de3c39": 1798142463.3263023,
+"98cefc7a2132": 1798142471.1921287,
+"f819e01417a1": 1798142471.19213,
+"f93aa5e6ce4a": 1798142471.1921308,
+"aaf4da7574b4": 1798142471.1921313,
+"97a0c2dd3901": 1798142471.1921322,
+"8b24f1bb9663": 1798142471.192133,
+"03cc7c31aec3": 1798142471.192133,
+"21948a84fcfb": 1798142471.1921334,
+"21c78899072b": 1798142471.1921334,
+"b3debe9ad287": 1798142471.1921341,
+"308684d3e53e": 1798142471.1921344,
+"ea29f7f07f71": 1798142471.1921346
 },
 "pending": [
 {
@@ -3073,33 +3074,88 @@
 "added": 1798141551.6186917,
 "rank": 0,
 "priority": "normal"
+},
+{
+"id": "ea29f7f07f71",
+"url": "https://www.al-monitor.com/originals/2026/12/libyas-khalifa-haftar-formally-hands-command-son-consolidating-familys-grip-power",
+"title": "Libya's Khalifa Haftar formally hands command to son, consolidating family's grip on power",
+"summary": "BENGHAZI, Dec 24 (Reuters) - Libya's eastern commander Khalifa Haftar said on Thursday he was handing over command of the armed forces to his son Saddam Haftar, formally stepping back in a succession that consolidates his family's grip over the east and much of the south of the divided country. In a speech marking the 75th anniversary of Libya's independence, the 83-year-old Haftar said he was handing over command \"with full confidence and pride\". He praised his son's role in building and developing the national army and his commitment to Libya's unity and security.",
+"ts": 1798137989,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1798142471.1921146,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "8b24f1bb9663",
+"url": "https://www.al-monitor.com/originals/2026/12/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure",
+"title": "Libyan authorities reopen Tripoli International Airport after 12 years of closure",
+"summary": "By Ahmed Elumami TRIPOLI, Dec 24 (Reuters) - Libya's Tripoli-based authorities on Thursday reopened Tripoli International Airport to commercial flights after more than a decade of closure due to conflict, the prime minister of the Government of National Unity said. The prime minister of the internationally recognised government, Abdulhamid Dbeibah, said at a televised ceremony the airport's terminal 1 was now ready for operation and to receive passengers, and announcedthe launch of construction of terminal 2 to bring the total annual capacity to 20 million passengers.",
+"ts": 1798141592,
+"date_verified": true,
+"img": "",
+"source": "Al-Monitor",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1798142471.1921196,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "f93aa5e6ce4a",
+"url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides",
+"title": "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
+"summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned around the holidays, but negotiations to end the war remain deadlocked.",
+"ts": 1798142049,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/52bbf2a4-ffd0-11f1-8bc8-93f4f5b28d02/w:1024/p:16x9/2026-12-24T170945Z-1143411688-RC2HEPAZ8EU2-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1798142471.1921222,
+"rank": 2,
+"priority": "normal",
+"update_of": "90eaefaededc",
+"previous_post": {
+"id": "90eaefaededc",
+"fa_title": "تبادل اتهام روسیه و اوکراین درباره نقض آتش‌بس کریسمس",
+"paras": [
+"روسیه و اوکراین یکدیگر را به نقض آتش‌بس دو روزه کریسمس متهم کردند. این آتش‌بس که با میانجی‌گری آمریکا و به درخواست دونالد ترامپ برقرار شده، قرار است تا پایان روز کریسمس ادامه یابد، اما گزارش‌ها از وقوع درگیری‌های پراکنده در مناطق خط مقدم حکایت دارد.",
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، روسیه را به استفاده از پهپادها و توپخانه متهم کرد، در حالی که مسکو مدعی است آتش‌بس در عمق خاک دو کشور رعایت شده و تنها درگیری‌های جزئی در خطوط تماس رخ داده است. مقامات نظامی دو طرف پیش‌تر نسبت به واکنش متقابل در صورت نقض آتش‌بس هشدار داده بودند.",
+"دونالد ترامپ، رئیس‌جمهور منتخب آمریکا که درخواست این آتش‌بس را مطرح کرده بود، آن را گامی مهم به سوی صلح خواند. با این حال، با توجه به بی‌اعتمادی طرفین و سابقه درگیری‌ها، ناظران بین‌المللی نسبت به پایداری این توقف کوتاه در جنگ تردید دارند."
+]
+}
+},
+{
+"id": "aaf4da7574b4",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/photos-christian-palestinians-mark-christmas-eve-amid-israeli-attacks",
+"title": "In photos: Christian Palestinians mark Christmas Eve amid Israeli attacks",
+"summary": "In photos: Christian Palestinians mark Christmas Eve amid Israeli attacks Palestinian clergy members attend a Christmas Eve Mass at the Holy Family Church, in Gaza City, 24 December 2026 (Reuters) Christmas Eve Mass at the Holy Family Church, in Gaza City, 24 December 2026, as Israeli attacks kill one, injure six on Thursday across the Strip (Reuters) A member of a Palestinian scout marching band blows fire on a torch while parading during Christmas Eve celebrations in the city of Nablus in the Israeli-occupied West Bank on 24 December 2026 (AFP) Vehicles move past a giant Christmas tree erected in the city of Nablus in the Israeli-occupied West Bank on December 24 2026 during Christmas Eve celebrations (AFP) Cardinal Pierbattista Pizzaballa, Latin Patriarch of Jerusalem, arrives in a procession at the Manger Square outside the Nativity Church complex ahead of Christmas eve celebrations in Bethlehem in the occupied West Bank on 24 December 2026 (AFP)",
+"ts": 1798142026,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1798142471.1921263,
+"rank": 3,
+"priority": "normal",
+"update_of": "1c7f71c07932",
+"previous_post": {
+"id": "1c7f71c07932",
+"fa_title": "شهادت ۳ فلسطینی و زخمی شدن ۱۱ نفر در حملات جدید اسرائیل به غزه",
+"paras": [
+"منابع پزشکی به الجزیره اعلام کردند از صبح روز پنجشنبه بر اثر حملات نیروهای اسرائیلی در مناطق مختلف نوار غزه، سه فلسطینی به شهادت رسیده و ۱۱ نفر دیگر مجروح شدند.",
+"بر اساس گزارش بیمارستان شهدای الاقصى، یکی از شهدا در جریان حمله پهپادی ارتش اسرائیل به منطقه دیرالبلح در مرکز نوار غزه جان باخته است."
+]
+}
 }
 ],
 "ready": [
-{
-"id": "f5b614c7bc8b",
-"url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
-"title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-"summary": "Critics say the Trump administration has dropped important standards on how to sift through reports of UFO sightings.",
-"ts": 1798139876,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b22a75fcb0e5-1797433183.jpg?resize=1920%2C1440",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1798140655.7469091,
-"rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تردید کارشناسان نظامی به برنامه افشای اطلاعات یوفو توسط ترامپ",
-"paras": [
-"دولت دونالد ترامپ در ادامه اجرای دستور خود برای افشای اطلاعات مربوط به اشیاء پرنده ناشناس (UFO)، ده‌ها سند و ویدیو منتشر کرده است. با این حال، منتقدان و کارشناسان نظامی این اقدام را نه یک شفاف‌سازی علمی، بلکه یک ابزار سیاسی برای انحراف افکار عمومی از مسائل داخلی مانند اقتصاد و جنگ می‌دانند.",
-"شان کرک‌پاتریک، رئیس سابق دفتر حل مسائل ناهنجاری در تمامی حوزه‌ها (AARO) در پنتاگون، با انتقاد از این روند اعلام کرد که دولت ترامپ با دور زدن رویه‌های علمی و دقیقِ بررسی این پدیده‌ها، صرفاً به دنبال پاسخ دادن به فشارهای رسانه‌ای است. به گفته وی، بسیاری از ویدیوهای منتشر شده توسط پنتاگون، با بررسی‌های دقیق‌تر به عنوان پرنده یا بالون شناسایی شده‌اند.",
-"تحلیلگران مستقل نیز تأکید دارند که ویدیوهای منتشر شده فاقد شواهد قطعی از حیات فرازمینی هستند و کیفیت پایین تصاویر، امکان شناسایی دقیق اشیاء را سلب می‌کند. این در حالی است که پیش‌تر، فرآیندهای استاندارد برای گزارش‌دهی و تحلیل این پدیده‌ها توسط خلبانان و نظامیان در پنتاگون تدوین شده بود که اکنون به حاشیه رانده شده است."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "b36e78c4ec73",
 "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
@@ -3123,51 +3179,6 @@
 ],
 "format_version": 3,
 "short_format": false
-},
-{
-"id": "f812fd4cd64e",
-"url": "https://www.timesofisrael.com/kiryat-ata-man-charged-over-threats-to-kill-eisenkot/",
-"title": "Kiryat Ata man charged over threats to kill Eisenkot",
-"summary": "Indictment says defendant said he would kill the Yashar leader if he ran into him at a protest, and planned to go to Herzliya, where Eisenkot's home is, to murder him",
-"ts": 1798134323.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798136148.960141,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "بازداشت فردی به اتهام تهدید به قتل گادی آیزنکوت",
-"paras": [
-"دادستانی رژیم صهیونیستی علیه مردی از اهالی کریات آتا به اتهام تهدید به قتل گادی آیزنکوت، از مقامات ارشد این رژیم، کیفرخواست صادر کرد.",
-"طبق متن کیفرخواست، متهم اعلام کرده بود که قصد دارد در جریان یک تظاهرات، آیزنکوت را به قتل برساند و حتی برای اجرای این نقشه، برنامه‌ریزی کرده بود تا به محل سکونت وی در هرتزلیا برود."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "4eeaff72fe11",
-"url": "https://www.arabnews.com/middle-east/bethlehem-celebrates-christmas-with-hopes-for-brighter-post-war-future-3017701",
-"title": "Bethlehem celebrates Christmas with hopes for brighter post-war future",
-"summary": "Bethlehem marked Christmas in hopes of a brighter future after war discouraged tourism. A fleeting ceasefire was observed in Ukraine amid calls for peace.",
-"ts": 1798140336.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1798140655.74691,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "برگزاری مراسم کریسمس در بیت‌لحم با امید به آینده پس از جنگ",
-"paras": [
-"شهر بیت‌لحم در کرانه باختری مراسم کریسمس را در حالی برگزار کرد که سایه جنگ و کاهش گردشگری بر این منطقه سنگینی می‌کند. ساکنان این شهر ابراز امیدواری کردند که دوران پس از جنگ، آینده روشن‌تری را برای منطقه به همراه داشته باشد."
-],
-"format_version": 3,
-"short_format": true
 },
 {
 "id": "ef78c9377738",
@@ -3217,9 +3228,6 @@
 }
 ],
 "posted_titles": [
-"Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A",
-"Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
-"Burnham and Eisenkot commit to 'more constructive, collaborative' UK-Israel relationship",
 "SpaceX claims Ukraine can’t use its systems for drone warfare in first ‘throttling’ explanation",
 "Gaza newborns at 'imminent risk' after generators fail at sole pediatric hospital",
 "US pressure will not force Iran to surrender, Foreign Minister Araghchi tells Euronews",
@@ -3276,7 +3284,10 @@
 "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
 "Six Of The U.S. Navy’s 11 Aircraft Carriers Had A Very Busy Year",
 "12/24/26 National Security and Korean News and Commentary",
-"Hegseth authorizes more military flights for ICE deportations"
+"Hegseth authorizes more military flights for ICE deportations",
+"Kiryat Ata man charged over threats to kill Eisenkot",
+"Bethlehem celebrates Christmas with hopes for brighter post-war future",
+"UFO transparency or political distraction? Critics doubt Trump’s disclosure"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -3284,7 +3295,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 31
+"gemini-3.1-flash-lite": 32
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3312,37 +3323,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "fe52747268a4",
-"source": "Defense News",
-"fa_title": "افزایش نظارت دولت ایتالیا بر شرکت‌های دفاعی و هوافضا",
-"paras": [
-"گزارش‌های جدید نشان می‌دهد که دولت ایتالیا در سال ۲۰۲۶ استفاده از اختیارات قانونی «قدرت طلایی» خود را برای نظارت بر ادغام و تصاحب شرکت‌های صنایع دفاعی و هوافضا ۷۱ درصد افزایش داده است. رم در این سال ۱۲ بار از این قانون برای تعیین شرط یا مداخله در معاملات شرکت‌های استراتژیک استفاده کرده است.",
-"از جمله موارد به‌کارگیری این قانون، تعیین شروط برای سرمایه‌گذاری مشترک شرکت لئوناردو ایتالیا با شرکت ترکیه‌ای بایکار جهت ساخت پهپاد بوده است. اختیارات «قدرت طلایی» به دولت ایتالیا اجازه می‌دهد از انتقال فناوری‌های حساس و خروج مشاغل استراتژیک به مالکان خارجی جلوگیری کند.",
-"جورجیا ملونی، نخست‌وزیر ایتالیا، با تأکید بر حفظ شرکت‌های استراتژیک ملی، به بررسی پیشنهاد خرید شرکت آویو توسط یک مجموعه فین‌لاندی اشاره کرده است. در همین حال، شرکت لئوناردو نیز سهم خود را در آویو به ۲۹.۹ درصد افزایش داده تا وابستگی به مداخلات مستقیم دولتی کاهش یابد."
-],
-"fingerprint": "7f3c74a957dd78a4b0311dae9e170634c3babe52fb725f8dc045df4489079393"
-},
-{
-"id": "49b998cde24b",
-"source": "Sky News",
-"fa_title": "احضار وزیر دفاع سابق بریتانیا به دادگاه نظامی روسیه به اتهام تروریسم",
-"paras": [
-"بن والاس، وزیر دفاع سابق بریتانیا، در گفتگو با شبکه اسکای‌نیوز اعلام کرد که در پی آغاز پرونده قضایی علیه او در روسیه به اتهام اقدامات تروریستی، برای حضور در یک دادگاه نظامی در موسکو احضار شده است."
-],
-"fingerprint": "331580cef2eb8bc52c675f0699e6db307345eac774fd7e625e43bc463a0b8930"
-},
-{
-"id": "382f86fbed5b",
-"source": "Middle East Eye",
-"fa_title": "رایزنی تلفنی نخست‌وزیران بریتانیا و اسرائیل درباره تهدیدات ایران و اوضاع منطقه",
-"paras": [
-"اندی برنهم، نخست‌وزیر بریتانیا، و گادی آیزنکوت، نخست‌وزیر اسرائیل، در نخستین گفتگو خود بر سر تلاش برای برقراری روابطی سازنده‌تر و پایدارتر میان دو طرف توافق کردند. دفتر آیزنکوت اعلام کرد که او در این تماس بر اهمیت روابط استراتژیک دوطرفه و لزوم تقویت آن تاکید کرده است.",
-"دو طرف در این گفتگو درباره طیفی از مسائل منطقه‌ای، از جمله آنچه تهدیدات ایران خوانده شد، عملکرد شورای صلح در نوار غزه و کرانه باختری و نیز اوضاع در جبهه شمالی تبادل نظر کردند. نخست‌وزیر بریتانیا بر تعهد مداوم کشورش به امنیت اسرائیل و راهکار دو کشوری تاکید نمود.",
-"آیزنکوت مقابله با تهدیدات غیرمتعارف ایران و از بین بردن توانمندی‌های نظامی حماس را اولویت اصلی کابینه خود دانست. نخست‌وزیر بریتانیا نیز بر لزوم رسیدگی فوری به بحران انسانی در غزه، مقابله با خشونت شهرک‌نشینان در کرانه باختری و بهبود شرایط امنیتی لبنان تاکید کرد."
-],
-"fingerprint": "593811d61882b2be06e4edc8f76e7b5663d3c9a993a7a9527c06c5d187ba5828"
-},
 {
 "id": "26385e3c6400",
 "source": "New York Post",
@@ -3935,6 +3915,36 @@
 "این اقدام در حالی صورت می‌گیرد که گزارش‌های پیشین نشان‌دهنده هزینه‌های بالای استفاده از هواپیماهای نظامی برای این عملیات بوده است. کنگره هنوز بودجه سال ۲۰۲۷ را برای تأمین مالی کامل این عملیات تصویب نکرده است."
 ],
 "fingerprint": "8c06ed4fe61cef6ee0f64ccbffecd72b5d0fc03eebcafa1a3558837e0a7f1c80"
+},
+{
+"id": "f812fd4cd64e",
+"source": "Times of Israel",
+"fa_title": "بازداشت فردی به اتهام تهدید به قتل گادی آیزنکوت",
+"paras": [
+"دادستانی رژیم صهیونیستی علیه مردی از اهالی کریات آتا به اتهام تهدید به قتل گادی آیزنکوت، از مقامات ارشد این رژیم، کیفرخواست صادر کرد.",
+"طبق متن کیفرخواست، متهم اعلام کرده بود که قصد دارد در جریان یک تظاهرات، آیزنکوت را به قتل برساند و حتی برای اجرای این نقشه، برنامه‌ریزی کرده بود تا به محل سکونت وی در هرتزلیا برود."
+],
+"fingerprint": "d5c309b47898d09948b04988f551c6ca849eb2bdd99286fcbcdc2544bff1bdba"
+},
+{
+"id": "4eeaff72fe11",
+"source": "Arab News",
+"fa_title": "برگزاری مراسم کریسمس در بیت‌لحم با امید به آینده پس از جنگ",
+"paras": [
+"شهر بیت‌لحم در کرانه باختری مراسم کریسمس را در حالی برگزار کرد که سایه جنگ و کاهش گردشگری بر این منطقه سنگینی می‌کند. ساکنان این شهر ابراز امیدواری کردند که دوران پس از جنگ، آینده روشن‌تری را برای منطقه به همراه داشته باشد."
+],
+"fingerprint": "b5353c70f0656e9f7673b90fae3e2ff7b8a6a8b7b44f45200e0c92834afb36f7"
+},
+{
+"id": "f5b614c7bc8b",
+"source": "Al Jazeera",
+"fa_title": "تردید کارشناسان نظامی به برنامه افشای اطلاعات یوفو توسط ترامپ",
+"paras": [
+"دولت دونالد ترامپ در ادامه اجرای دستور خود برای افشای اطلاعات مربوط به اشیاء پرنده ناشناس (UFO)، ده‌ها سند و ویدیو منتشر کرده است. با این حال، منتقدان و کارشناسان نظامی این اقدام را نه یک شفاف‌سازی علمی، بلکه یک ابزار سیاسی برای انحراف افکار عمومی از مسائل داخلی مانند اقتصاد و جنگ می‌دانند.",
+"شان کرک‌پاتریک، رئیس سابق دفتر حل مسائل ناهنجاری در تمامی حوزه‌ها (AARO) در پنتاگون، با انتقاد از این روند اعلام کرد که دولت ترامپ با دور زدن رویه‌های علمی و دقیقِ بررسی این پدیده‌ها، صرفاً به دنبال پاسخ دادن به فشارهای رسانه‌ای است. به گفته وی، بسیاری از ویدیوهای منتشر شده توسط پنتاگون، با بررسی‌های دقیق‌تر به عنوان پرنده یا بالون شناسایی شده‌اند.",
+"تحلیلگران مستقل نیز تأکید دارند که ویدیوهای منتشر شده فاقد شواهد قطعی از حیات فرازمینی هستند و کیفیت پایین تصاویر، امکان شناسایی دقیق اشیاء را سلب می‌کند. این در حالی است که پیش‌تر، فرآیندهای استاندارد برای گزارش‌دهی و تحلیل این پدیده‌ها توسط خلبانان و نظامیان در پنتاگون تدوین شده بود که اکنون به حاشیه رانده شده است."
+],
+"fingerprint": "987ebe8463f7cec71db2560c592df40aa8520e0a21435b81d4c33f1df95cd5db"
 }
 ],
 "uncertain": [
@@ -4687,9 +4697,9 @@
 }
 ],
 "sent_times": [
-1798140710.1173658,
-1798140712.4587393,
-1798140714.7986925
+1798142471.744218,
+1798142474.2821312,
+1798142476.880223
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
