@@ -1,6 +1,5 @@
 {
 "seen": {
-"8123446599a4": 1797813963.5280259,
 "7658b6c5bac4": 1797814875.8921044,
 "87e7ac1568e9": 1797814880.7444966,
 "03ff89c4aab0": 1797814880.7444983,
@@ -3139,36 +3138,15 @@
 "a96d83860a0a": 1798073145.338996,
 "e284b5bcd955": 1798073146.4069731,
 "e5b459dd8e4c": 1798073146.4069748,
-"7af1f7b2dbe5": 1798073146.4069755
+"7af1f7b2dbe5": 1798073146.4069755,
+"ff336655128f": 1798074060.3614752,
+"eadea7c79a73": 1798074060.3614767,
+"341a9ba8ee67": 1798074060.3614771,
+"b851bbaa2a37": 1798074060.3614774
 },
 "pending": [],
-"ready": [
-{
-"id": "e5b459dd8e4c",
-"url": "https://www.timesofisrael.com/five-said-killed-in-strikes-across-gaza-on-wednesday/",
-"title": "Five said killed in strikes across Gaza on Wednesday",
-"summary": "Hamas-run health ministry says two of its employees dead; IDF doesn't comment; top Islamic Jihad commander killed in Gaza City Tuesday, military says",
-"ts": 1798071345.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798073146.4069684,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "کشته شدن ۵ نفر در حملات جدید به نوار غزه",
-"paras": [
-"وزارت بهداشت غزه اعلام کرد که در حملات روز چهارشنبه به مناطق مختلف این باریکه، دست‌کم ۵ نفر جان خود را از دست داده‌اند. بر اساس این گزارش، دو تن از قربانیان از کارکنان این وزارتخانه بوده‌اند.",
-"ارتش اسرائیل تاکنون درباره این حملات اظهارنظری نکرده است. این در حالی است که ارتش اسرائیل روز سه‌شنبه از کشته شدن یکی از فرماندهان ارشد جهاد اسلامی در شهر غزه خبر داده بود."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Israel’s Eisenkot to 'study' labelling Qatar an 'enemy state'",
 "Kuwait arrests two suspects over Islamic State, al-Qaeda terrorist plots",
 "Israeli forces set off explosives in southern Lebanon",
 "UN chief decries Gaza babies freezing to death, 1 million trapped in Yemen’s Taiz",
@@ -3227,11 +3205,12 @@
 "Golan: Police spokesman who likened me to Israel's 'worst enemies' must go",
 "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
 "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
-"Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz"
+"Houthi attacks wound 14 civilians, including six children, in Yemen’s Taiz",
+"Five said killed in strikes across Gaza on Wednesday"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 74,
+"gemini-3.1-flash-lite": 76,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3263,16 +3242,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "13c3f0bb9179",
-"source": "The New Arab",
-"fa_title": "بررسی احتمال تروریستی خواندن قطر در کابینه اسرائیل",
-"paras": [
-"گادی آیزنکات، نخست‌وزیر اسرائیل، اعلام کرد قصد دارد درباره احتمال تعیین قطر به عنوان «کشور دشمن» با نهادهای امنیتی مشورت کند. با این حال، وی تأکید کرد که هنوز بحث عمیقی در این باره صورت نگرفته و باید با احتیاط برخورد کرد تا این موضوع به شعار انتخاباتی تبدیل نشود.",
-"دوحه همواره اتهامات اسرائیل را رد کرده و آن را بخشی از اختلافات سیاسی داخلی اسرائیل می‌داند. پیش‌تر نیز برخی سیاستمداران راست‌گرای اسرائیلی خواستار چنین عنوانی برای قطر شده بودند، اما هیچ دولتی در اسرائیل تاکنون به طور رسمی این اقدام را انجام نداده است."
-],
-"fingerprint": "2593fc38056a02c21a363b6b920a86a190db879c15dbe4b93007bde814ccac17"
-},
 {
 "id": "509844742068",
 "source": "Jerusalem Post",
@@ -3885,6 +3854,16 @@
 "این تبادل اتهامات و حملات متقابل در حالی صورت می‌گیرد که وضعیت امنیتی در استان تعز همچنان ناپایدار است و غیرنظامیان بیشترین آسیب را از تداوم درگیری‌های نظامی در این مناطق متحمل می‌شوند."
 ],
 "fingerprint": "fa9b382e3b6223207cdb541040cf1eb087b76560fa85b38e22d654d3ea33ff4c"
+},
+{
+"id": "e5b459dd8e4c",
+"source": "Times of Israel",
+"fa_title": "کشته شدن ۵ نفر در حملات جدید به نوار غزه",
+"paras": [
+"وزارت بهداشت غزه اعلام کرد که در حملات روز چهارشنبه به مناطق مختلف این باریکه، دست‌کم ۵ نفر جان خود را از دست داده‌اند. بر اساس این گزارش، دو تن از قربانیان از کارکنان این وزارتخانه بوده‌اند.",
+"ارتش اسرائیل تاکنون درباره این حملات اظهارنظری نکرده است. این در حالی است که ارتش اسرائیل روز سه‌شنبه از کشته شدن یکی از فرماندهان ارشد جهاد اسلامی در شهر غزه خبر داده بود."
+],
+"fingerprint": "5bc24ed24dd251d461d360521d74d38b37d8ebd24c4d193d60e1b91c81ee8f0b"
 }
 ],
 "uncertain": [
@@ -4638,9 +4617,7 @@
 }
 ],
 "sent_times": [
-1798072260.7170396,
-1798072263.1968174,
-1798072265.6557603
+1798074062.4699285
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
