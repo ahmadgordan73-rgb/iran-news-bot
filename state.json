@@ -1,15 +1,5 @@
 {
 "seen": {
-"9985dff44008": 1797811259.959232,
-"ec57275d198c": 1797811259.9592338,
-"c35785ad3b7a": 1797811266.375793,
-"fb1d7aad9a8e": 1797811266.3757946,
-"9d3a1fd4e69c": 1797811266.3757951,
-"f128de80717b": 1797811266.375796,
-"e0cde62c8ec0": 1797811266.3757966,
-"4b95d0a00246": 1797811266.3757968,
-"38451ef4c134": 1797811266.3757973,
-"a1e3a88965c9": 1797811266.3757973,
 "6eade842df45": 1797812141.5712516,
 "d014d20f8b77": 1797812145.2128031,
 "6a9e01ff48e0": 1797812145.2128046,
@@ -3134,7 +3124,14 @@
 "530da16e6c56": 1798069549.491496,
 "18ae29c74fda": 1798069549.4914968,
 "addfce3146a2": 1798069549.4914975,
-"e18d0568f93c": 1798069549.491498
+"e18d0568f93c": 1798069549.491498,
+"5702f7218773": 1798070467.259013,
+"9166e47ee3c7": 1798070470.097572,
+"c14c6bdab75c": 1798070470.097573,
+"6dbb1a1235f2": 1798070470.0975733,
+"010692455c46": 1798070470.097574,
+"b5bbac5535f9": 1798070470.0975745,
+"2597498aac53": 1798070470.097575
 },
 "pending": [
 {
@@ -3223,84 +3220,75 @@
 "added": 1798069549.4914908,
 "rank": 3,
 "priority": "normal"
-}
-],
-"ready": [
+},
 {
-"id": "89ae3e13279b",
-"url": "https://www.arabnews.com/world/us-confirms-death-of-missing-afghan-american-businessman-after-taliban-provides-dna-samples-3017590",
-"title": "US confirms death of missing Afghan American businessman after Taliban provides DNA samples",
-"summary": "Mahmood Habibi, an Afghan American contractor missing since 2022, has been confirmed dead by the US government after the Taliban provided DNA samples. The US and Habibi’s family suspected Taliban involvement, despite their previous denials.",
-"ts": 1798063554.0,
+"id": "c14c6bdab75c",
+"url": "https://www.arabnews.com/world/un-chief-deeply-concerned-by-heightened-rhetoric-on-cuba-spokesman-3017597",
+"title": "UN chief deeply concerned by ‘heightened rhetoric’ on Cuba: spokesman",
+"summary": "UNITED NATIONS: UN chief Antonio Guterres expressed “deep concern over heightened rhetoric” surrounding Cuba, where the United States is reportedly mulling using force to topple the communist leadership, his spokesman said Wednesday. “The Secretary-General expresses deep concern over heightened rhetoric. He calls on all parties to resolve their differences peacefully through dialogue and to act in full respect of international law, including the Charter of the United Nations,” spokesman Farhan H",
+"ts": 1798069738.0,
 "date_verified": true,
 "img": "",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1798064142.7358565,
+"added": 1798070470.0975602,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "6dbb1a1235f2",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-foreign-ministry-condemns-attack-qatari-lng-tanker",
+"title": "Palestinian Foreign Ministry condemns attack on Qatari LNG tanker",
+"summary": "Palestinian Foreign Ministry condemns attack on Qatari LNG tanker Palestine's Ministry of Foreign Affairs and Expatriates on Wednesday condemned the targeting of the LNG tanker Al Shamal, jointly owned by Qatar Gas Transport Company, while sailing in the Arabian Gulf. The ministry in a statement called the attack \"flagrant violation of international law and the United Nations Charter\" which threatens maritime security, freedom of international trade and the stability of global energy supplies. It expressed \"full solidarity\" with Qatar and its support for the country in confronting attacks targeting its security, resources and interests, stressing its rejection and condemnation of all hostile acts targeting fellow Arab states and undermining regional security and stability.",
+"ts": 1798069519,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1798070470.0975652,
 "rank": 1,
 "priority": "normal",
-"limited_access": true,
-"fa_title": "تأیید مرگ پیمانکار افغان-آمریکایی پس از ارائه نمونه DNA توسط طالبان",
+"update_of": "c086bd840954",
+"previous_post": {
+"id": "c086bd840954",
+"fa_title": "واکنش تند قطر به هدف قرار گرفتن نفتکش ال‌شمال در خلیج فارس",
 "paras": [
-"دولت آمریکا مرگ محمود حبیبی، پیمانکار افغان-آمریکایی که از سال ۲۰۲۲ مفقود شده بود را تأیید کرد. این تأییدیه پس از آن صورت گرفت که طالبان نمونه‌های DNA وی را در اختیار مقامات آمریکایی قرار داد.",
-"خانواده حبیبی و مقامات آمریکایی پیش‌تر طالبان را به دست داشتن در ناپدید شدن او متهم کرده بودند، اتهامی که گروه طالبان همواره آن را رد می‌کرد."
-],
-"format_version": 3,
-"short_format": true
+"وزارت امور خارجه قطر با صدور بیانیه‌ای رسمی، حمله به نفتکش «ال‌شمال» حامل گاز طبیعی مایع (LNG) را که به صورت مشترک تحت مالکیت شرکت حمل‌ونقل گاز قطر قرار دارد، به شدت محکوم کرد. دوحه این اقدام را یک عمل خصمانه و نقض آشکار قوانین بین‌المللی و منشور سازمان ملل متحد توصیف کرده است.",
+"در این بیانیه آمده است که هدف قرار دادن این کشتی، تهدیدی جدی علیه امنیت دریانوردی، آزادی تجارت بین‌المللی و ثبات عرضه جهانی انرژی محسوب می‌شود. قطر تأکید کرده که تکرار چنین حملاتی نشان‌دهنده تشدید خطرناک تنش‌ها و بی‌توجهی به اصول حسن همجواری است که تلاش‌ها برای تقویت امنیت منطقه را تضعیف می‌کند.",
+"وزارت خارجه قطر ضمن درخواست از ایران برای توقف فوری اقدامات خصمانه علیه همسایگان و منافع آن‌ها، تصریح کرد که این کشور حق خود را برای اتخاذ تمامی تدابیر لازم جهت حفاظت از امنیت، منافع و منابع خود مطابق با قوانین بین‌المللی محفوظ می‌داند."
+]
+}
 },
 {
-"id": "f8aab7ee6fa8",
-"url": "https://www.al-monitor.com/originals/2026/12/us-confirms-death-missing-afghan-born-american-identified-dna-testing-family-says",
-"title": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
-"summary": "By Jonathan Landay WASHINGTON, Dec 23 (Reuters) - The United States confirmed on Wednesdaythat Mahmood Habibi, a naturalized US citizen who disappeared in Kabul in 2022, is dead, and a family spokesperson said his remains were identified through DNA testing. In 2025, Reuters reported that witnesses last saw Habibi, 37, on August 10, 2022, as the Taliban secret police drove his Toyota Land Cruiser away from his Kabul apartment with Habibi and his driver blindfolded in the back seat.",
-"ts": 1798065987,
+"id": "2597498aac53",
+"url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+"title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+"summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+"ts": 1798068207,
 "date_verified": true,
-"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-23T214635Z_1_LYNXMPEMBM1MW_RTROPTP_3_USA-AFGHANISTAN-HABIBI.JPG?h=2c4e73f8&itok=6BFkTvDN",
-"source": "Al-Monitor",
-"country": "آمریکا",
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
 "lang": "انگلیسی",
-"added": 1798066866.6924126,
-"rank": 3,
+"added": 1798070470.0975697,
+"rank": 2,
 "priority": "normal",
-"limited_access": false,
-"fa_title": "تأیید مرگ شهروند آمریکایی افغان‌تبار در افغانستان با آزمایش دی‌ان‌ای",
+"update_of": "212924ad6ff6",
+"previous_post": {
+"id": "212924ad6ff6",
+"fa_title": "حمله موشکی روسیه به کی‌یف در آستانه آتش‌بس کریسمس",
 "paras": [
-"ایالات متحده مرگ محمود حبیبی، شهروند آمریکایی افغان‌تبار که از سال ۲۰۲۲ در کابل ناپدید شده بود را تأیید کرد. خانواده حبیبی اعلام کردند که بقایای پیکر وی از طریق آزمایش دی‌ان‌ای شناسایی شده است. حبیبی که پیش‌تر رئیس هوانوردی غیرنظامی افغانستان بود، در سال ۲۰۲۲ توسط نیروهای امنیتی طالبان بازداشت شده بود.",
-"مقامات آمریکایی معتقدند بازداشت حبیبی احتمالاً به دلیل نفوذ سازمان سیا به شرکت مخابراتی محل کار او برای ردیابی ایمن‌الظواهری، رهبر القاعده، بوده است. طالبان همواره بازداشت یا اطلاع از سرنوشت او را تکذیب کرده بود، اما وزارت خارجه آمریکا اعلام کرد که طالبان او را بیش از چهار سال پیش بازداشت کرده بود.",
-"دولت ترامپ پرونده حبیبی را یک اولویت دانسته و خواستار بازگرداندن بقایای پیکر او برای خاکسپاری شده است. این پرونده به عنوان مانعی در مسیر تعاملات واشنگتن با طالبان مطرح بوده و اکنون انتظار می‌رود بازگرداندن پیکر وی، زمینه را برای گفتگوهای سطح بالا فراهم کند."
-],
-"format_version": 3,
-"short_format": false
-},
-{
-"id": "2219c1887d36",
-"url": "https://www.haaretz.com/israel-news/2026-12-24/ty-article/.premium/golan-police-spokesman-who-likened-me-to-israels-worst-enemies-must-go/000001a2-a483-d59a-adff-bcdbbe030000",
-"title": "Golan: Police spokesman who likened me to Israel's 'worst enemies' must go",
-"summary": "The public security minister says he told the police commissioner that Aryeh Doron 'crossed a red line' when he said in June that Golan 'sounds like one of Israel's worst enemies,' a remark Doron later retracted",
-"ts": 1798065367,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-a483-d59a-adff-bcdbbe420000/a5/b6/3fb6b27146c8a2895425d7dc0514/389386.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798065954.9037519,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "وزیر امنیت داخلی اسرائیل خواستار برکناری سخنگوی پلیس شد",
-"paras": [
-"یائیر گولان، وزیر امنیت داخلی اسرائیل، اعلام کرد که به کمیسر پلیس گفته است سخنگوی پلیس باید به دلیل اظهارات توهین‌آمیز علیه او برکنار شود. آریه دورون، سخنگوی پلیس، پیش‌تر در ماه ژوئن گولان را به «یکی از بدترین دشمنان اسرائیل» تشبیه کرده بود.",
-"گولان با بیان اینکه دورون از خط قرمز عبور کرده است، تأکید کرد که او نمی‌تواند در سمت خود باقی بماند. دورون بعداً این اظهارات را پس گرفته بود."
-],
-"format_version": 3,
-"short_format": true
+"حملات گسترده موشکی و پهپادی روسیه به پایتخت اوکراین، ساعاتی پیش از آغاز آتش‌بس ۴۸ ساعته کریسمس، دست‌کم هفت کشته از جمله یک کودک شش‌ساله بر جای گذاشت. دادستانی کی‌یف اعلام کرد که این حملات زیرساخت‌های غیرنظامی و حمل‌ونقل در چهار منطقه شهر را هدف قرار داده و منجر به زخمی شدن ۱۴ نفر دیگر شده است.",
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، با محکوم کردن این حملات، اعلام کرد که روسیه ۳۶ موشک بالستیک و ۴۰ موشک کروز به همراه بیش از ۲۴۰ پهپاد به سمت اوکراین شلیک کرده است. وی با اشاره به دشواری مقابله با موشک‌های بالستیک به دلیل کمبود سامانه‌های رهگیر، تأکید کرد که پدافند هوایی اوکراین توانسته است بخش عمده‌ای از موشک‌های کروز و پهپادها را منهدم کند.",
+"در تحولی مرتبط، آنیتا آناند، وزیر خارجه کانادا، در واکنش به اصابت پهپاد روسی به ساختمان دیپلماتیک این کشور در کی‌یف، سفیر روسیه در اتاوا را احضار کرد. این حملات در حالی رخ می‌دهد که قرار است طبق توافق با میانجی‌گری آمریکا، آتش‌بسی ۴۸ ساعته از ساعت ۲۱:۰۱ به وقت گرینویچ در اوکراین برقرار شود."
+]
+}
 }
 ],
+"ready": [],
 "posted_titles": [
-"Nepal brings home 4 peacekeepers killed by Israeli attack on UN facility",
-"Israeli ambassador denies Gaza blockade ever existed in rebuke to French foreign minister",
-"Thailand Seeks Russia’s Help Tracing 39 Thais Reportedly Lured into Ukraine War",
 "Egypt refuses entry to hundreds approved for urgent medical evacuation from Gaza",
 "Thailand seeks Russia’s help tracing 39 Thais reportedly lured into Ukraine war",
 "Japan to fortify Iwo Jima with new military base",
@@ -3357,11 +3345,14 @@
 "Golan: ‘Hamas-style’ masked protesters to be banned, anti-Arab violence a ‘disgrace’",
 "Ukraine takes out first Russian target with homegrown ballistic missile",
 "Eisenkot tells UK’s Burnham Hamas must disarm; pledges to end settler violence",
-"US judge temporarily blocks Trump effort to deport Somali refugees"
+"US judge temporarily blocks Trump effort to deport Somali refugees",
+"US confirms death of missing Afghan American businessman after Taliban provides DNA samples",
+"US confirms death of missing Afghan-born American identified by DNA testing, family says",
+"Golan: Police spokesman who likened me to Israel's 'worst enemies' must go"
 ],
 "usage": {
 "day": "2026-12-23",
-"gemini-3.1-flash-lite": 67,
+"gemini-3.1-flash-lite": 68,
 "gemini-3.7-flash": 1,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash-lite": 18,
@@ -3393,37 +3384,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "a7e63e1158d2",
-"source": "Arab News",
-"fa_title": "هویت چهار صلح‌بان نپالی کشته‌شده در حمله اسرائیل اعلام شد",
-"paras": [
-"پیکر چهار صلح‌بان نپالی که در حمله ۱۶ دسامبر ارتش اسرائیل به تأسیسات سازمان ملل در منطقه جولان کشته شده بودند، به کاتماندو بازگردانده شد. این افراد عضو نیروهای ناظر سازمان ملل (اوندوف) بودند.",
-"اسامی این قربانیان سیتا رام تاپا، دان بهادر چتری، بیکرام سینگ کارکی و رانجو آله ماگار اعلام شده است. در این حمله که منجر به کشته شدن این چهار نفر شد، ۱۱ صلح‌بان دیگر نیز مجروح شدند."
-],
-"fingerprint": "9a5d2c49a2be5cfe4da2455e1125f62f4762ea92e48da263383c996302f64be6"
-},
-{
-"id": "3d04541783e2",
-"source": "Middle East Eye",
-"fa_title": "انکار محاصره غزه توسط سفیر اسرائیل در فرانسه",
-"paras": [
-"جاشوا زارکا، سفیر اسرائیل در فرانسه، در اظهاراتی که با مستندات سازمان ملل و سوابق دو دهه اخیر در تضاد است، مدعی شد که رژیم صهیونیستی هرگز نوار غزه را محاصره نکرده است. این سخنان تنها یک روز پس از آن مطرح شد که ژان نوئل بارو، وزیر خارجه فرانسه، از ورود به غزه و پایان محاصره سه ساله این منطقه توسط دولت بنیامین نتانیاهو خبر داده بود.",
-"زارکا با رد ادعای وزیر خارجه فرانسه، سفر او را یک «ژست نمادین» خواند و مدعی شد که کمک‌های بشردوستانه همواره وارد غزه شده است. این در حالی است که وب‌سایت رسمی سفارت اسرائیل پیش‌تر از «محاصره دریایی» غزه برای جلوگیری از ورود فعالان حامی فلسطین دفاع کرده بود.",
-"این انکار در حالی صورت می‌گیرد که از سال ۲۰۰۷، اسرائیل محاصره زمینی، دریایی و هوایی غزه را اعمال کرده و در اکتبر ۲۰۲۳ نیز وزیر دفاع وقت اسرائیل دستور محاصره کامل این منطقه را صادر کرد. دیوان کیفری بین‌المللی نیز به اتهام جنایات جنگی و استفاده از گرسنگی به عنوان سلاح، حکم بازداشت نتانیاهو و گالانت را صادر کرده است."
-],
-"fingerprint": "ef9b017b70eb835188f39ffcdfad5dffafaefdfc0e467a47f86dafc96dbb9908"
-},
-{
-"id": "e48054aa82d8",
-"source": "Military.com",
-"fa_title": "تلاش تایلند برای پیگیری وضعیت ۳۹ تبعه جذب‌شده در ارتش روسیه",
-"paras": [
-"وزیر خارجه تایلند در دیدار با خانواده‌های ۳۹ تبعه این کشور، وضعیت آنان را که گفته می‌شود برای شرکت در جنگ اوکراین به خدمت ارتش روسیه درآمده‌اند، بررسی کرد.",
-"گزارش‌ها حاکی از آن است که این افراد با وعده‌های فریبنده به خدمت نظامی در روسیه گمارده شده‌اند و دولت تایلند در حال رایزنی برای تعیین سرنوشت آن‌هاست."
-],
-"fingerprint": "0f50ed6f6d27939709534fab866d8bcd206671e1628929ff925fcb0e60842875"
-},
 {
 "id": "7dec2040e88b",
 "source": "Middle East Eye",
@@ -4015,6 +3975,37 @@
 "یک قاضی فدرال در بوستون، دستور دولت دونالد ترامپ برای اخراج بیش از ۴۴۰۰ پناهجوی سومالیایی را به طور موقت متوقف کرد. این حکم در واکنش به شکایت علیه تصمیم مارکو روبیو، وزیر امور خارجه آمریکا، صادر شد که مدعی شده بود حضور این پناهجویان پیامدهای جدی برای سیاست خارجی آمریکا دارد."
 ],
 "fingerprint": "54e0087b14b2128840cc2990cd196ac3dd7c193499d7a1c3e300a7affe6a989d"
+},
+{
+"id": "89ae3e13279b",
+"source": "Arab News",
+"fa_title": "تأیید مرگ پیمانکار افغان-آمریکایی پس از ارائه نمونه DNA توسط طالبان",
+"paras": [
+"دولت آمریکا مرگ محمود حبیبی، پیمانکار افغان-آمریکایی که از سال ۲۰۲۲ مفقود شده بود را تأیید کرد. این تأییدیه پس از آن صورت گرفت که طالبان نمونه‌های DNA وی را در اختیار مقامات آمریکایی قرار داد.",
+"خانواده حبیبی و مقامات آمریکایی پیش‌تر طالبان را به دست داشتن در ناپدید شدن او متهم کرده بودند، اتهامی که گروه طالبان همواره آن را رد می‌کرد."
+],
+"fingerprint": "e1f8eaa2d0174f039ea57968eebcf2e384e509d0537a5e838e172824618cc01d"
+},
+{
+"id": "f8aab7ee6fa8",
+"source": "Al-Monitor",
+"fa_title": "تأیید مرگ شهروند آمریکایی افغان‌تبار در افغانستان با آزمایش دی‌ان‌ای",
+"paras": [
+"ایالات متحده مرگ محمود حبیبی، شهروند آمریکایی افغان‌تبار که از سال ۲۰۲۲ در کابل ناپدید شده بود را تأیید کرد. خانواده حبیبی اعلام کردند که بقایای پیکر وی از طریق آزمایش دی‌ان‌ای شناسایی شده است. حبیبی که پیش‌تر رئیس هوانوردی غیرنظامی افغانستان بود، در سال ۲۰۲۲ توسط نیروهای امنیتی طالبان بازداشت شده بود.",
+"مقامات آمریکایی معتقدند بازداشت حبیبی احتمالاً به دلیل نفوذ سازمان سیا به شرکت مخابراتی محل کار او برای ردیابی ایمن‌الظواهری، رهبر القاعده، بوده است. طالبان همواره بازداشت یا اطلاع از سرنوشت او را تکذیب کرده بود، اما وزارت خارجه آمریکا اعلام کرد که طالبان او را بیش از چهار سال پیش بازداشت کرده بود.",
+"دولت ترامپ پرونده حبیبی را یک اولویت دانسته و خواستار بازگرداندن بقایای پیکر او برای خاکسپاری شده است. این پرونده به عنوان مانعی در مسیر تعاملات واشنگتن با طالبان مطرح بوده و اکنون انتظار می‌رود بازگرداندن پیکر وی، زمینه را برای گفتگوهای سطح بالا فراهم کند."
+],
+"fingerprint": "a9083c9740c37043aff5f61789cc9d6aa1feb37f498c5ead8e2ea5357b7f94b3"
+},
+{
+"id": "2219c1887d36",
+"source": "Haaretz",
+"fa_title": "وزیر امنیت داخلی اسرائیل خواستار برکناری سخنگوی پلیس شد",
+"paras": [
+"یائیر گولان، وزیر امنیت داخلی اسرائیل، اعلام کرد که به کمیسر پلیس گفته است سخنگوی پلیس باید به دلیل اظهارات توهین‌آمیز علیه او برکنار شود. آریه دورون، سخنگوی پلیس، پیش‌تر در ماه ژوئن گولان را به «یکی از بدترین دشمنان اسرائیل» تشبیه کرده بود.",
+"گولان با بیان اینکه دورون از خط قرمز عبور کرده است، تأکید کرد که او نمی‌تواند در سمت خود باقی بماند. دورون بعداً این اظهارات را پس گرفته بود."
+],
+"fingerprint": "f8ee2a935a887907660db3e64711d8ba5d6bb164d0754247e14650522a070cdd"
 }
 ],
 "uncertain": [
@@ -4768,9 +4759,9 @@
 }
 ],
 "sent_times": [
-1798068664.518638,
-1798068667.0578053,
-1798068669.5876215
+1798070470.5656822,
+1798070473.040204,
+1798070475.4960458
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
