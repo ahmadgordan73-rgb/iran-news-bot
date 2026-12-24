@@ -1,19 +1,5 @@
 {
 "seen": {
-"ff2bfd5c1dfa": 1797882341.8603852,
-"28bac2dc51ca": 1797882341.8604352,
-"6fcd44072616": 1797882346.2824302,
-"a9e3b2de3c39": 1797882346.2824316,
-"c1636405d307": 1797882346.2824318,
-"25463baee3ec": 1797882346.2824328,
-"338f0120a49f": 1797882346.2824335,
-"449286682173": 1797882346.282434,
-"36f0fd869bc7": 1797882346.2824345,
-"5ad3f5f4ec38": 1797882346.2824354,
-"141e73cc293b": 1797882346.282436,
-"8bb054af8b7c": 1797882346.2824361,
-"93c4c3d1c57c": 1797882346.2824366,
-"a07f44a08758": 1797882346.282437,
 "27bac5917664": 1797883256.2048583,
 "0fcda76f48de": 1797883256.2048705,
 "5cbcf31514b3": 1797883256.2049465,
@@ -3028,7 +3014,19 @@
 "e1300722ddc4": 1798140655.7469132,
 "775f5d465f42": 1798140655.746914,
 "f5b614c7bc8b": 1798140655.7469141,
-"f7563d56cfd6": 1798140655.7469144
+"f7563d56cfd6": 1798140655.7469144,
+"d1ae351f9632": 1798141544.6820345,
+"afa9f1063330": 1798141544.6820824,
+"4cc6ac67421f": 1798141544.6821177,
+"8cff1b39cf07": 1798141544.6821253,
+"c2cb12b45a62": 1798141544.6822355,
+"610c2d00653c": 1798141544.682315,
+"1645e41813a8": 1798141544.6823401,
+"2042061cf577": 1798141551.618696,
+"3f465e841c6f": 1798141551.6186974,
+"006836265152": 1798141551.6186986,
+"c564239fff8d": 1798141551.6186988,
+"ba0dc440d51d": 1798141551.6186996
 },
 "pending": [
 {
@@ -3059,6 +3057,21 @@
 "lang": "انگلیسی",
 "added": 1798137946.6914613,
 "rank": 4,
+"priority": "normal"
+},
+{
+"id": "ba0dc440d51d",
+"url": "https://www.arabnews.com/middle-east/landmark-flight-for-turkiyes-homemade-fighter-jet-3017684",
+"title": "Landmark flight for Turkiye’s homemade fighter jet",
+"summary": "Turkiye’s latest Kaan stealth fighter jet has completed its maiden flight in Ankara. The twin-engine jet is a fifth-generation aircraft developed by Turkish Aerospace Industries.",
+"ts": 1798131682.0,
+"date_verified": true,
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1798141551.6186917,
+"rank": 0,
 "priority": "normal"
 }
 ],
@@ -3271,7 +3284,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 30
+"gemini-3.1-flash-lite": 31
 },
 "exhausted": {
 "gemini-3.5-flash": true,
