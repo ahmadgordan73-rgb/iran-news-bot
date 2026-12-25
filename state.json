@@ -1,12 +1,5 @@
 {
 "seen": {
-"af4c99218e70": 1797918355.94845,
-"8eb0a7fbab4e": 1797918361.6207035,
-"7e3c41c018b5": 1797918361.6207047,
-"3264c90cecc0": 1797918361.6207056,
-"bff3ef23925a": 1797918361.620706,
-"4622e6db1a79": 1797918361.6207066,
-"3e75ae3a858f": 1797918361.6207066,
 "0527c66a3a5b": 1797919283.311593,
 "3d1b7a4ec315": 1797919283.3115938,
 "d068d8755639": 1797919283.3115942,
@@ -2904,12 +2897,16 @@
 "f3f99118abc5": 1798177544.4898732,
 "4da339e6e83a": 1798177544.4898741,
 "17f4b4be32cb": 1798177544.4898746,
-"9f564cc6e624": 1798177544.4898763
+"9f564cc6e624": 1798177544.4898763,
+"30543d055475": 1798178474.6069832,
+"e9e03748299e": 1798178474.6069853,
+"1579210e1f34": 1798178476.8700788,
+"b30e4eebaa24": 1798178476.8700798,
+"4d4fbf09ce03": 1798178476.8700802
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
 "Gaza faces aid crisis as Israel restricts truck deliveries to fewer than 400 daily",
 "Why talk of US military action against Cuba is growing",
 "Israeli drone attack wounds six Palestinians in Gaza City",
@@ -2968,7 +2965,8 @@
 "Ex-Mossad chief recounts details of Hezbollah pager op, Haniyeh killing, Oct. 7 aftermath",
 "Hezbollah's growing isolation opens door for Israeli-Lebanese security deal",
 "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
-"Photos: Christmas Celebrations Around the World"
+"Photos: Christmas Celebrations Around the World",
+"Ukraine and Russia say Christmas truce holds despite violations"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -2976,7 +2974,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 88
+"gemini-3.1-flash-lite": 90
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3004,16 +3002,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "f6a57d4dea7f",
-"source": "France 24",
-"fa_title": "درخواست ماکرون از پزشکیان برای پایان دادن به اقدامات خصمانه ادعایی",
-"paras": [
-"امانوئل ماکرون، رئیس‌جمهور فرانسه در گفتگوی تلفنی با مسعود پزشکیان، رئیس‌جمهور ایران از وی خواست تا به آنچه «اقدامات خصمانه» تهران علیه فرانسه خواند، پایان دهد.",
-"پاریس ادعا کرده است که سپاه پاسداران انقلاب اسلامی در پشت حملات سایبری گسترده ماه اکتبر به یخچال‌های صدها فروشگاه زنجیره‌ای در فرانسه قرار داشته است."
-],
-"fingerprint": "b279c2601d8623d39cb59cd6e59c6854b503d6b530923d56e207a626b1e37611"
-},
 {
 "id": "57eadb25e368",
 "source": "Arab News",
@@ -3629,6 +3617,16 @@
 "در ادامه تحولات لبنان، مراسمی برای روشن‌سازی مجدد درخت کریسمس در بیروت برگزار شد. این درخت پیش‌تر در جریان اعتراضات اخیر حزب‌الله علیه دولت آسیب دیده و سوخته بود که بازسازی و روشن شدن دوباره آن، اقدامی نمادین در فضای ملتهب سیاسی این کشور محسوب می‌شود."
 ],
 "fingerprint": "66c2d32019856818c97a836a18056b5fe9d2336ec1e2ff701853bac3ff67beef"
+},
+{
+"id": "1579210e1f34",
+"source": "Arab News",
+"fa_title": "تداوم آتش‌بس ۴۸ ساعته در اوکراین با وجود گزارش‌های پراکنده از نقض آن",
+"paras": [
+"آتش‌بس ۴۸ ساعته میان روسیه و اوکراین که با میانجی‌گری آمریکا برقرار شده، در آستانه پایان خود در شامگاه جمعه همچنان در بیشتر جبهه‌ها برقرار است. ولودیمیر زلنسکی و ولادیمیر پوتین وضعیت را در اکثر بخش‌های خط مقدم آرام توصیف کرده‌اند و برخلاف روزهای پیش از آتش‌بس، حملات موشکی و پهپادی گسترده‌ای گزارش نشده است.",
+"با وجود این آرامش نسبی، دو طرف همچنان یکدیگر را به موارد جزئی نقض آتش‌بس متهم می‌کنند. در همین حال، رهبران کشورهای اروپایی و زلنسکی خواستار تمدید این توقف درگیری‌ها برای دستیابی به صلح پایدار شده‌اند، اما پوتین اعلام کرد که روسیه تاکنون درخواست رسمی جدیدی برای تمدید دریافت نکرده است. همچنین خبر جدیدی از تبادل اجساد ۲۵۱ سرباز اوکراینی و ۲۲ سرباز روسی منتشر شده است."
+],
+"fingerprint": "c69ebec718207700b4963f4aeb22aa03ba896f81b92cc9237f91e3aa22f1347d"
 }
 ],
 "uncertain": [
@@ -4380,7 +4378,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798178478.8318987
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
