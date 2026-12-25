@@ -1,9 +1,5 @@
 {
 "seen": {
-"85c2d8045b30": 1797923777.8010623,
-"d3d00c11da67": 1797923777.801117,
-"f33d735acb9b": 1797923783.2421954,
-"7bc8e4e81a7d": 1797923783.2421966,
 "5f31036886c8": 1797924689.9833603,
 "eb27dde14a20": 1797924694.3196294,
 "95e986064ca1": 1797924694.3196309,
@@ -2905,12 +2901,14 @@
 "9dee572f7adb": 1798182948.135057,
 "73335d2faf28": 1798182948.1350582,
 "5d729b90a916": 1798182948.1350589,
-"8170c9f858c1": 1798182948.135059
+"8170c9f858c1": 1798182948.135059,
+"cb5e4ce3d2d8": 1798183855.6331494,
+"37656dbdf626": 1798183855.6331506,
+"33f25df02cc4": 1798183855.6331508
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Three killed after vehicle explodes in Syrian capital Damascus",
 "Two Indian crew missing after tankers struck off Oman coast",
 "Yemen's Houthis seize key peak overlooking besieged city",
 "Iran shows off drone workshops as war threat lingers",
@@ -2969,7 +2967,8 @@
 "Iraq’s prime minister says army to be deployed across country",
 "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
 "Simultaneous Houthi Attacks thwarted on multiple Taiz Fronts",
-"Exposure of Sanaa’s Skies Prompts Houthis to Overhaul Security Strategy"
+"Exposure of Sanaa’s Skies Prompts Houthis to Overhaul Security Strategy",
+"Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -2977,7 +2976,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 99
+"gemini-3.1-flash-lite": 101
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3005,17 +3004,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "a653c896a09f",
-"source": "Middle East Eye",
-"fa_title": "افزایش تلفات انفجار خودرو در دمشق به سه کشته",
-"paras": [
-"بر اثر انفجار یک دستگاه تاکسی در محله المزه دمشق، دست‌کم سه نفر کشته و چند تن دیگر زخمی شدند. وزارت بهداشت سوریه آمار دقیق را سه کشته و هفت مجروح اعلام کرده که حال دو تن از آنان وخیم گزارش شده است.",
-"یک منبع امنیتی به خبرگزاری فرانس‌پرس گفته که این حادثه ناشی از انفجار یک بمب کارگذاری‌شده در صندوق عقب تاکسی بوده است. این در حالی است که تلویزیون دولتی سوریه اعلام کرده علت دقیق حادثه هنوز در دست بررسی است.",
-"پس از تحولات سیاسی اخیر سوریه و روی کار آمدن دولت جدید به ریاست احمد الشرع، تامین امنیت به یکی از چالش‌های اصلی کشور تبدیل شده و مناطقی از سوریه شاهد حملات پراکنده گروه‌های مسلح بوده است."
-],
-"fingerprint": "9c5a6fc9a1779fb2f7abbd95487cd575e6554eedbc3b4d916e3b10bd44d4e316"
-},
 {
 "id": "6d9ff1e839c1",
 "source": "Al Jazeera",
@@ -3632,6 +3620,16 @@
 "حملات مکرر پهپادی به مواضع انصارالله یمن در صنعا، این گروه را وادار به بازنگری در استراتژی امنیتی خود کرده است. گزارش‌ها حاکی از آن است که این گروه استقرار نیروهای خود را تغییر داده و حضور نظامی‌اش را برای کاهش آسیب‌پذیری در برابر حملات، به داخل مناطق مسکونی گسترش داده است."
 ],
 "fingerprint": "502ed607df11e20b23acebdb250004d25589e7adbd2dd2d2593f888731a020cf"
+},
+{
+"id": "37656dbdf626",
+"source": "Times of Israel",
+"fa_title": "آیزنکوت در حال پیشبرد طرح‌های عملیاتی برای حمله به ایران",
+"paras": [
+"گادی آیزنکوت، نخست‌وزیر اسرائیل، در جلسه کابینه امنیتی، جزئیات رایزنی‌های اخیر خود با دونالد ترامپ را تشریح کرد. گزارش‌ها حاکی از آن است که آیزنکوت با توافق بر سر خطوط قرمز با رئیس‌جمهور آمریکا، اولویت کاری خود را بر انتخاب اهداف و هماهنگی‌های نظامی برای حمله به ایران متمرکز کرده است.",
+"وی همچنین قرار است روز جمعه با بنیامین نتانیاهو دیدار کند تا درباره جزئیات کمک‌های نظامی آمریکا گفتگو کند. این تحرکات نشان‌دهنده تلاش جدی تل‌آویو برای عملیاتی کردن طرح‌های نظامی علیه ایران در هماهنگی با دولت جدید آمریکا است."
+],
+"fingerprint": "2358a3d55956a0f79cfcbf1aabadcaed9bf67cb7d34002d6d19dc1df60f20e96"
 }
 ],
 "uncertain": [
@@ -4384,9 +4382,7 @@
 }
 ],
 "sent_times": [
-1798182955.9409583,
-1798182958.3009114,
-1798182960.6426225
+1798183872.9592686
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
