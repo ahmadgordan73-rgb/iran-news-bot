@@ -2869,12 +2869,16 @@
 "0b0396f0dd59": 1798195543.8638232,
 "b820fa856e73": 1798195543.8638237,
 "d75ba0d171a9": 1798195543.8638244,
-"f206ce15428d": 1798195543.8638246
+"f206ce15428d": 1798195543.8638246,
+"5b246481f4cc": 1798196456.9947166,
+"05e9ad79433b": 1798196459.019613,
+"99c124cd65bc": 1798196459.0196145,
+"dd2ad08b4e46": 1798196459.019615,
+"db11e09ff6e0": 1798196459.0196152
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Souces close to pro-Iran armed group report drone strikes inside Iraqi stronghold",
 "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears",
 "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
 "Six Of The U.S. Navy’s 11 Aircraft Carriers Had A Very Busy Year",
@@ -2933,14 +2937,15 @@
 "Orpheus Ocean’s robot sub samples seabed at U.S. Navy sea trial",
 "UK defense company to get RAPTOR 6×6 autonomous vehicle",
 "Russia accuses Ukraine of violating Christmas truce over 3,000 times",
-"Japan Approves Record Draft Defense Budget with VLS Submarine Plans"
+"Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+"Israel to open Morocco consulate in disputed Western Sahara, Yair Lapid says"
 ],
 "usage": {
 "day": "2026-12-25",
 "gemini-3.1-flash-lite": 7,
 "gemini-3.6-flash": 1,
-"gemini-3.5-flash": 3,
-"gemini-3.5-flash-lite": 4
+"gemini-3.5-flash": 4,
+"gemini-3.5-flash-lite": 5
 },
 "exhausted": {},
 "models": {
@@ -2963,16 +2968,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "791c30a78f15",
-"source": "Arab News",
-"fa_title": "حمله پهپادی به خودروهای کتائب حزب‌الله در جرف الصخر",
-"paras": [
-"منابع نزدیک به گروه‌های مقاومت گزارش دادند که دو خودروی متعلق به کتائب حزب‌الله در منطقه جرف الصخر عراق هدف حمله پهپادی قرار گرفته‌اند. این منطقه پیش‌تر شاهد تحرکات نظامی و دستورات دولتی برای تغییر ساختار نیروهای حشد الشعبی بوده است.",
-"این حمله در حالی صورت می‌گیرد که مقامات عراقی اخیراً مدعی خروج نیروهای این گروه از منطقه شده بودند. با توجه به سابقه هدف قرار گرفتن این یگان‌ها در جرف الصخر، این رویداد نشان‌دهنده تداوم تنش‌های امنیتی در این منطقه استراتژیک است."
-],
-"fingerprint": "5c812705443d27b6201d3a0b21bd0a57fc09e6ab33da3947d788844fc0b3e212"
-},
 {
 "id": "1267084ac595",
 "source": "New York Post",
@@ -3594,6 +3589,16 @@
 "علاوه بر این، بودجه پیشنهادی شامل ۱۳۵ میلیون دلار برای آغاز توسعه موشک‌های هایپرسونیک با پیشرانه اسکرم‌جت جهت شلیک از زیردریایی، ۴۰۷ میلیون دلار برای ساخت ناو جدید مراقبت اقیانوسی و خرید سه فروند پهپاد MQ-9B به همراه تجهیزات نظامی دیگر برای نیروی دفاع به‌خودی خود دریایی ژاپن است."
 ],
 "fingerprint": "9f4e9e5c40712d9218b0d4acd9b6db10b47fdd06c75e5698767c35cf93c80837"
+},
+{
+"id": "dd2ad08b4e46",
+"source": "Haaretz",
+"fa_title": "برنامه‌ریزی اسرائیل برای گشایش کنسولگری در صحرای غربی",
+"paras": [
+"یائیر لاپید، وزیر امور خارجه اسرائیل اعلام کرد این رژیم قصد دارد در ماه اوت یک کنسولگری در شهر داخله واقع در منطقه مورد مناقشه صحرای غربی افتتاح کند.",
+"این تصمیم در پی انتصاب نخستین سفیر مراکش در اسرائیل پس از توافق عادی‌سازی روابط در سال ۲۰۲۰ و با هدف تعمیق مناسبات دیپلماتیک میان دو طرف اتخاذ شده است."
+],
+"fingerprint": "5769bfb843f55b6d21b340dbdea93fae55f6d562cb6f575a2cb33efdc82e2c0c"
 }
 ],
 "uncertain": [
@@ -4346,7 +4351,7 @@
 }
 ],
 "sent_times": [
-1798195563.3033395
+1798196461.3758783
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
