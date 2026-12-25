@@ -1,8 +1,5 @@
 {
 "seen": {
-"a3a4fea03c03": 1797950746.271087,
-"e8ca69b83023": 1797950746.2712996,
-"0c2afae2a584": 1797950746.2713008,
 "d233ef222ef0": 1797950829.2827513,
 "1030c5fb0f1a": 1797950829.2827525,
 "4de23c7bbe67": 1797950829.282753,
@@ -2807,10 +2804,44 @@
 "95a6ef938012": 1798208145.8182263,
 "0b40a0c11028": 1798209051.6526,
 "00bdf9428346": 1798209051.6528907,
-"4dd4106c7f8c": 1798209067.3264565
+"4dd4106c7f8c": 1798209067.3264565,
+"e8320a58c7e7": 1798209943.8735049,
+"52a2952cdfa4": 1798209943.873506,
+"c768ae3bddbf": 1798209943.8735065,
+"8e3eb0d5332a": 1798209943.873507,
+"0e7bef5ba9ba": 1798209943.8735073,
+"cf66b0455a87": 1798209943.8735075,
+"c75b908ad1a9": 1798209943.8735082,
+"e333774e0901": 1798209943.8735085,
+"1fa0ab149a2e": 1798209943.873509
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "52a2952cdfa4",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-nearly-1000-houthis-killed-latest-operations",
+"title": "Yemeni forces say nearly 1,000 Houthis killed in latest operations",
+"summary": "Yemeni forces say nearly 1,000 Houthis killed in latest operations Yemeni government forces have claimed to have “neutralised” 987 Houthi fighters during their latest wave of operations across several fronts. Majid al-Nazili, spokesperson for the government forces, said in a social media post that 1,257 operations had been carried out against the Houthis over the past few hours. The operations included 85 air strikes, 1,088 artillery strikes, 55 drone strikes and 29 rocket-artillery barrages, al-Nazili said. He drew particular attention to the fighting around Taiz, saying the Houthis had thrown “their full weight” at the city.",
+"ts": 1798209854,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3BK3NT__v3__HighRes__TopshotPalestinianIsraelConflictGaza.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1798209943.8735025,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "ادعای نیروهای دولتی یمن درباره کشته شدن حدود هزار تن از نیروهای انصارالله",
+"paras": [
+"نیروهای دولتی یمن مدعی شدند که در جریان آخرین موج عملیات خود در جبهه‌های مختلف، ۹۸۷ تن از رزمندگان انصارالله یمن را از پا درآورده‌اند.",
+"مجید النذیلی، سخنگوی نیروهای دولتی طی پستی در شبکه‌های اجتماعی اعلام کرد طی چند ساعت گذشته ۱۲۵۷ عملیات شامل ۸۵ حمله هوایی، ۱۰۸۸ حمله توپخانه‌ای، ۵۵ حمله پهپادی و ۲۹ راکت‌باران علیه انصارالله انجام شده است.",
+"وی با اشاره ویژه به درگیری‌های اطراف تعز تاکید کرد که انصارالله تمام توان و ثقل نظامی خود را در محور این شهر به کار گرفته است."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
 "Trump says weighing whether Cuba military action necessary",
 "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
@@ -2876,9 +2907,9 @@
 "usage": {
 "day": "2026-12-25",
 "gemini-3.1-flash-lite": 12,
-"gemini-3.6-flash": 1,
+"gemini-3.6-flash": 2,
 "gemini-3.5-flash": 10,
-"gemini-3.5-flash-lite": 16
+"gemini-3.5-flash-lite": 17
 },
 "exhausted": {},
 "models": {
@@ -2895,10 +2926,10 @@
 "gemini-2.5-flash-lite"
 ]
 },
-"last_alert": 1798124555.260724,
+"last_alert": 1798209973.3778288,
 "preferred_models": {
 "lite": "gemini-3.5-flash-lite",
-"flash": "gemini-3.5-flash"
+"flash": "gemini-3.6-flash"
 },
 "posted_events": [
 {
@@ -3534,30 +3565,6 @@
 }
 ],
 "uncertain": [
-{
-"id": "3594f92282ff",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-claims-he-never-cared-about-regime-change-iran",
-"title": "Trump claims he 'never cared' about regime change in Iran",
-"summary": "Trump claims he 'never cared' about regime change in Iran US President Donald Trump has claimed that he \"never cared too much about the regime\" in Iran in an interview with Fox News on Saturday, discussing his strategy to end the current war. Asked if he expects the Iranian government to outlast the current conflict, Trump said: \"Some people said regime change, but you know, explain what that means, because really I've taken out two regimes already.\" \"You could call that the ultimate regime change,\" he added. Trump also said that he was aiming to make a \"permanent\" deal with Iran that prohibited the Islamic Republic from developing a nuclear weapon. \"I'm going to make it so that if we have an incompetent president in four years or 15 years or 20 years, I'm gonna make a deal that is gonna be permanent. I'm not gonna let somebody allow them to have a nuclear weapon.\"",
-"ts": 1795276211,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-11/000_C7FN2G9%281%29.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1795276855.8113465,
-"rank": 0,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "ترامپ مدعی شد به دنبال تغییر رژیم در ایران نیست",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا در گفت‌وگویی با شبکه فاکس‌نیوز اعلام کرد که هرگز دغدغه تغییر نظام در ایران را نداشته است. او در پاسخ به پرسشی درباره احتمال بقای دولت ایران در جریان تنش‌های کنونی، با اشاره به سوابق خود در حذف دو رژیم دیگر، مدعی شد که این اقدامات در واقع همان تغییر رژیم نهایی بوده است.",
-"ترامپ در بخش دیگری از اظهارات خود بر هدفش برای دستیابی به یک توافق دائمی با ایران تأکید کرد. او تصریح کرد که اولویت اصلی او در این توافق، جلوگیری از دستیابی جمهوری اسلامی ایران به سلاح هسته‌ای است تا از این طریق، دسترسی به چنین تسلیحاتی در دولت‌های آینده آمریکا نیز غیرممکن شود.",
-"رئیس‌جمهور آمریکا با اشاره به لزوم پایداری این توافق، اظهار داشت که قصد دارد ترتیبی اتخاذ کند تا حتی در صورت روی کار آمدن رؤسای‌جمهور بی‌کفایت در سال‌های آینده، ایران همچنان نتواند به سلاح هسته‌ای دست پیدا کند و این محدودیت‌ها به صورت دائمی باقی بماند."
-],
-"format_version": 3,
-"short_format": false
-},
 {
 "id": "796641606269",
 "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-likely-lose-gaza-genocide-case-if-icj-follows-myanmar-ruling-0",
@@ -4280,11 +4287,32 @@
 ],
 "format_version": 3,
 "short_format": true
+},
+{
+"id": "c768ae3bddbf",
+"url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+"title": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+"summary": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise missile. The cruise missile, known as a Kh-101, has been extensively used in Russian attacks on Ukrainian cities and energy infrastructure.",
+"ts": 1798209756,
+"date_verified": true,
+"img": "https://s.france24.com/media/display/b1a2b9b8-0068-11f2-beaa-216aed18483f/w:1024/p:16x9/AP26357548306738.jpg",
+"source": "France 24",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1798209943.8734975,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "احضار سفیر روسیه در فنلاند در پی نقض حریم هوایی این کشور",
+"paras": [
+"وزارت امور خارجه فنلاند سفیر روسیه را در اعتراض به نقض «شدید و استثنایی» حریم هوایی خود احضار کرد. این اقدام پس از آن صورت گرفت که یک جنگنده فنلاندی شیئی را که به نظر می‌رسد یک موشک کروز روسی بوده، سرنگون کرد.",
+"طبق گزارش‌ها، این موشک از نوع Kh-101 بوده که به‌طور گسترده در حملات روسیه به شهرها و زیرساخت‌های انرژی اوکراین مورد استفاده قرار گرفته است."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"sent_times": [
-1798209067.7081275
-],
+"sent_times": [],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
