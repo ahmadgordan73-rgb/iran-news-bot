@@ -1,16 +1,5 @@
 {
 "seen": {
-"642d71783868": 1797949861.4325933,
-"0e0955724b53": 1797949861.4325948,
-"16a5b6bc1406": 1797949861.4325962,
-"46f008c31eb6": 1797949861.4325964,
-"35847697abc5": 1797949861.432597,
-"1180c11c49dc": 1797949861.4325972,
-"1f25f0c2ec5a": 1797949861.4325979,
-"f2b894f4b22e": 1797949861.432598,
-"42758779768f": 1797949861.4325986,
-"7902426d5f99": 1797949861.4325988,
-"20398bc94fab": 1797949861.432599,
 "a3a4fea03c03": 1797950746.271087,
 "e8ca69b83023": 1797950746.2712996,
 "0c2afae2a584": 1797950746.2713008,
@@ -2815,36 +2804,14 @@
 "90aff02431b9": 1798208145.8182251,
 "ba7b1d7e2932": 1798208145.8182259,
 "c55a07264507": 1798208145.818226,
-"95a6ef938012": 1798208145.8182263
+"95a6ef938012": 1798208145.8182263,
+"0b40a0c11028": 1798209051.6526,
+"00bdf9428346": 1798209051.6528907,
+"4dd4106c7f8c": 1798209067.3264565
 },
 "pending": [],
-"ready": [
-{
-"id": "ec244958f897",
-"url": "https://www.arabnews.com/middle-east/us-senators-urge-israeli-pm-to-lift-medical-evacuation-ban-on-palestinians-3017754",
-"title": "US senators urge Israeli PM to lift medical evacuation ban on Palestinians",
-"summary": "LONDON: More than 20 Democratic senators in the US have called on Israeli Prime Minister Gadi Eisenkot to lift a ban that prevents critically ill Palestinians from receiving care at hospitals in East Jerusalem and the occupied West Bank. The appeal came in a group letter, led by Sen. Peter Welch and seen by The Guardian newspaper. The senators confronted Eisenkot less than two weeks after he took over from Benjamin Netanyahu, who imposed the initial ban. Eisenkot received the letter a day after",
-"ts": 1798206459.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1798207259.1807046,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "درخواست سناتورهای آمریکایی از اسرائیل برای لغو ممنوعیت تخلیه پزشکی فلسطینیان",
-"paras": [
-"بیش از ۲۰ سناتور دمکرات آمریکایی در نامه‌ای گروهی به رهبری پیتر ولچ، از گادی آیزنکوت نخست‌وزیر اسرائیل خواستند ممنوعیت اعزام و درمان بیماران بدحال فلسطینی در بیمارستان‌های اورشلیم شرقی و کرانه باختری را لغو کند.",
-"این نامه کمتر از دو هفته پس از برعهده گرفتن مسئولیت توسط آیزنکوت و جانشینی او به جای بنیامین نتانیاهو — که این ممنوعیت اولیه را وضع کرده بود — به وی ارسال شده است."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Iraqi security source denies reported strike on Kataeb Hezbollah stronghold",
 "Trump says weighing whether Cuba military action necessary",
 "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
 "Israeli gunfire injures two Fatah officials in West Bank",
@@ -2903,14 +2870,15 @@
 "IDF says it demolished 5 Hezbollah tunnels deep in its south Lebanon buffer zone",
 "West Bank settler arrested over alleged plan to attack Israeli political figure",
 "Israeli forces fire tear gas during Friday prayers in occupied West Bank",
-"China warns of global economic chaos over US chip law"
+"China warns of global economic chaos over US chip law",
+"US senators urge Israeli PM to lift medical evacuation ban on Palestinians"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 11,
+"gemini-3.1-flash-lite": 12,
 "gemini-3.6-flash": 1,
 "gemini-3.5-flash": 10,
-"gemini-3.5-flash-lite": 15
+"gemini-3.5-flash-lite": 16
 },
 "exhausted": {},
 "models": {
@@ -2929,21 +2897,10 @@
 },
 "last_alert": 1798124555.260724,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
+"lite": "gemini-3.5-flash-lite",
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "75c08c17a990",
-"source": "Middle East Eye",
-"fa_title": "تکذیب حمله پهپادی به مواضع کتائب حزب‌الله در جرف الصخر",
-"paras": [
-"یک منبع امنیتی عراقی گزارش‌های منتشر شده مبنی بر وقوع حمله پهپادی به مواضع گروه کتائب حزب‌الله در منطقه جرف الصخر را تکذیب کرد. پیش‌تر، برخی منابع نزدیک به این گروه مدعی شده بودند که دو خودروی متعلق به آن‌ها در این منطقه هدف حمله قرار گرفته‌اند.",
-"این منبع امنیتی با رد ادعای حمله، تصریح کرد که حادثه رخ داده صرفاً آتش‌سوزی دو خودرو در نزدیکی یک خط لوله نفت بوده است. وی همچنین تأکید کرد که طرف آمریکایی نیز به مقامات عراقی اطلاع داده است که هیچ‌گونه حمله‌ای انجام نداده‌اند.",
-"انتشار تصاویر خودروهای سوخته در شبکه‌های اجتماعی وابسته به گروه‌های مقاومت، موجی از گمانه‌زنی‌ها را درباره تکرار حملات در این منطقه استراتژیک ایجاد کرده بود. جرف الصخر در گذشته بارها هدف حملات هوایی آمریکا قرار گرفته است."
-],
-"fingerprint": "a1908c34f773b01de6c8bf4321c52ed2c09194e79cbf6e3c10a1b3a19dc24040"
-},
 {
 "id": "67eadb801ab6",
 "source": "France 24",
@@ -3564,6 +3521,16 @@
 "شدت مواضع پکن، توافق موقت اخیر میان دو کشور درباره کاهش تعرفه‌ها و صادرات عناصر نادر خاکی را با چالش جدی مواجه کرده است. همچنین متحدان آمریکا از جمله اتحادیه اروپا و ژاپن و شرکت‌های بزرگ فناوری مانند ASML و انویدیا نسبت به خسارات سنگین مالی و اختلال در بازار جهانی نیمه‌هادی‌ها ابراز نگرانی کرده‌اند."
 ],
 "fingerprint": "e7464ba99c17c6783f5faea676ef2bb80b0aeabe63aeab9001b29d2403fe5306"
+},
+{
+"id": "ec244958f897",
+"source": "Arab News",
+"fa_title": "درخواست سناتورهای آمریکایی از اسرائیل برای لغو ممنوعیت تخلیه پزشکی فلسطینیان",
+"paras": [
+"بیش از ۲۰ سناتور دمکرات آمریکایی در نامه‌ای گروهی به رهبری پیتر ولچ، از گادی آیزنکوت نخست‌وزیر اسرائیل خواستند ممنوعیت اعزام و درمان بیماران بدحال فلسطینی در بیمارستان‌های اورشلیم شرقی و کرانه باختری را لغو کند.",
+"این نامه کمتر از دو هفته پس از برعهده گرفتن مسئولیت توسط آیزنکوت و جانشینی او به جای بنیامین نتانیاهو — که این ممنوعیت اولیه را وضع کرده بود — به وی ارسال شده است."
+],
+"fingerprint": "ce85354e1c7be01e19b89614ec5c491baa29c90f187dd7f5af099ad29a9682e0"
 }
 ],
 "uncertain": [
@@ -4316,8 +4283,7 @@
 }
 ],
 "sent_times": [
-1798207264.8628478,
-1798208162.6404376
+1798209067.7081275
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
