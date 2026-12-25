@@ -2882,12 +2882,25 @@
 "d37b55606cdc": 1798190142.2327225,
 "021517e6750b": 1798191055.7446094,
 "6e504ce8af06": 1798191055.7446113,
-"22158a2f1061": 1798191055.7446117
+"22158a2f1061": 1798191055.7446117,
+"6e399e5a4603": 1798191942.130995,
+"83f3fabaefeb": 1798191942.1309974,
+"ecdbc525fa2b": 1798191942.13103,
+"52b867026bfc": 1798191942.1310406,
+"8e5d3db34286": 1798191942.1310441,
+"f93be9ce3f4f": 1798191942.1310503,
+"53bdb42f3aac": 1798191942.1310513,
+"c22ab5e8ca2d": 1798191942.131052,
+"d7a5dcd97ee4": 1798191942.131071,
+"1eb43dc94db5": 1798191949.47705,
+"f0539896f1cc": 1798191949.477051,
+"c0dfa00ba909": 1798191949.4770517,
+"14a861c894b5": 1798191949.477052,
+"c458325d9615": 1798191949.4770527
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran president 'strongly rejects' French cyberattack accusations",
 "Israel officers grin in selfie after 'beating' Palestinian woman",
 "Souces close to pro-Iran armed group report drone strikes inside Iraqi stronghold",
 "Trump caves to Congress, vows to sign China chip crackdown despite trade war fears",
@@ -2946,13 +2959,14 @@
 "Trump says will not veto US chip export control bill",
 "Pentagon plans shared laser weapon for all military branches",
 "Orpheus Ocean’s robot sub samples seabed at U.S. Navy sea trial",
-"UK defense company to get RAPTOR 6×6 autonomous vehicle"
+"UK defense company to get RAPTOR 6×6 autonomous vehicle",
+"Russia accuses Ukraine of violating Christmas truce over 3,000 times"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 6,
+"gemini-3.1-flash-lite": 7,
 "gemini-3.6-flash": 1,
-"gemini-3.5-flash": 1
+"gemini-3.5-flash": 2
 },
 "exhausted": {},
 "models": {
@@ -2975,17 +2989,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "ed302db6858b",
-"source": "Middle East Eye",
-"fa_title": "رد اتهامات فرانسه درباره حملات سایبری توسط رئیس‌جمهور ایران",
-"paras": [
-"مسعود پزشکیان، رئیس‌جمهور ایران در گفتگوی تلفنی با امانوئل ماکرون، همتای فرانسوی خود، هرگونه دخالت ایران در حملات سایبری علیه اهداف فرانسوی را قویاً رد کرد.",
-"دفتر ریاست‌جمهوری ایران اعلام کرد که پزشکیان این اتهامات را بی‌اساس و غیرواقعی خوانده و تأکید کرده است که جمهوری اسلامی هرگز به دنبال انجام چنین اقداماتی نبوده و نخواهد بود.",
-"این گفتگو در حالی انجام شد که پیش‌تر اتحادیه اروپا به بهانه ادعای حملات سایبری به فروشگاه‌های زنجیره‌ای فرانسه، چند تبعه ایرانی را تحریم کرده بود."
-],
-"fingerprint": "c1a47b548edfe67663529e3885faab0febd14e69ebdafc5385acc48871721247"
-},
 {
 "id": "1ee6acecf270",
 "source": "The New Arab",
@@ -3606,6 +3609,16 @@
 "این خودرو قابلیت هدایت از راه دور، حرکت خودکار یا تعقیب نیروها را دارد و پیشتر نسخه‌هایی از آن توسط ارتش بریتانیا و ارتش آمریکا برای آزمایش‌های لوگستیکی و عملیاتی سفارش داده شده‌اند."
 ],
 "fingerprint": "0ccf91c955d325043b709ffcda5aad9628a3cdfa4900188b136e13405df4345d"
+},
+{
+"id": "c458325d9615",
+"source": "Arab News",
+"fa_title": "اتهام روسیه به اوکراین درباره بیش از ۳ هزار مورد نقض آتش‌بس کریسمس",
+"paras": [
+"روسیه، اوکراین را به بیش از ۳ هزار بار نقض آتش‌بس موقت کریسمس متهم کرده است، با این حال گزارش‌ها نشان می‌دهد که این آتش‌بس با وجود ادعاهای مطرح‌شده از سوی طرفین، در مجموع برقرار مانده است.",
+"تا نخستین ساعات روز کریسمس، دو طرف از برقراری آرامش نسبی و عدم وقوع حملات بزرگ خبر داده‌اند، اما مسکو هنوز به درخواست‌های مطرح‌شده برای تمدید این آتش‌بس پاسخی نداده است."
+],
+"fingerprint": "2aca8dfcb38b30e9d1a6c5d851d331482a0d2fb8983d9999ad96d17219b2a744"
 }
 ],
 "uncertain": [
@@ -4358,8 +4371,7 @@
 }
 ],
 "sent_times": [
-1798191056.3193839,
-1798191058.8701448
+1798191995.2912285
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
