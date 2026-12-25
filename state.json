@@ -1,20 +1,5 @@
 {
 "seen": {
-"026809dbd359": 1797965141.5842872,
-"82c345f49ad1": 1797965141.5843873,
-"3d9afccf5bad": 1797965141.5843883,
-"3cadb0a29e73": 1797965141.584452,
-"cb85bf563bc5": 1797965146.8613703,
-"04ff98cd9e41": 1797965146.8613713,
-"7a3b2dd9d1a4": 1797965146.8613718,
-"6a8ec158b849": 1797965146.8613727,
-"067485a8a35d": 1797965146.861373,
-"091be1b86b62": 1797965146.8613732,
-"8bcecb27bfa5": 1797965146.861374,
-"019cec54e3c0": 1797965146.8613744,
-"b7ca395e05fe": 1797965146.8613746,
-"717b2b5d338e": 1797965146.8613756,
-"943d155fd121": 1797965146.8613758,
 "716ae40dc54e": 1797966069.1370232,
 "b870c684cf28": 1797966069.1370244,
 "286e2fc69cc5": 1797966069.137025,
@@ -2698,10 +2683,56 @@
 "efc4c646baf5": 1798223454.839438,
 "884187b42cc4": 1798223454.8394384,
 "666f666d4667": 1798223454.839462,
-"9b23b41a22f0": 1798223454.839462
+"9b23b41a22f0": 1798223454.839462,
+"7b09202fdfdf": 1798224344.6956124,
+"1fd8239715cd": 1798224344.6956322,
+"a6f63ab4f9b7": 1798224344.6956596,
+"35aad3891c13": 1798224344.6956933,
+"8cfcaf667245": 1798224344.6957283,
+"6599ee240f26": 1798224344.69592,
+"8f4f1b65e161": 1798224344.695925,
+"6659e91405f9": 1798224344.6959493,
+"95aed0d022dd": 1798224344.6959522,
+"00f003716eb6": 1798224344.6961138,
+"d0bdd3a98653": 1798224346.190421,
+"a7a0e36ba369": 1798224346.1904225,
+"08e0df6ba0d3": 1798224346.190423,
+"873d6c47e828": 1798224346.190423
 },
 "pending": [],
 "ready": [
+{
+"id": "a7a0e36ba369",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-25/ty-article/.premium/lieberman-asks-attorney-general-to-probe-netanyahu-over-iran-attack-plan/000001a2-ae1a-d289-adf2-ef5b261d0000",
+"title": "Lieberman asks attorney general to probe Netanyahu over Iran attack plan",
+"summary": "Lieberman says Netanyahu ordered the IDF to prepare for a campaign starting December 10, without a cabinet decision, raising 'a suspicion of using the most sensitive security powers' for a personal political goal, he wrote",
+"ts": 1798223990,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-ae1a-d289-adf2-ef5b26880000/d5/81/080a9ec14cc695f82eefcd2e143a/574985.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798224346.190415,
+"rank": 0,
+"priority": "normal",
+"update_of": "884187b42cc4",
+"previous_post": {
+"id": "884187b42cc4",
+"fa_title": "درخواست لیبرمن برای تحقیق کیفری درباره اقدام نتانیاهو در قبال ایران",
+"paras": [
+"آویگدور لیبرمن، وزیر دفاع سابق اسرائیل، از دادستان کل این رژیم خواست تا احتمال سوءاستفاده از قدرت توسط بنیامین نتانیاهو در صدور دستور دقیقه نودی حمله به ایران را مورد بررسی کیفری قرار دهد.",
+"لیبرمن ادعا کرده است که نتانیاهو، نخست‌وزیر سابق اسرائیل، قصد داشته بدون اخذ تأییدیه و مصوبه کابینه، این رژیم را وارد یک جنگ کند."
+]
+},
+"limited_access": true,
+"fa_title": "درخواست لیبرمن برای تحقیق کیفری درباره اقدام نتانیاهو در حمله به ایران",
+"paras": [
+"آویگدور لیبرمن، وزیر دفاع اسرائیل، از دادستان کل خواسته است تا مجوز تحقیقات کیفری درباره بنیامین نتانیاهو را به دلیل تلاش وی برای آغاز حمله به ایران در آستانه تغییر دولت صادر کند. لیبرمن اعلام کرد نتانیاهو بدون مصوبه کابینه به ارتش دستور داده بود تا برای آغاز عملیات در ۱۰ دسامبر آماده شود.",
+"وزیر دفاع اسرائیل تأکید کرد این اقدام نتانیاهو شائبه سوءاستفاده از حساس‌ترین اختیارات امنیتی برای اهداف سیاسی شخصی را مطرح می‌کند و خواستار رسیدگی دادستانی کل به این موضوع شده است."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "be3aa22bf05d",
 "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-attacks-damage-121-houses-yemens-taiz-october",
@@ -2792,11 +2823,13 @@
 "usage": {
 "day": "2026-12-25",
 "gemini-3.1-flash-lite": 15,
-"gemini-3.6-flash": 6,
+"gemini-3.6-flash": 7,
 "gemini-3.5-flash": 12,
-"gemini-3.5-flash-lite": 30
+"gemini-3.5-flash-lite": 31
 },
-"exhausted": {},
+"exhausted": {
+"gemini-3.5-flash": true
+},
 "models": {
 "day": "2026-12-25",
 "flash": [
@@ -2813,8 +2846,8 @@
 },
 "last_alert": 1798209973.3778288,
 "preferred_models": {
-"lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.5-flash"
+"lite": "gemini-3.5-flash-lite",
+"flash": "gemini-3.6-flash"
 },
 "posted_events": [
 {
