@@ -1,17 +1,5 @@
 {
 "seen": {
-"0011681e047b": 1797982264.1384604,
-"37b5735d91ff": 1797982264.1385612,
-"478da319c551": 1797982264.1386278,
-"9c3dcd55037f": 1797982264.1387525,
-"1ebc30c59741": 1797982268.0389726,
-"f4d32dfe3633": 1797982268.038974,
-"930efa327161": 1797982268.0389745,
-"829c36f46b58": 1797982268.038975,
-"81ce32c50a61": 1797982268.038976,
-"f13728ee8e8f": 1797982268.0389762,
-"e4c1552b21ae": 1797982268.0389764,
-"53bb99e2783d": 1797982268.0389767,
 "c1e2daabba67": 1797983146.7779217,
 "7236e9a17de8": 1797983146.7779233,
 "a35f7f177662": 1797984072.4213932,
@@ -2636,12 +2624,16 @@
 "a59859fa0cc3": 1798240549.568936,
 "061534379d1a": 1798240549.5689366,
 "8b53761d5f16": 1798240549.5689373,
-"f0e8e0e65363": 1798240549.5689375
+"f0e8e0e65363": 1798240549.5689375,
+"19ab5e3a05e5": 1798241467.5635085,
+"f230d3e6eade": 1798241467.5636437,
+"12cded01b650": 1798241471.9062378,
+"28740b0b5db4": 1798241471.9062388,
+"d7a548f4182d": 1798241471.9062397
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans",
 "U.S. Navy sea base with Marine helicopters spotted off Cuba",
 "Israel’s BIRD wins $60M European surveillance aircraft deal",
 "Russia deploys upgraded Yak-130M jets to test site near Moscow",
@@ -2700,11 +2692,12 @@
 "Two tankers hit mines east of Hormuz, Iranian navy says",
 "Eisenkot holds call with top US Democrats in bid to mend strained relations",
 "Israel PM says will reinstate regular briefings for opposition head",
-"Syria’s new authorities arrest Assad-era deputy defense minister and his son"
+"Syria’s new authorities arrest Assad-era deputy defense minister and his son",
+"Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 27,
+"gemini-3.1-flash-lite": 29,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 12,
 "gemini-3.5-flash-lite": 41,
@@ -2713,7 +2706,9 @@
 },
 "exhausted": {
 "gemini-3.5-flash": true,
-"gemini-3.6-flash": true
+"gemini-3.6-flash": true,
+"gemini-3.8-flash": true,
+"gemini-3.7-flash": true
 },
 "models": {
 "day": "2026-12-25",
@@ -2735,16 +2730,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "37656dbdf626",
-"source": "Times of Israel",
-"fa_title": "آیزنکوت در حال پیشبرد طرح‌های عملیاتی برای حمله به ایران",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر اسرائیل، در جلسه کابینه امنیتی، جزئیات رایزنی‌های اخیر خود با دونالد ترامپ را تشریح کرد. گزارش‌ها حاکی از آن است که آیزنکوت با توافق بر سر خطوط قرمز با رئیس‌جمهور آمریکا، اولویت کاری خود را بر انتخاب اهداف و هماهنگی‌های نظامی برای حمله به ایران متمرکز کرده است.",
-"وی همچنین قرار است روز جمعه با بنیامین نتانیاهو دیدار کند تا درباره جزئیات کمک‌های نظامی آمریکا گفتگو کند. این تحرکات نشان‌دهنده تلاش جدی تل‌آویو برای عملیاتی کردن طرح‌های نظامی علیه ایران در هماهنگی با دولت جدید آمریکا است."
-],
-"fingerprint": "2358a3d55956a0f79cfcbf1aabadcaed9bf67cb7d34002d6d19dc1df60f20e96"
-},
 {
 "id": "b50e0dfa3661",
 "source": "Defence Blog",
@@ -3367,6 +3352,17 @@
 "پسر او نیز در لشکر چهارم ارتش سابق سوریه خدمت می‌کرد. این اقدام در راستای پیگرد و بازداشت مقامات و چهره‌های وابسته به حکومت سابق سوریه صورت گرفته است."
 ],
 "fingerprint": "682684081282a40cd9778b67f679d43c9381f64424ff9d9e6efefe9d587b59f7"
+},
+{
+"id": "28740b0b5db4",
+"source": "Middle East Eye",
+"fa_title": "محکومیت گسترده حملات پهپادی به کویت توسط کشورهای عربی",
+"paras": [
+"کشورهای عربستان سعودی، امارات متحده عربی، مصر و اردن روز جمعه حملات پهپادی اخیر به خاک کویت را که توسط گروه کتائب حزب‌الله عراق انجام شد، به شدت محکوم کردند.",
+"ریاض این اقدامات را حملاتی شنیع خواند و کشورهای امارات و اردن نیز آن را نقض آشکار حاکمیت کویت دانستند. مصر نیز در بیانیه‌ای این حملات را تهدیدی مستقیم علیه امنیت و ثبات کویت توصیف کرد.",
+"این واکنش‌های دیپلماتیک در حالی صورت می‌گیرد که کتائب حزب‌الله عراق روز جمعه مسئولیت حمله به پایگاه نظامی آمریکا در کویت را بر عهده گرفت و آن را واکنشی به تجاوزات اخیر آمریکا در عراق عنوان کرد."
+],
+"fingerprint": "e50dbfb44279b0ca57a4f01be211622269eaca61606a1c28d866ff947f6ab727"
 }
 ],
 "uncertain": [
@@ -4118,7 +4114,7 @@
 }
 ],
 "sent_times": [
-1798240632.2336364
+1798241538.9569633
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
