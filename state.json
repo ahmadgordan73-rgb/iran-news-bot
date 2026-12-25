@@ -1,13 +1,5 @@
 {
 "seen": {
-"15e1ead767a4": 1797920188.5905738,
-"beb0e2890388": 1797920188.5905752,
-"883be9001c38": 1797920188.5905757,
-"c18d1c416101": 1797920188.590576,
-"319071aea49c": 1797920188.5905766,
-"c8d67ab75d4d": 1797920188.590577,
-"64863da22501": 1797920188.5905771,
-"b4b38ea58a69": 1797920188.5905778,
 "b9cd67f4404e": 1797921075.2458763,
 "38c1d40b6a2e": 1797921075.2458777,
 "f81641f7f80f": 1797921075.2458782,
@@ -2905,12 +2897,16 @@
 "7eeb8e46b235": 1798179343.7628846,
 "dfed4391bd14": 1798179343.7628849,
 "62e6d97b655b": 1798179343.7628849,
-"fab52ccca858": 1798179343.7628853
+"fab52ccca858": 1798179343.7628853,
+"79017db440bd": 1798180248.8168776,
+"cdbda552a538": 1798180248.816879,
+"c1fe81ee7a5f": 1798180248.8168795,
+"2272259d3761": 1798180248.8168802,
+"0c9da7e26da4": 1798180248.8168805
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Gaza faces aid crisis as Israel restricts truck deliveries to fewer than 400 daily",
 "Why talk of US military action against Cuba is growing",
 "Israeli drone attack wounds six Palestinians in Gaza City",
 "Syria says three killed in Damascus car blast",
@@ -2969,7 +2965,8 @@
 "Hezbollah's growing isolation opens door for Israeli-Lebanese security deal",
 "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
 "Photos: Christmas Celebrations Around the World",
-"Ukraine and Russia say Christmas truce holds despite violations"
+"Ukraine and Russia say Christmas truce holds despite violations",
+"Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -2977,7 +2974,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 92
+"gemini-3.1-flash-lite": 94
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3005,16 +3002,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "57eadb25e368",
-"source": "Arab News",
-"fa_title": "تشدید بحران انسانی در غزه با محدودیت‌های جدید اسرائیل بر ورود کامیون‌های کمک‌رسانی",
-"paras": [
-"اسرائیل ورود کامیون‌های حامل کمک‌های بشردوستانه به غزه را به کمتر از ۴۰۰ کامیون در روز کاهش داده است، در حالی که طبق توافق سال ۲۰۲۵ با میانجی‌گری دونالد ترامپ، ورود روزانه ۶۰۰ کامیون مقرر شده بود.",
-"این اقدام موجب تعمیق بحران انسانی و وخامت شدید شرایط زندگی برای حدود ۱.۷ میلیون آواره در نوار غزه شده است."
-],
-"fingerprint": "acae728e510202b207676391a850a8c55941f45969a2deb8b55968c884a7250f"
-},
 {
 "id": "1d21dfdbfde2",
 "source": "BBC News",
@@ -3630,6 +3617,16 @@
 "با وجود این آرامش نسبی، دو طرف همچنان یکدیگر را به موارد جزئی نقض آتش‌بس متهم می‌کنند. در همین حال، رهبران کشورهای اروپایی و زلنسکی خواستار تمدید این توقف درگیری‌ها برای دستیابی به صلح پایدار شده‌اند، اما پوتین اعلام کرد که روسیه تاکنون درخواست رسمی جدیدی برای تمدید دریافت نکرده است. همچنین خبر جدیدی از تبادل اجساد ۲۵۱ سرباز اوکراینی و ۲۲ سرباز روسی منتشر شده است."
 ],
 "fingerprint": "c69ebec718207700b4963f4aeb22aa03ba896f81b92cc9237f91e3aa22f1347d"
+},
+{
+"id": "79017db440bd",
+"source": "France 24",
+"fa_title": "تداوم حملات در زاپروژیا و رد درخواست تمدید آتش‌بس کریسمس توسط روسیه",
+"paras": [
+"با وجود برقراری آتش‌بس موقت کریسمس، مقامات اوکراینی از زخمی شدن چهار نفر در حملات روسیه به منطقه زاپروژیا طی ۲۴ ساعت گذشته خبر دادند. این در حالی است که دو طرف همچنان یکدیگر را به نقض توافق آتش‌بس متهم می‌کنند.",
+"روسیه درخواست اوکراین برای تمدید این آتش‌بس دو روزه را که قرار است روز جمعه به پایان برسد، رد کرده است. ناظران نظامی معتقدند با توجه به تبادل آتش در خطوط مقدم، چشم‌انداز پایداری این توقف در درگیری‌ها بسیار محدود است."
+],
+"fingerprint": "182e0f1c969f31266a9ea72b8f70639ae1aa91529d430e6241c27aea4e02c460"
 }
 ],
 "uncertain": [
@@ -4382,7 +4379,7 @@
 }
 ],
 "sent_times": [
-1798178478.8318987
+1798180250.8413584
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
