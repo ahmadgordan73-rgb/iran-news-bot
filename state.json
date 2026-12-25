@@ -1,13 +1,5 @@
 {
 "seen": {
-"d233ef222ef0": 1797950829.2827513,
-"1030c5fb0f1a": 1797950829.2827525,
-"4de23c7bbe67": 1797950829.282753,
-"b1cc3e624943": 1797950829.2827535,
-"e112215ce7bb": 1797950829.2827537,
-"8eb6665f1735": 1797950829.282754,
-"00c38076419e": 1797950829.2827544,
-"73504e0eb0df": 1797950829.2827556,
 "0d1f6d3b19aa": 1797951678.6093237,
 "d96a05bee395": 1797951678.6093261,
 "e5e65ba57428": 1797951678.609328,
@@ -2813,37 +2805,30 @@
 "cf66b0455a87": 1798209943.8735075,
 "c75b908ad1a9": 1798209943.8735082,
 "e333774e0901": 1798209943.8735085,
-"1fa0ab149a2e": 1798209943.873509
+"1fa0ab149a2e": 1798209943.873509,
+"a3a4fea03c03": 1798210866.0835438,
+"f29af584034d": 1798210866.0835493,
+"bda3caa0cc17": 1798210866.0835502,
+"86ea9684bec0": 1798210866.083551,
+"95f3eee72d8f": 1798210866.083628,
+"c1bca14d74b2": 1798210866.0836287,
+"0d28fdf9c004": 1798210866.0836296,
+"e8ca69b83023": 1798210866.0836415,
+"0c2afae2a584": 1798210866.0836425,
+"3e2c5d085824": 1798210869.5020056,
+"6336fdc21f5a": 1798210869.502007,
+"d9938c6bb94f": 1798210869.5020075,
+"46b4fa8c70a2": 1798210869.502008,
+"f12264bf9cc6": 1798210869.5020084,
+"6ef23ac791b3": 1798210869.5020087,
+"d75d21cdca7f": 1798210869.5020094,
+"176cdc374c93": 1798210869.5020094,
+"2368bc126fd2": 1798210869.5020096,
+"9c70712ce458": 1798210869.5020099
 },
 "pending": [],
-"ready": [
-{
-"id": "52a2952cdfa4",
-"url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-forces-say-nearly-1000-houthis-killed-latest-operations",
-"title": "Yemeni forces say nearly 1,000 Houthis killed in latest operations",
-"summary": "Yemeni forces say nearly 1,000 Houthis killed in latest operations Yemeni government forces have claimed to have “neutralised” 987 Houthi fighters during their latest wave of operations across several fronts. Majid al-Nazili, spokesperson for the government forces, said in a social media post that 1,257 operations had been carried out against the Houthis over the past few hours. The operations included 85 air strikes, 1,088 artillery strikes, 55 drone strikes and 29 rocket-artillery barrages, al-Nazili said. He drew particular attention to the fighting around Taiz, saying the Houthis had thrown “their full weight” at the city.",
-"ts": 1798209854,
-"date_verified": true,
-"img": "https://www.middleeasteye.net/sites/default/files/2026-12/AFP__20261223__E3BK3NT__v3__HighRes__TopshotPalestinianIsraelConflictGaza.jpg",
-"source": "Middle East Eye",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1798209943.8735025,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "ادعای نیروهای دولتی یمن درباره کشته شدن حدود هزار تن از نیروهای انصارالله",
-"paras": [
-"نیروهای دولتی یمن مدعی شدند که در جریان آخرین موج عملیات خود در جبهه‌های مختلف، ۹۸۷ تن از رزمندگان انصارالله یمن را از پا درآورده‌اند.",
-"مجید النذیلی، سخنگوی نیروهای دولتی طی پستی در شبکه‌های اجتماعی اعلام کرد طی چند ساعت گذشته ۱۲۵۷ عملیات شامل ۸۵ حمله هوایی، ۱۰۸۸ حمله توپخانه‌ای، ۵۵ حمله پهپادی و ۲۹ راکت‌باران علیه انصارالله انجام شده است.",
-"وی با اشاره ویژه به درگیری‌های اطراف تعز تاکید کرد که انصارالله تمام توان و ثقل نظامی خود را در محور این شهر به کار گرفته است."
-],
-"format_version": 3,
-"short_format": false
-}
-],
+"ready": [],
 "posted_titles": [
-"Trump says weighing whether Cuba military action necessary",
 "Pentagon vows to go on offense in cyberwarfare, enlisting US companies and AI",
 "Israeli gunfire injures two Fatah officials in West Bank",
 "Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan",
@@ -2902,14 +2887,15 @@
 "West Bank settler arrested over alleged plan to attack Israeli political figure",
 "Israeli forces fire tear gas during Friday prayers in occupied West Bank",
 "China warns of global economic chaos over US chip law",
-"US senators urge Israeli PM to lift medical evacuation ban on Palestinians"
+"US senators urge Israeli PM to lift medical evacuation ban on Palestinians",
+"Yemeni forces say nearly 1,000 Houthis killed in latest operations"
 ],
 "usage": {
 "day": "2026-12-25",
 "gemini-3.1-flash-lite": 12,
 "gemini-3.6-flash": 2,
 "gemini-3.5-flash": 10,
-"gemini-3.5-flash-lite": 17
+"gemini-3.5-flash-lite": 18
 },
 "exhausted": {},
 "models": {
@@ -2932,16 +2918,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "67eadb801ab6",
-"source": "France 24",
-"fa_title": "ترامپ: تصمیم‌گیری درباره اقدام نظامی علیه کوبا در هفته‌های آینده انجام می‌شود",
-"paras": [
-"دونالد ترامپ، رئیس‌جمهور آمریکا، روز پنجشنبه اعلام کرد که طی دو هفته آینده درباره ضرورت یا عدم ضرورت آغاز عملیات نظامی علیه کوبا تصمیم‌گیری خواهد کرد.",
-"این اظهارات ترامپ در حالی مطرح می‌شود که گمانه‌زنی‌ها درباره احتمال مداخله نظامی آمریکا در کوبا افزایش یافته بود، اما سخنان اخیر او تا حدی از انتظارات برای مداخله فوری در پایان سال کاسته است."
-],
-"fingerprint": "6306f1e2cce3b817af7c4eadfc8b0f6e257a85da404a9aa89ed9f601960bbe01"
-},
 {
 "id": "ed3b48b77620",
 "source": "New York Post",
@@ -3562,6 +3538,17 @@
 "این نامه کمتر از دو هفته پس از برعهده گرفتن مسئولیت توسط آیزنکوت و جانشینی او به جای بنیامین نتانیاهو — که این ممنوعیت اولیه را وضع کرده بود — به وی ارسال شده است."
 ],
 "fingerprint": "ce85354e1c7be01e19b89614ec5c491baa29c90f187dd7f5af099ad29a9682e0"
+},
+{
+"id": "52a2952cdfa4",
+"source": "Middle East Eye",
+"fa_title": "ادعای نیروهای دولتی یمن درباره کشته شدن حدود هزار تن از نیروهای انصارالله",
+"paras": [
+"نیروهای دولتی یمن مدعی شدند که در جریان آخرین موج عملیات خود در جبهه‌های مختلف، ۹۸۷ تن از رزمندگان انصارالله یمن را از پا درآورده‌اند.",
+"مجید النذیلی، سخنگوی نیروهای دولتی طی پستی در شبکه‌های اجتماعی اعلام کرد طی چند ساعت گذشته ۱۲۵۷ عملیات شامل ۸۵ حمله هوایی، ۱۰۸۸ حمله توپخانه‌ای، ۵۵ حمله پهپادی و ۲۹ راکت‌باران علیه انصارالله انجام شده است.",
+"وی با اشاره ویژه به درگیری‌های اطراف تعز تاکید کرد که انصارالله تمام توان و ثقل نظامی خود را در محور این شهر به کار گرفته است."
+],
+"fingerprint": "cd83cac2f2ef46402ccc63232b86b0b5d453d90a04b228eb06f044cdb89a2783"
 }
 ],
 "uncertain": [
@@ -4312,7 +4299,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798210869.9393144
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
