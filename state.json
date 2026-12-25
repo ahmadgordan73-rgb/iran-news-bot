@@ -1,17 +1,5 @@
 {
 "seen": {
-"908b33da9769": 1797980464.74028,
-"5f4401640b4f": 1797980464.740281,
-"ee2980dede11": 1797980464.7402818,
-"400d15bf4d98": 1797980464.7402825,
-"9d00ab6b9cac": 1797980464.7402835,
-"19ab5e3a05e5": 1797980464.7402844,
-"111bc4515858": 1797981343.2544825,
-"66bdfc7a0dfb": 1797981348.3418055,
-"8be3613b6136": 1797981348.341807,
-"77ba9d0b1441": 1797981348.3418071,
-"2a265d092363": 1797981348.3418076,
-"01d6d171e3f4": 1797981348.341808,
 "0011681e047b": 1797982264.1384604,
 "37b5735d91ff": 1797982264.1385612,
 "478da319c551": 1797982264.1386278,
@@ -2637,12 +2625,22 @@
 "635f290019a2": 1798239661.9991066,
 "477e15c2b707": 1798239661.999108,
 "948ceff97524": 1798239661.9991086,
-"2c0a78c8990f": 1798239661.9991088
+"2c0a78c8990f": 1798239661.9991088,
+"406f1f311b66": 1798240547.6899912,
+"813ad3a0139b": 1798240547.6899934,
+"4e8894eaed16": 1798240549.5689318,
+"c1b412e484f3": 1798240549.5689335,
+"bc96ddf70852": 1798240549.5689344,
+"1ada91bab301": 1798240549.5689356,
+"48f761ff9597": 1798240549.5689359,
+"a59859fa0cc3": 1798240549.568936,
+"061534379d1a": 1798240549.5689366,
+"8b53761d5f16": 1798240549.5689373,
+"f0e8e0e65363": 1798240549.5689375
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Exposure of Sanaa’s Skies Prompts Houthis to Overhaul Security Strategy",
 "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans",
 "U.S. Navy sea base with Marine helicopters spotted off Cuba",
 "Israel’s BIRD wins $60M European surveillance aircraft deal",
@@ -2701,15 +2699,16 @@
 "Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
 "Two tankers hit mines east of Hormuz, Iranian navy says",
 "Eisenkot holds call with top US Democrats in bid to mend strained relations",
-"Israel PM says will reinstate regular briefings for opposition head"
+"Israel PM says will reinstate regular briefings for opposition head",
+"Syria’s new authorities arrest Assad-era deputy defense minister and his son"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 26,
+"gemini-3.1-flash-lite": 27,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 12,
 "gemini-3.5-flash-lite": 41,
-"gemini-3.8-flash": 2,
+"gemini-3.8-flash": 3,
 "gemini-3.7-flash": 2
 },
 "exhausted": {
@@ -2733,18 +2732,9 @@
 "last_alert": 1798209973.3778288,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.7-flash"
+"flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "cabfd335679e",
-"source": "Arab News",
-"fa_title": "تغییر استراتژی امنیتی انصارالله یمن در صنعا پس از حملات پهپادی",
-"paras": [
-"حملات مکرر پهپادی به مواضع انصارالله یمن در صنعا، این گروه را وادار به بازنگری در استراتژی امنیتی خود کرده است. گزارش‌ها حاکی از آن است که این گروه استقرار نیروهای خود را تغییر داده و حضور نظامی‌اش را برای کاهش آسیب‌پذیری در برابر حملات، به داخل مناطق مسکونی گسترش داده است."
-],
-"fingerprint": "502ed607df11e20b23acebdb250004d25589e7adbd2dd2d2593f888731a020cf"
-},
 {
 "id": "37656dbdf626",
 "source": "Times of Israel",
@@ -3367,6 +3357,16 @@
 "این تصمیم در حالی اتخاذ شده که نتانیاهو پس از برکناری از قدرت توسط ائتلاف جدید، حامیان خود را به برگزاری تجمعات اعتراضی علیه دولت آیزنکوت فراخوانده است. این اقدام نخست‌وزیر جدید می‌تواند تلاشی برای کاهش تنش‌های سیاسی داخلی در شرایط شکننده ائتلاف حاکم تلقی شود."
 ],
 "fingerprint": "b80c91c54f81dd005ce96b82e3dbc4228c17e7133110d3a2a0ddad92238a960d"
+},
+{
+"id": "f0e8e0e65363",
+"source": "Times of Israel",
+"fa_title": "بازداشت معاون وزیر دفاع دوره اسد و پسرش در سوریه",
+"paras": [
+"مقامات جدید حاکم بر سوریه، طلال مصطفی طلاس، معاون وزیر دفاع دوره بشار اسد را به همراه پسرش بازداشت کردند. طلاس در سال ۲۰۱۱ به دلیل دست داشتن در سرکوب معترضان تحت تحریم اتحادیه اروپا قرار گرفته بود.",
+"پسر او نیز در لشکر چهارم ارتش سابق سوریه خدمت می‌کرد. این اقدام در راستای پیگرد و بازداشت مقامات و چهره‌های وابسته به حکومت سابق سوریه صورت گرفته است."
+],
+"fingerprint": "682684081282a40cd9778b67f679d43c9381f64424ff9d9e6efefe9d587b59f7"
 }
 ],
 "uncertain": [
@@ -4118,8 +4118,7 @@
 }
 ],
 "sent_times": [
-1798238802.5642798,
-1798238805.160247
+1798240632.2336364
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
