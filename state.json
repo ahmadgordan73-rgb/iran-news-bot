@@ -1,10 +1,5 @@
 {
 "seen": {
-"ea1ebd5bdfd5": 1797899460.1783144,
-"7082c031841b": 1797899460.178346,
-"fdffcd0441d0": 1797899460.1783464,
-"2cb7ba53931a": 1797899460.178347,
-"9fb1feccfd3d": 1797899460.1783473,
 "904379a3e2d4": 1797900347.712684,
 "494cc7c28dad": 1797900347.7126856,
 "1278b58704f6": 1797901285.3755815,
@@ -2961,12 +2956,17 @@
 "fe275b86b4d7": 1798156868.059284,
 "3f029541e39b": 1798157742.4021194,
 "f089590f2783": 1798157743.3410165,
-"666a3519f8b9": 1798157743.341018
+"666a3519f8b9": 1798157743.341018,
+"9238e81a4dca": 1798158657.5638738,
+"1ad5e0d2e3d7": 1798158657.563876,
+"ee7b14dff891": 1798158657.5638838,
+"245b02c758d7": 1798158657.5639267,
+"fde78ea092d3": 1798158662.2326934,
+"383744941bc2": 1798158662.2326944
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Macron speaks to Iran president to condemn hostile actions against France",
 "IDF West Bank commander says he’s ‘ashamed’ over failure to stop settler violence",
 "Eisenkot gifts Trump a sculpture built partly from Gaza's ruins",
 "Israeli attacks kill three Palestinians in Gaza, wound 11",
@@ -3025,7 +3025,8 @@
 "Report: Israeli military data shows it choked off aid to Gaza in breach of Trump plan",
 "Iraq says tanker attacks have caused more than $700 million in damage",
 "Trump issues chilling Christmas Eve warning to Iran: ‘They won’t be around very long’",
-"Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz"
+"Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+"Five killed in Iraq militia incident, cause disputed"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -3033,7 +3034,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 59
+"gemini-3.1-flash-lite": 61
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3061,16 +3062,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "9c949b6717fc",
-"source": "Arab News",
-"fa_title": "رایزنی تلفنی ماکرون و پزشکیان درباره روابط دوجانبه و اقدامات اخیر",
-"paras": [
-"امانوئل ماکرون، رئیس‌جمهور فرانسه در گفتگو با مسعود پزشکیان، رئیس‌جمهور ایران، آنچه را اقدامات خصمانه علیه کشورش خواند محکوم کرد.",
-"این گفتگو پس از آن صورت می‌گیرد که اتحادیه اروپا اخیراً چند فرد ایرانی را به اتهام ادعایی حملات سایبری به فروشگاه‌های زنجیره‌ای فرانسه تحت تحریم قرار داد."
-],
-"fingerprint": "edae8d03bbea90b6b4c7af1a19d2496a95bed46fe1c73387bc0f1dc8889b17e0"
-},
 {
 "id": "c57bad290cce",
 "source": "Times of Israel",
@@ -3685,6 +3676,16 @@
 "همزمان، وزارت امور خارجه هند جزئیات جدیدی از حمله به یک نفتکش در نزدیکی شیناس عمان ارائه کرد. بر اساس این گزارش، این حمله منجر به مجروح شدن سه تبعه هندی و مفقود شدن دو نفر دیگر از خدمه این کشتی شده است؛ این در حالی است که پیش‌تر اخباری از وضعیت متفاوت خدمه در این حادثه منتشر شده بود."
 ],
 "fingerprint": "4838329b3ec94b65b1fbe2cee4c5c585b53de01f7f3d93ff18f7d637fdb54a1a"
+},
+{
+"id": "383744941bc2",
+"source": "Arab News",
+"fa_title": "کشته شدن ۵ نفر در حادثه خودروهای کتائب حزب‌الله در جنوب بغداد",
+"paras": [
+"منابع امنیتی عراق از کشته شدن دست‌کم ۵ نفر در حادثه هدف قرار گرفتن خودروهای متعلق به کتائب حزب‌الله در جنوب بغداد خبر دادند. این رویداد در شرایطی رخ داده که دولت عراق تلاش‌هایی را برای خلع سلاح این گروه آغاز کرده است.",
+"در حالی که منابع امنیتی این حادثه را یک حمله توصیف کرده‌اند، مقامات رسمی عراق با رد احتمال حمله هوایی، مدعی شدند که خودروها در نزدیکی یک خط لوله نفت دچار حریق شده‌اند و شواهدی از هدف قرار گرفتن آن‌ها وجود ندارد."
+],
+"fingerprint": "85e6b91790138c2ae93c374d4dbdd12fb5344dc55d413a575bd9acad56dc073e"
 }
 ],
 "uncertain": [
@@ -4437,7 +4438,7 @@
 }
 ],
 "sent_times": [
-1798157745.4540408
+1798158666.2704103
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
