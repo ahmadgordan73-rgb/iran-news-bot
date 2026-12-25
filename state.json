@@ -1,8 +1,5 @@
 {
 "seen": {
-"03dc3a6df04a": 1797912971.0637755,
-"645cc4e0bf1a": 1797912974.668308,
-"cfd4435eead9": 1797912974.668309,
 "5682bb2a4975": 1797913883.0315642,
 "2b4bbfb87e5e": 1797913883.0315661,
 "90ca6902b08f": 1797913883.0315664,
@@ -2907,60 +2904,13 @@
 "e5ee05670bee": 1798172151.404815,
 "564ae51b2c0e": 1798172151.4048154,
 "e83c15990146": 1798172151.4048162,
-"2bbc65165110": 1798172151.4048164
+"2bbc65165110": 1798172151.4048164,
+"0df5630c40e1": 1798173056.8559792,
+"1ab3c5202471": 1798173056.8559806
 },
 "pending": [],
-"ready": [
-{
-"id": "e5ee05670bee",
-"url": "https://www.timesofisrael.com/ex-mossad-chief-recounts-inside-stories-of-hezbollah-pager-op-haniyeh-killing-and-more/",
-"title": "Ex-Mossad chief recounts details of Hezbollah pager op, Haniyeh killing, Oct. 7 aftermath",
-"summary": "In 1st interview, David Barnea says he forced his way into Netanyahu’s office to stop Oct. 2023 strike on Hezbollah leadership since pager attack wasn't ready, slams successor Gofman for lacking 'basic human decency'",
-"ts": 1798170400.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798172151.4048054,
-"rank": 1,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "روایت رئیس سابق موساد از عملیات پیجرها و ترور اسماعیل هنیه",
-"paras": [
-"دیوید بارنیا، رئیس سابق موساد، در نخستین مصاحبه خود جزئیاتی از عملیات انفجار پیجرها در لبنان و ترور اسماعیل هنیه ارائه کرد. او مدعی شد که در اکتبر ۲۰۲۳ مانع از حمله زودهنگام به رهبران حزب‌الله شده است، چرا که عملیات پیجرها هنوز آماده نبوده است.",
-"بارنیا همچنین در این گفتگو از جانشین خود به دلیل آنچه فقدان اصول اخلاقی انسانی خواند، به شدت انتقاد کرد."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "77576314b0f2",
-"url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-25/ty-article/.premium/hezbollahs-growing-isolation-opens-door-for-israeli-lebanese-security-deal/000001a2-a969-d43f-a1ae-a9edfd9a0000",
-"title": "Hezbollah's growing isolation opens door for Israeli-Lebanese security deal",
-"summary": "Hezbollah's pause in protests masks a deepening rift within the Shi'ite community, as prominent voices distance themselves from the group. Israel's test is whether it can help Lebanon to establish an alternative to the group at this crucial moment",
-"ts": 1798171595,
-"date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-a1e4-dba8-a5f6-adfe19b40000/bb/0c/20121bad4b4382329d7e789b9e68/574266.jpg?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798172151.4048085,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "انزوای فزاینده حزب‌الله و احتمال توافق امنیتی اسرائیل و لبنان",
-"paras": [
-"گزارش‌ها حاکی از آن است که انزوای حزب‌الله لبنان و بروز شکاف‌های داخلی در میان حامیان این گروه، فرصتی برای پیشبرد توافقات امنیتی میان اسرائیل و لبنان ایجاد کرده است.",
-"توقف موقت اعتراضات توسط حزب‌الله به بهانه کریسمس، به عنوان نشانه‌ای از کاهش تنش تلقی نشده و تنها وقفه‌ای در کارزار این گروه علیه دولت لبنان ارزیابی می‌شود."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Netanyahu-led protests reignite Israel's dilemma: Jewish or democratic?",
-"Iraqi militias and the challenge of submitting to state authority",
 "Israeli rabbi proposes ‘horrific massacre’ of French people to drive Islam out of France",
 "Israeli couple convicted of spying for Iran, could have citizenship revoked",
 "Macron condemns Tehran's 'hostile actions' against France in call with Iranian president",
@@ -3018,7 +2968,9 @@
 "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
 "Trump praises potential 2028 GOP candidate John McEntee — but urges him to ‘change’ Iran stance",
 "Trump on Iran: ‘If they don’t behave, they won’t be around very long’",
-"Eisenkot sounds different on Iran after seeing Trump. Is a bigger attack coming?"
+"Eisenkot sounds different on Iran after seeing Trump. Is a bigger attack coming?",
+"Ex-Mossad chief recounts details of Hezbollah pager op, Haniyeh killing, Oct. 7 aftermath",
+"Hezbollah's growing isolation opens door for Israeli-Lebanese security deal"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -3026,7 +2978,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 82
+"gemini-3.1-flash-lite": 83
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3054,27 +3006,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "ee1cfc8e9404",
-"source": "Middle East Eye",
-"fa_title": "تشدید بحران سیاسی و تظاهرات راست‌گرایان علیه دولت جدید در اسرائیل",
-"paras": [
-"اعتراضات گسترده راست‌گرایان در اسرائیل به رهبری بنیامین نتانیاهو علیه دولت جدید گادی آیزنکوت، بار دیگر چالش بنیادی میان هویت «یهودی» یا «دموکراتیک» این رژیم را زنده کرده است. معترضان تاکید دارند که حکومت باید در انحصار کامل یهودیان باشد و مشارکت احزاب عربی را برنمی‌تابند.",
-"ائتلاف دولت آیزنکوت با تکیه بر رای حمایت احزاب عربی مانند فهرست مشترک و راعم به تصویب رسید؛ موضوعی که موجی از شعارهای «عدم وجود اکثریت یهودی» را از سوی وزرا و نمایندگان جناح راست به همراه داشت و خیابان‌های اسرائیل را دستخوش خشونت و درگیری کرد.",
-"تظاهرکنندگان و گروه‌های افراطی با ایجاد آشوب‌های خیابانی و حمله به پلیس و شهروندان، فشار سنگینی بر آیزنکوت وارد آورده‌اند تا یا از تکیه بر احزاب عربی دست بکشد و تن به دولت ائتلافی با نتانیاهو بدهد، یا با فلج شدن کامل کارهای دولتش مواجه شود."
-],
-"fingerprint": "71135f75d1c2310248d156f5af62cdd4ab27511aa89c0180f8d9849fa06596e0"
-},
-{
-"id": "b8864cab8b60",
-"source": "Arab News",
-"fa_title": "دستور نخست‌وزیر عراق برای انحلال برخی تیپ‌های حشد الشعبی در جرف الصخر",
-"paras": [
-"علی الزیدی، نخست‌وزیر عراق، با حضور در منطقه جرف الصخر دستوری مبنی بر انحلال فرماندهی عملیات الجزیره و تیپ‌های ۴۵، ۴۶ و ۴۷ حشد الشعبی صادر کرد. بر اساس این دستور، ارتباط نیروهای این تیپ‌ها با کتائب حزب‌الله قطع شده و به آن‌ها ۷۲ ساعت مهلت داده شده تا برای ادغام در سایر یگان‌ها به پادگان‌های تعیین‌شده مراجعه کنند.",
-"در پی این دستور، یگان‌های ارتش و پلیس فدرال عراق عملیات استقرار خود را در سراسر منطقه جرف الصخر آغاز کرده‌اند تا کنترل این مناطق را به‌دست گیرند."
-],
-"fingerprint": "193c2b36ded1b22324d1e5057bcbe7b9d9bcc1700a96c0a634b392efa3a3c2a5"
-},
 {
 "id": "c42498e6a03b",
 "source": "Middle East Eye",
@@ -3681,6 +3612,26 @@
 "تاکنون هیچ کشور یا گروهی مسئولیت این اقدام را بر عهده نگرفته است و مقامات جمهوری اسلامی ایران نیز این حادثه را به دشمنان خود نسبت داده‌اند."
 ],
 "fingerprint": "30254f09b1bb9e2d1012f5e2fe3ad6d1a89f2178f791323a5ccad1ca0b5d6ed8"
+},
+{
+"id": "e5ee05670bee",
+"source": "Times of Israel",
+"fa_title": "روایت رئیس سابق موساد از عملیات پیجرها و ترور اسماعیل هنیه",
+"paras": [
+"دیوید بارنیا، رئیس سابق موساد، در نخستین مصاحبه خود جزئیاتی از عملیات انفجار پیجرها در لبنان و ترور اسماعیل هنیه ارائه کرد. او مدعی شد که در اکتبر ۲۰۲۳ مانع از حمله زودهنگام به رهبران حزب‌الله شده است، چرا که عملیات پیجرها هنوز آماده نبوده است.",
+"بارنیا همچنین در این گفتگو از جانشین خود به دلیل آنچه فقدان اصول اخلاقی انسانی خواند، به شدت انتقاد کرد."
+],
+"fingerprint": "21f5670aa05757bc78b94f58112e2d2cf6e9b7bb1e025a40429abf404b5d9871"
+},
+{
+"id": "77576314b0f2",
+"source": "Haaretz",
+"fa_title": "انزوای فزاینده حزب‌الله و احتمال توافق امنیتی اسرائیل و لبنان",
+"paras": [
+"گزارش‌ها حاکی از آن است که انزوای حزب‌الله لبنان و بروز شکاف‌های داخلی در میان حامیان این گروه، فرصتی برای پیشبرد توافقات امنیتی میان اسرائیل و لبنان ایجاد کرده است.",
+"توقف موقت اعتراضات توسط حزب‌الله به بهانه کریسمس، به عنوان نشانه‌ای از کاهش تنش تلقی نشده و تنها وقفه‌ای در کارزار این گروه علیه دولت لبنان ارزیابی می‌شود."
+],
+"fingerprint": "b6a101efad91cea4c0d593500a3b3e7798b8ccdf58ca1997eeae464e86e77be8"
 }
 ],
 "uncertain": [
@@ -4433,9 +4384,8 @@
 }
 ],
 "sent_times": [
-1798171271.0555,
-1798172155.067685,
-1798172157.564084
+1798173057.222665,
+1798173059.5404577
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
