@@ -1,12 +1,5 @@
 {
 "seen": {
-"22c456938b4c": 1797925562.948359,
-"77c96faae30a": 1797925562.94836,
-"40e7ec666363": 1797925562.9483602,
-"47f73f0c41e0": 1797925562.948361,
-"65a3001d22c1": 1797925562.9483612,
-"41a646420c8b": 1797925562.9483619,
-"35b6c3e2e50f": 1797925562.948363,
 "cb5cec9bbc4d": 1797926478.1258152,
 "19008dfb0da3": 1797926478.126139,
 "bebb86d9ef3e": 1797926478.1262105,
@@ -2906,10 +2899,38 @@
 "1de045acc157": 1798184743.1102014,
 "1d74b3ea860e": 1798184743.1102023,
 "c440397cb9f6": 1798184743.1102028,
-"5a556965dcdd": 1798184743.110203
+"5a556965dcdd": 1798184743.110203,
+"5f31036886c8": 1798185574.6026077,
+"ddf8e5e85bc6": 1798185581.0444603,
+"a8f6d523b2c8": 1798185581.0444615,
+"7c9a182a266e": 1798185581.0444617
 },
 "pending": [],
 "ready": [
+{
+"id": "a8f6d523b2c8",
+"url": "https://defence-blog.com/kaan-1-stealth-fighter-makes-first-flight-near-ankara/",
+"title": "KAAN-1 stealth fighter makes first flight near Ankara",
+"summary": "Türkiye has flown a new prototype of its KAAN stealth fighter for the first time, putting into the air the aircraft that is meant to shape the version its air force will receive, the country’s Defense Ministry announced Thursday. The jet, known as KAAN-1, took off from Mürted airfield near Ankara and “successfully completed its […]",
+"ts": 1798185167,
+"date_verified": true,
+"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_4167.jpg",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1798185581.0444584,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "نخستین پرواز نمونه اولیه جنگنده پنهان‌کار KAAN-1 ترکیه",
+"paras": [
+"وزارت دفاع ترکیه از انجام موفقیت‌آمیز نخستین پرواز نمونه اولیه جنگنده بومی و پنهان‌کار KAAN-1 خبر داد. این جنگنده که از پایگاه هوایی مورتد در نزدیکی آنکارا به پرواز درآمد، طی یک عملیات ۱۵ دقیقه‌ای به ارتفاع ۱۰ هزار پایی دست یافت و توسط دو فروند جنگنده F-16 اسکورت شد.",
+"این هواپیما که توسط صنایع هوافضای ترکیه (TUSAŞ) طراحی شده، به عنوان الگوی اصلی برای تولید انبوه جنگنده‌های نسل جدید این کشور شناخته می‌شود. در مقایسه با نمونه آزمایشی قبلی (KAAN-0)، مدل KAAN-1 تغییرات ساختاری نظیر جابجایی ورودی‌های موتور و ارابه فرود را تجربه کرده تا فضای بیشتری برای حمل تسلیحات در بدنه داخلی فراهم شود.",
+"ترکیه که پس از کنار گذاشته شدن از برنامه F-35، پروژه KAAN را به عنوان جایگزینی برای ناوگان فرسوده F-16 خود دنبال می‌کند، قصد دارد تحویل ۲۰ فروند از این جنگنده‌ها را در بازه زمانی ۲۰۲۸ تا ۲۰۳۰ آغاز کند. طبق اعلام مقامات دفاعی ترکیه، برنامه تست‌های پروازی شامل شش نمونه اولیه خواهد بود که نمونه بعدی یعنی KAAN-2 نیز در اوایل سال ۲۰۲۷ پرواز خواهد کرد."
+],
+"format_version": 3,
+"short_format": false
+},
 {
 "id": "12ad0f4917df",
 "url": "https://www.arabnews.com/world/china-stocks-log-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-3017735",
@@ -2968,7 +2989,6 @@
 }
 ],
 "posted_titles": [
-"Iran shows off drone workshops as war threat lingers",
 "Yemen’s foreign ministry condemns attack on gas tanker in Qatar",
 "USS Pickney Getting SPY-6 Radar To Go With Its Super Electronic Warfare System",
 "First flight for Turkiye’s latest fighter jet",
@@ -3027,7 +3047,8 @@
 "Exposure of Sanaa’s Skies Prompts Houthis to Overhaul Security Strategy",
 "Eisenkot briefs security cabinet on Trump talks, said to advance Iran strike plans",
 "U.S. Navy sea base with Marine helicopters spotted off Cuba",
-"Israel’s BIRD wins $60M European surveillance aircraft deal"
+"Israel’s BIRD wins $60M European surveillance aircraft deal",
+"Russia deploys upgraded Yak-130M jets to test site near Moscow"
 ],
 "usage": {
 "day": "2026-12-24",
@@ -3035,7 +3056,7 @@
 "gemini-3.5-flash": 8,
 "gemini-3.6-flash": 8,
 "gemini-3.7-flash": 2,
-"gemini-3.1-flash-lite": 103
+"gemini-3.1-flash-lite": 105
 },
 "exhausted": {
 "gemini-3.5-flash": true,
@@ -3063,16 +3084,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "5e3d4a9276a6",
-"source": "Arab News",
-"fa_title": "نمایش توانمندی‌های تولید پهپاد در ایران همزمان با افزایش تنش‌ها",
-"paras": [
-"تلویزیون دولتی ایران با انتشار تصاویری از کارگاه‌های تولید پهپاد در سراسر کشور، گوشه‌ای از توانمندی‌های ساخت انواع پهپادها از جمله پهپادهای دید اول‌شخص (FPV) را به نمایش گذاشت.",
-"این اقدام در شرایطی صورت می‌گیرد که ده ماه پس از آغاز جنگ در خاورمیانه، تهدیدات امنیتی در منطقه همچنان ادامه دارد. ایران پیش‌تر در مراحل ابتدایی درگیری‌ها، شمار قابل‌توجهی پهپاد به سمت متحدان ایالات متحده در خلیج فارس پرتاب کرده بود و همچنان به اقدامات خود در زمینه محدودسازی کشتیرانی در تنگه هرمز ادامه می‌دهد."
-],
-"fingerprint": "61af9cff7149f33664f84d4d9fef020adabbc45fb9bd9474257305e73c190d82"
-},
 {
 "id": "88bc4102a2f2",
 "source": "Middle East Eye",
@@ -3689,6 +3700,17 @@
 "این قرارداد شامل طراحی، نصب تجهیزات، گواهینامه‌های نظامی، تست‌های پروازی و پشتیبانی لجستیکی است. شرکت برد پیش‌تر نیز سیستم‌های حفاظتی خود را بر روی بیش از ۷۰۰ هواپیما از ۴۰ نوع مختلف نصب کرده و مشتریانی از جمله ارتش آمریکا و نیروهای ناتو در کارنامه دارد."
 ],
 "fingerprint": "8d90074f4abd8eaa5dd17ba90e2aac84b140409734a85503760c71a746dcc096"
+},
+{
+"id": "ddf8e5e85bc6",
+"source": "Defence Blog",
+"fa_title": "انتقال نمونه‌های اولیه جنگنده آموزشی رزمی Yak-130M به حومه مسکو برای آزمایش",
+"paras": [
+"دو نمونه اولیه از جنگنده آموزشی ارتقایافته Yak-130M روسیه، پس از طی مسافتی بیش از ۴ هزار کیلومتر از کارخانه هوانوردی ایرکوتسک در سیبری، به فرودگاه رامنسکویه در نزدیکی مسکو منتقل شدند. این پرواز با هدف ادامه مراحل آزمایش‌های اولیه پروازی و با همراهی یک فروند هواپیمای مسافربری MC-21 انجام شد.",
+"نسخه Yak-130M با حفظ بدنه و موتورهای مدل پایه، به تجهیزات رزمی سبک مجهز شده است. طبق اعلام شرکت متحد هواپیماسازی روسیه، این جنگنده اکنون دارای رادار جدید، سیستم‌های هدف‌گیری لیزری و اپتیکی و سامانه‌های دفاعی برای مقابله با موشک‌هاست. این ارتقا به هواپیما امکان می‌دهد تا به موشک‌های هوا‌به‌هوا و بمب‌های هدایت‌شونده مجهز شود.",
+"مهندسان روسی در مرکز آزمایش ژوکوفسکی قصد دارند تمرکز ویژه‌ای بر آزمایش سامانه‌های الکترونیک جدید این جنگنده داشته باشند. با پیوستن سومین نمونه اولیه به برنامه آزمایش‌ها در پاییز امسال، شرکت سازنده امیدوار است روند تست‌ها طبق برنامه پیش برود تا تحویل این جنگنده‌ها به مشتریان از جمله ویتنام، از سال ۲۰۲۸ آغاز شود."
+],
+"fingerprint": "cd64db10ff27c7b39682aa9b6aaaa6bd6b90466f02c512cd4c16cdf0eba356d0"
 }
 ],
 "uncertain": [
@@ -4441,9 +4463,9 @@
 }
 ],
 "sent_times": [
-1798183872.9592686,
 1798184752.2221003,
-1798184754.645029
+1798184754.645029,
+1798185584.3799372
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
