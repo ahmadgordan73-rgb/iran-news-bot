@@ -1,15 +1,5 @@
 {
 "seen": {
-"ce6f59883dce": 1798009284.5530345,
-"c7a0c93d5362": 1798009284.5530357,
-"05aac26c55ae": 1798009284.553036,
-"81cf86a668b6": 1798009284.5530365,
-"c91887d1fa08": 1798009284.5530367,
-"be64ebbf4466": 1798009284.5530372,
-"594d5262613f": 1798009284.5530374,
-"3e97da6f6394": 1798010142.1153574,
-"f04a52300bf9": 1798010142.115359,
-"0e5c82cca33d": 1798010142.1153595,
 "f518f7f91836": 1798011051.8166337,
 "daa0cdd54795": 1798011051.8166347,
 "a7fe429fb933": 1798011051.8166354,
@@ -2600,12 +2590,21 @@
 "9bf6902b2a24": 1798268458.9104505,
 "eebc81ec04df": 1798268458.910452,
 "03616dec0fee": 1798268458.9104528,
-"21f8dc4750e7": 1798268458.9104536
+"21f8dc4750e7": 1798268458.9104536,
+"067d43f641cf": 1798269352.4661481,
+"0419486870be": 1798269359.92371,
+"4a2988b2490f": 1798269359.9237113,
+"650017a2ea7d": 1798269359.923712,
+"f56981a5a242": 1798269359.9237127,
+"63c37261f757": 1798269359.9237134,
+"0184db7e43bb": 1798269359.9237137,
+"7d8c77dc6039": 1798269359.9237149,
+"4e8891280099": 1798269359.923715,
+"a14e64511805": 1798269359.9237156
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran says facilitated Chinese ships’ passage through Hormuz",
 "Iran says facilitated Chinese ships' passage through Hormuz",
 "Iran urges China to help shape ‘new regional order’ without US interference",
 "Iraqis to protest outside Iran embassy over attacks on tankers",
@@ -2664,11 +2663,12 @@
 "Japan's defence minister admits communication failures in soldier's death",
 "War and inflation define uncertain future prospects for Iranians",
 "Araghchi says Iran not engaging in any 'serious' ceasefire talks with US",
-"Russian missiles target Kyiv after Christmas truce ends"
+"Russian missiles target Kyiv after Christmas truce ends",
+"Strikes force Houthis to adopt austerity measures to address fuel shortages"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 76,
+"gemini-3.1-flash-lite": 78,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 12,
 "gemini-3.5-flash-lite": 41,
@@ -2701,16 +2701,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "5a768aee6bd9",
-"source": "Arab News",
-"fa_title": "ایران تسهیل رفت‌وامد کشتی‌های چینی از تنگه هرمز را تأیید کرد",
-"paras": [
-"ایران تأیید کرد که اقداماتی را برای تضمین عبور امن کشتی‌های تجاری چین از تنگه هرمز در جریان درگیری‌ها با آمریکا انجام داده است.",
-"به گفته مقامات، این اقدام بخشی از راهبرد تهران در پی حملات ایالات متحده و اسرائیل در ماه فوریه بوده است."
-],
-"fingerprint": "3ee1826c8acb762fbecdf882e8a5b2ef59c37c01fba2901f4229c9dc7bc11fde"
-},
 {
 "id": "fe3108393bf4",
 "source": "The New Arab",
@@ -3336,6 +3326,16 @@
 "علاوه بر کی‌یف، گزارش‌هایی از حملات روسیه به شهرهای زاپوریژیا، وینیتسیا و خرسون منتشر شده است. در زاپوریژیا، این حملات منجر به کشته شدن یک زن سالمند و مجروح شدن دو مرد شد. این در حالی است که مسکو درخواست‌های بین‌المللی برای تمدید آتش‌بس تا کریسمس ارتدوکس را رد کرده بود."
 ],
 "fingerprint": "c04b93aee1b1b8dd0cab61c10774fad3268540fe4ad35dd8df2bfd319eea8a82"
+},
+{
+"id": "650017a2ea7d",
+"source": "Arab News",
+"fa_title": "بحران سوخت در صفوف انصارالله یمن و اعمال سیاست‌های ریاضتی نظامی",
+"paras": [
+"اسناد فاش‌شده از تشکیلات لجستیک انصارالله یمن نشان می‌دهد که حملات هوایی اخیر به تأسیسات نفتی و انبارهای سوخت، این گروه را با بحران جدی در تأمین سوخت مواجه کرده است. در پی این شرایط، فرماندهی این جنبش دستورالعمل‌های ریاضتی جدیدی را برای مدیریت منابع محدود خود صادر کرده است.",
+"این تدابیر شامل کاهش سهمیه سوخت تمامی جبهه‌های نبرد، محدود کردن تردد خودروهای نظامی به موارد اضطراری و استفاده از ذخایر سوخت تجاریِ اختصاص‌یافته به بخش غیرنظامی برای جبران کسری نیازهای نظامی است. ناظران اقتصادی هشدار می‌دهند که این اقدام می‌تواند ضمن ایجاد اختلال در بازار و افزایش هزینه‌های حمل‌ونقل، فشار معیشتی مضاعفی بر شهروندان وارد کند."
+],
+"fingerprint": "13ac437c539c5239850b2270c2419df34abb21a6421028b7a7c971db1ec6f0ae"
 }
 ],
 "uncertain": [
@@ -4087,7 +4087,7 @@
 }
 ],
 "sent_times": [
-1798268461.039346
+1798269370.2517574
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
