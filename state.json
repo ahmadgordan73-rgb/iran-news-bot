@@ -1,36 +1,5 @@
 {
 "seen": {
-"1fb43f33401b": 1798050685.104831,
-"c82810cb05a5": 1798050685.1048315,
-"f3a105d992f8": 1798050685.1048322,
-"43123a90ad84": 1798050685.1048326,
-"99ef600c7666": 1798050685.1048334,
-"0a1231de582e": 1798050685.1048336,
-"72ac3a5106fc": 1798050685.104834,
-"a7d5833ec4cc": 1798050685.104835,
-"a5e934711471": 1798050685.1048355,
-"c14054724690": 1798050685.104836,
-"f9b3021db3b2": 1798050685.1048367,
-"435dddf9e6b1": 1798051541.4991472,
-"d40360150e0b": 1798051541.4991498,
-"0b5996248371": 1798051541.4993324,
-"d267f2341ed4": 1798051550.9017348,
-"d2baf6fe6b03": 1798051550.9017358,
-"b0bd96fc96dd": 1798051550.9017365,
-"32f43395f75e": 1798051550.9017372,
-"b93faa00e899": 1798051550.9017375,
-"ee50b464412d": 1798051550.9017377,
-"8982ebdcbe78": 1798051550.9017386,
-"40088ef4c679": 1798051550.9017398,
-"4c8e6be8d5a2": 1798051550.9017406,
-"5fc6d86ed1b1": 1798051550.901741,
-"914e3790d265": 1798051550.901742,
-"142c6a48a640": 1798051550.9017427,
-"e80463d27d8b": 1798051550.901743,
-"0ff273a890ea": 1798051550.9017432,
-"45f470fa7fad": 1798051550.901744,
-"3bedd57b1be4": 1798051550.9017444,
-"c7e32bc49267": 1798051550.9017446,
 "236ae4a55d88": 1798052462.2142017,
 "c41b4695eba3": 1798052462.2145853,
 "5eaa231f26d4": 1798052468.9573321,
@@ -2474,7 +2443,12 @@
 "c47d96cf98ff": 1798309861.494537,
 "cc276c3a5525": 1798309861.4945378,
 "2f385f0ce0c2": 1798309861.4945385,
-"97f5d8eed301": 1798309861.4945395
+"97f5d8eed301": 1798309861.4945395,
+"afae369f7dd8": 1798310744.432167,
+"79a28e7c7670": 1798310744.4323711,
+"40f2a6e87c88": 1798310746.40357,
+"88947de47379": 1798310746.4035711,
+"836ed3c6ec27": 1798310746.4035714
 },
 "pending": [
 {
@@ -2611,21 +2585,31 @@
 "added": 1798305368.790279,
 "rank": 8,
 "priority": "normal"
-},
+}
+],
+"ready": [
 {
-"id": "9e730ce746ad",
-"url": "https://www.haaretz.com/middle-east-news/palestinians/2026-12-26/ty-article/.premium/israeli-settlers-invade-palestinian-familys-west-bank-home-defying-idf-ban/000001a2-b300-da91-afeb-fb9f1c160000",
-"title": "Settlers again invade Palestinian family's home despite IDF ban amid wave of West Bank attacks",
-"summary": "Despite an Israeli military presence and an order barring Israelis from the area, settlers entered the Tubasi family's property • Palestinians reported several other incidents of settler violence across the West Bank over the weekend",
-"ts": 1798306432,
+"id": "40f2a6e87c88",
+"url": "https://www.arabnews.com/world/zelensky-says-russia-used-north-korean-missiles-on-kyiv-power-plant-3017865",
+"title": "Zelensky says Russia used North Korean missiles on Kyiv power plant",
+"summary": "KYIV: Ukraine’s President ​Volodymyr Zelensky said on Saturday that Russia used ‌North ‌Korean ​ballistic missiles ‌against ⁠a ​power plant ⁠in Kyiv. Zelensky added that ⁠Ukraine’s ‌defense intelligence ‌officers had ​obtained ‌clear ‌information that Russia was ‌preparing new strikes, ahead of ⁠agreed-upon ⁠ceasefires for the New Year holiday.",
+"ts": 1798310279.0,
 "date_verified": true,
-"img": "https://img.haarets.co.il/bs/000001a2-b311-df37-aff6-bbb3f3c70000/03/25/70f34cd148568c5da3b0138312b5/665d70da-f645-454a-8117-98fce688c351.jfif?width=108&height=81",
-"source": "Haaretz",
-"country": "اسرائیل",
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
 "lang": "انگلیسی",
-"added": 1798307148.1151702,
+"added": 1798310746.403566,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "استفاده روسیه از موشک‌های بالستیک کره شمالی در حمله به نیروگاه کی‌یف",
+"paras": [
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین اعلام کرد که روسیه در حملات اخیر خود به یک نیروگاه برق در کی‌یف، از موشک‌های بالستیک ساخت کره شمالی استفاده کرده است.",
+"زلنسکی همچنین با استناد به اطلاعات دفاعی اوکراین، از آمادگی روسیه برای انجام حملات جدید پیش از آتش‌بس‌های توافق‌شده برای تعطیلات سال نو خبر داد."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "82d7d4798686",
@@ -2640,37 +2624,15 @@
 "lang": "انگلیسی",
 "added": 1798308945.747376,
 "rank": 0,
-"priority": "normal"
-},
-{
-"id": "d09b8b82a7b3",
-"url": "https://www.newarab.com/news/israels-fmr-fm-saar-held-secret-phone-call-frances-le-pen",
-"title": "Israel's fmr FM Saar held secret phone call with France's Le Pen",
-"summary": "Israel's former foreign minister Gideon Sa'ar ended a decades-long Israeli boycott of France's Le Pen family with a secret telephone call earlier this year, Israeli media reported on Friday. Sa'ar spoke to French far-right politican and National Rally (RN) leader Marine Le Pen in September, in a conversation that centred on her stances on Israel, according to Ynet . Le Pen said that she supported a two-state solution and the establishment of a Palestinian state in principle, according to the report, though she added that such plans were unrealistic at present. Earlier this month, Le Pen said she would revoke France 's recognition of Palestinian statehood, and would only recognise it once \"it is no longer a terrorist state in the hands of Hamas\". Israel had long boycotted France's National Front, now rebranded as the National Rally (RN), due to the antisemitic views of Le Pen's father, National Front founder Jean-Marie Le Pen. Reports of the rapprochement come as Le Pen continues to dominate polling in the first round of France's 2027 presidential election, set for April. Le Pen is set to enter the election in her best position yet, amid a seeming resurgence of the right and far-right in Europe. In 2025, Sa'ar had instructed Israel's foreign ministry to open dialogue with far-right parties in France, Spain and Sweden. Israeli media reports say that Israeli officials believe Le Pen has made \"substantial\" efforts to combat antisemitism, despite continued opposition to the RN within France's Jewish communities. Earlier this month, family members of an Auschwitz survivor who was commemorated in Paris requested that members of Le Pen's RN stay away.",
-"ts": 1798308009.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1798308945.7473805,
-"rank": 1,
-"priority": "normal"
-},
-{
-"id": "d35ef0e0d69b",
-"url": "https://www.newarab.com/news/syria-recovers-bodies-mass-grave-aleppo",
-"title": "Syria recovers bodies from mass grave in Aleppo",
-"summary": "Syria’s National Commission for Missing Persons announced on Friday that its teams had recovered human remains from a mass grave in the al-Shaqif neighbourhood of Aleppo , only two days after recovering remains from two sites in Idlib and Daraa. The authority said in a statement, published on official platforms, that its teams had acted on a report it received on 24 December, and went ahead to assess the site. The team said it immediately started efforts to recover the remains in accordance with official protocols and standards. According to local media reports, local teams also carried out a comprehensive field survey to ensure there were no other remains at the site, as well as collected evidence for future legal and technical procedures. The commission has also continued its efforts in responding to reports coming in from authorities, in a bid to uncover information about the fate of people who were recorded as missing under former President Bashar al-Assad’s regime. The latest development comes as authorities have called on residents not to approach, touch, move or tamper with any sites such as mass graves, which are believed to contain human remains. People have been told to inform authorities of any locations where evidence of atrocities have been found, in a bid to ensure the integrity of search and investigation procedures. Last week, the commission announced that human remains had been found in two separate locations in Idlib and Daraa, which were discovered in response to two reports. The organisation noted the human remains were found in the Jabara neighbourhood of Idlib city and another in the city of Sanamayn in the Daraa countryside. On 16 November, the Damascus countryside governorate said they had discovered the remains of six people during the removal of rubble in the al-Ajimi neighbourhood of Harasta city. The statement added that the people had died as a result of a bombing carried out by the Assad regime, and that the exhuming of bodies is still ongoing. Karla Quintana, the head of the Independent Institution on Missing Persons in Syria, said between 130,000 and 300,000 people remain missing in Syria. The UN said that Syria is among the countries with the highest number of missing persons in the world.",
-"ts": 1798307721.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1798308945.7473822,
-"rank": 2,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "بازداشت چهار نفر در اسرائیل به اتهام تهدید مقامات دولتی",
+"paras": [
+"پلیس اسرائیل چهار نفر را در ارتباط با حوادث جداگانه تهدید و حمله به یوناتان شالو، عضو کنست، و یائیر گولان، وزیر امنیت عمومی، بازداشت کرد.",
+"در این حوادث، فردی وزیر امنیت عمومی را به شلیک گلوله تهدید کرده و سه نفر دیگر نیز به اتهام تهدید و حمله به عضو کنست بازداشت شده‌اند."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "97f5d8eed301",
@@ -2685,7 +2647,38 @@
 "lang": "انگلیسی",
 "added": 1798309861.4945238,
 "rank": 0,
-"priority": "normal"
+"priority": "normal",
+"limited_access": true,
+"fa_title": "درخواست لیبرمن برای تحقیق درباره دستور نتانیاهو برای حمله به ایران",
+"paras": [
+"آویگدور لیبرمن، وزیر دفاع اسرائیل، از دادستان کل خواست درباره دستور بنیامین نتانیاهو برای آماده‌سازی حمله به ایران در نهم دسامبر تحقیق کند. لیبرمن مدعی است این دستور بدون تایید کابینه و هماهنگی با آمریکا صادر شده است.",
+"نتانیاهو این اتهامات را رد کرده و مدعی است که این تدارکات با مجوز بوده و وزرای ارشد از آن مطلع بوده‌اند؛ موضوعی که گادی آیزنکوت، نخست‌وزیر، آن را رد کرده است."
+],
+"format_version": 3,
+"short_format": true
+},
+{
+"id": "9e730ce746ad",
+"url": "https://www.haaretz.com/middle-east-news/palestinians/2026-12-26/ty-article/.premium/israeli-settlers-invade-palestinian-familys-west-bank-home-defying-idf-ban/000001a2-b300-da91-afeb-fb9f1c160000",
+"title": "Settlers again invade Palestinian family's home despite IDF ban amid wave of West Bank attacks",
+"summary": "Despite an Israeli military presence and an order barring Israelis from the area, settlers entered the Tubasi family's property • Palestinians reported several other incidents of settler violence across the West Bank over the weekend",
+"ts": 1798306432,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-b311-df37-aff6-bbb3f3c70000/03/25/70f34cd148568c5da3b0138312b5/665d70da-f645-454a-8117-98fce688c351.jfif?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798307148.1151702,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "یورش مجدد شهرک‌نشینان به خانه یک خانواده فلسطینی در کرانه باختری",
+"paras": [
+"با وجود دستور نظامی ارتش اسرائیل مبنی بر ممنوعیت ورود اسرائیلی‌ها به منطقه، شهرک‌نشینان مجدداً به خانه خانواده طوباسی در روستای جالود در کرانه باختری یورش بردند.",
+"این حادثه در حالی رخ داد که فلسطینی‌ها گزارش‌هایی از افزایش خشونت‌های شهرک‌نشینان در نقاط مختلف کرانه باختری طی تعطیلات آخر هفته ارائه کرده‌اند."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "a0194f3274e8",
@@ -2694,7 +2687,7 @@
 "summary": "Israeli forces killed 11 people, including a child, in Gaza on Saturday, emergency workers reported, with the Israeli military saying it had targeted \"terrorists\" in the areas hit. Since a ceasefire in the Gaza war began in October 2025, Israel has continued to strike the Palestinian territory. At least 78 Palestinians have been killed since Gadi Eisenkot's new government took office on December 10, according to an AFP tally based on figures from Gaza's health ministry.",
 "ts": 1798309820,
 "date_verified": true,
-"img": "",
+"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/000_e3f36cu.jpg?h=69f2b9d0&itok=ZN-VPpGY",
 "source": "Al-Monitor",
 "country": "آمریکا",
 "lang": "انگلیسی",
@@ -2710,7 +2703,39 @@
 "همچنین در حمله پهپادی اسرائیل به گروهی از فلسطینیان در نزدیکی تقاطع الطیران در مرکز شهر غزه، یک نفر دیگر جان باخت.",
 "این حملات در حالی ادامه دارد که تنش‌ها در مناطق مختلف نوار غزه با بمباران‌های هوایی و زمینی ارتش اسرائیل تشدید شده است."
 ]
-}
+},
+"limited_access": false,
+"fa_title": "افزایش شمار شهدای غزه به ۱۱ نفر در حملات جدید اسرائیل",
+"paras": [
+"سازمان دفاع مدنی غزه گزارش داد که در حملات روز شنبه ارتش اسرائیل به مناطق مختلف این باریکه، ۱۱ فلسطینی از جمله یک کودک به شهادت رسیدند.",
+"ارتش اسرائیل مدعی است که در این عملیات، «تروریست‌ها» را هدف قرار داده است. طبق آمار رسمی، از زمان آغاز به کار دولت گادی آیزنکوت در ۱۰ دسامبر، دست‌کم ۷۸ فلسطینی در حملات اسرائیل جان خود را از دست داده‌اند.",
+"بر اساس گزارش‌ها، این شهدا در مناطق مختلف از جمله بیت‌لاهیا، جبالیا، خان‌یونس و اردوگاه الشاطی هدف حملات هوایی، توپخانه‌ای و پهپادی قرار گرفته‌اند."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "d09b8b82a7b3",
+"url": "https://www.newarab.com/news/israels-fmr-fm-saar-held-secret-phone-call-frances-le-pen",
+"title": "Israel's fmr FM Saar held secret phone call with France's Le Pen",
+"summary": "Israel's former foreign minister Gideon Sa'ar ended a decades-long Israeli boycott of France's Le Pen family with a secret telephone call earlier this year, Israeli media reported on Friday. Sa'ar spoke to French far-right politican and National Rally (RN) leader Marine Le Pen in September, in a conversation that centred on her stances on Israel, according to Ynet . Le Pen said that she supported a two-state solution and the establishment of a Palestinian state in principle, according to the report, though she added that such plans were unrealistic at present. Earlier this month, Le Pen said she would revoke France 's recognition of Palestinian statehood, and would only recognise it once \"it is no longer a terrorist state in the hands of Hamas\". Israel had long boycotted France's National Front, now rebranded as the National Rally (RN), due to the antisemitic views of Le Pen's father, National Front founder Jean-Marie Le Pen. Reports of the rapprochement come as Le Pen continues to dominate polling in the first round of France's 2027 presidential election, set for April. Le Pen is set to enter the election in her best position yet, amid a seeming resurgence of the right and far-right in Europe. In 2025, Sa'ar had instructed Israel's foreign ministry to open dialogue with far-right parties in France, Spain and Sweden. Israeli media reports say that Israeli officials believe Le Pen has made \"substantial\" efforts to combat antisemitism, despite continued opposition to the RN within France's Jewish communities. Earlier this month, family members of an Auschwitz survivor who was commemorated in Paris requested that members of Le Pen's RN stay away.",
+"ts": 1798308009.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1798308945.7473805,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "تماس تلفنی محرمانه گیدون ساعر با مارین لوپن",
+"paras": [
+"رسانه‌های اسرائیلی گزارش دادند که گیدون ساعر، وزیر خارجه سابق اسرائیل، اوایل سال جاری در تماسی تلفنی با مارین لوپن، رهبر حزب راست‌گرای «مجمع ملی» فرانسه، گفتگو کرده است.",
+"این تماس که به تحریم چندین‌ساله خانواده لوپن توسط اسرائیل پایان داد، بر مواضع لوپن در قبال اسرائیل متمرکز بود. لوپن در این گفتگو از راهکار دو دولتی حمایت کرد، هرچند آن را در شرایط فعلی غیرواقع‌بینانه دانست."
+],
+"format_version": 3,
+"short_format": true
 },
 {
 "id": "c47d96cf98ff",
@@ -2719,7 +2744,7 @@
 "summary": "Gulf states condemn Riyadh missile attack that killed two women Kuwait , Qatar , and the Gulf Cooperation Council (GCC) condemned the missile attack in Saudi Arabia 's capital, Riyadh, which caused the deaths of two women and wounded dozens. The two women were killed by falling debris which came from an intercepted cruise missile, according to Saudi Civil Defence. Saudi authorities said 24 people have been injured, adding that the missile was launched by the Houthis, who announced earlier in the day that they had targeted two power stations in Riyadh.",
 "ts": 1798309644,
 "date_verified": true,
-"img": "",
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/2026-12-02T070925Z_1416132405_RC2HZOAGNC8R_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ.JPG",
 "source": "Middle East Eye",
 "country": "بریتانیا",
 "lang": "انگلیسی",
@@ -2734,10 +2759,41 @@
 "دفاع مدنی عربستان اعلام کرد در پی رهگیری یک موشک کروز انصارالله یمن بر فراز ریاض، سقوط ترکش‌های آن منجر به کشته شدن دو زن (یک تبعه مصری و یک سوری) و مجروح شدن ۲۴ نفر دیگر شده است.",
 "در میان مجروحان این حادثه، علاوه بر ۸ شهروند سعودی، اتباع کشورهای یمن، سوریه، مصر، بنگلادش، فیلیپین، هند و اتیوپی نیز حضور دارند و خسارات محدودی به اموال غیرنظامی وارد شده است."
 ]
-}
+},
+"limited_access": false,
+"fa_title": "محکومیت حمله موشکی به ریاض توسط کشورهای حوزه خلیج فارس",
+"paras": [
+"کشورهای کویت، قطر و شورای همکاری خلیج فارس، حمله موشکی اخیر به ریاض را که منجر به کشته و زخمی شدن ده‌ها نفر شد، به شدت محکوم کردند.",
+"مقامات عربستان اعلام کردند که این تلفات ناشی از سقوط ترکش‌های یک موشک کروز رهگیری‌شده بوده است. انصارالله یمن پیش‌تر مسئولیت این حمله را بر عهده گرفته و اعلام کرده بود که دو ایستگاه برق را در ریاض هدف قرار داده است.",
+"این حادثه که منجر به جان باختن دو زن و مجروح شدن ۲۴ نفر دیگر شد، با واکنش‌های گسترده منطقه‌ای مواجه شده و کشورهای مذکور بر همبستگی خود با عربستان تأکید کردند."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "d35ef0e0d69b",
+"url": "https://www.newarab.com/news/syria-recovers-bodies-mass-grave-aleppo",
+"title": "Syria recovers bodies from mass grave in Aleppo",
+"summary": "Syria’s National Commission for Missing Persons announced on Friday that its teams had recovered human remains from a mass grave in the al-Shaqif neighbourhood of Aleppo , only two days after recovering remains from two sites in Idlib and Daraa. The authority said in a statement, published on official platforms, that its teams had acted on a report it received on 24 December, and went ahead to assess the site. The team said it immediately started efforts to recover the remains in accordance with official protocols and standards. According to local media reports, local teams also carried out a comprehensive field survey to ensure there were no other remains at the site, as well as collected evidence for future legal and technical procedures. The commission has also continued its efforts in responding to reports coming in from authorities, in a bid to uncover information about the fate of people who were recorded as missing under former President Bashar al-Assad’s regime. The latest development comes as authorities have called on residents not to approach, touch, move or tamper with any sites such as mass graves, which are believed to contain human remains. People have been told to inform authorities of any locations where evidence of atrocities have been found, in a bid to ensure the integrity of search and investigation procedures. Last week, the commission announced that human remains had been found in two separate locations in Idlib and Daraa, which were discovered in response to two reports. The organisation noted the human remains were found in the Jabara neighbourhood of Idlib city and another in the city of Sanamayn in the Daraa countryside. On 16 November, the Damascus countryside governorate said they had discovered the remains of six people during the removal of rubble in the al-Ajimi neighbourhood of Harasta city. The statement added that the people had died as a result of a bombing carried out by the Assad regime, and that the exhuming of bodies is still ongoing. Karla Quintana, the head of the Independent Institution on Missing Persons in Syria, said between 130,000 and 300,000 people remain missing in Syria. The UN said that Syria is among the countries with the highest number of missing persons in the world.",
+"ts": 1798307721.0,
+"date_verified": true,
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1798308945.7473822,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "کشف بقایای اجساد در یک گور دسته‌جمعی در حلب",
+"paras": [
+"کمیسیون ملی امور مفقودین سوریه اعلام کرد که تیم‌های این نهاد بقایای اجسادی را از یک گور دسته‌جمعی در محله الشقیف حلب کشف و خارج کرده‌اند.",
+"این عملیات در پی گزارش‌های دریافتی انجام شده است. این کمیسیون همچنین از کشف بقایای اجساد در دو مکان دیگر در ادلب و درعا طی هفته گذشته خبر داده و از شهروندان خواسته است هرگونه اطلاعاتی در این زمینه را به مقامات گزارش دهند."
+],
+"format_version": 3,
+"short_format": true
 }
 ],
-"ready": [],
 "posted_titles": [
 "Indonesia denies report of planned S-400 air defense deal with Turkey",
 "Hezbollah supporters clash with security forces in Beirut after Christmas pause - report",
@@ -2802,7 +2858,7 @@
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 48,
+"gemini-3.1-flash-lite": 50,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
