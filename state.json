@@ -1,9 +1,5 @@
 {
 "seen": {
-"aab4993ca3ee": 1797992151.032032,
-"9d703fb8480c": 1797992151.032033,
-"cd32eda75427": 1797992151.0320334,
-"bc1a8e3b7598": 1797992151.0320344,
 "5bea8916fb0e": 1797993057.488156,
 "530dd95df4fc": 1797993057.488158,
 "8074a16af907": 1797993057.488159,
@@ -2616,12 +2612,14 @@
 "d35e1972c1d2": 1798251341.4305952,
 "f6fa24c1c001": 1798251341.4306028,
 "0ff6b849c7b9": 1798251342.9030857,
-"ab95aced5638": 1798251342.9030874
+"ab95aced5638": 1798251342.9030874,
+"e77e5fcf8703": 1798252253.2278392,
+"a74d7813ba20": 1798252253.2278404,
+"c4bb82e01be8": 1798252253.2278411
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Ukraine’s new $4,300 drone aims to replace China’s DJI Mavic",
 "Sudan’s military says RSF crossed border from Ethiopia and fighting continues",
 "Ukrainian firm offers U.S. ammo-free counter-drone training",
 "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
@@ -2680,11 +2678,12 @@
 "Israeli military officer tells class to shoot four-year-old children",
 "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
 "About 48 percent of Gaza households went to bed hungry once in October, WFP says",
-"Police said set to double presence at Tel Aviv anti-government rally, expecting another night of violence"
+"Police said set to double presence at Tel Aviv anti-government rally, expecting another night of violence",
+"Iran declares Australian navy terror organisation in retaliation for IRGC terrorist label"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 47,
+"gemini-3.1-flash-lite": 49,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 12,
 "gemini-3.5-flash-lite": 41,
@@ -2717,17 +2716,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "f76b5e07c5fe",
-"source": "Defence Blog",
-"fa_title": "رونمایی اوکراین از پهپاد شناسایی جدید برای جایگزینی مدل‌های چینی",
-"paras": [
-"شرکت اوکراینی «اسکای‌فال» از پهپاد شناسایی جدیدی به نام Shrike SELENA رونمایی کرد که با هدف جایگزینی پهپادهای چینی شرکت DJI توسعه یافته است. قیمت پایه این پهپاد حدود ۴۳۰۰ دلار اعلام شده و مداومت پروازی آن ۹۰ دقیقه است.",
-"این پهپاد اوکراینی بدون نیاز به سامانه GPS و با بهره‌گیری از بینایی ماشین و حسگرهای اینرسی فعالیت می‌کند و توانایی شناسایی تجهیزات و نیروهای دشمن را از فاصله ۲ کیلومتری دارد. همچنین برد عملیاتی آن ۳۵ کیلومتر بوده و قادر به حمل محموله تا وزن ۳ کیلوگرم است.",
-"سازندگان این پهپاد تاکید کردند که تمامی قطعات اصلی در داخل اوکراین تولید می‌شود تا ظرفیت ساخت به ۵۰ هزار فروند در ماه برسد. این اقدام گامی مهم در جهت کاهش وابستگی تسلیحاتی و مقابله با جنگ الکترونیک در خطوط مقدم ارزیابی می‌شود."
-],
-"fingerprint": "ef2318863f2998a6865c9fb29e836eee8a09e2f12aeeecca49bbba76493b8b1b"
-},
 {
 "id": "d7479093330e",
 "source": "Arab News",
@@ -3349,6 +3337,17 @@
 "فرماندهی پلیس با هدف جلوگیری از پرتاب اشیاء توسط معترضان، قصد دارد ارتفاعات مشرف به محل تجمع را تحت کنترل بگیرد. همچنین درخواست‌هایی برای ممنوعیت پوشاندن صورت در جریان این تظاهرات مطرح شده است."
 ],
 "fingerprint": "a5890e0f95dc37a2807747b81e74d87e791a207c7f4b6ecb82bee2193bb9197e"
+},
+{
+"id": "a74d7813ba20",
+"source": "Middle East Eye",
+"fa_title": "ایران نیروی دریایی استرالیا را در اقدامی متقابل در فهرست تروریستی قرار داد",
+"paras": [
+"وزارت امور خارجه ایران در واکنش به اقدام دولت کانبرا مبنی بر تروریستی خواندن سپاه پاسداران انقلاب اسلامی، نیروی دریایی استرالیا را به عنوان یک سازمان تروریستی معرفی کرد.",
+"وزارت خارجه ایران در بیانیه‌ای رسمی، اقدام دولت استرالیا علیه سپاه پاسداران را نقض اصول بنیادین حقوق بین‌الملل و بخشی از رویکرد ضدایرانی این کشور توصیف کرد و تأکید نمود که سپاه یکی از ارکان رسمی نیروهای مسلح جمهوری اسلامی ایران است.",
+"این تصمیم تهران بر اساس قانونی مصوب سال ۱۳۹۸ اتخاذ شده است که به دولت اجازه می‌دهد علیه کشورهایی که با تصمیم ایالات متحده برای تروریستی خواندن سپاه پاسداران همراهی یا حمایت می‌کنند، اقدامات متقابل انجام دهد."
+],
+"fingerprint": "68becfd2da14ce29ac93de1d035f6be3d54fde52207e157362ce5140482e99e5"
 }
 ],
 "uncertain": [
@@ -4100,7 +4099,7 @@
 }
 ],
 "sent_times": [
-1798250531.657981
+1798252254.8949661
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
