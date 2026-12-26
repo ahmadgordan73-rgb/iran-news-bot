@@ -1,14 +1,5 @@
 {
 "seen": {
-"4674b9bede87": 1798033544.699416,
-"b9a13cb7a3de": 1798033544.6994464,
-"3128d3cdfc4c": 1798033545.8864152,
-"780bab21665e": 1798033545.886417,
-"311a47df3e7b": 1798033545.8864174,
-"6295dc93b1b5": 1798033545.8864179,
-"c72a41f16b0f": 1798033545.886418,
-"e06316a9ff88": 1798033545.886418,
-"7d090aea029e": 1798033545.8864186,
 "92dbf6b207ef": 1798034466.0015752,
 "addd9b6fdd29": 1798034466.0015762,
 "e0237c2ab387": 1798034466.0015767,
@@ -2528,66 +2519,102 @@
 "03f4a6cfb694": 1798291872.589083,
 "d986e73ce0e1": 1798291872.5890832,
 "06a7a0d9375d": 1798291872.5890837,
-"ea80ba06befa": 1798291872.5890841
+"ea80ba06befa": 1798291872.5890841,
+"eabc1dcdc9c4": 1798292746.7177682,
+"a5170ea5d2a1": 1798292746.7177694,
+"4bf07e527777": 1798292746.7177951,
+"ea276f0d8b14": 1798292746.7179353,
+"c5e75f848388": 1798292753.0195076,
+"65067d9004e3": 1798292753.019509,
+"92e52ee24961": 1798292753.0195096,
+"c84e8423eda4": 1798292753.0195105,
+"eeb8d440521e": 1798292753.019511,
+"b3f21485b009": 1798292753.0195115,
+"8893567b161f": 1798292753.0195122
 },
-"pending": [],
-"ready": [
+"pending": [
 {
-"id": "f6b49f68e37b",
-"url": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-airport-as-anti-govt-protests-resume-3017849",
-"title": "Hezbollah supporters block Beirut airport as anti-govt protests resume",
-"summary": "Protesters supporting Hezbollah obstructed roads to Beirut’s airport, resuming anti-government demonstrations in protest against the government’s actions concerning explosives.",
-"ts": 1798291326.0,
+"id": "c5e75f848388",
+"url": "https://www.jpost.com/middle-east/article-919400",
+"title": "Iran risks regional escalation as Iraq moves to dismantle its Kataib Hezbollah proxy - analysis",
+"summary": "Iraq's Iran-backed Kataib Hezbollah warned residents near the US embassy in Baghdad to move away on Saturday and threatened business partners of Prime Minister Ali al-Zaidi.",
+"ts": 1798292411,
 "date_verified": true,
 "img": "",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798292753.0194976,
+"rank": 0,
+"priority": "normal",
+"update_of": "ec82c454f051",
+"previous_post": {
+"id": "ec82c454f051",
+"fa_title": "هشدار کتائب حزب‌الله عراق به ساکنان اطراف سفارت آمریکا در بغداد",
+"paras": [
+"گروه مسلّح کتائب حزب‌الله عراق در بیانیه‌ای در روز شنبه به شهروندان ساکن در نزدیکی سفارت ایالات متحده در بغداد هشدار داد تا از این منطقه فاصله بگیرند. این گروه همچنین شرکای تجاری علی الزیدی، نخست‌وزیر عراق را مورد تهدید قرار داد.",
+"این هشدار و تهدیدها در حالی مطرح می‌شود که علی الزیدی، نخست‌وزیر عراق، در طول مدت اخیر تلاش کرده است تا کنترل و اعمال حاکمیت دولتی را در سطح کشور افزایش دهد.",
+"جزئیات بیشتری از ابعاد این تهدیدها هنوز منتشر نشده و گزارش‌ها نشان می‌دهد که این رویداد در حال تحول و تکمیل اطلاعات است."
+]
+}
+},
+{
+"id": "92e52ee24961",
+"url": "https://www.euronews.com/2026/12/26/japan-agrees-in-principle-to-raise-us-troop-hosting-payments-by-57",
+"title": "Japan agrees in principle to raise US troop-hosting payments by 57%",
+"summary": "Tokyo has agreed to contribute up to €9.6 billion towards hosting American forces over five years, as President Donald Trump presses US allies to shoulder more of their defence costs.",
+"ts": 1798292084,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1798292753.0195026,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "65067d9004e3",
+"url": "https://www.arabnews.com/middle-east/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks-3017851",
+"title": "Ethiopia rejects Sudan’s accusations of supporting RSF attacks",
+"summary": "Ethiopia has denied allegations of supporting attacks by the Rapid Support Forces from Sudanese territory. The accusations came from the Sudanese army amid an ongoing conflict with the RSF.",
+"ts": 1798292099,
+"date_verified": true,
+"img": "https://assets.maestronewsroom.com/media/shared/wires/ap/20261005/854077ef4928-Ethiopia_45_66--75754.jpg",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1798291872.5890715,
-"rank": 1,
-"priority": "normal",
-"update_of": "e3f9ba440dc7",
-"previous_post": {
-"id": "e3f9ba440dc7",
-"fa_title": "تجدید درگیری معترضان و نیروهای امنیتی بیروت پس از وقفه کریسمس",
-"paras": [
-"حامیان حزب‌الله لبنان پس از وقفی دو روزه به مناسبت ایام کریسمس، معترضانه به خیابان‌های بیروت بازگشتند. بر اساس گزارش‌ها، معترضان با نارنجک‌های دستی و مواد آتش‌زا به مقر حکومت حمله کردند و نیروهای امنیتی نیز با شلیک گاز اشک‌آور و بستن برخی مسیرها به پرتاب سنگ و بستن پل‌ها پاسخ دادند. این اعتراضات در واکنش به تصمیمات دولت لبنان برای محدود کردن سلاح به دولت و ارجاع پرونده کامیون سلاح حزب‌الله به شورای عالی قضایی صورت گرفته است.",
-"در همین حال، گزارش‌ها از وقوع حمله سایبری به وب‌سایت رسمی فرودگاه بین‌المللی رفیق حریری بیروت و قرار گرفتن پرچم حزب‌الله بر روی صفحه اصلی آن خبر می‌دهند. رسانه‌های لبنانی همچنین از درگیری‌های پراکنده، آتش زدن درختان کریسمس و بستن راه‌های اصلی بیروت و منطقه متن توسط معترضان خبر داده‌اند که واکنش‌های تند مقامات سیاسی را به همراه داشته است.",
-"ژوزف عون، رئیس‌جمهور لبنان، تاکید کرد که هیچ عقب‌نشینی از تصمیمات دولت صورت نخواهد گرفت و خواستار غلبه منطق بر منطق قدرت شد. نواف سلام، نخست‌وزیر لبنان نیز ضمن فراخوان به گفتگو در چارچوب قانون اساسی و پایبندی به توافق طائف، دستور برخورد قاطع‌تر نیروهای امنیتی و قضایی با برهم‌زندگان نظم عمومی را صادر کرد."
-]
-},
-"limited_access": true,
-"fa_title": "مسدود شدن مسیرهای فرودگاه بیروت توسط حامیان حزب‌الله",
-"paras": [
-"حامیان حزب‌الله لبنان در اعتراض به اقدامات دولت در خصوص پرونده مواد منفجره، مسیرهای منتهی به فرودگاه بین‌المللی بیروت را مسدود کردند. این اقدام در حالی صورت می‌گیرد که اعتراضات ضد دولتی در این کشور دوباره از سر گرفته شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "0cc47f07fe42",
-"url": "https://defence-blog.com/polish-fighter-jets-intercept-russian-il-20-spy-plane-over-baltic/",
-"title": "Polish fighter jets intercept Russian Il-20 spy plane over Baltic",
-"summary": "Polish fighter jets intercepted a Russian Il-20 spy plane over the Baltic Sea on Saturday after it flew without identification signals or a flight plan, Poland’s defense minister said, the latest in a run of encounters that has more than quadrupled this year. Two fighters from the air base at Malbork met the aircraft before […]",
-"ts": 1798291229,
-"date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_012.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
-"lang": "انگلیسی",
-"added": 1798291872.5890763,
+"added": 1798292753.0195048,
 "rank": 2,
 "priority": "normal",
-"limited_access": false,
-"fa_title": "رهگیری هواپیمای جاسوسی روسیه توسط جنگنده‌های لهستان بر فراز بالتیک",
+"update_of": "dc260f6d60f3",
+"previous_post": {
+"id": "dc260f6d60f3",
+"fa_title": "هشدار سودان درباره تجاوز نظامی اتیوپی و اعلام جنگ از طریق نیروهای پشتیبانی سریع",
 "paras": [
-"وزارت دفاع لهستان اعلام کرد که دو فروند جنگنده این کشور یک هواپیمای شناسایی «ایلیوشین-۲۰» روسیه را بر فراز آب‌های بین‌المللی در ۱۴۰ کیلومتری شمال شهر ساحلی «لبا» رهگیری کردند. به گفته مقامات لهستانی، این هواپیمای روسی بدون طرح پروازی و سیگنال شناسایی فعال در حال پرواز بود.",
-"وزیر دفاع لهستان با بیان اینکه این هواپیما وارد حریم هوایی لهستان نشده، این اقدام روسیه را تحریک‌آمیز خواند. هواپیمای ایلیوشین-۲۰ مجهز به تجهیزات پیشرفته راداری و دوربین‌های جاسوسی است که می‌تواند بدون ورود به حریم هوایی کشورهای دیگر، اطلاعات نظامی آن‌ها را جمع‌آوری کند.",
-"این حادثه در حالی رخ می‌دهد که تنش‌های هوایی در منطقه بالتیک افزایش یافته است. طبق آمار، جنگنده‌های لهستان در سال ۲۰۲۶ دست‌کم ۱۶ بار هواپیماهای ایلیوشین-۲۰ روسیه را رهگیری کرده‌اند که این رقم نسبت به سال‌های گذشته افزایش چشمگیری داشته است."
-],
-"format_version": 3,
-"short_format": false
+"وزیر امور خارجه سودان با محکوم کردن حملات اخیر اتیوپی به خاک این کشور، استفاده از نیروهای شبه‌نظامی پشتیبانی سریع برای این اقدامات را اعلام جنگ خواند. محی‌الدین سالم اعلام کرد که نیروهای مسلح سودان موفق شده‌اند حملات فرامرزی عناصر پشتیبانی سریع از مبدأ اتیوپی را به‌طور کامل دفع کنند.",
+"این اظهارات پس از آن مطرح شد که ارتش سودان از درگیری با نیروهای پشتیبانی سریع خبر داد که برای انجام حمله از مرز اتیوپی عبور کرده بودند. پیش از این نیز حملات پهپادی از خاک اتیوپی به روستاهایی در استان قضارف سودان گزارش شده بود که واکنش نخست‌وزیر اتیوپی را در پی داشت.",
+"وزیر خارجه سودان با تاکید بر دفاع قاطعانه از تمامیت ارضی و امنیت کشورش، خواستار مداخله فوری بین‌المللی برای جلوگیری از گسترش درگیری‌ها شد و هشدار داد که وقوع یک جنگ منطقه‌ای گسترده می‌تواند پیامدهای سنگین بین‌المللی به همراه داشته باشد."
+]
+}
 },
+{
+"id": "eeb8d440521e",
+"url": "https://www.arabnews.com/world/military-helicopter-crash-in-south-sudan-kills-15-3017850",
+"title": "Military helicopter crash in South Sudan kills 15",
+"summary": "A military helicopter transporting wounded soldiers crashed in South Sudan’s Warrap state, killing 15 people. Local officials reported the crash was an accident in a region troubled by ongoing conflicts.",
+"ts": 1798291587,
+"date_verified": true,
+"img": "https://assets.maestronewsroom.com/media/shared/wires/reuters/20261209/4dbd689ef67e-2026-12-09T155536Z_1651989235_RC2N3PAG2EQ0_RTRMADP_3_SOUTHSUDAN-HUNGER.JPG",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1798292753.019507,
+"rank": 3,
+"priority": "normal"
+}
+],
+"ready": [
 {
 "id": "bbe3393bbe7c",
 "url": "https://www.arabnews.com/middle-east/yemeni-forces-hit-houthi-elements-positions-in-723-targeting-operations-3017847",
@@ -2606,29 +2633,6 @@
 "fa_title": "عملیات گسترده نیروهای دولتی یمن علیه مواضع انصارالله",
 "paras": [
 "نیروهای دولتی یمن اعلام کردند در قالب عملیات «فجر الیمن»، ۷۲۳ عملیات هدفمند شامل حملات هوایی، توپخانه‌ای و پهپادی علیه مواضع انصارالله یمن انجام داده‌اند که به انهدام ۱۳۴ تجهیزات نظامی و کشته شدن ۶۱۵ شبه‌نظامی منجر شده است."
-],
-"format_version": 3,
-"short_format": true
-},
-{
-"id": "d986e73ce0e1",
-"url": "https://www.newarab.com/news/rights-groups-hail-ruling-against-trumps-icc-sanctions",
-"title": "Rights groups hail ruling against Trump’s ICC sanctions",
-"summary": "Human rights defenders have hailed a US federal judge's ruling which found that US President Donald Trump’s sanctions order against the International Criminal Court (ICC) violates the First Amendment, noting that the move is significant when it comes to restrictions placed on Palestine advocacy. The federal judge's ruling on Tuesday means the Trump administration is permanently barred from penalising US citizens for submitting evidence to the court, or engaging with individuals or organisations sanctioned under the order. Omar Shakir, Executive Director of Democracy in the Arab World Now (DAWN) — one of many groups affected by Trump's executive order — welcomed the move in comments to The New Arab . “This victory makes crystal clear that the Trump administration’s sanctions restrictions on Palestine advocacy and on engagement with human rights defenders violates the First Amendment, is unconstitutional, and this final order codifies in very clear terms the wide range of free speech and advocacy activities that are protected that the Trump administration cannot restrict under the law,” Shakir said. According to the judgment, protected activities include submitting evidence, giving legal representation and holding trainings or meetings for joint advocacy, publishing reports, arranging introductions and unpaid advisory roles. Shakir highlights that Trump’s sanctions meant many individuals and organisations had to stop or scale back their work with the ICC. This included DAWN, which in January 2025 made a submission to the ICC detailing US complicity in the crimes that the court accuses former Israeli prime minister Benjamin Netanyahu and former defence minister Yoav Gallant of committing. The group also called for former US president Joe Biden, former secretary of state Anthony Blinken, and former defence secretary Lloyd Austin to be investigated and prosecuted for aiding and abetting those crimes. “DAWN risked facing 20 years in prison and up to a million dollars in fees for engaging with sanctioned entities, including by making submissions to the prosecutor, it was sanctioned on the first day of that regime,” he said. He noted that the sanctions soon targeted UN special rapporteur Francesca Albanese and Palestinian human rights organisations, meaning they couldn’t exchange information, share testimonies, be invited to speak at events, or write for journals. Palestinian organisations such as Al-Haq and al-Mezan, who were targeted by Trump, were barred from engagement despite their important on the ground work, including in determining whether a genocide had been carried out in Gaza, Shakir added. “They had been so isolated by the sanctions because people were self-censoring. I mean, they were losing funding. You know, they weren't able, in many cases, to access their bank accounts because of overregulation,” he explained. The judgment follows a 23 November ruling by US District Judge Jesse Furman, who rejected the government’s bid to limit relief to the plaintiffs. Trump had issued the order in February 2025, just months after the ICC issued arrest warrants for Netanyahu and Gallant. Coordinating advocacy While Shakir praised the development, he noted that it doesn’t fully remove sanctions already in place, but it now means sanctioned individuals can take part in joint events, or exchange information and coordinate advocacy. “Everything except, in essence, activities that involve funding and finance and the provision of money. So that really opens the door to re-establishing the ties between Al-Haq and people in the United States, in particular,” he said. He acknowledged that the judgment will not lift existing sanctions against ICC officials or remove restrictions on the financial transaction of goods and non-expressive services, which has a far-reaching impact on rights organisations. He also said that the Trump administration could find other ways to target organisations or individuals, noting that the ruling does not change the administration’s power to issue sanctions, rather, it restricts the ways in which the sanctions can be used to limit activities of American citizens. “The Trump administration said they want to dismantle the court. You know, they've sanctioned the entire court, and those take effect in April, which is just a few months away. And certainly, they could choose to issue further sanctions right down the road,” Shakir said. Secretary of State Marco Rubio vowed in July to dismantle the ICC “brick by brick, if necessary”.",
-"ts": 1798289909.0,
-"date_verified": true,
-"img": "",
-"source": "The New Arab",
-"country": "بریتانیا",
-"lang": "انگلیسی",
-"added": 1798291872.5890775,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "حکم دادگاه فدرال آمریکا علیه تحریم‌های ترامپ علیه دیوان کیفری بین‌المللی",
-"paras": [
-"یک قاضی فدرال آمریکا حکم داد که فرمان دونالد ترامپ برای تحریم دیوان کیفری بین‌المللی، ناقض متمم اول قانون اساسی این کشور است. بر اساس این حکم، دولت ترامپ دیگر نمی‌تواند شهروندان آمریکایی را به دلیل ارائه شواهد به این دادگاه یا همکاری با سازمان‌های تحت تحریم مجازات کند.",
-"فعالان حقوق بشر از این حکم استقبال کرده و آن را پیروزی مهمی برای آزادی بیان و فعالیت‌های حقوقی مرتبط با فلسطین دانستند. این تحریم‌ها پیش‌تر مانع فعالیت گروه‌هایی مانند «دموکراسی برای جهان عرب اکنون» (DAWN) در ارائه مستندات مربوط به جنایات در غزه به دیوان کیفری بین‌المللی شده بود."
 ],
 "format_version": 3,
 "short_format": true
@@ -2659,9 +2663,6 @@
 }
 ],
 "posted_titles": [
-"Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-"Board of Peace official denies Kushner met Hamas leader Khalil al-Hayya in Istanbul",
-"Two tankers hit mines east of Hormuz, Iranian navy says",
 "Eisenkot holds call with top US Democrats in bid to mend strained relations",
 "Israel PM says will reinstate regular briefings for opposition head",
 "Syria’s new authorities arrest Assad-era deputy defense minister and his son",
@@ -2718,11 +2719,14 @@
 "Russian An-124s leave Kaliningrad empty, tracker says",
 "Tension builds in Iraq after Kataib Hezbollah members arrested",
 "4 reportedly killed in Gaza; IDF identifies 2 as terror operatives who crossed Yellow Line",
-"'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters"
+"'Another political assassination': Israel braces for more anti-Arab violence as Netanyahu rallies supporters",
+"Hezbollah supporters block Beirut airport as anti-govt protests resume",
+"Rights groups hail ruling against Trump’s ICC sanctions",
+"Polish fighter jets intercept Russian Il-20 spy plane over Baltic"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 23,
+"gemini-3.1-flash-lite": 24,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2751,39 +2755,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "c89fbb4aa13f",
-"source": "BBC News",
-"fa_title": "پایان آتش‌بس دوروزه کریسمس میان روسیه و اوکراین بدون حملات بزرگ",
-"paras": [
-"آتش‌بس دو روزه کریسمس میان روسیه و اوکراین رسماً در ساعت ۲۱:۰۱ به وقت گرینویچ در روز جمعه پایان یافت و در این مدت هیچ حمله دوربرد بزرگی از سوی دو طرف گزارش نشد، هرچند طرفین اتهامات متقابلی درباره نقض مکرر آن مطرح کردند.",
-"این توقف کوتاه‌مدت، نخستین مرحله از توافق سه‌گانه با میانجیگری آمریکا برای کریسمس، سال نو و کریسمس ارتدوکس بود؛ در حالی که کی‌یف و متحدانش خواستار تداوم آتش‌بس تا کریسمس بعدی بودند، مسکو تمدید آن را نپذیرفت.",
-"فرماندهی اروپایی ارتش آمریکا تایید کرد هیچ حمله بزرگ دوربردی در این مدت ثبت نشده است، در حالی که مسکو اوکراین را به ۳۲۱۰ مورد نقض و اوکراین نیز روسیه را به بیش از ۵۰۰ مورد نقض آتش‌بس متهم کردند."
-],
-"fingerprint": "adff40c291ed34eef862fedada4818acc7e3e0074b0d6fad2a148fe99062b6cf"
-},
-{
-"id": "475d14061b4d",
-"source": "Jerusalem Post",
-"fa_title": "تکذیب دیدار جرد کوشنر با خلیل الحیه در استانبول",
-"paras": [
-"یک مقام ارشد هیئت صلح، گزارش شبکه اسکای نیوز عربی مبنی بر دیدار اخیر جرد کوشنر با خلیل الحیه، از رهبران ارشد حماس در استانبول را به طور کامل تکذیب کرد. جاش گرونبام، مشاور ارشد این هیئت و مقام سابق کاخ سفید، تأکید کرد که چنین دیداری هرگز صورت نگرفته است.",
-"گزارش تکذیب‌شده مدعی بود که این دو نفر درباره اجرای طرح صلح ۲۰ ماده‌ای دونالد ترامپ برای غزه گفتگو کرده‌اند. این تکذیبیه در حالی منتشر می‌شود که تلاش‌های آمریکا برای پیشبرد این طرح پس از تغییر دولت در اسرائیل و دیدار آیزنکوت با ترامپ در مار-آ-لاگو افزایش یافته است.",
-"در همین حال، آیزنکوت پس از دیدار با ترامپ، نسبت به تمایل حماس برای خلع سلاح داوطلبانه ابراز تردید کرد و گفت که حماس باید به هر طریق ممکن منحل شود. او هدف خود را انحلال توانمندی‌های نظامی حماس ظرف حداکثر ۱۸ ماه اعلام کرد، در حالی که لیبرمن، وزیر دفاع، مهلت کوتاه‌تری را برای این فرایند تعیین کرده است."
-],
-"fingerprint": "a5c8c370fe8a8fa460c09c68974057f49e65965a2346a8f91c06b6e035bfce26"
-},
-{
-"id": "e8f4057ffca1",
-"source": "Middle East Eye",
-"fa_title": "نیروی دریایی ایران از برخورد دو نفتکش با مین در شرق تنگه هرمز خبر داد",
-"paras": [
-"نیروی دریایی ارتش ایران اعلام کرد که شامگاه جمعه دو نفتکش پس از برخورد با مین‌های دریایی در شرق تنگه هرمز دچار آتش‌سوزی شده‌اند.",
-"بر اساس بیانیه نیروی دریایی، هر دو شناور هنگام عبور از تنگه هرمز با خاموش کردن سامانه‌های ناوبری خود، مقررات دریانوردی بین‌المللی را نقض کرده بودند.",
-"نیروی دریایی در ادامه از مالکان نفتکش‌ها خواست تا از ورود به آب‌های ممنوعه خودداری کرده و مسیرهای تردد خود را با نیروهای مسلح ایران هماهنگ کنند."
-],
-"fingerprint": "2541cd5522d1846bbdb0941060cdcc4414058da475b62450779c117eb719d8f9"
-},
 {
 "id": "4bd467d4b131",
 "source": "Middle East Eye",
@@ -3387,6 +3358,36 @@
 "از سوی دیگر، گادی ایزنکوت اعلام کرد که جلسه‌ای ویژه برای بررسی موج فزاینده خشونت‌های نژادپرستانه برگزار خواهد کرد. همچنین گزارش‌ها حاکی از احتمال ورود سازمان اطلاعات و امنیت داخلی اسرائیل (شاباک) به موضوع شعارها و اقدامات نژادپرستانه است."
 ],
 "fingerprint": "eaa26cc48b7494eadf6ddea5c5bb6ee3b5857c0e273bcef08f98a71b7ac51221"
+},
+{
+"id": "f6b49f68e37b",
+"source": "Arab News",
+"fa_title": "مسدود شدن مسیرهای فرودگاه بیروت توسط حامیان حزب‌الله",
+"paras": [
+"حامیان حزب‌الله لبنان در اعتراض به اقدامات دولت در خصوص پرونده مواد منفجره، مسیرهای منتهی به فرودگاه بین‌المللی بیروت را مسدود کردند. این اقدام در حالی صورت می‌گیرد که اعتراضات ضد دولتی در این کشور دوباره از سر گرفته شده است."
+],
+"fingerprint": "e1eeaea3966e6489e07e2b511b4dad692891a1bba888f77d47b5bf8f9f147457"
+},
+{
+"id": "d986e73ce0e1",
+"source": "The New Arab",
+"fa_title": "حکم دادگاه فدرال آمریکا علیه تحریم‌های ترامپ علیه دیوان کیفری بین‌المللی",
+"paras": [
+"یک قاضی فدرال آمریکا حکم داد که فرمان دونالد ترامپ برای تحریم دیوان کیفری بین‌المللی، ناقض متمم اول قانون اساسی این کشور است. بر اساس این حکم، دولت ترامپ دیگر نمی‌تواند شهروندان آمریکایی را به دلیل ارائه شواهد به این دادگاه یا همکاری با سازمان‌های تحت تحریم مجازات کند.",
+"فعالان حقوق بشر از این حکم استقبال کرده و آن را پیروزی مهمی برای آزادی بیان و فعالیت‌های حقوقی مرتبط با فلسطین دانستند. این تحریم‌ها پیش‌تر مانع فعالیت گروه‌هایی مانند «دموکراسی برای جهان عرب اکنون» (DAWN) در ارائه مستندات مربوط به جنایات در غزه به دیوان کیفری بین‌المللی شده بود."
+],
+"fingerprint": "a9e7af73544a28e4343f2d9c495535333e6e5057021b9c1148233eb558a96c7e"
+},
+{
+"id": "0cc47f07fe42",
+"source": "Defence Blog",
+"fa_title": "رهگیری هواپیمای جاسوسی روسیه توسط جنگنده‌های لهستان بر فراز بالتیک",
+"paras": [
+"وزارت دفاع لهستان اعلام کرد که دو فروند جنگنده این کشور یک هواپیمای شناسایی «ایلیوشین-۲۰» روسیه را بر فراز آب‌های بین‌المللی در ۱۴۰ کیلومتری شمال شهر ساحلی «لبا» رهگیری کردند. به گفته مقامات لهستانی، این هواپیمای روسی بدون طرح پروازی و سیگنال شناسایی فعال در حال پرواز بود.",
+"وزیر دفاع لهستان با بیان اینکه این هواپیما وارد حریم هوایی لهستان نشده، این اقدام روسیه را تحریک‌آمیز خواند. هواپیمای ایلیوشین-۲۰ مجهز به تجهیزات پیشرفته راداری و دوربین‌های جاسوسی است که می‌تواند بدون ورود به حریم هوایی کشورهای دیگر، اطلاعات نظامی آن‌ها را جمع‌آوری کند.",
+"این حادثه در حالی رخ می‌دهد که تنش‌های هوایی در منطقه بالتیک افزایش یافته است. طبق آمار، جنگنده‌های لهستان در سال ۲۰۲۶ دست‌کم ۱۶ بار هواپیماهای ایلیوشین-۲۰ روسیه را رهگیری کرده‌اند که این رقم نسبت به سال‌های گذشته افزایش چشمگیری داشته است."
+],
+"fingerprint": "2a4418eb6adce6bb053ffa0eef4161a92261de474bea5bcb981e8d1aa903fcf5"
 }
 ],
 "uncertain": [
@@ -4148,7 +4149,11 @@
 "short_format": false
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798292753.3368695,
+1798292755.689624,
+1798292758.0200458
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
