@@ -1,7 +1,5 @@
 {
 "seen": {
-"0df292c37b01": 1798003861.7492838,
-"e4685544fedc": 1798003861.749285,
 "fb3f12de3bfb": 1798004745.5910637,
 "88eaac5f3c68": 1798004745.5911155,
 "03ad4f241471": 1798004749.5206852,
@@ -2603,12 +2601,16 @@
 "d9a66e5772d0": 1798261269.6449978,
 "fad8d6f33ae3": 1798262147.7315533,
 "614765f9d071": 1798262147.731554,
-"bf10a6de565a": 1798262147.7315545
+"bf10a6de565a": 1798262147.7315545,
+"77f288bda22a": 1798263054.110763,
+"c970eda18b16": 1798263057.067499,
+"867f1be50b71": 1798263057.0675004,
+"3bfd92d67c93": 1798263057.0675018,
+"761e81081b8a": 1798263057.067502
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Russia accuses Ukraine of violating Christmas truce over 3,000 times",
 "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
 "Israel to open Morocco consulate in disputed Western Sahara, Yair Lapid says",
 "Finland says downed unmanned object likely Russian missile",
@@ -2667,11 +2669,12 @@
 "Shin Bet reportedly arrests suspect planning to assassinate senior public official",
 "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
 "'Your vote showed you are repulsed by Zionists': IRGC Christmas message to Americans",
-"Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse"
+"Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+"Two tankers hit naval mines in western part of Hormuz, IRGC says"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 65,
+"gemini-3.1-flash-lite": 67,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 12,
 "gemini-3.5-flash-lite": 41,
@@ -2704,16 +2707,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "c458325d9615",
-"source": "Arab News",
-"fa_title": "اتهام روسیه به اوکراین درباره بیش از ۳ هزار مورد نقض آتش‌بس کریسمس",
-"paras": [
-"روسیه، اوکراین را به بیش از ۳ هزار بار نقض آتش‌بس موقت کریسمس متهم کرده است، با این حال گزارش‌ها نشان می‌دهد که این آتش‌بس با وجود ادعاهای مطرح‌شده از سوی طرفین، در مجموع برقرار مانده است.",
-"تا نخستین ساعات روز کریسمس، دو طرف از برقراری آرامش نسبی و عدم وقوع حملات بزرگ خبر داده‌اند، اما مسکو هنوز به درخواست‌های مطرح‌شده برای تمدید این آتش‌بس پاسخی نداده است."
-],
-"fingerprint": "2aca8dfcb38b30e9d1a6c5d851d331482a0d2fb8983d9999ad96d17219b2a744"
-},
 {
 "id": "b820fa856e73",
 "source": "Naval News",
@@ -3337,6 +3330,17 @@
 "این روایت که ابعاد تازه‌ای از رفتارهای نیروهای اشغالگر در خانه‌های فلسطینیان را برملا می‌کند، بار دیگر انتقادات گسترده‌ای را نسبت به نقض حقوق بشر و هتک حرمت غیرنظامیان توسط ارتش اسرائیل در جریان عملیات‌های نظامی برانگیخته است."
 ],
 "fingerprint": "c53a5cde1e722eb3b758e727cea94cbb6ed9e96a0fd27f411a99e1b0cf47944d"
+},
+{
+"id": "867f1be50b71",
+"source": "Middle East Eye",
+"fa_title": "افزایش شمار نفتکش‌های آسیب‌دیده در تنگه هرمز به چهار شناور",
+"paras": [
+"روابط عمومی نیروی دریایی سپاه پاسداران اعلام کرد که دو نفتکش دیگر در بخش غربی تنگه هرمز با مین‌های دریایی برخورد کرده و دچار انفجار و آتش‌سوزی شده‌اند. این حادثه در حالی رخ می‌دهد که پیش‌تر گزارش‌هایی از برخورد دو نفتکش دیگر در شرق این تنگه منتشر شده بود.",
+"بر اساس بیانیه سپاه، با احتساب این دو مورد، مجموع نفتکش‌هایی که طی ۲۴ ساعت گذشته در تنگه هرمز با مین‌های دریایی برخورد کرده‌اند به چهار فروند رسیده است. این آمار نشان‌دهنده تشدید حوادث امنیتی در این آبراه استراتژیک است.",
+"خبرگزاری مهر به نقل از منابع نظامی گزارش داد که این دو نفتکش تحت اسکورت جنگنده‌های ارتش آمریکا در حال عبور از منطقه بوده‌اند و قصد داشتند محموله‌های نفتی خود را به‌صورت مخفیانه از تنگه هرمز منتقل کنند."
+],
+"fingerprint": "858df50bf069316811a58401aba360b8bfa6b8fd695f50527c4b271db34d6eaf"
 }
 ],
 "uncertain": [
@@ -4088,7 +4092,7 @@
 }
 ],
 "sent_times": [
-1798262150.0537345
+1798263127.7602682
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
