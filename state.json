@@ -1,8 +1,5 @@
 {
 "seen": {
-"4de21e9cb68c": 1798061458.4031293,
-"38abaac1872d": 1798061458.4031305,
-"eae575602543": 1798061458.4031308,
 "6ee90131d11a": 1798062363.968279,
 "8d4007c9125d": 1798062363.9682798,
 "c5391001fba1": 1798062363.9682803,
@@ -2455,23 +2452,53 @@
 "ac414c39f035": 1798319746.1464834,
 "1d6fd0007136": 1798319746.146484,
 "f619a61ada3c": 1798319746.1464841,
-"a8867b203062": 1798319746.146485
+"a8867b203062": 1798319746.146485,
+"4d1638a47857": 1798320668.6098723,
+"1655cbe7775c": 1798320668.609874,
+"4f11fcc463e8": 1798320668.6098745,
+"c9e2009cb894": 1798320668.6098752,
+"b377d31311fb": 1798320668.6098754,
+"ec269e34856a": 1798320668.6098762,
+"98abf65f285f": 1798320668.6098766
 },
-"pending": [],
-"ready": [
+"pending": [
 {
-"id": "1d6fd0007136",
-"url": "https://www.arabnews.com/middle-east/beirut-airport-suspends-sunday-morning-flights-due-to-hezbollah-protests-3017878",
-"title": "Beirut airport suspends Sunday morning flights due to Hezbollah protests",
-"summary": "BEIRUT, Lebanon: Authorities at Beirut airport announced a suspension of flights on Sunday morning as Hezbollah supporters held an hours-long blockade of roads leading to the facility, escalating weeks of anti-government protests. A statement said that flights to and from the airport would be suspended “from 6:00 am (0400 GMT) until 12:00 p.m. (1000 GMT),” adding that “the decision comes because flight crews, airline staff and airport workers are unable to reach their workplaces due to protest",
+"id": "b377d31311fb",
+"url": "https://www.timesofisrael.com/idf-strikes-hezbollahs-latest-military-chief-in-lebanon-believes-he-was-likely-killed/",
+"title": "IDF strikes Hezbollah’s latest military chief in Lebanon, believes he was likely killed",
+"summary": "Bilal Abu Issa, second in command of Iran-backed terror group, targeted in hideout apartment just south of Beirut; US updated ahead of airstrike, official says",
+"ts": 1798319559.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798320668.609862,
+"rank": 0,
+"priority": "urgent",
+"update_of": "cbb41470b7a2",
+"previous_post": {
+"id": "cbb41470b7a2",
+"fa_title": "تلاش ارتش اسرائیل برای ترور فرمانده نظامی حزب‌الله در حومه بیروت",
+"paras": [
+"منابع اسرائیلی اعلام کردند ارتش این رژیم شنبه‌شب با انجام یک حمله هوایی به ساختمانی در منطقه «دوحه الحص» در جنوب بیروت، قصد ترور بلال ابوعیسی، فرمانده ارشد نظامی حزب‌الله را داشته است.",
+"مقامات دفاعی اسرائیل مدعی‌اند ابوعیسی که از نوامبر ۲۰۲۵ فرماندهی شاخه نظامی حزب‌الله را بر عهده دارد، در حال بازسازی توانمندی‌های نظامی این گروه بوده است. با وجود ادعای ارتش اسرائیل مبنی بر کشته شدن وی، هنوز هیچ منبع رسمی این خبر را تأیید نکرده است."
+]
+}
+},
+{
+"id": "ec269e34856a",
+"url": "https://www.arabnews.com/middle-east/hezbollah-stages-longest-sit-in-yet-outside-beirut-airport-canceling-flights-3017878",
+"title": "Hezbollah stages longest sit-in yet outside Beirut airport, canceling flights",
+"summary": "BEIRUT, Lebanon: Hezbollah on Saturday staged ​its longest sit-in yet outside Lebanon’s main airport, blocking travelers’ access for hours and forcing the airport to cancel more than 30 flights scheduled for Sunday. The Iran-backed group has ‌been protesting ‌for weeks in ​a ‌bid to ⁠reverse ​government decisions ⁠banning its military activities. After suspending protests over Christmas Eve and Christmas Day, Hezbollah resumed its demonstrations on Saturday by creating a sand berm outside ⁠the a",
 "ts": 1798318904.0,
 "date_verified": true,
 "img": "",
 "source": "Arab News",
 "country": "عربستان",
 "lang": "انگلیسی",
-"added": 1798319746.1464684,
-"rank": 0,
+"added": 1798320668.6098685,
+"rank": 1,
 "priority": "normal",
 "update_of": "0dc0ab78398f",
 "previous_post": {
@@ -2482,40 +2509,25 @@
 "شرکت هواپیمایی «میدل ایست» لبنان اعلام کرد که به دلیل شرایط موجود، برخی پروازها از جمله پرواز به دوحه لغو شده است. مسافران مجبور شدند برای رسیدن به پروازهای خود از میان موانع خاکی عبور کنند.",
 "کمیته سازماندهی حزب‌الله، دولت را مسئول این ناآرامی‌ها دانست و هشدار داد که هرگونه تشدید تنش از سوی مقامات با پاسخ متقابل مواجه خواهد شد. این گروه خواستار آزادی اعضای بازداشت‌شده و لغو تصمیم دولت برای محدود کردن فعالیت‌های نظامی خود است."
 ]
-},
-"limited_access": true,
-"fa_title": "تعلیق پروازهای فرودگاه بیروت در پی مسدودسازی مسیرها توسط حامیان حزب‌الله",
-"paras": [
-"مقامات فرودگاه بین‌المللی بیروت اعلام کردند که به دلیل مسدود شدن مسیرهای منتهی به این فرودگاه توسط حامیان حزب‌الله، تمامی پروازها در صبح روز یکشنبه به حالت تعلیق درآمده است.",
-"این توقف پروازی که از ساعت ۶ صبح تا ۱۲ ظهر به وقت محلی اعمال شده، به دلیل ناتوانی خدمه پرواز و کارکنان فرودگاه برای رسیدن به محل کار خود در پی تداوم اعتراضات ضد دولتی صورت گرفته است."
-],
-"format_version": 3,
-"short_format": true
+}
 },
 {
-"id": "07dc10339695",
-"url": "https://www.al-monitor.com/originals/2026/12/pro-netanyahu-protesters-clash-israeli-police-set-fires",
-"title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-"summary": "By Emily Rose TEL AVIV, Dec 26 (Reuters) - Former Israeli Prime Minister Benjamin Netanyahu called on demonstrators to protest against Israel's new government, before protesters clashed with police and blocked a main highway in Tel Aviv on Saturday. Standing in front of two Israeli flags, Netanyahu in a video speech played at the rally and said, \"don’t raise a hand against a police officer. Don’t raise a hand against anyone. Don’t call for death to Arabs, don’t call for death to anyone. That’s not our way. We have a different path.\"",
-"ts": 1798317987,
+"id": "c9e2009cb894",
+"url": "https://www.arabnews.com/middle-east/israels-new-leader-warns-against-incitement-as-latest-anti-government-protest-turns-violent-3017880",
+"title": "Israel’s new leader warns against incitement as latest anti-government protest turns violent",
+"summary": "TEL AVIV, Israel: Thousands of Israelis gathered for the latest anti-government protests Saturday night, some lighting fires and throwing bottles, while the new prime minister warned against “dangerous incitement” and said several people had been arrested for threatening elected officials and “plotting murder.” The sometimes violent demonstrations against Prime Minister Gadi Eisenkot’s government have included strong anti-Arab sentiments as previous premier Benjamin Netanyahu and his allies ha",
+"ts": 1798319878.0,
 "date_verified": true,
-"img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-26T203805Z_1_LYNXMPEMBP0BU_RTROPTP_3_ISRAEL-PROTESTS.JPG?h=c9f93661&itok=5zSU6J8e",
-"source": "Al-Monitor",
-"country": "آمریکا",
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
 "lang": "انگلیسی",
-"added": 1798318863.9669535,
+"added": 1798320668.6098716,
 "rank": 2,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "تشدید ناآرامی‌ها در تل‌آویو و درگیری معترضان با پلیس",
-"paras": [
-"در پی فراخوان بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل برای اعتراض علیه دولت جدید، تجمعات در تل‌آویو به خشونت کشیده شد. معترضان با مسدود کردن بزرگراه‌های اصلی و برافروختن آتش، با نیروهای پلیس درگیر شدند.",
-"پلیس اسرائیل اعلام کرد که معترضان با عبور از موانع امنیتی، به سمت نیروهای پلیس مواد محترقه پرتاب کرده‌اند. گادی آیزنکوت، نخست‌وزیر اسرائیل، ضمن محکوم کردن این اقدامات، آن را تهدیدی مستقیم برای ثبات جامعه خواند و وعده برخورد قاطع داد.",
-"یائیر گولان، وزیر امنیت عمومی، قرار است روز یکشنبه جلسه‌ای اضطراری با آیزنکوت برای بررسی افزایش خشونت‌ها و تلاش برای «لینچ» در سراسر کشور برگزار کند. نتانیاهو با وجود دعوت به پرهیز از خشونت، همچنان به انتقادات تند خود علیه دولت جدید ادامه می‌دهد."
+"priority": "normal"
+}
 ],
-"format_version": 3,
-"short_format": false
-},
+"ready": [
 {
 "id": "ec2755facd68",
 "url": "https://www.arabnews.com/world/dominican-republic-seizes-fuel-shipment-bound-for-cuba-3017879",
@@ -2538,36 +2550,9 @@
 ],
 "format_version": 3,
 "short_format": true
-},
-{
-"id": "f619a61ada3c",
-"url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-"title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-"summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-"ts": 1798318048,
-"date_verified": true,
-"img": "https://www.aljazeera.com/wp-content/uploads/2011/06/2011610462514734_20.jpeg?resize=1200%2C675",
-"source": "Al Jazeera",
-"country": "قطر",
-"lang": "انگلیسی",
-"added": 1798319746.1464794,
-"rank": 4,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "توقیف ۱.۲ تن مواد مخدر در عملیات دریایی مکزیک در اقیانوس آرام",
-"paras": [
-"نیروهای دریایی مکزیک در یک عملیات گشت‌زنی در اقیانوس آرام، موفق به کشف و ضبط ۱.۲ تن مواد مخدر از نوع کوکائین شدند. این محموله در فاصله ۶۳۰ کیلومتری جنوب غربی پورتو چیاپاس شناسایی و توقیف شد.",
-"دولت مکزیک ارزش این محموله را حدود ۱۶ میلیون دلار برآورد کرده و آن را ضربه‌ای اقتصادی به گروه‌های سازمان‌یافته جنایی دانسته است. این عملیات در حالی انجام شد که ایالات متحده فشارهای خود را بر کشورهای آمریکای لاتین برای اتخاذ رویکرد نظامی علیه قاچاق مواد مخدر افزایش داده است.",
-"کلودیا شینبام، رئیس‌جمهور مکزیک، بر تداوم حملات هدفمند علیه گروه‌های جنایی تأکید کرده است. با این حال، منتقدان هشدار می‌دهند که این رویکرد نظامی‌گرایانه ممکن است به افزایش خشونت‌ها و سوءاستفاده نیروهای امنیتی منجر شود، بدون آنکه تأثیر پایداری بر کاهش جریان مواد مخدر به ایالات متحده داشته باشد."
-],
-"format_version": 3,
-"short_format": false
 }
 ],
 "posted_titles": [
-"Israel kills 4 in Gaza; Kataib Hezbollah warns over US embassy",
-"Iraq's Kataib Hezbollah warns residents near US embassy to move away",
-"Indian seafarers groups raise concerns after sailors go missing following vessel attack off Oman",
 "As the US threatens Cuba, what are the possible scenarios?",
 "Iraq tightens security as Kataib Hezbollah warns people to avoid US embassy",
 "Russian An-124s leave Kaliningrad empty, tracker says",
@@ -2624,11 +2609,14 @@
 "Hezbollah supporters keep up Beirut airport roads blockade in fresh anti-govt protests",
 "IDF targets Hezbollah's top military commander, Israeli officials say",
 "Rzeszów Airport suspended operations tonight after Russian drone crashed in eastern Poland after violating airspace",
-"Arab states condemn Houthi missile attack on Riyadh after interception debris kills two women"
+"Arab states condemn Houthi missile attack on Riyadh after interception debris kills two women",
+"Beirut airport suspends Sunday morning flights due to Hezbollah protests",
+"Pro-Netanyahu protesters clash with Israeli police, set fires",
+"Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 61,
+"gemini-3.1-flash-lite": 62,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2660,37 +2648,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "70b95b2b895c",
-"source": "The New Arab",
-"fa_title": "شهادت چهار فلسطینی در غزه و هشدار کتائب حزب‌الله درباره سفارت آمریکا",
-"paras": [
-"به گفته مقامات بهداشتی، بر اثر تیراندازی و حملات ادامه‌دار اسرائیل در نوار غزه حداقل چهار فلسطینی به شهادت رسیدند. هم‌زمان، سفر یک هیئت عالی‌رتبه عراقی به تهران جهت گفتگو درباره حملات اخیر به نفتکش‌ها و کنترلی‌کردن گروه‌های مسلح گزارش شده است.",
-"در همین حال، گروه کتائب حزب‌الله با انتشار بیانیه‌ای به ساکنان نزدیک سفارت آمریکا در بغداد هشدار داد که از این محل دور شوند. در یمن نیز نبرد میان نیروهای انصارالله یمن و نیروهای دولتی در اطراف شهر تعز ادامه دارد."
-],
-"fingerprint": "23f1bdd117c44e3a127148dd5e4ee01cf4798d85b06bb57bb0b95417b0ed12a2"
-},
-{
-"id": "ec82c454f051",
-"source": "Jerusalem Post",
-"fa_title": "هشدار کتائب حزب‌الله عراق به ساکنان اطراف سفارت آمریکا در بغداد",
-"paras": [
-"گروه مسلّح کتائب حزب‌الله عراق در بیانیه‌ای در روز شنبه به شهروندان ساکن در نزدیکی سفارت ایالات متحده در بغداد هشدار داد تا از این منطقه فاصله بگیرند. این گروه همچنین شرکای تجاری علی الزیدی، نخست‌وزیر عراق را مورد تهدید قرار داد.",
-"این هشدار و تهدیدها در حالی مطرح می‌شود که علی الزیدی، نخست‌وزیر عراق، در طول مدت اخیر تلاش کرده است تا کنترل و اعمال حاکمیت دولتی را در سطح کشور افزایش دهد.",
-"جزئیات بیشتری از ابعاد این تهدیدها هنوز منتشر نشده و گزارش‌ها نشان می‌دهد که این رویداد در حال تحول و تکمیل اطلاعات است."
-],
-"fingerprint": "7885be5793630307117463b8e794b90351111e98144fbd8293273ad16651160b"
-},
-{
-"id": "41ee089c6717",
-"source": "Arab News",
-"fa_title": "نگرانی اتحادیه‌های دریانوردی هند از مفقود شدن دریانوردان در حمله نزدیک عمان",
-"paras": [
-"اتحادیه‌های دریانوردی هند پس از حمله به نفتکش MT AL TARF در نزدیکی عمان که به مفقود شدن دست‌کم دو دریانورد و زخمی شدن سه نفر دیگر انجامید، ابراز نگرانی کردند.",
-"این حادثه بخشی از روند رو به افزایش حملات به شناورها در تنگه هرمز است و گروه‌های هندی خواستار اقدام فوری دولت هند و مقامات بین‌المللی برای حفاظت از دریانوردان شده‌اند."
-],
-"fingerprint": "be18181cfb7316e05110658f6d84bd2fcaf2c9ff57108fe796083fa94e2b63ad"
-},
 {
 "id": "bd424c164970",
 "source": "Al Jazeera",
@@ -3280,6 +3237,38 @@
 "شورای همکاری خلیج فارس و اتحادیه جهان اسلام نیز با صدور بیانیه‌هایی، این اقدام را نقض آشکار حاکمیت عربستان دانستند. پیش‌تر مقامات سعودی اعلام کرده بودند این حمله با استفاده از یک موشک کروز انجام شده است."
 ],
 "fingerprint": "48219156a0c8998e9dd3b872f0c8fd6d56330631b2bf81aa271a17ef6f99eba3"
+},
+{
+"id": "1d6fd0007136",
+"source": "Arab News",
+"fa_title": "تعلیق پروازهای فرودگاه بیروت در پی مسدودسازی مسیرها توسط حامیان حزب‌الله",
+"paras": [
+"مقامات فرودگاه بین‌المللی بیروت اعلام کردند که به دلیل مسدود شدن مسیرهای منتهی به این فرودگاه توسط حامیان حزب‌الله، تمامی پروازها در صبح روز یکشنبه به حالت تعلیق درآمده است.",
+"این توقف پروازی که از ساعت ۶ صبح تا ۱۲ ظهر به وقت محلی اعمال شده، به دلیل ناتوانی خدمه پرواز و کارکنان فرودگاه برای رسیدن به محل کار خود در پی تداوم اعتراضات ضد دولتی صورت گرفته است."
+],
+"fingerprint": "36c5dcbf6e4181c90e263f20cc6b555e0dba58d13a71d6c468ec3a935b92c736"
+},
+{
+"id": "07dc10339695",
+"source": "Al-Monitor",
+"fa_title": "تشدید ناآرامی‌ها در تل‌آویو و درگیری معترضان با پلیس",
+"paras": [
+"در پی فراخوان بنیامین نتانیاهو، نخست‌وزیر پیشین اسرائیل برای اعتراض علیه دولت جدید، تجمعات در تل‌آویو به خشونت کشیده شد. معترضان با مسدود کردن بزرگراه‌های اصلی و برافروختن آتش، با نیروهای پلیس درگیر شدند.",
+"پلیس اسرائیل اعلام کرد که معترضان با عبور از موانع امنیتی، به سمت نیروهای پلیس مواد محترقه پرتاب کرده‌اند. گادی آیزنکوت، نخست‌وزیر اسرائیل، ضمن محکوم کردن این اقدامات، آن را تهدیدی مستقیم برای ثبات جامعه خواند و وعده برخورد قاطع داد.",
+"یائیر گولان، وزیر امنیت عمومی، قرار است روز یکشنبه جلسه‌ای اضطراری با آیزنکوت برای بررسی افزایش خشونت‌ها و تلاش برای «لینچ» در سراسر کشور برگزار کند. نتانیاهو با وجود دعوت به پرهیز از خشونت، همچنان به انتقادات تند خود علیه دولت جدید ادامه می‌دهد."
+],
+"fingerprint": "1627bb30414f0c323c6f4ef1a848d8d6ab724d620b6000f8c103fa68a492e313"
+},
+{
+"id": "f619a61ada3c",
+"source": "Al Jazeera",
+"fa_title": "توقیف ۱.۲ تن مواد مخدر در عملیات دریایی مکزیک در اقیانوس آرام",
+"paras": [
+"نیروهای دریایی مکزیک در یک عملیات گشت‌زنی در اقیانوس آرام، موفق به کشف و ضبط ۱.۲ تن مواد مخدر از نوع کوکائین شدند. این محموله در فاصله ۶۳۰ کیلومتری جنوب غربی پورتو چیاپاس شناسایی و توقیف شد.",
+"دولت مکزیک ارزش این محموله را حدود ۱۶ میلیون دلار برآورد کرده و آن را ضربه‌ای اقتصادی به گروه‌های سازمان‌یافته جنایی دانسته است. این عملیات در حالی انجام شد که ایالات متحده فشارهای خود را بر کشورهای آمریکای لاتین برای اتخاذ رویکرد نظامی علیه قاچاق مواد مخدر افزایش داده است.",
+"کلودیا شینبام، رئیس‌جمهور مکزیک، بر تداوم حملات هدفمند علیه گروه‌های جنایی تأکید کرده است. با این حال، منتقدان هشدار می‌دهند که این رویکرد نظامی‌گرایانه ممکن است به افزایش خشونت‌ها و سوءاستفاده نیروهای امنیتی منجر شود، بدون آنکه تأثیر پایداری بر کاهش جریان مواد مخدر به ایالات متحده داشته باشد."
+],
+"fingerprint": "b030539cba4522864a97dcd91551dadf7da67b53e4a52d06d197f533469ad3dc"
 }
 ],
 "uncertain": [
@@ -4043,9 +4032,9 @@
 }
 ],
 "sent_times": [
-1798318871.4581802,
-1798318873.8316891,
-1798318876.1931372
+1798320669.282709,
+1798320671.8637185,
+1798320674.4457366
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
