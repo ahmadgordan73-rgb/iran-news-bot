@@ -1,18 +1,5 @@
 {
 "seen": {
-"c09d7f9b61eb": 1797990355.2999375,
-"1299cfc1e4f4": 1797991261.269217,
-"8191a7916953": 1797991261.2692196,
-"5e39a2162c42": 1797991261.269221,
-"823956b5b872": 1797991261.2692232,
-"8de40e3d4565": 1797991261.2692244,
-"d35e1972c1d2": 1797991261.2692263,
-"f6fa24c1c001": 1797991261.2692351,
-"1bb8b7d713fa": 1797991266.3134067,
-"a1605d5fff68": 1797991266.3134086,
-"d9daf04ba966": 1797991266.3134089,
-"f36af494dae1": 1797991266.3134098,
-"646bde56db6d": 1797991266.3134103,
 "aab4993ca3ee": 1797992151.032032,
 "9d703fb8480c": 1797992151.032033,
 "cd32eda75427": 1797992151.0320334,
@@ -2616,12 +2603,15 @@
 "e099f3a6d79f": 1798249541.3432767,
 "035e42bbc735": 1798249545.703506,
 "ba9c09f228c2": 1798249545.7035067,
-"b11f8a71fa22": 1798249545.7035074
+"b11f8a71fa22": 1798249545.7035074,
+"56bf3aaebcad": 1798250464.4005818,
+"99bb21fcc2bf": 1798250464.4005837,
+"d7c8bdb23c6d": 1798250464.4005842,
+"221cc1d74cda": 1798250464.400585
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Japan boosts five-year spending on US troops to record $10.25bn",
 "Ukraine’s new $4,300 drone aims to replace China’s DJI Mavic",
 "Sudan’s military says RSF crossed border from Ethiopia and fighting continues",
 "Ukrainian firm offers U.S. ammo-free counter-drone training",
@@ -2680,11 +2670,12 @@
 "Netanyahu's parting gift: A defense budget out of control",
 "Israeli military officer tells class to shoot four-year-old children",
 "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-"About 48 percent of Gaza households went to bed hungry once in October, WFP says"
+"About 48 percent of Gaza households went to bed hungry once in October, WFP says",
+"Police said set to double presence at Tel Aviv anti-government rally, expecting another night of violence"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 44,
+"gemini-3.1-flash-lite": 46,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 12,
 "gemini-3.5-flash-lite": 41,
@@ -2717,17 +2708,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "d892a6483faa",
-"source": "Al Jazeera",
-"fa_title": "افزایش بی‌سابقه بودجه پنج‌ساله ژاپن برای میزبانی از نیروهای آمریکایی",
-"paras": [
-"دولت ژاپن بودجه پنج‌ساله میزبانی از نیروهای نظامی آمریکا برای سال‌های ۲۰۲۷ تا ۲۰۳۱ را به رکورد ۱.۶۶ تریلیون ین (۱۰.۲۵ میلیارد دلار) افزایش داد. این رقم نشان‌دهنده رشد بیش از ۵۰ درصدی سهم توکیو نسبت به دوره پنج‌ساله قبل است.",
-"این تصمیم در پی تصویب بودجه دفاعی رکوردشکن ژاپن برای سال ۲۰۲۷ اتخاذ شد. وزیر امور خارجه ژاپن با اشاره به چالش‌های امنیتی منطقه، حفظ حضور پایدار نظامی آمریکا و تقویت توان بازدارندگی ائتلاف توکیو-واشنگتن را ضروری دانست.",
-"افزایش این بودجه که هزینه‌های نگهداری، خدمات عمومی و حقوق پرسنل ژاپنی پایگاه‌های آمریکا را پوشش می‌دهد، پس از ماه‌ها مذاکره به دست آمد. این طرح همچنین شامل تامین مالی ساخت مقر جدید نیروهای آمریکایی در ژاپن بین سال‌های ۲۰۳۰ تا ۲۰۳۴ است."
-],
-"fingerprint": "cf309fe50381e9cdc0d08914c1a9d79c5e0b6ed42e2186926595b9ddeb72cdff"
-},
 {
 "id": "f76b5e07c5fe",
 "source": "Defence Blog",
@@ -3350,6 +3330,16 @@
 "سازمان‌های بین‌المللی تأکید دارند که تداوم حملات روزانه به مناطق مسکونی، علاوه بر تلفات انسانی و تخریب زیرساخت‌ها، دسترسی نهادهای امدادی به غیرنظامیان نیازمند را به‌شدت دشوار کرده و وضعیت بحرانی غزه را وخیم‌تر ساخته است."
 ],
 "fingerprint": "6d1f6a73c92cfd9a7fbaf8186d2c33b35c9b495fdc994fbe82b14dc72c226e6a"
+},
+{
+"id": "221cc1d74cda",
+"source": "Times of Israel",
+"fa_title": "افزایش دو برابری نیروهای پلیس در تل‌آویو برای مقابله با معترضان",
+"paras": [
+"پلیس اسرائیل اعلام کرد که در آستانه برگزاری تجمع ضد دولتی در تل‌آویو، حضور نیروهای خود را به دو برابر افزایش می‌دهد. گزارش‌ها حاکی از آن است که حدود ۲ هزار نیروی پلیس برای کنترل این تجمع مستقر خواهند شد.",
+"فرماندهی پلیس با هدف جلوگیری از پرتاب اشیاء توسط معترضان، قصد دارد ارتفاعات مشرف به محل تجمع را تحت کنترل بگیرد. همچنین درخواست‌هایی برای ممنوعیت پوشاندن صورت در جریان این تظاهرات مطرح شده است."
+],
+"fingerprint": "a5890e0f95dc37a2807747b81e74d87e791a207c7f4b6ecb82bee2193bb9197e"
 }
 ],
 "uncertain": [
@@ -4101,9 +4091,7 @@
 }
 ],
 "sent_times": [
-1798248660.5021822,
-1798249548.7165005,
-1798249551.1220741
+1798250531.657981
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
