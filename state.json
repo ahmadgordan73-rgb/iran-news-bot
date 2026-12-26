@@ -1,23 +1,5 @@
 {
 "seen": {
-"0f820ab5e9f3": 1798053344.6776433,
-"c6e57a6ef8e5": 1798053344.6777248,
-"055a27f6fefc": 1798053344.6777267,
-"13d1e2f04801": 1798053351.441297,
-"bbbf882c4c78": 1798053351.4412982,
-"c086bd840954": 1798053351.4412987,
-"c3f1edcf4e03": 1798053351.4412992,
-"a03370123873": 1798053351.4413002,
-"0a24e84e5860": 1798053351.441301,
-"708d203ac066": 1798053351.4413016,
-"106514934e1a": 1798053351.441302,
-"d1a7a90e807e": 1798053351.441303,
-"73e57702887d": 1798053351.4413035,
-"c598f3cb9329": 1798053351.4413047,
-"9fbce89da4f8": 1798053351.4413052,
-"89218a79f9cf": 1798053351.4413059,
-"366a1577df83": 1798053351.441306,
-"cfefa1dec4cc": 1798053351.4413064,
 "c85431d8b20f": 1798054252.091336,
 "59af207e6b43": 1798054252.0913904,
 "c250987849f1": 1798054252.092952,
@@ -2454,7 +2436,13 @@
 "9f5d0b7daa88": 1798311725.4321067,
 "7f1dcdbbf043": 1798311725.432107,
 "9c5e34415569": 1798311725.4321074,
-"d016462d2555": 1798311725.432108
+"d016462d2555": 1798311725.432108,
+"236ae4a55d88": 1798312538.995462,
+"c41b4695eba3": 1798312538.9956799,
+"48bf71ab2064": 1798312557.6435966,
+"26b81a565fbb": 1798312557.643598,
+"7e719c6b67bc": 1798312557.6435986,
+"914a6acc6f11": 1798312557.643599
 },
 "pending": [
 {
@@ -2630,6 +2618,60 @@
 "added": 1798311725.4320996,
 "rank": 1,
 "priority": "normal"
+},
+{
+"id": "48bf71ab2064",
+"url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+"title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+"summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+"ts": 1798311839,
+"date_verified": true,
+"img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+"source": "BBC News",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1798312557.6435857,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "7e719c6b67bc",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-freed-palestinian-prisoner-gaza-strike-reports-say",
+"title": "Israel kills freed Palestinian prisoner in Gaza strike, reports say",
+"summary": "Israel kills freed Palestinian prisoner in Gaza strike, reports say Israel killed Shakib al-Awiwi, a freed Palestinian prisoner, in a strike on Gaza City, Al Jazeera reported, citing local sources. Originally from Hebron in the occupied West Bank, Awiwi was deported to Gaza after his release from an Israeli prison. He headed the Hamas office responsible for the occupied West Bank, based in Gaza, according to Al Jazeera. The Israeli army said earlier on Saturday that it had targeted a senior Hamas member in Gaza, without naming him. The Times of Israel cited an Israeli military source as saying the target was the head of Hamas’s West Bank headquarters.",
+"ts": 1798311714,
+"date_verified": true,
+"img": "",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1798312557.643591,
+"rank": 1,
+"priority": "normal"
+},
+{
+"id": "914a6acc6f11",
+"url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+"title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+"summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+"ts": 1798310652,
+"date_verified": true,
+"img": "",
+"source": "Al Jazeera",
+"country": "قطر",
+"lang": "انگلیسی",
+"added": 1798312557.6435933,
+"rank": 2,
+"priority": "normal",
+"update_of": "40f2a6e87c88",
+"previous_post": {
+"id": "40f2a6e87c88",
+"fa_title": "استفاده روسیه از موشک‌های بالستیک کره شمالی در حمله به نیروگاه کی‌یف",
+"paras": [
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین اعلام کرد که روسیه در حملات اخیر خود به یک نیروگاه برق در کی‌یف، از موشک‌های بالستیک ساخت کره شمالی استفاده کرده است.",
+"زلنسکی همچنین با استناد به اطلاعات دفاعی اوکراین، از آمادگی روسیه برای انجام حملات جدید پیش از آتش‌بس‌های توافق‌شده برای تعطیلات سال نو خبر داد."
+]
+}
 }
 ],
 "ready": [
@@ -2834,7 +2876,7 @@
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 51,
+"gemini-3.1-flash-lite": 52,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
