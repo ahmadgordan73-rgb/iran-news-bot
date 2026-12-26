@@ -1,13 +1,5 @@
 {
 "seen": {
-"9afa1bd91fef": 1798002071.84155,
-"f13a80765147": 1798002071.8415518,
-"c6a6aee1304e": 1798002071.841553,
-"f1ea774dc797": 1798002071.8415532,
-"77f288bda22a": 1798002940.5213943,
-"7cbeff3c0edf": 1798002943.0168085,
-"9bef94db1ad0": 1798002943.0168097,
-"5b6ea2a7faf2": 1798002943.0168104,
 "0df292c37b01": 1798003861.7492838,
 "e4685544fedc": 1798003861.749285,
 "fb3f12de3bfb": 1798004745.5910637,
@@ -2608,12 +2600,14 @@
 "3fbf598547b5": 1798261262.080939,
 "898450d78056": 1798261262.0809407,
 "a277cd1af3bb": 1798261269.6449962,
-"d9a66e5772d0": 1798261269.6449978
+"d9a66e5772d0": 1798261269.6449978,
+"fad8d6f33ae3": 1798262147.7315533,
+"614765f9d071": 1798262147.731554,
+"bf10a6de565a": 1798262147.7315545
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"UK defense company to get RAPTOR 6×6 autonomous vehicle",
 "Russia accuses Ukraine of violating Christmas truce over 3,000 times",
 "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
 "Israel to open Morocco consulate in disputed Western Sahara, Yair Lapid says",
@@ -2672,11 +2666,12 @@
 "Turkey's entry into Syrian air defense could threaten Israel's air superiority - report",
 "Shin Bet reportedly arrests suspect planning to assassinate senior public official",
 "Russia bombards Ukrainian capital with ballistic missiles minutes after cease-fire ends",
-"'Your vote showed you are repulsed by Zionists': IRGC Christmas message to Americans"
+"'Your vote showed you are repulsed by Zionists': IRGC Christmas message to Americans",
+"Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 63,
+"gemini-3.1-flash-lite": 65,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 12,
 "gemini-3.5-flash-lite": 41,
@@ -2709,17 +2704,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "0a0ce14b6164",
-"source": "Defence Blog",
-"fa_title": "تحویل خودروی خودمختار ۶ چرخ راپتور به یک شرکت دفاعی در بریتانیا",
-"paras": [
-"خودروی خودمختار و بدون راننده ۶ چرخ راپتور آماده تحویل به یک شرکت بین‌المللی دفاعی مستقر در بریتانیا است. این خودرو برای پشتیبانی پیاده‌نظام و حمل موادی مانند مهمات و آب در زمین‌های ناهموار طراحی شده است.",
-"خودروی راپتور قادر به حمل ۱۰۰۰ کیلوگرم بار و یدک‌کشی دو برابر وزن خود است. موتور الکتریکی این وسیله با یک ژنراتور دیزلی پشتیبانی می‌شود که برد آن را به حدود ۱۵۰ کیلومتر می‌رساند و توانایی پیمایش بیش از ۲۰ کیلومتر تنها با توان باتری را دارد.",
-"این خودرو قابلیت هدایت از راه دور، حرکت خودکار یا تعقیب نیروها را دارد و پیشتر نسخه‌هایی از آن توسط ارتش بریتانیا و ارتش آمریکا برای آزمایش‌های لوگستیکی و عملیاتی سفارش داده شده‌اند."
-],
-"fingerprint": "0ccf91c955d325043b709ffcda5aad9628a3cdfa4900188b136e13405df4345d"
-},
 {
 "id": "c458325d9615",
 "source": "Arab News",
@@ -3343,6 +3327,16 @@
 "سپاه پاسداران همچنین با اشاره به آنچه «بن‌بست کاخ سفید» در آغاز عملیات نظامی جدید علیه ایران خواند، تأکید کرد که تنها راه پایان دادن به درگیری‌ها در منطقه، دست کشیدن دولت‌های غربی از حمایت‌های بی‌قید و شرط از اسرائیل است. این پیام با فراخوان برای همکاری جهت تغییر رویکرد نخبگان حاکم در غرب نسبت به اسرائیل پایان یافته است."
 ],
 "fingerprint": "d78fe844f1bca25931d799bb026c4a3d272534881bb649d5f4dd4e2d19678cbe"
+},
+{
+"id": "614765f9d071",
+"source": "Al Jazeera",
+"fa_title": "روایت یک زن فلسطینی از تعرض نظامیان صهیونیست در جریان یورش به خانه‌اش",
+"paras": [
+"سهام طنطاش، شهروند فلسطینی در گفت‌وگویی اختصاصی با شبکه الجزیره، جزئیات تکان‌دهنده‌ای از یورش نظامیان ارتش اسرائیل به منزلش را بازگو کرد. او تأکید کرد که سربازان صهیونیست در جریان این حمله، علاوه بر ضرب و شتم وی، رفتارهای تحقیرآمیزی از جمله گرفتن عکس سلفی با او پس از تعرض را مرتکب شده‌اند.",
+"این روایت که ابعاد تازه‌ای از رفتارهای نیروهای اشغالگر در خانه‌های فلسطینیان را برملا می‌کند، بار دیگر انتقادات گسترده‌ای را نسبت به نقض حقوق بشر و هتک حرمت غیرنظامیان توسط ارتش اسرائیل در جریان عملیات‌های نظامی برانگیخته است."
+],
+"fingerprint": "c53a5cde1e722eb3b758e727cea94cbb6ed9e96a0fd27f411a99e1b0cf47944d"
 }
 ],
 "uncertain": [
@@ -4093,7 +4087,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798262150.0537345
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
