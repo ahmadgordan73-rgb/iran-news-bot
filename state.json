@@ -1,21 +1,5 @@
 {
 "seen": {
-"7e597994c8bc": 1798067745.0247214,
-"6a30f94fa2b8": 1798067745.0247226,
-"ee87f1351764": 1798067745.0247233,
-"1cd44f4be2bc": 1798067745.024724,
-"31c1c3ae05ea": 1798067745.0247242,
-"05b2ee4114bf": 1798068654.321966,
-"0ef06b4390f4": 1798068654.3230898,
-"ce2b3bacf3fd": 1798068658.7092278,
-"75d7d2606ac2": 1798068658.709229,
-"cc76ab73c09c": 1798068658.7092297,
-"7bf2dc9fe84b": 1798068658.7092304,
-"0a299448f4b9": 1798068658.7092307,
-"452ba35758ba": 1798068658.7092314,
-"d0faa9ebba3e": 1798068658.7092316,
-"966eef21d65c": 1798068658.709232,
-"7b73c153787b": 1798068658.709233,
 "5412038542bf": 1798069545.6775615,
 "2252e0b939a6": 1798069545.6775649,
 "d4dfcf631718": 1798069545.6775665,
@@ -2438,36 +2422,21 @@
 "4059db7b3624": 1798326942.6054802,
 "244e2b89fe3c": 1798326942.6054816,
 "9bdf04de58de": 1798326942.6054823,
-"511f135f0198": 1798326942.6054828
+"511f135f0198": 1798326942.6054828,
+"7c3f72a2fced": 1798327864.2946613,
+"ee3bac2870b2": 1798327864.2947304,
+"5c1b84cb220d": 1798327864.2947319,
+"6c723ac8da72": 1798327864.2948365,
+"66423fc7d494": 1798327870.0755937,
+"f163061b81bb": 1798327870.0755959,
+"cbb95c6a819b": 1798327870.0755963,
+"c4999bcc7b72": 1798327870.0755966,
+"fed2cf525723": 1798327870.0755968,
+"42972f59f580": 1798327870.0755975
 },
 "pending": [],
-"ready": [
-{
-"id": "ec2755facd68",
-"url": "https://www.arabnews.com/world/dominican-republic-seizes-fuel-shipment-bound-for-cuba-3017879",
-"title": "Dominican Republic seizes fuel shipment bound for Cuba",
-"summary": "SANTO DOMINGO: The Dominican Republic, with the support of the United States, has seized a vessel carrying fuel to Cuba, the Industry Ministry said Saturday as Washington stepped up pressure on the island. The seizure came amid a diesel shortage in Cuba that has hampered the country’s economy and caused lengthy power outages since the beginning of the year. Dominican authorities seized a cargo of 10 containers containing 70,200 gallons, or 265,000 liters, of diesel, according to the ministry.",
-"ts": 1798319220.0,
-"date_verified": true,
-"img": "",
-"source": "Arab News",
-"country": "عربستان",
-"lang": "انگلیسی",
-"added": 1798319746.1464784,
-"rank": 3,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "توقیف محموله سوخت ارسالی به کوبا توسط جمهوری دومینیکن",
-"paras": [
-"وزارت صنعت جمهوری دومینیکن اعلام کرد که با حمایت ایالات متحده، یک کشتی حامل سوخت که عازم کوبا بود را توقیف کرده است. این اقدام در بحبوحه کمبود شدید گازوئیل در کوبا صورت می‌گیرد.",
-"بر اساس بیانیه این وزارتخانه، ۱۰ کانتینر حاوی بیش از ۲۶۵ هزار لیتر گازوئیل در این عملیات ضبط شده است. این توقیف در حالی انجام می‌شود که واشنگتن فشارهای اقتصادی خود بر دولت کوبا را افزایش داده است."
-],
-"format_version": 3,
-"short_format": true
-}
-],
+"ready": [],
 "posted_titles": [
-"Iran risks regional escalation as Iraq moves to dismantle its Kataib Hezbollah proxy - analysis",
 "Japan agrees in principle to raise US troop-hosting payments by 57%",
 "Ethiopia rejects Sudan’s accusations of supporting RSF attacks",
 "Military helicopter crash in South Sudan kills 15",
@@ -2526,11 +2495,12 @@
 "Judge Blocks Trump’s Effort To Pause Ruling Against Transgender Troop Ban",
 "Iraq tightens security after Kataeb Hezbollah embassy warning",
 "Over 100 Palestinians killed since 'Dahieh Doctrine' general Eisenkot took office",
-"Iraq vows 'iron fist' response to pro-Iran group threats"
+"Iraq vows 'iron fist' response to pro-Iran group threats",
+"Dominican Republic seizes fuel shipment bound for Cuba"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 74,
+"gemini-3.1-flash-lite": 75,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2562,17 +2532,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "c5e75f848388",
-"source": "Jerusalem Post",
-"fa_title": "تشدید تنش‌ها در عراق؛ دولت بغداد در پی انحلال گردان‌های کتائب حزب‌الله",
-"paras": [
-"دولت عراق در ادامه تلاش‌ها برای اعمال حاکمیت و مهار شبه‌نظامیان، در ماه دسامبر دستور انحلال سه تیپ از گروه کتائب حزب‌الله را صادر کرد. این اقدام با واکنش تند ایران و حملات تلافی‌جویانه به نفت‌کش‌های عراقی مواجه شده است.",
-"تحلیل‌ها نشان می‌دهد که تهران با استفاده از این گروه به عنوان بازوی نیابتی خود، در حال آزمودن محدودیت‌های حاکمیتی بغداد و تحریک برای ایجاد یک بحران منطقه‌ای است. هدف از این اقدامات، جلوگیری از خلع سلاح سایر گروه‌های شبه‌نظامی و ایجاد چالش برای حضور احتمالی نیروهای آمریکایی است.",
-"کتائب حزب‌الله که از دو دهه پیش فعال است، اکنون با تهدید سفارت آمریکا و حملات فرامرزی، تقابل مستقیم با دولت مرکزی را انتخاب کرده است. این گروه پیش‌تر نیز در عملیات‌های متعددی علیه منافع کشورهای منطقه و نیروهای آمریکایی نقش داشته است."
-],
-"fingerprint": "1a9c7c38838a8bc53486f147ed6baeb74c4d0bcd8c3aefd849ab85c8a3205870"
-},
 {
 "id": "92e52ee24961",
 "source": "Euronews",
@@ -3180,6 +3139,16 @@
 "این تنش‌ها پس از آن بالا گرفت که ابومجاهد الاساف، مسئول امنیتی کتائب حزب‌الله، از شهروندان خواست به دلیل بازداشت اعضای این گروه توسط دولت، از سفارت آمریکا فاصله بگیرند و همزمان تهدیدهایی را علیه بانک الجنوب و شرکت‌های وابسته به نخست‌وزیر مطرح کرد. در همین حال، وزیر امور خارجه ایران در تماس با همتای عراقی خود، خواستار خویشتنداری طرفین شد."
 ],
 "fingerprint": "23070c3278e7889b2c4d067524f4104192ffdc1efe880f7e9bb30adbb3e393bc"
+},
+{
+"id": "ec2755facd68",
+"source": "Arab News",
+"fa_title": "توقیف محموله سوخت ارسالی به کوبا توسط جمهوری دومینیکن",
+"paras": [
+"وزارت صنعت جمهوری دومینیکن اعلام کرد که با حمایت ایالات متحده، یک کشتی حامل سوخت که عازم کوبا بود را توقیف کرده است. این اقدام در بحبوحه کمبود شدید گازوئیل در کوبا صورت می‌گیرد.",
+"بر اساس بیانیه این وزارتخانه، ۱۰ کانتینر حاوی بیش از ۲۶۵ هزار لیتر گازوئیل در این عملیات ضبط شده است. این توقیف در حالی انجام می‌شود که واشنگتن فشارهای اقتصادی خود بر دولت کوبا را افزایش داده است."
+],
+"fingerprint": "6694b9313d24d299e3a4a9117231f4bf60e587c330f62ee32a7a931919a56896"
 }
 ],
 "uncertain": [
@@ -3943,9 +3912,7 @@
 }
 ],
 "sent_times": [
-1798326067.977954,
-1798326070.3604898,
-1798326072.738872
+1798327870.6919012
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
