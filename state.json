@@ -1,10 +1,5 @@
 {
 "seen": {
-"b4d2e71bddf7": 1797988542.3419795,
-"6f1febe3a58f": 1797988542.3421648,
-"d4c91d6176dd": 1797988544.7771852,
-"06878c013985": 1797988544.777187,
-"bda235693d37": 1797988544.7771883,
 "e927fd4ad852": 1797989450.6576514,
 "e099f3a6d79f": 1797989450.657655,
 "ff36223c2637": 1797989450.6577485,
@@ -2615,12 +2610,16 @@
 "b5c8d942cae8": 1798245059.548204,
 "6dc1efb9db5f": 1798245945.3450935,
 "d03fbed756ba": 1798246875.7016244,
-"ed7088f2c6b0": 1798246875.7016258
+"ed7088f2c6b0": 1798246875.7016258,
+"4b285f7087b2": 1798247739.9048457,
+"1d47b9a07f37": 1798247742.8598316,
+"80912da7a0c9": 1798247742.8598325,
+"12d15ce42b76": 1798247742.8598328,
+"0a0feb208410": 1798247742.859833
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"China stocks log worst week in two months as tighter US chip curbs hit sentiment",
 "KAAN-1 stealth fighter makes first flight near Ankara",
 "Tamir Nimrodi abducted alive on Oct. 7, killed 2 days later in Israeli strike, IDF confirms",
 "China's amb. signals Beijing's interest in joining potential Gaza reconstruction project - report",
@@ -2679,11 +2678,12 @@
 "Saudi Arabia, Egypt, Jordan, UAE condemn drone attacks on Kuwait",
 "Powerful Iran-backed Iraqi militia claims Thursday drone attack on Kuwait",
 "Over 130 former Israeli lawmakers condemn anti-Arab pogroms",
-"Israeli soldier faces war crimes complaint in Argentina over southern Lebanon devastation"
+"Israeli soldier faces war crimes complaint in Argentina over southern Lebanon devastation",
+"Netanyahu's parting gift: A defense budget out of control"
 ],
 "usage": {
 "day": "2026-12-25",
-"gemini-3.1-flash-lite": 38,
+"gemini-3.1-flash-lite": 40,
 "gemini-3.6-flash": 9,
 "gemini-3.5-flash": 12,
 "gemini-3.5-flash-lite": 41,
@@ -2716,16 +2716,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "12ad0f4917df",
-"source": "Arab News",
-"fa_title": "سقوط شاخص بورس چین در پی تشدید محدودیت‌های تراشه‌ای آمریکا",
-"paras": [
-"بازار سهام چین بدترین هفته خود را در دو ماه اخیر تجربه کرد و شاخص سی‌اس‌آی ۳۰۰ با کاهش ۰.۷ درصدی به نزدیکی پایین‌ترین سطح خود در ۱۸ ماه گذشته رسید. این افت شدید ناشی از تشدید محدودیت‌های ایالات متحده بر دسترسی چین به تراشه‌های پیشرفته است که فضای منفی بر بازار حاکم کرده است.",
-"این واکنش بازار در حالی رخ می‌دهد که تنش‌های تجاری و فناوری میان واشنگتن و پکن بر سر کنترل صادرات تراشه‌های پیشرفته، نگرانی سرمایه‌گذاران را نسبت به چشم‌انداز اقتصادی چین افزایش داده است."
-],
-"fingerprint": "9b2d33e2087b5966a645fde90704902413c1f7c8fd7f4076f9c009aac4d98194"
-},
 {
 "id": "a8f6d523b2c8",
 "source": "Defence Blog",
@@ -3348,6 +3338,16 @@
 "دیاب ابوجاهجاه، مدیرکل بنیاد هند رجب، با تأکید بر اینکه این سرباز خود با افتخار از اقداماتش مستندسازی کرده است، اعلام کرد که این نخستین پرونده از سلسله شکایاتی است که این بنیاد علیه نظامیان و افسران اسرائیلی مسئول در تخریب مناطق لبنان دنبال خواهد کرد."
 ],
 "fingerprint": "189864d35f6d0cebe6ed86219931a8c51ab5aee4a3cf377950cfa8323892aa30"
+},
+{
+"id": "1d47b9a07f37",
+"source": "Haaretz",
+"fa_title": "نگرانی از وضعیت بودجه نظامی اسرائیل در آستانه دیدار آیزنکوت و ترامپ",
+"paras": [
+"گزارش‌ها حاکی از آن است که گادی آیزنکوت، رئیس سابق ستاد کل ارتش اسرائیل، در حالی که در تلاش برای مدیریت هزینه‌های نظامی است، تاکنون از اتخاذ تصمیمات دشوار در این زمینه خودداری کرده است. این وضعیت در شرایطی رخ می‌دهد که اقتصاد اسرائیل با فشارهای فزاینده‌ای برای کنترل هزینه‌های دفاعی روبروست.",
+"در همین حال، دیدار اخیر گادی آیزنکوت با دونالد ترامپ، رئیس‌جمهور منتخب آمریکا، در محافل رسانه‌ای به عنوان نخستین گام در تعاملات جدید میان این دو چهره توصیف شده است. تحلیلگران این نشست را نشانه‌ای از تلاش برای هماهنگی‌های اولیه در حوزه‌های امنیتی و اقتصادی می‌دانند."
+],
+"fingerprint": "aa3e1cc2b25a51610e8b9fcbacc4e127371e7081971f5efe37f84f51254a0ec4"
 }
 ],
 "uncertain": [
@@ -4099,7 +4099,8 @@
 }
 ],
 "sent_times": [
-1798246878.1355865
+1798246878.1355865,
+1798247745.0034225
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
