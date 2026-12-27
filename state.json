@@ -1,9 +1,5 @@
 {
 "seen": {
-"92d16dbc7b1f": 1798103742.18672,
-"72da614823f2": 1798103743.4561625,
-"1a6e05f6daab": 1798103743.4561644,
-"15be24c77e31": 1798103743.4561648,
 "f0511719bab6": 1798104657.2009673,
 "f817ad225fb2": 1798104657.2009687,
 "18109e5d4134": 1798104657.2009692,
@@ -2409,12 +2405,44 @@
 "cff86b0dfca7": 1798362058.2080712,
 "a2ec9842534b": 1798362070.278277,
 "2f41a75f4c64": 1798362070.2782779,
-"6529f9afe57e": 1798362070.278279
+"6529f9afe57e": 1798362070.278279,
+"f21515c8c328": 1798362941.8606524,
+"5727cdfbdc0b": 1798362941.8606548,
+"b80886d675a3": 1798362944.55116,
+"a197c77925f3": 1798362944.5511613,
+"c95f5711f399": 1798362944.5511618,
+"7d5afc2c031f": 1798362944.5511625,
+"cbacdc0263ba": 1798362944.5511627,
+"9bc2c38066e8": 1798362944.5511637
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "a197c77925f3",
+"url": "https://defence-blog.com/lithuanian-firm-says-it-built-countrys-first-shahed-type-drone/",
+"title": "Lithuanian firm says it built country’s first Shahed-type drone",
+"summary": "A car races down a runway in Lithuania with a delta-wing drone riding in a cradle on its roof, and seconds later the aircraft lifts away and climbs over the forest in test footage released by its maker, which calls it the first Shahed-type drone built in the country. The aircraft is the Nocturn NO-02, […]",
+"ts": 1798362404,
+"date_verified": true,
+"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_017.jpg",
+"source": "Defence Blog",
+"country": "اوکراین",
+"lang": "انگلیسی",
+"added": 1798362944.5511575,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "ساخت نخستین پهپاد انتحاری لیتوانیایی با الگوبرداری از طراحی شاهد",
+"paras": [
+"شرکت لیتوانیایی AForce از ساخت پهپاد انتحاری جدید خود با نام Nocturn NO-02 خبر داد که طراحی آن مشابه پهپاد ایرانی شاهد-۱۳۶ است. این پهپاد با وزن برخاست ۲۰۰ کیلوگرم، دارای برد عملیاتی ۱۵۰۰ کیلومتر و توانایی حمل ۵۰ کیلوگرم محموله انفجاری است و از یک موتور پیستونی ۵۵۰ سی‌سی بهره می‌برد.",
+"در آزمایش‌های صورت‌گرفته، این پهپاد از روی یک خودروی در حال حرکت پرتاب شد، اما شرکت سازنده اعلام کرده است که در ژانویه ۲۰۲۷ آزمایش‌های پرتاب با کمک راکت (بوستر) را برای عملیاتی‌سازی نهایی انجام خواهد داد. این پهپاد از سیستم‌های ناوبری GPS و حسگرهای اینرسی با آنتن‌های ضد جمینگ استفاده می‌کند.",
+"مقامات نظامی لیتوانی از پروازهای آزمایشی این پهپاد در سایت‌های نظامی بازدید کرده‌اند. این کشور پس از مشاهده پهپادهای مشابه در نزدیکی مرزهای خود با بلاروس، به دنبال تقویت توان دفاعی و تهاجمی خود از طریق بومی‌سازی فناوری‌های پرسه زن و انتحاری است."
+],
+"format_version": 3,
+"short_format": false
+}
+],
 "posted_titles": [
-"Settlers again invade Palestinian family's home despite IDF ban amid wave of West Bank attacks",
 "Gulf states condemn Riyadh missile attack that killed two women",
 "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
 "US Navy ship spotted off Cuba as fears of military strike mount",
@@ -2473,11 +2501,12 @@
 "Russian Il-96 skirts Europe on flight after U.S. trip",
 "Lebanon’s President Aoun condemns Israeli strikes that targeted Hezbollah",
 "Tanker struck by unknown projectile off Saudi Arabia",
-"Israeli military says it will strike Hezbollah in Bekaa after killing group's commander"
+"Israeli military says it will strike Hezbollah in Bekaa after killing group's commander",
+"Belgian minister wants old U.S. engines for Ukraine’s F-16s"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 7,
+"gemini-3.1-flash-lite": 9,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1
 },
@@ -2504,16 +2533,6 @@
 "flash": "gemini-3.8-flash"
 },
 "posted_events": [
-{
-"id": "9e730ce746ad",
-"source": "Haaretz",
-"fa_title": "یورش مجدد شهرک‌نشینان به خانه یک خانواده فلسطینی در کرانه باختری",
-"paras": [
-"با وجود دستور نظامی ارتش اسرائیل مبنی بر ممنوعیت ورود اسرائیلی‌ها به منطقه، شهرک‌نشینان مجدداً به خانه خانواده طوباسی در روستای جالود در کرانه باختری یورش بردند.",
-"این حادثه در حالی رخ داد که فلسطینی‌ها گزارش‌هایی از افزایش خشونت‌های شهرک‌نشینان در نقاط مختلف کرانه باختری طی تعطیلات آخر هفته ارائه کرده‌اند."
-],
-"fingerprint": "4c0ed85a56eae93e21894d109c1819d9b52943d72acd67e927b2effea0e6ffe4"
-},
 {
 "id": "c47d96cf98ff",
 "source": "Middle East Eye",
@@ -3125,6 +3144,17 @@
 "در پی این حادثه، ارتش اسرائیل از ساکنان شهر نبی‌شیت در دره بقاع خواست تا برای تخلیه آماده شوند و اعلام کرد که زیرساخت‌های حزب‌الله در این منطقه را هدف قرار خواهد داد. در همین حال، حزب‌الله تحصن خود در فرودگاه بیروت را برای برگزاری مراسم تشییع پیکر این فرمانده به حالت تعلیق درآورد."
 ],
 "fingerprint": "b0d5d82be39358b22cb180b4fa13280462cf2276fc4b8b994d312e7eb606056e"
+},
+{
+"id": "b80886d675a3",
+"source": "Defence Blog",
+"fa_title": "پیشنهاد وزیر دفاع بلژیک برای تامین قطعات جنگنده‌های اف-۱۶ اوکراین از انبارهای آمریکا",
+"paras": [
+"تئو فرانکن، وزیر دفاع بلژیک، خواستار خرید موتورهای جنگنده‌های بازنشسته اف-۱۶ و اف-۱۵ آمریکا از پایگاه‌های نگهداری در آریزونا برای تعمیر ناوگان آسیب‌دیده اوکراین شد. او معتقد است کمبود جهانی قطعات یدکی، به‌ویژه برای مدل‌های قدیمی بلوک ۱۵، مانع اصلی عملیاتی ماندن این جنگنده‌ها در اوکراین است.",
+"طبق گزارش‌ها، خلبانان اوکراینی به دلیل کمبود موشک‌های هوا به هوا، از توپ‌های داخلی جنگنده برای هدف قرار دادن پهپادهای روسی در فواصل نزدیک استفاده می‌کنند. این تاکتیک منجر به ورود قطعات و آوار ناشی از انفجار پهپادها به موتور جنگنده‌ها و آسیب جدی به آن‌ها می‌شود.",
+"شرکت بلژیکی Sabena Engineering که مسئولیت نگهداری جنگنده‌های اوکراینی را بر عهده دارد، اعلام کرده نیمی از هواپیماهای تحت تعمیر، به دلیل نبود موتور در انتظار قطعات هستند. وزیر دفاع بلژیک تأکید کرد که کشورهای اروپایی عضو ناتو باید برای خرید مشترک این قطعات از آمریکا با یکدیگر همکاری کنند تا از بن‌بست فعلی خارج شوند."
+],
+"fingerprint": "bf6f0a39f6b7d89754bfee6ef03397249cb09e09386d16b303dae17feb046e71"
 }
 ],
 "uncertain": [
@@ -3889,7 +3919,8 @@
 ],
 "sent_times": [
 1798362340.1864426,
-1798362342.720335
+1798362342.720335,
+1798362959.7784846
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
