@@ -1,12 +1,5 @@
 {
 "seen": {
-"49b302d60236": 1798111853.727005,
-"7b9833ba1f28": 1798111853.727016,
-"f30c79f607d4": 1798111853.7271416,
-"811644c8b5e0": 1798111855.8472002,
-"9882a88bf625": 1798111855.8472023,
-"63e43d12f32e": 1798111855.8472025,
-"75f181187f51": 1798111855.847203,
 "6a8be28eede9": 1798112743.9411697,
 "c5ac691161b3": 1798112743.9425921,
 "7e74db3217bb": 1798112745.0732214,
@@ -2408,12 +2401,23 @@
 "fd6b4d01ad99": 1798370150.9875813,
 "350918e26139": 1798370150.9875817,
 "4f0a33859f02": 1798370150.987583,
-"3f040e835028": 1798370150.9875834
+"3f040e835028": 1798370150.9875834,
+"cadf0ec380c4": 1798371052.1469524,
+"98ffa4ed04b8": 1798371052.147088,
+"2d7c13a22f37": 1798371052.14709,
+"895880fad34e": 1798371052.1470914,
+"1001b0e02e52": 1798371058.053407,
+"e09644432e42": 1798371058.053408,
+"b21de7c6c1c0": 1798371058.0534086,
+"53ad520c389d": 1798371058.0534089,
+"e56da260409a": 1798371058.053409,
+"a854ba9c927d": 1798371058.0534098,
+"249fd04e76e4": 1798371058.0534105,
+"0f5d9331a96d": 1798371058.053411
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israel says it killed head of Hamas' West Bank headquarters in Gaza strike",
 "Judge Blocks Trump’s Effort To Pause Ruling Against Transgender Troop Ban",
 "Iraq tightens security after Kataeb Hezbollah embassy warning",
 "Over 100 Palestinians killed since 'Dahieh Doctrine' general Eisenkot took office",
@@ -2472,11 +2476,12 @@
 "Israel kills Hezbollah chief of staff Bilal Abu Issa in air strike near Beirut",
 "Hussam Abu Safiya enters third year in Israeli detention",
 "Police seek to label violent Israeli settlers as 'crime group,' toughen punishment",
-"Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon"
+"Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
+"Hundred arrested, 31 police injured in Israel's anti-gov riots"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 18,
+"gemini-3.1-flash-lite": 20,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2505,16 +2510,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "87921b81be1f",
-"source": "Haaretz",
-"fa_title": "اسرائیل مدعی ترور مسئول دفتر کرانه باختری حماس در غزه شد",
-"paras": [
-"ارتش اسرائیل و سازمان اطلاعات داخلی این رژیم (شاباک) اعلام کردند که «شکیب عویوی»، رئیس دفتر کرانه باختری حماس، در حمله هوایی روز شنبه در نزدیکی شهر غزه کشته شده است.",
-"طبق ادعای منابع اسرائیلی، عویوی که در جریان تبادل اسرای سال ۲۰۱۱ آزاد شده بود، در طراحی و اجرای حملاتی که منجر به کشته شدن هفت غیرنظامی اسرائیلی شده، نقش داشته است."
-],
-"fingerprint": "29e0430767a8e6d767a08f077eaece61cef0570082ce7a2614d808c61789cb3f"
-},
 {
 "id": "0b73e1901b8a",
 "source": "Forbes",
@@ -3121,6 +3116,16 @@
 "در پی این حملات، ژوزف عون، رئیس‌جمهور لبنان، حملات اسرائیل را محکوم کرد و آن را «تنش‌زایی خطرناک» و نقض توافقات صورت‌گرفته با میانجی‌گری آمریکا دانست."
 ],
 "fingerprint": "d84dd5203ba7e531a8526bd1f2587310359c9f1f4e828c82153871ad692be964"
+},
+{
+"id": "e56da260409a",
+"source": "The New Arab",
+"fa_title": "بازداشت ۱۰۰ نفر در پی درگیری‌های خشونت‌آمیز معترضان با پلیس در تل‌آویو",
+"paras": [
+"پلیس اسرائیل اعلام کرد در جریان اعتراضات شنبه‌شب در تل‌آویو علیه دولت گادی آیزنکوت، ۱۰۰ نفر بازداشت شدند. این ناآرامی‌ها که با مسدود شدن بزرگراه ایالون به مدت هفت ساعت همراه بود، منجر به زخمی شدن ۳۱ نیروی پلیس و انتقال ۷۴ نفر به بیمارستان شد. همچنین گزارش‌ها حاکی از به آتش کشیده شدن یک خودروی پلیس و استفاده نیروهای امنیتی از ماشین‌های آب‌پاش و نارنجک‌های صوتی برای متفرق کردن معترضان است.",
+"گادی آیزنکوت در واکنش به این وقایع، ضمن محکوم کردن خشونت‌ها و حملات به پلیس، خواستار برخورد قاطع با عوامل این ناآرامی‌ها شد. این سومین هفته متوالی است که بنیامین نتانیاهو، نخست‌وزیر پیشین، فراخوان برگزاری این تجمعات را صادر می‌کند. نتانیاهو در پیام زنده خود برای معترضان، دولت فعلی را به همکاری با حامیان تروریسم متهم کرد."
+],
+"fingerprint": "e62c4c445a5e1d56b4e2db9ed1e8f2259121223e7c54df6fbce8e123507ebc37"
 }
 ],
 "uncertain": [
@@ -3884,9 +3889,7 @@
 }
 ],
 "sent_times": [
-1798369358.095058,
-1798369360.5202925,
-1798370171.9507048
+1798371255.7533185
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
