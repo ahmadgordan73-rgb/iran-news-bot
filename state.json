@@ -1,7 +1,5 @@
 {
 "seen": {
-"079bc845e954": 1798088460.6377125,
-"25128d90dc5e": 1798088460.6377134,
 "12b996d102eb": 1798089346.251301,
 "df63810c882a": 1798089355.8103492,
 "f1f5d0dd1d41": 1798090247.7243142,
@@ -2427,12 +2425,14 @@
 "d830fb555709": 1798346758.038471,
 "cc6c1b18cd5f": 1798346758.0384717,
 "e4abe1a62040": 1798346758.038472,
-"49709757522b": 1798346758.0384727
+"49709757522b": 1798346758.0384727,
+"abe0b6263ddc": 1798347659.4761178,
+"1c27038650b5": 1798347664.1372159,
+"4925024f70af": 1798347664.1372173
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Houthis kill seven in Yemen's Taiz, say Yemeni armed forces",
 "Man shot dead, 3-year-old wounded in separate incidents in Israel's Negev",
 "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
 "Defense Secretary Hegseth Serves Christmas Meals for US Army Members at Fort Bliss",
@@ -2491,11 +2491,12 @@
 "UNRWA will not apologize for staff who may have taken part in October 7 attack, Gaza director says",
 "Yemeni armed forces target Houthi tankers moving fuel from Taiz",
 "Hezbollah says its chief of staff Abu Issa killed in Israeli strike on Mount Lebanon",
-"IDF says it killed gunman who opened fire on troops in southern Syria"
+"IDF says it killed gunman who opened fire on troops in southern Syria",
+"Israeli strike on Gaza kills child, wounds several others"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 111,
+"gemini-3.1-flash-lite": 113,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2527,17 +2528,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "1e7df1762db9",
-"source": "Middle East Eye",
-"fa_title": "حمله انصارالله به مدرسه‌ای در تعز یمن با چندین کشته و زخمی",
-"paras": [
-"ارتش یمن اعلام کرد که در پی حمله نیروهای انصارالله یمن به مدرسه‌ای در شهر تعز که محل اسکان آوارگان بود، هفت نفر جان خود را از دست دادند.",
-"ماجد عبدالله النازیلی، سخنگوی نیروهای مسلح یمن، ضمن تایید این آمار، افزود که این حمله علاوه بر تلفات جانی، ۶۰ زخمی نیز بر جای گذاشته است.",
-"وی همچنین گزارش داد که نیروهای ارتش در روز شنبه با حملات متعددی از سوی نیروهای انصارالله در جبهه تعز مواجه بوده‌اند که منجر به درگیری‌های شدید در این منطقه شده است."
-],
-"fingerprint": "80e76858d84af669b3fb51bf7cefff457dcc4f58bf790df071bd0f450b69975a"
-},
 {
 "id": "58e7b4c8cab4",
 "source": "Haaretz",
@@ -3147,6 +3137,16 @@
 "ارتش اسرائیل همچنین تأیید کرد که یک فرد مسلح را در جنوب سوریه هدف قرار داده و کشته است. بنا بر اعلام ارتش، این فرد پیش از هدف قرار گرفتن، به سمت نیروهای اسرائیلی تیراندازی کرده بود."
 ],
 "fingerprint": "7d66df9b5941436c3a0b632d67e64e31f111fdf7e2af98a25c55f12461c65b14"
+},
+{
+"id": "1c27038650b5",
+"source": "Middle East Eye",
+"fa_title": "شهادت یک کودک فلسطینی در حمله هوایی اسرائیل به غزه",
+"paras": [
+"در ادامه حملات ارتش اسرائیل به نوار غزه، منابع بیمارستانی از شهادت یک کودک و مجروح شدن تعدادی دیگر در حمله هوایی سحرگاه امروز به محله زیتون در شهر غزه خبر دادند.",
+"با ثبت این شهادت، آمار شهدای فلسطینی در حملات اسرائیل از صبح جمعه تاکنون به ۱۲ نفر رسیده است. این در حالی است که پیش‌تر آمار شهدا ۱۱ نفر اعلام شده بود."
+],
+"fingerprint": "198bb15e1b249607c81ad797004ee73265cf02583505c2908906add70045425f"
 }
 ],
 "uncertain": [
@@ -3910,7 +3910,8 @@
 }
 ],
 "sent_times": [
-1798346788.1712608
+1798346788.1712608,
+1798347665.7729235
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
