@@ -1,10 +1,5 @@
 {
 "seen": {
-"8b413c80a3cc": 1798087544.7775626,
-"3cc56719c211": 1798087544.7777746,
-"abe0b6263ddc": 1798087544.777786,
-"fd1fca016444": 1798087545.7206326,
-"b8bbf92fd5ca": 1798087545.7206345,
 "079bc845e954": 1798088460.6377125,
 "25128d90dc5e": 1798088460.6377134,
 "12b996d102eb": 1798089346.251301,
@@ -2417,12 +2412,26 @@
 "77515d04dc3f": 1798344948.1001918,
 "9a48d19959cc": 1798345856.4055843,
 "7e276e9f6c7f": 1798345856.4055853,
-"719fcdb6e15e": 1798345856.4055867
+"719fcdb6e15e": 1798345856.4055867,
+"2953e00288d0": 1798346752.693425,
+"d4312363e4a8": 1798346752.6934316,
+"60cce6912d65": 1798346752.693433,
+"81ade09e89e9": 1798346752.6934345,
+"14aa23fdae32": 1798346752.693436,
+"4e69ce0f9a7f": 1798346752.6934369,
+"f9c592671f63": 1798346752.693513,
+"63c9ddef0935": 1798346752.6935213,
+"1894966e6943": 1798346752.693522,
+"cc14281c325e": 1798346752.6935234,
+"31c24dfdf234": 1798346752.6935325,
+"d830fb555709": 1798346758.038471,
+"cc6c1b18cd5f": 1798346758.0384717,
+"e4abe1a62040": 1798346758.038472,
+"49709757522b": 1798346758.0384727
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense",
 "Houthis kill seven in Yemen's Taiz, say Yemeni armed forces",
 "Man shot dead, 3-year-old wounded in separate incidents in Israel's Negev",
 "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
@@ -2481,11 +2490,12 @@
 "Houthis say Saudi-led coalition carried out 197 air raids in Sanaa, 11 governorates",
 "UNRWA will not apologize for staff who may have taken part in October 7 attack, Gaza director says",
 "Yemeni armed forces target Houthi tankers moving fuel from Taiz",
-"Hezbollah says its chief of staff Abu Issa killed in Israeli strike on Mount Lebanon"
+"Hezbollah says its chief of staff Abu Issa killed in Israeli strike on Mount Lebanon",
+"IDF says it killed gunman who opened fire on troops in southern Syria"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 109,
+"gemini-3.1-flash-lite": 111,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2517,16 +2527,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "6f6608bce6c8",
-"source": "Arab News",
-"fa_title": "کشته و زخمی شدن ده‌ها نفر بر اثر سقوط بقایای موشک انصارالله در ریاض",
-"paras": [
-"سازمان دفاع مدنی عربستان اعلام کرد که سقوط بقایای یک موشک کروز رهگیری‌شده در ریاض، منجر به کشته شدن دو زن و زخمی شدن ۲۴ نفر دیگر شده است.",
-"طبق گزارش‌ها، جان‌باختگان شامل یک تبعه مصری و یک تبعه سوری هستند و خسارات محدودی نیز به اموال غیرنظامی در شهر ریاض وارد شده است."
-],
-"fingerprint": "cbd907dda942352d70a5f60734e146285ba504e220bc808481c926aa398de7d8"
-},
 {
 "id": "1e7df1762db9",
 "source": "Middle East Eye",
@@ -3137,6 +3137,16 @@
 "ارتش اسرائیل ساعاتی پیش از تایید رسمی این خبر، اعلام کرده بود که یک حمله هدفمند علیه یکی از فرماندهان ارشد حزب‌الله انجام داده است. تل‌آویو مدعی بود که این اقدام را به دلیل وجود یک «تهدید فوری» صورت داده است."
 ],
 "fingerprint": "ddcfb2574553abefae3401fc269afc92709bde837aba0610ea7defb965ac4312"
+},
+{
+"id": "e4abe1a62040",
+"source": "Times of Israel",
+"fa_title": "تکذیب خروج اسرائیل از منطقه حائل در سوریه توسط آیزنکوت",
+"paras": [
+"گادی آیزنکوت، گزارش‌های منتشر شده مبنی بر برنامه‌ریزی اسرائیل برای خروج از منطقه حائل در سوریه را تکذیب کرد. این گزارش‌ها پیش‌تر توسط بنیامین نتانیاهو مطرح شده بود و ادعا می‌شد خروج از این منطقه بخشی از توافق امنیتی مورد نظر دونالد ترامپ میان تل‌آویو و دمشق است.",
+"ارتش اسرائیل همچنین تأیید کرد که یک فرد مسلح را در جنوب سوریه هدف قرار داده و کشته است. بنا بر اعلام ارتش، این فرد پیش از هدف قرار گرفتن، به سمت نیروهای اسرائیلی تیراندازی کرده بود."
+],
+"fingerprint": "7d66df9b5941436c3a0b632d67e64e31f111fdf7e2af98a25c55f12461c65b14"
 }
 ],
 "uncertain": [
@@ -3900,7 +3910,7 @@
 }
 ],
 "sent_times": [
-1798345857.9655504
+1798346788.1712608
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
