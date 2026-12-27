@@ -2364,10 +2364,66 @@
 "7a9efc843827": 1798393613.3389757,
 "92e4975a3a6b": 1798393613.3389761,
 "855a780ac21e": 1798393613.3389769,
-"6e47f8a2081d": 1798393613.3389778
+"6e47f8a2081d": 1798393613.3389778,
+"bab559bed11d": 1798394457.4232607,
+"98c10a8339ef": 1798394457.4233403,
+"52fa90875ad3": 1798394462.198348,
+"6b4ea5b23c6a": 1798394462.1983488,
+"def31d9b184b": 1798394462.198349,
+"a027871b9d18": 1798394462.1983492,
+"b2b3ce669600": 1798394462.1983497,
+"7d766eec44dd": 1798394462.1983497
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "52fa90875ad3",
+"url": "https://www.jpost.com/middle-east/article-919519",
+"title": "Syria renews proposal to send troops into Lebanon to fight Hezbollah, sources tell 'Post'",
+"summary": "The proposal raises concerns in Beirut over renewed sectarian violence, while Jerusalem fears a Syrian military presence near Israel's northern border could replace one security threat with another.",
+"ts": 1798394272,
+"date_verified": true,
+"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/744778",
+"source": "Jerusalem Post",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798394462.1983416,
+"rank": 0,
+"priority": "normal",
+"limited_access": false,
+"fa_title": "طرح دوباره پیشنهاد سوریه برای اعزام نیرو به لبنان جهت مقابله با حزب‌الله",
+"paras": [
+"منابع آگاه به جروزالم پست خبر دادند که دولت سوریه بار دیگر پیشنهاد اعزام نیروهای نظامی خود به لبنان برای مقابله با حزب‌الله را مطرح کرده است. این پیشنهاد در شرایطی ارائه می‌شود که تنش‌ها میان دولت لبنان و حزب‌الله به دلیل فعالیت‌های این گروه افزایش یافته و بیروت در مهار نفوذ آن با چالش‌های جدی مواجه است.",
+"دولت سوریه به ریاست احمد الشرع که پیش‌تر نیز این پیشنهاد را مطرح کرده بود، اکنون به دنبال فرصتی برای تضعیف حزب‌الله است؛ گروهی که در جریان جنگ داخلی سوریه نقش مهمی در حمایت از بشار اسد ایفا کرد. با این حال، این طرح با موانع امنیتی و سیاسی بزرگی روبروست و دولت لبنان نگران است که حضور نظامی سوریه، تنش‌های فرقه‌ای داخلی را دوباره شعله‌ور کند.",
+"از سوی دیگر، مقامات اسرائیلی نسبت به حضور نیروهای وابسته به الشرع در جنوب لبنان ابراز نگرانی کرده‌اند. تل‌آویو بیم آن دارد که جایگزینی حزب‌الله با نیروهای سوری، تهدیدات امنیتی جدیدی را در مرزهای شمالی ایجاد کند. این در حالی است که دونالد ترامپ، رئیس‌جمهور آمریکا، پیش‌تر از نقش‌آفرینی احتمالی سوریه برای مقابله با حزب‌الله حمایت کرده بود."
+],
+"format_version": 3,
+"short_format": false
+},
+{
+"id": "def31d9b184b",
+"url": "https://www.haaretz.com/israel-news/israel-politics/2026-12-27/ty-article/.premium/eisenkot-names-daniel-hagari-as-israels-national-spokesman/000001a2-b88e-da8c-a9e3-fafe530a0000",
+"title": "Eisenkot names Daniel Hagari as Israel's national spokesman",
+"summary": "A household name after October 7, Hagari was pushed out of the IDF under Netanyahu. Eisenkot's former right-hand man will now hold regular government press briefings – a break from his predecessor's approach",
+"ts": 1798393129,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/0000018b-7236-dec3-a59f-f77711370000/94/59/3d3b52dd4037b91d1625401af926/64850.jpg?width=108&height=81",
+"source": "Haaretz",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798394462.1983466,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "گادی آیزنکات دانیل هاگاری را به عنوان سخنگوی ملی اسرائیل منصوب کرد",
+"paras": [
+"گادی آیزنکات، نخست‌وزیر اسرائیل، روز یکشنبه دانیل هاگاری، سخنگوی پیشین ارتش این رژیم را به عنوان سخنگوی ملی و رئیس اداره دیپلماسی عمومی منصوب کرد.",
+"هاگاری که پس از وقایع هفتم اکتبر به چهره‌ای شناخته‌شده تبدیل شده بود، پیش‌تر در دوره نتانیاهو از ارتش کنار گذاشته شده بود. وی اکنون مسئولیت برگزاری نشست‌های خبری منظم دولتی را بر عهده خواهد داشت."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
 "Lebanon’s President Aoun condemns Israeli strikes that targeted Hezbollah",
 "Tanker struck by unknown projectile off Saudi Arabia",
@@ -2432,7 +2488,7 @@
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 65,
+"gemini-3.1-flash-lite": 67,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
