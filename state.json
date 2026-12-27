@@ -1,9 +1,5 @@
 {
 "seen": {
-"dd1c40c70f38": 1798150544.0155327,
-"082698d0c9c0": 1798150544.015605,
-"a06986746810": 1798150544.0159945,
-"0906188ab5b1": 1798150544.0161386,
 "6eec72f1158c": 1798150558.8967888,
 "23093d47b348": 1798150558.89679,
 "09237e6e7486": 1798150558.8967907,
@@ -2328,9 +2324,40 @@
 "524c385a7857": 1798408864.67665,
 "2aef116765dd": 1798408864.676651,
 "94950cb45a9d": 1798408864.6766515,
-"e9b332fc49a5": 1798408864.6766524
+"e9b332fc49a5": 1798408864.6766524,
+"b5a4e4f80fb8": 1798409744.3681686,
+"c13519bdeb89": 1798409744.368235,
+"19192cf32ed0": 1798409744.368243,
+"9aa6bf6d4f2d": 1798409744.3685474,
+"6649d2c65cfc": 1798409744.368605,
+"1784c56be499": 1798409748.1407607,
+"b0579bd47549": 1798409748.1407614,
+"8a1dd6cc4b1b": 1798409748.1407619,
+"70a74356f558": 1798409748.1407628,
+"9d81eaa573aa": 1798409748.140763,
+"705c680772f0": 1798409748.140764,
+"c8284b9d964e": 1798409748.1407645,
+"fcd645c32175": 1798409748.1407647
 },
-"pending": [],
+"pending": [
+{
+"id": "70a74356f558",
+"url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-struck-unknown-projectile-omans-khasab-ukmto-says",
+"title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
+"summary": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says A tanker was struck by an unknown projectile 18 nautical miles northeast of Oman's Khasab, the United Kingdom Maritime Trade Operations (UKMTO) said on Sunday. It said all crew were reported safe. Khasab lies on Oman's Musandam Peninsula at the entrance to the Strait of ⁠Hormuz, ​which carried nearly one-fifth of global ​crude oil supplies before the start of the Iran war. UKMTO WARNING 273-26 Click here to view the full warning⤵️ https://t.co/gs3m3qc65o #MaritimeSecurity #MarSec https://t.co/QhhVfp3iO0 — UKMTO Operations Centre (@UK_MTO) December 27, 2026",
+"ts": 1798409402,
+"date_verified": true,
+"img": "https://www.middleeasteye.net/sites/default/files/2026-12/Displaced%20Palestinians%20gather%20to%20receive%20a%20hot%20meal%20distributed%20by%20a%20charity%20kitchen%20at%20the%20Nuseirat%20refugee%20camp%20in%20the%20central%20Gaza%20Strip%20on%20December%2026%2C%202026%20afp.jpg",
+"source": "Middle East Eye",
+"country": "بریتانیا",
+"lang": "انگلیسی",
+"added": 1798409748.1407533,
+"rank": 1,
+"priority": "normal",
+"limited_access": false,
+"format_retries": 1
+}
+],
 "ready": [
 {
 "id": "6715a947a5f7",
@@ -2419,7 +2446,7 @@
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 92,
+"gemini-3.1-flash-lite": 94,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
