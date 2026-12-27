@@ -1,9 +1,5 @@
 {
 "seen": {
-"e77713ca8bc1": 1798074943.9519687,
-"0f8a04291d5f": 1798074946.8623528,
-"94282cf56556": 1798074946.8623548,
-"46d73c7ec340": 1798074946.8623555,
 "7658b6c5bac4": 1798075849.1622498,
 "3a5ebb5d0721": 1798075851.382215,
 "d15e94afcbd2": 1798075851.3822165,
@@ -2420,12 +2416,14 @@
 "03b63284f25b": 1798331454.1831853,
 "17f8b37a1b2d": 1798332341.2288215,
 "77005eda8d5a": 1798333263.0199568,
-"b210e0739f82": 1798333263.0199583
+"b210e0739f82": 1798333263.0199583,
+"31b87e478513": 1798334147.0297132,
+"e270b7b03683": 1798334147.0297146,
+"a57904129c96": 1798334147.0297155
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Three U.S. warships with 4,000 aboard spotted in Thailand",
 "Yemeni forces hit Houthi elements, positions in 723 targeting operations",
 "One killed and 16 injured in air strike on Sanaa",
 "Israel kills 8 in Gaza; Kataib Hezbollah warns US embassy",
@@ -2484,11 +2482,12 @@
 "Dominican Republic seizes fuel shipment bound for Cuba",
 "31 police injured, 29 rioters arrested as protests against new Israeli govt turns violent",
 "Arab bus driver attacked by group of yeshiva Jews",
-"Public Security Ministry reassessing Ben Gvir’s loose gun permit policy"
+"Public Security Ministry reassessing Ben Gvir’s loose gun permit policy",
+"Beirut airport suspends flights as Hezbollah supporters blockade access roads"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 84,
+"gemini-3.1-flash-lite": 86,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2520,17 +2519,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "e648f2d4e3c3",
-"source": "Defence Blog",
-"fa_title": "استقرار سه ناو جنگی آمریکا با ۴ هزار نیرو در سواحل تایلند",
-"paras": [
-"تصاویر ماهواره‌ای نشان می‌دهد ناو پهپادبر و آبی‌خاکی یواس‌اس باکسر به همراه دو ناو جنگی یواس‌اس پورتلند و یواس‌اس کامستاک در سواحل شرقی تایلند پهلو گرفته‌اند. نیروی دریایی آمریکا تأیید کرد که این شناورها حامل بیش از ۴ هزار تفنگدار و ملوان هستند.",
-"این ناوگروه پس از انجام یک ماموریت طولانی ۲۷۸ روزه و حضور در خاورمیانه، جهت استراحت نیروها و برنامه‌های پهلوگیری برنامه‌ریزی‌شده به تایلند وارد شده است. ناو یواس‌اس باکسر پیشتر در تقابل‌های پهپادی منطقه خاورمیانه نقش داشته است.",
-"طبق اعلام منابع نظامی، ناو باکسر پس از پایان این ماموریت به بندر اصلی خود در سن‌دیگو بازخواهد گشت تا طبق قراردادی ۱۴۹.۸ میلیون دلاری تا سال ۲۰۲۸ تحت تعمیرات و بازسازی اساسی قرار گیرد."
-],
-"fingerprint": "c5ffb9c0edf56f2a2a867f6afa13455c7e7f22cbc0c51aa48ecc1bb8bdaff2ad"
-},
 {
 "id": "bbe3393bbe7c",
 "source": "Arab News",
@@ -3137,6 +3125,16 @@
 "طبق اظهارات شفر، رویکرد اصلی دولت برای کاهش تعداد سلاح‌های توزیع شده، استفاده از مشوق‌های مالی و طرح‌های بازخرید سلاح است تا دارندگان به صورت داوطلبانه نسبت به تحویل سلاح‌های خود اقدام کنند و نیازی به استفاده از قوه قهریه نباشد."
 ],
 "fingerprint": "d7ea50929466d73c2c5b78ee70cd851ff4b5b81049e81525c790e53c0a714714"
+},
+{
+"id": "a57904129c96",
+"source": "Times of Israel",
+"fa_title": "لغو پروازهای فرودگاه بیروت در پی مسدودسازی مسیرها توسط حامیان حزب‌الله",
+"paras": [
+"در ادامه اعتراضات به تحقیقات پیرامون محموله مواد منفجره متعلق به حزب‌الله، حامیان این گروه مسیرهای منتهی به فرودگاه بیروت را مسدود کردند. این اقدام منجر به توقف تردد در این مسیرهای حیاتی شده است.",
+"مقامات فرودگاه بیروت اعلام کردند که تمامی پروازهای ورودی و خروجی این فرودگاه تا ظهر روز یکشنبه لغو شده است. این تحول در حالی رخ می‌دهد که تنش‌ها بر سر پرونده محموله مواد منفجره افزایش یافته است."
+],
+"fingerprint": "e8fcc9860a8e99a8677d93fa5efe69b287c74340560eed1f92fecb76b0edd58f"
 }
 ],
 "uncertain": [
@@ -3900,7 +3898,8 @@
 }
 ],
 "sent_times": [
-1798333264.6852944
+1798333264.6852944,
+1798334149.20732
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
