@@ -2425,10 +2425,41 @@
 "cbf5a97dde61": 1798356655.1739728,
 "588ef83fe5e8": 1798356655.173973,
 "967bb4edb713": 1798356655.1739738,
-"fbf8264c920c": 1798356655.1739743
+"fbf8264c920c": 1798356655.1739743,
+"e53eee3bf137": 1798357544.100579,
+"8c303a3be409": 1798357544.1005805,
+"4e206fb7a95d": 1798357544.1005807,
+"540ca4fa5836": 1798357544.100581,
+"748405ef02b2": 1798357544.1005814,
+"5b152d929275": 1798357544.100582,
+"6fb8eee9613a": 1798357544.100583,
+"2d6897c799d3": 1798357544.100584
 },
 "pending": [],
 "ready": [
+{
+"id": "4e206fb7a95d",
+"url": "https://www.timesofisrael.com/father-of-hostage-killed-in-2023-gaza-strike-if-pilot-carries-any-pain-i-release-him-from-that-burden/",
+"title": "Father of hostage killed in 2023 Gaza strike: ‘If pilot carries any pain, I release him from that burden’",
+"summary": "Alon Nimrodi says 'raw wound' reopened with IDF's conclusion it accidentally killed his son Tamir 2 days after Oct. 7; says officials assured them there was no indication he was in building",
+"ts": 1798356596.0,
+"date_verified": true,
+"img": "",
+"source": "Times of Israel",
+"country": "اسرائیل",
+"lang": "انگلیسی",
+"added": 1798357544.1005747,
+"rank": 2,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "واکنش پدر گروگان کشته‌شده در غزه به خطای ارتش اسرائیل",
+"paras": [
+"آلون نیمرودی، پدر یکی از گروگان‌های اسرائیلی که در جریان حملات ارتش اسرائیل در سال ۲۰۲۳ کشته شد، پس از تایید رسمی این حادثه توسط ارتش، به این موضوع واکنش نشان داد. او اعلام کرد که اگر خلبان عامل این حمله دچار عذاب وجدان است، او را از این بار روانی مبرا می‌داند.",
+"ارتش اسرائیل تایید کرده است که تامیر، فرزند آلون نیمرودی، دو روز پس از عملیات هفتم اکتبر در پی یک حمله هوایی اشتباهی کشته شده است. خانواده نیمرودی می‌گویند مقامات نظامی پیش‌تر به آن‌ها اطمینان داده بودند که هیچ نشانه‌ای از حضور فرزندشان در آن ساختمان وجود نداشته است."
+],
+"format_version": 3,
+"short_format": true
+},
 {
 "id": "43424a1832d3",
 "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-died-wounds-sustained-israeli-strike-gaza",
@@ -2464,7 +2495,6 @@
 }
 ],
 "posted_titles": [
-"Iran says oil tanker ablaze after sea mine collision in Hormuz",
 "Israeli attacks kill ten Palestinians in Gaza since dawn",
 "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
 "White House warns Cuba’s communist regime ‘falling apart’ — as US Navy warship spotted off nation’s coast",
@@ -2523,11 +2553,12 @@
 "Israeli army issues evacuation warning to residents of a town in eastern Lebanon",
 "Turkey tightened security around Hamas chief over fears of Israeli assassination attempt - report",
 "Two tankers catch fire after hitting naval mines, Iran says",
-"Yemen’s Al-Alimi says ending Houthi siege of Taiz is top priority"
+"Yemen’s Al-Alimi says ending Houthi siege of Taiz is top priority",
+"Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 128,
+"gemini-3.1-flash-lite": 130,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2559,17 +2590,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b09d9e1e312d",
-"source": "Al Jazeera",
-"fa_title": "آتش‌سوزی نفت‌کش در تنگه هرمز بر اثر برخورد با مین دریایی",
-"paras": [
-"نیروی دریایی ایران اعلام کرد که یک نفت‌کش پس از برخورد با مین دریایی در تنگه هرمز دچار حریق شده است. این حادثه در حالی رخ می‌دهد که تنش‌ها در این آبراه استراتژیک افزایش یافته است.",
-"بر اساس گزارش‌ها، این پنجمین نفت‌کشی است که طی دو روز گذشته در پی برخورد با مین‌های دریایی در این منطقه دچار آتش‌سوزی می‌شود.",
-"هنوز جزئیات بیشتری درباره هویت نفت‌کش یا تلفات احتمالی این حادثه منتشر نشده است، اما این رویدادهای زنجیره‌ای نگرانی‌ها را نسبت به امنیت کشتیرانی در تنگه هرمز تشدید کرده است."
-],
-"fingerprint": "bd58454f28e4aa3d4fada77852b031fd2a8127c0c97bef56be06a690e261a795"
-},
 {
 "id": "374cef7b45f5",
 "source": "Middle East Eye",
@@ -3181,6 +3201,17 @@
 "رشاد العلیمی، رئیس شورای ریاستی یمن، در گفتگو با مقامات ارشد نظامی این کشور تأکید کرد که رفع محاصره شهر تعز توسط نیروهای انصارالله یمن، اولویت اصلی دولت اوست. وی با اشاره به لزوم بازگرداندن اقتدار دولتی در سراسر کشور، بر تعهد دولت برای حفاظت از غیرنظامیان و تأمین امنیت مناطق تحت کنترل خود تأکید کرد."
 ],
 "fingerprint": "fb15a1ff2c7d7cb075811e5e9f70673f8bb698bc331c7df7499b871fe1abebe9"
+},
+{
+"id": "2d6897c799d3",
+"source": "Al Jazeera",
+"fa_title": "تداوم بازداشت دکتر حسام ابوصفیه و بحران نظام سلامت غزه",
+"paras": [
+"دکتر حسام ابوصفیه، متخصص کودکان و رئیس بیمارستان کمال عدوان در شمال غزه، که ماه‌ها تنها مرکز درمانی فعال در این منطقه را اداره می‌کرد، همچنان در بازداشت ارتش اسرائیل به سر می‌برد. دادگاه‌های اسرائیل اخیراً مدت بازداشت او را به بهانه «تهدید امنیتی» شش ماه دیگر تمدید کردند؛ اقدامی که با اعتراض گسترده نهادهای حقوق بشری و خانواده وی مواجه شده است.",
+"وضعیت این پزشک فلسطینی که پیش‌تر فرزند خود را در حملات پهپادی اسرائیل از دست داده بود، به نمادی از فروپاشی نظام سلامت در غزه تبدیل شده است. سازمان جهانی بهداشت گزارش داده که تنها در بازه زمانی ژانویه تا اکتبر، ۱۰۹ حمله به مراکز درمانی ثبت شده و بسیاری از کادر درمان، از جمله دکتر رزق ابوشایره و کارکنان پزشکان بدون مرز، در حملات مستقیم کشته شده‌اند.",
+"در حالی که کمبود سوخت و قطع کمک‌های بشردوستانه، فعالیت ۴۰ مرکز درمانی حیاتی را متوقف کرده، گزارش‌ها حاکی از آن است که پزشکان مجبورند بیماران را در نور چراغ‌قوه درمان کنند. فعالان حقوقی معتقدند تنها فشار دیپلماتیک و اقتصادی بین‌المللی می‌تواند دولت اسرائیل را به رعایت قوانین بین‌المللی و توقف هدف قرار دادن کادر درمان وادار کند."
+],
+"fingerprint": "9d1e937ecd64a57c9cdadbc25a02108372a18ec6fc0b5436ddded0f71f7e86c7"
 }
 ],
 "uncertain": [
@@ -3944,9 +3975,9 @@
 }
 ],
 "sent_times": [
-1798355764.10641,
 1798356657.270994,
-1798356659.6910546
+1798356659.6910546,
+1798357549.423904
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
