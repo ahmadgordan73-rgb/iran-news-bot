@@ -1,6 +1,5 @@
 {
 "seen": {
-"85fce92ddad9": 1798076746.0069432,
 "1b50075482ed": 1798076819.331269,
 "2c5e510daee8": 1798077661.0055034,
 "2519ed8fea3f": 1798077665.1160932,
@@ -2419,12 +2418,13 @@
 "a57904129c96": 1798334147.0297155,
 "233f01ea0a6e": 1798335056.5147965,
 "ccad1f8f6573": 1798335056.5147989,
-"1cd39f0400eb": 1798335056.5147994
+"1cd39f0400eb": 1798335056.5147994,
+"33e355e3609e": 1798336006.7975001,
+"7c2756ab5c07": 1798336006.7975018
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Yemeni forces hit Houthi elements, positions in 723 targeting operations",
 "One killed and 16 injured in air strike on Sanaa",
 "Israel kills 8 in Gaza; Kataib Hezbollah warns US embassy",
 "Funeral Held in Tehran for a Victim of Drone Attack in Iraq",
@@ -2483,11 +2483,12 @@
 "31 police injured, 29 rioters arrested as protests against new Israeli govt turns violent",
 "Arab bus driver attacked by group of yeshiva Jews",
 "Public Security Ministry reassessing Ben Gvir’s loose gun permit policy",
-"Beirut airport suspends flights as Hezbollah supporters blockade access roads"
+"Beirut airport suspends flights as Hezbollah supporters blockade access roads",
+"Cuban president says will not surrender in face of US aggression: local media"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 87,
+"gemini-3.1-flash-lite": 89,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2519,15 +2520,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "bbe3393bbe7c",
-"source": "Arab News",
-"fa_title": "عملیات گسترده نیروهای دولتی یمن علیه مواضع انصارالله",
-"paras": [
-"نیروهای دولتی یمن اعلام کردند در قالب عملیات «فجر الیمن»، ۷۲۳ عملیات هدفمند شامل حملات هوایی، توپخانه‌ای و پهپادی علیه مواضع انصارالله یمن انجام داده‌اند که به انهدام ۱۳۴ تجهیزات نظامی و کشته شدن ۶۱۵ شبه‌نظامی منجر شده است."
-],
-"fingerprint": "40a0f297495da939cb157d5421e56841eaf823d8f080286d30e6d042a101fa90"
-},
 {
 "id": "c47f9575518f",
 "source": "Middle East Eye",
@@ -3135,6 +3127,16 @@
 "مقامات فرودگاه بیروت اعلام کردند که تمامی پروازهای ورودی و خروجی این فرودگاه تا ظهر روز یکشنبه لغو شده است. این تحول در حالی رخ می‌دهد که تنش‌ها بر سر پرونده محموله مواد منفجره افزایش یافته است."
 ],
 "fingerprint": "e8fcc9860a8e99a8677d93fa5efe69b287c74340560eed1f92fecb76b0edd58f"
+},
+{
+"id": "7c2756ab5c07",
+"source": "Arab News",
+"fa_title": "واکنش رئیس‌جمهور کوبا به تهدیدات نظامی آمریکا",
+"paras": [
+"میگل دیاز-کانل، رئیس‌جمهور کوبا در واکنش به گمانه‌زنی‌ها درباره احتمال عملیات نظامی آمریکا علیه این کشور تأکید کرد که کوبا در برابر تجاوزات واشنگتن تسلیم نخواهد شد. وی با اشاره به آگاهی دولت از خطرات موجود، اعلام کرد که کشورش برای مقابله با هرگونه سناریوی تهاجمی آمادگی کامل دارد.",
+"دیاز-کانل در اظهارات خود تصریح کرد که هیچ غافلگیری در کار نخواهد بود و کوبا با وجود چالش‌های پیش‌رو، مسیر مقاومت را در پیش گرفته است. این موضع‌گیری در حالی مطرح می‌شود که تحرکات نظامی آمریکا در نزدیکی سواحل کوبا و لفاظی‌های مقامات واشنگتن افزایش یافته است."
+],
+"fingerprint": "c860355a8693308f37970d18068abfddfe8efd7bba2a6365a9f12adb2f45c93c"
 }
 ],
 "uncertain": [
@@ -3897,7 +3899,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798336008.4999592
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
