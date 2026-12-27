@@ -1,15 +1,5 @@
 {
 "seen": {
-"b147ca94e5bb": 1798092059.737368,
-"a8f316fec9c3": 1798092059.7374592,
-"65f79818973f": 1798092094.0882056,
-"d5aec83a867a": 1798092094.0882065,
-"a3fd1884a1cd": 1798092094.0882068,
-"9173797059f2": 1798092094.0882072,
-"b94abbc16396": 1798092946.5055125,
-"e4c3880954c7": 1798092946.5055137,
-"aaeaa4fabe1c": 1798092946.5055149,
-"61a224415186": 1798092946.505515,
 "42b1be9abe42": 1798093859.5756683,
 "550408bc1f14": 1798093859.5756772,
 "0601f953ceb0": 1798093859.5758345,
@@ -2429,12 +2419,18 @@
 "12b996d102eb": 1798350355.3358238,
 "f1f5d0dd1d41": 1798350355.3358715,
 "b02b604cfa53": 1798350361.572734,
-"7aad5fc336f9": 1798350361.5727353
+"7aad5fc336f9": 1798350361.5727353,
+"d326fb32bf2a": 1798352150.1879132,
+"ef2742087d7f": 1798352150.1879141,
+"9e9ed10ada8a": 1798352150.1879156,
+"0a527b846977": 1798352150.187916,
+"649264cb8bb8": 1798352150.1879163,
+"9d45695364e8": 1798352150.1879165,
+"0b6f911c0974": 1798352150.187917
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Defense Secretary Hegseth Serves Christmas Meals for US Army Members at Fort Bliss",
 "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
 "Israel may ask civilians to surrender guns acquired under Ben-Gvir's expanded permit policy",
 "Russia restarts strikes across Ukraine",
@@ -2493,11 +2489,12 @@
 "IDF says it killed gunman who opened fire on troops in southern Syria",
 "Israeli strike on Gaza kills child, wounds several others",
 "Hezbollah says will suspend Beirut airport road blockade on Sunday",
-"US ambassador says Cuba is the ‘most isolated’ it has ever been"
+"US ambassador says Cuba is the ‘most isolated’ it has ever been",
+"Russian Il-20 intercepted over Baltic by Polish jets from Malbork"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 117,
+"gemini-3.1-flash-lite": 119,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2529,15 +2526,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "76ea7ab6f6dd",
-"source": "Military.com",
-"fa_title": "حضور وزیر دفاع آمریکا در پایگاه فورت بلیس",
-"paras": [
-"پیت هگست، وزیر دفاع آمریکا، با حضور در پایگاه فورت بلیس، ضمن دیدار با نیروهای ارتش، از خدمات آنان در آستانه تعطیلات کریسمس قدردانی کرد."
-],
-"fingerprint": "9b11e1a835add73272e8cdfec02eec7c06f73e77c7368cf06266137ece462ab5"
-},
 {
 "id": "6efcb72b3a1b",
 "source": "Middle East Eye",
@@ -3148,6 +3136,17 @@
 "حضور ناو جنگی آمریکا در نزدیکی سواحل کوبا، تنش‌های میان دو کشور را برجسته کرده است. با این حال، هنوز جزئیات رسمی بیشتری درباره اهداف عملیاتی این استقرار نظامی یا برنامه‌های احتمالی دولت آمریکا منتشر نشده است."
 ],
 "fingerprint": "05b7b77974836fc1fba836506b06bc6eaa07bcc20fa0402509c320ee880ef781"
+},
+{
+"id": "ef2742087d7f",
+"source": "Euronews",
+"fa_title": "رهگیری هواپیمای شناسایی روسیه بر فراز دریای بالتیک توسط جنگنده‌های لهستان",
+"paras": [
+"جنگنده‌های لهستان مستقر در پایگاه هوایی مالبورک، یک فروند هواپیمای شناسایی ایلوشین-۲۰ روسیه را بر فراز آب‌های بین‌المللی دریای بالتیک رهگیری کردند. این حادثه در روز ۲۶ دسامبر و در فاصله حدود ۱۴۰ کیلومتری شمال شهر لبا رخ داد.",
+"ولادیسلاو کوسینیاک-کامیش، وزیر دفاع لهستان با اعلام این خبر تأکید کرد که هواپیمای روسی بدون ارائه طرح پروازی و با سامانه شناسایی خاموش در حال پرواز بوده است. وی این اقدام را یک تحریک نظامی خواند که می‌تواند ایمنی ترافیک هوایی را به خطر بیندازد.",
+"وزیر دفاع لهستان تصریح کرد که هواپیمای روسی حریم هوایی این کشور را نقض نکرده و عملیات رهگیری کاملاً در حریم آب‌های بین‌المللی انجام شده است. نیروی هوایی لهستان به طور مداوم برای شناسایی و مقابله با پروازهای نظامی روسیه در نزدیکی مرزهای خود در حالت آماده‌باش قرار دارد."
+],
+"fingerprint": "b7f1abd071917dacc10956f0d55659e888417126d27c060919c1a87504142684"
 }
 ],
 "uncertain": [
@@ -3911,7 +3910,7 @@
 }
 ],
 "sent_times": [
-1798350363.6438425
+1798352153.5822763
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
