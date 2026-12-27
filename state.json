@@ -1,10 +1,5 @@
 {
 "seen": {
-"12b996d102eb": 1798089346.251301,
-"df63810c882a": 1798089355.8103492,
-"f1f5d0dd1d41": 1798090247.7243142,
-"941b4956ff56": 1798090249.445342,
-"59e2b95bc84c": 1798090249.445343,
 "e1e5f439c2cb": 1798091150.7913501,
 "b147ca94e5bb": 1798092059.737368,
 "a8f316fec9c3": 1798092059.7374592,
@@ -2428,12 +2423,14 @@
 "49709757522b": 1798346758.0384727,
 "abe0b6263ddc": 1798347659.4761178,
 "1c27038650b5": 1798347664.1372159,
-"4925024f70af": 1798347664.1372173
+"4925024f70af": 1798347664.1372173,
+"c5faee2dfb07": 1798349453.784154,
+"5a29b71bf0d7": 1798349453.7841551,
+"f3711270d3a9": 1798349453.7841558
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Man shot dead, 3-year-old wounded in separate incidents in Israel's Negev",
 "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
 "Defense Secretary Hegseth Serves Christmas Meals for US Army Members at Fort Bliss",
 "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
@@ -2492,11 +2489,12 @@
 "Yemeni armed forces target Houthi tankers moving fuel from Taiz",
 "Hezbollah says its chief of staff Abu Issa killed in Israeli strike on Mount Lebanon",
 "IDF says it killed gunman who opened fire on troops in southern Syria",
-"Israeli strike on Gaza kills child, wounds several others"
+"Israeli strike on Gaza kills child, wounds several others",
+"Hezbollah says will suspend Beirut airport road blockade on Sunday"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 113,
+"gemini-3.1-flash-lite": 115,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2528,16 +2526,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "58e7b4c8cab4",
-"source": "Haaretz",
-"fa_title": "تیراندازی مرگبار در نقب؛ یک کشته و یک مجروح",
-"paras": [
-"پلیس اسرائیل اعلام کرد در دو حادثه جداگانه در منطقه نقب، یک مرد ۶۰ ساله در جاده ۸۰ نزدیک شهرک عرب‌نشین عرعره به ضرب گلوله کشته شد و یک کودک ۳ ساله نیز مجروح شد.",
-"مقامات پلیس با بیان اینکه تیراندازی منجر به قتل ناشی از اختلافات همسایگی بوده، تأکید کردند که هیچ ارتباطی میان این دو حادثه گزارش نشده است."
-],
-"fingerprint": "1600651d0fb2f97c5aab05977dcd47677bb6581622e915cc734040bf2a8cf2f2"
-},
 {
 "id": "6d6429e901e1",
 "source": "Al Jazeera",
@@ -3147,6 +3135,16 @@
 "با ثبت این شهادت، آمار شهدای فلسطینی در حملات اسرائیل از صبح جمعه تاکنون به ۱۲ نفر رسیده است. این در حالی است که پیش‌تر آمار شهدا ۱۱ نفر اعلام شده بود."
 ],
 "fingerprint": "198bb15e1b249607c81ad797004ee73265cf02583505c2908906add70045425f"
+},
+{
+"id": "f3711270d3a9",
+"source": "Arab News",
+"fa_title": "حزب‌الله لبنان به مسدودسازی مسیر فرودگاه بیروت پایان می‌دهد",
+"paras": [
+"حزب‌الله لبنان اعلام کرد که در پی کشته شدن یکی از فرماندهان ارشد خود در حمله اسرائیل، تحصن و مسدودسازی مسیرهای منتهی به فرودگاه بیروت را از صبح یکشنبه متوقف می‌کند. این گروه هدف از این اقدام را فراهم کردن امکان حضور عزاداران در مراسم تشییع این فرمانده اعلام کرده است.",
+"پیش از این، مسدودسازی مسیرهای فرودگاه توسط حامیان حزب‌الله منجر به اختلال در پروازهای ورودی و خروجی پایتخت لبنان شده بود که مقامات فرودگاه را ناچار به تعلیق پروازها در صبح یکشنبه کرد."
+],
+"fingerprint": "e89879f3a62c1a22d6c377ca31f0c9dcf0e16d82b12d5c96c496e9538d1e03ac"
 }
 ],
 "uncertain": [
@@ -3910,7 +3908,7 @@
 }
 ],
 "sent_times": [
-1798347665.7729235
+1798349455.3710022
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
