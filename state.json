@@ -1,8 +1,5 @@
 {
 "seen": {
-"401a8533ef3c": 1798086653.9888074,
-"31c24dfdf234": 1798086653.9888082,
-"f313105260d6": 1798086653.9888089,
 "8b413c80a3cc": 1798087544.7775626,
 "3cc56719c211": 1798087544.7777746,
 "abe0b6263ddc": 1798087544.777786,
@@ -2417,12 +2414,14 @@
 "77a411f00231": 1798344948.1001873,
 "5f8dd446bf5d": 1798344948.1001897,
 "ee709fced4a5": 1798344948.1001904,
-"77515d04dc3f": 1798344948.1001918
+"77515d04dc3f": 1798344948.1001918,
+"9a48d19959cc": 1798345856.4055843,
+"7e276e9f6c7f": 1798345856.4055853,
+"719fcdb6e15e": 1798345856.4055867
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iraq security forces on highest alert after militia threat",
 "Two women killed by falling debris from intercepted Houthi missile in Riyadh: Civil Defense",
 "Houthis kill seven in Yemen's Taiz, say Yemeni armed forces",
 "Man shot dead, 3-year-old wounded in separate incidents in Israel's Negev",
@@ -2481,11 +2480,12 @@
 "Indonesia denies planning to buy S-400 air defence from Turkey",
 "Houthis say Saudi-led coalition carried out 197 air raids in Sanaa, 11 governorates",
 "UNRWA will not apologize for staff who may have taken part in October 7 attack, Gaza director says",
-"Yemeni armed forces target Houthi tankers moving fuel from Taiz"
+"Yemeni armed forces target Houthi tankers moving fuel from Taiz",
+"Hezbollah says its chief of staff Abu Issa killed in Israeli strike on Mount Lebanon"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 107,
+"gemini-3.1-flash-lite": 109,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2517,16 +2517,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "61c733d2a84c",
-"source": "The New Arab",
-"fa_title": "تشدید تنش‌ها در عراق؛ از تهدید بانکی تا درخواست ایران برای خویشتنداری",
-"paras": [
-"در حالی که دولت عراق نیروهای خود را به بالاترین سطح آماده‌باش رسانده، کتائب حزب‌الله با تهدید شرکای تجاری نخست‌وزیر، خواستار خروج سپرده‌ها از بانک‌های مرتبط با وی شد.",
-"همزمان، وزیر امور خارجه ایران در تماس تلفنی با همتای عراقی خود، خواستار خویشتنداری و حفظ انسجام ملی در عراق شد. پیش‌تر نیز دولت عراق ضرب‌الاجلی برای خروج نیروهای این گروه از منطقه جرف الصخر تعیین کرده بود."
-],
-"fingerprint": "aac31f9e15d8bc058d20bba558f7efd4ae0209fc3da71d94f054dc3114db1fa0"
-},
 {
 "id": "6f6608bce6c8",
 "source": "Arab News",
@@ -3137,6 +3127,16 @@
 "مقامات محلی هشدار داده‌اند که این اقدام و تداوم محاصره شهر، منجر به کمبود شدید سوخت برای بیمارستان‌ها و مراکز درمانی در تعز شده است. همزمان، ائتلاف حامی دولت مستعفی یمن نیز با هشدار نسبت به ورود غیرمجاز کشتی‌ها، اعلام کرد که علیه شناورهای حامل تدارکات برای انصارالله یمن اقدام خواهد کرد."
 ],
 "fingerprint": "5eac81e1641ee86ffd563132fbd4b50a82964e048fd6c81db0801215afa29155"
+},
+{
+"id": "9a48d19959cc",
+"source": "Arab News",
+"fa_title": "تایید شهادت بلال ابوعیسی در حمله هوایی اسرائیل به لبنان",
+"paras": [
+"حزب‌الله لبنان با انتشار بیانیه‌ای، شهادت بلال ابوعیسی، رئیس ستاد این جنبش را در حمله هوایی اخیر اسرائیل به منطقه کوهستانی لبنان تایید کرد. پیش از این، منابع اسرائیلی مدعی تلاش برای ترور وی در حومه بیروت شده بودند.",
+"ارتش اسرائیل ساعاتی پیش از تایید رسمی این خبر، اعلام کرده بود که یک حمله هدفمند علیه یکی از فرماندهان ارشد حزب‌الله انجام داده است. تل‌آویو مدعی بود که این اقدام را به دلیل وجود یک «تهدید فوری» صورت داده است."
+],
+"fingerprint": "ddcfb2574553abefae3401fc269afc92709bde837aba0610ea7defb965ac4312"
 }
 ],
 "uncertain": [
@@ -3899,7 +3899,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798345857.9655504
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
