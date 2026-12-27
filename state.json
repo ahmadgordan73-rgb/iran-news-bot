@@ -1,10 +1,5 @@
 {
 "seen": {
-"c704986f7a0f": 1798100136.2947707,
-"99bcda6635a7": 1798100136.294772,
-"12eb21c365f6": 1798100136.2947724,
-"155c2e2f6b88": 1798100136.2947726,
-"c1caf8fc0938": 1798100136.294773,
 "2911bdcc7ce2": 1798101053.169177,
 "06388fd205ac": 1798101056.8114417,
 "707a54c5a998": 1798101056.8114424,
@@ -2423,10 +2418,42 @@
 "2d6897c799d3": 1798357544.100584,
 "e202901e9100": 1798358469.329608,
 "325d78174324": 1798358469.329609,
-"54cccd87b57a": 1798358469.3296094
+"54cccd87b57a": 1798358469.3296094,
+"dccaccbb192f": 1798359345.717063,
+"e3717d4d025b": 1798359345.7173076,
+"16a0a5b45f5a": 1798359345.7176435,
+"59d3225f27d6": 1798359347.817063,
+"91976db1146f": 1798359347.8170648,
+"a48ef94fafac": 1798359347.8170655,
+"7f34fbd4fbb7": 1798359347.8170657,
+"fadce005c37f": 1798359347.8170664
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "59d3225f27d6",
+"url": "https://www.euronews.com/2026/12/27/zelenskyy-warns-of-potential-massive-russian-attack-ahead-of-new-year",
+"title": "Zelenskyy warns of potential 'massive' Russian attack ahead of New Year",
+"summary": "The second of three 48-hour ceasefires between Ukrainian and Russian forces is due to take place from 31 December to 2 January.",
+"ts": 1798359277,
+"date_verified": true,
+"img": "",
+"source": "Euronews",
+"country": "فرانسه",
+"lang": "انگلیسی",
+"added": 1798359347.8170595,
+"rank": 0,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "هشدار زلنسکی درباره احتمال حمله گسترده روسیه پیش از سال نو میلادی",
+"paras": [
+"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین، نسبت به احتمال وقوع یک حمله گسترده از سوی نیروهای روسیه در آستانه سال نو میلادی هشدار داد.",
+"این هشدار در شرایطی مطرح می‌شود که دومین آتش‌بس از سه آتش‌بس ۴۸ ساعته میان نیروهای اوکراین و روسیه قرار است از ۳۱ دسامبر تا ۲ ژانویه برقرار شود."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
 "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz",
 "US lawmakers increasingly warn Trump against taking military action in Cuba",
@@ -2491,7 +2518,8 @@
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 2
+"gemini-3.1-flash-lite": 3,
+"gemini-3.7-flash": 1
 },
 "exhausted": {},
 "models": {
@@ -2511,7 +2539,7 @@
 "last_alert": 1798292014.5563598,
 "preferred_models": {
 "lite": "gemini-3.1-flash-lite",
-"flash": "gemini-3.5-flash"
+"flash": "gemini-3.7-flash"
 },
 "posted_events": [
 {
