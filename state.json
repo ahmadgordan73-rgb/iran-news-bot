@@ -2383,12 +2383,46 @@
 "5d7b29d00995": 1798380062.5277,
 "6309d6cc3fde": 1798380062.5277002,
 "9661d32e2e9b": 1798380062.5277007,
-"3769bd135d01": 1798380062.5277011
+"3769bd135d01": 1798380062.5277011,
+"62b51601ef9a": 1798380943.5224578,
+"f5212fcafaa6": 1798380943.5226238,
+"c7615da402a8": 1798380947.5647857,
+"ff2cc32c4228": 1798380947.5647864,
+"785f83d49ffa": 1798380947.5647871,
+"44a9b94e176e": 1798380947.5647879,
+"144652eb5c88": 1798380947.5647888,
+"e8206b09acc5": 1798380947.5647893,
+"a75a260f3600": 1798380947.5647905,
+"1ae6907c168e": 1798380947.564791,
+"673ee3686a1a": 1798380947.5647914
 },
 "pending": [],
-"ready": [],
+"ready": [
+{
+"id": "c7615da402a8",
+"url": "https://www.military.com/video/iran-says-it-won-t-allow-inspection-of-its-nuclear-sites-without-security-guarantees",
+"title": "Iran Says It Won't Allow Inspection of Its Nuclear Sites Without Security Guarantees",
+"summary": "Iran's nuclear chief said on Sunday his country will not allow its nuclear sites to be inspected by the U.N. nuclear watchdog as long as the security of the sites are not guaranteed.",
+"ts": 1798380763,
+"date_verified": true,
+"img": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-27-091106.png",
+"source": "Military.com",
+"country": "آمریکا",
+"lang": "انگلیسی",
+"added": 1798380947.5647838,
+"rank": 1,
+"priority": "normal",
+"limited_access": true,
+"fa_title": "شرط ایران برای بازرسی از سایت‌های هسته‌ای",
+"paras": [
+"رئیس سازمان انرژی اتمی ایران اعلام کرد که تا زمانی که امنیت سایت‌های هسته‌ای کشور تضمین نشود، اجازه بازرسی از این مراکز به بازرسان آژانس بین‌المللی انرژی اتمی داده نخواهد شد.",
+"این مقام مسئول تاکید کرد که تامین امنیت این تاسیسات پیش‌شرط اصلی برای هرگونه همکاری در زمینه بازرسی‌های نظارتی است."
+],
+"format_version": 3,
+"short_format": true
+}
+],
 "posted_titles": [
-"Could Sudan’s eastern front trigger a wider regional conflict?",
 "Israeli military claims 'militant' killed in strike in southern Syria",
 "Indonesia denies planning to buy S-400 air defence from Turkey",
 "Houthis say Saudi-led coalition carried out 197 air raids in Sanaa, 11 governorates",
@@ -2447,11 +2481,12 @@
 "Israel’s bank governor Amir Yaron resigns: statement",
 "Hezbollah lifts Beirut airport blockade for slain military chief Bilal Abu Issa's funeral",
 "Eisenkot vows ‘tough stance’ and ‘comprehensive response’ against violent rioters",
-"Israel's central bank governor Amir Yaron announces his resignation"
+"Israel's central bank governor Amir Yaron announces his resignation",
+"Houthis target power substation in Jeddah, Coalition says"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 36,
+"gemini-3.1-flash-lite": 38,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2483,17 +2518,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "a2200b6d0119",
-"source": "Al Jazeera",
-"fa_title": "تشدید درگیری‌ها در مرز سودان و اتیوپی و نگرانی از گسترش جنگ",
-"paras": [
-"ارتش سودان و نیروهای پشتیبانی سریع (RSF) در ۲۵ دسامبر در نزدیکی گذرگاه مرزی القلابات در ایالت قضارف در شرق سودان با یکدیگر درگیر شدند. این تحول نگرانی‌ها را درباره احتمال گسترش جنگ داخلی سودان به فراتر از مرزهای این کشور افزایش داده است. در حالی که هر دو طرف مدعی پیروزی در این نبرد هستند، گزارش‌های مستقلی برای تأیید این ادعاها وجود ندارد.",
-"این درگیری‌ها با اتهاماتی مبنی بر استفاده نیروهای پشتیبانی سریع از خاک اتیوپی برای انجام عملیات همراه بوده است؛ موضوعی که آدیس‌آبابا آن را قویاً رد کرده است. وزارت خارجه اتیوپی ضمن تکذیب استفاده از خاک این کشور برای حمله به سودان، خواستار آتش‌بس فوری و حل‌وفصل مسالمت‌آمیز مناقشه شده و نخست‌وزیر اتیوپی نیز بر عدم اجازه برای استفاده از قلمرو این کشور علیه سودان تأکید کرده است.",
-"تحلیلگران معتقدند حرکت نیروهای پشتیبانی سریع به سمت شرق سودان با هدف کاهش فشار بر مواضع آن‌ها در دارفور و کردفان صورت می‌گیرد. با این حال، این اقدام می‌تواند ارتش سودان را مجبور به گشودن جبهه‌ای جدید و پراکنده کردن منابع خود کند. این وضعیت، نگرانی‌های منطقه‌ای را درباره دخالت بازیگران بین‌المللی و تداخل این بحران با تنش‌های داخلی اتیوپی و رقابت‌های ژئوپلیتیک در دریای سرخ تشدید کرده است."
-],
-"fingerprint": "9ea402f25f044814161e7a7d93ca9dc213f45ce98c496cc13c0a34ea0d6f5775"
-},
 {
 "id": "a712c5c6c2b2",
 "source": "Middle East Eye",
@@ -3103,6 +3127,16 @@
 "وی در دوران تصدی خود با چالش‌های اقتصادی متعددی از جمله همه‌گیری کرونا، بحران‌های منطقه‌ای پس از عملیات هفتم اکتبر ۲۰۲۳ و تلاش‌های دولت نتانیاهو برای اصلاحات قضایی مواجه بود. یارون از دولت خواست تا در سیاست‌های مالی خود مسئولیت‌پذیری را رعایت کرده و مشوق‌های رشد اقتصادی را تقویت کند."
 ],
 "fingerprint": "0422b87252d417a30886559c9632d4abfefe795aec12ce8161b31e3857d908a0"
+},
+{
+"id": "ff2cc32c4228",
+"source": "Arab News",
+"fa_title": "حمله انصارالله یمن به ایستگاه برق در جده",
+"paras": [
+"ائتلاف عربی به رهبری عربستان اعلام کرد که نیروهای انصارالله یمن روز یکشنبه یک ترانسفورماتور برق در ایستگاه توزیع انرژی در شهر بندری جده را هدف قرار دادند.",
+"سرتیپ ترکی المالکی، سخنگوی این ائتلاف، با انتشار پیامی ضمن محکوم کردن این اقدام، وعده داد که پاسخی قاطع به حملات سیستماتیک انصارالله به زیرساخت‌های غیرنظامی داده خواهد شد. این حمله یک روز پس از آن صورت گرفت که سامانه‌های پدافند هوایی عربستان از رهگیری و انهدام یک موشک کروز پرتاب شده به سمت ریاض خبر داده بودند."
+],
+"fingerprint": "2cca2975911ea63ce590f820aa9107286ce9bbe93d88e4634df66c4cde438936"
 }
 ],
 "uncertain": [
@@ -3867,7 +3901,8 @@
 ],
 "sent_times": [
 1798380065.4721856,
-1798380070.0828385
+1798380070.0828385,
+1798380950.1016448
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
