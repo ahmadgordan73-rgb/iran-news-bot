@@ -1,8 +1,5 @@
 {
 "seen": {
-"eb4ad3281b9b": 1798153266.7367518,
-"b62463dda3d9": 1798153266.736753,
-"ccb6f8acac20": 1798153266.7367535,
 "cecd6c3ce42c": 1798154163.1955352,
 "be82d99479fa": 1798154163.1955872,
 "ca95e967b79f": 1798154163.195623,
@@ -2323,12 +2320,19 @@
 "8a3fd0b91ada": 1798411559.0681908,
 "4414fc85eee6": 1798411559.0681922,
 "7a38cf6bf8d7": 1798411559.0681925,
-"47684390c99e": 1798411559.0681934
+"47684390c99e": 1798411559.0681934,
+"119e34e80957": 1798412467.822078,
+"658102188edb": 1798412467.8220792,
+"534e6be29816": 1798412467.8221834,
+"3a0477e76786": 1798412467.8224013,
+"4ca4368a5657": 1798412470.460149,
+"3866ae0e8cd5": 1798412470.46015,
+"9b29425d7848": 1798412470.4601507,
+"d56d72796c99": 1798412470.4601514
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iraq appoints new navy and air defence commanders amid heightened security alert",
 "Saudi project clears 5,026 explosive devices in Yemen",
 "US warship spotted off Cuba, Cuban president promeses he will not surrender",
 "Israel’s bank governor Amir Yaron resigns: statement",
@@ -2387,11 +2391,12 @@
 "Ministers said to believe Jewish ‘terrorists’ from West Bank driving rioting in Israel",
 "Tanker struck by unknown projectile off Oman’s Khasab, UKMTO says",
 "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says",
-"Trump says he will not sign bill tightening AI chip export restrictions"
+"Trump says he will not sign bill tightening AI chip export restrictions",
+"Coalition destroys drones targeting Saudi west, capital"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 98,
+"gemini-3.1-flash-lite": 100,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2423,17 +2428,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "a8246ad1236d",
-"source": "Al-Monitor",
-"fa_title": "تغییر فرماندهان نیروی دریایی و پدافند هوایی عراق",
-"paras": [
-"خبرگزاری رسمی عراق گزارش داد که این کشور فرماندهان جدیدی را برای نیروی دریایی و پدافند هوایی خود منصوب کرده است. این تغییرات مدیریتی در سطوح عالی نظامی در حالی صورت می‌گیرد که بغداد در وضعیت آماده‌باش امنیتی قرار دارد.",
-"این انتصابات یک روز پس از آن انجام شد که عراق سطح آمادگی نظامی و امنیتی خود را به بالاترین حد افزایش داد. این تصمیم در پی تهدیدات گروه کتائب حزب‌الله علیه شرکای تجاری نخست‌وزیر علی الزیدی و هشدار به ساکنان اطراف سفارت آمریکا در بغداد برای تخلیه منطقه اتخاذ شده است.",
-"دولت عراق با این اقدامات در تلاش است تا کنترل دولتی بیشتری بر نهادهای امنیتی و نظامی در فضای پرتنش کنونی اعمال کند."
-],
-"fingerprint": "6274752e151d7a7a71bbf4a62ff5d443f2e33bdfe11ab384fea4da4d6f5c9343"
-},
 {
 "id": "9b73b4247cfb",
 "source": "Arab News",
@@ -3039,6 +3033,16 @@
 "کنگره آمریکا اوایل ماه جاری این لایحه را با اکثریت قاطع آرا تصویب کرد. این اقدام با واکنش تند پکن مواجه شد که ضمن تهدید به اقدامات متقابل، نسبت به وخامت روابط دوجانبه هشدار داده بود."
 ],
 "fingerprint": "7956ae2db1d839feb8f5e056e1831a6519221ed0cd0886de020dd24276812eff"
+},
+{
+"id": "3866ae0e8cd5",
+"source": "Arab News",
+"fa_title": "انهدام پهپادهای انصارالله یمن در غرب و پایتخت عربستان",
+"paras": [
+"ائتلاف نظامی به رهبری عربستان سعودی اعلام کرد که پدافند هوایی این ائتلاف موفق به رهگیری و انهدام سه فروند پهپاد متعلق به انصارالله یمن شده است. به گفته سرتیپ ترکی المالکی، سخنگوی این ائتلاف، دو پهپاد در مناطق غربی عربستان و یک پهپاد دیگر در آسمان ریاض، پایتخت این کشور هدف قرار گرفته و سرنگون شدند.",
+"پیش از این عملیات، گزارش‌هایی از حمله به یک ترانسفورماتور برق در ایستگاه توزیع انرژی در شهر بندری جده در حاشیه دریای سرخ منتشر شده بود. سخنگوی ائتلاف با محکوم کردن این حملات، وعده پاسخ قاطع به اقدامات انصارالله یمن را داد."
+],
+"fingerprint": "4a056ec90692fafe59249cca0457118003ba9312316f194c88670f9930b60b66"
 }
 ],
 "uncertain": [
@@ -3802,9 +3806,7 @@
 }
 ],
 "sent_times": [
-1798410667.2789335,
-1798410669.6158476,
-1798411561.2616198
+1798412472.5782514
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
