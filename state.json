@@ -1,9 +1,5 @@
 {
 "seen": {
-"1b50075482ed": 1798076819.331269,
-"2c5e510daee8": 1798077661.0055034,
-"2519ed8fea3f": 1798077665.1160932,
-"2994295291a6": 1798077665.116094,
 "2953e00288d0": 1798078554.9607406,
 "d4312363e4a8": 1798078554.960753,
 "60cce6912d65": 1798078554.9607544,
@@ -2420,12 +2416,16 @@
 "ccad1f8f6573": 1798335056.5147989,
 "1cd39f0400eb": 1798335056.5147994,
 "33e355e3609e": 1798336006.7975001,
-"7c2756ab5c07": 1798336006.7975018
+"7c2756ab5c07": 1798336006.7975018,
+"85fce92ddad9": 1798336857.3967006,
+"c69787583085": 1798336864.912359,
+"df006bab9e05": 1798336864.9123602,
+"771dc80c1cb1": 1798336864.9123616,
+"7ee653da6f2d": 1798336864.912362
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"One killed and 16 injured in air strike on Sanaa",
 "Israel kills 8 in Gaza; Kataib Hezbollah warns US embassy",
 "Funeral Held in Tehran for a Victim of Drone Attack in Iraq",
 "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
@@ -2484,11 +2484,12 @@
 "Arab bus driver attacked by group of yeshiva Jews",
 "Public Security Ministry reassessing Ben Gvir’s loose gun permit policy",
 "Beirut airport suspends flights as Hezbollah supporters blockade access roads",
-"Cuban president says will not surrender in face of US aggression: local media"
+"Cuban president says will not surrender in face of US aggression: local media",
+"Cuban president says will not surrender in face of US aggression"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 89,
+"gemini-3.1-flash-lite": 91,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2520,16 +2521,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "c47f9575518f",
-"source": "Middle East Eye",
-"fa_title": "کشته و زخمی شدن ۱۷ نفر در حمله هوایی به صنعا",
-"paras": [
-"منابع وابسته به انصارالله یمن گزارش دادند که در پی حمله هوایی به یک انبار کالا در منطقه بنی‌الحارث در صنعا، دست‌کم یک نفر کشته و ۱۶ تن دیگر مجروح شدند.",
-"این انبار در مجاورت یک مدرسه قرار داشته است. پیش‌تر اخباری از وقوع حملات هوایی در پایتخت یمن منتشر شده بود که اکنون جزئیات تلفات آن مشخص شده است."
-],
-"fingerprint": "e675da31ec179403f62be7125c618ffae408bf895d25919c4842f31620bc856a"
-},
 {
 "id": "1d3d603c665c",
 "source": "The New Arab",
@@ -3137,6 +3128,16 @@
 "دیاز-کانل در اظهارات خود تصریح کرد که هیچ غافلگیری در کار نخواهد بود و کوبا با وجود چالش‌های پیش‌رو، مسیر مقاومت را در پیش گرفته است. این موضع‌گیری در حالی مطرح می‌شود که تحرکات نظامی آمریکا در نزدیکی سواحل کوبا و لفاظی‌های مقامات واشنگتن افزایش یافته است."
 ],
 "fingerprint": "c860355a8693308f37970d18068abfddfe8efd7bba2a6365a9f12adb2f45c93c"
+},
+{
+"id": "771dc80c1cb1",
+"source": "Arab News",
+"fa_title": "استقرار ۲۲ تانکر سوخت‌رسان ارتش آمریکا در نزدیکی سواحل کوبا",
+"paras": [
+"در حالی که میگل دیاز-کانل، رئیس‌جمهور کوبا بر عدم تسلیم در برابر فشارهای آمریکا تأکید کرده، گزارش‌های جدید از افزایش تحرکات نظامی واشنگتن در نزدیکی این کشور خبر می‌دهند.",
+"بر اساس تحلیل داده‌های پروازی، ارتش آمریکا طی ۲۴ ساعت گذشته دست‌کم ۲۲ فروند هواپیمای سوخت‌رسان خود را به پایگاه‌هایی در ایالت فلوریدا منتقل کرده است که تنها ۱۴۵ کیلومتر با خاک کوبا فاصله دارند."
+],
+"fingerprint": "644aa0785ab295aebe5d527a7303711061369cb1ea0e74783403110e9b1152a2"
 }
 ],
 "uncertain": [
@@ -3900,7 +3901,8 @@
 }
 ],
 "sent_times": [
-1798336008.4999592
+1798336008.4999592,
+1798336866.737804
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
