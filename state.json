@@ -1,13 +1,5 @@
 {
 "seen": {
-"a96d83860a0a": 1798073145.338996,
-"e284b5bcd955": 1798073146.4069731,
-"e5b459dd8e4c": 1798073146.4069748,
-"7af1f7b2dbe5": 1798073146.4069755,
-"ff336655128f": 1798074060.3614752,
-"eadea7c79a73": 1798074060.3614767,
-"341a9ba8ee67": 1798074060.3614771,
-"b851bbaa2a37": 1798074060.3614774,
 "e77713ca8bc1": 1798074943.9519687,
 "0f8a04291d5f": 1798074946.8623528,
 "94282cf56556": 1798074946.8623548,
@@ -2426,12 +2418,13 @@
 "34b0002c5067": 1798331454.1831844,
 "360a912841df": 1798331454.1831846,
 "03b63284f25b": 1798331454.1831853,
-"17f8b37a1b2d": 1798332341.2288215
+"17f8b37a1b2d": 1798332341.2288215,
+"77005eda8d5a": 1798333263.0199568,
+"b210e0739f82": 1798333263.0199583
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Military helicopter crash in South Sudan kills 15",
 "Three U.S. warships with 4,000 aboard spotted in Thailand",
 "Yemeni forces hit Houthi elements, positions in 723 targeting operations",
 "One killed and 16 injured in air strike on Sanaa",
@@ -2490,11 +2483,12 @@
 "Iraq vows 'iron fist' response to pro-Iran group threats",
 "Dominican Republic seizes fuel shipment bound for Cuba",
 "31 police injured, 29 rioters arrested as protests against new Israeli govt turns violent",
-"Arab bus driver attacked by group of yeshiva Jews"
+"Arab bus driver attacked by group of yeshiva Jews",
+"Public Security Ministry reassessing Ben Gvir’s loose gun permit policy"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 82,
+"gemini-3.1-flash-lite": 84,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2526,16 +2520,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "eeb8d440521e",
-"source": "Arab News",
-"fa_title": "سقوط بالگرد نظامی در سودان جنوبی با ۱۵ کشته",
-"paras": [
-"یک بالگرد نظامی که در حال انتقال سربازان مجروح در ایالت واراب سودان جنوبی بود، دچار سانحه شد و سقوط کرد.",
-"مقامات محلی اعلام کردند که در این حادثه ۱۵ نفر جان خود را از دست دادند. این منطقه به دلیل درگیری‌های مداوم، شرایط امنیتی ناپایداری دارد."
-],
-"fingerprint": "eced80c827448d032767417f48d82d89db9c9da4bf9f04a5ff4291a362911edb"
-},
 {
 "id": "e648f2d4e3c3",
 "source": "Defence Blog",
@@ -3143,6 +3127,16 @@
 "در پی این خشونت‌ها، سازمان رانندگان حمل‌ونقل عمومی ضمن تعلیق فعالیت در این مسیر، هشدار داد که در صورت تداوم حملات، تمامی خدمات خود را متوقف خواهد کرد."
 ],
 "fingerprint": "ef4d0b5c30dc10cc0af7ede5d8a735163fe6c50c95a7c9607f1638e3ba090c23"
+},
+{
+"id": "b210e0739f82",
+"source": "Times of Israel",
+"fa_title": "بازنگری وزارت امنیت داخلی اسرائیل در سیاست صدور مجوز حمل سلاح بن‌گویر",
+"paras": [
+"وزارت امنیت داخلی اسرائیل در حال بازنگری در سیاست‌های تسهیل‌کننده صدور مجوز حمل سلاح است که در دوران ایتامار بن‌گویر اجرا شده بود. نمرود شفر، معاون یائیر گولان، اعلام کرده است که احتمال فراخوان برای جمع‌آوری این سلاح‌ها وجود دارد.",
+"طبق اظهارات شفر، رویکرد اصلی دولت برای کاهش تعداد سلاح‌های توزیع شده، استفاده از مشوق‌های مالی و طرح‌های بازخرید سلاح است تا دارندگان به صورت داوطلبانه نسبت به تحویل سلاح‌های خود اقدام کنند و نیازی به استفاده از قوه قهریه نباشد."
+],
+"fingerprint": "d7ea50929466d73c2c5b78ee70cd851ff4b5b81049e81525c790e53c0a714714"
 }
 ],
 "uncertain": [
@@ -3906,7 +3900,7 @@
 }
 ],
 "sent_times": [
-1798331456.2326362
+1798333264.6852944
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
