@@ -1,6 +1,5 @@
 {
 "seen": {
-"e1e5f439c2cb": 1798091150.7913501,
 "b147ca94e5bb": 1798092059.737368,
 "a8f316fec9c3": 1798092059.7374592,
 "65f79818973f": 1798092094.0882056,
@@ -2426,12 +2425,15 @@
 "4925024f70af": 1798347664.1372173,
 "c5faee2dfb07": 1798349453.784154,
 "5a29b71bf0d7": 1798349453.7841551,
-"f3711270d3a9": 1798349453.7841558
+"f3711270d3a9": 1798349453.7841558,
+"12b996d102eb": 1798350355.3358238,
+"f1f5d0dd1d41": 1798350355.3358715,
+"b02b604cfa53": 1798350361.572734,
+"7aad5fc336f9": 1798350361.5727353
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
 "Defense Secretary Hegseth Serves Christmas Meals for US Army Members at Fort Bliss",
 "Iraq on high alert after Kataeb Hezbollah warns residents near US embassy to leave",
 "Israel may ask civilians to surrender guns acquired under Ben-Gvir's expanded permit policy",
@@ -2490,11 +2492,12 @@
 "Hezbollah says its chief of staff Abu Issa killed in Israeli strike on Mount Lebanon",
 "IDF says it killed gunman who opened fire on troops in southern Syria",
 "Israeli strike on Gaza kills child, wounds several others",
-"Hezbollah says will suspend Beirut airport road blockade on Sunday"
+"Hezbollah says will suspend Beirut airport road blockade on Sunday",
+"US ambassador says Cuba is the ‘most isolated’ it has ever been"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 115,
+"gemini-3.1-flash-lite": 117,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2526,17 +2529,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "6d6429e901e1",
-"source": "Al Jazeera",
-"fa_title": "انتشار ویدئوی جنجالی از یک نیروی ذخیره ارتش اسرائیل درباره کودکان فلسطینی",
-"paras": [
-"انتشار ویدئویی از یک نیروی ذخیره ارتش اسرائیل که در آن به کارآموزان نظامی می‌گوید باید آماده شلیک به کودکان فلسطینی چهار ساله باشند، موجی از واکنش‌ها را در پی داشته است.",
-"این اظهارات در حالی مطرح می‌شود که حملات شهرک‌نشینان علیه فلسطینیان در کرانه باختری اشغالی، از جمله ضرب و شتم یک کشاورز سالخورده و به آتش کشیدن خودروها، همچنان ادامه دارد.",
-"گزارش‌ها حاکی از آن است که این ویدئو در بحبوحه افزایش تنش‌ها و خشونت‌ها در مناطق اشغالی منتشر شده و نگرانی‌های گسترده‌ای را درباره رفتارهای نیروهای نظامی و شهرک‌نشینان ایجاد کرده است."
-],
-"fingerprint": "ab0583b4be671b717a8d7360553fe4815a5f8dcb1959f9847b727a64ca45935c"
-},
 {
 "id": "76ea7ab6f6dd",
 "source": "Military.com",
@@ -3145,6 +3137,17 @@
 "پیش از این، مسدودسازی مسیرهای فرودگاه توسط حامیان حزب‌الله منجر به اختلال در پروازهای ورودی و خروجی پایتخت لبنان شده بود که مقامات فرودگاه را ناچار به تعلیق پروازها در صبح یکشنبه کرد."
 ],
 "fingerprint": "e89879f3a62c1a22d6c377ca31f0c9dcf0e16d82b12d5c96c496e9538d1e03ac"
+},
+{
+"id": "7aad5fc336f9",
+"source": "Al Jazeera",
+"fa_title": "ادعای سفیر آمریکا درباره انزوای دیپلماتیک کوبا همزمان با تحرکات دریایی",
+"paras": [
+"مایک والتز، سفیر آمریکا در سازمان ملل متحد، با اشاره به حضور یک کشتی جنگی نیروی دریایی ایالات متحده در سواحل کوبا، مدعی شد که این کشور در حال حاضر در «منزوی‌ترین وضعیت دیپلماتیک» تاریخ خود قرار دارد.",
+"این اظهارات در حالی مطرح می‌شود که گمانه‌زنی‌ها درباره رویکرد دولت ترامپ در قبال هاوانا افزایش یافته است. برخی تحلیلگران احتمال می‌دهند که واشنگتن گزینه‌های نظامی را برای تغییر دولت کمونیستی کوبا مد نظر قرار داده باشد.",
+"حضور ناو جنگی آمریکا در نزدیکی سواحل کوبا، تنش‌های میان دو کشور را برجسته کرده است. با این حال، هنوز جزئیات رسمی بیشتری درباره اهداف عملیاتی این استقرار نظامی یا برنامه‌های احتمالی دولت آمریکا منتشر نشده است."
+],
+"fingerprint": "05b7b77974836fc1fba836506b06bc6eaa07bcc20fa0402509c320ee880ef781"
 }
 ],
 "uncertain": [
@@ -3908,7 +3911,7 @@
 }
 ],
 "sent_times": [
-1798349455.3710022
+1798350363.6438425
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
