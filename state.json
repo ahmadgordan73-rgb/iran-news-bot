@@ -1,9 +1,5 @@
 {
 "seen": {
-"6eade842df45": 1798072255.5269885,
-"7ee24dce6b9c": 1798072257.3603287,
-"17f8b37a1b2d": 1798072257.3603303,
-"ed8030c7538f": 1798072257.3603313,
 "a96d83860a0a": 1798073145.338996,
 "e284b5bcd955": 1798073146.4069731,
 "e5b459dd8e4c": 1798073146.4069748,
@@ -2424,12 +2420,16 @@
 "aab88379ffbb": 1798330550.7451897,
 "1dcdd691929a": 1798330550.7451904,
 "39902ab71143": 1798330550.7451909,
-"d8efb1a48ad7": 1798330550.7451913
+"d8efb1a48ad7": 1798330550.7451913,
+"5702f7218773": 1798331451.296756,
+"fa8fce2a1768": 1798331454.1831837,
+"34b0002c5067": 1798331454.1831844,
+"360a912841df": 1798331454.1831846,
+"03b63284f25b": 1798331454.1831853
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Ethiopia rejects Sudan’s accusations of supporting RSF attacks",
 "Military helicopter crash in South Sudan kills 15",
 "Three U.S. warships with 4,000 aboard spotted in Thailand",
 "Yemeni forces hit Houthi elements, positions in 723 targeting operations",
@@ -2488,11 +2488,12 @@
 "Over 100 Palestinians killed since 'Dahieh Doctrine' general Eisenkot took office",
 "Iraq vows 'iron fist' response to pro-Iran group threats",
 "Dominican Republic seizes fuel shipment bound for Cuba",
-"31 police injured, 29 rioters arrested as protests against new Israeli govt turns violent"
+"31 police injured, 29 rioters arrested as protests against new Israeli govt turns violent",
+"Arab bus driver attacked by group of yeshiva Jews"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 80,
+"gemini-3.1-flash-lite": 82,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2524,16 +2525,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "65067d9004e3",
-"source": "Arab News",
-"fa_title": "اتیوپی اتهام حمایت از حملات نیروهای پشتیبانی سریع در سودان را رد کرد",
-"paras": [
-"دولت اتیوپی با انتشار بیانیه‌ای، ادعاهای ارتش سودان مبنی بر حمایت آدیس‌آبابا از حملات نیروهای پشتیبانی سریع (RSF) از خاک اتیوپی را به‌طور رسمی رد کرد.",
-"این تکذیبیه در حالی صادر می‌شود که تنش‌ها میان ارتش سودان و نیروهای پشتیبانی سریع در مناطق مرزی افزایش یافته و مقامات سودانی پیش‌تر اتیوپی را به تسهیل این حملات متهم کرده بودند."
-],
-"fingerprint": "2ba211927bf4242e85d10da101db6753b881a45f51f7d113673de5bd6dbe975c"
-},
 {
 "id": "eeb8d440521e",
 "source": "Arab News",
@@ -3140,6 +3131,17 @@
 "بر اساس آخرین آمار، در جریان این ناآرامی‌ها ۳۱ نیروی پلیس مجروح و ۲۹ نفر از معترضان توسط نیروهای امنیتی بازداشت شده‌اند. این در حالی است که نگرانی‌ها نسبت به تداوم و تشدید ناآرامی‌ها در پی این فراخوان جدید افزایش یافته است."
 ],
 "fingerprint": "88e5fb71ad574a79d27e4f8b93c3c98df76a760a876a727aa02b115d449acc2e"
+},
+{
+"id": "03b63284f25b",
+"source": "Al Jazeera",
+"fa_title": "حمله گروهی از صهیونیست‌ها به راننده اتوبوس فلسطینی",
+"paras": [
+"یک راننده اتوبوس عرب در جریان حمله گروهی از یهودیان در یکی از شهرک‌های غیرقانونی اسرائیل در روز شنبه مجروح شد.",
+"پلیس رژیم صهیونیستی از بازداشت یک مظنون در جریان این حادثه خبر داد که به سمت نیروهای امنیتی سنگ‌پرانی کرده بود.",
+"در پی این خشونت‌ها، سازمان رانندگان حمل‌ونقل عمومی ضمن تعلیق فعالیت در این مسیر، هشدار داد که در صورت تداوم حملات، تمامی خدمات خود را متوقف خواهد کرد."
+],
+"fingerprint": "ef4d0b5c30dc10cc0af7ede5d8a735163fe6c50c95a7c9607f1638e3ba090c23"
 }
 ],
 "uncertain": [
@@ -3902,7 +3904,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798331456.2326362
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
