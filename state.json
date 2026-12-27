@@ -2379,12 +2379,24 @@
 "a8246ad1236d": 1798376462.5954497,
 "0d255ab1c281": 1798376462.5954502,
 "92e8b1cacc8a": 1798376462.5954506,
-"a4b3c78b3c59": 1798376462.5954509
+"a4b3c78b3c59": 1798376462.5954509,
+"477a944a61a1": 1798377342.3278978,
+"19ee200e7393": 1798377342.3282292,
+"9b73b4247cfb": 1798377347.0010893,
+"4cbc34583710": 1798377347.0010903,
+"ff44853f5305": 1798377347.0010912,
+"b0ba8d37bfd0": 1798377347.0010915,
+"2f6ce2b067c1": 1798377347.0010922,
+"6e5a86449206": 1798377347.0010924,
+"8f0a612d4511": 1798377347.001093,
+"2350cefd117a": 1798377347.0010936,
+"33ad0f2bc298": 1798377347.001094,
+"feb56816d233": 1798377347.0010948,
+"cc64e5417079": 1798377347.001095
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Public Security Ministry reassessing Ben Gvir’s loose gun permit policy",
 "Beirut airport suspends flights as Hezbollah supporters blockade access roads",
 "Cuban president says will not surrender in face of US aggression: local media",
 "Cuban president says will not surrender in face of US aggression",
@@ -2443,11 +2455,12 @@
 "Why have US lawmakers warned Trump over attacking Cuba?",
 "Israel's top court rejects appeal by Palestinian student detained without trial",
 "Iran prioritises military spending as war squeezes finances",
-"Iraq appoints new navy and air defence commanders amid heightened security alert"
+"Iraq appoints new navy and air defence commanders amid heightened security alert",
+"Saudi project clears 5,026 explosive devices in Yemen"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 28,
+"gemini-3.1-flash-lite": 30,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2479,16 +2492,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b210e0739f82",
-"source": "Times of Israel",
-"fa_title": "بازنگری وزارت امنیت داخلی اسرائیل در سیاست صدور مجوز حمل سلاح بن‌گویر",
-"paras": [
-"وزارت امنیت داخلی اسرائیل در حال بازنگری در سیاست‌های تسهیل‌کننده صدور مجوز حمل سلاح است که در دوران ایتامار بن‌گویر اجرا شده بود. نمرود شفر، معاون یائیر گولان، اعلام کرده است که احتمال فراخوان برای جمع‌آوری این سلاح‌ها وجود دارد.",
-"طبق اظهارات شفر، رویکرد اصلی دولت برای کاهش تعداد سلاح‌های توزیع شده، استفاده از مشوق‌های مالی و طرح‌های بازخرید سلاح است تا دارندگان به صورت داوطلبانه نسبت به تحویل سلاح‌های خود اقدام کنند و نیازی به استفاده از قوه قهریه نباشد."
-],
-"fingerprint": "d7ea50929466d73c2c5b78ee70cd851ff4b5b81049e81525c790e53c0a714714"
-},
 {
 "id": "a57904129c96",
 "source": "Times of Israel",
@@ -3099,6 +3102,16 @@
 "دولت عراق با این اقدامات در تلاش است تا کنترل دولتی بیشتری بر نهادهای امنیتی و نظامی در فضای پرتنش کنونی اعمال کند."
 ],
 "fingerprint": "6274752e151d7a7a71bbf4a62ff5d443f2e33bdfe11ab384fea4da4d6f5c9343"
+},
+{
+"id": "9b73b4247cfb",
+"source": "Arab News",
+"fa_title": "پاکسازی بیش از ۵ هزار مین و مواد منفجره در مناطق مختلف یمن توسط پروژه مسام",
+"paras": [
+"پروژه مین‌زدایی «مسام» وابسته به عربستان سعودی اعلام کرد که در هفته گذشته موفق به پاکسازی و خنثی‌سازی ۵ هزار و ۲۶ مورد مواد منفجره در مناطق مختلف یمن شده است. این محموله‌ها شامل ۴ هزار و ۵۸۵ قطعه مهمات منفجر نشده، ۴۱۷ مین ضدتانک، ۱۱ مین ضدنفر و ۱۳ بمب دست‌ساز بوده است.",
+"این عملیات پاکسازی در استان‌های مأرب، عدن، جوف، شبوه، تعز و حدیده انجام شده است. طبق گزارش‌های منتشر شده، این مواد منفجره به صورت بی‌هدف در مناطق مسکونی کار گذاشته شده بودند که جان غیرنظامیان از جمله زنان، کودکان و سالمندان را با خطرات جدی مواجه کرده بود."
+],
+"fingerprint": "2b103afd3d89d9bd076d6939ef3c6dc75dff3424440a082390eeb110098f9034"
 }
 ],
 "uncertain": [
@@ -3863,7 +3876,8 @@
 ],
 "sent_times": [
 1798376533.3038182,
-1798376535.7026753
+1798376535.7026753,
+1798377348.8829453
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
