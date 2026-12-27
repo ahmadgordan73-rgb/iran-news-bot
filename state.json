@@ -1,7 +1,5 @@
 {
 "seen": {
-"4aa8ded19261": 1798079457.8892312,
-"811785d70b2e": 1798079457.8892324,
 "19e889c77454": 1798080347.0776594,
 "1279e7e12f2b": 1798080347.0777218,
 "95f177357530": 1798080350.2726572,
@@ -2415,12 +2413,13 @@
 "c9b48445ff42": 1798337760.330536,
 "2858ac973e4f": 1798337760.3305366,
 "dac5730f0486": 1798337760.3305373,
-"860271db7f4b": 1798337760.3305383
+"860271db7f4b": 1798337760.3305383,
+"23ab5cbd59be": 1798338657.139372,
+"2f827eb39477": 1798338657.1393735
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Funeral Held in Tehran for a Victim of Drone Attack in Iraq",
 "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
 "Two women killed by falling shrapnel from intercepted Houthi missile in Riyadh: Civil Defense",
 "Israeli army admits killing its own soldier held in Gaza",
@@ -2479,11 +2478,12 @@
 "Beirut airport suspends flights as Hezbollah supporters blockade access roads",
 "Cuban president says will not surrender in face of US aggression: local media",
 "Cuban president says will not surrender in face of US aggression",
-"100 arrested, 31 officers wounded as Tel Aviv pro-Netanyahu rally erupts into riots"
+"100 arrested, 31 officers wounded as Tel Aviv pro-Netanyahu rally erupts into riots",
+"At least 74 injured as pro-Netanyahu protesters clash with police"
 ],
 "usage": {
 "day": "2026-12-26",
-"gemini-3.1-flash-lite": 93,
+"gemini-3.1-flash-lite": 95,
 "gemini-3.6-flash": 3,
 "gemini-3.5-flash": 12,
 "gemini-3.8-flash": 1,
@@ -2515,15 +2515,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "b23e074b7e7a",
-"source": "Military.com",
-"fa_title": "برگزاری مراسم تشییع یکی از جان‌باختگان حمله پهپادی در عراق",
-"paras": [
-"مراسم تشییع یکی از سه تبعه ایرانی که اوایل هفته جاری در یک حمله پهپادی در عراق جان خود را از دست داده بودند، روز پنجشنبه در تهران برگزار شد."
-],
-"fingerprint": "66cc6feafe18f345df5bba75e8321f863534b666de51eb053aef45c680a4187a"
-},
 {
 "id": "d8aad28a0ac3",
 "source": "BBC News",
@@ -3132,6 +3123,16 @@
 "در جریان این ناآرامی‌ها، ۱۰۰ نفر از معترضان توسط پلیس بازداشت شدند. این در حالی است که پیش‌تر گزارش شده بود ۳۱ نیروی پلیس در این درگیری‌ها مجروح شده‌اند که این آمار جدید، ابعاد گسترده‌تر بازداشت‌ها را نسبت به گزارش‌های قبلی نشان می‌دهد."
 ],
 "fingerprint": "928c4ea5e6642742e575a754738e3f94f39a05a99709cda051eb85a1787dbed9"
+},
+{
+"id": "2f827eb39477",
+"source": "Sky News",
+"fa_title": "افزایش آمار مجروحان درگیری‌های معترضان حامی نتانیاهو با پلیس",
+"paras": [
+"در ادامه اعتراضات ضد دولتی در اسرائیل، گزارش‌ها از افزایش شمار مجروحان درگیری میان حامیان بنیامین نتانیاهو و نیروهای امنیتی حکایت دارد. بر اساس آخرین آمار منتشر شده، دست‌کم ۷۴ نفر در جریان این ناآرامی‌ها دچار جراحت شده‌اند.",
+"این درگیری‌ها در حالی رخ می‌دهد که نخست‌وزیر پیشین اسرائیل بار دیگر خواستار سقوط ائتلاف حاکم شده است. این آمار جدید، ابعاد گسترده‌تری از خشونت‌های اخیر در جریان تظاهرات حامیان نتانیاهو را نسبت به گزارش‌های پیشین نشان می‌دهد."
+],
+"fingerprint": "03f6a9768d3bc99edc12edeecc1396e6e8e04071d3f732a6f46afb82bc183e12"
 }
 ],
 "uncertain": [
@@ -3895,8 +3896,8 @@
 }
 ],
 "sent_times": [
-1798336866.737804,
-1798337762.2687516
+1798337762.2687516,
+1798338659.0098534
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
