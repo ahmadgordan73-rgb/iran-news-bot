@@ -1,9 +1,5 @@
 {
 "seen": {
-"5301c71fa6d4": 1798106458.7775154,
-"d0ff18c8abd1": 1798106459.577853,
-"3a0ab1a531ac": 1798106459.5778544,
-"a52778a620e0": 1798106459.5778546,
 "2d2fb531c694": 1798107345.4693213,
 "29102dc22aa6": 1798107351.6557252,
 "208a9fc11497": 1798107351.655727,
@@ -2411,57 +2407,72 @@
 "19c03a8bfcd8": 1798364747.4324489,
 "584fed7518af": 1798364747.4324493,
 "c329ba4ebb0c": 1798364747.4324498,
-"f1c14383f346": 1798364747.4324508
+"f1c14383f346": 1798364747.4324508,
+"ee0e17c23547": 1798365653.549886,
+"0402b7076ee2": 1798365653.5501387,
+"bb3bc834a435": 1798365658.2972772,
+"1d7af676b9df": 1798365658.2972784,
+"f00a2569ef7e": 1798365658.2972791,
+"a3c484dd3192": 1798365658.29728,
+"1235ef0a9b95": 1798365658.2972806
 },
-"pending": [],
-"ready": [
+"pending": [
 {
-"id": "9bb7c271accf",
-"url": "https://www.jpost.com/middle-east/iran-news/article-919469",
-"title": "Iran to continue nuclear activities 'stronger than before', nuclear chief says - report",
-"summary": "Iran will continue its nuclear work \"stronger than before,\" Mohammad Eslami, the head of the country's Atomic Energy Organisation, told state media on Sunday.",
-"ts": 1798364573,
+"id": "1d7af676b9df",
+"url": "https://www.arabnews.com/middle-east/israeli-shelling-damages-water-pumping-station-in-southern-syria-3017914",
+"title": "Israeli shelling damages water pumping station in southern Syria",
+"summary": "Israeli artillery shelling damaged a critical water pumping station in Syria’s Quneitra province, cutting electricity to nearby communities, according to Syria’s energy ministry.",
+"ts": 1798365130.0,
 "date_verified": true,
-"img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/748012",
-"source": "Jerusalem Post",
+"img": "",
+"source": "Arab News",
+"country": "عربستان",
+"lang": "انگلیسی",
+"added": 1798365658.2972665,
+"rank": 0,
+"priority": "normal"
+},
+{
+"id": "a3c484dd3192",
+"url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-27/ty-article/.premium/idf-strikes-deep-inside-lebanon-day-after-targeting-hezbollah-military-chief/000001a2-b6c3-da91-afeb-fedff04f0000",
+"title": "IDF reportedly strikes deep inside Lebanon following assassination of Hezbollah military chief",
+"summary": "The Israeli military said it was preparing for a possible response from Hezbollah or Iran following the killing of the group's chief of staff. The IDF confirmed that Abu Issa was killed in an airstrike Saturday night",
+"ts": 1798364846,
+"date_verified": true,
+"img": "https://img.haarets.co.il/bs/000001a2-b6c7-da8c-a9e3-feff1cf80000/a8/48/d6501e3e4e58b6590ccbac04d2cc/8afde5ad-fe3b-4e54-99a9-c2b58adf429b.jpg?width=108&height=81",
+"source": "Haaretz",
 "country": "اسرائیل",
 "lang": "انگلیسی",
-"added": 1798364747.4324372,
-"rank": 0,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "اسلامی: فعالیت‌های هسته‌ای ایران قوی‌تر از گذشته ادامه دارد",
+"added": 1798365658.2972717,
+"rank": 1,
+"priority": "urgent",
+"update_of": "9a48d19959cc",
+"previous_post": {
+"id": "9a48d19959cc",
+"fa_title": "تایید شهادت بلال ابوعیسی در حمله هوایی اسرائیل به لبنان",
 "paras": [
-"محمد اسلامی، رئیس سازمان انرژی اتمی ایران، در گفتگو با رسانه‌های دولتی اعلام کرد که فعالیت‌های هسته‌ای کشور «قوی‌تر از گذشته» ادامه خواهد یافت.",
-"وی با تاکید بر تداوم برنامه‌های هسته‌ای تهران افزود که هیچ‌گونه کاهشی در سرعت یا حجم فعالیت‌های هسته‌ای ایران ایجاد نشده است."
-],
-"format_version": 3,
-"short_format": true
+"حزب‌الله لبنان با انتشار بیانیه‌ای، شهادت بلال ابوعیسی، رئیس ستاد این جنبش را در حمله هوایی اخیر اسرائیل به منطقه کوهستانی لبنان تایید کرد. پیش از این، منابع اسرائیلی مدعی تلاش برای ترور وی در حومه بیروت شده بودند.",
+"ارتش اسرائیل ساعاتی پیش از تایید رسمی این خبر، اعلام کرده بود که یک حمله هدفمند علیه یکی از فرماندهان ارشد حزب‌الله انجام داده است. تل‌آویو مدعی بود که این اقدام را به دلیل وجود یک «تهدید فوری» صورت داده است."
+]
+}
 },
 {
-"id": "19c03a8bfcd8",
-"url": "https://defence-blog.com/u-s-spy-jet-flies-1000-miles-along-natos-eastern-flank/",
-"title": "U.S. spy jet flies 1,000 miles along NATO’s eastern flank",
-"summary": "A U.S. Army spy jet flew from Romania’s Black Sea coast to the edge of Russia’s Kaliningrad exclave on Sunday, tracing NATO’s eastern border for more than 1,600 km (1,000 miles) on its second trip to the area in less than a week, flight-tracking data shows. The jet, known as ARTEMIS II, registered N159L and […]",
-"ts": 1798364122,
+"id": "1235ef0a9b95",
+"url": "https://www.newarab.com/news/military-helicopter-crash-south-sudan-kills-15",
+"title": "Military helicopter crash in South Sudan kills 15",
+"summary": "Fifteen people died when a military helicopter transporting wounded soldiers crashed in a restive northern region of South Sudan , three officials said Saturday. The officials said the crash, which occurred Friday in Warrap state, was an accident. Warrap has long been roiled by inter-communal clashes, just one of several overlapping armed conflicts afflicting South Sudan, which gained independence from Sudan in 2011. The helicopter had successfully extracted wounded servicemen and was en route to the capital, Juba, Major General Lul Ruai Koang, South Sudan military spokesman, said on Facebook. However, \"the chopper developed a technical problem and as a result made an emergency landing at Romic airstrip. The technical issue was partially addressed and the helicopter took off. Unfortunately, it exploded mid-air, killing all fifteen people on board,\" he said. A member of the regional security committee who witnessed the crash confirmed the toll, saying all 15 aboard \"died immediately\". \"I counted their bodies,\" said the official, on condition of anonymity. \"It was not shot down as people may claim because we don't have rebel activity in our area. It crashed alone,\" he said. South Sudan is plagued by fighting between government and opposition forces, deadly clashes between ethnic communities, cattle-raiding militias and rival local armed groups. Warrap has been trapped for years in a cycle of revenge killings, cattle raids, and fighting for control of territory, exacerbated by the proliferation of firearms. Clashes in the state earlier in the week killed at least 20 people, according to local officials.",
+"ts": 1798364523.0,
 "date_verified": true,
-"img": "https://defence-blog.com/wp-content/uploads/2026/12/DB_image_022.jpg",
-"source": "Defence Blog",
-"country": "اوکراین",
+"img": "",
+"source": "The New Arab",
+"country": "بریتانیا",
 "lang": "انگلیسی",
-"added": 1798364747.4324427,
-"rank": 1,
-"priority": "normal",
-"limited_access": false,
-"fa_title": "پرواز جاسوسی ۱۰۰۰ میلی هواپیمای آمریکایی در جبهه شرقی ناتو",
-"paras": [
-"داده‌های رهگیری پرواز نشان می‌دهد یک فروند جت جاسوسی ARTEMIS II متعلق به نیروی زمینی آمریکا مسیر ۱۶۰۰ کیلومتری از سواحل رومانی در البحر الاسود تا نزدیکی منطقه کالینینگراد روسیه را вдоль مرزهای شرقی ناتو طی کرده است.",
-"این هواپیما که یک جت تجاری تغییریافته بمباردیه چیلنجر ۶۵۰ مجهز به حسگرهای پیشرفته راداری و رادیویی است، به خدمه خود اجازه می‌دهد فعالیت‌های نظامی در عمق خاک روسیه را از داخل حریم هوایی بین‌المللی یا متحدان زیر نظر بگیرند.",
-"این دومین پرواز این هواپیما به منطقه ظرف کمتر از یک هفته است و در حالی صورت می‌گیرد که پروازهای ترابری و نظامی روسیه به کالینینگراد و فعالیت‌های گشتی ناتو در منطقه بالتیک به شدت افزایش یافته است."
+"added": 1798365658.297276,
+"rank": 2,
+"priority": "normal"
+}
 ],
-"format_version": 3,
-"short_format": false
-},
+"ready": [
 {
 "id": "d311899ed0db",
 "url": "https://defence-blog.com/russias-mali-airlift-il-76-tracked-flying-home-via-libya/",
@@ -2485,35 +2496,9 @@
 ],
 "format_version": 3,
 "short_format": false
-},
-{
-"id": "c329ba4ebb0c",
-"url": "https://www.timesofisrael.com/in-1st-indictment-filed-against-anti-government-rioter-for-breaking-police-officers-ribs/",
-"title": "In 1st, indictment filed against anti-government rioter for breaking police officer’s ribs",
-"summary": "Netanya resident Alexander Arbov, 41, charged with aggravated assault on cop during Dec. 17 protest at Poleg Junction; prosecutors ask court to keep him in detention",
-"ts": 1798363240.0,
-"date_verified": true,
-"img": "",
-"source": "Times of Israel",
-"country": "اسرائیل",
-"lang": "انگلیسی",
-"added": 1798364747.4324446,
-"rank": 2,
-"priority": "normal",
-"limited_access": true,
-"fa_title": "صدور کیفرخواست علیه معترض اسرائیلی به اتهام شکستن دنده پلیس",
-"paras": [
-"دادستان‌های اسرائیل برای نخستین‌بار علیه یکی از معترضان ضد دولتی ۴۱ ساله ساکن نتانیا به اتهام حمله شدید و شکستن دنده‌های یک مامور پلیس کیفرخواست صادر کردند.",
-"این درگیری در جریان تظاهرات ۱۷ دسامبر در تقاطع پولگ رخ داده و دادستان‌ها از دادگاه خواسته‌اند متهم تا پایان مراحل محاکمه در بازداشت بماند."
-],
-"format_version": 3,
-"short_format": true
 }
 ],
 "posted_titles": [
-"Israel's fmr FM Saar held secret phone call with France's Le Pen",
-"Hezbollah supporters keep up Beirut airport roads blockade in fresh anti-govt protests",
-"IDF targets Hezbollah's top military commander, Israeli officials say",
 "Rzeszów Airport suspended operations tonight after Russian drone crashed in eastern Poland after violating airspace",
 "Arab states condemn Houthi missile attack on Riyadh after interception debris kills two women",
 "Beirut airport suspends Sunday morning flights due to Hezbollah protests",
@@ -2570,11 +2555,14 @@
 "Belgian minister wants old U.S. engines for Ukraine’s F-16s",
 "Iran to continue nuclear activities ‘stronger than before’, nuclear chief says",
 "Lithuanian firm says it built country’s first Shahed-type drone",
-"Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial"
+"Taiwan’s Hai Kun Submarine Conducts First Deep-Submergence Trial",
+"Iran to continue nuclear activities 'stronger than before', nuclear chief says - report",
+"In 1st, indictment filed against anti-government rioter for breaking police officer’s ribs",
+"U.S. spy jet flies 1,000 miles along NATO’s eastern flank"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 11,
+"gemini-3.1-flash-lite": 12,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 2
@@ -2602,37 +2590,6 @@
 "flash": "gemini-3.6-flash"
 },
 "posted_events": [
-{
-"id": "d09b8b82a7b3",
-"source": "The New Arab",
-"fa_title": "تماس تلفنی محرمانه گیدون ساعر با مارین لوپن",
-"paras": [
-"رسانه‌های اسرائیلی گزارش دادند که گیدون ساعر، وزیر خارجه سابق اسرائیل، اوایل سال جاری در تماسی تلفنی با مارین لوپن، رهبر حزب راست‌گرای «مجمع ملی» فرانسه، گفتگو کرده است.",
-"این تماس که به تحریم چندین‌ساله خانواده لوپن توسط اسرائیل پایان داد، بر مواضع لوپن در قبال اسرائیل متمرکز بود. لوپن در این گفتگو از راهکار دو دولتی حمایت کرد، هرچند آن را در شرایط فعلی غیرواقع‌بینانه دانست."
-],
-"fingerprint": "d6f6798f587a75936b87bd4a59684351222f8832da2b51f7091eb3558e1376b8"
-},
-{
-"id": "218cbdb44a50",
-"source": "Al-Monitor",
-"fa_title": "تشدید اعتراضات حامیان حزب‌الله و مسدودسازی مسیرهای فرودگاه بیروت",
-"paras": [
-"حامیان حزب‌الله لبنان در ادامه اعتراضات خود به سیاست‌های دولت، مسیرهای منتهی به فرودگاه بین‌المللی بیروت را مسدود کردند. این اقدام که طولانی‌ترین تجمع اعتراضی در هفته‌های اخیر محسوب می‌شود، منجر به لغو چندین پرواز در ایام تعطیلات سال نو شده و مسافران را ناچار به پیاده‌روی برای رسیدن به ترمینال کرده است.",
-"علی عمار، نماینده حزب‌الله در پارلمان، با هشدار به مقامات دولتی خواستار آزادی فوری بازداشت‌شدگان پرونده مواد منفجره شد و تهدید کرد که در صورت عدم تحقق این خواسته، اعتراضات به مراحل شدیدتری وارد خواهد شد. این تنش‌ها پس از آن بالا گرفت که دولت تصمیم به ارجاع پرونده کشف نیم‌تن مواد منفجره متعلق به حزب‌الله به دادگاه ویژه جرایم امنیت ملی گرفت.",
-"در تحولی جدید، درگیری‌هایی در منطقه خلده در جنوب بیروت گزارش شده که با مداخله نیروهای امنیتی و تیراندازی همراه بوده است. در همین حال، میشل عون، رئیس‌جمهور لبنان، ضمن دعوت از حزب‌الله به خویشتنداری، خواستار گفت‌وگو بدون پیش‌شرط شده است. حزب‌الله تأکید دارد که این مواد منفجره برای مقابله با اسرائیل در جنوب لبنان انبار شده بود."
-],
-"fingerprint": "89fd1d9503f0676dec0d8bdc2dd009581686c4b76d9127e15da5f9f354f2426c"
-},
-{
-"id": "cbb41470b7a2",
-"source": "Axios",
-"fa_title": "تلاش ارتش اسرائیل برای ترور فرمانده نظامی حزب‌الله در حومه بیروت",
-"paras": [
-"منابع اسرائیلی اعلام کردند ارتش این رژیم شنبه‌شب با انجام یک حمله هوایی به ساختمانی در منطقه «دوحه الحص» در جنوب بیروت، قصد ترور بلال ابوعیسی، فرمانده ارشد نظامی حزب‌الله را داشته است.",
-"مقامات دفاعی اسرائیل مدعی‌اند ابوعیسی که از نوامبر ۲۰۲۵ فرماندهی شاخه نظامی حزب‌الله را بر عهده دارد، در حال بازسازی توانمندی‌های نظامی این گروه بوده است. با وجود ادعای ارتش اسرائیل مبنی بر کشته شدن وی، هنوز هیچ منبع رسمی این خبر را تأیید نکرده است."
-],
-"fingerprint": "9f06f9ea0b67d8e5af035bb50d4a1c89e51306e73cb64b2a52233c510b2b3adb"
-},
 {
 "id": "45b94f3cf4dd",
 "source": "AIRLIVE",
@@ -3222,6 +3179,37 @@
 "ناوگان فعلی تایوان شامل دو زیردریایی ساخت هلند مجهز به اژدرهای سنگین و موشک‌های ضدکشتی هارپون و همچنین دو زیردریایی بسیار قدیمی‌تر مربوط به دوران جنگ جهانی دوم است که همچنان عملیاتی نگه‌داشته شده‌اند."
 ],
 "fingerprint": "475a34bc6901e8eefe3c3add4f1bc9fb268f58f488a59a75ada382b4af0481ce"
+},
+{
+"id": "9bb7c271accf",
+"source": "Jerusalem Post",
+"fa_title": "اسلامی: فعالیت‌های هسته‌ای ایران قوی‌تر از گذشته ادامه دارد",
+"paras": [
+"محمد اسلامی، رئیس سازمان انرژی اتمی ایران، در گفتگو با رسانه‌های دولتی اعلام کرد که فعالیت‌های هسته‌ای کشور «قوی‌تر از گذشته» ادامه خواهد یافت.",
+"وی با تاکید بر تداوم برنامه‌های هسته‌ای تهران افزود که هیچ‌گونه کاهشی در سرعت یا حجم فعالیت‌های هسته‌ای ایران ایجاد نشده است."
+],
+"fingerprint": "7fc1597a568d331a42af0a4853810f3508bf5fa59a8fc23061ab76079e55e416"
+},
+{
+"id": "c329ba4ebb0c",
+"source": "Times of Israel",
+"fa_title": "صدور کیفرخواست علیه معترض اسرائیلی به اتهام شکستن دنده پلیس",
+"paras": [
+"دادستان‌های اسرائیل برای نخستین‌بار علیه یکی از معترضان ضد دولتی ۴۱ ساله ساکن نتانیا به اتهام حمله شدید و شکستن دنده‌های یک مامور پلیس کیفرخواست صادر کردند.",
+"این درگیری در جریان تظاهرات ۱۷ دسامبر در تقاطع پولگ رخ داده و دادستان‌ها از دادگاه خواسته‌اند متهم تا پایان مراحل محاکمه در بازداشت بماند."
+],
+"fingerprint": "7ee9d3c695365681aa5d1e57940b4413edda85ff1dd59d7f174223b2d68833ed"
+},
+{
+"id": "19c03a8bfcd8",
+"source": "Defence Blog",
+"fa_title": "پرواز جاسوسی ۱۰۰۰ میلی هواپیمای آمریکایی در جبهه شرقی ناتو",
+"paras": [
+"داده‌های رهگیری پرواز نشان می‌دهد یک فروند جت جاسوسی ARTEMIS II متعلق به نیروی زمینی آمریکا مسیر ۱۶۰۰ کیلومتری از سواحل رومانی در البحر الاسود تا نزدیکی منطقه کالینینگراد روسیه را вдоль مرزهای شرقی ناتو طی کرده است.",
+"این هواپیما که یک جت تجاری تغییریافته بمباردیه چیلنجر ۶۵۰ مجهز به حسگرهای پیشرفته راداری و رادیویی است، به خدمه خود اجازه می‌دهد فعالیت‌های نظامی در عمق خاک روسیه را از داخل حریم هوایی بین‌المللی یا متحدان زیر نظر بگیرند.",
+"این دومین پرواز این هواپیما به منطقه ظرف کمتر از یک هفته است و در حالی صورت می‌گیرد که پروازهای ترابری و نظامی روسیه به کالینینگراد و فعالیت‌های گشتی ناتو در منطقه بالتیک به شدت افزایش یافته است."
+],
+"fingerprint": "42691177b6187f4c584061a8fb563a4632d15cb2bf96549e256d6ccd8c0ed50d"
 }
 ],
 "uncertain": [
@@ -3985,9 +3973,9 @@
 }
 ],
 "sent_times": [
-1798363887.7918904,
-1798363890.2060702,
-1798363892.6256244
+1798365658.7264707,
+1798365661.1764684,
+1798365664.4089243
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
