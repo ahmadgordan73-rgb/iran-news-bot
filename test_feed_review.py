@@ -82,3 +82,11 @@ class ReviewTests(unittest.TestCase):
             feed = dict(name="A", url="https://news.google.com/rss", country="x", lang="en", _strict=True)
             self.assertEqual(len(bot.fetch_feed(dict(feed, _publisher="example.org"))), 1)
             self.assertFalse(bot.fetch_feed(dict(feed, _publisher="other.org")))
+
+    def test_rate_limit(self):
+        feed = dict(name="A", url="https://news.google.com/rss")
+        with patch.object(bot, "google_feed") as google, patch.object(bot, "recover", return_value=[]), patch.object(bot.time, "sleep") as sleep:
+            feed["_retry"] = 17
+            google.side_effect = [[], [item(2)]]
+            self.assertEqual(bot.resilient_fetch_feed(feed), [item(2)])
+            sleep.assert_called_once_with(17)
