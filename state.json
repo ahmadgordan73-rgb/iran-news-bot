@@ -1,8 +1,5 @@
 {
 "seen": {
-"3f029541e39b": 1798157742.4021194,
-"f089590f2783": 1798157743.3410165,
-"666a3519f8b9": 1798157743.341018,
 "9238e81a4dca": 1798158657.5638738,
 "1ad5e0d2e3d7": 1798158657.563876,
 "ee7b14dff891": 1798158657.5638838,
@@ -2338,12 +2335,12 @@
 "1f792099a110": 1798415148.1655908,
 "eb33bdae02d8": 1798416071.5917075,
 "611c83c9a028": 1798416071.5917087,
-"7572e7beed20": 1798416071.5917094
+"7572e7beed20": 1798416071.5917094,
+"803ad72eb8de": 1798416943.7478313
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Eisenkot vows ‘tough stance’ and ‘comprehensive response’ against violent rioters",
 "Israel's central bank governor Amir Yaron announces his resignation",
 "Houthis target power substation in Jeddah, Coalition says",
 "Air Force moves 22 flying gas stations to Florida, issues airspace warning around Keys as Trump weighs Cuba action",
@@ -2402,11 +2399,12 @@
 "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
 "Trump says he ‘liked’ and ‘signed off on’ killing of Hezbollah commander, report says",
 "Vance, Bessent said to pitch direct talks to Iran in recent letter, but got no response",
-"Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon"
+"Israel warns it will strike 'without mercy' after killing Hezbollah commander in Lebanon",
+"Iran war live: Tehran to boost defence spending, claims to down US drone"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 107,
+"gemini-3.1-flash-lite": 109,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2438,15 +2436,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "392f4bedc750",
-"source": "Times of Israel",
-"fa_title": "وعده آیزنکوت برای برخورد قاطع با معترضان خشونت‌طلب در تل‌آویو",
-"paras": [
-"گادی آیزنکوت، نخست‌وزیر اسرائیل، پس از ناآرامی‌های اخیر در تل‌آویو که منجر به مجروح شدن ده‌ها نفر از جمله نیروهای پلیس و حداقل ۲۰ نوجوان شد، بر اتخاذ موضعی قاطع و واکنشی جامع علیه عاملان خشونت تأکید کرد. در جریان این درگیری‌ها، یک خودروی پلیس به آتش کشیده شد و گزارش‌ها حاکی از آن است که یک جوان ۱۹ ساله در پی اصابت نارنجک صوتی در معرض خطر از دست دادن بینایی قرار دارد."
-],
-"fingerprint": "e0b8088fa2d0e3e6c4afda980a39a91ad266d392451b4ab907229f5c636cf2a5"
-},
 {
 "id": "0b723d8c0fb4",
 "source": "Al-Monitor",
@@ -3055,6 +3044,17 @@
 "این هشدار در حالی صادر شده است که تنش‌ها در مرزهای شمالی لبنان به شدت افزایش یافته و مقامات نظامی اسرائیل بر تداوم عملیات‌های تهاجمی تأکید کرده‌اند."
 ],
 "fingerprint": "12482474b856bd2efc5574f3f730aea6c4c67ed87d4b53753d003286c69c5fe7"
+},
+{
+"id": "803ad72eb8de",
+"source": "Al Jazeera",
+"fa_title": "افزایش ۱۳ درصدی بودجه دفاعی ایران و ادعای سرنگونی پهپاد آمریکایی",
+"paras": [
+"دولت ایران در لایحه بودجه پیشنهادی خود، مبلغ ۱۱۰ هزار و ۱۶۲ تریلیون ریال معادل ۳۸ میلیارد دلار را در نظر گرفته است که بر اساس اعلام مقامات، حدود ۱۳ درصد از این بودجه به تقویت توانمندی‌های دفاعی کشور اختصاص خواهد یافت.",
+"همزمان با این تحولات بودجه‌ای، گزارش‌هایی از سوی منابع ایرانی مبنی بر سرنگونی یک فروند پهپاد آمریکایی منتشر شده است. همچنین اخباری از وقوع آتش‌سوزی در دو نفتکش در پی برخورد با مین‌های دریایی در تنگه هرمز گزارش شده است.",
+"در همین حال، نهادهای نظارت دریایی بریتانیا وقوع حمله به یکی از این کشتی‌ها در سواحل عمان را تأیید کرده‌اند. این حوادث همزمان با افزایش تنش‌ها در منطقه خلیج فارس مورد توجه ناظران بین‌المللی قرار گرفته است."
+],
+"fingerprint": "5d5be7a039c57c55f88a7ac2fc4f4b5eb928c70a7bf68b236b8f50ed8ae1c8f4"
 }
 ],
 "uncertain": [
@@ -3819,7 +3819,8 @@
 ],
 "sent_times": [
 1798416073.922005,
-1798416076.4373152
+1798416076.4373152,
+1798416945.7247856
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
