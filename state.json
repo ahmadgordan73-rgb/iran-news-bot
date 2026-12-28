@@ -1,12 +1,5 @@
 {
 "seen": {
-"a58a70ab8152": 1798170357.7907581,
-"917034e3818e": 1798170357.790759,
-"02eb151d18d4": 1798170357.7907596,
-"46c9baf650e4": 1798170357.7907603,
-"e08968deffb3": 1798170357.7907603,
-"14f334d40c1b": 1798171267.7915154,
-"d063d8d0c000": 1798171267.7915173,
 "63026883ed2c": 1798172144.577723,
 "33da9cba524b": 1798172151.4048119,
 "77576314b0f2": 1798172151.4048128,
@@ -2354,12 +2347,16 @@
 "17a41dd0865b": 1798429543.7269258,
 "9923b96b9989": 1798429543.7269275,
 "a38fcb8acc38": 1798429543.7269292,
-"43c6efb532e1": 1798429551.0122728
+"43c6efb532e1": 1798429551.0122728,
+"8576f30558d4": 1798430465.1947381,
+"52797a36dbe1": 1798430465.194739,
+"2acd9f25acb7": 1798430465.1947398,
+"3cc410ea7cd2": 1798430465.1947408,
+"7023789f0c7d": 1798430465.1947412
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"How Israel uses biblical names to entrench West Bank occupation",
 "Ukraine says its own ballistic missiles hit plant in Russia",
 "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
 "Israeli forces kill young girl in central Gaza",
@@ -2418,11 +2415,12 @@
 "‘You are showing up on FlightAware’: US Air Force tanker crew told to switch off their ADS-B over Florida",
 "Report: Three Israeli strikes target Beirut overnight",
 "Explosions in Hezbollah’s Beirut stronghold caused by fire inside shoe factory, group says",
-"Explosions in south Beirut caused by factory chemical reaction, Hezbollah says"
+"Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
+"Israeli schoolchildren brawl during anti-government protest; Two wounded"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 127,
+"gemini-3.1-flash-lite": 129,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2454,16 +2452,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "506401f2b807",
-"source": "The New Arab",
-"fa_title": "تغییر نام شهرک‌های صهیونیستی در کرانه باختری با رویکرد مذهبی و تاریخی",
-"paras": [
-"گزارش جدید «کمیسیون مقاومت در برابر دیوار و شهرک‌سازی فلسطین» نشان می‌دهد که رژیم صهیونیستی از ابتدای سال ۲۰۲۳ تاکنون، نام ۵۹ شهرک و پایگاه غیرقانونی در کرانه باختری را تغییر داده است. این اقدام بخشی از راهبرد تل‌آویو برای تثبیت اشغالگری و اعطای رسمیت به توسعه شهرک‌سازی‌ها در اراضی فلسطینی است.",
-"بر اساس این گزارش، روند تغییر نام‌ها که با تصمیمات کابینه امنیتی اسرائیل انجام می‌شود، شامل جایگزینی نام‌های موقت با عناوین رسمی و تغییر نام شهرک‌های موجود است. صهیونیست‌ها با استفاده از روایت‌های توراتی و تاریخ صهیونیسم، تلاش می‌کنند این شهرک‌ها را به عنوان بخشی از هویت تاریخی خود معرفی کنند؛ به عنوان نمونه، شهرک «گیوات آساف» به «لوز» تغییر نام یافته است."
-],
-"fingerprint": "3735e9218abf012a5d64638b5519be2aff06ea5270ed6b5465100051572898cf"
-},
 {
 "id": "6b2c5a132c94",
 "source": "Defence Blog",
@@ -3071,6 +3059,16 @@
 "اطلاعات جدید حاکی از آن است که این حادثه در حالی رخ می‌دهد که تنش‌ها در بیروت به دلیل اعتراضات هواداران حزب‌الله و مسدودسازی مسیرهای منتهی به فرودگاه در پی ترور محمد علی شرف، از فرماندهان ارشد این گروه توسط اسرائیل، همچنان بالاست. حزب‌الله پیش‌تر وعده داده بود که ترور این فرمانده پیامدهای خطرناکی برای اسرائیل خواهد داشت."
 ],
 "fingerprint": "bd1c26e29f8fe0e522561990d831c9fa2e60815f3ce7e2541df390ad5ac5cb0f"
+},
+{
+"id": "3cc410ea7cd2",
+"source": "Haaretz",
+"fa_title": "درگیری فیزیکی دانش‌آموزان در جریان اعتراضات ضد دولتی در اسرائیل",
+"paras": [
+"در جریان یک تجمع اعتراضی ضد دولتی که توسط دانش‌آموزان در مدرسه‌ای در مرکز اسرائیل برگزار شد، درگیری فیزیکی میان شرکت‌کنندگان رخ داد که منجر به مجروح شدن حداقل دو دانش‌آموز شد.",
+"والدین دانش‌آموزان گزارش دادند که یکی از مصدومان به دلیل ضربه مغزی به بیمارستان منتقل شده و دیگری نیز دچار جراحت در ناحیه سر شده است. این درگیری پس از سخنرانی مدیر مدرسه درباره خشونت و نژادپرستی آغاز شد."
+],
+"fingerprint": "07d63e84da34ce095b64d85bd361fc7b217a383f3b05205c1a6b3cf343f43804"
 }
 ],
 "uncertain": [
@@ -3834,7 +3832,7 @@
 }
 ],
 "sent_times": [
-1798428657.0423698
+1798430470.2701066
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
