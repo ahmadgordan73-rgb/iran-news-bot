@@ -281,6 +281,12 @@ def fetch_feed(f):
 
     try:
         r = requests.get(f["url"], headers={"User-Agent": UA}, timeout=12, allow_redirects=not f.get("_strict"))
+        if r.status_code == 429 and urlparse(f["url"]).hostname == "news.google.com":
+            delay = r.headers.get("Retry-After", "15")
+            if delay.isdigit() and int(delay) <= 45:
+                f["_retry"] = max(5, int(delay))
+            else:
+                f["_skip_retry"] = True
         r.raise_for_status()
         d = feedparser.parse(r.content)
         if not d.entries:
@@ -320,7 +326,16 @@ from urllib.parse import urljoin, urlencode, quote, parse_qs
 from html.parser import HTMLParser
 import threading
 
-google_gate = threading.Semaphore(2)
+google_gate = threading.Lock()
+next_google = 0.0
+
+
+def google_feed(feed):
+    global next_google
+    with google_gate:
+        time.sleep(max(0, next_google - time.monotonic()))
+        next_google = time.monotonic() + 2
+    return fetch_feed(feed)
 
 
 class FeedLinks(HTMLParser):
@@ -400,8 +415,7 @@ def resilient_fetch_feed(feed):
         try:
             feed.pop("_fallback", None)
             if google:
-                with google_gate:
-                    items = fetch_feed(feed)
+                items = google_feed(feed)
             else:
                 items = fetch_feed(feed)
             if items:
@@ -419,15 +433,19 @@ def resilient_fetch_feed(feed):
                     params = urlencode(dict(q=query, hl="en-US" if lang == "en" else lang, gl=region, ceid=region+":"+lang), quote_via=quote)
                     alt = dict(feed, url="https://news.google.com/rss/search?" + params,
                                _strict=True, _publisher=domain)
-                    with google_gate:
-                        rows = fetch_feed(alt)
+                    rows = google_feed(alt)
+                    if not rows and alt.get("_retry"):
+                        time.sleep(alt["_retry"])
+                        rows = google_feed(alt)
                     if rows:
                         feed["_route"] = "google_backup"
                         return rows
         except Exception as exc:
             print("source error:", feed.get("name", "?"), type(exc).__name__)
         if not attempt:
-            time.sleep(3)
+            if feed.get("_skip_retry"):
+                break
+            time.sleep(feed.get("_retry", 3))
     return []
 
 
