@@ -12,7 +12,7 @@ def needs_backup(runs, own_id, current_time):
             age = (current_time - created).total_seconds()
         except (ValueError, KeyError, TypeError):
             continue
-        if not (0 <= age < 14 * 60):
+        if not (0 <= age < 9 * 60):
             continue
         if run.get('status') != 'completed':
             return False
@@ -40,3 +40,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
