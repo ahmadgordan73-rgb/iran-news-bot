@@ -1,11 +1,5 @@
 {
 "seen": {
-"546a53db663a": 1798175741.389836,
-"b0a30b534a3f": 1798175744.6944654,
-"a6b72ed7a395": 1798175744.694466,
-"23549bd184cc": 1798175744.6944666,
-"a6dfc3fd31f6": 1798175744.694467,
-"e4307a068a26": 1798175744.694467,
 "15abc294d2a6": 1798176661.366587,
 "8706cff1ba12": 1798177541.3706224,
 "157834bff1c5": 1798177541.3707304,
@@ -2349,12 +2343,15 @@
 "77576314b0f2": 1798433148.5172982,
 "42b9cc21b765": 1798434060.5291438,
 "90ca3dcebce5": 1798434071.9965549,
-"124a6aa0fafc": 1798434071.9965558
+"124a6aa0fafc": 1798434071.9965558,
+"207c5b80ed48": 1798434945.0893285,
+"5682bb2a4975": 1798434945.0897882,
+"2c80c83af049": 1798435014.5887668,
+"981291f9fe5e": 1798435014.588768
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Sailors killed and oil spills mount as Iran war engulfs Hormuz",
 "Israeli forces kill young girl in central Gaza",
 "Turkey Shaping Up To Field A Bigger, More Advanced Air Force In 2030s",
 "Saudi Arabia accused of deadly strike on Yemen market as 11 killed, 21 wounded",
@@ -2413,11 +2410,12 @@
 "Explosions in Hezbollah’s Beirut stronghold caused by fire inside shoe factory, group says",
 "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
 "Israeli schoolchildren brawl during anti-government protest; Two wounded",
-"Taiwan rejects Trump’s reported remarks on Chinese invasion"
+"Taiwan rejects Trump’s reported remarks on Chinese invasion",
+"Shin Bet tasked with combating violence at anti-government protests"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 133,
+"gemini-3.1-flash-lite": 135,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2449,17 +2447,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "89d465f94817",
-"source": "Al Jazeera",
-"fa_title": "افزایش تلفات و آلودگی‌های نفتی در تنگه هرمز در پی تنش‌های منطقه‌ای",
-"paras": [
-"گزارش‌ها از تنگه هرمز حاکی از آن است که از زمان آغاز درگیری‌های نظامی میان ایالات متحده و اسرائیل با ایران، دست‌کم ۲۷ دریانورد جان خود را از دست داده‌اند. این تنش‌ها منجر به هدف قرار گرفتن کشتی‌های تجاری و نظامی در این آبراه استراتژیک شده است.",
-"علاوه بر تلفات انسانی، مقامات محلی در سواحل عمان در حال رصد و پایش نشت نفت و آلودگی‌های زیست‌محیطی ناشی از آسیب دیدن کشتی‌ها در این منطقه هستند. حملات به شناورها در تنگه هرمز، امنیت کشتیرانی و تجارت دریایی را با چالش‌های جدی مواجه کرده است.",
-"وضعیت در منطقه همچنان ناپایدار گزارش می‌شود و گزارش‌های میدانی نشان می‌دهد که کشتی‌های عبوری در این مسیر همچنان در معرض تهدیدات نظامی قرار دارند. این درگیری‌ها نگرانی‌های بین‌المللی را درباره امنیت انرژی و تداوم تردد در یکی از مهم‌ترین گذرگاه‌های دریایی جهان افزایش داده است."
-],
-"fingerprint": "227f6fcf5bfbc3beb5a5973c8307fd501650df0df3da6ed2934b1b17dad4d380"
-},
 {
 "id": "6340b789b59e",
 "source": "Middle East Eye",
@@ -3064,6 +3051,16 @@
 "تایوان اظهارات منتسب به دونالد ترامپ را که مدعی بود کنترل‌های جدید صادرات تراشه آمریکا می‌تواند چین را به حمله به تایوان ترغیب کند، رد کرد. ترامپ پیش‌تر با لایحه کنگره برای تشدید این محدودیت‌ها به دلیل نگرانی از روابط آمریکا و چین مخالفت کرده بود."
 ],
 "fingerprint": "a3804f84fb9a8d0e1aaae64b8f64231b8129e34f68da41e1d32bc98cbbc9ab2a"
+},
+{
+"id": "981291f9fe5e",
+"source": "Haaretz",
+"fa_title": "ورود رسمی شاباک به سرکوب اعتراضات ضد دولتی در اسرائیل",
+"paras": [
+"در جلسه اخیر کابینه اسرائیل، تصمیم بر آن شد که سازمان اطلاعات و امنیت داخلی این رژیم (شاباک) وظیفه مقابله با خشونت‌ها در تجمعات ضد دولتی سراسر سرزمین‌های اشغالی را بر عهده بگیرد.",
+"مقامات امنیتی در این نشست مدعی شدند که عوامل خارجی در تشدید تنش‌ها در اعتراضات نقش دارند و در همین راستا، هفته گذشته شاباک ایران را به انتشار پیام‌های تحریک‌آمیز در شبکه‌های اجتماعی متهم کرده بود."
+],
+"fingerprint": "c2dfb21ad20b629f3af9fb0fed8be180c1e094ac62db82b58948fe62950e96ec"
 }
 ],
 "uncertain": [
@@ -3827,7 +3824,7 @@
 }
 ],
 "sent_times": [
-1798434073.7782745
+1798435016.339283
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
