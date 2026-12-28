@@ -50,3 +50,35 @@ class ReviewTests(unittest.TestCase):
             get.return_value.content = b"<rss><channel><item><link>https://example.org/</link></item></channel></rss>"
             bot.fetch_feed({"url":"https://example.org", "name":"A"})
             fallback.assert_called_once()
+
+    def test_discovery_and_reuse(self):
+        feed = dict(name="A", url="https://example.org/old")
+        row = dict(item(1), url="https://example.org/news")
+        with patch.object(bot.requests, "get") as get, patch.object(bot, "fetch_feed", return_value=[row]), patch.object(bot, "fresh_today", return_value=True):
+            response = get.return_value.__enter__.return_value
+            response.status_code = 200
+            response.raw.read.return_value = b'<link rel="alternate" type="application/rss+xml" href="https://evil.example/rss"><link rel="alternate" type="application/atom+xml" href="/new">'
+            self.assertEqual(bot.recover(feed), [row])
+            self.assertEqual(feed["_saved"], "https://example.org/new")
+            self.assertEqual(bot.recover(feed), [row])
+            self.assertEqual(get.call_count, 1)
+
+    def test_health_alert_admin_only(self):
+        state = {}
+        rows = [{"source": "A", "failures": 3}]
+        with patch.object(bot, "tg", return_value={"ok": True}) as tg, patch.multiple(
+                bot, TG_TOKEN="test", CHANNEL="public", ADMIN_CHAT="", DRY_RUN=False):
+            bot.warn_feeds(state, rows)
+            tg.assert_not_called()
+            with patch.object(bot, "ADMIN_CHAT", "private"):
+                bot.warn_feeds(state, rows)
+                bot.warn_feeds(state, rows)
+                self.assertEqual(tg.call_count, 1)
+                self.assertEqual(tg.call_args.args[1]["chat_id"], "private")
+
+    def test_google_origin(self):
+        with patch.object(bot.requests, "get") as get:
+            get.return_value.content = b'<rss version="2.0"><channel><item><title>test</title><link>https://news.google.com/articles/x</link><source url="https://www.example.org">Example</source><pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate></item></channel></rss>'
+            feed = dict(name="A", url="https://news.google.com/rss", country="x", lang="en", _strict=True)
+            self.assertEqual(len(bot.fetch_feed(dict(feed, _publisher="example.org"))), 1)
+            self.assertFalse(bot.fetch_feed(dict(feed, _publisher="other.org")))
