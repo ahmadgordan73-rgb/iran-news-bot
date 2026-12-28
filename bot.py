@@ -1,4 +1,4 @@
-"""ربات خبری مجله نظامی ایران - هر ۱۵ دقیقه با GitHub Actions اجرا می‌شود."""
+"""ربات خبری مجله نظامی ایران - هر ۱۰ دقیقه با GitHub Actions اجرا می‌شود."""
 import os, calendar, json, re, time, html, hashlib, datetime as dt, concurrent.futures as cf
 from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
@@ -10,7 +10,8 @@ TG_TOKEN     = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 CHANNEL      = os.environ.get("TELEGRAM_CHANNEL", "").strip()
 ADMIN_CHAT   = os.environ.get("ADMIN_CHAT_ID", "")          # آیدی عددی خودت برای پیام خطا (اختیاری)
 DRY_RUN      = os.environ.get("DRY_RUN") == "1"             # فقط چاپ، بدون ارسال
-POSTS_PER_RUN   = int(os.environ.get("POSTS_PER_RUN", "3"))
+POSTS_PER_RUN   = 2
+SEND_WINDOW = 600
 BATCH_SIZE      = 8          # چند خبر در یک درخواست ترجمه
 MAX_AGE_HOURS   = 6          # خبرهای قدیمی‌تر از این نادیده گرفته می‌شوند
 SIGNATURE = "🇮🇷مجله نظامی ایران\n\n@iranmilitarymag"
@@ -113,11 +114,13 @@ def load_state():
     return s
 
 def save_state(s):
+    if DRY_RUN:
+        return
     cutoff = now() - 3 * 86400
     s["seen"] = {k: v for k, v in s["seen"].items() if v > cutoff}
     s["posted_titles"] = s["posted_titles"][-60:]
     s["posted_events"] = s.get("posted_events", [])[-60:]
-    s["sent_times"] = [t for t in s.get("sent_times", []) if isinstance(t, (int, float)) and t > now() - 900]
+    s["sent_times"] = [t for t in s.get("sent_times", []) if isinstance(t, (int, float)) and t > now() - SEND_WINDOW]
     tmp = STATE_FILE + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
         json.dump(s, f, ensure_ascii=False, indent=0)
@@ -237,6 +240,7 @@ def gemini(s, kind, prompt, max_tokens):
 # ---------------- جمع‌آوری خبر ----------------
 def fetch_via_feedly(f):
     """Use Feedly cached original feed for the approved sites when blocked."""
+    f["_fallback"] = True
     try:
         r = requests.get("https://cloud.feedly.com/v3/streams/contents", params={
             "streamId": "feed/" + f["url"], "count": 100}, timeout=25)
@@ -300,24 +304,53 @@ def fetch_feed(f):
         out.append({"id": uid(link), "url": link, "title": clean(e.get("title"))[:300],
                     "summary": max(available, key=len, default="")[:5000], "ts": ts, "date_verified": True, "img": img,
                     "source": f["name"], "country": f["country"], "lang": f["lang"]})
-    return out
+    return out or fetch_via_feedly(f)
 
 def resilient_fetch_feed(feed):
     """A single broken feed must not interrupt the other sources."""
+    feed.pop("_google", None)
     for attempt in range(2):
         try:
+            feed.pop("_fallback", None)
             items = fetch_feed(feed)
             if items:
                 return items
         except Exception as e:
             print("source error:", feed.get("name", "?"), type(e).__name__)
+        if feed["name"] == "New York Times":
+            alt = dict(feed, url="https://news.google.com/rss/search?q=site%3Anytimes.com%20%28Iran%20OR%20Israel%20OR%20Pentagon%29%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen")
+            try:
+                rows = [row for row in fetch_feed(alt)
+                        if row["title"].endswith(" - The New York Times")]
+                if rows:
+                    feed["_google"] = True
+                    return rows
+            except Exception as exc:
+                print("NYT fallback error:", type(exc).__name__)
         if attempt == 0:
             time.sleep(2)
     return []
 
 def collect(s, feeds):
-    with cf.ThreadPoolExecutor(16) as p:
-        items = [i for lst in p.map(resilient_fetch_feed, feeds) for i in lst]
+    # Keep counters per URL, including separate sections from the same outlet.
+    stats = s.setdefault("feed_health", {})
+    items = []
+    with cf.ThreadPoolExecutor(16) as pool:
+        for feed, rows in zip(feeds, pool.map(resilient_fetch_feed, feeds)):
+            key = uid(feed["url"])
+            h = stats.setdefault(key, {"source": feed["name"], "url": feed["url"]})
+            recent = sum(fresh_today(row) for row in rows)
+            status = ("empty_or_error" if not rows else
+                      "no_recent" if not recent else "ok")
+            h.update(checked=now(), status=status, recent=recent, received=len(rows),
+                     route="google" if feed.get("_google") else "feedly" if feed.get("_fallback") else "direct",
+                     failures=0 if rows else h.get("failures", 0) + 1)
+            if rows:
+                h["last_success"] = now()
+            print("feed", key, h["source"], status, h["route"], len(rows), recent)
+            for row in rows:
+                row["feed_id"] = key
+                items.append(row)
     fresh, ids = [], set()
     fingerprints = {e.get("fingerprint") for e in s.get("posted_events", []) if e.get("fingerprint")}
     fingerprints.update(filter(None, (duplicate_fingerprint(e) for e in s["pending"] + s["ready"])))
@@ -334,12 +367,16 @@ def collect(s, feeds):
             continue
         if fingerprint:
             fingerprints.add(fingerprint)
+        count_feed(s, i, "new")
         fresh.append(i)
     print(f"items={len(items)} new={len(fresh)} exact_duplicates={duplicates}")
     return fresh
 
 def get_article(item):
     """متن کامل و عکس اصلی خبر."""
+    if urlparse(item["url"]).hostname == "news.google.com":
+        item["limited_access"] = True
+        return item["title"] + "\n" + item["summary"]
     try:
         r = requests.get(item["url"], headers={"User-Agent": UA}, timeout=25)
         r.raise_for_status()
@@ -373,10 +410,49 @@ def selection_response(value):
         raise ValueError("selection has no usable ids")
     return result
 
+def count_feed(s, item, field):
+    h = s.get("feed_health", {}).get(item.get("feed_id"))
+    if h is not None:
+        h[field] = h.get(field, 0) + 1
+
+
+REGIONAL = re.compile(r"حزب الله|غزة|لبنان|هجوم|غارات|طائرة مسيرة|البحر الأحمر|هرمز|النووي|الجيش|תקיפה|טילים|עזה|לבנון|גרעין|צבא|כטב")
+BREAKING = re.compile(r"\bbreaking\b|عاجل|מבזק|فوری", re.I)
+
+
+def ranked(s, fresh):
+    # Score every eligible item locally. Interleave publishers within each tier.
+    from collections import Counter, defaultdict, deque
+    recent = Counter(e.get("source") for e in s.get("posted_events", [])[-10:])
+    tiers = defaultdict(lambda: defaultdict(deque))
+    for item in sorted(fresh, key=lambda x: -x["ts"]):
+        title = item["title"]
+        topic = KW.search(title) or REGIONAL.search(title)
+        score = (3 if BREAKING.search(title) else 2) if topic else int(
+            bool(KW.search(item["summary"]) or REGIONAL.search(item["summary"])))
+        tiers[score][item["source"]].append(item)
+    for score in sorted(tiers, reverse=True):
+        groups = tiers[score]
+        while groups:
+            for source in sorted(groups, key=lambda k: (recent[k], -groups[k][0]["ts"])):
+                yield groups[source].popleft()
+                if not groups[source]:
+                    del groups[source]
+
+
 def select(s, fresh):
-    # AI reviews all recent headlines, not just those matching a narrow keyword list.
-    # Items beyond this batch remain unseen for a later run.
-    cands = sorted(fresh, key=lambda x: -x["ts"])[:80]
+    ordered = list(ranked(s, fresh))
+    deadline = time.monotonic() + 150
+    for start in range(0, len(ordered), 80):
+        if start and time.monotonic() >= deadline:
+            break
+        review_batch(s, ordered[start:start+80])
+        if s.get("selection_fallbacks"):
+            break
+    print("eligible:", len(ordered), "deferred:", sum(i["id"] not in s["seen"] for i in ordered))
+
+
+def review_batch(s, cands):
     if not cands: return
     lines = "\n".join(f'{i["id"]} | {i["source"]} | {i["title"]} | {i["summary"][:350]}' for i in cands)
     recent = "\n".join(s["posted_titles"][-40:] + [p["title"] for p in (s["pending"] + s["ready"])[-60:]]) or "-"
@@ -415,8 +491,11 @@ def select(s, fresh):
                 it["previous_post"] = {
                     k: record_by_id[update_of].get(k) for k in ("id", "fa_title", "paras")
                 }
+            count_feed(s, it, "selected")
             s["pending"].append(it); queued.add(cid)
-    for i in processed: s["seen"][i["id"]] = now()
+    for i in processed:
+        count_feed(s, i, "reviewed")
+        s["seen"][i["id"]] = now()
     print("reviewed:", len(processed), "selected:", len(queued))
 
 def translation_response(value):
@@ -551,7 +630,7 @@ def post(s):
     s["ready"] = [b for b in s["ready"] if fresh_today(b)]
     s["ready"].sort(key=lambda b: (b.get("priority") != "urgent", b.get("rank", 99), -b["ts"]))
     sent = 0
-    s["sent_times"] = [t for t in s.get("sent_times", []) if isinstance(t, (int, float)) and t > now() - 900]
+    s["sent_times"] = [t for t in s.get("sent_times", []) if isinstance(t, (int, float)) and t > now() - SEND_WINDOW]
     allowed = max(0, POSTS_PER_RUN - len(s["sent_times"]))
     while s["ready"] and sent < allowed:
         # Never displace an urgent item. For near-equal normal items, prefer
@@ -590,6 +669,7 @@ def post(s):
             if outcome == "unknown":
                 # Telegram cannot confirm whether this attempt was delivered.
                 # Quarantine for human inspection rather than posting a possible duplicate.
+                s["sent_times"].append(now())  # delivery may have succeeded
                 s.setdefault("uncertain", []).append(s["ready"].pop(pick))
                 s["uncertain"] = s["uncertain"][-30:]
                 alert(s, "نتیجه ارسال یکی از خبرها نامشخص است؛ برای جلوگیری از تکرار، آن خبر نگه داشته شد.")
@@ -602,6 +682,7 @@ def post(s):
                 "paras": b["paras"], "fingerprint": duplicate_fingerprint(b)
             })
             if not DRY_RUN:
+                count_feed(s, b, "posted")
                 s["sent_times"].append(now())
                 save_state(s)
             print("-----\n" + text)
