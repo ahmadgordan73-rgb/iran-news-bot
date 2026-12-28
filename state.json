@@ -2340,12 +2340,16 @@
 "17f2ab481124": 1798418745.8794885,
 "eb70ace2aa40": 1798418745.8794892,
 "af53d24f441a": 1798418745.8794904,
-"642a36e8967e": 1798418745.879491
+"642a36e8967e": 1798418745.879491,
+"2cb7ba53931a": 1798419660.4377677,
+"46c1a509ecca": 1798419666.3415537,
+"a4f18d520f86": 1798419666.341555,
+"adc3795ba039": 1798419666.3415554,
+"d35ddd442c2e": 1798419666.3415556
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Iran Says It Won't Allow Inspection of Its Nuclear Sites Without Security Guarantees",
 "Hezbollah warns commander's slaying will have 'dangerous consequences'",
 "Tracking the US warship spotted off Cuba",
 "How Israel uses biblical names to entrench West Bank occupation",
@@ -2404,11 +2408,12 @@
 "Iran war live: Tehran to boost defence spending, claims to down US drone",
 "US lawmakers warn against military action in Cuba as fears of attack grow",
 "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-"‘You are showing up on FlightAware’: US Air Force tanker crew told to switch off their ADS-B over Florida"
+"‘You are showing up on FlightAware’: US Air Force tanker crew told to switch off their ADS-B over Florida",
+"Report: Three Israeli strikes target Beirut overnight"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 112,
+"gemini-3.1-flash-lite": 114,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2440,16 +2445,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "c7615da402a8",
-"source": "Military.com",
-"fa_title": "شرط ایران برای بازرسی از سایت‌های هسته‌ای",
-"paras": [
-"رئیس سازمان انرژی اتمی ایران اعلام کرد که تا زمانی که امنیت سایت‌های هسته‌ای کشور تضمین نشود، اجازه بازرسی از این مراکز به بازرسان آژانس بین‌المللی انرژی اتمی داده نخواهد شد.",
-"این مقام مسئول تاکید کرد که تامین امنیت این تاسیسات پیش‌شرط اصلی برای هرگونه همکاری در زمینه بازرسی‌های نظارتی است."
-],
-"fingerprint": "16d6fa09378bcbbfc7584cf935cbe5777152d508727948fc52da55faba0db1fe"
-},
 {
 "id": "f53a830511dd",
 "source": "Al-Monitor",
@@ -3059,6 +3054,15 @@
 "نیروی هوایی آمریکا تاکنون در این باره اظهارنظری نکرده است. هواپیماهای نظامی معمولاً با خاموش کردن سامانه‌های ردیابی یا استفاده از برنامه‌های محدودکننده داده، از دید عموم پنهان می‌مانند؛ از این رو، مشاهده یک تانکر سوخت‌رسان در حال پخش زنده موقعیت مکانی خود، موردی نادر در عملیات‌های نظامی محسوب می‌شود."
 ],
 "fingerprint": "ee7010d11552eb243e592970224669a09937119474096cd4a706df6205929d5a"
+},
+{
+"id": "a4f18d520f86",
+"source": "Haaretz",
+"fa_title": "سه حمله هوایی اسرائیل به ضاحیه جنوبی بیروت",
+"paras": [
+"منابع امنیتی لبنان به خبرگزاری رویترز اعلام کردند که بامداد دوشنبه، سه حمله هوایی توسط جنگنده‌های اسرائیل به منطقه ضاحیه در حومه جنوبی بیروت صورت گرفته است. این منطقه به عنوان یکی از پایگاه‌های اصلی حزب‌الله لبنان شناخته می‌شود."
+],
+"fingerprint": "3196a6dcd9a5390c52a2b3cd2733777a0234ef4ab29c9c40926e9c8bbdf8c88d"
 }
 ],
 "uncertain": [
@@ -3822,9 +3826,7 @@
 }
 ],
 "sent_times": [
-1798418754.7580874,
-1798418757.1081095,
-1798418759.5627568
+1798419668.080861
 ],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
