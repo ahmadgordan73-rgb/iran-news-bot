@@ -1,8 +1,5 @@
 {
 "seen": {
-"1fda64371464": 1798182063.4581091,
-"88145edc0673": 1798182063.4581108,
-"b3ed60b95411": 1798182063.4581113,
 "aa31a3657c85": 1798182948.1350524,
 "b304038d7191": 1798182948.1350534,
 "cabfd335679e": 1798182948.1350543,
@@ -2341,12 +2338,13 @@
 "e9e03748299e": 1798439456.086047,
 "2d4a5cd34f25": 1798439460.206519,
 "dd16b160370c": 1798440374.469134,
-"71caa3f0f33f": 1798440374.4691355
+"71caa3f0f33f": 1798440374.4691355,
+"1afb40b94d48": 1798441264.8690128,
+"b9e276ce1405": 1798441264.869014
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Israeli forces kill young girl in central Gaza",
 "Turkey Shaping Up To Field A Bigger, More Advanced Air Force In 2030s",
 "Saudi Arabia accused of deadly strike on Yemen market as 11 killed, 21 wounded",
 "Yemen army says Houthis shelling homes, displacing civilians in Taiz as fighting continues",
@@ -2405,11 +2403,12 @@
 "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
 "Israeli schoolchildren brawl during anti-government protest; Two wounded",
 "Taiwan rejects Trump’s reported remarks on Chinese invasion",
-"Shin Bet tasked with combating violence at anti-government protests"
+"Shin Bet tasked with combating violence at anti-government protests",
+"IDF soldier, police officer wounded in riots after arrest of suspected bus attackers"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 141,
+"gemini-3.1-flash-lite": 143,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2441,17 +2440,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "6340b789b59e",
-"source": "Middle East Eye",
-"fa_title": "شهادت یک دختر فلسطینی در مرکز نوار غزه بر اثر تیراندازی اسرائیل",
-"paras": [
-"خبرگزاری فلسطینی «وفا» گزارش داد که نیروهای ارتش اسرائیل در یک عملیات نظامی در مرکز نوار غزه، یک دختر جوان فلسطینی را به شهادت رساندند. این حادثه روز یکشنبه در شرق دیرالبلح رخ داده است.",
-"با وقوع این حادثه، شمار فلسطینیانی که از زمان برقراری آتش‌بس ادعایی در اکتبر ۲۰۲۵ توسط نیروهای اسرائیلی کشته شده‌اند، به ۶ هزار و ۶۵۴ نفر رسید.",
-"ارتش اسرائیل تاکنون جزئیات بیشتری درباره این عملیات ارائه نکرده است. وضعیت در مناطق مرکزی غزه همچنان ملتهب گزارش می‌شود و حملات پراکنده نیروهای اشغالگر به مناطق مسکونی ادامه دارد."
-],
-"fingerprint": "b0da5e8e945eb8c42fdf8d8511c1e06b7ff2fac1eaf14b4a9e8b6f662e69672f"
-},
 {
 "id": "36ece33688a3",
 "source": "Forbes",
@@ -3055,6 +3043,16 @@
 "مقامات امنیتی در این نشست مدعی شدند که عوامل خارجی در تشدید تنش‌ها در اعتراضات نقش دارند و در همین راستا، هفته گذشته شاباک ایران را به انتشار پیام‌های تحریک‌آمیز در شبکه‌های اجتماعی متهم کرده بود."
 ],
 "fingerprint": "c2dfb21ad20b629f3af9fb0fed8be180c1e094ac62db82b58948fe62950e96ec"
+},
+{
+"id": "1afb40b94d48",
+"source": "Haaretz",
+"fa_title": "زخمی شدن سرباز ارتش و افسر پلیس اسرائیل در جریان ناآرامی‌های مودیعین عیلیت",
+"paras": [
+"در پی بازداشت دو مظنون به حمله به اتوبوس‌ها در شهرک مذهبی «مودیعین عیلیت»، ناآرامی‌هایی در این منطقه شکل گرفت که منجر به زخمی شدن یک سرباز ارتش اسرائیل و یک افسر پلیس شد.",
+"این درگیری‌ها پس از آن رخ داد که گروهی از معترضان راست‌گرا به یک راننده اتوبوس عرب در پایانه این شهر حمله کردند؛ موضوعی که واکنش رئیس فدراسیون کارگری هیستادروت را به همراه داشت و وی تهدید به تعطیلی سراسری حمل‌ونقل عمومی کرد."
+],
+"fingerprint": "20e770a52649816cbc63a57fc1c635fe8648ea583b63e23f2d53f116652fd618"
 }
 ],
 "uncertain": [
@@ -3817,7 +3815,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798441266.7553353
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
