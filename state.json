@@ -1,8 +1,5 @@
 {
 "seen": {
-"345820ca18f7": 1798166745.1375134,
-"08a6e82da26a": 1798166745.137563,
-"d9fa8832db40": 1798166745.1375883,
 "8a329eba7a4c": 1798166751.479364,
 "e89b50929779": 1798166751.4793656,
 "1153ddd50bb9": 1798167657.9653013,
@@ -2346,12 +2343,20 @@
 "44569904129c": 1798425061.2993565,
 "0acab085b340": 1798425061.2993572,
 "4228a7be445e": 1798425061.299358,
-"5fb0a309ed8f": 1798425061.2993581
+"5fb0a309ed8f": 1798425061.2993581,
+"6050936d3d3c": 1798425941.4558866,
+"37ca671f12b8": 1798425942.6517465,
+"9441df005e1f": 1798425942.6517482,
+"0cd9ff132c6c": 1798425942.6517487,
+"4b87dbee00ef": 1798425942.6517496,
+"93eefe9c3a0f": 1798425942.6517503,
+"b4b013de13b6": 1798425942.6517506,
+"56bcb54e01da": 1798425942.6517513,
+"c86ede704bdf": 1798425942.651752
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Hezbollah warns commander's slaying will have 'dangerous consequences'",
 "Tracking the US warship spotted off Cuba",
 "How Israel uses biblical names to entrench West Bank occupation",
 "Ukraine says its own ballistic missiles hit plant in Russia",
@@ -2410,11 +2415,12 @@
 "US lawmakers warn against military action in Cuba as fears of attack grow",
 "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
 "‘You are showing up on FlightAware’: US Air Force tanker crew told to switch off their ADS-B over Florida",
-"Report: Three Israeli strikes target Beirut overnight"
+"Report: Three Israeli strikes target Beirut overnight",
+"Explosions in Hezbollah’s Beirut stronghold caused by fire inside shoe factory, group says"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 121,
+"gemini-3.1-flash-lite": 123,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2446,17 +2452,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "f53a830511dd",
-"source": "Al-Monitor",
-"fa_title": "هشدار حزب‌الله درباره پیامدهای خطرناک ترور فرمانده نظامی خود",
-"paras": [
-"حزب‌الله لبنان با محکوم کردن ترور محمد علی شرف، فرمانده نظامی خود، نسبت به پیامدهای خطرناک این اقدام اسرائیل هشدار داد. علی داموس، از مقامات ارشد حزب‌الله، در مراسم تشییع پیکر وی اعلام کرد که این ترور فصل جدیدی از تنش‌ها را آغاز کرده است.",
-"در همین حال، ارتش اسرائیل با تایید این ترور، از حملات جدید به دو پایگاه نظامی حزب‌الله در منطقه بقاع در شرق لبنان خبر داد. همزمان، ایران این حمله را اقدامی تروریستی خواند و رئیس‌جمهور لبنان نیز آن را نقض آشکار حاکمیت کشورش و تشدید خطرناک تنش‌ها توصیف کرد.",
-"در پی این تحولات، هواداران حزب‌الله با پایان دادن به تحصن ۱۸ ساعته در جاده‌های منتهی به فرودگاه بیروت، اجازه ازسرگیری پروازها را دادند. اسرائیل مدعی است که شرف سومین فرمانده ارشد حزب‌الله بوده که از اکتبر ۲۰۲۳ ترور شده است."
-],
-"fingerprint": "4f1983106ef5f5c4996ace9f7d47d3acffc805c15bb44c2d3fbbce0ae755db4b"
-},
 {
 "id": "663d7c884117",
 "source": "Al Jazeera",
@@ -3064,6 +3059,16 @@
 "منابع امنیتی لبنان به خبرگزاری رویترز اعلام کردند که بامداد دوشنبه، سه حمله هوایی توسط جنگنده‌های اسرائیل به منطقه ضاحیه در حومه جنوبی بیروت صورت گرفته است. این منطقه به عنوان یکی از پایگاه‌های اصلی حزب‌الله لبنان شناخته می‌شود."
 ],
 "fingerprint": "3196a6dcd9a5390c52a2b3cd2733777a0234ef4ab29c9c40926e9c8bbdf8c88d"
+},
+{
+"id": "93eefe9c3a0f",
+"source": "Times of Israel",
+"fa_title": "حزب‌الله: انفجار در ضاحیه بیروت ناشی از آتش‌سوزی در کارخانه کفش بود",
+"paras": [
+"حزب‌الله لبنان اعلام کرد که صدای انفجارهای شنیده شده در ضاحیه جنوبی بیروت، ناشی از وقوع آتش‌سوزی در یک کارخانه تولید کفش در این منطقه بوده است. این بیانیه در حالی منتشر می‌شود که گزارش‌های اولیه حاکی از احتمال حملات هوایی اسرائیل به این منطقه بود.",
+"در همین حال، منابع نظامی ارتش اسرائیل نیز با رد گزارش‌های اولیه، تأکید کردند که هیچ‌گونه عملیات هوایی جدیدی در پایتخت لبنان انجام نداده‌اند. این تکذیبیه به شایعات پیرامون حملات جدید در ضاحیه پایان داد."
+],
+"fingerprint": "63ddeed9c85516478b88c8afa1ffd49b5cf63fa4fe37abfdcf3af19ea3ffc79b"
 }
 ],
 "uncertain": [
@@ -3826,7 +3831,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798425944.7695358
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
