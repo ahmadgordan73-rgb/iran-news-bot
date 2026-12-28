@@ -274,20 +274,29 @@ def fetch_via_feedly(f):
         return []
 
 def fetch_feed(f):
+    def fallback():
+        if f.get("_strict") or urlparse(f["url"]).hostname == "news.google.com":
+            return []
+        return fetch_via_feedly(f)
+
     try:
-        r = requests.get(f["url"], headers={"User-Agent": UA}, timeout=25)
+        r = requests.get(f["url"], headers={"User-Agent": UA}, timeout=12, allow_redirects=not f.get("_strict"))
         r.raise_for_status()
         d = feedparser.parse(r.content)
         if not d.entries:
             print("Empty feed; trying Feedly:", f["name"])
-            return fetch_via_feedly(f)
+            return fallback()
     except Exception as e:
         print("feed error:", f["name"], str(e)[:80])
-        return fetch_via_feedly(f)
+        return fallback()
     out = []
     for e in d.entries[:40]:
         link = e.get("link") or ""
         if not link: continue
+        if f.get("_publisher"):
+            origin = (e.get("source") or {}).get("href", "")
+            if not same_site(origin, f["_publisher"]) or urlparse(link).hostname != "news.google.com":
+                continue
         t = e.get("published_parsed")
         if not t: continue  # تاریخ نامعلوم را تازه فرض نکن
         try:
@@ -304,37 +313,146 @@ def fetch_feed(f):
         out.append({"id": uid(link), "url": link, "title": clean(e.get("title"))[:300],
                     "summary": max(available, key=len, default="")[:5000], "ts": ts, "date_verified": True, "img": img,
                     "source": f["name"], "country": f["country"], "lang": f["lang"]})
-    return out or fetch_via_feedly(f)
+    return out or fallback()
+
+# Only follow HTTPS feed declarations on a publisher's configured origin.
+from urllib.parse import urljoin, urlencode, quote, parse_qs
+from html.parser import HTMLParser
+import threading
+
+google_gate = threading.Semaphore(2)
+
+
+class FeedLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if (tag == "link" and "alternate" in (a.get("rel") or "").lower().split()
+                and (a.get("type") or "").lower().split(";")[0] in
+                ("application/rss+xml", "application/atom+xml") and a.get("href")):
+            self.links.append(a["href"])
+
+
+def publisher(feed):
+    url = urlparse(feed["url"])
+    if url.hostname == "news.google.com":
+        query = parse_qs(url.query).get("q", [""])[0]
+        return query.split()[0].removeprefix("site:").split("/")[0]
+    host = (url.hostname or "").removeprefix("www.")
+    return {"rss.nytimes.com": "nytimes.com", "feeds.bbci.co.uk": "bbc.com",
+            "feeds.skynews.com": "news.sky.com", "feeds.washingtonpost.com": "washingtonpost.com",
+            "feeds.content.dowjones.io": "wsj.com", "feeds.bloomberg.com": "bloomberg.com",
+            "feeds.feedburner.com": "theatlantic.com"}.get(host, host)
+
+
+def same_site(url, domain):
+    p = urlparse(url)
+    return (p.scheme == "https" and p.netloc.lower() in (domain, "www." + domain))
+
+
+def discover(feed):
+    domain = publisher(feed)
+    root = "https://" + domain + "/"
+    if same_site(feed["url"], domain):
+        root = urljoin(feed["url"], "/")
+    with requests.get(root, headers={"User-Agent": UA}, timeout=8,
+                      allow_redirects=False, stream=True) as response:
+        if response.status_code != 200:
+            return []
+        parser = FeedLinks()
+        parser.feed(response.raw.read(300000, decode_content=True).decode("utf8", "ignore"))
+    links = [urljoin(root, x) for x in parser.links]
+    return [x for x in dict.fromkeys(links) if x != feed["url"] and same_site(x, domain)][:2]
+
+
+def recover(feed):
+    domain = publisher(feed)
+    saved = feed.get("_saved")
+    urls = [saved] if saved and same_site(saved, domain) else []
+    for phase in range(2):
+        if phase:
+            try:
+                urls = [u for u in discover(feed) if u != saved]
+            except Exception as exc:
+                print("discovery:", feed["name"], type(exc).__name__)
+                urls = []
+        for url in urls:
+            try:
+                alt = dict(feed, url=url, _strict=True)
+                rows = [i for i in fetch_feed(alt) if same_site(i["url"], domain)]
+                if any(fresh_today(i) for i in rows):
+                    feed["_saved"] = url
+                    feed["_route"] = "discovered"
+                    return rows
+            except Exception as exc:
+                print("alternate:", feed["name"], type(exc).__name__)
+    return []
+
 
 def resilient_fetch_feed(feed):
-    """A single broken feed must not interrupt the other sources."""
-    feed.pop("_google", None)
+    """Try original on every cycle so an outage never permanently changes scope."""
+    feed.pop("_route", None)
+    google = urlparse(feed["url"]).hostname == "news.google.com"
     for attempt in range(2):
         try:
             feed.pop("_fallback", None)
-            items = fetch_feed(feed)
+            if google:
+                with google_gate:
+                    items = fetch_feed(feed)
+            else:
+                items = fetch_feed(feed)
             if items:
+                feed["_route"] = "feedly" if feed.get("_fallback") else "google" if google else "direct"
                 return items
-        except Exception as e:
-            print("source error:", feed.get("name", "?"), type(e).__name__)
-        if feed["name"] == "New York Times":
-            alt = dict(feed, url="https://news.google.com/rss/search?q=site%3Anytimes.com%20%28Iran%20OR%20Israel%20OR%20Pentagon%29%20when%3A1d&hl=en-US&gl=US&ceid=US%3Aen")
-            try:
-                rows = [row for row in fetch_feed(alt)
-                        if row["title"].endswith(" - The New York Times")]
+            if not attempt:
+                rows = recover(feed)
                 if rows:
-                    feed["_google"] = True
                     return rows
-            except Exception as exc:
-                print("NYT fallback error:", type(exc).__name__)
-        if attempt == 0:
-            time.sleep(2)
+                if not google:
+                    domain = publisher(feed)
+                    locale = {"عبری": ("he","IL"), "عربی": ("ar","EG")}.get(feed["lang"], ("en","US"))
+                    lang, region = locale
+                    query = "site:" + domain + " (Iran OR Israel OR Pentagon) when:1d" if lang == "en" else "site:" + domain + " when:1d"
+                    params = urlencode(dict(q=query, hl="en-US" if lang == "en" else lang, gl=region, ceid=region+":"+lang), quote_via=quote)
+                    alt = dict(feed, url="https://news.google.com/rss/search?" + params,
+                               _strict=True, _publisher=domain)
+                    with google_gate:
+                        rows = fetch_feed(alt)
+                    if rows:
+                        feed["_route"] = "google_backup"
+                        return rows
+        except Exception as exc:
+            print("source error:", feed.get("name", "?"), type(exc).__name__)
+        if not attempt:
+            time.sleep(3)
     return []
+
+
+def warn_feeds(s, stats):
+    failed = sorted({h["source"] for h in stats if h["failures"] >= 3})
+    if not failed or now() - s.get("last_feed_alert", 0) < 10800:
+        return
+    print("Repeated feed failures:", failed)
+    if DRY_RUN or not ADMIN_CHAT or ADMIN_CHAT == CHANNEL or not TG_TOKEN:
+        return
+    try:
+        result = tg("sendMessage", {"chat_id": ADMIN_CHAT,
+                    "text": "دریافت خبر در حداقل سه نوبت متوالی ناموفق بود\n" + "، ".join(failed)})
+        if result.get("ok"):
+            s["last_feed_alert"] = now()
+    except Exception as exc:
+        print("feed alert failed:", type(exc).__name__)
+
 
 def collect(s, feeds):
     # Keep counters per URL, including separate sections from the same outlet.
     stats = s.setdefault("feed_health", {})
     items = []
+    for feed in feeds:
+        feed["_saved"] = stats.get(uid(feed["url"]), {}).get("alternate")
     with cf.ThreadPoolExecutor(16) as pool:
         for feed, rows in zip(feeds, pool.map(resilient_fetch_feed, feeds)):
             key = uid(feed["url"])
@@ -343,7 +461,7 @@ def collect(s, feeds):
             status = ("empty_or_error" if not rows else
                       "no_recent" if not recent else "ok")
             h.update(checked=now(), status=status, recent=recent, received=len(rows),
-                     route="google" if feed.get("_google") else "feedly" if feed.get("_fallback") else "direct",
+                     route=feed.get("_route", "failed"), alternate=feed.get("_saved"),
                      failures=0 if rows else h.get("failures", 0) + 1)
             if rows:
                 h["last_success"] = now()
@@ -351,6 +469,7 @@ def collect(s, feeds):
             for row in rows:
                 row["feed_id"] = key
                 items.append(row)
+    warn_feeds(s, [stats[uid(feed["url"])] for feed in feeds])
     fresh, ids = [], set()
     fingerprints = {e.get("fingerprint") for e in s.get("posted_events", []) if e.get("fingerprint")}
     fingerprints.update(filter(None, (duplicate_fingerprint(e) for e in s["pending"] + s["ready"])))
