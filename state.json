@@ -1,6 +1,5 @@
 {
 "seen": {
-"5682bb2a4975": 1798174858.6851454,
 "546a53db663a": 1798175741.389836,
 "b0a30b534a3f": 1798175744.6944654,
 "a6b72ed7a395": 1798175744.694466,
@@ -2347,12 +2346,14 @@
 "8f2cb72d1fe3": 1798432259.4016662,
 "bacf106f1a6a": 1798432259.4016669,
 "64f9853c050c": 1798432259.4016674,
-"77576314b0f2": 1798433148.5172982
+"77576314b0f2": 1798433148.5172982,
+"42b9cc21b765": 1798434060.5291438,
+"90ca3dcebce5": 1798434071.9965549,
+"124a6aa0fafc": 1798434071.9965558
 },
 "pending": [],
 "ready": [],
 "posted_titles": [
-"Ukraine says its own ballistic missiles hit plant in Russia",
 "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
 "Israeli forces kill young girl in central Gaza",
 "Turkey Shaping Up To Field A Bigger, More Advanced Air Force In 2030s",
@@ -2411,11 +2412,12 @@
 "Report: Three Israeli strikes target Beirut overnight",
 "Explosions in Hezbollah’s Beirut stronghold caused by fire inside shoe factory, group says",
 "Explosions in south Beirut caused by factory chemical reaction, Hezbollah says",
-"Israeli schoolchildren brawl during anti-government protest; Two wounded"
+"Israeli schoolchildren brawl during anti-government protest; Two wounded",
+"Taiwan rejects Trump’s reported remarks on Chinese invasion"
 ],
 "usage": {
 "day": "2026-12-27",
-"gemini-3.1-flash-lite": 131,
+"gemini-3.1-flash-lite": 133,
 "gemini-3.7-flash": 2,
 "gemini-3.8-flash": 1,
 "gemini-3.6-flash": 3,
@@ -2447,17 +2449,6 @@
 "flash": "gemini-3.5-flash"
 },
 "posted_events": [
-{
-"id": "6b2c5a132c94",
-"source": "Defence Blog",
-"fa_title": "حمله اوکراین به تاسیسات نظامی روسیه با موشک‌های بالستیک بومی",
-"paras": [
-"ولودیمیر زلنسکی، رئیس‌جمهور اوکراین اعلام کرد که این کشور برای نخستین بار از موشک‌های بالستیک ساخت داخل برای هدف قرار دادن یک کارخانه در خاک روسیه استفاده کرده است. این حمله که با ترکیبی از موشک‌های کروز و بالستیک انجام شد، کارخانه «الکترودتال» در منطقه بریانسک را هدف قرار داد.",
-"به گفته مقامات اوکراینی، در این عملیات از موشک‌های بالستیک «ساپسان» و «اف‌پی-۷» در کنار موشک‌های کروز «اف‌پی-۵» و «نپتون» استفاده شده است. این کارخانه مسئول تولید قطعات الکترونیکی برای موشک‌های «اسکندر» و «کینژال» روسیه است و پیش‌تر نیز هدف حملات اوکراین قرار گرفته بود.",
-"فرماندار منطقه بریانسک ضمن تایید این حمله، از زخمی شدن سه نفر و خسارت به بیش از ۱۶۰ خانه مسکونی و چندین مرکز آموزشی خبر داد. زلنسکی این عملیات را گامی مهم در دستیابی به توانمندی‌های بالستیک بومی توصیف کرد، در حالی که اوکراین قصد دارد استفاده عملیاتی از موشک‌های بالستیک خود را تا سال ۲۰۲۷ گسترش دهد."
-],
-"fingerprint": "32374644b38743c8b24f0568da442284f59d6b4e299fe7b2aabbe170a7ad15a5"
-},
 {
 "id": "89d465f94817",
 "source": "Al Jazeera",
@@ -3064,6 +3055,15 @@
 "والدین دانش‌آموزان گزارش دادند که یکی از مصدومان به دلیل ضربه مغزی به بیمارستان منتقل شده و دیگری نیز دچار جراحت در ناحیه سر شده است. این درگیری پس از سخنرانی مدیر مدرسه درباره خشونت و نژادپرستی آغاز شد."
 ],
 "fingerprint": "07d63e84da34ce095b64d85bd361fc7b217a383f3b05205c1a6b3cf343f43804"
+},
+{
+"id": "90ca3dcebce5",
+"source": "Arab News",
+"fa_title": "واکنش تایوان به اظهارات ترامپ درباره احتمال حمله چین",
+"paras": [
+"تایوان اظهارات منتسب به دونالد ترامپ را که مدعی بود کنترل‌های جدید صادرات تراشه آمریکا می‌تواند چین را به حمله به تایوان ترغیب کند، رد کرد. ترامپ پیش‌تر با لایحه کنگره برای تشدید این محدودیت‌ها به دلیل نگرانی از روابط آمریکا و چین مخالفت کرده بود."
+],
+"fingerprint": "a3804f84fb9a8d0e1aaae64b8f64231b8129e34f68da41e1d32bc98cbbc9ab2a"
 }
 ],
 "uncertain": [
@@ -3826,7 +3826,9 @@
 "short_format": true
 }
 ],
-"sent_times": [],
+"sent_times": [
+1798434073.7782745
+],
 "selection_fallbacks": 0,
 "key_renewal_reminder_sent": true
 }
