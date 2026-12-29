@@ -90,3 +90,19 @@ class ReviewTests(unittest.TestCase):
             google.side_effect = [[], [item(2)]]
             self.assertEqual(bot.resilient_fetch_feed(feed), [item(2)])
             sleep.assert_called_once_with(17)
+
+    def test_same_publisher_replay(self):
+        title = "گزارش‌ها از مشارکت نیروهای ویژه اوکراین در سقوط دولت اسد"
+        old = dict(item(1), source="i24NEWS", fa_title=title, paras=["گزارش‌های رسانه‌ای حاکی از آن است که نیروهای ویژه اوکراین در جریان تحولات اخیر سوریه نقش داشته‌اند."])
+        state = dict(posted_events=[old])
+        self.assertTrue(bot.already_delivered(state, old))
+        self.assertTrue(bot.already_delivered(state, dict(old, id="2", fa_title=title.replace("‌", " "))))
+        self.assertFalse(bot.already_delivered(state, dict(old, id="3", source="Sky News")))
+        self.assertFalse(bot.already_delivered(state, dict(old, id="4", update_of="1", paras=["اطلاعات تازه"])))
+
+    def test_duplicate_does_not_consume_slot(self):
+        state = dict(ready=[item(1),item(1),item(2)], pending=[], posted_titles=[])
+        with patch.object(bot, "send_news", return_value="sent") as send, patch.object(bot, "DRY_RUN", False), patch.object(bot, "save_state"), patch.object(bot.time, "sleep"), patch.object(bot, "fresh_today", return_value=True):
+            bot.post(state)
+            self.assertEqual([e["id"] for e in state["posted_events"]], ["1","2"])
+            self.assertEqual(send.call_count, 2)

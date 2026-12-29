@@ -763,6 +763,29 @@ def remind_github_key(s):
     except Exception as e:
         print("Key renewal reminder failed; will retry next run:", type(e).__name__)
 
+def already_delivered(s, candidate):
+    """Check the live queue against confirmed or ambiguous deliveries."""
+    def normalize(value):
+        return re.sub(r"[\W_]+", "", value.casefold().replace("ي", "ی").replace("ك", "ک"))
+
+    def body(row):
+        return normalize(" ".join(row.get("paras") or []))
+
+    title = normalize(candidate["fa_title"])
+    content = body(candidate)
+    for old in s.get("posted_events", []) + s.get("uncertain", []):
+        if old.get("id") == candidate["id"]:
+            return True
+        if old.get("source", "").casefold() != candidate["source"].casefold():
+            continue
+        if len(content) >= 40 and content == body(old):
+            return True
+        if (len(title) >= 20 and title == normalize(old.get("fa_title", ""))
+                and not candidate.get("update_of")):
+            return True
+    return False
+
+
 def post(s):
     s["ready"] = [b for b in s["ready"] if fresh_today(b)]
     s["ready"].sort(key=lambda b: (b.get("priority") != "urgent", b.get("rank", 99), -b["ts"]))
@@ -792,6 +815,10 @@ def post(s):
         # Apply to already queued posts too, not only newly translated ones.
         b["fa_title"] = preferred_names(b["fa_title"])
         b["paras"] = [preferred_names(p) for p in b["paras"]]
+        if already_delivered(s, b):
+            print("duplicate delivery skipped:", b["id"], b["source"])
+            s["ready"].pop(pick)
+            continue
         text = build(b)
         if visible_len(text) > 4096:
             print("skipped oversized item:", b.get("id")); s["ready"].pop(pick); continue
